@@ -243,7 +243,7 @@ with tab_boe:
     col_c.metric("Tasa Examen (Libre)", "31,10 €")
     col_d.metric("Código Cuerpo", "0006")
     
-pdf_boe = MAT_DIR / "convocatoria" / "convocatoria.pdf"
+    pdf_boe = MAT_DIR / "convocatoria" / "convocatoria.pdf"
 
     mostrar_pdf(pdf_boe)
 
