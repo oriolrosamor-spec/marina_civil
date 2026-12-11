@@ -31,8 +31,8 @@ MAT_DIR = BASE_DIR / "materiales"
 
 for sub in [
     "convocatoria",
-    "comunes/pdfs", "comunes/resumenes", "comunes/tests", "comunes/audios",
-    "especificas/pdfs", "especificas/resumenes", "especificas/tests", "especificas/audios",
+    "comunes/pdfs", "comunes/resumenes", "comunes/diagramas", "comunes/tests", "comunes/audios",
+    "especificas/pdfs", "especificas/resumenes", "especificas/diagramas", "especificas/tests", "especificas/audios",
     "ingles/textos", "supuestos_practicos"
 ]:
     (MAT_DIR / sub).mkdir(parents=True, exist_ok=True)
@@ -45,23 +45,33 @@ if temario_path.exists():
 else:
     TEMARIO = {"comunes": {}, "especificas": {}}
 
-# 4. FUNCIONES AUXILIARES
-def mostrar_pdf(ruta_pdf):
-    if not ruta_pdf.exists():
-        st.warning(f"No se encontró el archivo: `{ruta_pdf.name}`")
+# 4. FUNCIONES AUXILIARES DE VISUALIZACIÓN Y TEST
+def mostrar_documento(ruta_archivo):
+    if not ruta_archivo.exists():
+        st.warning(f"No se encontró el archivo: `{ruta_archivo.name}`")
         return
-    with open(ruta_pdf, "rb") as f:
-        pdf_bytes = f.read()
-    base64_pdf = base64.b64encode(pdf_bytes).decode("utf-8")
-    pdf_display = f'<iframe src="data:application/pdf;base64,{base64_pdf}" width="100%" height="800" type="application/pdf"></iframe>'
-    st.markdown(pdf_display, unsafe_allow_html=True)
-    st.download_button(
-        label=f"📥 Descargar {ruta_pdf.name}",
-        data=pdf_bytes,
-        file_name=ruta_pdf.name,
-        mime="application/pdf",
-        key=f"dl_{ruta_pdf.stem}_{ruta_pdf.parent.name}"
-    )
+    
+    ext = ruta_archivo.suffix.lower()
+    if ext in [".png", ".jpg", ".jpeg", ".webp"]:
+        st.image(str(ruta_archivo), use_container_width=True)
+        return
+
+    with open(ruta_archivo, "rb") as f:
+        file_bytes = f.read()
+    
+    if ext == ".pdf":
+        base64_pdf = base64.b64encode(file_bytes).decode("utf-8")
+        pdf_display = f'<iframe src="data:application/pdf;base64,{base64_pdf}" width="100%" height="800" type="application/pdf"></iframe>'
+        st.markdown(pdf_display, unsafe_allow_html=True)
+        st.download_button(
+            label=f"📥 Descargar {ruta_archivo.name}",
+            data=file_bytes,
+            file_name=ruta_archivo.name,
+            mime="application/pdf",
+            key=f"dl_{ruta_archivo.stem}_{ruta_archivo.parent.name}"
+        )
+    else:
+        st.markdown(ruta_archivo.read_text(encoding="utf-8"))
 
 def ejecutar_test(ruta_csv, key_prefix):
     try:
@@ -99,23 +109,12 @@ def ejecutar_test(ruta_csv, key_prefix):
         enviado = st.form_submit_button("✅ Corregir Test")
 
     if enviado:
-        aciertos = 0
-        fallos = 0
-        blancos = 0
-        total = len(df)
-
-        for idx, row in df.iterrows():
-            resp = respuestas_usuario[idx]
-            correcta = str(row["correcta"]).strip().upper()
-            if resp is None:
-                blancos += 1
-            elif resp.startswith(correcta):
-                aciertos += 1
-            else:
-                fallos += 1
+        aciertos = sum(1 for i, r in df.iterrows() if respuestas_usuario[i] and respuestas_usuario[i].startswith(str(r["correcta"]).strip().upper()))
+        blancos = sum(1 for i in range(len(df)) if respuestas_usuario[i] is None)
+        fallos = len(df) - aciertos - blancos
 
         puntuacion_neta = aciertos - (fallos / 3.0)
-        nota_sobre_20 = max(0.0, (puntuacion_neta / total) * 20)
+        nota_sobre_20 = max(0.0, (puntuacion_neta / len(df)) * 20)
 
         col1, col2, col3, col4 = st.columns(4)
         col1.metric("Aciertos", aciertos)
@@ -134,7 +133,17 @@ def ejecutar_test(ruta_csv, key_prefix):
                 explicacion_txt = f" — *{explicacion}*" if pd.notna(explicacion) and str(explicacion).strip() else ""
                 st.write(f"**{idx + 1}. {row['pregunta']}**")
                 st.write(f"Respuesta correcta: **{row['correcta']}**{explicacion_txt}")
-# 5. GESTIÓN DE SECCIONES DE TEMARIO (COMUNES Y ESPECÍFICAS)
+# 5. GESTIÓN DE SECCIONES DE TEMARIO CON SOPORTE PARA SUBTEMAS
+def obtener_subtemas_disponibles(carpeta, codigo_tema):
+    subtemas = set()
+    for sub in ["pdfs", "resumenes", "diagramas", "tests", "audios"]:
+        for f in (carpeta / sub).glob(f"{codigo_tema}_*"):
+            partes = f.stem.split("_")
+            if len(partes) >= 3 and partes[1].isdigit() and partes[1] != "00":
+                etiqueta = " ".join(partes[2:-1]) if len(partes) > 3 else partes[2]
+                subtemas.add(f"{partes[1]} - {etiqueta}")
+    return sorted(list(subtemas))
+
 def render_seccion_temario(tipo, total_temas, prefijo):
     carpeta = MAT_DIR / tipo
     st.subheader(f"📚 {tipo.capitalize()} ({total_temas} temas)")
@@ -147,76 +156,61 @@ def render_seccion_temario(tipo, total_temas, prefijo):
     tema_sel = st.selectbox("Selecciona un tema para estudiar:", opciones_temas, key=f"sel_{tipo}")
     codigo_tema = tema_sel.split(" - ")[0]
 
-    subtab1, subtab2, subtab3, subtab4 = st.tabs([
-        "📄 Temario y BOEs (PDFs)", "📝 Resúmenes", "🎧 Temas Cantados", "✍️ Tests del Tema"
+    # Detector automático de subtemas (ej. 01 - RD1561, 02 - RD525...)
+    subtemas = obtener_subtemas_disponibles(carpeta, codigo_tema)
+    patron_busqueda = f"{codigo_tema}*"
+    if subtemas:
+        opciones_sub = ["Todos los subtemas"] + subtemas
+        sub_sel = st.selectbox("🗂️ Filtrar por subtema / normativa específica:", opciones_sub, key=f"sub_{codigo_tema}")
+        if sub_sel != "Todos los subtemas":
+            num_sub = sub_sel.split(" - ")[0]
+            patron_busqueda = f"{codigo_tema}_{num_sub}*"
+
+    subtab1, subtab2, subtab3, subtab4, subtab5 = st.tabs([
+        "📄 Normativa (PDFs)", "📝 Resúmenes", "📊 Diagramas", "🎧 Cantado", "✍️ Tests"
     ])
 
-    # 1. PDFs (Soporta múltiples archivos por tema)
     with subtab1:
-        pdfs = sorted(list((carpeta / "pdfs").glob(f"{codigo_tema}*.pdf")))
+        pdfs = sorted(list((carpeta / "pdfs").glob(f"{patron_busqueda}.pdf")))
         if pdfs:
-            if len(pdfs) > 1:
-                st.caption(f"📂 {len(pdfs)} documentos disponibles para este tema:")
-                pdf_elegido = st.selectbox(
-                    "Selecciona el documento o BOE:",
-                    pdfs,
-                    format_func=lambda x: x.name,
-                    key=f"pdf_sel_{codigo_tema}"
-                )
-            else:
-                pdf_elegido = pdfs[0]
-            mostrar_pdf(pdf_elegido)
+            pdf_elegido = st.selectbox("Selecciona documento:", pdfs, format_func=lambda x: x.name, key=f"pdf_{codigo_tema}") if len(pdfs) > 1 else pdfs[0]
+            mostrar_documento(pdf_elegido)
         else:
-            st.info(f"Sube uno o varios PDFs empezando por `{codigo_tema}_` (ej. `{codigo_tema}_01_Temario.pdf`, `{codigo_tema}_02_BOE.pdf`) en `materiales/{tipo}/pdfs/`.")
+            st.info(f"Sube PDFs de normativa usando el script local (`{codigo_tema}_..._Normativa.pdf`).")
 
-    # 2. Resúmenes (.md o .pdf)
     with subtab2:
-        resumenes = sorted(list((carpeta / "resumenes").glob(f"{codigo_tema}*")))
+        resumenes = sorted(list((carpeta / "resumenes").glob(patron_busqueda)))
         if resumenes:
-            if len(resumenes) > 1:
-                res_elegido = st.selectbox(
-                    "Selecciona el resumen o esquema:",
-                    resumenes,
-                    format_func=lambda x: x.name,
-                    key=f"res_sel_{codigo_tema}"
-                )
-            else:
-                res_elegido = resumenes[0]
-
-            if res_elegido.suffix.lower() == ".pdf":
-                mostrar_pdf(res_elegido)
-            else:
-                st.markdown(res_elegido.read_text(encoding="utf-8"))
+            res_elegido = st.selectbox("Selecciona resumen:", resumenes, format_func=lambda x: x.name, key=f"res_{codigo_tema}") if len(resumenes) > 1 else resumenes[0]
+            mostrar_documento(res_elegido)
         else:
-            st.info(f"Sube `{codigo_tema}_resumen.md` o `.pdf` en `materiales/{tipo}/resumenes/`.")
+            st.info(f"Sube resúmenes en PDF o Markdown (`{codigo_tema}_..._Resumen.pdf`).")
 
-    # 3. Audios cantados (.mp3 o .wav)
     with subtab3:
-        audios = sorted(list((carpeta / "audios").glob(f"{codigo_tema}*")))
+        diagramas = sorted(list((carpeta / "diagramas").glob(patron_busqueda)))
+        if diagramas:
+            diag_elegido = st.selectbox("Selecciona diagrama:", diagramas, format_func=lambda x: x.name, key=f"diag_{codigo_tema}") if len(diagramas) > 1 else diagramas[0]
+            mostrar_documento(diag_elegido)
+        else:
+            st.info(f"Sube diagramas en PDF o imagen (`{codigo_tema}_..._Diagramas.pdf`).")
+
+    with subtab4:
+        audios = sorted(list((carpeta / "audios").glob(patron_busqueda)))
         if audios:
             for audio in audios:
                 with st.container(border=True):
                     st.write(f"🔊 **{audio.name}**")
                     st.audio(str(audio))
         else:
-            st.info(f"Sube `{codigo_tema}_cantado.mp3` o `.wav` en `materiales/{tipo}/audios/`.")
+            st.info(f"Sube audios cantados (`{codigo_tema}_..._Cantado.mp3`).")
 
-    # 4. Bancos de preguntas (.csv)
-    with subtab4:
-        tests = sorted(list((carpeta / "tests").glob(f"{codigo_tema}*.csv")))
+    with subtab5:
+        tests = sorted(list((carpeta / "tests").glob(f"{patron_busqueda}.csv")))
         if tests:
-            if len(tests) > 1:
-                test_elegido = st.selectbox(
-                    "Selecciona el bloque de preguntas:",
-                    tests,
-                    format_func=lambda x: x.name,
-                    key=f"test_sel_{codigo_tema}"
-                )
-            else:
-                test_elegido = tests[0]
+            test_elegido = st.selectbox("Selecciona banco de preguntas:", tests, format_func=lambda x: x.name, key=f"test_{codigo_tema}") if len(tests) > 1 else tests[0]
             ejecutar_test(test_elegido, f"test_{test_elegido.stem}")
         else:
-            st.info(f"Sube `{codigo_tema}_test.csv` en `materiales/{tipo}/tests/`.")
+            st.info(f"Sube bancos de preguntas en CSV (`{codigo_tema}_..._Test.csv`).")
 # 6. CABECERA CORPORATIVA
 banner_path = BASE_DIR / "assets" / "banner.png"
 if banner_path.exists():
@@ -244,8 +238,7 @@ with tab_boe:
     col_d.metric("Código Cuerpo", "0006")
     
     pdf_boe = MAT_DIR / "convocatoria" / "convocatoria.pdf"
-
-    mostrar_pdf(pdf_boe)
+    mostrar_documento(pdf_boe)
 
 with tab_comunes:
     render_seccion_temario("comunes", 17, "C")
@@ -267,7 +260,7 @@ with tab_ingles:
         textos_ing = sorted(list((MAT_DIR / "ingles" / "textos").glob("*.pdf")))
         if textos_ing:
             txt_sel = st.selectbox("Selecciona un texto técnico:", textos_ing, format_func=lambda x: x.name)
-            mostrar_pdf(txt_sel)
+            mostrar_documento(txt_sel)
         else:
             st.info("Sube textos en PDF a `materiales/ingles/textos/`.")
 
@@ -289,7 +282,7 @@ with tab_practico:
     supuestos = sorted(list((MAT_DIR / "supuestos_practicos").glob("*.pdf")))
     if supuestos:
         sup_sel = st.selectbox("Selecciona un supuesto práctico:", supuestos, format_func=lambda x: x.name)
-        mostrar_pdf(sup_sel)
+        mostrar_documento(sup_sel)
     else:
         st.info("Sube tus supuestos resueltos en PDF a `materiales/supuestos_practicos/`.")
 
