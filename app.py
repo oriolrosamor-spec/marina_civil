@@ -12,21 +12,18 @@ st.set_page_config(
     layout="wide"
 )
 
-# 2. ESTILO EDITORIAL CLÁSICO (TIPOGRAFÍA TIPO MANUAL NÁUTICO / JOAN OLIVELLA)
+# 2. ESTILO EDITORIAL CLÁSICO (TIPOGRAFÍA TIMES NEW ROMAN - ESTILO JOAN OLIVELLA)
 st.markdown("""
     <style>
-        @import url('https://googleapis.com');
-
-        html, body, [class*="css"], .stApp, p, li, label, input, textarea, select, button {
-            font-family: 'Source Serif 4', 'Libre Baskerville', Georgia, 'Times New Roman', serif !important;
-            color: #1b2631;
+        html, body, [class*="css"], .stApp, p, li, label, input, textarea, select, button, div {
+            font-family: "Times New Roman", Times, Georgia, serif !important;
+            color: #111111;
         }
 
         h1, h2, h3, h4, .stSubheader {
-            font-family: 'Libre Baskerville', Georgia, serif !important;
+            font-family: "Times New Roman", Times, Georgia, serif !important;
             color: #0b2e59 !important;
-            letter-spacing: -0.01em;
-            font-weight: 700 !important;
+            font-weight: bold !important;
         }
 
         .block-container {
@@ -35,24 +32,18 @@ st.markdown("""
             max-width: 1200px;
         }
 
-        div[data-baseweb="tab-list"] button {
-            font-family: 'Libre Baskerville', Georgia, serif !important;
-            font-size: 0.92rem !important;
-            text-transform: none;
-        }
-
         div[data-baseweb="tab-list"] button[aria-selected="true"] {
             border-bottom: 2px solid #0b2e59 !important;
             color: #0b2e59 !important;
-            font-weight: 700 !important;
+            font-weight: bold !important;
         }
 
         .fecha-actualizacion {
-            font-family: 'Source Serif 4', Georgia, serif;
-            font-size: 0.88rem;
-            color: #4a5568;
-            border-bottom: 1px solid #cbd5e1;
-            padding-bottom: 0.5rem;
+            font-family: "Times New Roman", Times, serif !important;
+            font-size: 0.9rem;
+            color: #444444;
+            border-bottom: 1px solid #cccccc;
+            padding-bottom: 0.4rem;
             margin-top: 0.3rem;
             margin-bottom: 1.2rem;
             text-align: right;
@@ -60,8 +51,7 @@ st.markdown("""
         }
 
         iframe.visor-pdf {
-            border: 1px solid #cbd5e1;
-            border-radius: 3px;
+            border: 1px solid #cccccc;
             margin-top: 0.5rem;
         }
     </style>
@@ -117,7 +107,6 @@ def mostrar_documento(ruta_archivo):
         file_bytes = f.read()
     
     if ext == ".pdf":
-        # Botón de descarga ARRIBA del visor
         st.download_button(
             label=f"Descargar PDF ({ruta_archivo.name})",
             data=file_bytes,
@@ -126,7 +115,6 @@ def mostrar_documento(ruta_archivo):
             key=f"dl_{ruta_archivo.stem}_{ruta_archivo.parent.name}"
         )
         base64_pdf = base64.b64encode(file_bytes).decode("utf-8")
-        # Ventana más compacta (520px de alto)
         pdf_display = f'<iframe class="visor-pdf" src="data:application/pdf;base64,{base64_pdf}" width="100%" height="520" type="application/pdf"></iframe>'
         st.markdown(pdf_display, unsafe_allow_html=True)
     else:
