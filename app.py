@@ -12,52 +12,7 @@ st.set_page_config(
     layout="wide"
 )
 
-# 2. ESTILO EDITORIAL CLÁSICO (TIPOGRAFÍA TIMES NEW ROMAN - ESTILO JOAN OLIVELLA)
-st.markdown("""
-    <style>
-        html, body, [class*="css"], .stApp, p, li, label, input, textarea, select, button, div {
-            font-family: "Times New Roman", Times, Georgia, serif !important;
-            color: #111111;
-        }
-
-        h1, h2, h3, h4, .stSubheader {
-            font-family: "Times New Roman", Times, Georgia, serif !important;
-            color: #0b2e59 !important;
-            font-weight: bold !important;
-        }
-
-        .block-container {
-            padding-top: 1.2rem;
-            padding-bottom: 2.5rem;
-            max-width: 1200px;
-        }
-
-        div[data-baseweb="tab-list"] button[aria-selected="true"] {
-            border-bottom: 2px solid #0b2e59 !important;
-            color: #0b2e59 !important;
-            font-weight: bold !important;
-        }
-
-        .fecha-actualizacion {
-            font-family: "Times New Roman", Times, serif !important;
-            font-size: 0.9rem;
-            color: #444444;
-            border-bottom: 1px solid #cccccc;
-            padding-bottom: 0.4rem;
-            margin-top: 0.3rem;
-            margin-bottom: 1.2rem;
-            text-align: right;
-            font-style: italic;
-        }
-
-        iframe.visor-pdf {
-            border: 1px solid #cccccc;
-            margin-top: 0.5rem;
-        }
-    </style>
-""", unsafe_allow_html=True)
-
-# 3. RUTAS BASE Y CREACIÓN AUTOMÁTICA DE DIRECTORIOS
+# 2. RUTAS BASE Y CREACIÓN AUTOMÁTICA DE DIRECTORIOS
 BASE_DIR = Path(__file__).parent
 MAT_DIR = BASE_DIR / "materiales"
 
@@ -68,6 +23,73 @@ for sub in [
     "ingles/textos", "supuestos_practicos"
 ]:
     (MAT_DIR / sub).mkdir(parents=True, exist_ok=True)
+
+# 3. CARGA DE TIPOGRAFÍA PERSONALIZADA (BOURRASQUE REGULAR)
+def cargar_fuente_personalizada():
+    ruta_fuente = BASE_DIR / "assets" / "Bourrasque-Regular.otf"
+    if ruta_fuente.exists():
+        with open(ruta_fuente, "rb") as f:
+            b64_font = base64.b64encode(f.read()).decode("utf-8")
+        return f"""
+            @font-face {{
+                font-family: 'BourrasqueCustom';
+                src: url(data:font/otf;charset=utf-8;base64,{b64_font}) format('opentype');
+                font-weight: normal;
+                font-style: normal;
+            }}
+        """
+    return ""
+
+font_face_css = cargar_fuente_personalizada()
+
+st.markdown(f"""
+    <style>
+        {font_face_css}
+
+        html, body, [class*="css"], .stApp, p, li, label, input, textarea, select, button, div, span {{
+            font-family: 'BourrasqueCustom', Georgia, serif !important;
+            color: #111111;
+        }}
+
+        h1, h2, h3, h4, .stSubheader {{
+            font-family: 'BourrasqueCustom', Georgia, serif !important;
+            color: #0b2e59 !important;
+            font-weight: normal !important;
+        }}
+
+        .block-container {{
+            padding-top: 1.2rem;
+            padding-bottom: 2.5rem;
+            max-width: 1200px;
+        }}
+
+        div[data-baseweb="tab-list"] button {{
+            font-family: 'BourrasqueCustom', Georgia, serif !important;
+            font-size: 0.95rem !important;
+        }}
+
+        div[data-baseweb="tab-list"] button[aria-selected="true"] {{
+            border-bottom: 2px solid #0b2e59 !important;
+            color: #0b2e59 !important;
+        }}
+
+        .fecha-actualizacion {{
+            font-family: 'BourrasqueCustom', Georgia, serif !important;
+            font-size: 0.88rem;
+            color: #444444;
+            border-bottom: 1px solid #cccccc;
+            padding-bottom: 0.4rem;
+            margin-top: 0.3rem;
+            margin-bottom: 1.2rem;
+            text-align: right;
+        }}
+
+        iframe.visor-pdf {{
+            border: 1px solid #cccccc;
+            margin-top: 0.5rem;
+        }}
+    </style>
+""", unsafe_allow_html=True)
 
 # 4. CARGA DEL ÍNDICE OFICIAL DEL TEMARIO
 temario_path = BASE_DIR / "data" / "temario.json"
