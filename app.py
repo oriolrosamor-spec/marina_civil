@@ -80,7 +80,7 @@ st.markdown(f"""
             border-bottom: 1px solid #cccccc;
             padding-bottom: 0.4rem;
             margin-top: 0.3rem;
-            margin-bottom: 1.2rem;
+            margin-bottom: 1.0rem;
             text-align: right;
         }}
 
@@ -114,6 +114,57 @@ def obtener_fecha_actualizacion():
         return dt.strftime("%d/%m/%Y a las %H:%M")
     return datetime.now().strftime("%d/%m/%Y")
 
+def calcular_estadisticas_temario():
+    resumen_bloques = []
+    detalle_filas = []
+
+    config_bloques = [
+        ("comunes", "C", 17, ["pdfs", "resumenes", "tests", "audios", "diagramas"]),
+        ("especificas", "E", 101, ["pdfs", "resumenes", "tests", "diagramas"])
+    ]
+
+    for tipo, prefijo, total, cats_req in config_bloques:
+        carpeta = MAT_DIR / tipo
+        iniciados = 0
+        completos = 0
+
+        for i in range(1, total + 1):
+            cod = f"{prefijo}{i:03d}"
+            estado_cats = {}
+            for cat in ["pdfs", "resumenes", "tests", "audios", "diagramas"]:
+                archivos = list((carpeta / cat).glob(f"{cod}_*"))
+                estado_cats[cat] = len(archivos)
+
+            tiene_algo = any(estado_cats[c] > 0 for c in cats_req)
+            esta_completo = all(estado_cats[c] > 0 for c in cats_req)
+
+            if tiene_algo:
+                iniciados += 1
+            if esta_completo:
+                completos += 1
+
+            detalle_filas.append({
+                "Bloque": "Comunes" if tipo == "comunes" else "Específicas",
+                "Tema": cod,
+                "Título": TEMARIO.get(tipo, {}).get(str(i), f"Tema {i}"),
+                "Estado": "Completo" if esta_completo else ("Iniciado" if tiene_algo else "Pendiente"),
+                "Normativa": estado_cats["pdfs"],
+                "Resumen": estado_cats["resumenes"],
+                "Tests": estado_cats["tests"],
+                "Audio": estado_cats["audios"] if tipo == "comunes" else "-",
+                "Esquemas": estado_cats["diagramas"]
+            })
+
+        resumen_bloques.append({
+            "tipo": tipo,
+            "nombre": "Materias Comunes (17)" if tipo == "comunes" else "Materias Específicas (101)",
+            "total": total,
+            "iniciados": iniciados,
+            "completos": completos,
+            "pendientes": total - iniciados
+        })
+
+    return resumen_bloques, pd.DataFrame(detalle_filas)
 # 5. FUNCIONES AUXILIARES DE VISUALIZACIÓN Y TEST
 def mostrar_documento(ruta_archivo):
     if not ruta_archivo.exists():
@@ -143,15 +194,20 @@ def mostrar_documento(ruta_archivo):
         st.markdown(ruta_archivo.read_text(encoding="utf-8"))
 
 def ejecutar_test(ruta_csv, key_prefix):
-    try:
-        df = pd.read_csv(ruta_csv, sep=None, engine="python")
-    except Exception as e:
-        st.error(f"Error al leer el archivo CSV: {e}")
-        return
-
     columnas_req = {"pregunta", "opcion_a", "opcion_b", "opcion_c", "opcion_d", "correcta"}
-    if not columnas_req.issubset(set(df.columns)):
-        st.error(f"El CSV debe contener las columnas: {', '.join(columnas_req)}")
+    df = None
+    for sep_prueba in [",", ";"]:
+        try:
+            df_temp = pd.read_csv(ruta_csv, sep=sep_prueba, encoding="utf-8-sig")
+            df_temp.columns = [str(c).strip().lower() for c in df_temp.columns]
+            if columnas_req.issubset(set(df_temp.columns)):
+                df = df_temp
+                break
+        except Exception:
+            continue
+
+    if df is None:
+        st.error(f"El CSV debe contener las columnas: {', '.join(sorted(columnas_req))}")
         return
 
     st.info("Criterio oficial BOE (Base 6.4): Cada respuesta errónea penaliza 1/3 del valor de un acierto. Las respuestas en blanco no penalizan.")
@@ -202,7 +258,8 @@ def ejecutar_test(ruta_csv, key_prefix):
                 explicacion_txt = f" — *{explicacion}*" if pd.notna(explicacion) and str(explicacion).strip() else ""
                 st.write(f"**{idx + 1}. {row['pregunta']}**")
                 st.write(f"Respuesta correcta: **{row['correcta']}**{explicacion_txt}")
-# 6. GESTIÓN DE SECCIONES DE TEMARIO CON SOPORTE PARA SUBTEMAS
+
+# 6. GESTIÓN DE SECCIONES DE TEMARIO (COMUNES CON AUDIO / ESPECÍFICAS SIN AUDIO)
 def obtener_subtemas_disponibles(carpeta, codigo_tema):
     subtemas = set()
     for sub in ["pdfs", "resumenes", "diagramas", "tests", "audios"]:
@@ -215,7 +272,8 @@ def obtener_subtemas_disponibles(carpeta, codigo_tema):
 
 def render_seccion_temario(tipo, total_temas, prefijo):
     carpeta = MAT_DIR / tipo
-    titulo_seccion = "Materias Comunes" if tipo == "comunes" else "Materias Específicas"
+    es_comun = (tipo == "comunes")
+    titulo_seccion = "Materias Comunes" if es_comun else "Materias Específicas"
     st.subheader(f"{titulo_seccion} ({total_temas} temas)")
 
     opciones_temas = []
@@ -235,52 +293,67 @@ def render_seccion_temario(tipo, total_temas, prefijo):
             num_sub = sub_sel.split(" - ")[0]
             patron_busqueda = f"{codigo_tema}_{num_sub}*"
 
-    subtab1, subtab2, subtab3, subtab4, subtab5 = st.tabs([
-        "Normativa y Temario", "Resúmenes", "Diagramas y Esquemas", "Exposición Oral (Audio)", "Cuestionarios Test"
-    ])
+    def render_normativa(tab):
+        with tab:
+            pdfs = sorted(list((carpeta / "pdfs").glob(f"{patron_busqueda}.pdf")))
+            if pdfs:
+                pdf_elegido = st.selectbox("Seleccione normativa:", pdfs, format_func=lambda x: x.name, key=f"pdf_{codigo_tema}") if len(pdfs) > 1 else pdfs[0]
+                mostrar_documento(pdf_elegido)
+            else:
+                st.info(f"No hay normativa cargada para el tema {codigo_tema}.")
 
-    with subtab1:
-        pdfs = sorted(list((carpeta / "pdfs").glob(f"{patron_busqueda}.pdf")))
-        if pdfs:
-            pdf_elegido = st.selectbox("Seleccione documento:", pdfs, format_func=lambda x: x.name, key=f"pdf_{codigo_tema}") if len(pdfs) > 1 else pdfs[0]
-            mostrar_documento(pdf_elegido)
-        else:
-            st.info(f"No hay documentos de normativa cargados para el tema {codigo_tema}.")
+    def render_resumen(tab):
+        with tab:
+            resumenes = sorted(list((carpeta / "resumenes").glob(patron_busqueda)))
+            if resumenes:
+                res_elegido = st.selectbox("Seleccione resumen de estudio:", resumenes, format_func=lambda x: x.name, key=f"res_{codigo_tema}") if len(resumenes) > 1 else resumenes[0]
+                mostrar_documento(res_elegido)
+            else:
+                st.info(f"No hay resúmenes cargados para el tema {codigo_tema}.")
 
-    with subtab2:
-        resumenes = sorted(list((carpeta / "resumenes").glob(patron_busqueda)))
-        if resumenes:
-            res_elegido = st.selectbox("Seleccione resumen:", resumenes, format_func=lambda x: x.name, key=f"res_{codigo_tema}") if len(resumenes) > 1 else resumenes[0]
-            mostrar_documento(res_elegido)
-        else:
-            st.info(f"No hay resúmenes cargados para el tema {codigo_tema}.")
+    def render_tests(tab):
+        with tab:
+            tests = sorted(list((carpeta / "tests").glob(f"{patron_busqueda}.csv")))
+            if tests:
+                test_elegido = st.selectbox("Seleccione cuestionario:", tests, format_func=lambda x: x.name, key=f"test_{codigo_tema}") if len(tests) > 1 else tests[0]
+                ejecutar_test(test_elegido, f"test_{test_elegido.stem}")
+            else:
+                st.info(f"No hay cuestionarios cargados para el tema {codigo_tema}.")
 
-    with subtab3:
-        diagramas = sorted(list((carpeta / "diagramas").glob(patron_busqueda)))
-        if diagramas:
-            diag_elegido = st.selectbox("Seleccione diagrama:", diagramas, format_func=lambda x: x.name, key=f"diag_{codigo_tema}") if len(diagramas) > 1 else diagramas[0]
-            mostrar_documento(diag_elegido)
-        else:
-            st.info(f"No hay diagramas cargados para el tema {codigo_tema}.")
+    def render_esquemas(tab):
+        with tab:
+            diagramas = sorted(list((carpeta / "diagramas").glob(patron_busqueda)))
+            if diagramas:
+                diag_elegido = st.selectbox("Seleccione esquema o mapa mental:", diagramas, format_func=lambda x: x.name, key=f"diag_{codigo_tema}") if len(diagramas) > 1 else diagramas[0]
+                mostrar_documento(diag_elegido)
+            else:
+                st.info(f"No hay esquemas ni mapas mentales cargados para el tema {codigo_tema}.")
 
-    with subtab4:
-        audios = sorted(list((carpeta / "audios").glob(patron_busqueda)))
-        if audios:
-            for audio in audios:
-                with st.container(border=True):
-                    st.write(f"**{audio.name}**")
-                    st.audio(str(audio))
-        else:
-            st.info(f"No hay grabaciones de audio cargadas para el tema {codigo_tema}.")
-
-    with subtab5:
-        tests = sorted(list((carpeta / "tests").glob(f"{patron_busqueda}.csv")))
-        if tests:
-            test_elegido = st.selectbox("Seleccione banco de preguntas:", tests, format_func=lambda x: x.name, key=f"test_{codigo_tema}") if len(tests) > 1 else tests[0]
-            ejecutar_test(test_elegido, f"test_{test_elegido.stem}")
-        else:
-            st.info(f"No hay cuestionarios CSV cargados para el tema {codigo_tema}.")
-
+    if es_comun:
+        t1, t2, t3, t4, t5 = st.tabs([
+            "Normativa", "Resumen de Estudio", "Cuestionarios Test", "Locutado (10 min MP3)", "Esquemas y Mapas Mentales"
+        ])
+        render_normativa(t1)
+        render_resumen(t2)
+        render_tests(t3)
+        with t4:
+            audios = sorted(list((carpeta / "audios").glob(patron_busqueda)))
+            if audios:
+                for audio in audios:
+                    with st.container(border=True):
+                        st.write(f"**{audio.name}**")
+                        st.audio(str(audio))
+            else:
+                st.info(f"No hay locución en MP3 cargada para el tema {codigo_tema}.")
+        render_esquemas(t5)
+    else:
+        t1, t2, t3, t4 = st.tabs([
+            "Normativa", "Resumen de Estudio", "Cuestionarios Test", "Esquemas y Mapas Mentales"
+        ])
+        render_normativa(t1)
+        render_resumen(t2)
+        render_tests(t3)
+        render_esquemas(t4)
 # 7. CABECERA Y FECHA DE ACTUALIZACIÓN
 banner_path = BASE_DIR / "assets" / "banner.png"
 if banner_path.exists():
@@ -292,14 +365,42 @@ else:
 fecha_act = obtener_fecha_actualizacion()
 st.markdown(f'<div class="fecha-actualizacion">Última actualización del repositorio: {fecha_act}</div>', unsafe_allow_html=True)
 
-# 8. PESTAÑAS PRINCIPALES (SIN ICONOS)
+# 8. PANEL DE COBERTURA Y ESTADO DEL TEMARIO ON-LINE
+resumen_bloques, df_detalle = calcular_estadisticas_temario()
+tot_temas = sum(b["total"] for b in resumen_bloques)
+tot_iniciados = sum(b["iniciados"] for b in resumen_bloques)
+tot_completos = sum(b["completos"] for b in resumen_bloques)
+tot_pendientes = sum(b["pendientes"] for b in resumen_bloques)
+
+with st.expander(f"Estado de disponibilidad del temario: {tot_completos} completos · {tot_iniciados} iniciados · {tot_pendientes} pendientes (de {tot_temas} temas)", expanded=False):
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Temas Completos", f"{tot_completos} / {tot_temas}")
+    c2.metric("Temas Iniciados", f"{tot_iniciados} / {tot_temas}")
+    c3.metric("Temas Pendientes", f"{tot_pendientes} / {tot_temas}")
+    c4.metric("Cobertura Global", f"{(tot_iniciados / tot_temas * 100):.1f} %")
+
+    col_f1, col_f2 = st.columns(2)
+    with col_f1:
+        filtro_bloque = st.selectbox("Filtrar por bloque:", ["Todos", "Comunes", "Específicas"], key="flt_blq")
+    with col_f2:
+        filtro_estado = st.selectbox("Filtrar por estado:", ["Todos", "Completo", "Iniciado", "Pendiente"], key="flt_est")
+
+    df_filtrado = df_detalle.copy()
+    if filtro_bloque != "Todos":
+        df_filtrado = df_filtrado[df_filtrado["Bloque"] == filtro_bloque]
+    if filtro_estado != "Todos":
+        df_filtrado = df_filtrado[df_filtrado["Estado"] == filtro_estado]
+
+    st.dataframe(df_filtrado, use_container_width=True, hide_index=True)
+
+# 9. PESTAÑAS PRINCIPALES
 tab_boe, tab_comunes, tab_especificas, tab_ingles, tab_practico, tab_audios = st.tabs([
     "Convocatoria BOE",
     "Materias Comunes (17)",
     "Materias Específicas (101)",
     "Idioma Inglés (2º Ejercicio)",
     "Supuesto Práctico (4º Ejercicio)",
-    "Archivo de Audios"
+    "Locuciones Comunes (MP3)"
 ])
 
 with tab_boe:
@@ -341,7 +442,7 @@ with tab_ingles:
         st.markdown("### Glosario Técnico Marítimo")
         glosario_path = MAT_DIR / "ingles" / "glosario.csv"
         if glosario_path.exists():
-            df_glos = pd.read_csv(glosario_path, sep=None, engine="python")
+            df_glos = pd.read_csv(glosario_path, sep=",", encoding="utf-8-sig")
             busqueda = st.text_input("Buscar término en inglés o español:")
             if busqueda:
                 df_glos = df_glos[df_glos.apply(lambda r: busqueda.lower() in str(r).lower(), axis=1)]
@@ -360,15 +461,12 @@ with tab_practico:
         st.info("No hay supuestos prácticos cargados en materiales/supuestos_practicos/.")
 
 with tab_audios:
-    st.subheader("Archivo General de Exposición Oral (Temas Cantados)")
-    todos_audios = sorted(
-        list((MAT_DIR / "comunes" / "audios").glob("*.*")) +
-        list((MAT_DIR / "especificas" / "audios").glob("*.*"))
-    )
+    st.subheader("Archivo de Locuciones — Materias Comunes (17 temas)")
+    todos_audios = sorted(list((MAT_DIR / "comunes" / "audios").glob("*.*")))
     if todos_audios:
         for audio in todos_audios:
             with st.container(border=True):
-                st.write(f"**{audio.stem}** ({audio.parent.parent.name.capitalize()})")
+                st.write(f"**{audio.stem}**")
                 st.audio(str(audio))
     else:
-        st.info("No hay grabaciones de audio cargadas en el repositorio.")
+        st.info("No hay grabaciones de audio cargadas en materiales/comunes/audios/.")
