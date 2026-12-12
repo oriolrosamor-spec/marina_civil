@@ -153,7 +153,7 @@ def renderizar_sorteo_bolas():
             st.warning(f"Llevas {len(elegidas_e)}/2 bolas seleccionadas.")
 
     st.divider()
-    st.markdown("### Cronómetros Cuenta Atrás Oficiales")
+    st.markdown("<h3 style=\"text-align: center;\">Cronómetros Cuenta Atrás Oficiales</h3>", unsafe_allow_html=True)
     t_col1, t_col2 = st.columns(2)
 
     with t_col1:
