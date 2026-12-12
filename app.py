@@ -90,7 +90,7 @@ st.markdown(f"""
             margin-top: 0.5rem;
         }}
     
-[data-testid="stExpander"] summary span[data-testid="stIconMaterial"] {
+[data-testid="stExpander"] summary span[data-testid="stIconMaterial"] {{
     font-family: "Material Symbols Rounded", sans-serif !important;
     font-size: 1.15rem !important;
     width: 1.4rem !important;
@@ -98,7 +98,7 @@ st.markdown(f"""
     display: inline-flex !important;
     vertical-align: middle !important;
     margin-right: 0.35rem !important;
-}
+}}
 </style>
 """, unsafe_allow_html=True)
 
