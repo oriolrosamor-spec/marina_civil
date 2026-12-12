@@ -1,3 +1,4 @@
+from usuarios import renderizar_barra_sesion
 from sorteo import renderizar_sorteo_bolas
 from progreso import guardar_resultado_test, renderizar_panel_progreso, obtener_ultima_actualizacion
 import streamlit as st
@@ -265,7 +266,9 @@ def ejecutar_test(ruta_csv, key_prefix):
             st.error("No se ha alcanzado la calificación mínima de 10,00 puntos.")
 
         if guardar_resultado_test(key_prefix, aciertos, fallos, blancos, nota_sobre_20):
-            st.toast(f"Nota ({nota_sobre_20:.2f}/20) guardada en Mi Progreso.")
+            st.toast(f"Nota ({nota_sobre_20:.2f}/20) guardada en tu historial.")
+        elif not st.session_state.get("usuario_activo"):
+            st.info("Inicia sesión con tu clave gratuita arriba si quieres que tus calificaciones se guarden en tu historial.")
 
         with st.expander("Ver revisión y fundamentación normativa"):
             for idx, row in df.iterrows():
@@ -411,6 +414,7 @@ with st.expander(f"Estado de disponibilidad del temario: {tot_completos} complet
 # 9. PESTAÑAS PRINCIPALES
 # Indicador de última actualización y acceso directo a Mi Progreso en segunda fila
 st.caption(f"Última actualización del repositorio: **{obtener_ultima_actualizacion()}**")
+renderizar_barra_sesion()
 vista_activa = st.radio(
     "Modo de trabajo:",
     ["Estudio y Temario", "Mi Progreso y Notas", "Simulacro de Bolas (3er Ejercicio)"],
