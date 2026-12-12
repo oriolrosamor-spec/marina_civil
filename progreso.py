@@ -1,3 +1,4 @@
+from usuarios import renderizar_admin_usuarios
 import json
 import base64
 import requests
@@ -43,7 +44,10 @@ def _titulo_tema_web(codigo_etiqueta):
         pass
     return codigo_etiqueta
 
-RUTA_NOTAS = "datos/progreso_notas.json"
+def _ruta_notas_usuario():
+    u = st.session_state.get("usuario_activo")
+    uid = u["usuario"] if u else "invitado"
+    return f"datos/notas_{uid}.json"
 
 def _obtener_config_github():
     token = st.secrets.get("GITHUB_TOKEN", "")
@@ -52,7 +56,7 @@ def _obtener_config_github():
         "Authorization": f"token {token}",
         "Accept": "application/vnd.github.v3+json"
     }
-    url = "https://api." + "github.com" + f"/repos/{repo}/contents/{RUTA_NOTAS}"
+    url = "https://api." + "github.com" + f"/repos/{repo}/contents/{_ruta_notas_usuario()}"
     return token, repo, headers, url
 
 def cargar_historial_notas():
@@ -67,6 +71,8 @@ def cargar_historial_notas():
     return [], None
 
 def guardar_resultado_test(key_prefix, aciertos, fallos, blancos, nota_sobre_20):
+    if not st.session_state.get("usuario_activo"):
+        return False
     token, repo, headers, url = _obtener_config_github()
     if not token or not repo:
         return False
@@ -120,6 +126,10 @@ def eliminar_registro_nota(id_registro):
 
 def renderizar_panel_progreso():
     st.subheader("Mi Progreso y Registro de Notas (Escala Oficial sobre 20)")
+    if not st.session_state.get("usuario_activo"):
+        st.warning("Inicia sesión arriba en **Acceso Opositores** con tu usuario y clave para ver y guardar tu historial personal de notas.")
+        return
+
     historial, _ = cargar_historial_notas()
 
     if not historial:
@@ -182,3 +192,5 @@ def renderizar_panel_progreso():
                 if eliminar_registro_nota(opciones_del[sel_del]):
                     st.success("Registro eliminado.")
                     st.rerun()
+
+    renderizar_admin_usuarios()
