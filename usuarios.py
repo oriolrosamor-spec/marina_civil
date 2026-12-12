@@ -100,7 +100,7 @@ def renderizar_barra_sesion():
         with col_login:
             st.markdown("**Iniciar sesión**")
             with st.form("form_login_opositores"):
-                u_in = st.text_input("Usuario o Email", placeholder="ej. oriol")
+                u_in = st.text_input("Usuario o Email", placeholder="ej. piloto_marina")
                 p_in = st.text_input("Clave / PIN", type="password", placeholder="Tu clave de acceso")
                 if st.form_submit_button("Entrar", type="primary", use_container_width=True):
                     datos_u = autenticar_usuario(u_in, p_in)
