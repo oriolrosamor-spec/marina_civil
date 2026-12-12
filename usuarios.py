@@ -172,8 +172,15 @@ def renderizar_admin_usuarios():
         pendientes = [s for s in sols if s.get("estado") == "pendiente"]
         if pendientes:
             st.markdown(f"**Solicitudes pendientes de alta ({len(pendientes)}):**")
-            for s in pendientes:
-                st.warning(f"**{s['nombre']}** (`{s['email']}`) — {s['fecha']} | {s.get('comentario', '')}")
+            for idx, s in enumerate(pendientes):
+                cp1, cp2 = st.columns([4, 1])
+                cp1.warning(f"**{s['nombre']}** (`{s['email']}`) — {s['fecha']} | {s.get('comentario', '')}")
+                if cp2.button("Descartar", key=f"desc_sol_{idx}_{s['fecha']}", use_container_width=True):
+                    for item in sols:
+                        if item == s:
+                            item["estado"] = "descartada"
+                    _guardar_json_gh(RUTA_SOLICITUDES, sols, f"Solicitud descartada: {s['nombre']}", sha_s)
+                    st.rerun()
 
     c_alta, c_lista = st.columns(2)
     with c_alta:
