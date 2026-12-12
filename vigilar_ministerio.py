@@ -3,7 +3,7 @@ from bs4 import BeautifulSoup
 
 urllib3.disable_warnings()
 
-URL = (
+BASE = (
     "https://www.transportes" + ".gob.es/"
     "informacion-para-el-ciudadano/empleo-publico/procesos-selectivos/"
     "convocatorias-2026/personal-funcionario/"
@@ -17,12 +17,24 @@ cabeceras = {
     "Accept-Language": "es-ES,es;q=0.9",
 }
 
-print("Consultando:", URL)
-resp = requests.get(URL, timeout=30, headers=cabeceras, verify=False)
-print("HTTP status Ministerio:", resp.status_code)
-resp.raise_for_status()
+resp = None
+URL = BASE
+for candidata in (BASE, BASE + "/"):
+    print("Probando URL:", candidata)
+    r = requests.get(candidata, timeout=30, headers=cabeceras, verify=False)
+    print("HTTP status:", r.status_code)
+    if r.status_code == 200:
+        resp = r
+        URL = candidata
+        break
+
+if resp is None:
+    raise RuntimeError(f"No se pudo acceder a la ficha oficial (ultimo status: {r.status_code})")
 
 soup = BeautifulSoup(resp.text, "html.parser")
+titulo = soup.title.get_text(strip=True) if soup.title else "Sin titulo"
+print("Titulo pagina detectada:", titulo)
+
 main = soup.find("main") or soup.body
 texto_limpio = "\n".join(line.strip() for line in main.get_text("\n").splitlines() if line.strip())
 
@@ -48,7 +60,7 @@ elif anterior != hash_actual:
     gh_repo = os.environ.get("GITHUB_REPOSITORY")
     if gh_token and gh_repo:
         api_issues = "https://api." + "github.com" + f"/repos/{gh_repo}/issues"
-        r = requests.post(
+        r_iss = requests.post(
             api_issues,
             headers={"Authorization": f"token {gh_token}", "Accept": "application/vnd.github.v3+json"},
             json={
@@ -56,6 +68,6 @@ elif anterior != hash_actual:
                 "body": f"Se han detectado cambios en la ficha oficial del proceso selectivo:\n\n🔗 [Abrir ficha oficial]({URL})\n\nRevisa los nuevos documentos publicados y súbelos a tu web con tu Gestor Local (opción S)."
             }
         )
-        print("Issue creado para aviso por email:", r.status_code)
+        print("Issue creado para aviso por email:", r_iss.status_code)
 else:
     print("Sin cambios en la web oficial.")
