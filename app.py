@@ -457,30 +457,31 @@ with tab_boe:
     )
 
     fases_oficiales = [
-        ("01_admitidos", "1. Listas Provisionales y Definitivas de Admitidos y Excluidos", "Plazo de presentación de instancias (20 días hábiles desde publicación BOE). Pendiente de publicación de listas provisionales y resolución definitiva con sede y fecha del primer ejercicio."),
+        ("00_convocatoria", "0. Convocatoria y Bases Oficiales (BOE)", "Resolución de 2 de diciembre de 2026 (BOE núm. 307, de 11 de diciembre). Plazo de presentación de instancias: 20 días hábiles."),
+        ("01_admitidos", "1. Listas Provisionales y Definitivas de Admitidos y Excluidos", "Relación provisional de aspirantes admitidos y excluidos (10 días hábiles para subsanación) y resolución definitiva con sede y fecha del primer ejercicio."),
         ("02_primer_ejercicio", "2. Primer Ejercicio (Cuestionario Tipo Test)", "Cuadernillo de preguntas, plantilla provisional de respuestas, plantilla definitiva tras alegaciones y relación de aspirantes aprobados."),
         ("03_segundo_ejercicio", "3. Segundo Ejercicio (Idioma Inglés)", "Acreditación de exenciones (Anexo V), convocatoria de prueba escrita/oral y relación de aspirantes aptos."),
         ("04_tercer_ejercicio", "4. Tercer Ejercicio (Desarrollo de Temas — DGMM)", "Cronograma de llamamientos en la sede de la DGMM (2ª planta), lecturas públicas ante el Tribunal y relación de aprobados."),
         ("05_cuarto_y_final", "5. Cuarto Ejercicio (Supuesto Práctico) y Resolución Final", "Enunciado del supuesto práctico, relación de aprobados de la fase de oposición, nombramiento de funcionarios en prácticas y curso selectivo.")
     ]
 
+    ahora_ts = datetime.now().timestamp()
     for carpeta_fase, titulo_fase, desc_fase in fases_oficiales:
         ruta_fase = MAT_DIR / "seguimiento" / carpeta_fase
         ruta_fase.mkdir(parents=True, exist_ok=True)
         pdfs_fase = sorted(ruta_fase.glob("*.pdf"))
-        etiqueta_estado = f" ({len(pdfs_fase)} doc.)" if pdfs_fase else " (Pendiente)"
-        with st.expander(f"{titulo_fase}{etiqueta_estado}", expanded=bool(pdfs_fase)):
+        es_nuevo = any((ahora_ts - p.stat().st_mtime) < (7 * 86400) for p in pdfs_fase)
+        badge_new = " 🆕 ¡NEW!" if es_nuevo else ""
+        etiqueta_estado = f" ({len(pdfs_fase)} doc.){badge_new}" if pdfs_fase else " (Pendiente)"
+        with st.expander(f"{titulo_fase}{etiqueta_estado}", expanded=False):
             st.caption(desc_fase)
             if not pdfs_fase:
                 st.info("Sin documentos oficiales publicados todavía en esta fase.")
             else:
                 for p_doc in pdfs_fase:
-                    st.markdown(f"**Documento oficial:** `{p_doc.name}`")
+                    doc_nuevo = " 🆕 **NEW!**" if (ahora_ts - p_doc.stat().st_mtime) < (7 * 86400) else ""
+                    st.markdown(f"**Documento oficial:** `{p_doc.name}`{doc_nuevo}")
                     mostrar_documento(p_doc)
-
-    st.divider()
-    pdf_boe = MAT_DIR / "convocatoria" / "convocatoria.pdf"
-    mostrar_documento(pdf_boe)
 
 with tab_comunes:
     render_seccion_temario("comunes", 17, "C")
