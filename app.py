@@ -1,3 +1,4 @@
+from sorteo import renderizar_sorteo_bolas
 from progreso import guardar_resultado_test, renderizar_panel_progreso, obtener_ultima_actualizacion
 import streamlit as st
 import pandas as pd
@@ -412,13 +413,16 @@ with st.expander(f"Estado de disponibilidad del temario: {tot_completos} complet
 st.caption(f"Última actualización del repositorio: **{obtener_ultima_actualizacion()}**")
 vista_activa = st.radio(
     "Modo de trabajo:",
-    ["Estudio y Temario", "Mi Progreso y Notas"],
+    ["Estudio y Temario", "Mi Progreso y Notas", "Simulacro de Bolas (3er Ejercicio)"],
     horizontal=True,
     label_visibility="collapsed"
 )
 
 if vista_activa == "Mi Progreso y Notas":
     renderizar_panel_progreso()
+    st.stop()
+elif vista_activa == "Simulacro de Bolas (3er Ejercicio)":
+    renderizar_sorteo_bolas()
     st.stop()
 
 tab_boe, tab_comunes, tab_especificas, tab_ingles, tab_practico, tab_audios = st.tabs([
