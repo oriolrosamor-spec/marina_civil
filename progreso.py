@@ -3,7 +3,25 @@ import base64
 import requests
 import pandas as pd
 import streamlit as st
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
+
+@st.cache_data(ttl=120)
+def obtener_ultima_actualizacion():
+    try:
+        token, repo, headers, _ = _obtener_config_github()
+        if not repo:
+            repo = "oriolrosamor-spec/marina_civil"
+        url_commits = "https://api." + "github.com" + f"/repos/{repo}/commits?per_page=1"
+        r = requests.get(url_commits, headers=headers if token else {}, timeout=5)
+        if r.status_code == 200 and r.json():
+            fecha_iso = r.json()[0]["commit"]["committer"]["date"]
+            dt_utc = datetime.strptime(fecha_iso, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+            dt_es = dt_utc.astimezone(timezone(timedelta(hours=1)))
+            return dt_es.strftime("%d/%m/%Y a las %H:%M")
+    except Exception:
+        pass
+    return datetime.now().strftime("%d/%m/%Y")
+
 
 from pathlib import Path
 
