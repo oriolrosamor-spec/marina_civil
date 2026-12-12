@@ -133,7 +133,8 @@ def renderizar_panel_progreso():
     historial, _ = cargar_historial_notas()
 
     if not historial:
-        st.info("Aún no hay notas registradas en el repositorio. Completa cualquier test y pulsa 'Corregir ejercicio' para guardar tu primera puntuación automáticamente.")
+        st.info("Aún no hay notas registradas en tu historial personal. Completa cualquier test y pulsa 'Corregir ejercicio' para guardar tu primera puntuación.")
+        renderizar_admin_usuarios()
         return
 
     df = pd.DataFrame(historial)
@@ -193,4 +194,3 @@ def renderizar_panel_progreso():
                     st.success("Registro eliminado.")
                     st.rerun()
 
-    renderizar_admin_usuarios()
