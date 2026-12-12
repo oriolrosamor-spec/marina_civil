@@ -92,6 +92,12 @@ def renderizar_barra_sesion():
         if c_btn.button("Cerrar sesión", use_container_width=True):
             del st.session_state["usuario_activo"]
             st.rerun()
+        if user.get("rol") == "admin":
+            sols, _ = _leer_json_gh(RUTA_SOLICITUDES)
+            pendientes = [s for s in (sols or []) if s.get("estado") == "pendiente"]
+            if pendientes:
+                nombres = ", ".join(s.get("nombre", "Sin nombre") for s in pendientes)
+                st.warning(f"**Aviso Admin:** Tienes **{len(pendientes)}** solicitud(es) pendiente(s) de dar de alta ({nombres}). Ve a **Mi Progreso y Notas** para activarlas.")
         return
 
     with st.expander("Acceso Opositores (Iniciar sesión para guardar tus notas / Solicitar clave gratuita)", expanded=False):
