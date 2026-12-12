@@ -147,8 +147,7 @@ def renderizar_barra_sesion():
                         )
                         mailto_url = f"mailto:{EMAIL_ADMIN}?subject={asunto}&body={cuerpo}"
                         if guardado_ok:
-                            st.success("Solicitud registrada correctamente. También puedes enviarme el aviso directo por email pulsando el enlace inferior:")
-                        st.markdown(f"[Enviar email directo al administrador]({mailto_url})")
+                            st.success("Solicitud enviada correctamente. En cuanto revise tus datos recibirás tu clave de acceso en tu correo.")
 
 def renderizar_admin_usuarios():
     user = st.session_state.get("usuario_activo")
