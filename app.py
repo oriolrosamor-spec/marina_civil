@@ -1,3 +1,4 @@
+from progreso import guardar_resultado_test, renderizar_panel_progreso
 import streamlit as st
 import pandas as pd
 import base64
@@ -88,7 +89,17 @@ st.markdown(f"""
             border: 1px solid #cccccc;
             margin-top: 0.5rem;
         }}
-    </style>
+    
+[data-testid="stExpander"] summary span[data-testid="stIconMaterial"] {
+    font-family: "Material Symbols Rounded", sans-serif !important;
+    font-size: 1.15rem !important;
+    width: 1.4rem !important;
+    overflow: hidden !important;
+    display: inline-flex !important;
+    vertical-align: middle !important;
+    margin-right: 0.35rem !important;
+}
+</style>
 """, unsafe_allow_html=True)
 
 # 4. CARGA DEL ÍNDICE OFICIAL DEL TEMARIO
@@ -252,6 +263,9 @@ def ejecutar_test(ruta_csv, key_prefix):
         else:
             st.error("No se ha alcanzado la calificación mínima de 10,00 puntos.")
 
+        if guardar_resultado_test(key_prefix, aciertos, fallos, blancos, nota_sobre_20):
+            st.toast(f"Nota ({nota_sobre_20:.2f}/20) guardada en Mi Progreso.")
+
         with st.expander("Ver revisión y fundamentación normativa"):
             for idx, row in df.iterrows():
                 explicacion = row.get("explicacion", "")
@@ -394,13 +408,14 @@ with st.expander(f"Estado de disponibilidad del temario: {tot_completos} complet
     st.dataframe(df_filtrado, use_container_width=True, hide_index=True)
 
 # 9. PESTAÑAS PRINCIPALES
-tab_boe, tab_comunes, tab_especificas, tab_ingles, tab_practico, tab_audios = st.tabs([
+tab_boe, tab_comunes, tab_especificas, tab_ingles, tab_practico, tab_audios, tab_progreso = st.tabs([
     "Convocatoria BOE",
     "Materias Comunes (17)",
     "Materias Específicas (101)",
     "Idioma Inglés (2º Ejercicio)",
     "Supuesto Práctico (4º Ejercicio)",
-    "Locuciones Comunes (MP3)"
+    "Locuciones Comunes (MP3)",
+    "Mi Progreso y Notas"
 ])
 
 with tab_boe:
@@ -470,3 +485,7 @@ with tab_audios:
                 st.audio(str(audio))
     else:
         st.info("No hay grabaciones de audio cargadas en materiales/comunes/audios/.")
+
+
+with tab_progreso:
+    renderizar_panel_progreso()
