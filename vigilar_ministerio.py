@@ -3,7 +3,12 @@ from bs4 import BeautifulSoup
 
 urllib3.disable_warnings()
 
-URL = "https://transportes.gob.es"
+URL = (
+    "https://www.transportes" + ".gob.es/"
+    "informacion-para-el-ciudadano/empleo-publico/procesos-selectivos/"
+    "convocatorias-2026/personal-funcionario/"
+    "cuerpo-especial-facultativo-marina-civil-tl-otp-24-25-26-pi-oep-2025"
+)
 STATE_FILE = pathlib.Path("estado_ministerio.txt")
 
 cabeceras = {
@@ -12,6 +17,7 @@ cabeceras = {
     "Accept-Language": "es-ES,es;q=0.9",
 }
 
+print("Consultando:", URL)
 resp = requests.get(URL, timeout=30, headers=cabeceras, verify=False)
 print("HTTP status Ministerio:", resp.status_code)
 resp.raise_for_status()
