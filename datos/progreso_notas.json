@@ -1,0 +1,12 @@
+[
+  {
+    "id": "20261212102640",
+    "fecha": "12/12/2026 10:26",
+    "bloque": "General",
+    "tema": "test_C001_00_General",
+    "aciertos": 9,
+    "fallos": 11,
+    "blancos": 80,
+    "nota": 1.07
+  }
+]
