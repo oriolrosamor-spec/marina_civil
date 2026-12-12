@@ -1,4 +1,4 @@
-from progreso import guardar_resultado_test, renderizar_panel_progreso
+from progreso import guardar_resultado_test, renderizar_panel_progreso, obtener_ultima_actualizacion
 import streamlit as st
 import pandas as pd
 import base64
@@ -408,14 +408,26 @@ with st.expander(f"Estado de disponibilidad del temario: {tot_completos} complet
     st.dataframe(df_filtrado, use_container_width=True, hide_index=True)
 
 # 9. PESTAÑAS PRINCIPALES
-tab_boe, tab_comunes, tab_especificas, tab_ingles, tab_practico, tab_audios, tab_progreso = st.tabs([
+# Indicador de última actualización y acceso directo a Mi Progreso en segunda fila
+st.caption(f"Última actualización del repositorio: **{obtener_ultima_actualizacion()}**")
+vista_activa = st.radio(
+    "Modo de trabajo:",
+    ["Estudio y Temario", "Mi Progreso y Notas"],
+    horizontal=True,
+    label_visibility="collapsed"
+)
+
+if vista_activa == "Mi Progreso y Notas":
+    renderizar_panel_progreso()
+    st.stop()
+
+tab_boe, tab_comunes, tab_especificas, tab_ingles, tab_practico, tab_audios = st.tabs([
     "Convocatoria BOE",
     "Materias Comunes (17)",
     "Materias Específicas (101)",
     "Idioma Inglés (2º Ejercicio)",
     "Supuesto Práctico (4º Ejercicio)",
-    "Locuciones Comunes (MP3)",
-    "Mi Progreso y Notas"
+    "Locuciones Comunes (MP3)"
 ])
 
 with tab_boe:
@@ -485,7 +497,3 @@ with tab_audios:
                 st.audio(str(audio))
     else:
         st.info("No hay grabaciones de audio cargadas en materiales/comunes/audios/.")
-
-
-with tab_progreso:
-    renderizar_panel_progreso()
