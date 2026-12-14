@@ -36,6 +36,25 @@ pregunta,opcion_a,opcion_b,opcion_c,opcion_d,correcta,explicacion
 "¿…?","…","…","…","…","B","Fundamento legal…"
 ```
 
+## Gestor de material (tu Mac)
+
+Una ventana tipo «Google Drive» en el navegador para subir, descargar, renombrar y borrar
+material (PDF, tests CSV, audios, BOE…) sin usar git. Solo puede tocar `materiales/`.
+
+**Instalar** (una vez, en Terminal):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/oriolrosamor-spec/marina_civil/main/herramientas/instalar_mac.sh | bash
+```
+
+Crea el icono **«Gestor Marina Civil»** en el Escritorio: doble clic para abrirlo. La primera vez pide un
+token de GitHub (*fine-grained*, solo para `marina_civil`, permiso *Contents: Read and write*), que se guarda
+en el Llavero de macOS. Para cambiarlo: `python3 ~/MarinaCivil/gestor_material.py --token`.
+
+- **Por temas:** entra en un tema (p. ej. E038) y pulsa «+ Subir resumen / test / …»; el nombre se pone solo.
+- **Carpetas:** navega como en Drive y arrastra archivos a la ventana.
+- Los tests CSV se validan antes de subirse. Cada cambio es un commit: la web se actualiza en 1–2 minutos.
+
 ## Configuración (secretos de Streamlit)
 
 En Streamlit Cloud: *App → Settings → Secrets*. En local: `.streamlit/secrets.toml` (no se sube a git).
