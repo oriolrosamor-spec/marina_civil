@@ -1,196 +1,178 @@
-from usuarios import renderizar_admin_usuarios
-import json
-import base64
-import requests
+"""Historial de notas, registro de preguntas falladas y panel «Mi progreso»."""
+
+from datetime import datetime
+
+import altair as alt
 import pandas as pd
 import streamlit as st
-from datetime import datetime, timezone, timedelta
 
-@st.cache_data(ttl=120)
-def obtener_ultima_actualizacion():
-    try:
-        token, repo, headers, _ = _obtener_config_github()
-        if not repo:
-            repo = "oriolrosamor-spec/marina_civil"
-        url_commits = "https://api." + "github.com" + f"/repos/{repo}/commits?per_page=1"
-        r = requests.get(url_commits, headers=headers if token else {}, timeout=5)
-        if r.status_code == 200 and r.json():
-            fecha_iso = r.json()[0]["commit"]["committer"]["date"]
-            dt_utc = datetime.strptime(fecha_iso, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-            dt_es = dt_utc.astimezone(timezone(timedelta(hours=1)))
-            return dt_es.strftime("%d/%m/%Y a las %H:%M")
-    except Exception:
-        pass
-    return datetime.now().strftime("%d/%m/%Y")
+import almacen
+from comun import ZONA, BLOQUES, tema_desde_codigo, titulo_corto
+from usuarios import renderizar_admin_usuarios
 
 
-from pathlib import Path
-
-def _titulo_tema_web(codigo_etiqueta):
-    try:
-        t_file = Path(__file__).parent / "data" / "temario.json"
-        if not t_file.exists():
-            archivos = list((Path(__file__).parent / "data").glob("*.json"))
-            t_file = archivos[0] if archivos else None
-        if t_file and t_file.exists():
-            data = json.loads(t_file.read_text(encoding="utf-8"))
-            pref = codigo_etiqueta[0].upper()
-            num_str = str(int(codigo_etiqueta[1:4]))
-            clave = "comunes" if pref == "C" else "especificas"
-            tit = data.get(clave, {}).get(num_str, "")
-            if tit:
-                return f"{codigo_etiqueta[:4]} - {tit[:75]}..." if len(tit) > 75 else f"{codigo_etiqueta[:4]} - {tit}"
-    except Exception:
-        pass
-    return codigo_etiqueta
-
-def _ruta_notas_usuario():
+def usuario_id():
     u = st.session_state.get("usuario_activo")
-    uid = u["usuario"] if u else "invitado"
+    return u["usuario"] if u else None
+
+
+def _ruta_notas(uid):
     return f"datos/notas_{uid}.json"
 
-def _obtener_config_github():
-    token = st.secrets.get("GITHUB_TOKEN", "")
-    repo = st.secrets.get("GITHUB_REPO", "")
-    headers = {
-        "Authorization": f"token {token}",
-        "Accept": "application/vnd.github.v3+json"
-    }
-    url = "https://api." + "github.com" + f"/repos/{repo}/contents/{_ruta_notas_usuario()}"
-    return token, repo, headers, url
 
-def cargar_historial_notas():
-    token, repo, headers, url = _obtener_config_github()
-    if not token or not repo:
-        return [], None
-    resp = requests.get(url, headers=headers)
-    if resp.status_code == 200:
-        data = resp.json()
-        contenido = base64.b64decode(data["content"]).decode("utf-8")
-        return json.loads(contenido), data["sha"]
-    return [], None
+def _ruta_fallos(uid):
+    return f"datos/fallos_{uid}.json"
 
-def guardar_resultado_test(key_prefix, aciertos, fallos, blancos, nota_sobre_20):
-    if not st.session_state.get("usuario_activo"):
+
+# ---------------------------------------------------------------- notas
+def cargar_historial():
+    uid = usuario_id()
+    if not uid:
+        return []
+    if "cache_historial" not in st.session_state:
+        datos, _ = almacen.leer_json(_ruta_notas(uid), [])
+        st.session_state["cache_historial"] = datos or []
+    return st.session_state["cache_historial"]
+
+
+def guardar_resultado_test(etiqueta, aciertos, fallos, blancos, nota):
+    uid = usuario_id()
+    if not uid:
         return False
-    token, repo, headers, url = _obtener_config_github()
-    if not token or not repo:
-        return False
-
-    etiqueta = str(key_prefix).replace("_Test", "").replace(".csv", "")
-    bloque = "Comunes" if etiqueta.startswith("C") else ("Específicas" if etiqueta.startswith("E") else "General")
-
-    historial, sha = cargar_historial_notas()
-    nuevo_registro = {
-        "id": datetime.now().strftime("%Y%m%d%H%M%S"),
-        "fecha": datetime.now().strftime("%d/%m/%Y %H:%M"),
-        "bloque": bloque,
-        "tema": etiqueta,
+    tema = etiqueta[:4] if tema_desde_codigo(etiqueta[:4])[0] else etiqueta
+    tipo, _ = tema_desde_codigo(tema)
+    registro = {
+        "id": datetime.now(ZONA).strftime("%Y%m%d%H%M%S%f"),
+        "fecha": datetime.now(ZONA).strftime("%d/%m/%Y %H:%M"),
+        "bloque": BLOQUES[tipo]["nombre"].replace("Materias ", "") if tipo else "Mixto",
+        "tema": tema,
         "aciertos": int(aciertos),
         "fallos": int(fallos),
         "blancos": int(blancos),
-        "nota": round(float(nota_sobre_20), 2)
+        "nota": round(float(nota), 2),
     }
-    historial.append(nuevo_registro)
+    ok = almacen.actualizar_json(_ruta_notas(uid), lambda h: h + [registro], "Nueva nota", [])
+    st.session_state.pop("cache_historial", None)
+    return ok
 
-    contenido_b64 = base64.b64encode(
-        json.dumps(historial, indent=2, ensure_ascii=False).encode("utf-8")
-    ).decode("utf-8")
 
-    payload = {
-        "message": f"Nota test {etiqueta}: {nuevo_registro['nota']}/20",
-        "content": contenido_b64
-    }
-    if sha:
-        payload["sha"] = sha
+def eliminar_registro(id_registro):
+    uid = usuario_id()
+    ok = almacen.actualizar_json(
+        _ruta_notas(uid), lambda h: [r for r in h if r.get("id") != id_registro], "Borrar nota", []
+    )
+    st.session_state.pop("cache_historial", None)
+    return ok
 
-    resp = requests.put(url, headers=headers, json=payload)
-    return resp.status_code in (200, 201)
 
-def eliminar_registro_nota(id_registro):
-    token, repo, headers, url = _obtener_config_github()
-    if not token or not repo:
-        return False
-    historial, sha = cargar_historial_notas()
-    nuevo_hist = [h for h in historial if h.get("id") != id_registro]
-    contenido_b64 = base64.b64encode(
-        json.dumps(nuevo_hist, indent=2, ensure_ascii=False).encode("utf-8")
-    ).decode("utf-8")
-    payload = {
-        "message": f"Eliminado registro de nota {id_registro}",
-        "content": contenido_b64,
-        "sha": sha
-    }
-    resp = requests.put(url, headers=headers, json=payload)
-    return resp.status_code in (200, 201)
+# ---------------------------------------------------------------- fallos
+def cargar_fallos():
+    """{id_pregunta: {"origen": ruta_csv, "veces": n, "ultima": fecha}}"""
+    uid = usuario_id()
+    if not uid:
+        return {}
+    if "cache_fallos" not in st.session_state:
+        datos, _ = almacen.leer_json(_ruta_fallos(uid), {})
+        st.session_state["cache_fallos"] = datos or {}
+    return st.session_state["cache_fallos"]
+
+
+def registrar_respuestas(resultados):
+    """resultados: lista de (id_pregunta, origen, acertada: bool|None).
+
+    Una pregunta fallada entra en «mis fallos»; si luego se acierta, sale.
+    Las preguntas en blanco no cambian nada.
+    """
+    uid = usuario_id()
+    if not uid or not resultados:
+        return
+    hoy = datetime.now(ZONA).strftime("%d/%m/%Y")
+
+    def mutar(fallos):
+        for pid, origen, acertada in resultados:
+            if acertada is True:
+                fallos.pop(pid, None)
+            elif acertada is False:
+                previo = fallos.get(pid, {})
+                fallos[pid] = {"origen": origen, "veces": previo.get("veces", 0) + 1, "ultima": hoy}
+        return fallos
+
+    almacen.actualizar_json(_ruta_fallos(uid), mutar, "Actualizar fallos", {})
+    st.session_state.pop("cache_fallos", None)
+
+
+# ---------------------------------------------------------------- panel
+def _nombre_tema(cod):
+    tipo, num = tema_desde_codigo(cod)
+    return f"{cod} · {titulo_corto(tipo, num, 60)}" if tipo else cod
+
 
 def renderizar_panel_progreso():
-    st.subheader("Mi Progreso y Registro de Notas (Escala Oficial sobre 20)")
-    if not st.session_state.get("usuario_activo"):
-        st.warning("Inicia sesión arriba en **Acceso Opositores** con tu usuario y clave para ver y guardar tu historial personal de notas.")
+    st.title("Mi progreso")
+    if not usuario_id():
+        st.info("Accede con tu usuario desde la barra lateral para guardar y ver tus notas. La clave es gratuita.")
         return
 
-    historial, _ = cargar_historial_notas()
+    historial = cargar_historial()
+    fallos = cargar_fallos()
 
     if not historial:
-        st.info("Aún no hay notas registradas en tu historial personal. Completa cualquier test y pulsa 'Corregir ejercicio' para guardar tu primera puntuación.")
-        renderizar_admin_usuarios()
-        return
+        st.info("Aún no tienes notas. Haz cualquier test y tu resultado aparecerá aquí.")
+    else:
+        df = pd.DataFrame(historial)
+        aprobados = int((df["nota"] >= 10).sum())
+        c1, c2, c3, c4 = st.columns(4)
+        c1.metric("Nota media", f"{df['nota'].mean():.2f} / 20")
+        c2.metric("Tests hechos", len(df))
+        c3.metric("Aprobados (≥ 10)", f"{aprobados} / {len(df)}")
+        c4.metric("Preguntas a repasar", len(fallos))
 
-    df = pd.DataFrame(historial)
-    df["tema"] = df["tema"].apply(_titulo_tema_web)
+        st.subheader("Evolución")
+        df_g = df.copy()
+        df_g["Intento"] = range(1, len(df_g) + 1)
+        base = alt.Chart(df_g).encode(
+            x=alt.X("Intento:Q", axis=alt.Axis(tickMinStep=1, format="d")),
+            y=alt.Y("nota:Q", title="Nota", scale=alt.Scale(domain=[0, 20])),
+            tooltip=["fecha", "tema", alt.Tooltip("nota:Q", format=".2f")],
+        )
+        linea = base.mark_line(color="#0b2e59", point=True)
+        aprobado = alt.Chart().mark_rule(color="#dc2626", strokeDash=[4, 4]).encode(y=alt.datum(10))
+        st.altair_chart(linea + aprobado, use_container_width=True)
+        st.caption("La línea discontinua marca el aprobado (10 sobre 20).")
 
-    c1, c2, c3, c4 = st.columns(4)
-    nota_media = df["nota"].mean()
-    mejor_nota = df["nota"].max()
-    total_tests = len(df)
-    aprobados = len(df[df["nota"] >= 10.0])
-    tasa_aprobados = (aprobados / total_tests) * 100
-
-    c1.metric("Nota Media Global", f"{nota_media:.2f} / 20")
-    c2.metric("Tests Realizados", f"{total_tests}")
-    c3.metric("Mejor Calificación", f"{mejor_nota:.2f} / 20")
-    c4.metric("Aprobados (≥ 10,00)", f"{tasa_aprobados:.0f}% ({aprobados}/{total_tests})")
-
-    st.divider()
-
-    col_izq, col_der = st.columns([3, 2])
-    with col_izq:
-        st.markdown("**Evolución temporal de calificaciones (sobre 20)**")
-        df_graf = df.copy()
-        df_graf["Intento"] = range(1, len(df_graf) + 1)
-        st.line_chart(df_graf.set_index("Intento")["nota"], height=260)
-
-    with col_der:
-        st.markdown("**Ranking de temas a reforzar (menor nota media)**")
+        st.subheader("Estado por tema")
         resumen = (
-            df.groupby(["bloque", "tema"], as_index=False)
-            .agg(Intentos=("nota", "count"), Media=("nota", "mean"), Mejor=("nota", "max"))
-            .sort_values(by="Media", ascending=True)
+            df.groupby("tema", as_index=False)
+            .agg(Intentos=("nota", "count"), Media=("nota", "mean"), Mejor=("nota", "max"), Última=("fecha", "last"))
+            .sort_values("Media")
         )
-        resumen["Media"] = resumen["Media"].round(2)
-        resumen["Mejor"] = resumen["Mejor"].round(2)
-        st.dataframe(resumen, use_container_width=True, hide_index=True, height=260)
-
-    st.divider()
-    st.markdown("**Historial completo de ejercicios realizados**")
-    df_tabla = df[["fecha", "bloque", "tema", "aciertos", "fallos", "blancos", "nota"]].iloc[::-1]
-    st.dataframe(df_tabla, use_container_width=True, hide_index=True)
-
-    col_dl, col_del = st.columns([2, 3])
-    with col_dl:
-        st.download_button(
-            "Descargar historial en CSV",
-            data=df_tabla.to_csv(index=False).encode("utf-8"),
-            file_name="progreso_notas_marina_civil.csv",
-            mime="text/csv"
+        resumen["Estado"] = resumen["Mejor"].apply(
+            lambda n: "Dominado" if n >= 15 else ("Aprobado" if n >= 10 else "A reforzar")
         )
-    with col_del:
-        with st.expander("Borrar un intento de prueba del historial"):
-            opciones_del = {f"{r['fecha']} - {r['tema']} ({r['nota']}/20)": r["id"] for r in reversed(historial)}
-            sel_del = st.selectbox("Selecciona el registro a eliminar:", list(opciones_del.keys()))
-            if st.button("Eliminar registro seleccionado"):
-                if eliminar_registro_nota(opciones_del[sel_del]):
-                    st.success("Registro eliminado.")
-                    st.rerun()
+        resumen["Tema"] = resumen["tema"].apply(_nombre_tema)
+        st.dataframe(
+            resumen[["Tema", "Estado", "Intentos", "Media", "Mejor", "Última"]],
+            hide_index=True,
+            use_container_width=True,
+            column_config={
+                "Media": st.column_config.ProgressColumn("Media", min_value=0, max_value=20, format="%.2f"),
+                "Mejor": st.column_config.NumberColumn("Mejor", format="%.2f"),
+            },
+        )
 
+        with st.expander("Historial completo"):
+            tabla = df[["fecha", "bloque", "tema", "aciertos", "fallos", "blancos", "nota"]].iloc[::-1]
+            st.dataframe(tabla, hide_index=True, use_container_width=True)
+            col_dl, col_del = st.columns(2)
+            col_dl.download_button(
+                "Descargar CSV", tabla.to_csv(index=False).encode("utf-8"),
+                file_name="mis_notas_marina_civil.csv", mime="text/csv",
+            )
+            with col_del:
+                opciones = {f"{r['fecha']} · {r['tema']} ({r['nota']}/20)": r["id"] for r in reversed(historial)}
+                sel = st.selectbox("Borrar un intento", list(opciones), index=None, placeholder="Elige un intento…")
+                if sel and st.button("Borrar intento"):
+                    if eliminar_registro(opciones[sel]):
+                        st.rerun()
+
+    renderizar_admin_usuarios()

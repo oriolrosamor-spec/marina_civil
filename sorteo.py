@@ -104,7 +104,8 @@ def _widget_countdown(segundos_totales, titulo, subtitulo, uid, modo_10_10=False
     components.html(html_code, height=175)
 
 def renderizar_sorteo_bolas():
-    st.subheader("Simulacro Oficial de Sorteo de Bolas — DGMM (2ª Planta)")
+    st.title("Simulacro de sorteo de bolas")
+    st.markdown("**3er ejercicio** · desarrollo de temas ante el Tribunal (DGMM)")
     st.caption("Biblioteca de la Dirección General de la Marina Mercante: extracción de 2 bolas de Comunes (eliges 1) y 4 bolas de Específicas (eliges 2).")
 
     temario = _cargar_temario()
@@ -125,7 +126,7 @@ def renderizar_sorteo_bolas():
     c1, c2 = st.columns(2)
 
     with c1:
-        st.markdown("### Saquito 1: Materias Comunes (Elige 1 de 2)")
+        st.markdown("#### Comunes · elige 1 de 2")
         opciones_c = []
         for b in st.session_state["sorteo_c"]:
             tit = temario.get("comunes", {}).get(str(b), f"Tema {b}")
@@ -135,7 +136,7 @@ def renderizar_sorteo_bolas():
         st.success(f"**Tema elegido (Comunes):** {elegida_c}")
 
     with c2:
-        st.markdown("### Saquito 2: Materias Específicas (Marca 2 de 4)")
+        st.markdown("#### Específicas · elige 2 de 4")
         bolas_e = st.session_state["sorteo_e"]
         marcadas_actuales = [b for b in bolas_e if st.session_state.get(f"chk_esp_{b}", False)]
 
@@ -153,7 +154,7 @@ def renderizar_sorteo_bolas():
             st.warning(f"Llevas {len(elegidas_e)}/2 bolas seleccionadas.")
 
     st.divider()
-    st.markdown("<h3 style=\"text-align: center;\">Cronómetros Cuenta Atrás Oficiales</h3>", unsafe_allow_html=True)
+    st.subheader("Cronómetros")
     t_col1, t_col2 = st.columns(2)
 
     with t_col1:
