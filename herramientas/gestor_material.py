@@ -6,11 +6,16 @@ el navegador de tu Mac. Sube, descarga, renombra y borra PDFs, tests (CSV),
 audios y documentos oficiales. Cada cambio se guarda directamente en GitHub y
 la web de Streamlit se actualiza sola en 1-2 minutos.
 
+Incluye un RELATOR: convierte los resúmenes en PDF (y las exposiciones orales)
+en audio MP3 con voz española neuronal (Álvaro), ajustado a unos 10 minutos,
+y lo sube a la carpeta «Audios» del tema.
+
 Uso:
     python3 gestor_material.py            # abre el gestor en el navegador
     python3 gestor_material.py --token    # cambiar el token guardado
 
-Solo usa la biblioteca estándar de Python: no hay que instalar nada.
+El gestor solo usa la biblioteca estándar de Python. El relator instala por sí
+mismo, la primera vez que se usa, edge-tts y pypdf en ~/MarinaCivil/.relator.
 El token se guarda en el Llavero de macOS (o en ~/.config/marina_civil/token
 con permisos 600 si no estás en un Mac).
 """
@@ -22,12 +27,15 @@ import getpass
 import io
 import json
 import os
+import queue
 import re
 import secrets
 import ssl
 import subprocess
 import sys
+import tempfile
 import threading
+import time
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -186,6 +194,16 @@ class GitHub:
         return self.peticion("GET", f"/repos/{REPO}/contents/{_q(ruta)}?ref={RAMA}",
                              aceptar="application/vnd.github.raw")
 
+    def exposicion(self, codigo):
+        """Texto original (markdown) de una exposición oral, si existe."""
+        if not re.fullmatch(r"[CE]\d{3}", codigo):
+            return None
+        try:
+            return self.peticion("GET", f"/repos/{REPO}/contents/exposiciones/{codigo}.md?ref={RAMA}",
+                                 aceptar="application/vnd.github.raw").decode("utf-8")
+        except ErrorGitHub:
+            return None
+
     # ---- escritura
     def subir(self, ruta, contenido, mensaje):
         cuerpo = {"message": mensaje, "content": base64.b64encode(contenido).decode(), "branch": RAMA}
@@ -253,9 +271,214 @@ def validar_csv(contenido):
     return problemas
 
 
+# ============================================================== relator (texto → voz)
+DIR_LOCAL = Path(os.environ.get("MARINA_DIR", str(Path.home() / "MarinaCivil")))
+DIR_RELATOR = DIR_LOCAL / ".relator"
+DIR_AUDIOS_LOCAL = DIR_LOCAL / "audios"
+VOCES = {
+    "alvaro": ("Álvaro (hombre, España)", "es-ES-AlvaroNeural"),
+    "elvira": ("Elvira (mujer, España)", "es-ES-ElviraNeural"),
+}
+DURACION_OBJETIVO = 600   # segundos: 10 minutos de exposición
+KBPS = 48                 # edge-tts genera MP3 mono a 48 kbit/s
+TIPOS_TEXTO = ("Resumen", "Normativa", "Esquema", "Diagramas")
+
+_SINTETIZAR = r"""
+import asyncio, sys, edge_tts
+texto = open(sys.argv[1], encoding="utf-8").read()
+asyncio.run(edge_tts.Communicate(texto, sys.argv[3], rate=sys.argv[4]).save(sys.argv[2]))
+"""
+_LEER_PDF = r"""
+import sys, pypdf
+r = pypdf.PdfReader(sys.argv[1])
+sys.stdout.write("\n\n".join((p.extract_text() or "") for p in r.pages))
+"""
+
+
+def _python_relator():
+    return DIR_RELATOR / ("Scripts/python.exe" if os.name == "nt" else "bin/python3")
+
+
+def preparar_relator(avisar):
+    """Crea (solo la primera vez) un entorno aislado con edge-tts y pypdf."""
+    py = _python_relator()
+    if py.exists() and subprocess.run([str(py), "-c", "import edge_tts, pypdf"],
+                                      capture_output=True).returncode == 0:
+        return py
+    avisar("Instalando el relator (solo la primera vez, ~1 minuto)…")
+    pasos = [[sys.executable, "-m", "venv", str(DIR_RELATOR)],
+             [str(py), "-m", "pip", "install", "-q", "--disable-pip-version-check", "--upgrade",
+              "edge-tts", "pypdf"]]
+    for paso in pasos:
+        r = subprocess.run(paso, capture_output=True, text=True)
+        if r.returncode:
+            raise RuntimeError("No se pudo instalar el relator: " + (r.stderr or r.stdout)[-400:])
+    return py
+
+
+def ruta_audio(ruta_pdf):
+    """materiales/comunes/resumenes/C001_01_Exposicion_Oral_Resumen.pdf
+    -> materiales/comunes/audios/C001_01_Exposicion_Oral_Audio.mp3"""
+    m = re.match(r"^materiales/(comunes|especificas)/[^/]+/([^/]+)\.pdf$", ruta_pdf, re.I)
+    if not m:
+        raise ValueError("El relator solo trabaja con PDFs de Materias Comunes o Específicas")
+    base = m.group(2)
+    partes = base.rsplit("_", 1)
+    if len(partes) == 2 and partes[1] in TIPOS_TEXTO:
+        base = partes[0]
+    return f"materiales/{m.group(1)}/audios/{base}_Audio.mp3"
+
+
+_ABREVIATURAS = [
+    (r"\barts?\.\s*(?=\d)", lambda m: "artículos " if m.group(0).startswith("arts") else "artículo "),
+    (r"(?<=\d) CE\b", " de la Constitución"), (r"\bCE\b", "Constitución"), (r"\bRDLeg\b", "Real Decreto Legislativo"),
+    (r"\bRD\b", "Real Decreto"), (r"\bLO\b", "Ley Orgánica"), (r"\bUE\b", "Unión Europea"),
+    (r"\bnúm\.", "número"), (r"\bpág\.", "página"), (r"\bp\. ej\.", "por ejemplo"),
+    (r"\b3\.er\b", "tercer"), (r"\b1\.er\b", "primer"),
+    (r"\s*·\s*", ", "), (r"≈", "unos "),
+]
+
+
+def texto_para_voz(texto):
+    """Ajusta el texto para que la voz lo lea como en una exposición oral."""
+    # «Ley 39/2015» se dice «Ley 39 de 2015»; «Reglamento 2016/679», «2016 barra 679».
+    texto = re.sub(r"\b(\d{1,3})/((?:19|20)\d\d)\b", r"\1 de \2", texto)
+    texto = re.sub(r"\b(\d{4})/(\d+)\b", r"\1 barra \2", texto)
+    for patron, cambio in _ABREVIATURAS:
+        texto = re.sub(patron, cambio, texto)
+    texto = re.sub(r"[ \t]+", " ", texto)
+    texto = re.sub(r"\n{3,}", "\n\n", texto)
+    return texto.strip()
+
+
+def texto_de_markdown(md):
+    """Exposición oral en markdown -> texto hablado (título, apartados y prosa)."""
+    titulo = ""
+    if md.startswith("---"):
+        cabecera, md = md.split("---", 2)[1:]
+        m = re.search(r"^titulo:\s*(.+)$", cabecera, re.M)
+        titulo = m.group(1).strip().strip('"') if m else ""
+    lineas = []
+    for linea in md.splitlines():
+        if linea.startswith("#"):
+            # «## 3. Principios» -> «Principios.» como frase corta, con pausa.
+            t = re.sub(r"^#+\s*(\d+\.\s*)?", "", linea).strip()
+            lineas.append(f"\n{t}.\n" if t else "")
+        else:
+            lineas.append(linea)
+    cuerpo = "\n".join(lineas).replace("**", "").replace("__", "")
+    cuerpo = re.sub(r"(?<!\w)[*_](\S[^*_]*?)[*_](?!\w)", r"\1", cuerpo)
+    return texto_para_voz((titulo + ".\n\n" if titulo else "") + cuerpo)
+
+
+def texto_de_pdf(py, datos):
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / "doc.pdf"
+        f.write_bytes(datos)
+        r = subprocess.run([str(py), "-c", _LEER_PDF, str(f)], capture_output=True, text=True)
+    if r.returncode:
+        raise RuntimeError("No se pudo leer el PDF: " + r.stderr[-300:])
+    texto = r.stdout
+    # Fuera cabeceras de nuestras exposiciones y números de página sueltos.
+    texto = re.sub(r"^.*(Materias (comunes|específicas) · Tema|palabras · ≈).*$", "", texto, flags=re.M | re.I)
+    texto = re.sub(r"^\s*\d{1,3}(\s*/\s*\d{1,3})?\s*$", "", texto, flags=re.M)   # «3» o «3 / 7»
+    texto = re.sub(r"[-\u2010\u00ad]\s*\n\s*(?=[a-záéíóúñü])", "", texto)       # palabras partidas
+    texto = re.sub(r"(?<![.:;!?])\n(?!\n)", " ", texto)          # líneas del mismo párrafo
+    if len(texto.split()) < 30:
+        raise ValueError("El PDF no tiene texto legible (¿es un escaneo?). El relator necesita PDFs con texto.")
+    return texto_para_voz(texto)
+
+
+def minutos(seg):
+    return f"{int(seg) // 60}:{int(seg) % 60:02d} min"
+
+
+class Relator:
+    """Cola de trabajos: genera los audios de uno en uno, en segundo plano."""
+
+    def __init__(self, gh):
+        self.gh = gh
+        self.trabajos = []
+        self.cola = queue.Queue()
+        self.cerrojo = threading.Lock()
+        threading.Thread(target=self._bucle, daemon=True).start()
+
+    def encolar(self, ruta, voz, velocidad):
+        t = {"id": secrets.token_hex(4), "ruta": ruta, "destino": ruta_audio(ruta),
+             "voz": voz, "velocidad": velocidad, "estado": "en cola", "mensaje": "En cola"}
+        with self.cerrojo:
+            self.trabajos.append(t)
+            self.trabajos[:] = self.trabajos[-60:]
+        self.cola.put(t)
+        return t
+
+    def lista(self):
+        with self.cerrojo:
+            return [dict(t) for t in self.trabajos]
+
+    def _poner(self, t, **cambios):
+        with self.cerrojo:
+            t.update(cambios)
+
+    def _bucle(self):
+        while True:
+            t = self.cola.get()
+            try:
+                self._hacer(t)
+            except Exception as e:  # noqa: BLE001 - se muestra al usuario
+                self._poner(t, estado="error", mensaje=str(e))
+
+    def _texto(self, t, py):
+        nombre = t["ruta"].rsplit("/", 1)[-1]
+        m = re.match(r"^([CE]\d{3})_\d{2}_Exposicion_Oral", nombre)
+        if m:  # las exposiciones orales tienen su texto original en exposiciones/
+            md = self.gh.exposicion(m.group(1))
+            if md:
+                return texto_de_markdown(md), True
+        return texto_de_pdf(py, self.gh.descargar(t["ruta"])), False
+
+    def _sintetizar(self, py, txt, mp3, voz, velocidad):
+        r = subprocess.run([str(py), "-c", _SINTETIZAR, str(txt), str(mp3), VOCES[voz][1], velocidad],
+                           capture_output=True, text=True, timeout=900)
+        if r.returncode or not mp3.exists() or mp3.stat().st_size < 1000:
+            error = (r.stderr or "").strip().splitlines()
+            raise RuntimeError("La voz no respondió (¿hay internet?): " + (error[-1] if error else "sin audio"))
+        return mp3.stat().st_size * 8 / (KBPS * 1000)
+
+    def _hacer(self, t):
+        self._poner(t, estado="trabajando", mensaje="Preparando…")
+        py = preparar_relator(lambda m: self._poner(t, mensaje=m))
+        self._poner(t, mensaje="Leyendo el texto…")
+        texto, exposicion = self._texto(t, py)
+        palabras = len(texto.split())
+        with tempfile.TemporaryDirectory() as d:
+            txt, mp3 = Path(d) / "texto.txt", Path(d) / "audio.mp3"
+            txt.write_text(texto, encoding="utf-8")
+            velocidad = "+0%" if t["velocidad"] == "auto" else t["velocidad"]
+            self._poner(t, mensaje=f"Locutando {palabras} palabras…")
+            dur = self._sintetizar(py, txt, mp3, t["voz"], velocidad)
+            # «Ajustar a 10 min»: solo para textos del tamaño de una exposición oral.
+            if t["velocidad"] == "auto" and 800 <= palabras <= 2000:
+                ajuste = max(-25, min(30, round((dur / DURACION_OBJETIVO - 1) * 100)))
+                if abs(ajuste) >= 3:
+                    velocidad = f"{ajuste:+d}%"
+                    self._poner(t, mensaje=f"Ajustando el ritmo a 10 minutos ({velocidad})…")
+                    dur = self._sintetizar(py, txt, mp3, t["voz"], velocidad)
+            audio = mp3.read_bytes()
+        nombre = t["destino"].rsplit("/", 1)[-1]
+        DIR_AUDIOS_LOCAL.mkdir(parents=True, exist_ok=True)
+        (DIR_AUDIOS_LOCAL / nombre).write_bytes(audio)
+        self._poner(t, mensaje="Subiendo a GitHub…")
+        self.gh.subir(t["destino"], audio, f"Audio del relator: {nombre}")
+        origen = "exposición" if exposicion else "PDF"
+        self._poner(t, estado="hecho", duracion=round(dur),
+                    mensaje=f"✓ {minutos(dur)} · {palabras} palabras · voz {VOCES[t['voz']][0].split(' ')[0]} {velocidad} · desde {origen}")
+
+
 # ============================================================== servidor web
 class Gestor(BaseHTTPRequestHandler):
     gh: GitHub = None
+    relator: Relator = None
     secreto: str = ""
     temario_cache = None
 
@@ -313,6 +536,9 @@ class Gestor(BaseHTTPRequestHandler):
                     "temario": Gestor.temario_cache,
                     "repo": REPO,
                 })
+            if ruta == "/api/relator":
+                return self._responder(200, {"trabajos": self.relator.lista(),
+                                             "voces": {k: v[0] for k, v in VOCES.items()}})
             if ruta == "/api/descargar":
                 p = self._params()
                 if not secrets.compare_digest(p.get("clave", ""), self.secreto):
@@ -351,6 +577,29 @@ class Gestor(BaseHTTPRequestHandler):
         except Exception as e:
             return self._error(e)
 
+    def _encolar_audios(self, datos):
+        voz = datos.get("voz", "alvaro")
+        velocidad = datos.get("velocidad", "auto")
+        if voz not in VOCES:
+            raise ValueError("Voz no disponible")
+        if velocidad != "auto" and not re.fullmatch(r"[+-]\d{1,2}%", velocidad):
+            raise ValueError("Velocidad no válida")
+        arbol = self.gh.arbol()
+        pendientes = {t["ruta"] for t in self.relator.lista() if t["estado"] in ("en cola", "trabajando")}
+        encolados, omitidos = [], []
+        for r in datos.get("rutas", []):
+            r = ruta_valida(r)
+            if not r.lower().endswith(".pdf") or r not in arbol:
+                raise ValueError(f"No es un PDF del repositorio: {r}")
+            nombre = r.rsplit("/", 1)[-1]
+            if r in pendientes:
+                omitidos.append(f"{nombre} (ya está en la cola)")
+            elif ruta_audio(r) in arbol and not datos.get("sobrescribir"):
+                omitidos.append(f"{nombre} (ya tiene audio)")
+            else:
+                encolados.append(self.relator.encolar(r, voz, velocidad)["id"])
+        return {"encolados": len(encolados), "omitidos": omitidos}
+
     def do_POST(self):
         if not self._autorizado():
             return self._responder(403, {"error": "no autorizado"})
@@ -361,6 +610,8 @@ class Gestor(BaseHTTPRequestHandler):
                 r = ruta_valida(datos["ruta"])
                 self.gh.borrar(r, f"Borrar {r.rsplit('/', 1)[-1]}")
                 return self._responder(200, {"ok": True})
+            if ruta == "/api/relator":
+                return self._responder(200, self._encolar_audios(datos))
             if ruta == "/api/renombrar":
                 r = ruta_valida(datos["ruta"])
                 carpeta = r.rsplit("/", 1)[0]
@@ -432,12 +683,23 @@ dialog input{width:100%}
 .prev{background:var(--fondo);border-radius:8px;padding:8px;margin-top:12px;font-family:ui-monospace,monospace;font-size:13px;word-break:break-all}
 .pie{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
 .nota{color:var(--gris);font-size:13px;margin-top:18px}
+#cola{position:fixed;bottom:18px;left:18px;width:420px;max-width:calc(100% - 36px);background:#fff;border:1px solid var(--borde);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.15);z-index:55;display:none}
+#cola .cab{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--borde);font-weight:600;color:var(--azul)}
+#cola .cab button{margin-left:auto;border:none;background:none;cursor:pointer;font-size:16px}
+#cola .lista{max-height:260px;overflow:auto}
+#cola .trab{padding:8px 14px;border-bottom:1px solid var(--fondo);font-size:13px}
+#cola .trab b{display:block;word-break:break-all;font-weight:500}
+#cola .trab span{color:var(--gris)}
+#cola .trab.error span{color:var(--rojo)}
+#cola .trab.hecho span{color:#166534}
+select{border:1px solid var(--borde);border-radius:8px;padding:8px 10px;font:inherit;width:100%;background:#fff}
 </style></head><body>
 <header>
   <h1>⚓ Material · Marina Civil</h1>
   <div class="vistas"><button id="vCarpetas" class="on">Carpetas</button><button id="vTemas">Por temas</button></div>
   <div class="der">
     <button class="btn" id="refrescar" title="Volver a leer de GitHub">↻</button>
+    <button class="btn" id="botonRelator" title="Pasar resúmenes a audio con voz">🎙️ Relator</button>
     <button class="btn prim" id="botonSubir">⬆ Subir archivos</button>
   </div>
 </header>
@@ -445,6 +707,23 @@ dialog input{width:100%}
 <input type="file" id="selector" multiple hidden>
 <div id="soltar">Suelta los archivos para subirlos aquí</div>
 <div id="avisos"></div>
+<div id="cola"><div class="cab">🎙️ Relator <button id="cerrarCola" title="Ocultar los terminados">✕</button></div><div class="lista"></div></div>
+<dialog id="dlgRelator"><form method="dialog">
+  <h3 style="margin:0">🎙️ Relator: de texto a audio</h3>
+  <p class="nota" style="margin-top:6px">Convierte los resúmenes en MP3 con voz española para escucharlos y memorizarlos.
+    El audio se sube a la carpeta «Audios» del tema y se guarda también en tu Mac, en <b>~/MarinaCivil/audios</b>.
+    Para cada PDF puedes usar también el botón 🎙️ de su fila.</p>
+  <label>Voz <select id="rVoz"></select></label>
+  <label>Ritmo <select id="rVel">
+    <option value="auto">Ajustar a 10 minutos (exposición oral)</option>
+    <option value="-10%">Natural más pausado (−10 %)</option>
+    <option value="+0%">Natural</option>
+    <option value="+10%">Algo más rápido (+10 %)</option>
+    <option value="+25%">Rápido, para repasar (+25 %)</option></select></label>
+  <label style="display:flex;gap:8px;align-items:center;color:#0f172a"><input type="checkbox" id="rSobre" style="width:auto"> Rehacer también los que ya tienen audio</label>
+  <div class="prev" id="rInfo"></div>
+  <div class="pie"><button class="btn" value="no">Cerrar</button><button class="btn prim" value="todas">Generar audios de las exposiciones orales</button></div>
+</form></dialog>
 <dialog id="dlgNombre"><form method="dialog">
   <h3 style="margin:0">Nombre del archivo</h3>
   <div id="dlgOrig" class="nota" style="margin-top:4px"></div>
@@ -502,11 +781,11 @@ function pintarCarpetas(){
     return `<tr class="fila"><td class="nombre" data-ir="${esc(r)}"><span class="ico">📁</span>${esc(NOMBRE_CARPETA[s]||s)} <span class="chip">${n}</span></td><td></td><td class="acc"></td></tr>`;}).join("");
   filas += archivos.map(a=>{ const n=a.ruta.split("/").pop(); const t = /^[CE]\d{3}/.test(n)? `<div class="nota" style="margin:0">${esc(cortar(tituloTema(n.slice(0,4)),80))}</div>`:"";
     return `<tr class="fila"><td class="nombre" data-bajar="${esc(a.ruta)}"><span class="ico">${icono(n)}</span>${esc(n)}${t}</td><td>${tam(a.tam)}</td>
-      <td class="acc"><button title="Descargar" data-bajar="${esc(a.ruta)}">⬇️</button><button title="Renombrar" data-ren="${esc(a.ruta)}">✏️</button><button title="Borrar" data-borrar="${esc(a.ruta)}">🗑️</button></td></tr>`;}).join("");
+      <td class="acc">${botonRelator(a.ruta)}<button title="Descargar" data-bajar="${esc(a.ruta)}">⬇️</button><button title="Renombrar" data-ren="${esc(a.ruta)}">✏️</button><button title="Borrar" data-borrar="${esc(a.ruta)}">🗑️</button></td></tr>`;}).join("");
   const vacia = !subs.length && !archivos.length;
   $("#main").innerHTML = `<div class="migas">${migas}</div>
     ${vacia? `<div class="vacio">Carpeta vacía.<br>Arrastra aquí archivos o pulsa «Subir archivos».</div>` :
-      `<table><thead><tr><th>Nombre</th><th style="width:90px">Tamaño</th><th style="width:130px"></th></tr></thead><tbody>${filas}</tbody></table>`}
+      `<table><thead><tr><th>Nombre</th><th style="width:90px">Tamaño</th><th style="width:170px"></th></tr></thead><tbody>${filas}</tbody></table>`}
     <p class="nota">Arrastra archivos a la ventana para subirlos a esta carpeta. Los cambios aparecen en la web en 1–2 minutos.</p>`;
 }
 
@@ -520,7 +799,7 @@ function pintarTemas(){
   for(let n=1;n<=total;n++){
     const cod = codigo(bloque,n), tit = tituloTema(cod);
     if(filtro && !(cod+" "+n+" "+tit).toLowerCase().includes(filtro.toLowerCase())) continue;
-    const chips = Object.entries(CATS).filter(([c])=> bloque==="comunes"||c!=="audios").map(([c,[nom]])=>{
+    const chips = Object.entries(CATS).map(([c,[nom]])=>{
       const k = datos.archivos.filter(a=>a.ruta.startsWith(`materiales/${bloque}/${c}/${cod}_`)).length;
       return `<span class="chip ${k?"si":""}">${nom}${k?" "+k:""}</span>`;}).join(" ");
     html += `<div class="tema" data-tema="${cod}"><span class="cod">${cod}</span><span class="tit">${esc(cortar(tit,90))}</span>${chips}</div>`;
@@ -533,11 +812,10 @@ function pintarTema(cod){
   let html = `<div class="migas"><a data-volver>Por temas</a><span>›</span><b>${cod}</b></div>
     <h2 style="margin:0;color:var(--azul)">${cod} · ${esc(cortar(tituloTema(cod),90))}</h2><div class="epi">${esc(tituloTema(cod))}</div>`;
   for(const [c,[nom,ic]] of Object.entries(CATS)){
-    if(c==="audios" && b!=="comunes") continue;
     const arch = datos.archivos.filter(a=>a.ruta.startsWith(`materiales/${b}/${c}/${cod}_`));
     html += `<div class="panel"><h3>${ic} ${nom} <button class="btn" data-subir-cat="materiales/${b}/${c}">+ Subir ${nom.toLowerCase()}</button></h3>`;
     html += arch.length ? `<table><tbody>${arch.map(a=>{const n=a.ruta.split("/").pop(); return `<tr class="fila"><td class="nombre" data-bajar="${esc(a.ruta)}"><span class="ico">${icono(n)}</span>${esc(n)}</td><td style="width:90px">${tam(a.tam)}</td>
-      <td class="acc" style="width:130px"><button title="Descargar" data-bajar="${esc(a.ruta)}">⬇️</button><button title="Renombrar" data-ren="${esc(a.ruta)}">✏️</button><button title="Borrar" data-borrar="${esc(a.ruta)}">🗑️</button></td></tr>`;}).join("")}</tbody></table>`
+      <td class="acc" style="width:170px">${botonRelator(a.ruta)}<button title="Descargar" data-bajar="${esc(a.ruta)}">⬇️</button><button title="Renombrar" data-ren="${esc(a.ruta)}">✏️</button><button title="Borrar" data-borrar="${esc(a.ruta)}">🗑️</button></td></tr>`;}).join("")}</tbody></table>`
       : `<div class="nota" style="margin:0">Sin archivos.</div>`;
     html += `</div>`;
   }
@@ -593,6 +871,65 @@ async function subirArchivos(lista, carpeta, temaSugerido){
   }
   if(ok){ aviso(`✓ ${ok} archivo(s) subido(s). La web se actualizará en 1–2 minutos.`); await cargar(); }
 }
+// ---------- relator
+const TIPOS_TEXTO = ["Resumen","Normativa","Esquema","Diagramas"];
+const esPdfRelatable = r => /^materiales\/(comunes|especificas)\/resumenes\/[^/]+\.pdf$/i.test(r);
+function rutaAudio(r){
+  const m = r.match(/^materiales\/(comunes|especificas)\/[^/]+\/([^/]+)\.pdf$/i); let b = m[2];
+  const p = b.lastIndexOf("_"); if(p>0 && TIPOS_TEXTO.includes(b.slice(p+1))) b = b.slice(0,p);
+  return `materiales/${m[1]}/audios/${b}_Audio.mp3`;
+}
+const existe = r => datos.archivos.some(a=>a.ruta===r);
+function botonRelator(r){
+  if(!esPdfRelatable(r)) return "";
+  const tiene = existe(rutaAudio(r));
+  return `<button title="${tiene?"Ya tiene audio: volver a generarlo":"Generar audio con voz"}" data-relator="${esc(r)}">${tiene?"🔁":"🎙️"}</button>`;
+}
+const ajustes = () => ({voz: localStorage.relVoz||"alvaro", velocidad: localStorage.relVel||"auto"});
+async function encolar(rutas, sobrescribir){
+  try{
+    const j = await api("POST","/api/relator",JSON.stringify({rutas, sobrescribir, ...ajustes()}));
+    if(j.encolados) aviso(`🎙️ ${j.encolados} audio(s) en preparación. Cada uno tarda 1–2 minutos.`);
+    if(j.omitidos.length) aviso("No se generan:\n"+j.omitidos.slice(0,8).join("\n")+(j.omitidos.length>8?"\n…":""));
+    verCola();
+  }catch(e){ aviso(e.message,true); }
+}
+async function relatorUno(r){
+  const n = r.split("/").pop(), tiene = existe(rutaAudio(r));
+  if(tiene && !confirm(`«${n}» ya tiene audio.\n¿Quieres generarlo de nuevo y reemplazarlo?`)) return;
+  await encolar([r], tiene);
+}
+let vistos = new Set(), ocultos = new Set(), temporizador = null;
+async function verCola(){
+  clearTimeout(temporizador);
+  let j; try{ j = await api("GET","/api/relator"); }catch(e){ return; }
+  const ts = j.trabajos.filter(t=>!ocultos.has(t.id));
+  const caja = $("#cola");
+  caja.style.display = ts.length ? "block" : "none";
+  caja.querySelector(".lista").innerHTML = ts.slice().reverse().map(t=>{
+    const ic = {"en cola":"⏳", trabajando:"🎙️", hecho:"✅", error:"⚠️"}[t.estado];
+    return `<div class="trab ${t.estado}"><b>${ic} ${esc(t.destino.split("/").pop())}</b><span>${esc(t.mensaje)}</span></div>`;}).join("");
+  let nuevos = false;
+  for(const t of j.trabajos){ if(t.estado==="hecho" && !vistos.has(t.id)){ vistos.add(t.id); nuevos = true; } }
+  if(nuevos) cargar();
+  if(j.trabajos.some(t=>t.estado==="en cola"||t.estado==="trabajando")) temporizador = setTimeout(verCola, 2000);
+}
+async function abrirRelator(){
+  const dlg = $("#dlgRelator");
+  try{ const j = await api("GET","/api/relator");
+    $("#rVoz").innerHTML = Object.entries(j.voces).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join(""); }catch(e){}
+  const a = ajustes(); $("#rVoz").value = a.voz; $("#rVel").value = a.velocidad;
+  const expos = datos.archivos.map(a=>a.ruta).filter(r=>esPdfRelatable(r) && /_Exposicion_Oral/.test(r));
+  const info = ()=>{ const sin = expos.filter(r=>!existe(rutaAudio(r))).length;
+    $("#rInfo").textContent = `${expos.length} exposiciones orales en PDF · ${sin} sin audio` + ($("#rSobre").checked? ` · se generarán las ${expos.length}`:` · se generarán ${sin}`); };
+  $("#rSobre").onchange = info; info();
+  $("#rVoz").onchange = ()=>{ localStorage.relVoz = $("#rVoz").value; };
+  $("#rVel").onchange = ()=>{ localStorage.relVel = $("#rVel").value; };
+  dlg.onclose = ()=>{ if(dlg.returnValue==="todas"){
+      const sobre = $("#rSobre").checked, rutas = sobre? expos : expos.filter(r=>!existe(rutaAudio(r)));
+      if(!rutas.length) aviso("Todas las exposiciones orales ya tienen audio."); else encolar(rutas, sobre); } };
+  dlg.showModal();
+}
 function bajar(ruta){ const a=document.createElement("a"); a.href=`/api/descargar?clave=${CLAVE}&ruta=${encodeURIComponent(ruta)}`; a.click(); }
 async function borrar(ruta){
   const n = ruta.split("/").pop();
@@ -607,9 +944,10 @@ async function renombrar(ruta){
 
 // ---------- eventos
 document.addEventListener("click", e=>{
-  const t = e.target.closest("[data-ir],[data-bajar],[data-ren],[data-borrar],[data-tema],[data-volver],[data-bloque],[data-subir-cat]");
+  const t = e.target.closest("[data-relator],[data-ir],[data-bajar],[data-ren],[data-borrar],[data-tema],[data-volver],[data-bloque],[data-subir-cat]");
   if(!t) return;
-  if(t.dataset.ir){ actual=t.dataset.ir; pintar(); }
+  if(t.dataset.relator){ relatorUno(t.dataset.relator); }
+  else if(t.dataset.ir){ actual=t.dataset.ir; pintar(); }
   else if(t.dataset.ren){ renombrar(t.dataset.ren); }
   else if(t.dataset.borrar){ borrar(t.dataset.borrar); }
   else if(t.dataset.bajar){ bajar(t.dataset.bajar); }
@@ -621,6 +959,9 @@ document.addEventListener("click", e=>{
 $("#vCarpetas").onclick=()=>{vista="carpetas";pintar();};
 $("#vTemas").onclick=()=>{vista="temas";pintar();};
 $("#refrescar").onclick=()=>cargar(true);
+$("#botonRelator").onclick=()=>{ if(datos) abrirRelator(); };
+$("#cerrarCola").onclick=async()=>{ try{ const j=await api("GET","/api/relator");
+  j.trabajos.filter(t=>t.estado==="hecho"||t.estado==="error").forEach(t=>ocultos.add(t.id)); }catch(e){} verCola(); };
 $("#botonSubir").onclick=()=>{ destinoSubida=null; $("#selector").click(); };
 $("#selector").onchange=async e=>{
   const files=[...e.target.files]; e.target.value="";
@@ -640,6 +981,7 @@ addEventListener("drop",async e=>{
   await subirArchivos([...e.dataTransfer.files], actual, null);
 });
 cargar();
+verCola();
 </script></body></html>
 """
 
@@ -665,6 +1007,7 @@ def main():
         sys.exit(f"No se pudo conectar con GitHub: {e}")
 
     Gestor.gh = gh
+    Gestor.relator = Relator(gh)
     Gestor.secreto = secrets.token_urlsafe(24)
     servidor = None
     for puerto in range(args.puerto, args.puerto + 20):

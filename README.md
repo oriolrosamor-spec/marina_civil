@@ -55,6 +55,18 @@ en el Llavero de macOS. Para cambiarlo: `python3 ~/MarinaCivil/gestor_material.p
 - **Carpetas:** navega como en Drive y arrastra archivos a la ventana.
 - Los tests CSV se validan antes de subirse. Cada cambio es un commit: la web se actualiza en 1–2 minutos.
 
+### Relator (resúmenes → audio)
+
+Botón **🎙️ Relator** del gestor, o el icono 🎙️ junto a cada PDF de *Resúmenes*. Convierte el texto en MP3 con
+voz neuronal española (**Álvaro**, `es-ES-AlvaroNeural`, o Elvira) mediante `edge-tts`, y:
+
+- en las exposiciones orales lee el texto original (`exposiciones/CXXX.md`) y ajusta el ritmo para que dure
+  **≈ 10 minutos**; en otros PDFs extrae el texto (no sirve con PDFs escaneados);
+- sube el audio a `materiales/<bloque>/audios/CXXX_SS_Descripcion_Audio.mp3` y guarda una copia en
+  `~/MarinaCivil/audios`.
+
+La primera vez instala por sí mismo `edge-tts` y `pypdf` en `~/MarinaCivil/.relator` (~1 minuto). Necesita internet.
+
 ## Configuración (secretos de Streamlit)
 
 En Streamlit Cloud: *App → Settings → Secrets*. En local: `.streamlit/secrets.toml` (no se sube a git).
