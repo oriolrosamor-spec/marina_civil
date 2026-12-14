@@ -41,6 +41,44 @@
    "pie": "Ley 40/2015"
   }
  ],
+ "C005": [
+  {
+   "boe": "BOE-A-1889-4763",
+   "tramos": [
+    [
+     "tpreliminar",
+     "lprimero"
+    ]
+   ],
+   "alcance": "Título Preliminar: fuentes, aplicación y eficacia de las normas (arts. 1-16)",
+   "archivo": "Codigo_Civil_Titulo_Preliminar",
+   "pie": "Código Civil · Título Preliminar"
+  },
+  {
+   "boe": "BOE-A-1997-25336",
+   "tramos": [
+    [
+     "tv",
+     "tvi"
+    ]
+   ],
+   "alcance": "Título V: iniciativa legislativa, potestad reglamentaria y jerarquía (arts. 22-28)",
+   "archivo": "Ley_50_1997_Gobierno_Titulo_V",
+   "pie": "Ley 50/1997 · Título V"
+  },
+  {
+   "boe": "BOE-A-2015-10565",
+   "tramos": [
+    [
+     "tvi",
+     "daprimera"
+    ]
+   ],
+   "alcance": "Título VI: iniciativa legislativa y potestad reglamentaria (arts. 127-133)",
+   "archivo": "Ley_39_2015_Titulo_VI",
+   "pie": "Ley 39/2015 · Título VI"
+  }
+ ],
  "C006": [
   {
    "boe": "BOE-A-2015-10565",
