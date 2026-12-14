@@ -194,12 +194,12 @@ class GitHub:
         return self.peticion("GET", f"/repos/{REPO}/contents/{_q(ruta)}?ref={RAMA}",
                              aceptar="application/vnd.github.raw")
 
-    def exposicion(self, codigo):
-        """Texto original (markdown) de una exposición oral, si existe."""
-        if not re.fullmatch(r"[CE]\d{3}", codigo):
+    def exposicion(self, codigo, carpeta="exposiciones"):
+        """Texto original (markdown) de un tema maquetado, si existe."""
+        if not re.fullmatch(r"[CE]\d{3}", codigo) or carpeta not in ("exposiciones", "contenidos"):
             return None
         try:
-            return self.peticion("GET", f"/repos/{REPO}/contents/exposiciones/{codigo}.md?ref={RAMA}",
+            return self.peticion("GET", f"/repos/{REPO}/contents/{carpeta}/{codigo}.md?ref={RAMA}",
                                  aceptar="application/vnd.github.raw").decode("utf-8")
         except ErrorGitHub:
             return None
@@ -430,9 +430,10 @@ class Relator:
 
     def _texto(self, t, py):
         nombre = t["ruta"].rsplit("/", 1)[-1]
-        m = re.match(r"^([CE]\d{3})_\d{2}_Exposicion_Oral", nombre)
-        if m:  # las exposiciones orales tienen su texto original en exposiciones/
-            md = self.gh.exposicion(m.group(1))
+        m = re.match(r"^([CE]\d{3})_\d{2}_(Exposicion_Oral|Desarrollo)", nombre)
+        if m:  # los temas maquetados tienen su texto original en exposiciones/ o contenidos/
+            carpeta = "exposiciones" if m.group(2) == "Exposicion_Oral" else "contenidos"
+            md = self.gh.exposicion(m.group(1), carpeta)
             if md:
                 return texto_de_markdown(md), True
         return texto_de_pdf(py, self.gh.descargar(t["ruta"])), False
@@ -470,7 +471,7 @@ class Relator:
         (DIR_AUDIOS_LOCAL / nombre).write_bytes(audio)
         self._poner(t, mensaje="Subiendo a GitHub…")
         self.gh.subir(t["destino"], audio, f"Audio del relator: {nombre}")
-        origen = "exposición" if exposicion else "PDF"
+        origen = "texto original" if exposicion else "PDF"
         self._poner(t, estado="hecho", duracion=round(dur),
                     mensaje=f"✓ {minutos(dur)} · {palabras} palabras · voz {VOCES[t['voz']][0].split(' ')[0]} {velocidad} · desde {origen}")
 
@@ -715,14 +716,14 @@ select{border:1px solid var(--borde);border-radius:8px;padding:8px 10px;font:inh
     Para cada PDF puedes usar también el botón 🎙️ de su fila.</p>
   <label>Voz <select id="rVoz"></select></label>
   <label>Ritmo <select id="rVel">
-    <option value="auto">Ajustar a 10 minutos (exposición oral)</option>
+    <option value="auto">Ajustar a 10 minutos en los orales (natural en los escritos)</option>
     <option value="-10%">Natural más pausado (−10 %)</option>
     <option value="+0%">Natural</option>
     <option value="+10%">Algo más rápido (+10 %)</option>
     <option value="+25%">Rápido, para repasar (+25 %)</option></select></label>
   <label style="display:flex;gap:8px;align-items:center;color:#0f172a"><input type="checkbox" id="rSobre" style="width:auto"> Rehacer también los que ya tienen audio</label>
   <div class="prev" id="rInfo"></div>
-  <div class="pie"><button class="btn" value="no">Cerrar</button><button class="btn prim" value="todas">Generar audios de las exposiciones orales</button></div>
+  <div class="pie"><button class="btn" value="no">Cerrar</button><button class="btn prim" value="todas">Generar audios de los temas maquetados</button></div>
 </form></dialog>
 <dialog id="dlgNombre"><form method="dialog">
   <h3 style="margin:0">Nombre del archivo</h3>
@@ -919,15 +920,15 @@ async function abrirRelator(){
   try{ const j = await api("GET","/api/relator");
     $("#rVoz").innerHTML = Object.entries(j.voces).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join(""); }catch(e){}
   const a = ajustes(); $("#rVoz").value = a.voz; $("#rVel").value = a.velocidad;
-  const expos = datos.archivos.map(a=>a.ruta).filter(r=>esPdfRelatable(r) && /_Exposicion_Oral/.test(r));
+  const expos = datos.archivos.map(a=>a.ruta).filter(r=>esPdfRelatable(r) && /_(Exposicion_Oral|Desarrollo)_/.test(r));
   const info = ()=>{ const sin = expos.filter(r=>!existe(rutaAudio(r))).length;
-    $("#rInfo").textContent = `${expos.length} exposiciones orales en PDF · ${sin} sin audio` + ($("#rSobre").checked? ` · se generarán las ${expos.length}`:` · se generarán ${sin}`); };
+    $("#rInfo").textContent = `${expos.length} temas maquetados (orales y escritos) · ${sin} sin audio` + ($("#rSobre").checked? ` · se generarán las ${expos.length}`:` · se generarán ${sin}`); };
   $("#rSobre").onchange = info; info();
   $("#rVoz").onchange = ()=>{ localStorage.relVoz = $("#rVoz").value; };
   $("#rVel").onchange = ()=>{ localStorage.relVel = $("#rVel").value; };
   dlg.onclose = ()=>{ if(dlg.returnValue==="todas"){
       const sobre = $("#rSobre").checked, rutas = sobre? expos : expos.filter(r=>!existe(rutaAudio(r)));
-      if(!rutas.length) aviso("Todas las exposiciones orales ya tienen audio."); else encolar(rutas, sobre); } };
+      if(!rutas.length) aviso("Todos los temas maquetados ya tienen audio."); else encolar(rutas, sobre); } };
   dlg.showModal();
 }
 function bajar(ruta){ const a=document.createElement("a"); a.href=`/api/descargar?clave=${CLAVE}&ruta=${encodeURIComponent(ruta)}`; a.click(); }

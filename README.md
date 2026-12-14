@@ -36,6 +36,17 @@ pregunta,opcion_a,opcion_b,opcion_c,opcion_d,correcta,explicacion
 "¿…?","…","…","…","…","B","Fundamento legal…"
 ```
 
+## Temas maquetados (diseño común)
+
+Todos los temas redactados comparten maqueta (Source Serif 4 + Inter, firma «Uri Ros · Marina Civil 2027»):
+
+- `exposiciones/CXXX.md` → `materiales/comunes/resumenes/CXXX_01_Exposicion_Oral_Resumen.pdf` (oral, ~1.300 palabras)
+- `contenidos/EXXX.md` → `materiales/especificas/resumenes/EXXX_01_Desarrollo_Resumen.pdf` (desarrollo escrito)
+
+```bash
+python3 contenidos/maquetar.py E001 C003     # o: todos
+```
+
 ## Gestor de material (tu Mac)
 
 Una ventana tipo «Google Drive» en el navegador para subir, descargar, renombrar y borrar
@@ -60,7 +71,7 @@ en el Llavero de macOS. Para cambiarlo: `python3 ~/MarinaCivil/gestor_material.p
 Botón **🎙️ Relator** del gestor, o el icono 🎙️ junto a cada PDF de *Resúmenes*. Convierte el texto en MP3 con
 voz neuronal española (**Álvaro**, `es-ES-AlvaroNeural`, o Elvira) mediante `edge-tts`, y:
 
-- en las exposiciones orales lee el texto original (`exposiciones/CXXX.md`) y ajusta el ritmo para que dure
+- en los temas maquetados lee el texto original (`exposiciones/CXXX.md` o `contenidos/EXXX.md`); en los orales ajusta el ritmo para que dure
   **≈ 10 minutos**; en otros PDFs extrae el texto (no sirve con PDFs escaneados);
 - sube el audio a `materiales/<bloque>/audios/CXXX_SS_Descripcion_Audio.mp3` y guarda una copia en
   `~/MarinaCivil/audios`.
