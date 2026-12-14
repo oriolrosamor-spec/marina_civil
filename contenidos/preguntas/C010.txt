@@ -1,0 +1,422 @@
+# C010 · La expropiación forzosa
+# Fuentes: Ley de Expropiación Forzosa de 16-12-1954 (BOE-A-1954-15431) consolidada, art. 33 CE y resumen C010.
+
+P: ¿Qué artículo de la Constitución establece que nadie podrá ser privado de sus bienes y derechos sino por causa justificada de utilidad pública o interés social?
++ El artículo 33.3
+- El artículo 24.1
+- El artículo 106.2
+- El artículo 128.2
+E: Art. 33.3 CE: privación solo por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con las leyes.
+
+P: Según el art. 33.2 CE, ¿qué delimita el contenido del derecho de propiedad?
++ Su función social, de acuerdo con las leyes
+- La voluntad exclusiva de su titular
+- El Código Civil sin posibilidad de limitación
+- Los planes urbanísticos municipales únicamente
+E: Art. 33.2 CE: la función social de estos derechos delimitará su contenido, de acuerdo con las leyes.
+
+P: ¿Cómo define la LEF el objeto de la expropiación forzosa?
++ Cualquier forma de privación singular de la propiedad privada o de derechos o intereses patrimoniales legítimos
+- Cualquier limitación general del derecho de propiedad establecida por ley
+- La transmisión voluntaria de bienes a la Administración
+- La imposición de tributos sobre la propiedad
+E: Art. 1.1 LEF: se entiende comprendida cualquier forma de privación singular de la propiedad privada o de derechos o intereses patrimoniales legítimos.
+
+P: ¿Qué rasgo distingue la expropiación de las limitaciones generales de la propiedad?
++ Su carácter singular
+- Su carácter gratuito
+- Su carácter temporal
+- Su carácter voluntario
+E: Art. 1 LEF: la expropiación es una privación singular; las delimitaciones generales del contenido del derecho no son indemnizables como expropiación.
+
+P: Según el art. 2.1 LEF, ¿quién puede acordar la expropiación forzosa?
++ El Estado, la Provincia o el Municipio
+- Cualquier persona física o jurídica
+- Únicamente el Consejo de Ministros
+- Solo los Tribunales de Justicia
+E: Art. 2.1 LEF: la expropiación forzosa solo podrá ser acordada por el Estado, la Provincia o el Municipio (hoy también las CCAA, en su ámbito).
+
+P: ¿Quién es el beneficiario de la expropiación?
++ El sujeto que representa el interés público o social para cuya realización se expropia y que adquiere el bien
+- La Administración que ejerce la potestad expropiatoria en todo caso
+- El titular del bien expropiado
+- El Jurado Provincial de Expropiación
+E: Art. 2.2 y 2.3 LEF: pueden ser beneficiarios las entidades y concesionarios a los que se reconozca legalmente esta condición; distinto del expropiante, que ejerce la potestad.
+
+P: Por causa de interés social, ¿quién puede ser beneficiario de la expropiación?
++ Cualquier persona natural o jurídica en la que concurran los requisitos de la ley especial
+- Solo entidades públicas empresariales
+- Solo concesionarios de servicios públicos
+- Únicamente los Municipios
+E: Art. 2.3 LEF: por interés social podrá ser beneficiario cualquier persona natural o jurídica que reúna los requisitos de la ley especial.
+
+P: ¿Cuál es el requisito indispensable previo para proceder a la expropiación?
++ La declaración de utilidad pública o interés social del fin al que se afecte el objeto expropiado
+- El pago íntegro del justiprecio
+- La inscripción del bien en el Registro de la Propiedad a nombre del beneficiario
+- La conformidad del propietario
+E: Art. 9 LEF: será indispensable la previa declaración de utilidad pública o interés social del fin a que haya de afectarse el objeto expropiado.
+
+P: ¿Dónde se entiende implícita la utilidad pública en relación con la expropiación de inmuebles?
++ En todos los planes de obras y servicios del Estado, Provincia y Municipio
+- En cualquier contrato administrativo
+- En las ordenanzas fiscales
+- En los presupuestos generales del Estado
+E: Art. 10 LEF: la utilidad pública se entiende implícita en los planes de obras y servicios del Estado, Provincia y Municipio.
+
+P: En los casos de inmuebles no previstos en el art. 10 ni regulados por disposición especial, ¿cómo debe hacerse la declaración de utilidad pública?
++ Mediante Ley aprobada en Cortes
+- Mediante orden ministerial
+- Mediante acuerdo del Jurado de Expropiación
+- Mediante resolución del Delegado del Gobierno
+E: Art. 11 LEF: en los demás casos relativos a inmuebles, la declaración de utilidad pública deberá hacerse mediante Ley aprobada en Cortes.
+
+P: ¿Qué debe concretar la Administración tras la declaración de utilidad pública, mediante una relación concreta e individualizada?
++ Los bienes o derechos cuya ocupación o adquisición sea estrictamente indispensable
+- El importe definitivo del justiprecio
+- El acta de ocupación
+- La composición del Jurado
+E: Arts. 15 y 17 LEF: la Administración resolverá sobre la necesidad de ocupar los bienes estrictamente indispensables, previa relación concreta e individualizada.
+
+P: ¿Durante qué plazo se abre información pública sobre la relación de bienes y derechos afectados?
++ Quince días
+- Diez días
+- Veinte días
+- Un mes
+E: Art. 18.1 LEF: se abrirá información pública durante un plazo de quince días.
+
+P: En las expropiaciones del Estado, ¿dónde debe publicarse la relación de bienes?
++ En el BOE, en el boletín de la provincia y en uno de los diarios de mayor circulación de la provincia
+- Solo en el tablón del Ayuntamiento
+- Solo en el BOE
+- En el Diario Oficial de la Unión Europea
+E: Art. 18.2 LEF: publicación en el BOE, en el de la provincia y en uno de los diarios de mayor circulación, comunicándose además a los Ayuntamientos.
+
+P: ¿Quién puede formular alegaciones en el trámite de información pública sobre la necesidad de ocupación?
++ Cualquier persona
+- Solo los propietarios inscritos
+- Solo el beneficiario
+- Solo el Ministerio Fiscal
+E: Art. 19.1 LEF: cualquier persona podrá aportar por escrito datos para rectificar errores u oponerse, por razones de fondo o forma, a la necesidad de la ocupación.
+
+P: ¿En qué plazo máximo debe resolverse sobre la necesidad de la ocupación tras la información pública?
++ Veinte días
+- Quince días
+- Diez días
+- Tres meses
+E: Art. 20 LEF: se resolverá en el plazo máximo de veinte días, describiendo los bienes y designando nominalmente a los interesados.
+
+P: ¿Qué acto inicia el expediente expropiatorio?
++ El acuerdo de necesidad de ocupación
+- La declaración de utilidad pública
+- La hoja de aprecio del propietario
+- El acta previa a la ocupación
+E: Art. 21.1 LEF: el acuerdo de necesidad de ocupación inicia el expediente expropiatorio.
+
+P: ¿Qué recurso cabe contra el acuerdo de necesidad de ocupación?
++ Recurso de alzada ante el Ministerio correspondiente
+- Recurso de reposición ante el Jurado
+- Recurso extraordinario de revisión exclusivamente
+- Ninguno, es un acto de trámite
+E: Art. 22.1 LEF: contra el acuerdo de necesidad de ocupación se dará recurso de alzada ante el Ministerio correspondiente.
+
+P: ¿Cuál es el plazo de interposición del recurso contra el acuerdo de necesidad de ocupación según la LEF?
++ Diez días
+- Quince días
+- Un mes
+- Dos meses
+E: Art. 22.2 LEF: el plazo será de diez días desde la notificación personal o la publicación en los Boletines Oficiales.
+
+P: Además de los interesados en el expediente, ¿quién puede recurrir el acuerdo de necesidad de ocupación?
++ Las personas que hubieran comparecido en la información pública
+- Cualquier ciudadano aunque no compareciera
+- Solo el Abogado del Estado
+- Solo el Ayuntamiento afectado
+E: Art. 22.1 LEF: pueden recurrir los interesados y las personas que hubieran comparecido en la información pública.
+
+P: ¿Qué ocurre si Administración y particular acuerdan libremente la adquisición del bien?
++ Se da por concluido el expediente iniciado
+- Se suspende el expediente durante seis meses
+- El Jurado debe ratificar el acuerdo
+- El acuerdo es nulo por falta de procedimiento
+E: Art. 24 LEF: convenidos los términos de la adquisición amistosa, se dará por concluido el expediente.
+
+P: ¿En qué plazo debe alcanzarse el mutuo acuerdo antes de seguir el procedimiento de justiprecio?
++ Quince días
+- Diez días
+- Veinte días
+- Seis meses
+E: Art. 24 LEF: si en el plazo de quince días no se llegara a acuerdo, se seguirá el procedimiento de los artículos siguientes.
+
+P: ¿Cómo se tramita la determinación del justiprecio?
++ En pieza separada por cada finca o bien
+- En un expediente único para todos los bienes
+- En vía judicial civil
+- Ante el Consejo de Estado
+E: Art. 26 LEF: se tramitará pieza separada para cada propietario o bien, con el objeto de fijar el justo precio.
+
+P: ¿En qué plazo debe el propietario presentar su hoja de aprecio?
++ Veinte días desde el siguiente a la notificación
+- Diez días desde la notificación
+- Quince días hábiles desde la publicación
+- Un mes desde el acuerdo de necesidad
+E: Art. 29.1 LEF: el propietario presentará hoja de aprecio en el plazo de veinte días.
+
+P: ¿Qué requisito ha de cumplir la valoración del propietario en su hoja de aprecio?
++ Ha de ser forzosamente motivada y puede estar avalada por un perito
+- Debe ir siempre firmada por notario
+- Debe coincidir con el valor catastral
+- No necesita motivación
+E: Art. 29.2 LEF: la valoración habrá de ser forzosamente motivada y podrá estar avalada por la firma de un perito.
+
+P: Si la Administración acepta la hoja de aprecio del propietario, ¿qué sucede?
++ El justiprecio queda determinado definitivamente y se procede al pago
+- El expediente pasa al Jurado para su ratificación
+- Se abre un nuevo trámite de información pública
+- El propietario dispone de diez días para retractarse
+E: Art. 30.1 LEF: aceptada la valoración, se entenderá determinado definitivamente el justo precio y se procederá al pago.
+
+P: Si la Administración rechaza la hoja del propietario y le notifica la suya, ¿de qué plazo dispone el propietario para aceptarla o rechazarla?
++ Diez días
+- Veinte días
+- Quince días
+- Un mes
+E: Art. 30.2 LEF: el propietario, dentro de los diez días siguientes, podrá aceptarla lisa y llanamente o rechazarla.
+
+P: Rechazada la hoja de aprecio de la Administración por el propietario, ¿qué órgano fija el justiprecio?
++ El Jurado Provincial de Expropiación
+- El Juzgado de Primera Instancia
+- El Consejo de Ministros
+- La Dirección General del Catastro
+E: Art. 31 LEF: se pasará el expediente al Jurado Provincial de Expropiación.
+
+P: ¿Quién preside el Jurado Provincial de Expropiación?
++ Un Magistrado designado por el Presidente de la Audiencia
+- El Delegado de Economía y Hacienda
+- El Abogado del Estado
+- Un Notario
+E: Art. 32.1 LEF: lo presidirá el Magistrado que designe el Presidente de la Audiencia correspondiente.
+
+P: ¿Cuál de estos NO es vocal del Jurado Provincial de Expropiación según el art. 32 LEF?
++ Un representante del beneficiario
+- Un Abogado del Estado
+- Dos funcionarios técnicos designados por la Delegación de Hacienda
+- Un Notario
+E: Art. 32.1 LEF: vocales: Abogado del Estado, dos técnicos de Hacienda, representante de Cámara/Colegio/organización según los bienes y un Notario.
+
+P: ¿Quién designa al Notario vocal del Jurado de Expropiación?
++ El Decano del Colegio Notarial
+- El Ministro de Justicia
+- El Presidente de la Audiencia
+- El propietario expropiado
+E: Art. 32.1.d) LEF: un Notario de libre designación por el Decano del Colegio Notarial.
+
+P: Cuando la expropiación se refiere a propiedad rústica, ¿qué entidad aporta un vocal al Jurado?
++ La Cámara Agraria Provincial
+- La Cámara de la Propiedad Urbana
+- El Colegio de Registradores
+- La Confederación Hidrográfica
+E: Art. 32.1.c) LEF: un representante de la Cámara Agraria Provincial cuando se trate de propiedad rústica.
+
+P: ¿Qué quorum exige el Jurado en segunda convocatoria?
++ El Presidente y dos Vocales, uno técnico-jurídico (a o b) y otro (c o d)
+- Todos sus miembros
+- El Presidente y un Vocal cualquiera
+- La mayoría absoluta de los Vocales sin el Presidente
+E: Art. 33.1 LEF: en primera, todos; en segunda, Presidente y dos Vocales, uno de los apartados a) o b) y otro de los c) o d).
+
+P: ¿Cómo adopta sus acuerdos el Jurado de Expropiación?
++ Por mayoría de votos
+- Por unanimidad
+- Por mayoría de dos tercios
+- Por decisión del Presidente
+E: Art. 33.2 LEF: los Jurados decidirán por mayoría de votos.
+
+P: ¿Con qué carácter decide el Jurado sobre el justo precio?
++ Ejecutoriamente
+- Provisionalmente, a expensas del Ministerio
+- Como mera propuesta no vinculante
+- Como laudo arbitral privado
+E: Art. 34 LEF: el Jurado decidirá ejecutoriamente sobre el justo precio.
+
+P: ¿Qué recurso procede contra la resolución del Jurado de Expropiación?
++ Solo recurso contencioso-administrativo, al poner fin a la vía administrativa
+- Recurso de alzada ante el Ministerio de Hacienda
+- Recurso de casación directo ante el Tribunal Supremo
+- Ninguno, es firme e inatacable
+E: Art. 35.2 LEF: la resolución ultima la vía gubernativa y contra ella procede tan solo el recurso contencioso-administrativo (cabe potestativamente reposición según Ley 39/2015).
+
+P: ¿Qué requisito formal debe cumplir la resolución del Jurado?
++ Ser necesariamente motivada, razonando los criterios de valoración
+- Estar firmada por el propietario
+- Publicarse en el BOE en todo caso
+- Ser ratificada por el Consejo de Estado
+E: Art. 35.1 LEF: la resolución habrá de ser necesariamente motivada, razonándose los criterios de valoración.
+
+P: Respecto a la valoración del suelo, ¿por qué norma se rige actualmente?
++ Por el Texto Refundido de la Ley de Suelo y Rehabilitación Urbana (RDLeg. 7/2015)
+- Exclusivamente por los arts. 38 a 41 LEF
+- Por el Código Civil
+- Por la Ley General Tributaria
+E: Las valoraciones de suelo en expropiaciones se rigen por el TRLSRU (RDLeg. 7/2015), aplicándose la LEF en lo demás.
+
+P: ¿Qué permite el art. 43 LEF en materia de valoración?
++ Aplicar los criterios estimativos que se juzguen más adecuados si la evaluación legal no fuera conforme con el valor real
+- Fijar el justiprecio por sorteo
+- Que el beneficiario fije el precio unilateralmente
+- Omitir la hoja de aprecio del propietario
+E: Art. 43.1 LEF: propietario y Administración podrán tasar aplicando los criterios estimativos más adecuados (con los límites de la legislación de suelo).
+
+P: ¿Qué porcentaje se abona como premio de afección?
++ El cinco por ciento del justo precio
+- El diez por ciento
+- El tres por ciento
+- El veinte por ciento
+E: Art. 47 LEF: en todos los casos se abonará, además del justo precio, un cinco por ciento como premio de afección.
+
+P: ¿En qué plazo máximo debe pagarse el justiprecio una vez determinado?
++ Seis meses
+- Tres meses
+- Un año
+- Cuatro años
+E: Art. 48.1 LEF: se procederá al pago en el plazo máximo de seis meses.
+
+P: ¿Qué se hace si el propietario rehúsa recibir el precio o existe litigio?
++ Se consigna el justiprecio en la Caja General de Depósitos
+- Se archiva el expediente
+- Se entrega al beneficiario
+- Se reduce el precio un 5%
+E: Art. 50.1 LEF: se consignará el justiprecio en la Caja General de Depósitos a disposición de la autoridad o Tribunal competente.
+
+P: Aunque exista litigio, ¿qué puede exigir el expropiado?
++ Que se le entregue la indemnización hasta el límite en que haya conformidad
+- Que se suspenda la obra pública
+- La devolución inmediata del bien
+- El pago del doble del justiprecio
+E: Art. 50.2 LEF: el expropiado tiene derecho a recibir la indemnización hasta el límite en que exista conformidad con la Administración.
+
+P: ¿Cuándo nacen los intereses de demora en la fijación del justiprecio?
++ Cuando transcurren seis meses desde la iniciación legal del expediente sin fijarse definitivamente el justo precio
+- Desde el día siguiente al acuerdo de necesidad de ocupación
+- Al año de la declaración de utilidad pública
+- Nunca, la LEF no los prevé
+E: Art. 56 LEF: transcurridos seis meses desde la iniciación legal del expediente sin justo precio definitivo, la Administración culpable abonará el interés legal.
+
+P: ¿Desde cuándo devenga intereses el justiprecio fijado y no pagado?
++ Desde que transcurren seis meses desde su determinación sin pagarse (art. 48)
+- Desde la ocupación del bien
+- Desde los cuatro años de su fijación
+- Desde la sentencia firme
+E: Art. 57 LEF: devengará el interés legal desde que transcurran los seis meses del art. 48 hasta el pago.
+
+P: ¿Cuándo procede la retasación?
++ Si transcurren cuatro años sin que el justiprecio se pague o consigne
+- Si transcurren dos años desde la ocupación
+- Siempre que el propietario lo pida
+- Si el valor de mercado sube más de un 10%
+E: Art. 58 LEF: si transcurren cuatro años sin pago ni consignación se evaluará de nuevo; no procede si ya se pagó o consignó.
+
+P: ¿Qué naturaleza tiene la declaración de urgente ocupación?
++ Excepcional, acordada por el Consejo de Ministros
+- Ordinaria, acordada por cualquier Ayuntamiento
+- Automática en toda obra pública
+- Acordada por el Jurado de Expropiación
+E: Art. 52 LEF: excepcionalmente y mediante acuerdo del Consejo de Ministros podrá declararse urgente la ocupación.
+
+P: ¿Qué documento económico debe figurar en el expediente que se eleva al Consejo de Ministros para la urgente ocupación?
++ La oportuna retención de crédito por el importe estimado del justiprecio
+- El acta de ocupación firmada
+- El certificado registral de cargas
+- La hoja de aprecio aceptada por el propietario
+E: Art. 52 LEF: deberá figurar la retención de crédito con cargo al ejercicio previsto, por el importe del justiprecio calculado.
+
+P: ¿Qué efecto tiene la declaración de urgente ocupación sobre la necesidad de ocupación?
++ Se entiende cumplido ese trámite y da derecho a la ocupación inmediata
+- Obliga a repetir la información pública
+- Suspende la necesidad de ocupación hasta el pago
+- No tiene efecto sobre ella
+E: Art. 52.1 LEF: se entenderá cumplido el trámite de necesidad de ocupación y dará derecho a la ocupación inmediata.
+
+P: ¿Con qué antelación mínima debe notificarse el día y hora del acta previa a la ocupación?
++ Ocho días
+- Quince días
+- Tres días
+- Un mes
+E: Art. 52.2 LEF: notificación con una antelación mínima de ocho días y mediante cédula.
+
+P: En el procedimiento de urgencia, ¿qué se formula a la vista del acta previa a la ocupación?
++ Las hojas de depósito previo a la ocupación
+- La resolución del Jurado
+- La declaración de utilidad pública
+- La retasación
+E: Art. 52.4 LEF: la Administración formulará las hojas de depósito previo a la ocupación.
+
+P: ¿Quiénes se constituyen en la finca para levantar el acta previa a la ocupación?
++ El representante de la Administración, con un perito y el Alcalde o Concejal en quien delegue, con los propietarios
+- Solo el Notario y el propietario
+- El Jurado de Expropiación en pleno
+- El Registrador de la Propiedad
+E: Art. 52.3 LEF: representante de la Administración, perito, Alcalde o Concejal delegado, y propietarios e interesados.
+
+P: ¿Qué documento es título bastante para inscribir la transmisión en el Registro de la Propiedad?
++ El acta de ocupación acompañada de los justificantes del pago o consignación
+- La hoja de aprecio de la Administración
+- La declaración de utilidad pública
+- El acuerdo de necesidad de ocupación
+E: Art. 53 LEF: el acta de ocupación, con justificantes del pago (o consignación), es título bastante para la inscripción y cancelación de cargas.
+
+P: ¿Qué es el derecho de reversión?
++ El derecho del primitivo dueño a recobrar lo expropiado si no se ejecuta la obra, hay sobrantes o desaparece la afectación
+- El derecho de la Administración a revocar la expropiación por cambio de criterio
+- El derecho del beneficiario a devolver el bien
+- La revisión de oficio del justiprecio
+E: Art. 54.1 LEF: el primitivo dueño o sus causahabientes pueden recobrar la totalidad o parte sobrante abonando la indemnización del art. 55.
+
+P: ¿Tras cuántos años de afectación desde la terminación de la obra deja de haber derecho de reversión?
++ Diez años
+- Cinco años
+- Cuatro años
+- Veinte años
+E: Art. 54.2.b) LEF: no hay reversión cuando la afectación se prolongue durante diez años desde la terminación de la obra o el establecimiento del servicio.
+
+P: ¿Excluye la reversión una nueva afectación simultánea a otro fin de utilidad pública?
++ Sí, si se acuerda justificadamente al tiempo de la desafectación
+- No, nunca la excluye
+- Solo si el propietario lo consiente
+- Solo si lo autoriza el Jurado
+E: Art. 54.2.a) LEF: no hay reversión si simultáneamente a la desafectación se acuerda justificadamente una nueva afectación de utilidad pública o interés social.
+
+P: Notificada la desafectación o el exceso, ¿en qué plazo puede solicitarse la reversión?
++ Tres meses
+- Un mes
+- Seis meses
+- Un año
+E: Art. 54.3 LEF: el plazo será de tres meses desde la notificación de la Administración.
+
+P: ¿Para qué permite la LEF la ocupación temporal de terrenos?
++ Para estudios u operaciones facultativas de corta duración, entre otros casos tasados
+- Para la venta posterior a terceros
+- Para fines privados del beneficiario sin limitación
+- Para la explotación agrícola por la Administración
+E: Art. 108 LEF: ocupación temporal, entre otros casos, para estudios u operaciones facultativas de corta duración.
+
+P: ¿Qué bienes quedan exceptuados de la ocupación temporal e imposición de servidumbres?
++ Las viviendas, salvo permiso expreso de su morador
+- Las fincas rústicas
+- Los locales comerciales
+- Los bienes de dominio público
+E: Art. 109 LEF: las viviendas quedan exceptuadas; si su franqueamiento es necesario, deberá obtenerse permiso expreso del morador.
+
+P: ¿Qué procedimiento siguen las expropiaciones por necesidades urgentes de la defensa y seguridad nacional?
++ El de los arts. 52 y 53 (urgencia), tramitado por la Administración militar
+- El procedimiento ordinario ante el Jurado Provincial sin especialidades
+- Un procedimiento judicial ante la jurisdicción militar
+- No están sujetas a la LEF
+E: Art. 100 LEF: se ajustarán a lo dispuesto en los arts. 52 y 53 y el expediente lo tramitará la Administración militar.
+
+P: ¿Qué figura regula el art. 120 LEF ante calamidades, epidemias o graves razones de orden público?
++ Las requisas y destrucciones de bienes por las Autoridades civiles, con indemnización
+- La reversión automática
+- La retasación de oficio
+- La expropiación por interés social de empresas
+E: Art. 120 LEF: medidas de destrucción, detrimento o requisa sin las formalidades ordinarias, con derecho a indemnización.
