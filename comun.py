@@ -63,9 +63,23 @@ def tema_desde_codigo(codigo):
 
 
 # ---------------------------------------------------------------- materiales
-@st.cache_data(ttl=300)
+def _firma_materiales():
+    """Cambia en cuanto se añade, borra o renombra un archivo de materiales/."""
+    firma = []
+    for tipo in BLOQUES:
+        for cat in CATEGORIAS:
+            carpeta = MAT_DIR / tipo / cat
+            firma.append(carpeta.stat().st_mtime_ns if carpeta.exists() else 0)
+    return tuple(firma)
+
+
 def inventario():
     """{(tipo, codigo): {categoria: [rutas]}} para todos los temas."""
+    return _inventario(_firma_materiales())
+
+
+@st.cache_data(ttl=3600)
+def _inventario(firma):  # sin guion bajo: Streamlit no cachearía por él
     inv = {}
     for tipo, cfg in BLOQUES.items():
         for cat in CATEGORIAS:
