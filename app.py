@@ -358,6 +358,14 @@ navegacion = st.navigation(menu)
 with st.sidebar:
     renderizar_acceso_lateral()
     st.divider()
+    try:
+        # El enlace vive en los secrets de Streamlit, no en el repositorio público.
+        _donativo = st.secrets.get("DONATIVO_URL", "")
+    except Exception:
+        _donativo = ""
+    if _donativo:
+        st.link_button("☕ Invítame a un café", _donativo, use_container_width=True)
+        st.caption("Si la plataforma te ayuda, cualquier aportación ayuda a mantenerla.")
     st.caption(f"Actualizado: {formatear_fecha(fecha_ultimo_commit())}  \nPlataforma no oficial de preparación.")
 
 navegacion.run()
