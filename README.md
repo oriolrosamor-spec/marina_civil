@@ -47,6 +47,19 @@ Todos los temas redactados comparten maqueta (Source Serif 4 + Inter, firma «Ur
 python3 contenidos/maquetar.py E001 C003     # o: todos
 ```
 
+### Normativa desde el BOE (mismo diseño)
+
+`contenidos/normativa.json` indica qué tramo de cada norma (bloques del BOE) corresponde a cada tema.
+`contenidos/normativa.py` lo descarga de la API de legislación consolidada del BOE, lo maqueta con la
+portada común en `materiales/<bloque>/pdfs/` y guarda los enlaces oficiales en `data/normativa_enlaces.json`,
+que la web muestra en cada tema.
+
+```bash
+python3 contenidos/normativa.py E001 C006            # o: todos
+python3 contenidos/normativa.py --buscar "638/2007"  # localizar una norma
+python3 contenidos/normativa.py --indice BOE-A-2007-10951
+```
+
 ## Gestor de material (tu Mac)
 
 Una ventana tipo «Google Drive» en el navegador para subir, descargar, renombrar y borrar

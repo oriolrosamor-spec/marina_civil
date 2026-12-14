@@ -94,6 +94,17 @@ def _inventario(firma):  # sin guion bajo: Streamlit no cachearía por él
     return inv
 
 
+@st.cache_data(ttl=600)
+def _enlaces_normativa():
+    ruta = BASE_DIR / "data" / "normativa_enlaces.json"
+    return json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+
+
+def enlaces_normativa(codigo):
+    """Normas del tema con su enlace al texto consolidado del BOE."""
+    return _enlaces_normativa().get(codigo, [])
+
+
 def materiales_tema(tipo, num):
     return inventario().get((tipo, codigo_tema(tipo, num)), {})
 

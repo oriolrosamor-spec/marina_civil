@@ -6,6 +6,7 @@ import pandas as pd
 import streamlit as st
 
 from comun import (
+    enlaces_normativa,
     BASE_DIR, BLOQUES, MAT_DIR, aplicar_estilos, archivos_carpeta, codigo_tema, epigrafe,
     es_nuevo, estado_temario, fecha_ultimo_commit, formatear_fecha, inventario, materiales_tema,
     mostrar_documento, nombre_legible, selector_documento, tarjeta, tema_desde_codigo, titulo_corto,
@@ -202,6 +203,12 @@ def pagina_bloque(tipo):
     num = c1.selectbox("Tema", numeros, format_func=etiqueta, key=f"tema_{tipo}")
     cod = codigo_tema(tipo, num)
     st.markdown(f'<div class="epigrafe">{epigrafe(tipo, num)}</div>', unsafe_allow_html=True)
+    enlaces = enlaces_normativa(cod)
+    if enlaces:
+        with st.expander(f"Normativa oficial en el BOE ({len(enlaces)})", icon=":material/gavel:"):
+            for n in enlaces:
+                st.markdown(f"- [{n['titulo']}]({n['url']}) · {n['alcance']}")
+            st.caption("Texto consolidado y actualizado en la web del BOE.")
 
     mats = materiales_tema(tipo, num)
     disponibles = [c for c in ORDEN_PESTANAS if mats.get(c)]

@@ -116,39 +116,48 @@ def corto(titulo, n=48):
     return t if len(t) <= n else t[: n - 1].rstrip() + "…"
 
 
-def maquetar(codigo):
-    t, meta, cuerpo = leer(codigo)
-    num = int(codigo[1:])
-    cuerpo_html = subprocess.run(["pandoc", "-f", "markdown", "-t", "html5"], input=cuerpo,
-                                 capture_output=True, text=True, check=True).stdout
-    n = palabras(cuerpo)
-    minutos = round(n / t["ritmo"])
+def documento(codigo, bloque, titulo, filas, cuerpo_html, css_extra=""):
+    """Página completa con la portada común. filas: [(etiqueta, texto, clase)]."""
     e = html.escape
-    filas = [("Epígrafe", meta.get("epigrafe", ""), "epi")]
-    if meta.get("normativa"):
-        filas.append(("Normativa", meta["normativa"], ""))
-    cifra = f"{n:,}".replace(",", ".")
-    filas.append(("Uso", f'{t["uso"]} · {cifra} palabras · ≈ {minutos} min {t["medida"]}', ""))
     ficha = "".join(f'<div class="{c}"><b>{e(k)}</b><span>{e(v)}</span></div>' for k, v, c in filas)
-    documento = f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>{_fuentes()}{CSS}</style></head><body>
+    return f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>{_fuentes()}{CSS}{css_extra}</style></head><body>
 <div class="portada">
-  <div class="franja"><span class="marca">{e(EDICION)} · {e(t["bloque"])}</span><span>{e(AUTOR)}</span></div>
-  <div class="titular"><div class="sello"><small>TEMA</small>{num}</div><h1>{e(meta["titulo"])}</h1></div>
+  <div class="franja"><span class="marca">{e(EDICION)} · {e(bloque)}</span><span>{e(AUTOR)}</span></div>
+  <div class="titular"><div class="sello"><small>TEMA</small>{int(codigo[1:4])}</div><h1>{e(titulo)}</h1></div>
   <div class="ficha">{ficha}</div>
 </div>
 {cuerpo_html}
 <div class="cierre">{e(AUTOR)} · {e(EDICION)}</div>
 </body></html>"""
-    t["salida"].mkdir(parents=True, exist_ok=True)
-    destino = t["salida"] / f"{codigo}{t['sufijo']}"
+
+
+def imprimir(pagina, destino, codigo, titulo_pie):
+    """Imprime el HTML a PDF A4 con el pie común."""
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    e = html.escape
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        (tmp / "t.html").write_text(documento, encoding="utf-8")
-        (tmp / "pie.html").write_text(PIE.format(autor=e(AUTOR), edicion=e(EDICION), codigo=codigo,
-                                                 corto=e(corto(meta["titulo"]))), encoding="utf-8")
+        (tmp / "t.html").write_text(pagina, encoding="utf-8")
+        (tmp / "pie.html").write_text(PIE.format(autor=e(AUTOR), edicion=e(EDICION), codigo=codigo[:4],
+                                                 corto=e(corto(titulo_pie))), encoding="utf-8")
         (tmp / "imprimir.js").write_text(IMPRIMIR_JS)
         subprocess.run(["node", str(tmp / "imprimir.js"), str(tmp / "t.html"), str(destino), str(tmp / "pie.html")],
                        check=True)
+
+
+def maquetar(codigo):
+    t, meta, cuerpo = leer(codigo)
+    cuerpo_html = subprocess.run(["pandoc", "-f", "markdown", "-t", "html5"], input=cuerpo,
+                                 capture_output=True, text=True, check=True).stdout
+    n = palabras(cuerpo)
+    minutos = round(n / t["ritmo"])
+    filas = [("Epígrafe", meta.get("epigrafe", ""), "epi")]
+    if meta.get("normativa"):
+        filas.append(("Normativa", meta["normativa"], ""))
+    cifra = f"{n:,}".replace(",", ".")
+    filas.append(("Uso", f'{t["uso"]} · {cifra} palabras · ≈ {minutos} min {t["medida"]}', ""))
+    destino = t["salida"] / f"{codigo}{t['sufijo']}"
+    imprimir(documento(codigo, t["bloque"], meta["titulo"], filas, cuerpo_html), destino, codigo, meta["titulo"])
     print(f"{codigo}: {n} palabras → {destino.relative_to(RAIZ)}")
     return n
 

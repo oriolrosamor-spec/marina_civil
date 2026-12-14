@@ -1,0 +1,605 @@
+{
+ "C001": [
+  {
+   "boe": "BOE-A-1978-31229",
+   "tramos": [
+    [
+     "tpreliminar",
+     "tercera"
+    ]
+   ],
+   "alcance": "Texto íntegro: Título preliminar a Título X",
+   "archivo": "Constitucion_Espanola",
+   "pie": "Constitución Española"
+  }
+ ],
+ "C003": [
+  {
+   "boe": "BOE-A-1978-31229",
+   "tramos": [
+    [
+     "tviii",
+     "tix"
+    ]
+   ],
+   "alcance": "Título VIII. De la Organización Territorial del Estado (arts. 137 a 158)",
+   "archivo": "CE_Titulo_VIII_Organizacion_Territorial",
+   "pie": "Constitución Española"
+  }
+ ],
+ "C004": [
+  {
+   "boe": "BOE-A-2015-10566",
+   "tramos": [
+    [
+     "ti",
+     "tii"
+    ]
+   ],
+   "alcance": "Título I. Administración General del Estado (arts. 54 a 80)",
+   "archivo": "Ley_40_2015_Titulo_I_AGE",
+   "pie": "Ley 40/2015"
+  }
+ ],
+ "C006": [
+  {
+   "boe": "BOE-A-2015-10565",
+   "tramos": [
+    [
+     "tiii",
+     "tiv"
+    ]
+   ],
+   "alcance": "Título III. De los actos administrativos (arts. 34 a 52)",
+   "archivo": "Ley_39_2015_Titulo_III_Actos",
+   "pie": "Ley 39/2015"
+  }
+ ],
+ "C007": [
+  {
+   "boe": "BOE-A-2015-10565",
+   "tramos": [
+    [
+     "ti",
+     "tii"
+    ],
+    [
+     "tiv",
+     "tv"
+    ]
+   ],
+   "alcance": "Título I. De los interesados (arts. 3 a 12) y Título IV. Del procedimiento administrativo común (arts. 53 a 105)",
+   "archivo": "Ley_39_2015_Interesados_y_Procedimiento",
+   "pie": "Ley 39/2015"
+  }
+ ],
+ "C008": [
+  {
+   "boe": "BOE-A-2015-10565",
+   "tramos": [
+    [
+     "tv",
+     "tvi"
+    ]
+   ],
+   "alcance": "Título V. De la revisión de los actos en vía administrativa (arts. 106 a 126)",
+   "archivo": "Ley_39_2015_Titulo_V_Revision_y_Recursos",
+   "pie": "Ley 39/2015"
+  }
+ ],
+ "C009": [
+  {
+   "boe": "BOE-A-2015-10566",
+   "tramos": [
+    [
+     "ciii",
+     "cv"
+    ]
+   ],
+   "alcance": "Título preliminar, capítulos III (principios de la potestad sancionadora, arts. 25 a 31) y IV (responsabilidad patrimonial, arts. 32 a 37)",
+   "archivo": "Ley_40_2015_Sancionadora_y_Responsabilidad",
+   "pie": "Ley 40/2015"
+  }
+ ],
+ "C010": [
+  {
+   "boe": "BOE-A-1954-15431",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "Ley_Expropiacion_Forzosa_1954",
+   "pie": "Ley de Expropiación Forzosa"
+  }
+ ],
+ "C011": [
+  {
+   "boe": "BOE-A-2017-12902",
+   "tramos": [
+    [
+     "tp",
+     "ls"
+    ]
+   ],
+   "alcance": "Título preliminar y Libro primero (configuración general de la contratación del sector público)",
+   "archivo": "LCSP_Tit_Preliminar_y_Libro_I",
+   "pie": "Ley 9/2017 de Contratos"
+  }
+ ],
+ "C012": [
+  {
+   "boe": "BOE-A-2017-12902",
+   "tramos": [
+    [
+     "ls",
+     "lt"
+    ]
+   ],
+   "alcance": "Libro segundo. De los contratos de las Administraciones Públicas",
+   "archivo": "LCSP_Libro_II_Contratos_AAPP",
+   "pie": "Ley 9/2017 de Contratos"
+  }
+ ],
+ "C013": [
+  {
+   "boe": "BOE-A-2003-21614",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "Ley_47_2003_General_Presupuestaria",
+   "pie": "Ley General Presupuestaria"
+  }
+ ],
+ "C014": [
+  {
+   "boe": "BOE-A-2003-20977",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "Ley_38_2003_General_de_Subvenciones",
+   "pie": "Ley General de Subvenciones"
+  }
+ ],
+ "C015": [
+  {
+   "boe": "BOE-A-2015-11719",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "TREBEP_RDLeg_5_2015",
+   "pie": "TREBEP"
+  },
+  {
+   "boe": "BOE-A-1985-151",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "Ley_53_1984_Incompatibilidades",
+   "pie": "Ley 53/1984"
+  }
+ ],
+ "C016": [
+  {
+   "boe": "BOE-A-2018-16673",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "LO_3_2018_Proteccion_de_Datos",
+   "pie": "LO 3/2018"
+  },
+  {
+   "boe": "BOE-A-2013-12887",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "Ley_19_2013_Transparencia",
+   "pie": "Ley 19/2013"
+  }
+ ],
+ "C017": [
+  {
+   "boe": "BOE-A-2007-6115",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "LO_3_2007_Igualdad",
+   "pie": "LO 3/2007"
+  },
+  {
+   "boe": "BOE-A-2004-21760",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "LO_1_2004_Violencia_de_Genero",
+   "pie": "LO 1/2004"
+  },
+  {
+   "boe": "BOE-A-2022-11589",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "Ley_15_2022_Igualdad_de_Trato",
+   "pie": "Ley 15/2022"
+  },
+  {
+   "boe": "BOE-A-2023-5366",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "Ley_4_2023_Trans_y_LGTBI",
+   "pie": "Ley 4/2023"
+  },
+  {
+   "boe": "BOE-A-2013-12632",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RDLeg_1_2013_Discapacidad",
+   "pie": "RDLeg 1/2013"
+  },
+  {
+   "boe": "BOE-A-2006-21990",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "Ley_39_2006_Dependencia",
+   "pie": "Ley 39/2006"
+  }
+ ],
+ "E001": [
+  {
+   "boe": "BOE-A-2014-7877",
+   "tramos": [
+    [
+     "tpreliminar",
+     "tii"
+    ]
+   ],
+   "alcance": "Título preliminar y título I (arts. 1 a 55)",
+   "archivo": "LNM_Tit_Preliminar_y_Tit_I",
+   "pie": "Ley de Navegación Marítima"
+  }
+ ],
+ "E002": [
+  {
+   "boe": "BOE-A-2014-7877",
+   "tramos": [
+    [
+     "ci-2",
+     "cii-2"
+    ],
+    [
+     "s2",
+     "ciii-2"
+    ],
+    [
+     "ciii-2",
+     "cv-2"
+    ],
+    [
+     "tiii",
+     "tiv"
+    ]
+   ],
+   "alcance": "Título II: capítulo I, capítulo II sección 2.ª, capítulos III y IV; y título III",
+   "archivo": "LNM_Tit_II_y_Tit_III",
+   "pie": "Ley de Navegación Marítima"
+  }
+ ],
+ "E003": [
+  {
+   "boe": "BOE-A-2014-7877",
+   "tramos": [
+    [
+     "tiv",
+     "tvii"
+    ]
+   ],
+   "alcance": "Títulos IV, V y VI (arts. 188 a 391)",
+   "archivo": "LNM_Tit_IV_V_y_VI",
+   "pie": "Ley de Navegación Marítima"
+  }
+ ],
+ "E004": [
+  {
+   "boe": "BOE-A-2011-16467",
+   "tramos": [
+    [
+     "tpreliminar",
+     "lprimero"
+    ],
+    [
+     "ti",
+     "tii"
+    ],
+    [
+     "tiv",
+     "tvii"
+    ]
+   ],
+   "alcance": "Título preliminar; Libro primero, títulos I, IV, V y VI",
+   "archivo": "TRLPEMM_Tit_Preliminar_y_Libro_I",
+   "pie": "TRLPEMM"
+  }
+ ],
+ "E005": [
+  {
+   "boe": "BOE-A-2011-16467",
+   "tramos": [
+    [
+     "ti-2",
+     "tii-2"
+    ],
+    [
+     "ci-9",
+     "ciii-8"
+    ],
+    [
+     "civ-4",
+     "tiii-2"
+    ]
+   ],
+   "alcance": "Libro segundo: título I y título II, capítulos I, II y IV",
+   "archivo": "TRLPEMM_Libro_II_Marina_Mercante",
+   "pie": "TRLPEMM"
+  }
+ ],
+ "E006": [
+  {
+   "boe": "BOE-A-2011-16467",
+   "tramos": [
+    [
+     "ltercero",
+     "daprimera"
+    ]
+   ],
+   "alcance": "Libro tercero. Régimen de policía (títulos I a IV)",
+   "archivo": "TRLPEMM_Libro_III_Regimen_Policia",
+   "pie": "TRLPEMM"
+  }
+ ],
+ "E008": [
+  {
+   "boe": "BOE-A-1977-465",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "Ley_10_1977_Mar_Territorial",
+   "pie": "Ley 10/1977"
+  },
+  {
+   "boe": "BOE-A-1978-5340",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "Ley_15_1978_Zona_Economica",
+   "pie": "Ley 15/1978"
+  },
+  {
+   "boe": "BOE-A-2013-4049",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RD_236_2013_ZEE_Mediterraneo",
+   "pie": "RD 236/2013"
+  },
+  {
+   "boe": "BOE-A-1988-18762",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "Ley_22_1988_Costas",
+   "pie": "Ley de Costas"
+  }
+ ],
+ "E009": [
+  {
+   "boe": "BOE-A-2024-4865",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RD_253_2024_Estructura_MTMS",
+   "pie": "RD 253/2024"
+  },
+  {
+   "boe": "BOE-A-2007-10951",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RD_638_2007_Capitanias_Maritimas",
+   "pie": "RD 638/2007"
+  }
+ ],
+ "E010": [
+  {
+   "boe": "BOE-A-2011-16467",
+   "tramos": [
+    [
+     "ciii-8",
+     "civ-4"
+    ]
+   ],
+   "alcance": "Libro segundo, título II, capítulo III. Sociedad de Salvamento y Seguridad Marítima (arts. 267 a 277)",
+   "archivo": "TRLPEMM_SASEMAR",
+   "pie": "TRLPEMM"
+  }
+ ],
+ "E015": [
+  {
+   "boe": "BOE-A-2022-6047",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RD_269_2022_Titulos_Profesionales",
+   "pie": "RD 269/2022"
+  }
+ ],
+ "E018": [
+  {
+   "boe": "BOE-A-2014-1687",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RD_36_2014_Titulos_Pesqueros",
+   "pie": "RD 36/2014"
+  }
+ ],
+ "E021": [
+  {
+   "boe": "BOE-A-1995-21346",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RD_1561_1995_Jornadas_Especiales",
+   "pie": "RD 1561/1995"
+  },
+  {
+   "boe": "BOE-A-2002-12505",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RD_525_2002_Tiempo_Trabajo_Mar",
+   "pie": "RD 525/2002"
+  },
+  {
+   "boe": "BOE-A-1999-4527",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RD_258_1999_Salud_a_Bordo",
+   "pie": "RD 258/1999"
+  },
+  {
+   "boe": "BOE-A-2024-12121",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RD_505_2024_Reconocimientos_Medicos",
+   "pie": "RD 505/2024"
+  }
+ ],
+ "E022": [
+  {
+   "boe": "BOE-A-1989-19704",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RD_1027_1989_Abanderamiento",
+   "pie": "RD 1027/1989"
+  },
+  {
+   "boe": "BOE-A-1980-23701",
+   "tramos": [
+    [
+     "tpreliminar"
+    ]
+   ],
+   "alcance": "Texto íntegro",
+   "archivo": "RD_2335_1980_Bandera",
+   "pie": "RD 2335/1980"
+  }
+ ],
+ "E023": [
+  {
+   "boe": "BOE-A-2011-16467",
+   "tramos": [
+    [
+     "dadecimosexta",
+     "dadecimosexta"
+    ]
+   ],
+   "alcance": "Disposición adicional decimosexta. Registro Especial de Buques y Empresas Navieras",
+   "archivo": "TRLPEMM_DA16_Registro_Especial",
+   "pie": "TRLPEMM"
+  },
+  {
+   "boe": "BOE-A-1994-15794",
+   "tramos": [
+    [
+     "tvii",
+     "daprimera"
+    ]
+   ],
+   "alcance": "Título VII. Registro Especial de Buques y Empresas Navieras (REBECA)",
+   "archivo": "Ley_19_1994_Titulo_VII_REBECA",
+   "pie": "Ley 19/1994"
+  }
+ ]
+}
