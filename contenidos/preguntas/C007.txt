@@ -1,0 +1,422 @@
+# C007 · El procedimiento administrativo común
+# Fuentes: Ley 39/2015 consolidada (Títulos I, II y IV) y resumen C007.
+
+P: Según el artículo 4 de la Ley 39/2015, ¿quiénes se consideran interesados en el procedimiento?
++ Quienes lo promuevan como titulares de derechos o intereses legítimos, quienes tengan derechos que puedan resultar afectados y quienes, con intereses legítimos afectados, se personen antes de la resolución definitiva
+- Solo quienes inicien el procedimiento
+- Cualquier ciudadano, sin necesidad de interés
+- Solo las personas físicas mayores de edad
+E: Art. 4.1 de la Ley 39/2015.
+
+P: ¿Hasta cuándo pueden personarse en el procedimiento los titulares de intereses legítimos que puedan resultar afectados?
++ Mientras no haya recaído resolución definitiva
+- Solo en el plazo de diez días desde la iniciación
+- Hasta el trámite de audiencia
+- En cualquier momento, incluso tras la resolución
+E: Art. 4.1.c) de la Ley 39/2015.
+
+P: ¿Pueden ser titulares de intereses legítimos colectivos las asociaciones representativas de intereses económicos y sociales?
++ Sí, en los términos que la ley reconozca
+- No, solo las personas físicas
+- Solo si están inscritas en el Registro de Partidos Políticos
+- Solo si lo autoriza el órgano instructor
+E: Art. 4.2 de la Ley 39/2015.
+
+P: ¿Pueden actuar ante las Administraciones los menores de edad?
++ Sí, para el ejercicio y defensa de los derechos cuya actuación les permita el ordenamiento sin asistencia de quien ejerza la patria potestad, tutela o curatela
+- No, nunca
+- Solo a partir de los dieciséis años y en cualquier materia
+- Solo mediante representante voluntario
+E: Art. 3.b) de la Ley 39/2015.
+
+P: ¿Para qué actuaciones debe acreditarse la representación?
++ Para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos
+- Para cualquier actuación, incluidos los actos de mero trámite
+- Solo para interponer recursos contencioso-administrativos
+- No es necesario acreditarla nunca
+E: Art. 5.3 de la Ley 39/2015. Para los actos de mero trámite se presume.
+
+P: ¿Cuál de estos sujetos está obligado a relacionarse electrónicamente con las Administraciones?
++ Las personas jurídicas
+- Cualquier persona física mayor de edad
+- Los jubilados
+- Los menores de edad
+E: Art. 14.2 de la Ley 39/2015: también las entidades sin personalidad jurídica, los profesionales colegiados en el ejercicio de su actividad, sus representantes y los empleados públicos en los trámites por razón de su condición.
+
+P: ¿Pueden las personas físicas elegir si se relacionan electrónicamente con la Administración?
++ Sí, salvo que estén obligadas a hacerlo, y pueden cambiar de medio en cualquier momento
+- No, todas están obligadas a relacionarse electrónicamente
+- Solo al iniciar el procedimiento, sin poder cambiar después
+- Solo si lo autoriza el órgano competente
+E: Art. 14.1 de la Ley 39/2015.
+
+P: ¿Cuál es el plazo máximo para resolver cuando la norma reguladora del procedimiento no lo fija?
++ Tres meses
+- Seis meses
+- Un mes
+- Diez días
+E: Art. 21.3 de la Ley 39/2015.
+
+P: ¿Puede la norma reguladora de un procedimiento fijar un plazo máximo de resolución superior a seis meses?
++ Solo si lo establece una norma con rango de ley o lo prevé el Derecho de la Unión Europea
+- Sí, cualquier reglamento
+- No, nunca
+- Sí, mediante orden ministerial
+E: Art. 21.2 de la Ley 39/2015.
+
+P: En los procedimientos iniciados a solicitud del interesado, ¿desde cuándo se cuenta el plazo máximo para resolver?
++ Desde la fecha en que la solicitud tuvo entrada en el registro electrónico de la Administración competente para tramitarla
+- Desde la fecha de firma de la solicitud
+- Desde el acuerdo de admisión a trámite
+- Desde la notificación del primer acto de instrucción
+E: Art. 21.3.b) de la Ley 39/2015. En los iniciados de oficio se cuenta desde el acuerdo de iniciación.
+
+P: ¿En qué supuestos NO existe obligación de dictar resolución expresa?
++ En la terminación por pacto o convenio y en los procedimientos sometidos solo a declaración responsable o comunicación
+- En todos los procedimientos iniciados de oficio
+- Cuando el interesado no lo pida expresamente
+- En los procedimientos sancionadores
+E: Art. 21.1 de la Ley 39/2015.
+
+P: ¿Cuál es la regla general del silencio en los procedimientos iniciados a solicitud del interesado?
++ El silencio es estimatorio, salvo que una norma con rango de ley, del Derecho de la Unión o del Derecho internacional disponga lo contrario
+- El silencio es siempre desestimatorio
+- El silencio no produce efectos
+- El silencio es estimatorio solo en materia de subvenciones
+E: Art. 24.1 de la Ley 39/2015.
+
+P: ¿Cuál de estos procedimientos tiene silencio desestimatorio por disposición del artículo 24.1?
++ Los procedimientos de responsabilidad patrimonial de las Administraciones
+- Las solicitudes de licencia de actividad inocua
+- Las solicitudes de certificados de empadronamiento
+- Las solicitudes de información de carácter general
+E: Art. 24.1: derecho de petición, transferencia de facultades sobre el dominio o servicio público, actividades que puedan dañar el medio ambiente, responsabilidad patrimonial, impugnación de actos y revisión de oficio a solicitud del interesado.
+
+P: Si se interpone recurso de alzada contra la desestimación por silencio de una solicitud y tampoco se resuelve, ¿qué sentido tiene el silencio del recurso?
++ Estimatorio, si el órgano no dicta y notifica resolución expresa en plazo
+- Desestimatorio
+- Carece de efectos
+- Se archiva el procedimiento
+E: Art. 24.1, párrafo tercero, de la Ley 39/2015.
+
+P: ¿Qué naturaleza tiene la estimación por silencio administrativo?
++ La de acto administrativo finalizador del procedimiento
+- La de mera ficción procesal para recurrir
+- La de acto de trámite
+- La de presunción revocable libremente
+E: Art. 24.2 de la Ley 39/2015. La desestimación por silencio solo permite interponer el recurso procedente.
+
+P: En caso de estimación por silencio, ¿cómo puede ser la resolución expresa posterior?
++ Solo confirmatoria de la estimación
+- Desestimatoria, si la Administración lo motiva
+- De cualquier sentido
+- No puede dictarse resolución posterior
+E: Art. 24.3.a) de la Ley 39/2015. En caso de desestimación por silencio, la resolución posterior se dicta sin vinculación al sentido del silencio.
+
+P: ¿Cómo pueden acreditarse los actos producidos por silencio administrativo?
++ Por cualquier medio de prueba admitido en Derecho, incluido el certificado del silencio producido
+- Solo mediante sentencia judicial
+- Solo mediante declaración jurada del interesado
+- No pueden acreditarse
+E: Art. 24.4: el certificado se expide de oficio por el órgano competente en el plazo de quince días.
+
+P: En un procedimiento sancionador iniciado de oficio, ¿qué efecto tiene el vencimiento del plazo máximo sin resolución expresa?
++ La caducidad del procedimiento
+- La estimación por silencio de las alegaciones
+- La imposición automática de la sanción
+- La prescripción de la infracción
+E: Art. 25.1.b) de la Ley 39/2015. La caducidad no produce por sí sola la prescripción de la infracción.
+
+P: En un procedimiento iniciado de oficio del que pudiera derivarse el reconocimiento de derechos, ¿qué efecto tiene el vencimiento del plazo?
++ Los interesados que hubieren comparecido pueden entender desestimadas sus pretensiones
+- Se entienden estimadas las pretensiones
+- Se produce la caducidad
+- El procedimiento queda en suspenso indefinidamente
+E: Art. 25.1.a) de la Ley 39/2015.
+
+P: Cuando los plazos se señalan por días, ¿cómo se computan, salvo disposición en contrario?
++ Son días hábiles, excluidos los sábados, domingos y festivos
+- Son días naturales
+- Son días hábiles, excluidos solo los domingos y festivos
+- Se excluyen solo los festivos nacionales
+E: Art. 30.2 de la Ley 39/2015.
+
+P: ¿Desde cuándo se cuentan los plazos expresados en días?
++ Desde el día siguiente a aquel en que tenga lugar la notificación o publicación del acto
+- Desde el mismo día de la notificación
+- Desde el día en que se dictó el acto
+- Desde el segundo día hábil tras la notificación
+E: Art. 30.3 de la Ley 39/2015.
+
+P: Si un plazo se fija en meses y en el mes de vencimiento no hay día equivalente al de inicio del cómputo, ¿cuándo expira?
++ El último día del mes
+- El primer día del mes siguiente
+- El día hábil anterior
+- A los treinta días naturales
+E: Art. 30.4 de la Ley 39/2015.
+
+P: ¿Cuál es la duración máxima de un plazo expresado en horas?
++ Veinticuatro horas; si es mayor, se expresa en días
+- Cuarenta y ocho horas
+- Setenta y dos horas
+- No tiene límite
+E: Art. 30.1 de la Ley 39/2015.
+
+P: ¿Qué ocurre si el último día de un plazo es inhábil?
++ Se entiende prorrogado al primer día hábil siguiente
+- El plazo vence ese mismo día
+- El plazo vence el día hábil anterior
+- Se abre un nuevo plazo completo
+E: Art. 30.5 de la Ley 39/2015.
+
+P: ¿Hasta cuánto puede ampliarse un plazo administrativo según el artículo 32?
++ Hasta la mitad del plazo inicial, si las circunstancias lo aconsejan y no se perjudican derechos de tercero
+- Hasta el doble del plazo inicial
+- Sin límite, a juicio del órgano
+- Hasta un mes, en todo caso
+E: Art. 32.1 de la Ley 39/2015. Contra el acuerdo de ampliación no cabe recurso.
+
+P: ¿Cuándo puede acordarse la tramitación de urgencia de un procedimiento?
++ Cuando razones de interés público lo aconsejen
+- Siempre que lo pida el interesado
+- Solo en procedimientos sancionadores
+- Solo si lo autoriza el Consejo de Ministros
+E: Art. 33.1: se reducen a la mitad los plazos del procedimiento ordinario, salvo los de presentación de solicitudes y recursos.
+
+P: ¿De qué formas puede iniciarse un procedimiento administrativo?
++ De oficio o a solicitud del interesado
+- Solo de oficio
+- Solo a solicitud del interesado
+- Solo por denuncia
+E: Art. 54 de la Ley 39/2015.
+
+P: ¿Cuál de estas NO es una forma de iniciación de oficio prevista en el artículo 58?
++ La solicitud del interesado
+- La propia iniciativa del órgano competente
+- La orden superior
+- La denuncia
+E: Art. 58: propia iniciativa, orden superior, petición razonada de otros órganos o denuncia.
+
+P: ¿Convierte la denuncia al denunciante en interesado en el procedimiento?
++ No, por sí sola no le confiere la condición de interesado
+- Sí, siempre
+- Sí, si la denuncia es anónima
+- Solo si lo acuerda el instructor
+E: Art. 62.5 de la Ley 39/2015.
+
+P: ¿Qué puede acordar el órgano competente antes de iniciar un procedimiento?
++ Un período de información o actuaciones previas para conocer las circunstancias del caso
+- La imposición de una sanción provisional
+- La resolución anticipada del procedimiento
+- La suspensión de los derechos del interesado
+E: Art. 55 de la Ley 39/2015.
+
+P: ¿Qué requisito exige la adopción de medidas provisionales una vez iniciado el procedimiento?
++ Que sean necesarias para asegurar la eficacia de la resolución, con elementos de juicio suficientes y respetando la proporcionalidad
+- Que las pida el interesado
+- Que lo autorice un juez en todo caso
+- Que el procedimiento sea sancionador
+E: Art. 56 de la Ley 39/2015.
+
+P: Si una solicitud de iniciación no reúne los requisitos exigidos, ¿qué plazo se concede para subsanarla?
++ Diez días, con indicación de que, si no lo hace, se le tendrá por desistido
+- Quince días, con advertencia de caducidad
+- Cinco días, con archivo inmediato
+- Un mes, sin consecuencias
+E: Art. 68.1 de la Ley 39/2015. Salvo en procedimientos selectivos o de concurrencia competitiva, puede ampliarse hasta cinco días.
+
+P: ¿Qué es una declaración responsable?
++ Un documento en el que el interesado manifiesta bajo su responsabilidad que cumple los requisitos exigidos para ejercer un derecho o una actividad
+- Una solicitud de autorización previa
+- Un recurso administrativo
+- Una denuncia firmada
+E: Art. 69.1 de la Ley 39/2015.
+
+P: ¿Desde cuándo permite la declaración responsable ejercer el derecho o iniciar la actividad?
++ Desde el día de su presentación, sin perjuicio de las facultades de comprobación de la Administración
+- Desde que la Administración la apruebe
+- Desde su publicación en el BOE
+- A los tres meses de su presentación
+E: Art. 69.3 de la Ley 39/2015.
+
+P: ¿Cuál de estos lugares es válido para presentar documentos dirigidos a la Administración?
++ Las oficinas de correos, en la forma reglamentariamente establecida
+- Cualquier comercio autorizado
+- El domicilio del funcionario instructor
+- Las notarías, exclusivamente
+E: Art. 16.4 de la Ley 39/2015: también el registro electrónico, las representaciones diplomáticas y consulares y las oficinas de asistencia en materia de registros.
+
+P: ¿Cabe recurso contra el acuerdo de acumulación de procedimientos?
++ No
+- Sí, recurso de alzada
+- Sí, recurso de reposición
+- Sí, recurso extraordinario de revisión
+E: Art. 57 de la Ley 39/2015.
+
+P: ¿Qué principio rige el impulso del procedimiento según el artículo 71?
++ Se impulsa de oficio en todos sus trámites y a través de medios electrónicos
+- Solo a instancia de parte
+- Solo a instancia del superior jerárquico
+- Por sorteo de los expedientes
+E: Art. 71.1 de la Ley 39/2015. En el despacho de expedientes se guarda el orden riguroso de incoación en asuntos de homogénea naturaleza (art. 71.2).
+
+P: ¿Qué plazo tienen los interesados para cumplimentar los trámites que les correspondan, salvo que la norma fije otro?
++ Diez días desde la notificación del acto
+- Cinco días
+- Quince días
+- Un mes
+E: Art. 73.1 de la Ley 39/2015.
+
+P: ¿Cuándo pueden los interesados aducir alegaciones y aportar documentos?
++ En cualquier momento del procedimiento anterior al trámite de audiencia
+- Solo en el escrito de iniciación
+- Solo en el trámite de audiencia
+- Después de la propuesta de resolución
+E: Art. 76.1 de la Ley 39/2015.
+
+P: ¿Qué duración tiene el período de prueba ordinario?
++ No superior a treinta días ni inferior a diez
+- Entre cinco y quince días
+- Exactamente veinte días
+- Hasta tres meses
+E: Art. 77.2 de la Ley 39/2015. Puede acordarse un período extraordinario de hasta diez días.
+
+P: ¿Puede el instructor rechazar las pruebas propuestas por los interesados?
++ Solo cuando sean manifiestamente improcedentes o innecesarias, mediante resolución motivada
+- Sí, libremente y sin motivación
+- No, nunca
+- Solo si lo autoriza el superior jerárquico
+E: Art. 77.3 de la Ley 39/2015.
+
+P: Salvo disposición expresa en contrario, ¿qué carácter tienen los informes?
++ Facultativos y no vinculantes
+- Preceptivos y vinculantes
+- Preceptivos y no vinculantes
+- Facultativos y vinculantes
+E: Art. 80.1 de la Ley 39/2015.
+
+P: ¿En qué plazo deben emitirse los informes, salvo disposición que permita o exija otro?
++ Diez días
+- Quince días
+- Un mes
+- Tres días
+E: Art. 80.2 de la Ley 39/2015.
+
+P: Si no se emite un informe en plazo, ¿qué puede hacerse?
++ Proseguir las actuaciones, salvo que sea un informe preceptivo, en cuyo caso puede suspenderse el plazo para resolver
+- Archivar el procedimiento
+- Entender el informe favorable en todo caso
+- Anular lo actuado
+E: Art. 80.3 de la Ley 39/2015, en relación con el art. 22.1.d).
+
+P: ¿Cuándo se celebra el trámite de audiencia?
++ Instruido el procedimiento, inmediatamente antes de redactar la propuesta de resolución
+- Al inicio del procedimiento
+- Después de dictar la resolución
+- Solo si lo pide el interesado
+E: Art. 82.1 de la Ley 39/2015. Es anterior al informe jurídico o al dictamen del Consejo de Estado.
+
+P: ¿Qué plazo tienen los interesados para alegar en el trámite de audiencia?
++ No inferior a diez días ni superior a quince
+- Entre cinco y diez días
+- Veinte días
+- Un mes
+E: Art. 82.2 de la Ley 39/2015.
+
+P: ¿Cuándo puede prescindirse del trámite de audiencia?
++ Cuando no figuren ni vayan a tenerse en cuenta otros hechos, alegaciones o pruebas que los aducidos por el interesado
+- Siempre que el procedimiento sea urgente
+- Cuando el interesado no haya presentado alegaciones previas
+- Nunca
+E: Art. 82.4 de la Ley 39/2015.
+
+P: ¿Cuál es el plazo mínimo para formular alegaciones en el período de información pública?
++ Veinte días
+- Diez días
+- Quince días
+- Un mes
+E: Art. 83.2 de la Ley 39/2015.
+
+P: ¿Confiere la comparecencia en el trámite de información pública la condición de interesado?
++ No, por sí misma no la confiere
+- Sí, siempre
+- Sí, si se presentan alegaciones
+- Solo a las personas jurídicas
+E: Art. 83.3 de la Ley 39/2015.
+
+P: ¿Cuál de estas NO es una forma de terminación del procedimiento según el artículo 84?
++ La avocación
+- La resolución
+- El desistimiento
+- La declaración de caducidad
+E: Art. 84.1: resolución, desistimiento, renuncia al derecho y declaración de caducidad. También la imposibilidad material de continuarlo por causas sobrevenidas (art. 84.2).
+
+P: ¿Qué diferencia hay entre el desistimiento y la renuncia?
++ El desistimiento abandona la solicitud y permite volver a presentarla; la renuncia abandona el derecho mismo
+- Son lo mismo
+- La renuncia solo cabe en procedimientos de oficio
+- El desistimiento exige autorización judicial
+E: Art. 94 de la Ley 39/2015. La renuncia solo procede cuando no esté prohibida por el ordenamiento.
+
+P: Si la solicitud la formularon varios interesados, ¿a quién afecta el desistimiento?
++ Solo a quienes lo hayan formulado
+- A todos los interesados
+- A ninguno, hasta que desistan todos
+- Al primero que firmó la solicitud
+E: Art. 94.2 de la Ley 39/2015.
+
+P: ¿Qué advertencia hace la Administración cuando un procedimiento iniciado a solicitud del interesado se paraliza por causa imputable a este?
++ Que, transcurridos tres meses, se producirá la caducidad
+- Que, transcurrido un mes, se archivará sin más
+- Que, transcurridos seis meses, se entenderá desistido
+- Que se le impondrá una multa coercitiva
+E: Art. 95.1 de la Ley 39/2015.
+
+P: ¿Produce la caducidad, por sí sola, la prescripción de las acciones?
++ No, aunque los procedimientos caducados no interrumpen el plazo de prescripción
+- Sí, siempre
+- Solo en procedimientos sancionadores
+- Solo si lo declara la resolución
+E: Art. 95.3 de la Ley 39/2015.
+
+P: ¿Puede acordarse la caducidad por la simple inactividad del interesado en un trámite no indispensable para resolver?
++ No; solo pierde su derecho a ese trámite
+- Sí, en todo caso
+- Sí, si han pasado diez días
+- Solo en procedimientos de concurrencia competitiva
+E: Art. 95.2 de la Ley 39/2015.
+
+P: ¿Qué cuestiones debe decidir la resolución que pone fin al procedimiento?
++ Todas las planteadas por los interesados y las derivadas del procedimiento
+- Solo las planteadas en la solicitud inicial
+- Solo las que el órgano considere relevantes
+- Solo las que hayan sido informadas
+E: Art. 88.1 de la Ley 39/2015, el principio de congruencia.
+
+P: En los procedimientos iniciados a solicitud del interesado, ¿qué límite tiene la resolución?
++ Debe ser congruente con las peticiones del interesado, sin agravar su situación inicial
+- Puede agravar libremente la situación del interesado
+- Debe estimar siempre la solicitud
+- No puede pronunciarse sobre cuestiones conexas
+E: Art. 88.2 de la Ley 39/2015, sin perjuicio de iniciar de oficio un nuevo procedimiento.
+
+P: ¿Puede la Administración abstenerse de resolver alegando silencio, oscuridad o insuficiencia de los preceptos legales?
++ No
+- Sí, motivadamente
+- Sí, si lo autoriza el superior jerárquico
+- Sí, en procedimientos iniciados de oficio
+E: Art. 88.5 de la Ley 39/2015, aunque podrá resolver la inadmisión de solicitudes de reconocimiento de derechos no previstos.
+
+P: ¿Pueden las Administraciones terminar un procedimiento mediante acuerdos, pactos o convenios con los interesados?
++ Sí, siempre que no sean contrarios al ordenamiento ni versen sobre materias no susceptibles de transacción
+- No, nunca
+- Solo en materia sancionadora
+- Solo con autorización del Consejo de Estado
+E: Art. 86.1 de la Ley 39/2015.
+
+P: ¿Cuál es el plazo para resolver en la tramitación simplificada, salvo que reste menos para la ordinaria?
++ Treinta días
+- Diez días
+- Tres meses
+- Seis meses
+E: Art. 96.6 de la Ley 39/2015.
