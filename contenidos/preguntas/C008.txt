@@ -1,0 +1,387 @@
+# C008 · Invalidez, revisión de oficio, recursos y jurisdicción contencioso-administrativa
+# Fuentes: Ley 39/2015 consolidada (arts. 47-52 y 106-126), Ley 29/1998 (LJCA) y resumen C008.
+
+P: ¿Cuál de estos actos es nulo de pleno derecho según el artículo 47.1 de la Ley 39/2015?
++ El dictado por órgano manifiestamente incompetente por razón de la materia o del territorio
+- El que incurre en desviación de poder
+- El que tiene un defecto de forma que no causa indefensión
+- El dictado fuera de plazo
+E: Art. 47.1.b). La incompetencia jerárquica no es causa de nulidad, sino de anulabilidad convalidable.
+
+P: ¿Qué actos son nulos por lesionar derechos?
++ Los que lesionen los derechos y libertades susceptibles de amparo constitucional
+- Los que lesionen cualquier derecho subjetivo
+- Los que lesionen intereses económicos de terceros
+- Los que lesionen derechos reconocidos en reglamentos
+E: Art. 47.1.a) de la Ley 39/2015: son los derechos de los arts. 14 a 29 y 30.2 CE.
+
+P: ¿Es nulo un acto dictado prescindiendo total y absolutamente del procedimiento legalmente establecido?
++ Sí, es nulo de pleno derecho
+- No, es anulable
+- No, es solo una irregularidad no invalidante
+- Solo si lo declara un juez penal
+E: Art. 47.1.e) de la Ley 39/2015, que también incluye la infracción de las reglas esenciales para la formación de la voluntad de los órganos colegiados.
+
+P: ¿Cuál de estos NO es un supuesto de nulidad del artículo 47.1?
++ La desviación de poder
+- El contenido imposible
+- El acto constitutivo de infracción penal
+- El acto presunto contrario al ordenamiento por el que se adquieren facultades careciendo de los requisitos esenciales
+E: La desviación de poder es causa de anulabilidad (art. 48.1).
+
+P: ¿Puede una ley establecer otros supuestos de nulidad de pleno derecho?
++ Sí, cualquier norma con rango de ley puede establecerlos expresamente
+- No, la lista del artículo 47 es cerrada
+- Sí, también un reglamento
+- Solo una ley orgánica
+E: Art. 47.1.g) de la Ley 39/2015.
+
+P: ¿Qué disposiciones administrativas son nulas de pleno derecho según el artículo 47.2?
++ Las que vulneren la Constitución, las leyes u otras disposiciones de rango superior, regulen materias reservadas a la ley o establezcan la retroactividad de disposiciones sancionadoras no favorables
+- Solo las que vulneren la Constitución
+- Las que no hayan sido informadas por la Secretaría General Técnica
+- Las publicadas fuera de plazo
+E: Art. 47.2 de la Ley 39/2015. Las disposiciones generales solo pueden ser nulas, nunca anulables.
+
+P: ¿Cuál es la regla general de invalidez de los actos administrativos?
++ La anulabilidad: son anulables los actos que incurran en cualquier infracción del ordenamiento, incluso la desviación de poder
+- La nulidad de pleno derecho
+- La inexistencia
+- La validez, salvo declaración judicial
+E: Art. 48.1 de la Ley 39/2015.
+
+P: ¿Cuándo determina el defecto de forma la anulabilidad del acto?
++ Solo cuando el acto carezca de los requisitos formales indispensables para alcanzar su fin o dé lugar a indefensión
+- Siempre
+- Nunca
+- Solo si el acto es sancionador
+E: Art. 48.2 de la Ley 39/2015.
+
+P: ¿Qué efecto tiene realizar una actuación administrativa fuera del tiempo establecido?
++ Solo implica la anulabilidad cuando así lo imponga la naturaleza del término o plazo
+- Siempre la nulidad de pleno derecho
+- Siempre la anulabilidad
+- La caducidad automática del procedimiento
+E: Art. 48.3 de la Ley 39/2015.
+
+P: ¿Implica la nulidad de un acto la de los sucesivos en el procedimiento?
++ No, si los sucesivos son independientes del primero
+- Sí, siempre
+- Solo si son actos de trámite
+- Solo si lo decide el interesado
+E: Art. 49.1 de la Ley 39/2015.
+
+P: ¿Qué técnica permite que un acto nulo o anulable que reúne los elementos de otro distinto produzca los efectos de este?
++ La conversión
+- La convalidación
+- La conservación
+- La revocación
+E: Art. 50 de la Ley 39/2015.
+
+P: ¿Qué actos pueden ser convalidados por la Administración?
++ Los actos anulables, subsanando sus vicios
+- Los actos nulos de pleno derecho
+- Solo los actos firmes
+- Cualquier acto, nulo o anulable
+E: Art. 52.1 de la Ley 39/2015. La convalidación produce efecto desde su fecha, salvo retroactividad del art. 39.3.
+
+P: ¿Qué dispone el órgano que declara la nulidad o anula unas actuaciones respecto de los actos y trámites no afectados?
++ Su conservación, si su contenido se hubiera mantenido igual de no haberse cometido la infracción
+- Su anulación conjunta
+- Su remisión al Consejo de Estado
+- Su repetición obligatoria
+E: Art. 51 de la Ley 39/2015.
+
+P: ¿Cuándo puede la Administración declarar de oficio la nulidad de un acto administrativo?
++ En cualquier momento, previo dictamen favorable del Consejo de Estado u órgano consultivo autonómico, si el acto puso fin a la vía administrativa o no fue recurrido en plazo
+- Solo en el plazo de cuatro años
+- Solo mediante sentencia judicial
+- En el plazo de un mes desde su notificación
+E: Art. 106.1 de la Ley 39/2015.
+
+P: ¿Qué carácter debe tener el dictamen del Consejo de Estado en la revisión de oficio de actos nulos?
++ Favorable
+- Meramente facultativo
+- Preceptivo pero no vinculante
+- No es necesario
+E: Art. 106.1 de la Ley 39/2015.
+
+P: ¿Puede el órgano competente inadmitir una solicitud de revisión de oficio sin pedir dictamen del Consejo de Estado?
++ Sí, cuando no se base en causas del artículo 47.1, carezca manifiestamente de fundamento o se hayan desestimado en cuanto al fondo solicitudes sustancialmente iguales
+- No, nunca
+- Solo si lo autoriza el Ministro
+- Sí, siempre que lo considere oportuno
+E: Art. 106.3 de la Ley 39/2015.
+
+P: ¿Qué ocurre si en un procedimiento de revisión de oficio iniciado de oficio transcurren seis meses sin resolución?
++ Se produce su caducidad
+- Se entiende declarada la nulidad
+- Se entiende desestimada la nulidad sin más efectos
+- Se remite automáticamente al juez
+E: Art. 106.5 de la Ley 39/2015. Si se inició a solicitud de interesado, puede entenderse desestimada.
+
+P: ¿Cómo puede la Administración obtener la anulación de un acto favorable anulable?
++ Declarándolo lesivo para el interés público e impugnándolo ante el orden contencioso-administrativo
+- Revocándolo libremente
+- Declarando su nulidad de oficio
+- Mediante recurso de alzada ante su superior
+E: Art. 107.1 de la Ley 39/2015.
+
+P: ¿En qué plazo debe adoptarse la declaración de lesividad?
++ Antes de que transcurran cuatro años desde que se dictó el acto
+- En cualquier momento
+- En el plazo de un año
+- En el plazo de dos meses
+E: Art. 107.2 de la Ley 39/2015. Exige audiencia previa de los interesados.
+
+P: ¿Es recurrible la declaración de lesividad?
++ No, aunque puede notificarse a los interesados a efectos informativos
+- Sí, en alzada
+- Sí, en reposición
+- Sí, ante el Tribunal Constitucional
+E: Art. 107.2 de la Ley 39/2015.
+
+P: ¿Qué ocurre si transcurren seis meses desde la iniciación del procedimiento de lesividad sin declararla?
++ Se produce la caducidad del procedimiento
+- Se entiende declarada la lesividad
+- Se amplía el plazo otros seis meses
+- Se archiva y el acto se declara nulo
+E: Art. 107.3 de la Ley 39/2015.
+
+P: ¿Qué actos puede revocar la Administración mientras no haya transcurrido el plazo de prescripción?
++ Sus actos de gravamen o desfavorables, si la revocación no es dispensa no permitida ni contraria a la igualdad, al interés público o al ordenamiento
+- Sus actos favorables, libremente
+- Cualquier acto firme
+- Solo los actos nulos
+E: Art. 109.1 de la Ley 39/2015.
+
+P: ¿Cuándo pueden rectificarse los errores materiales, de hecho o aritméticos?
++ En cualquier momento, de oficio o a instancia de los interesados
+- Solo en el plazo de un mes
+- Solo mediante recurso de reposición
+- Solo con dictamen del Consejo de Estado
+E: Art. 109.2 de la Ley 39/2015.
+
+P: ¿Qué límites tienen las facultades de revisión?
++ No pueden ejercerse cuando, por prescripción, tiempo transcurrido u otras circunstancias, resulte contrario a la equidad, la buena fe, el derecho de los particulares o las leyes
+- No tienen límite alguno
+- Solo pueden ejercerse durante un año
+- Solo pueden ejercerse con autorización judicial
+E: Art. 110 de la Ley 39/2015.
+
+P: ¿Qué actos de trámite son recurribles en vía administrativa?
++ Los que deciden directa o indirectamente el fondo, determinan la imposibilidad de continuar, producen indefensión o perjuicio irreparable
+- Todos los actos de trámite
+- Ninguno
+- Solo los informes preceptivos
+E: Art. 112.1 de la Ley 39/2015, los llamados actos de trámite cualificados.
+
+P: ¿Cabe recurso en vía administrativa contra las disposiciones administrativas de carácter general?
++ No
+- Sí, recurso de alzada
+- Sí, recurso potestativo de reposición
+- Sí, recurso extraordinario de revisión
+E: Art. 112.3 de la Ley 39/2015: solo cabe recurso contencioso-administrativo.
+
+P: ¿Cuál de estas resoluciones pone fin a la vía administrativa?
++ La resolución de un recurso de alzada
+- La resolución de un Director general con superior jerárquico
+- Un acto de trámite no cualificado
+- Una propuesta de resolución
+E: Art. 114.1 de la Ley 39/2015, junto con, entre otras, las de órganos sin superior jerárquico y las de responsabilidad patrimonial.
+
+P: ¿Impide la tramitación de un recurso el error en su calificación por el recurrente?
++ No, siempre que se deduzca su verdadero carácter
+- Sí, lo hace inadmisible
+- Sí, salvo que lo subsane en diez días
+- Solo en el recurso de alzada
+E: Art. 115.2 de la Ley 39/2015.
+
+P: ¿Suspende la interposición de un recurso la ejecución del acto impugnado?
++ No, salvo que una disposición establezca lo contrario
+- Sí, siempre
+- Sí, si el acto es favorable
+- Sí, durante un mes
+E: Art. 117.1 de la Ley 39/2015. El órgano puede suspenderla si la ejecución causa perjuicios de imposible o difícil reparación o el recurso se funda en una causa de nulidad.
+
+P: Si se pide la suspensión del acto recurrido y no se resuelve en un mes desde la solicitud, ¿qué ocurre?
++ La ejecución se entiende suspendida
+- La suspensión se entiende denegada
+- El recurso se entiende estimado
+- El recurso se archiva
+E: Art. 117.3 de la Ley 39/2015.
+
+P: ¿Puede la resolución de un recurso empeorar la situación inicial del recurrente?
++ No, la resolución no puede agravar su situación inicial
+- Sí, siempre
+- Sí, si lo pide otro interesado
+- Sí, en los recursos de alzada
+E: Art. 119.3 de la Ley 39/2015, la prohibición de reformatio in peius.
+
+P: ¿Contra qué actos procede el recurso de alzada?
++ Contra las resoluciones y actos de trámite cualificados que no pongan fin a la vía administrativa
+- Contra los actos que ponen fin a la vía administrativa
+- Contra las disposiciones generales
+- Contra los actos firmes
+E: Art. 121.1 de la Ley 39/2015.
+
+P: ¿Ante quién se resuelve el recurso de alzada?
++ Ante el órgano superior jerárquico del que dictó el acto
+- Ante el mismo órgano que lo dictó
+- Ante el juez de lo contencioso
+- Ante el Consejo de Estado
+E: Art. 121.1. Puede interponerse ante el órgano que lo dictó o ante el competente para resolverlo (art. 121.2).
+
+P: ¿Cuál es el plazo para interponer recurso de alzada contra un acto expreso?
++ Un mes
+- Dos meses
+- Quince días
+- Tres meses
+E: Art. 122.1 de la Ley 39/2015. Si el acto no es expreso, puede interponerse en cualquier momento desde que se producen los efectos del silencio.
+
+P: ¿Cuál es el plazo máximo para resolver y notificar el recurso de alzada?
++ Tres meses
+- Un mes
+- Seis meses
+- Dos meses
+E: Art. 122.2 de la Ley 39/2015. Transcurrido, puede entenderse desestimado, salvo el supuesto del art. 24.1, tercer párrafo.
+
+P: ¿Cabe algún otro recurso administrativo contra la resolución de un recurso de alzada?
++ Solo el recurso extraordinario de revisión, en sus casos
+- Sí, el recurso de reposición
+- Sí, un segundo recurso de alzada
+- No cabe ninguno, ni siquiera el extraordinario de revisión
+E: Art. 122.3 de la Ley 39/2015.
+
+P: ¿Qué carácter tiene el recurso de reposición?
++ Potestativo, contra actos que ponen fin a la vía administrativa
+- Obligatorio antes de acudir a la vía judicial
+- Extraordinario, solo por causas tasadas
+- Jerárquico, ante el superior
+E: Art. 123.1 de la Ley 39/2015: se interpone ante el mismo órgano que dictó el acto o se acude directamente a la vía contencioso-administrativa.
+
+P: ¿Puede interponerse recurso contencioso-administrativo mientras no se haya resuelto un recurso de reposición interpuesto?
++ No, hasta que se resuelva expresamente o se produzca su desestimación presunta
+- Sí, en cualquier momento
+- Sí, si han pasado diez días
+- Solo si el acto es sancionador
+E: Art. 123.2 de la Ley 39/2015.
+
+P: ¿Cuál es el plazo para resolver y notificar el recurso de reposición?
++ Un mes
+- Tres meses
+- Quince días
+- Dos meses
+E: Art. 124.2 de la Ley 39/2015. El plazo para interponerlo contra acto expreso también es de un mes.
+
+P: ¿Cabe un nuevo recurso de reposición contra la resolución de un recurso de reposición?
++ No
+- Sí, una sola vez
+- Sí, si aparecen nuevos documentos
+- Sí, ante el superior jerárquico
+E: Art. 124.3 de la Ley 39/2015.
+
+P: ¿Contra qué actos procede el recurso extraordinario de revisión?
++ Contra los actos firmes en vía administrativa
+- Contra cualquier acto de trámite
+- Contra las disposiciones generales
+- Contra los actos aún recurribles en alzada
+E: Art. 125.1 de la Ley 39/2015. Se interpone ante el mismo órgano que dictó el acto, que también lo resuelve.
+
+P: ¿Cuál de estas es una causa del recurso extraordinario de revisión?
++ Que aparezcan documentos de valor esencial que, aunque posteriores, evidencien el error de la resolución
+- Que el interesado no esté de acuerdo con la valoración de la prueba
+- Que haya cambiado la jurisprudencia
+- Que el acto se dictara fuera de plazo
+E: Art. 125.1.b) de la Ley 39/2015. Las demás causas son el error de hecho, los documentos o testimonios declarados falsos y la conducta punible declarada por sentencia firme.
+
+P: ¿Cuál es el plazo para interponer el recurso extraordinario de revisión por error de hecho que resulte de los propios documentos del expediente?
++ Cuatro años desde la notificación de la resolución
+- Tres meses
+- Un mes
+- Un año
+E: Art. 125.2 de la Ley 39/2015. En los demás casos, el plazo es de tres meses desde que se conocieron los documentos o la sentencia quedó firme.
+
+P: ¿Qué ley regula la jurisdicción contencioso-administrativa?
++ La Ley 29/1998, de 13 de julio
+- La Ley 39/2015, de 1 de octubre
+- La Ley Orgánica 6/1985, del Poder Judicial, en exclusiva
+- La Ley 1/2000, de Enjuiciamiento Civil
+E: Ley 29/1998, reguladora de la Jurisdicción Contencioso-administrativa (LJCA).
+
+P: ¿Cuál de estos NO es un órgano del orden jurisdiccional contencioso-administrativo?
++ Los Juzgados de Primera Instancia
+- Los Juzgados de lo Contencioso-administrativo
+- La Sala de lo Contencioso-administrativo de la Audiencia Nacional
+- La Sala Tercera del Tribunal Supremo
+E: Art. 6 LJCA: Juzgados de lo Contencioso-administrativo, Juzgados Centrales, Salas de los Tribunales Superiores de Justicia, Sala de la Audiencia Nacional y Sala Tercera del Tribunal Supremo.
+
+P: ¿Qué Sala del Tribunal Supremo conoce del orden contencioso-administrativo?
++ La Sala Tercera
+- La Sala Primera
+- La Sala Segunda
+- La Sala Cuarta
+E: La Sala Primera es de lo Civil, la Segunda de lo Penal y la Cuarta de lo Social.
+
+P: ¿Cuál de estas actuaciones administrativas puede impugnarse en vía contencioso-administrativa según el artículo 25 LJCA?
++ La inactividad de la Administración y las actuaciones materiales constitutivas de vía de hecho
+- Solo los actos expresos
+- Solo las disposiciones generales
+- Los actos políticos del Gobierno en todos sus aspectos
+E: Art. 25 LJCA: disposiciones generales, actos expresos y presuntos que pongan fin a la vía administrativa, inactividad y vía de hecho.
+
+P: ¿Cuál es el plazo general para interponer recurso contencioso-administrativo contra un acto expreso?
++ Dos meses desde el día siguiente a la publicación o notificación
+- Un mes
+- Tres meses
+- Seis meses
+E: Art. 46.1 LJCA.
+
+P: ¿Qué plazo tiene la Administración para interponer recurso contencioso-administrativo contra su propio acto declarado lesivo?
++ Dos meses desde la declaración de lesividad
+- Cuatro años desde el acto
+- Un mes desde la declaración
+- Seis meses desde la declaración
+E: Art. 46.5 LJCA.
+
+P: ¿Qué procedimiento se sigue en los asuntos contencioso-administrativos de cuantía no superior a 30.000 euros que conocen los Juzgados?
++ El procedimiento abreviado
+- El procedimiento ordinario
+- El procedimiento especial de protección de derechos fundamentales
+- El recurso de casación
+E: Art. 78 LJCA, que también se aplica, entre otros, a las cuestiones de personal y extranjería.
+
+P: ¿Qué requisito exige hoy la admisión del recurso de casación ante el Tribunal Supremo?
++ Que presente interés casacional objetivo para la formación de jurisprudencia
+- Que la cuantía supere los 600.000 euros
+- Que lo autorice el Ministerio Fiscal
+- Que la sentencia recurrida sea de un Juzgado de Primera Instancia
+E: Art. 88 LJCA, según la reforma de la LO 7/2015.
+
+P: ¿En qué momento pueden solicitarse medidas cautelares en el proceso contencioso-administrativo?
++ En cualquier estado del proceso
+- Solo con el escrito de interposición
+- Solo en la vista
+- Solo después de la sentencia
+E: Art. 129.1 LJCA. Se adoptan cuando la ejecución del acto pueda hacer perder su finalidad legítima al recurso.
+
+P: ¿Qué procedimiento especial prevé la LJCA para la protección de los derechos fundamentales de la persona?
++ Un procedimiento preferente y sumario, con intervención del Ministerio Fiscal
+- El procedimiento abreviado, sin especialidades
+- El recurso extraordinario de revisión
+- El recurso de amparo ante el Tribunal Supremo
+E: Arts. 114 a 122 LJCA, que desarrollan el art. 53.2 CE.
+
+P: ¿Puede interponerse recurso contencioso-administrativo directamente contra un acto que pone fin a la vía administrativa, sin recurrir antes en reposición?
++ Sí, porque la reposición es potestativa
+- No, la reposición es obligatoria
+- Solo en materia de personal
+- Solo si el acto es nulo
+E: Art. 123.1 de la Ley 39/2015.
+
+P: ¿Qué recurso administrativo puede sustituirse por la ley, en ámbitos sectoriales, por procedimientos de impugnación, conciliación, mediación o arbitraje ante órganos colegiados o comisiones específicas?
++ El recurso de alzada
+- El recurso extraordinario de revisión
+- El recurso contencioso-administrativo
+- La revisión de oficio
+E: Art. 112.2 de la Ley 39/2015. También el de reposición, respetando su carácter potestativo.
