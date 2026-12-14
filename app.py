@@ -1,541 +1,356 @@
-from usuarios import renderizar_barra_sesion
-from sorteo import renderizar_sorteo_bolas
-from progreso import guardar_resultado_test, renderizar_panel_progreso, obtener_ultima_actualizacion
-import streamlit as st
+"""Plataforma (no oficial) de preparación — Cuerpo Especial Facultativo de Marina Civil."""
+
+import hashlib
+
 import pandas as pd
-import base64
-import json
-import os
-from datetime import datetime
-from pathlib import Path
+import streamlit as st
 
-# 1. CONFIGURACIÓN DE PÁGINA
-st.set_page_config(
-    page_title="Oposiciones Marina Civil 2027",
-    layout="wide"
+from comun import (
+    BASE_DIR, BLOQUES, MAT_DIR, aplicar_estilos, archivos_carpeta, codigo_tema, epigrafe,
+    es_nuevo, estado_temario, fecha_ultimo_commit, formatear_fecha, inventario, materiales_tema,
+    mostrar_documento, nombre_legible, selector_documento, tarjeta, tema_desde_codigo, titulo_corto,
+)
+from motor_test import renderizar_test
+from progreso import cargar_fallos, cargar_historial, renderizar_panel_progreso, usuario_id
+from sorteo import renderizar_sorteo_bolas
+from usuarios import renderizar_acceso_lateral
+
+st.set_page_config(page_title="Marina Civil 2027 · Preparación", page_icon="⚓", layout="wide")
+aplicar_estilos()
+
+URL_BOE = "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26057"
+URL_MINISTERIO = (
+    "https://www.transportes.gob.es/informacion-para-el-ciudadano/empleo-publico/procesos-selectivos/"
+    "convocatorias-2026/personal-funcionario/cuerpo-especial-facultativo-marina-civil-tl-otp-24-25-26-pi-oep-2025"
 )
 
-# 2. RUTAS BASE Y CREACIÓN AUTOMÁTICA DE DIRECTORIOS
-BASE_DIR = Path(__file__).parent
-MAT_DIR = BASE_DIR / "materiales"
+FASES = [
+    ("00_convocatoria", "Convocatoria y bases (BOE)", "Resolución de 2 de diciembre de 2026 (BOE núm. 307, de 11 de diciembre). Plazo de solicitudes: 20 días hábiles."),
+    ("01_admitidos", "Admitidos y excluidos", "Lista provisional (10 días hábiles para subsanar) y definitiva, con sede y fecha del primer ejercicio."),
+    ("02_primer_ejercicio", "1er ejercicio · Test", "Cuadernillo, plantilla provisional y definitiva, y aprobados."),
+    ("03_segundo_ejercicio", "2º ejercicio · Inglés", "Exenciones (Anexo V), convocatoria de la prueba y aptos."),
+    ("04_tercer_ejercicio", "3er ejercicio · Desarrollo de temas", "Llamamientos en la sede de la DGMM, lecturas ante el Tribunal y aprobados."),
+    ("05_cuarto_y_final", "4º ejercicio · Supuesto práctico y final", "Enunciado, aprobados de la fase de oposición, nombramiento en prácticas y curso selectivo."),
+]
 
-for sub in [
-    "convocatoria",
-    "comunes/pdfs", "comunes/resumenes", "comunes/diagramas", "comunes/tests", "comunes/audios",
-    "especificas/pdfs", "especificas/resumenes", "especificas/diagramas", "especificas/tests", "especificas/audios",
-    "ingles/textos", "supuestos_practicos"
-]:
-    (MAT_DIR / sub).mkdir(parents=True, exist_ok=True)
 
-# 3. CARGA DE TIPOGRAFÍA PERSONALIZADA (BOURRASQUE REGULAR)
-def cargar_fuente_personalizada():
-    ruta_fuente = BASE_DIR / "assets" / "Bourrasque-Regular.otf"
-    if ruta_fuente.exists():
-        with open(ruta_fuente, "rb") as f:
-            b64_font = base64.b64encode(f.read()).decode("utf-8")
-        return f"""
-            @font-face {{
-                font-family: 'BourrasqueCustom';
-                src: url(data:font/otf;charset=utf-8;base64,{b64_font}) format('opentype');
-                font-weight: normal;
-                font-style: normal;
-            }}
-        """
-    return ""
+def _rel(ruta):
+    return str(ruta.relative_to(BASE_DIR))
 
-font_face_css = cargar_fuente_personalizada()
 
-st.markdown(f"""
-    <style>
-        {font_face_css}
+def ir_a_tema(codigo):
+    """Abre la página del bloque con el tema ya seleccionado."""
+    tipo, num = tema_desde_codigo(codigo)
+    if tipo:
+        st.session_state["ir_a_tema"] = (tipo, num)
+        st.switch_page(PAGINAS[tipo])
 
-        html, body, [class*="css"], .stApp, p, li, label, input, textarea, select, button, div, span {{
-            font-family: 'BourrasqueCustom', Georgia, serif !important;
-            color: #111111;
-        }}
 
-        h1, h2, h3, h4, .stSubheader {{
-            font-family: 'BourrasqueCustom', Georgia, serif !important;
-            color: #0b2e59 !important;
-            font-weight: normal !important;
-        }}
+# ====================================================================== INICIO
+def pagina_inicio():
+    banner = BASE_DIR / "assets" / "banner.png"
+    if banner.exists():
+        st.image(str(banner), use_container_width=True)
+    else:
+        st.title("Cuerpo Especial Facultativo de Marina Civil 2027")
+    st.caption("Plataforma **no oficial** de preparación · Convocatoria 2026 (OEP 2025)")
 
-        .block-container {{
-            padding-top: 1.2rem;
-            padding-bottom: 2.5rem;
-            max-width: 1200px;
-        }}
-
-        div[data-baseweb="tab-list"] button {{
-            font-family: 'BourrasqueCustom', Georgia, serif !important;
-            font-size: 0.95rem !important;
-        }}
-
-        div[data-baseweb="tab-list"] button[aria-selected="true"] {{
-            border-bottom: 2px solid #0b2e59 !important;
-            color: #0b2e59 !important;
-        }}
-
-        .fecha-actualizacion {{
-            font-family: 'BourrasqueCustom', Georgia, serif !important;
-            font-size: 0.88rem;
-            color: #444444;
-            border-bottom: 1px solid #cccccc;
-            padding-bottom: 0.4rem;
-            margin-top: 0.3rem;
-            margin-bottom: 1.0rem;
-            text-align: right;
-        }}
-
-        iframe.visor-pdf {{
-            border: 1px solid #cccccc;
-            margin-top: 0.5rem;
-        }}
-    
-[data-testid="stExpander"] summary span[data-testid="stIconMaterial"] {{
-    font-family: "Material Symbols Rounded", sans-serif !important;
-    font-size: 1.15rem !important;
-    width: 1.4rem !important;
-    overflow: hidden !important;
-    display: inline-flex !important;
-    vertical-align: middle !important;
-    margin-right: 0.35rem !important;
-}}
-</style>
-""", unsafe_allow_html=True)
-
-# 4. CARGA DEL ÍNDICE OFICIAL DEL TEMARIO
-temario_path = BASE_DIR / "data" / "temario.json"
-if temario_path.exists():
-    with open(temario_path, "r", encoding="utf-8") as f:
-        TEMARIO = json.load(f)
-else:
-    TEMARIO = {"comunes": {}, "especificas": {}}
-
-def obtener_fecha_actualizacion():
-    timestamps = []
-    for root, _, files in os.walk(BASE_DIR):
-        if ".git" in root:
-            continue
-        for file in files:
-            try:
-                timestamps.append(os.path.getmtime(os.path.join(root, file)))
-            except OSError:
-                pass
-    if timestamps:
-        dt = datetime.fromtimestamp(max(timestamps))
-        return dt.strftime("%d/%m/%Y a las %H:%M")
-    return datetime.now().strftime("%d/%m/%Y")
-
-def calcular_estadisticas_temario():
-    resumen_bloques = []
-    detalle_filas = []
-
-    config_bloques = [
-        ("comunes", "C", 17, ["pdfs", "resumenes", "tests", "audios", "diagramas"]),
-        ("especificas", "E", 101, ["pdfs", "resumenes", "tests", "diagramas"])
-    ]
-
-    for tipo, prefijo, total, cats_req in config_bloques:
-        carpeta = MAT_DIR / tipo
-        iniciados = 0
-        completos = 0
-
-        for i in range(1, total + 1):
-            cod = f"{prefijo}{i:03d}"
-            estado_cats = {}
-            for cat in ["pdfs", "resumenes", "tests", "audios", "diagramas"]:
-                archivos = list((carpeta / cat).glob(f"{cod}_*"))
-                estado_cats[cat] = len(archivos)
-
-            tiene_algo = any(estado_cats[c] > 0 for c in cats_req)
-            esta_completo = all(estado_cats[c] > 0 for c in cats_req)
-
-            if tiene_algo:
-                iniciados += 1
-            if esta_completo:
-                completos += 1
-
-            detalle_filas.append({
-                "Bloque": "Comunes" if tipo == "comunes" else "Específicas",
-                "Tema": cod,
-                "Título": TEMARIO.get(tipo, {}).get(str(i), f"Tema {i}"),
-                "Estado": "Completo" if esta_completo else ("Iniciado" if tiene_algo else "Pendiente"),
-                "Normativa": estado_cats["pdfs"],
-                "Resumen": estado_cats["resumenes"],
-                "Tests": estado_cats["tests"],
-                "Audio": estado_cats["audios"] if tipo == "comunes" else "-",
-                "Esquemas": estado_cats["diagramas"]
-            })
-
-        resumen_bloques.append({
-            "tipo": tipo,
-            "nombre": "Materias Comunes (17)" if tipo == "comunes" else "Materias Específicas (101)",
-            "total": total,
-            "iniciados": iniciados,
-            "completos": completos,
-            "pendientes": total - iniciados
-        })
-
-    return resumen_bloques, pd.DataFrame(detalle_filas)
-# 5. FUNCIONES AUXILIARES DE VISUALIZACIÓN Y TEST
-def mostrar_documento(ruta_archivo):
-    if not ruta_archivo.exists():
-        st.warning(f"No se encontró el archivo: {ruta_archivo.name}")
-        return
-    
-    ext = ruta_archivo.suffix.lower()
-    if ext in [".png", ".jpg", ".jpeg", ".webp"]:
-        st.image(str(ruta_archivo), use_container_width=True)
-        return
-
-    with open(ruta_archivo, "rb") as f:
-        file_bytes = f.read()
-    
-    if ext == ".pdf":
-        st.download_button(
-            label=f"Descargar PDF ({ruta_archivo.name})",
-            data=file_bytes,
-            file_name=ruta_archivo.name,
-            mime="application/pdf",
-            key=f"dl_{ruta_archivo.stem}_{ruta_archivo.parent.name}"
+    # --- Continuar estudiando
+    if usuario_id():
+        historial = cargar_historial()
+        fallos = cargar_fallos()
+        st.subheader(f"Hola, {st.session_state['usuario_activo']['nombre'].split()[0]}")
+        c1, c2, c3 = st.columns(3)
+        with c1:
+            tarjeta(len(historial), "tests realizados")
+        with c2:
+            media = sum(h["nota"] for h in historial) / len(historial) if historial else 0
+            tarjeta(f"{media:.2f}" if historial else "—", "nota media (sobre 20)")
+        with c3:
+            tarjeta(len(fallos), "preguntas falladas por repasar")
+        st.write("")
+        b1, b2, _ = st.columns([1, 1, 1])
+        if historial:
+            ultimo = historial[-1]["tema"]
+            if tema_desde_codigo(ultimo)[0] and b1.button(f"Seguir con {ultimo}", type="primary", use_container_width=True, icon=":material/play_arrow:"):
+                ir_a_tema(ultimo)
+        if fallos and b2.button(f"Repasar mis {len(fallos)} fallos", use_container_width=True, icon=":material/replay:"):
+            st.session_state["practicar_alcance"] = "Repasar mis fallos"
+            st.switch_page(PAGINAS["tests"])
+        if not historial:
+            st.info("Empieza por un tema de **Materias Comunes** o lanza un test desde **Tests**.")
+    else:
+        st.info(
+            "Todo el material es de libre acceso. Si **accedes con tu usuario** (menú lateral; en el móvil, botón » arriba a la izquierda) se guardan tus notas, "
+            "tu evolución por tema y las preguntas que fallas para repasarlas.",
+            icon=":material/lightbulb:",
         )
-        base64_pdf = base64.b64encode(file_bytes).decode("utf-8")
-        pdf_display = f'<iframe class="visor-pdf" src="data:application/pdf;base64,{base64_pdf}" width="100%" height="520" type="application/pdf"></iframe>'
-        st.markdown(pdf_display, unsafe_allow_html=True)
-    else:
-        st.markdown(ruta_archivo.read_text(encoding="utf-8"))
 
-def ejecutar_test(ruta_csv, key_prefix):
-    columnas_req = {"pregunta", "opcion_a", "opcion_b", "opcion_c", "opcion_d", "correcta"}
-    df = None
-    for sep_prueba in [",", ";"]:
-        try:
-            df_temp = pd.read_csv(ruta_csv, sep=sep_prueba, encoding="utf-8-sig")
-            df_temp.columns = [str(c).strip().lower() for c in df_temp.columns]
-            if columnas_req.issubset(set(df_temp.columns)):
-                df = df_temp
-                break
-        except Exception:
-            continue
+    # --- Accesos directos
+    st.subheader("Empieza aquí")
+    a1, a2, a3, a4 = st.columns(4)
+    a1.page_link(PAGINAS["comunes"], label="Materias Comunes", icon=":material/menu_book:")
+    a2.page_link(PAGINAS["especificas"], label="Materias Específicas", icon=":material/sailing:")
+    a3.page_link(PAGINAS["tests"], label="Tests y repaso", icon=":material/quiz:")
+    a4.page_link(PAGINAS["sorteo"], label="Simulacro de bolas", icon=":material/casino:")
 
-    if df is None:
-        st.error(f"El CSV debe contener las columnas: {', '.join(sorted(columnas_req))}")
+    # --- Novedades oficiales
+    novedades = []
+    for carpeta, titulo, _ in FASES:
+        for doc in archivos_carpeta("seguimiento", carpeta, extensiones={".pdf"}):
+            if es_nuevo(_rel(doc)):
+                novedades.append((titulo, doc))
+    if novedades:
+        st.subheader("Novedades del proceso selectivo")
+        for titulo, doc in novedades:
+            st.markdown(f'<span class="nuevo">NUEVO</span> **{titulo}** — {doc.name}', unsafe_allow_html=True)
+        st.page_link(PAGINAS["convocatoria"], label="Ver todo el expediente", icon=":material/arrow_forward:")
+
+    # --- Estado del temario
+    st.subheader("Material disponible")
+    filas = estado_temario()
+    df = pd.DataFrame(filas)
+    cols = st.columns(2)
+    for col, (tipo, cfg) in zip(cols, BLOQUES.items()):
+        nombre = cfg["nombre"].replace("Materias ", "")
+        sub = df[df["Bloque"] == nombre]
+        con_material = int(sub["_tiene"].sum())
+        con_test = int((sub["Test"] > 0).sum())
+        with col:
+            st.markdown(f"**{cfg['nombre']}**")
+            st.progress(con_material / cfg["total"], text=f"{con_material} de {cfg['total']} temas con material")
+            st.progress(con_test / cfg["total"], text=f"{con_test} de {cfg['total']} temas con test")
+    with st.expander("Ver detalle por tema"):
+        f1, f2 = st.columns(2)
+        bloque = f1.segmented_control("Bloque", ["Comunes", "Específicas"], key="flt_bloque")
+        solo = f2.toggle("Solo temas con material", key="flt_mat")
+        vista = df
+        if bloque:
+            vista = vista[vista["Bloque"] == bloque]
+        if solo:
+            vista = vista[vista["_tiene"]]
+        st.dataframe(vista.drop(columns=["_tiene"]), hide_index=True, use_container_width=True)
+
+    # --- Próximamente
+    pendientes = [n for n, vacia in (
+        ("Inglés (2º ejercicio)", not archivos_carpeta("ingles", "textos") and not (MAT_DIR / "ingles" / "glosario.csv").exists()),
+        ("Supuestos prácticos (4º ejercicio)", not archivos_carpeta("supuestos_practicos")),
+    ) if vacia]
+    if pendientes:
+        st.caption("Próximamente: " + " · ".join(pendientes))
+
+
+# ====================================================================== CONVOCATORIA
+def pagina_convocatoria():
+    st.title("Convocatoria y expediente")
+    st.markdown("Resolución de 2 de diciembre de 2026 · **BOE núm. 307**")
+    c1, c2, c3 = st.columns([1, 1, 2])
+    with c1:
+        tarjeta(25, "plazas turno libre")
+    with c2:
+        tarjeta(5, "plazas promoción interna")
+    with c3:
+        st.link_button("Resolución en el BOE", URL_BOE, icon=":material/open_in_new:", use_container_width=True)
+        st.link_button("Ficha oficial del Ministerio", URL_MINISTERIO, icon=":material/open_in_new:", use_container_width=True)
+
+    st.subheader("Fases del proceso")
+    for carpeta, titulo, desc in FASES:
+        docs = archivos_carpeta("seguimiento", carpeta, extensiones={".pdf"})
+        nuevos = [d for d in docs if es_nuevo(_rel(d))]
+        estado = f"{len(docs)} doc." if docs else "pendiente de publicación"
+        marca = " · 🆕 nuevo" if nuevos else ""
+        with st.expander(f"{titulo} — {estado}{marca}", icon=":material/check_circle:" if docs else ":material/schedule:"):
+            st.caption(desc)
+            if not docs:
+                st.info("Todavía no se ha publicado nada en esta fase.")
+                continue
+            doc = selector_documento(docs, "Documento", key=f"fase_{carpeta}")
+            if doc in nuevos:
+                st.markdown('<span class="nuevo">NUEVO</span>', unsafe_allow_html=True)
+            mostrar_documento(doc)
+
+
+# ====================================================================== TEMARIO
+ORDEN_PESTANAS = ["resumenes", "diagramas", "audios", "tests", "pdfs"]
+NOMBRE_PESTANA = {
+    "resumenes": "Resumen", "diagramas": "Esquemas", "audios": "Audio",
+    "tests": "Test", "pdfs": "Normativa",
+}
+
+
+def pagina_bloque(tipo):
+    cfg = BLOQUES[tipo]
+    st.title(cfg["nombre"])
+
+    destino = st.session_state.pop("ir_a_tema", None)
+    if destino and destino[0] == tipo:
+        st.session_state[f"tema_{tipo}"] = destino[1]
+
+    inv = inventario()
+
+    def etiqueta(n):
+        cod = codigo_tema(tipo, n)
+        mats = inv.get((tipo, cod), {})
+        marca = "" if mats else "  · sin material"
+        return f"{cod} · {titulo_corto(tipo, n)}{marca}"
+
+    c1, c2 = st.columns([4, 1])
+    solo_material = c2.toggle("Solo con material", value=False, key=f"solo_{tipo}")
+    numeros = [n for n in range(1, cfg["total"] + 1) if not solo_material or inv.get((tipo, codigo_tema(tipo, n)))]
+    if st.session_state.get(f"tema_{tipo}") not in numeros:
+        st.session_state.pop(f"tema_{tipo}", None)
+    num = c1.selectbox("Tema", numeros, format_func=etiqueta, key=f"tema_{tipo}")
+    cod = codigo_tema(tipo, num)
+    st.markdown(f'<div class="epigrafe">{epigrafe(tipo, num)}</div>', unsafe_allow_html=True)
+
+    mats = materiales_tema(tipo, num)
+    disponibles = [c for c in ORDEN_PESTANAS if mats.get(c)]
+    if not disponibles:
+        st.info(f"El tema {cod} todavía no tiene material. Mientras tanto puedes practicar con otros temas.")
         return
 
-    st.info("Criterio oficial BOE (Base 6.4): Cada respuesta errónea penaliza 1/3 del valor de un acierto. Las respuestas en blanco no penalizan.")
-    
-    respuestas_usuario = {}
-    with st.form(key=f"form_{key_prefix}"):
-        for idx, row in df.iterrows():
-            st.markdown(f"**{idx + 1}. {row['pregunta']}**")
-            opciones = [
-                f"A) {row['opcion_a']}",
-                f"B) {row['opcion_b']}",
-                f"C) {row['opcion_c']}",
-                f"D) {row['opcion_d']}"
-            ]
-            respuestas_usuario[idx] = st.radio(
-                "Seleccione una respuesta:",
-                opciones,
-                index=None,
-                key=f"{key_prefix}_q_{idx}",
-                label_visibility="collapsed"
-            )
-            st.divider()
-        
-        enviado = st.form_submit_button("Corregir ejercicio")
-
-    if enviado:
-        aciertos = sum(1 for i, r in df.iterrows() if respuestas_usuario[i] and respuestas_usuario[i].startswith(str(r["correcta"]).strip().upper()))
-        blancos = sum(1 for i in range(len(df)) if respuestas_usuario[i] is None)
-        fallos = len(df) - aciertos - blancos
-
-        puntuacion_neta = aciertos - (fallos / 3.0)
-        nota_sobre_20 = max(0.0, (puntuacion_neta / len(df)) * 20)
-
-        col1, col2, col3, col4 = st.columns(4)
-        col1.metric("Aciertos", aciertos)
-        col2.metric("Fallos", fallos)
-        col3.metric("En blanco", blancos)
-        col4.metric("Calificación (sobre 20)", f"{nota_sobre_20:.2f}")
-
-        if nota_sobre_20 >= 10:
-            st.success("Ejercicio superado (mínimo oficial: 10,00 puntos sobre 20).")
-        else:
-            st.error("No se ha alcanzado la calificación mínima de 10,00 puntos.")
-
-        if guardar_resultado_test(key_prefix, aciertos, fallos, blancos, nota_sobre_20):
-            st.toast(f"Nota ({nota_sobre_20:.2f}/20) guardada en tu historial.")
-        elif not st.session_state.get("usuario_activo"):
-            st.info("Inicia sesión con tu clave gratuita arriba si quieres que tus calificaciones se guarden en tu historial.")
-
-        with st.expander("Ver revisión y fundamentación normativa"):
-            for idx, row in df.iterrows():
-                explicacion = row.get("explicacion", "")
-                explicacion_txt = f" — *{explicacion}*" if pd.notna(explicacion) and str(explicacion).strip() else ""
-                st.write(f"**{idx + 1}. {row['pregunta']}**")
-                st.write(f"Respuesta correcta: **{row['correcta']}**{explicacion_txt}")
-
-# 6. GESTIÓN DE SECCIONES DE TEMARIO (COMUNES CON AUDIO / ESPECÍFICAS SIN AUDIO)
-def obtener_subtemas_disponibles(carpeta, codigo_tema):
-    subtemas = set()
-    for sub in ["pdfs", "resumenes", "diagramas", "tests", "audios"]:
-        for f in (carpeta / sub).glob(f"{codigo_tema}_*"):
-            partes = f.stem.split("_")
-            if len(partes) >= 3 and partes[1].isdigit() and partes[1] != "00":
-                etiqueta = " ".join(partes[2:-1]) if len(partes) > 3 else partes[2]
-                subtemas.add(f"{partes[1]} - {etiqueta}")
-    return sorted(list(subtemas))
-
-def render_seccion_temario(tipo, total_temas, prefijo):
-    carpeta = MAT_DIR / tipo
-    es_comun = (tipo == "comunes")
-    titulo_seccion = "Materias Comunes" if es_comun else "Materias Específicas"
-    st.subheader(f"{titulo_seccion} ({total_temas} temas)")
-
-    opciones_temas = []
-    for i in range(1, total_temas + 1):
-        titulo = TEMARIO.get(tipo, {}).get(str(i), f"Tema {i}")
-        opciones_temas.append(f"{prefijo}{i:03d} - {titulo}")
-
-    tema_sel = st.selectbox("Seleccione un tema del programa:", opciones_temas, key=f"sel_{tipo}")
-    codigo_tema = tema_sel.split(" - ")[0]
-
-    subtemas = obtener_subtemas_disponibles(carpeta, codigo_tema)
-    patron_busqueda = f"{codigo_tema}*"
-    if subtemas:
-        opciones_sub = ["Todos los subtemas"] + subtemas
-        sub_sel = st.selectbox("Filtrar por subtema o disposición normativa:", opciones_sub, key=f"sub_{codigo_tema}")
-        if sub_sel != "Todos los subtemas":
-            num_sub = sub_sel.split(" - ")[0]
-            patron_busqueda = f"{codigo_tema}_{num_sub}*"
-
-    def render_normativa(tab):
-        with tab:
-            pdfs = sorted(list((carpeta / "pdfs").glob(f"{patron_busqueda}.pdf")))
-            if pdfs:
-                pdf_elegido = st.selectbox("Seleccione normativa:", pdfs, format_func=lambda x: x.name, key=f"pdf_{codigo_tema}") if len(pdfs) > 1 else pdfs[0]
-                mostrar_documento(pdf_elegido)
+    pestanas = st.tabs([f"{NOMBRE_PESTANA[c]} ({len(mats[c])})" if len(mats[c]) > 1 else NOMBRE_PESTANA[c] for c in disponibles])
+    for pestana, cat in zip(pestanas, disponibles):
+        with pestana:
+            rutas = mats[cat]
+            if cat == "tests":
+                renderizar_test(rutas, key=f"{cod}_{hashlib.md5(''.join(rutas).encode()).hexdigest()[:6]}", etiqueta=cod)
+            elif cat == "audios":
+                for r in rutas:
+                    st.markdown(f"**{nombre_legible(r)}**")
+                    st.audio(r)
             else:
-                st.info(f"No hay normativa cargada para el tema {codigo_tema}.")
+                doc = selector_documento(rutas, "Documento", key=f"doc_{cod}_{cat}")
+                mostrar_documento(doc)
 
-    def render_resumen(tab):
-        with tab:
-            resumenes = sorted(list((carpeta / "resumenes").glob(patron_busqueda)))
-            if resumenes:
-                res_elegido = st.selectbox("Seleccione resumen de estudio:", resumenes, format_func=lambda x: x.name, key=f"res_{codigo_tema}") if len(resumenes) > 1 else resumenes[0]
-                mostrar_documento(res_elegido)
-            else:
-                st.info(f"No hay resúmenes cargados para el tema {codigo_tema}.")
 
-    def render_tests(tab):
-        with tab:
-            tests = sorted(list((carpeta / "tests").glob(f"{patron_busqueda}.csv")))
-            if tests:
-                test_elegido = st.selectbox("Seleccione cuestionario:", tests, format_func=lambda x: x.name, key=f"test_{codigo_tema}") if len(tests) > 1 else tests[0]
-                ejecutar_test(test_elegido, f"test_{test_elegido.stem}")
-            else:
-                st.info(f"No hay cuestionarios cargados para el tema {codigo_tema}.")
+def pagina_comunes():
+    pagina_bloque("comunes")
 
-    def render_esquemas(tab):
-        with tab:
-            diagramas = sorted(list((carpeta / "diagramas").glob(patron_busqueda)))
-            if diagramas:
-                diag_elegido = st.selectbox("Seleccione esquema o mapa mental:", diagramas, format_func=lambda x: x.name, key=f"diag_{codigo_tema}") if len(diagramas) > 1 else diagramas[0]
-                mostrar_documento(diag_elegido)
-            else:
-                st.info(f"No hay esquemas ni mapas mentales cargados para el tema {codigo_tema}.")
 
-    if es_comun:
-        t1, t2, t3, t4, t5 = st.tabs([
-            "Normativa", "Resumen de Estudio", "Cuestionarios Test", "Locutado (10 min MP3)", "Esquemas y Mapas Mentales"
-        ])
-        render_normativa(t1)
-        render_resumen(t2)
-        render_tests(t3)
-        with t4:
-            audios = sorted(list((carpeta / "audios").glob(patron_busqueda)))
-            if audios:
-                for audio in audios:
-                    with st.container(border=True):
-                        st.write(f"**{audio.name}**")
-                        st.audio(str(audio))
-            else:
-                st.info(f"No hay locución en MP3 cargada para el tema {codigo_tema}.")
-        render_esquemas(t5)
-    else:
-        t1, t2, t3, t4 = st.tabs([
-            "Normativa", "Resumen de Estudio", "Cuestionarios Test", "Esquemas y Mapas Mentales"
-        ])
-        render_normativa(t1)
-        render_resumen(t2)
-        render_tests(t3)
-        render_esquemas(t4)
-# 7. CABECERA Y FECHA DE ACTUALIZACIÓN
-banner_path = BASE_DIR / "assets" / "banner.png"
-if banner_path.exists():
-    st.image(str(banner_path), use_container_width=True)
-else:
-    st.title("Cuerpo Especial Facultativo de Marina Civil — Convocatoria 2027")
-    st.caption("Plataforma no oficial de preparación • Ministerio de Transportes y Movilidad Sostenible")
+def pagina_especificas():
+    pagina_bloque("especificas")
 
-fecha_act = obtener_fecha_actualizacion()
-st.markdown(f'<div class="fecha-actualizacion">Última actualización del repositorio: {fecha_act}</div>', unsafe_allow_html=True)
 
-# 8. PANEL DE COBERTURA Y ESTADO DEL TEMARIO ON-LINE
-resumen_bloques, df_detalle = calcular_estadisticas_temario()
-tot_temas = sum(b["total"] for b in resumen_bloques)
-tot_iniciados = sum(b["iniciados"] for b in resumen_bloques)
-tot_completos = sum(b["completos"] for b in resumen_bloques)
-tot_pendientes = sum(b["pendientes"] for b in resumen_bloques)
+# ====================================================================== TESTS
+def pagina_tests():
+    st.title("Tests y repaso")
+    inv = inventario()
+    con_test = sorted(cod for (tipo, cod), m in inv.items() if m.get("tests"))
+    if not con_test:
+        st.info("Todavía no hay tests cargados.")
+        return
 
-with st.expander(f"Estado de disponibilidad del temario: {tot_completos} completos · {tot_iniciados} iniciados · {tot_pendientes} pendientes (de {tot_temas} temas)", expanded=False):
-    c1, c2, c3, c4 = st.columns(4)
-    c1.metric("Temas Completos", f"{tot_completos} / {tot_temas}")
-    c2.metric("Temas Iniciados", f"{tot_iniciados} / {tot_temas}")
-    c3.metric("Temas Pendientes", f"{tot_pendientes} / {tot_temas}")
-    c4.metric("Cobertura Global", f"{(tot_iniciados / tot_temas * 100):.1f} %")
+    alcances = ["Por temas", "Repasar mis fallos"] if usuario_id() else ["Por temas"]
+    if st.session_state.get("practicar_alcance") not in alcances:
+        st.session_state.pop("practicar_alcance", None)
+    alcance = st.segmented_control("¿Qué quieres practicar?", alcances, default="Por temas", key="practicar_alcance")
+    if alcance == "Repasar mis fallos":
+        fallos = cargar_fallos()
+        if not fallos:
+            st.success("No tienes preguntas falladas pendientes.")
+            return
+        rutas = sorted({str(BASE_DIR / f["origen"]) for f in fallos.values() if (BASE_DIR / f["origen"]).exists()})
+        st.caption("Cada pregunta que aciertes sale de tu lista de fallos.")
+        renderizar_test(rutas, key="fallos", etiqueta="Repaso de fallos", solo_fallos=True)
+        return
 
-    col_f1, col_f2 = st.columns(2)
-    with col_f1:
-        filtro_bloque = st.selectbox("Filtrar por bloque:", ["Todos", "Comunes", "Específicas"], key="flt_blq")
-    with col_f2:
-        filtro_estado = st.selectbox("Filtrar por estado:", ["Todos", "Completo", "Iniciado", "Pendiente"], key="flt_est")
+    def etiqueta(cod):
+        tipo, num = tema_desde_codigo(cod)
+        return f"{cod} · {titulo_corto(tipo, num, 50)}" if tipo else cod
 
-    df_filtrado = df_detalle.copy()
-    if filtro_bloque != "Todos":
-        df_filtrado = df_filtrado[df_filtrado["Bloque"] == filtro_bloque]
-    if filtro_estado != "Todos":
-        df_filtrado = df_filtrado[df_filtrado["Estado"] == filtro_estado]
-
-    st.dataframe(df_filtrado, use_container_width=True, hide_index=True)
-
-# 9. PESTAÑAS PRINCIPALES
-# Indicador de última actualización y acceso directo a Mi Progreso en segunda fila
-st.caption(f"Última actualización del repositorio: **{obtener_ultima_actualizacion()}**")
-renderizar_barra_sesion()
-vista_activa = st.radio(
-    "Modo de trabajo:",
-    ["Estudio y Temario", "Mi Progreso y Notas", "Simulacro de Bolas (3er Ejercicio)"],
-    horizontal=True,
-    label_visibility="collapsed"
-)
-
-if vista_activa == "Mi Progreso y Notas":
-    renderizar_panel_progreso()
-    st.stop()
-elif vista_activa == "Simulacro de Bolas (3er Ejercicio)":
-    renderizar_sorteo_bolas()
-    st.stop()
-
-tab_boe, tab_comunes, tab_especificas, tab_ingles, tab_practico, tab_audios = st.tabs([
-    "Convocatoria BOE",
-    "Materias Comunes (17)",
-    "Materias Específicas (101)",
-    "Idioma Inglés (2º Ejercicio)",
-    "Supuesto Práctico (4º Ejercicio)",
-    "Locuciones Comunes (MP3)"
-])
-
-with tab_boe:
-    st.markdown("<h3 style=\"text-align: center;\">Resolución de 2 de diciembre de 2026 (BOE núm. 307)</h3>", unsafe_allow_html=True)
-    _, col_a, col_b, _ = st.columns([1.5, 1.5, 1.5, 1.5])
-    with col_a:
-        st.markdown("<div style=\"text-align: center; padding: 12px; border: 1px solid #d0d7de; border-radius: 10px; background: #f8fafc;\"><div style=\"font-size: 14px; color: #475569;\">Plazas Turno Libre</div><div style=\"font-size: 32px; font-weight: 800; color: #1b365d;\">25</div></div>", unsafe_allow_html=True)
-    with col_b:
-        st.markdown("<div style=\"text-align: center; padding: 12px; border: 1px solid #d0d7de; border-radius: 10px; background: #f8fafc;\"><div style=\"font-size: 14px; color: #475569;\">Promoción Interna</div><div style=\"font-size: 32px; font-weight: 800; color: #1b365d;\">5</div></div>", unsafe_allow_html=True)
-
-    st.divider()
-    st.markdown("<h4 style=\"text-align: center;\">Expediente y Cronología Oficial del Proceso Selectivo (OEP 2025 / Conv. 2026)</h4>", unsafe_allow_html=True)
-    st.markdown(
-        "<div style=\"text-align: center; margin-bottom: 14px; font-size: 14px;\">"
-        "<a href=\"https://boe.es\" target=\"_blank\">Ver Resolución en el BOE (BOE-A-2026-26057)</a> &nbsp;·&nbsp; "
-        "<a href=\"https://transportes.gob.es\" target=\"_blank\">Ficha Oficial Ministerio de Transportes</a>"
-        "</div>",
-        unsafe_allow_html=True
+    elegidos = st.multiselect(
+        "Temas", con_test, default=con_test[:1], format_func=etiqueta,
+        placeholder="Elige uno o varios temas", key="practicar_temas",
     )
+    if not elegidos:
+        return
+    rutas = [r for cod in elegidos for (t, c), m in inv.items() if c == cod for r in m.get("tests", [])]
+    clave = hashlib.md5("|".join(sorted(rutas)).encode()).hexdigest()[:8]
+    renderizar_test(rutas, key=f"mix_{clave}", etiqueta=elegidos[0] if len(elegidos) == 1 else "Mixto")
 
-    fases_oficiales = [
-        ("00_convocatoria", "0. Convocatoria y Bases Oficiales (BOE)", "Resolución de 2 de diciembre de 2026 (BOE núm. 307, de 11 de diciembre). Plazo de presentación de instancias: 20 días hábiles."),
-        ("01_admitidos", "1. Listas Provisionales y Definitivas de Admitidos y Excluidos", "Relación provisional de aspirantes admitidos y excluidos (10 días hábiles para subsanación) y resolución definitiva con sede y fecha del primer ejercicio."),
-        ("02_primer_ejercicio", "2. Primer Ejercicio (Cuestionario Tipo Test)", "Cuadernillo de preguntas, plantilla provisional de respuestas, plantilla definitiva tras alegaciones y relación de aspirantes aprobados."),
-        ("03_segundo_ejercicio", "3. Segundo Ejercicio (Idioma Inglés)", "Acreditación de exenciones (Anexo V), convocatoria de prueba escrita/oral y relación de aspirantes aptos."),
-        ("04_tercer_ejercicio", "4. Tercer Ejercicio (Desarrollo de Temas — DGMM)", "Cronograma de llamamientos en la sede de la DGMM (2ª planta), lecturas públicas ante el Tribunal y relación de aprobados."),
-        ("05_cuarto_y_final", "5. Cuarto Ejercicio (Supuesto Práctico) y Resolución Final", "Enunciado del supuesto práctico, relación de aprobados de la fase de oposición, nombramiento de funcionarios en prácticas y curso selectivo.")
-    ]
 
-    ahora_ts = datetime.now().timestamp()
-    for carpeta_fase, titulo_fase, desc_fase in fases_oficiales:
-        ruta_fase = MAT_DIR / "seguimiento" / carpeta_fase
-        ruta_fase.mkdir(parents=True, exist_ok=True)
-        pdfs_fase = sorted(ruta_fase.glob("*.pdf"))
-        es_nuevo = any((ahora_ts - p.stat().st_mtime) < (7 * 86400) for p in pdfs_fase)
-        badge_new = " 🆕 ¡NEW!" if es_nuevo else ""
-        etiqueta_estado = f" ({len(pdfs_fase)} doc.){badge_new}" if pdfs_fase else " (Pendiente)"
-        with st.expander(f"{titulo_fase}{etiqueta_estado}", expanded=False):
-            st.caption(desc_fase)
-            if not pdfs_fase:
-                st.info("Sin documentos oficiales publicados todavía en esta fase.")
-            else:
-                for p_doc in pdfs_fase:
-                    doc_nuevo = " 🆕 **NEW!**" if (ahora_ts - p_doc.stat().st_mtime) < (7 * 86400) else ""
-                    st.markdown(f"**Documento oficial:** `{p_doc.name}`{doc_nuevo}")
-                    mostrar_documento(p_doc)
+# ====================================================================== OTRAS
+def pagina_sorteo():
+    renderizar_sorteo_bolas()
 
-with tab_comunes:
-    render_seccion_temario("comunes", 17, "C")
 
-with tab_especificas:
-    render_seccion_temario("especificas", 101, "E")
+def pagina_ingles():
+    st.title("Inglés · 2º ejercicio")
+    st.markdown(
+        "- **Escrito (90 min):** traducción directa e inversa, sin diccionario, de textos sobre las materias del Anexo I.\n"
+        "- **Oral (máx. 10 min):** lectura de las traducciones y diálogo en inglés con el Tribunal.\n"
+        "- **Exención:** titulación oficial B2 o superior (Anexo V) obtenida en los 5 años anteriores al fin del plazo de solicitudes."
+    )
+    textos = archivos_carpeta("ingles", "textos", extensiones={".pdf"})
+    if textos:
+        st.subheader("Textos de práctica")
+        mostrar_documento(selector_documento(textos, "Texto", key="txt_ing"))
+    glosario = MAT_DIR / "ingles" / "glosario.csv"
+    if glosario.exists():
+        st.subheader("Glosario marítimo")
+        df = pd.read_csv(glosario, encoding="utf-8-sig")
+        q = st.text_input("Buscar término", placeholder="inglés o español")
+        if q:
+            df = df[df.apply(lambda r: q.lower() in " ".join(map(str, r)).lower(), axis=1)]
+        st.dataframe(df, hide_index=True, use_container_width=True)
 
-with tab_ingles:
-    st.subheader("Segundo Ejercicio: Traducción Directa e Inversa y Prueba Oral (Nivel B2+)")
-    st.markdown("""
-    * **Parte A (Prueba escrita — 90 minutos):** Dos traducciones (lengua inglesa y española), sin diccionario, sobre textos relativos a las materias del Anexo I.
-    * **Parte B (Prueba oral — máximo 10 minutos):** Lectura de las traducciones realizadas y diálogo en lengua inglesa con el órgano de selección.
-    * *Exención:* Acreditación mediante titulación oficial (nivel B2 o superior del Anexo V) obtenida en los cinco años anteriores al fin del plazo de solicitudes.
-    """)
-    
-    col_ing1, col_ing2 = st.columns(2)
-    with col_ing1:
-        st.markdown("### Textos Técnicos de Práctica")
-        textos_ing = sorted(list((MAT_DIR / "ingles" / "textos").glob("*.pdf")))
-        if textos_ing:
-            txt_sel = st.selectbox("Seleccione un texto:", textos_ing, format_func=lambda x: x.name)
-            mostrar_documento(txt_sel)
-        else:
-            st.info("No hay textos cargados en materiales/ingles/textos/.")
 
-    with col_ing2:
-        st.markdown("### Glosario Técnico Marítimo")
-        glosario_path = MAT_DIR / "ingles" / "glosario.csv"
-        if glosario_path.exists():
-            df_glos = pd.read_csv(glosario_path, sep=",", encoding="utf-8-sig")
-            busqueda = st.text_input("Buscar término en inglés o español:")
-            if busqueda:
-                df_glos = df_glos[df_glos.apply(lambda r: busqueda.lower() in str(r).lower(), axis=1)]
-            st.dataframe(df_glos, use_container_width=True)
-        else:
-            st.info("No hay glosario cargado en materiales/ingles/glosario.csv.")
+def pagina_supuestos():
+    st.title("Supuesto práctico · 4º ejercicio")
+    st.markdown("Resolución por escrito (3 horas) de un supuesto sobre las materias específicas, a elegir entre tres: **Náutica**, **Máquinas** o **Radioelectrónica**.")
+    docs = archivos_carpeta("supuestos_practicos", extensiones={".pdf"})
+    mostrar_documento(selector_documento(docs, "Supuesto", key="sup"))
 
-with tab_practico:
-    st.subheader("Cuarto Ejercicio: Resolución de Supuesto Práctico (3 horas)")
-    st.markdown("Resolución por escrito de un supuesto práctico sobre las Materias específicas del Anexo I, a elegir entre tres propuestos por el órgano de selección (**Náutica**, **Máquinas** o **Radioelectrónica**).")
-    supuestos = sorted(list((MAT_DIR / "supuestos_practicos").glob("*.pdf")))
-    if supuestos:
-        sup_sel = st.selectbox("Seleccione un supuesto práctico:", supuestos, format_func=lambda x: x.name)
-        mostrar_documento(sup_sel)
-    else:
-        st.info("No hay supuestos prácticos cargados en materiales/supuestos_practicos/.")
 
-with tab_audios:
-    st.subheader("Archivo de Locuciones — Materias Comunes (17 temas)")
-    todos_audios = sorted(list((MAT_DIR / "comunes" / "audios").glob("*.*")))
-    if todos_audios:
-        for audio in todos_audios:
+def pagina_audios():
+    st.title("Audios")
+    st.caption("Para repasar en el transporte o haciendo deporte.")
+    for tipo, cfg in BLOQUES.items():
+        audios = archivos_carpeta(tipo, "audios")
+        if not audios:
+            continue
+        st.subheader(cfg["nombre"])
+        for a in audios:
+            t, n = tema_desde_codigo(a.name[:4])
+            titulo = f"{a.name[:4]} · {titulo_corto(t, n)}" if t else a.stem
             with st.container(border=True):
-                st.write(f"**{audio.stem}**")
-                st.audio(str(audio))
-    else:
-        st.info("No hay grabaciones de audio cargadas en materiales/comunes/audios/.")
+                st.markdown(f"**{titulo}** — {nombre_legible(a)}")
+                st.audio(str(a))
+
+
+# ====================================================================== NAVEGACIÓN
+PAGINAS = {
+    "inicio": st.Page(pagina_inicio, title="Inicio", icon=":material/home:", default=True),
+    "convocatoria": st.Page(pagina_convocatoria, title="Convocatoria", icon=":material/gavel:", url_path="convocatoria"),
+    "comunes": st.Page(pagina_comunes, title="Materias Comunes", icon=":material/menu_book:", url_path="comunes"),
+    "especificas": st.Page(pagina_especificas, title="Materias Específicas", icon=":material/sailing:", url_path="especificas"),
+    "tests": st.Page(pagina_tests, title="Tests y repaso", icon=":material/quiz:", url_path="tests"),
+    "sorteo": st.Page(pagina_sorteo, title="Simulacro de bolas", icon=":material/casino:", url_path="simulacro"),
+    "audios": st.Page(pagina_audios, title="Audios", icon=":material/headphones:", url_path="audios"),
+    "ingles": st.Page(pagina_ingles, title="Inglés", icon=":material/translate:", url_path="ingles"),
+    "supuestos": st.Page(pagina_supuestos, title="Supuesto práctico", icon=":material/engineering:", url_path="supuestos"),
+    "progreso": st.Page(renderizar_panel_progreso, title="Mi progreso", icon=":material/monitoring:", url_path="progreso"),
+}
+
+hay_audios = any(archivos_carpeta(t, "audios") for t in BLOQUES)
+hay_ingles = bool(archivos_carpeta("ingles", "textos")) or (MAT_DIR / "ingles" / "glosario.csv").exists()
+hay_supuestos = bool(archivos_carpeta("supuestos_practicos", extensiones={".pdf"}))
+
+menu = {
+    "": [PAGINAS["inicio"], PAGINAS["convocatoria"]],
+    "Estudiar": [PAGINAS["comunes"], PAGINAS["especificas"]]
+    + ([PAGINAS["audios"]] if hay_audios else []),
+    "Practicar": [PAGINAS["tests"], PAGINAS["sorteo"]]
+    + ([PAGINAS["ingles"]] if hay_ingles else [])
+    + ([PAGINAS["supuestos"]] if hay_supuestos else []),
+    "Tu cuenta": [PAGINAS["progreso"]],
+}
+navegacion = st.navigation(menu)
+
+with st.sidebar:
+    renderizar_acceso_lateral()
+    st.divider()
+    st.caption(f"Actualizado: {formatear_fecha(fecha_ultimo_commit())}  \nPlataforma no oficial de preparación.")
+
+navegacion.run()

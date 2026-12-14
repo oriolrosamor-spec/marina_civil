@@ -1,0 +1,258 @@
+"""Utilidades compartidas: rutas, temario, estilos, visor de documentos y fechas."""
+
+import base64
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import requests
+import streamlit as st
+
+import almacen
+
+BASE_DIR = Path(__file__).parent
+MAT_DIR = BASE_DIR / "materiales"
+ZONA = ZoneInfo("Europe/Madrid")
+REPO_APP = "oriolrosamor-spec/marina_civil"
+
+BLOQUES = {
+    "comunes": {"prefijo": "C", "total": 17, "nombre": "Materias Comunes"},
+    "especificas": {"prefijo": "E", "total": 101, "nombre": "Materias Específicas"},
+}
+CATEGORIAS = {
+    "pdfs": "Normativa",
+    "resumenes": "Resumen",
+    "tests": "Test",
+    "audios": "Audio",
+    "diagramas": "Esquemas",
+}
+SUFIJOS_TIPO = {"Normativa", "Resumen", "Test", "Cantado", "Diagramas", "Esquema", "Audio"}
+
+
+# ---------------------------------------------------------------- temario
+@st.cache_data
+def cargar_temario():
+    ruta = BASE_DIR / "data" / "temario.json"
+    if ruta.exists():
+        return json.loads(ruta.read_text(encoding="utf-8"))
+    return {"comunes": {}, "especificas": {}}
+
+
+def codigo_tema(tipo, num):
+    return f"{BLOQUES[tipo]['prefijo']}{int(num):03d}"
+
+
+def epigrafe(tipo, num):
+    return cargar_temario().get(tipo, {}).get(str(int(num)), f"Tema {int(num)}")
+
+
+def titulo_corto(tipo, num, maximo=70):
+    """Primera frase del epígrafe oficial, recortada."""
+    texto = epigrafe(tipo, num).split(". ")[0].rstrip(".")
+    return texto if len(texto) <= maximo else texto[: maximo - 1].rstrip() + "…"
+
+
+def tema_desde_codigo(codigo):
+    """'C001' -> ('comunes', 1). Devuelve (None, None) si no es un código de tema."""
+    if len(codigo) >= 4 and codigo[1:4].isdigit():
+        for tipo, cfg in BLOQUES.items():
+            if codigo[0].upper() == cfg["prefijo"]:
+                return tipo, int(codigo[1:4])
+    return None, None
+
+
+# ---------------------------------------------------------------- materiales
+@st.cache_data(ttl=300)
+def inventario():
+    """{(tipo, codigo): {categoria: [rutas]}} para todos los temas."""
+    inv = {}
+    for tipo, cfg in BLOQUES.items():
+        for cat in CATEGORIAS:
+            carpeta = MAT_DIR / tipo / cat
+            if not carpeta.exists():
+                continue
+            for f in sorted(carpeta.iterdir()):
+                if f.name.startswith(".") or not f.is_file():
+                    continue
+                cod = f.name[:4]
+                inv.setdefault((tipo, cod), {}).setdefault(cat, []).append(str(f))
+    return inv
+
+
+def materiales_tema(tipo, num):
+    return inventario().get((tipo, codigo_tema(tipo, num)), {})
+
+
+def archivos_carpeta(*partes, extensiones=None):
+    carpeta = MAT_DIR.joinpath(*partes)
+    if not carpeta.exists():
+        return []
+    return sorted(
+        f for f in carpeta.iterdir()
+        if f.is_file() and not f.name.startswith(".") and (extensiones is None or f.suffix.lower() in extensiones)
+    )
+
+
+def nombre_legible(ruta):
+    """'C001_00_Constitucion_Espanola_1978_Completa_Normativa.pdf' -> 'Constitucion Espanola 1978 Completa'."""
+    partes = Path(ruta).stem.split("_")
+    if len(partes) >= 2 and len(partes[0]) == 4 and partes[0][1:].isdigit():
+        partes = partes[1:]
+        if partes and partes[0].isdigit():
+            partes = partes[1:]
+    while len(partes) > 1 and partes[-1] in SUFIJOS_TIPO:
+        partes = partes[:-1]
+    texto = " ".join(partes).strip()
+    if not texto or texto == "General":
+        return "Tema completo"
+    return texto
+
+
+def estado_temario():
+    """Resumen de cobertura por bloque."""
+    inv = inventario()
+    filas = []
+    for tipo, cfg in BLOQUES.items():
+        for n in range(1, cfg["total"] + 1):
+            mats = inv.get((tipo, codigo_tema(tipo, n)), {})
+            filas.append({
+                "Bloque": cfg["nombre"].replace("Materias ", ""),
+                "Tema": codigo_tema(tipo, n),
+                "Título": titulo_corto(tipo, n, 90),
+                **{nombre: len(mats.get(cat, [])) for cat, nombre in CATEGORIAS.items()},
+                "_tiene": bool(mats),
+            })
+    return filas
+
+
+# ---------------------------------------------------------------- estilos
+@st.cache_resource
+def _css_fuente():
+    ruta = BASE_DIR / "assets" / "Bourrasque-Regular.otf"
+    if not ruta.exists():
+        return ""
+    b64 = base64.b64encode(ruta.read_bytes()).decode("utf-8")
+    return f"@font-face {{ font-family: 'Bourrasque'; src: url(data:font/otf;base64,{b64}) format('opentype'); }}"
+
+
+def aplicar_estilos():
+    st.markdown(
+        f"""
+        <style>
+        {_css_fuente()}
+        /* Fuente decorativa solo en títulos; el cuerpo usa la tipografía legible por defecto. */
+        h1, h2, h3, [data-testid="stSidebarNavSeparator"] {{
+            font-family: 'Bourrasque', Georgia, serif !important;
+            color: #0b2e59 !important;
+            font-weight: normal !important;
+            letter-spacing: .01em;
+        }}
+        .block-container {{ padding-top: 2rem; padding-bottom: 3rem; max-width: 1150px; }}
+        .tarjeta {{
+            border: 1px solid #dbe3ec; border-radius: 12px; padding: 1rem 1.1rem;
+            background: #f8fafc; height: 100%;
+        }}
+        .tarjeta .cifra {{ font-size: 2rem; font-weight: 700; color: #0b2e59; line-height: 1.1; }}
+        .tarjeta .etq {{ font-size: .85rem; color: #475569; }}
+        .epigrafe {{ color: #475569; font-size: .95rem; border-left: 3px solid #0b2e59; padding-left: .8rem; margin: .3rem 0 1rem; }}
+        .nuevo {{ background: #dc2626; color: white; border-radius: 6px; padding: 1px 7px; font-size: .75rem; font-weight: 700; }}
+        @media (max-width: 640px) {{
+            .block-container {{ padding-left: .8rem; padding-right: .8rem; padding-top: 3.5rem; }}
+            h1 {{ font-size: 1.6rem !important; }}
+            h2 {{ font-size: 1.35rem !important; }}
+        }}
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+def tarjeta(cifra, etiqueta):
+    st.markdown(f'<div class="tarjeta"><div class="cifra">{cifra}</div><div class="etq">{etiqueta}</div></div>', unsafe_allow_html=True)
+
+
+# ---------------------------------------------------------------- documentos
+@st.cache_data(max_entries=20, show_spinner=False)
+def _leer_bytes(ruta, _mtime):
+    return Path(ruta).read_bytes()
+
+
+def mostrar_documento(ruta, alto=700):
+    ruta = Path(ruta)
+    if not ruta.exists():
+        st.warning("No se encontró el documento.")
+        return
+    ext = ruta.suffix.lower()
+    if ext in (".png", ".jpg", ".jpeg", ".webp"):
+        st.image(str(ruta), use_container_width=True)
+        return
+    if ext in (".mp3", ".m4a", ".wav", ".ogg"):
+        st.audio(str(ruta))
+        return
+    if ext in (".md", ".txt"):
+        st.markdown(ruta.read_text(encoding="utf-8"))
+        return
+
+    datos = _leer_bytes(str(ruta), ruta.stat().st_mtime)
+    st.download_button(
+        "Descargar PDF",
+        data=datos,
+        file_name=ruta.name,
+        mime="application/pdf",
+        key=f"dl_{ruta.parent.name}_{ruta.stem}",
+        icon=":material/download:",
+    )
+    try:
+        st.pdf(datos, height=alto)
+    except Exception:
+        st.info("Tu navegador no puede mostrar el PDF aquí. Usa el botón de descarga.")
+
+
+def selector_documento(rutas, etiqueta, key):
+    """Selector con nombres legibles. Devuelve la ruta elegida (o la única)."""
+    if len(rutas) == 1:
+        return rutas[0]
+    return st.selectbox(etiqueta, rutas, format_func=nombre_legible, key=key)
+
+
+# ---------------------------------------------------------------- fechas (GitHub)
+def _get_github(url):
+    token = almacen._secreto("GITHUB_TOKEN")
+    cab = {"Accept": "application/vnd.github.v3+json"}
+    if token:
+        cab["Authorization"] = f"token {token}"
+    return requests.get(url, headers=cab, timeout=6)
+
+
+def _repo_app():
+    return almacen._secreto("GITHUB_REPO", "") or REPO_APP
+
+
+@st.cache_data(ttl=600, show_spinner=False)
+def fecha_ultimo_commit(ruta=None):
+    """Fecha (Europe/Madrid) del último commit del repositorio o de un archivo concreto.
+
+    Se usa en lugar de la fecha de modificación del archivo, que en
+    Streamlit Cloud cambia con cada despliegue.
+    """
+    url = f"https://api.github.com/repos/{_repo_app()}/commits?per_page=1"
+    if ruta:
+        url += f"&path={ruta}"
+    try:
+        r = _get_github(url)
+        if r.status_code == 200 and r.json():
+            iso = r.json()[0]["commit"]["committer"]["date"]
+            return datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).astimezone(ZONA)
+    except Exception:
+        pass
+    return None
+
+
+def es_nuevo(ruta_relativa, dias=7):
+    fecha = fecha_ultimo_commit(ruta_relativa)
+    return bool(fecha and (datetime.now(ZONA) - fecha).days < dias)
+
+
+def formatear_fecha(dt):
+    return dt.strftime("%d/%m/%Y a las %H:%M") if dt else "—"
