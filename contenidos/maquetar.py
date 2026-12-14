@@ -162,8 +162,34 @@ def maquetar(codigo):
     return n
 
 
+def maquetar_apoyo(ruta):
+    """contenidos/apoyo/CXXX_Nombre.md -> materiales/<bloque>/resumenes/CXXX_00_Nombre_Resumen.pdf"""
+    ruta = Path(ruta)
+    _, cabecera, cuerpo = ruta.read_text(encoding="utf-8").split("---", 2)
+    meta = {k: v.strip().strip('"') for k, v in re.findall(r"^(\w+):\s*(.*)$", cabecera, flags=re.M)}
+    codigo = meta["codigo"]
+    t = TIPOS[codigo[0]]
+    cuerpo_html = subprocess.run(["pandoc", "-f", "markdown", "-t", "html5"], input=cuerpo,
+                                 capture_output=True, text=True, check=True).stdout
+    filas = [("Epígrafe", meta.get("epigrafe", ""), "epi"),
+             ("Fuente", meta.get("fuente", ""), ""),
+             ("Uso", "Material de apoyo y consulta · datos para completar la exposición", "")]
+    nombre = ruta.stem.split("_", 1)[1]
+    destino = t["salida"] / f"{codigo}_00_{nombre}_Resumen.pdf"
+    imprimir(documento(codigo, t["bloque"], meta["titulo"], filas, cuerpo_html,
+                       "table{border-collapse:collapse;width:100%;font-size:9.5pt;margin:8pt 0}"
+                       "th,td{border-bottom:.5pt solid #c9d3e0;padding:3pt 6pt;text-align:left;vertical-align:top}"
+                       "th{color:#0b2e59;border-bottom:1pt solid #b8892d}td:first-child{width:24%;white-space:nowrap}"),
+             destino, codigo, meta["titulo"])
+    print(f"{codigo} apoyo: {palabras(cuerpo)} palabras → {destino.relative_to(RAIZ)}")
+
+
 def main():
     args = sys.argv[1:]
+    if args[:1] == ["--apoyo"]:
+        for r in args[1:] or sorted((RAIZ / "contenidos/apoyo").glob("*.md")):
+            maquetar_apoyo(r)
+        return
     if not args or args == ["todos"]:
         args = sorted(p.stem for k in TIPOS for p in TIPOS[k]["fuente"].glob(f"{k}[0-9][0-9][0-9].md"))
     for codigo in args:

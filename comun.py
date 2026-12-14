@@ -96,8 +96,14 @@ def _inventario(firma):  # sin guion bajo: Streamlit no cachearía por él
 
 @st.cache_data(ttl=600)
 def _enlaces_normativa():
-    ruta = BASE_DIR / "data" / "normativa_enlaces.json"
-    return json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+    enlaces = {}
+    # BOE (generado por contenidos/normativa.py) + fuentes no BOE (UE, OMI…), mantenidas a mano
+    for nombre in ("normativa_enlaces.json", "enlaces_externos.json"):
+        ruta = BASE_DIR / "data" / nombre
+        if ruta.exists():
+            for cod, lista in json.loads(ruta.read_text(encoding="utf-8")).items():
+                enlaces.setdefault(cod, []).extend(lista)
+    return enlaces
 
 
 def enlaces_normativa(codigo):

@@ -205,10 +205,10 @@ def pagina_bloque(tipo):
     st.markdown(f'<div class="epigrafe">{epigrafe(tipo, num)}</div>', unsafe_allow_html=True)
     enlaces = enlaces_normativa(cod)
     if enlaces:
-        with st.expander(f"Normativa oficial en el BOE ({len(enlaces)})", icon=":material/gavel:"):
+        with st.expander(f"Normativa oficial ({len(enlaces)})", icon=":material/gavel:"):
             for n in enlaces:
                 st.markdown(f"- [{n['titulo']}]({n['url']}) · {n['alcance']}")
-            st.caption("Texto consolidado y actualizado en la web del BOE.")
+            st.caption("Textos oficiales y consolidados (BOE, EUR-Lex y fuentes institucionales).")
 
     mats = materiales_tema(tipo, num)
     disponibles = [c for c in ORDEN_PESTANAS if mats.get(c)]

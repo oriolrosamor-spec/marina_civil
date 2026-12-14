@@ -1,0 +1,8 @@
+{
+ "C002": [
+  {"titulo": "Tratado de la Unión Europea (versión consolidada)", "boe": "CELEX 12016M", "alcance": "Valores, instituciones (art. 13), atribución, subsidiariedad y proporcionalidad (art. 5)", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M/TXT"},
+  {"titulo": "Tratado de Funcionamiento de la Unión Europea (versión consolidada)", "boe": "CELEX 12016E", "alcance": "Competencias (arts. 2-6), transportes (arts. 90-100), redes transeuropeas (arts. 170-172)", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E/TXT"},
+  {"titulo": "Carta de los Derechos Fundamentales de la Unión Europea", "boe": "CELEX 12016P", "alcance": "Mismo valor jurídico que los Tratados", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016P/TXT"},
+  {"titulo": "Breve guía de la UE (Comisión Europea, 2026)", "boe": "op.europa.eu", "alcance": "Divulgativa: datos, hitos, instituciones y políticas", "url": "https://op.europa.eu/webpub/com/short-guide-eu/es/index.html"}
+ ]
+}
