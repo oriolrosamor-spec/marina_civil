@@ -1,6 +1,7 @@
 """Plataforma (no oficial) de preparación — Cuerpo Especial Facultativo de Marina Civil."""
 
 import hashlib
+import json
 
 import pandas as pd
 import streamlit as st
@@ -326,6 +327,98 @@ def pagina_audios():
                 st.audio(str(a))
 
 
+# ====================================================================== EXÁMENES OFICIALES
+EJERCICIOS = [
+    ("1", "primer_ejercicio", "1º · Test", "Cuestionario de 100 preguntas, 3 horas. Cada error resta 1/3 de un acierto."),
+    ("2", "segundo_ejercicio", "2º · Inglés", "Traducción directa e inversa y conversación con el Tribunal (apto / no apto)."),
+    ("3", "tercer_ejercicio", "3º · Temas", "Desarrollo por escrito de temas específicos y exposición oral de un tema común."),
+    ("4", "cuarto_ejercicio", "4º · Supuesto práctico", "Supuesto de Náutica, Máquinas o Radioelectrónica, con apartados de normativa."),
+]
+
+
+@st.cache_data(ttl=600)
+def _meta_examenes():
+    ruta = BASE_DIR / "data" / "examenes.json"
+    return json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+
+
+def _comparar_con_cortes(nota20, total):
+    if total < 100:
+        st.caption("Para compararte con los aprobados reales, haz el examen completo de 100 preguntas.")
+        return
+    directa = nota20 * 5
+    filas = []
+    for anio, m in sorted(_meta_examenes().items(), reverse=True):
+        pe = m.get("primer_ejercicio", {})
+        if pe.get("nota_minima") is None:
+            continue
+        filas.append({
+            "Convocatoria": anio,
+            "Último aprobado": pe["nota_minima"],
+            "Mediana de aprobados": pe.get("nota_mediana"),
+            "Mejor nota": pe.get("nota_maxima"),
+            "Con tu nota": "✅ habrías aprobado" if directa >= pe["nota_minima"] else "❌ no llegas",
+        })
+    st.markdown(f"**Tu nota directa: {directa:.2f} sobre 100** (aciertos − 1/3 de los fallos).")
+    if filas:
+        st.dataframe(pd.DataFrame(filas), hide_index=True, use_container_width=True)
+
+
+def pagina_examenes():
+    st.title("Exámenes oficiales")
+    st.caption(
+        "Exámenes reales de convocatorias anteriores, publicados por el Tribunal, con la plantilla de respuestas oficial. "
+        "Muchas preguntas se repiten de un año a otro: cada una cuenta."
+    )
+    meta = _meta_examenes()
+    anios = sorted((p.name for p in (MAT_DIR / "examenes").iterdir() if p.is_dir()), reverse=True) if (MAT_DIR / "examenes").exists() else []
+    if not anios:
+        st.info("Todavía no hay exámenes cargados.")
+        return
+    anio = st.segmented_control("Convocatoria", anios, default=anios[0], key="ex_anio") or anios[0]
+    m = meta.get(anio, {})
+    if m.get("convocatoria"):
+        st.markdown(f"**{m['convocatoria']}**")
+    if m.get("temario"):
+        st.caption(m["temario"])
+
+    docs = archivos_carpeta("examenes", anio)
+    pestanas = st.tabs([t for _, _, t, _ in EJERCICIOS])
+    for (num, clave, titulo, desc), tab in zip(EJERCICIOS, pestanas):
+        with tab:
+            info = m.get(clave, {})
+            st.caption(desc + (f" · {info['fecha']}" if info.get("fecha") else ""))
+            if info.get("nota"):
+                st.info(info["nota"])
+            pdfs = [d for d in docs if d.name.startswith(f"EX{anio}_{num}_") and d.suffix.lower() == ".pdf"]
+            if num == "1":
+                _pestana_test(anio, info, docs)
+            if pdfs:
+                doc = selector_documento(pdfs, "Documento", key=f"ex_{anio}_{num}")
+                mostrar_documento(doc)
+            elif num != "1":
+                st.info("Pendiente de añadir el enunciado de este ejercicio.")
+
+
+def _pestana_test(anio, info, docs):
+    if info.get("aprobados") is not None:
+        c1, c2, c3, c4 = st.columns(4)
+        c1.metric("Aprobados", info["aprobados"])
+        if info.get("nota_minima") is not None:
+            c2.metric("Último aprobado", f"{info['nota_minima']:.2f}")
+            c3.metric("Mediana aprobados", f"{info['nota_mediana']:.2f}")
+            c4.metric("Mejor nota", f"{info['nota_maxima']:.2f}")
+        st.caption("Notas directas sobre 100 (aciertos − 1/3 de los fallos)."
+                   + (f" {info['aprobados_nota'][0].upper()}{info['aprobados_nota'][1:]}." if info.get("aprobados_nota") else ""))
+    if info.get("plantilla") == "provisional":
+        st.warning("Este año solo disponemos de la plantilla provisional del Tribunal: alguna respuesta pudo cambiar tras las alegaciones.")
+    csvs = [d for d in docs if d.name == f"EX{anio}_1_Test.csv"]
+    if csvs:
+        with st.container(border=True):
+            st.markdown(f"**Hazlo como el día del examen** · {info.get('comunes', '?')} preguntas comunes + {info.get('especificas', '?')} específicas, en el orden oficial.")
+            renderizar_test(csvs, key=f"oficial_{anio}", etiqueta=f"EX{anio}", oficial=True, tras_resultado=_comparar_con_cortes)
+
+
 # ====================================================================== NAVEGACIÓN
 PAGINAS = {
     "inicio": st.Page(pagina_inicio, title="Inicio", icon=":material/home:", default=True),
@@ -333,6 +426,7 @@ PAGINAS = {
     "comunes": st.Page(pagina_comunes, title="Materias Comunes", icon=":material/menu_book:", url_path="comunes"),
     "especificas": st.Page(pagina_especificas, title="Materias Específicas", icon=":material/sailing:", url_path="especificas"),
     "tests": st.Page(pagina_tests, title="Tests y repaso", icon=":material/quiz:", url_path="tests"),
+    "examenes": st.Page(pagina_examenes, title="Exámenes oficiales", icon=":material/history_edu:", url_path="examenes"),
     "sorteo": st.Page(pagina_sorteo, title="Simulacro de bolas", icon=":material/casino:", url_path="simulacro"),
     "audios": st.Page(pagina_audios, title="Audios", icon=":material/headphones:", url_path="audios"),
     "ingles": st.Page(pagina_ingles, title="Inglés", icon=":material/translate:", url_path="ingles"),
@@ -348,7 +442,7 @@ menu = {
     "": [PAGINAS["inicio"], PAGINAS["convocatoria"]],
     "Estudiar": [PAGINAS["comunes"], PAGINAS["especificas"]]
     + ([PAGINAS["audios"]] if hay_audios else []),
-    "Practicar": [PAGINAS["tests"], PAGINAS["sorteo"]]
+    "Practicar": [PAGINAS["tests"], PAGINAS["examenes"], PAGINAS["sorteo"]]
     + ([PAGINAS["ingles"]] if hay_ingles else [])
     + ([PAGINAS["supuestos"]] if hay_supuestos else []),
     "Tu cuenta": [PAGINAS["progreso"]],

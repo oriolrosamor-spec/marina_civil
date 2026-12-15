@@ -64,10 +64,12 @@ def calcular_nota(aciertos, fallos, total):
 
 
 # ---------------------------------------------------------------- interfaz
-def renderizar_test(rutas, key, etiqueta, solo_fallos=False):
+def renderizar_test(rutas, key, etiqueta, solo_fallos=False, oficial=False, tras_resultado=None):
     """Muestra un test sobre las preguntas de ``rutas``.
 
     etiqueta: código con el que se guarda la nota (p. ej. «C001» o «Mixto»).
+    oficial: examen oficial completo (orden del Tribunal y todas las preguntas por defecto).
+    tras_resultado: función opcional que recibe la nota (sobre 20) y muestra una comparación.
     """
     banco = cargar_preguntas(tuple(str(r) for r in rutas))
     if not banco:
@@ -77,20 +79,20 @@ def renderizar_test(rutas, key, etiqueta, solo_fallos=False):
     estado_key = f"test_{key}"
     estado = st.session_state.get(estado_key)
     if estado is None:
-        _configurar(banco, estado_key, solo_fallos)
+        _configurar(banco, estado_key, solo_fallos, oficial)
         return
 
     por_id = {p["id"]: p for p in banco}
     preguntas = [por_id[i] for i in estado["orden"] if i in por_id]
     if estado["terminado"]:
-        _resultados(preguntas, estado, estado_key, etiqueta)
+        _resultados(preguntas, estado, estado_key, etiqueta, tras_resultado)
     elif estado["modo"] == "estudio":
         _modo_estudio(preguntas, estado, estado_key)
     else:
         _modo_examen(preguntas, estado, estado_key)
 
 
-def _configurar(banco, estado_key, solo_fallos):
+def _configurar(banco, estado_key, solo_fallos, oficial=False):
     fallos = cargar_fallos()
     con_fallo = [p for p in banco if p["id"] in fallos]
 
@@ -104,11 +106,11 @@ def _configurar(banco, estado_key, solo_fallos):
         )
         opciones_n = [n for n in (10, 20, 50) if n < len(banco)] + [len(banco)]
         n = c2.selectbox(
-            "Número de preguntas", opciones_n, index=min(1, len(opciones_n) - 1),
+            "Número de preguntas", opciones_n, index=len(opciones_n) - 1 if oficial else min(1, len(opciones_n) - 1),
             format_func=lambda x: f"Todas ({x})" if x == len(banco) else str(x),
             key=f"{estado_key}_n",
         )
-        aleatorio = c2.toggle("Orden aleatorio", value=True, key=f"{estado_key}_rand")
+        aleatorio = c2.toggle("Orden aleatorio", value=not oficial, key=f"{estado_key}_rand")
         usar_fallos = solo_fallos
         if not solo_fallos and usuario_id() and con_fallo:
             usar_fallos = c1.toggle(f"Solo mis preguntas falladas ({len(con_fallo)})", key=f"{estado_key}_fallos")
@@ -204,7 +206,7 @@ def _modo_examen(preguntas, estado, estado_key):
             st.rerun()
 
 
-def _resultados(preguntas, estado, estado_key, etiqueta):
+def _resultados(preguntas, estado, estado_key, etiqueta, tras_resultado=None):
     resp = estado["resp"]
     aciertos = sum(1 for p in preguntas if resp.get(p["id"]) == p["correcta"])
     blancos = sum(1 for p in preguntas if p["id"] not in resp)
@@ -229,6 +231,8 @@ def _resultados(preguntas, estado, estado_key, etiqueta):
         st.success("Superado: alcanzas el mínimo de 10 puntos sobre 20.")
     else:
         st.error("No alcanzas el mínimo de 10 puntos sobre 20. ¡Repasa los fallos y vuelve a intentarlo!")
+    if tras_resultado and preguntas:
+        tras_resultado(nota, len(preguntas))
     if not usuario_id():
         st.info("Accede con tu usuario (barra lateral) para guardar tus notas y repasar luego tus fallos.")
 

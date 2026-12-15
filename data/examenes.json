@@ -1,0 +1,85 @@
+{
+ "2026": {
+  "convocatoria": "Resolución de 17 de abril de 2026, de la Subsecretaría (acceso libre y promoción interna)",
+  "temario": "Mismo temario que la convocatoria actual (17 comunes + 101 específicos).",
+  "primer_ejercicio": {
+   "fecha": "Julio 2026",
+   "comunes": 25,
+   "especificas": 75,
+   "plantilla": "definitiva",
+   "anuladas": [],
+   "aprobados": 18,
+   "aprobados_nota": "16 en este examen y 2 que conservaban la nota de la convocatoria anterior",
+   "nota_minima": 54.0,
+   "nota_mediana": 66.33,
+   "nota_maxima": 89.33,
+   "corte": "50 puntos directos (aciertos − 1/3 de los fallos) sobre 100",
+   "presentados": null
+  },
+  "segundo_ejercicio": {},
+  "tercer_ejercicio": {},
+  "cuarto_ejercicio": {}
+ },
+ "2025": {
+  "convocatoria": "Resolución de 10 de enero de 2025, de la Subsecretaría",
+  "temario": "Temario anterior: 25 preguntas de materias comunes y 75 del bloque A de específicas.",
+  "primer_ejercicio": {
+   "fecha": "Abril 2025",
+   "comunes": 25,
+   "especificas": 75,
+   "plantilla": "definitiva",
+   "anuladas": [],
+   "aprobados": 13,
+   "nota_minima": 50.33,
+   "nota_mediana": 57.67,
+   "nota_maxima": 71.67,
+   "corte": "50 puntos directos sobre 100",
+   "presentados": null
+  },
+  "segundo_ejercicio": {},
+  "tercer_ejercicio": {},
+  "cuarto_ejercicio": {}
+ },
+ "2024": {
+  "convocatoria": "Resolución de 23 de febrero de 2024, de la Subsecretaría",
+  "temario": "Temario anterior: 20 preguntas del epígrafe I (Administración) y 80 del epígrafe II (Administración Marítima).",
+  "primer_ejercicio": {
+   "fecha": "Mayo 2024",
+   "comunes": 20,
+   "especificas": 80,
+   "plantilla": "definitiva",
+   "anuladas": [],
+   "aprobados": 25,
+   "aprobados_nota": "19 con 50 o más puntos; el Tribunal completó con los mejores por encima de 35 puntos (criterio publicado), hasta un máximo de 36",
+   "nota_minima": 36.33,
+   "nota_mediana": 58.0,
+   "nota_maxima": 90.33,
+   "corte": "50 puntos directos; si no se llega a 36 aprobados, se completa con los mejores con 35 o más",
+   "presentados": null
+  },
+  "segundo_ejercicio": {},
+  "tercer_ejercicio": {},
+  "cuarto_ejercicio": {}
+ },
+ "2022": {
+  "convocatoria": "Resolución de 14 de septiembre de 2022, de la Subsecretaría",
+  "temario": "Temario anterior: 20 preguntas del epígrafe I (Administración) y 80 del epígrafe II (Administración Marítima).",
+  "primer_ejercicio": {
+   "fecha": "Diciembre 2022",
+   "comunes": 20,
+   "especificas": 80,
+   "plantilla": "provisional",
+   "anuladas": [],
+   "aprobados": null,
+   "presentados": null
+  },
+  "segundo_ejercicio": {
+   "fecha": "Enero 2023",
+   "nota": "Formato anterior: traducción de un texto normativo (Directiva 98/41/CE, registro de personas a bordo de buques de pasaje)."
+  },
+  "tercer_ejercicio": {},
+  "cuarto_ejercicio": {
+   "nota": "Formato anterior: 4 bloques comunes + 1 bloque de especialidad (Náutica, Máquinas o Radioelectrónica), 4 horas, máximo 30 puntos y mínimo 15."
+  }
+ }
+}
