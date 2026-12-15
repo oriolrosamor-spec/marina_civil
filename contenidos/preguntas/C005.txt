@@ -1,401 +1,402 @@
 # C005 · Las fuentes del Derecho administrativo
 # Fuentes: CE, Código Civil (Título Preliminar), Ley 50/1997 (Título V), Ley 39/2015 (Título VI), TFUE y resumen C005.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 
-P: Según el artículo 1.1 del Código Civil, ¿cuáles son las fuentes del ordenamiento jurídico español?
+P: De acuerdo con el artículo 1.1 del Código Civil, ¿cuáles son las fuentes del ordenamiento jurídico español?
 + La ley, la costumbre y los principios generales del Derecho
-- La ley, la jurisprudencia y la doctrina
-- La Constitución, la ley y el reglamento
-- La ley, la costumbre y la jurisprudencia
+- La ley, la costumbre y la jurisprudencia del Tribunal Supremo
+- La Constitución, la ley, el reglamento y los tratados
+- La ley, la jurisprudencia y la doctrina de los autores
 E: Art. 1.1 CC. La jurisprudencia complementa el ordenamiento (art. 1.6), pero no figura entre las fuentes.
 
-P: ¿Qué consecuencia establece el artículo 1.2 del Código Civil para las disposiciones que contradigan otra de rango superior?
+P: De acuerdo con el artículo 1.2 del Código Civil, ¿qué ocurre con las disposiciones que contradicen otra de rango superior?
 + Carecen de validez
-- Se aplican con carácter supletorio
+- Se aplican de forma supletoria
 - Prevalecen si son posteriores
-- Quedan en suspenso hasta que resuelva el Tribunal Supremo
+- Quedan en suspenso temporalmente
 E: Art. 1.2 CC: expresión del principio de jerarquía normativa.
 
-P: ¿Cuándo rige la costumbre según el artículo 1.3 del Código Civil?
-+ Solo en defecto de ley aplicable, siempre que no sea contraria a la moral o al orden público y resulte probada
-- Siempre, con preferencia sobre la ley
-- Solo cuando la reconozca una sentencia del Tribunal Constitucional
-- En defecto de ley y de principios generales del Derecho
-E: Art. 1.3 CC.
+P: De acuerdo con el artículo 1.3 del Código Civil, ¿cuándo rige la costumbre?
++ En defecto de ley aplicable, si no es contraria a la moral o al orden público
+- Siempre, con preferencia sobre la ley si consta probada su existencia
+- En defecto de ley y de principios generales del Derecho aplicables
+- Solo cuando la reconozca una sentencia firme del Tribunal Supremo
+E: Art. 1.3 CC: además, debe resultar probada. Los usos jurídicos interpretativos de una declaración de voluntad tienen la consideración de costumbre.
 
-P: ¿Cuándo se aplican los principios generales del Derecho según el Código Civil?
-+ En defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento
+P: De acuerdo con el artículo 1.4 del Código Civil, ¿cuándo se aplican los principios generales del Derecho?
++ En defecto de ley o costumbre
 - Con preferencia sobre la costumbre
-- Solo en el Derecho penal
-- Únicamente cuando los invoque el Tribunal Supremo
-E: Art. 1.4 CC.
+- Solo en el ámbito del Derecho penal
+- Cuando los invoque el Tribunal Supremo
+E: Art. 1.4 CC: sin perjuicio de su carácter informador del ordenamiento jurídico.
 
-P: Según el artículo 1.5 del Código Civil, ¿cuándo son de aplicación directa en España las normas de los tratados internacionales?
-+ Cuando hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el BOE
-- Desde su firma por el Gobierno
-- Desde la autorización de las Cortes
-- Desde su ratificación por el Rey, sin necesidad de publicación
-E: Art. 1.5 CC, en relación con el art. 96.1 CE.
+P: De acuerdo con el artículo 1.5 del Código Civil, ¿cuándo son de aplicación directa las normas de los tratados internacionales?
++ Desde su publicación íntegra en el Boletín Oficial del Estado
+- Desde su firma por el plenipotenciario del Gobierno de España
+- Desde la autorización de las Cortes Generales por mayoría simple
+- Desde su ratificación por el Rey, sin necesidad de publicarlos
+E: Art. 1.5 CC, en relación con el art. 96.1 CE: hasta entonces no forman parte del ordenamiento interno.
 
-P: ¿Qué función atribuye el artículo 1.6 del Código Civil a la jurisprudencia?
-+ Complementar el ordenamiento con la doctrina que, de modo reiterado, establezca el Tribunal Supremo
-- Ser fuente directa con el mismo rango que la ley
-- Derogar las leyes contrarias a la Constitución
-- Sustituir a la costumbre en defecto de ley
-E: Art. 1.6 CC.
+P: De acuerdo con el artículo 1.6 del Código Civil, ¿qué función cumple la jurisprudencia?
++ Complementa el ordenamiento jurídico
+- Es fuente directa con rango de ley
+- Deroga las leyes inconstitucionales
+- Sustituye a la costumbre en defecto de ley
+E: Art. 1.6 CC: con la doctrina que, de modo reiterado, establezca el Tribunal Supremo al interpretar y aplicar la ley, la costumbre y los principios generales del Derecho.
 
-P: ¿Qué artículo de la Constitución garantiza el principio de jerarquía normativa?
+P: ¿Qué artículo de la Constitución Española garantiza el principio de jerarquía normativa?
 + El artículo 9.3
 - El artículo 9.1
 - El artículo 97
 - El artículo 103.1
 E: Art. 9.3 CE: legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de las disposiciones sancionadoras no favorables, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad.
 
-P: Según el artículo 2.2 del Código Civil, ¿cómo se derogan las leyes?
+P: De acuerdo con el artículo 2.2 del Código Civil, ¿cómo se derogan las leyes?
 + Solo por otras posteriores
-- Por el desuso
-- Por la costumbre contraria
+- También por el desuso prolongado
+- Por la costumbre contraria probada
 - Por resolución del Ministerio competente
-E: Art. 2.2 CC: la derogación tendrá el alcance que expresamente se disponga y se extenderá a todo aquello que en la ley nueva sea incompatible con la anterior.
+E: Art. 2.2 CC: la derogación tiene el alcance que expresamente se disponga y se extiende a todo lo que en la ley nueva sea incompatible con la anterior.
 
-P: ¿Qué principio rige las relaciones entre la ley orgánica y la ley ordinaria?
-+ El principio de competencia, por razón de la materia
+P: Según la doctrina constitucional sobre el artículo 81 CE, ¿qué principio rige la relación entre ley orgánica y ley ordinaria?
++ El principio de competencia
 - El principio de jerarquía
 - El principio de ley posterior
-- El principio de especialidad territorial
-E: Ambas tienen el mismo rango; la ley orgánica tiene reservadas ciertas materias (art. 81 CE).
+- El principio de especialidad
+E: Ambas tienen el mismo rango; la ley orgánica tiene reservadas ciertas materias por razón de la materia (art. 81 CE).
 
-P: ¿Qué mayoría exige la aprobación de una ley orgánica?
-+ Mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto
-- Mayoría de tres quintos de cada Cámara
-- Mayoría simple del Congreso y del Senado
-- Mayoría de dos tercios del Congreso
+P: De acuerdo con el artículo 81.2 de la Constitución Española, ¿qué mayoría exige la aprobación de una ley orgánica?
++ Mayoría absoluta del Congreso en una votación final sobre el conjunto
+- Mayoría de tres quintos de cada una de las Cámaras de las Cortes
+- Mayoría simple del Congreso y ratificación por mayoría del Senado
+- Mayoría de dos tercios del Congreso en una votación de totalidad
 E: Art. 81.2 CE. La exigencia rige también para su modificación o derogación.
 
-P: ¿Cuál de estas materias está reservada a ley orgánica según el artículo 81 CE?
+P: De acuerdo con el artículo 81.1 de la Constitución Española, ¿cuál de estas materias está reservada a ley orgánica?
 + El régimen electoral general
 - Los Presupuestos Generales del Estado
-- El régimen tributario
-- La organización de los Ministerios
+- El sistema tributario estatal
+- La estructura de los Ministerios
 E: Art. 81.1 CE: desarrollo de los derechos fundamentales y libertades públicas, Estatutos de Autonomía, régimen electoral general y demás materias previstas en la Constitución.
 
-P: ¿Cuántas firmas acreditadas exige, como mínimo, la iniciativa legislativa popular?
+P: De acuerdo con el artículo 87.3 de la Constitución Española, ¿cuántas firmas acreditadas exige, como mínimo, la iniciativa legislativa popular?
 + 500.000
 - 100.000
 - 250.000
 - 1.000.000
 E: Art. 87.3 CE. No procede en materias propias de ley orgánica, tributarias o de carácter internacional, ni en lo relativo a la prerrogativa de gracia.
 
-P: ¿En qué presupuesto puede el Gobierno dictar decretos-leyes?
+P: De acuerdo con el artículo 86.1 de la Constitución Española, ¿en qué presupuesto puede el Gobierno dictar decretos-leyes?
 + En caso de extraordinaria y urgente necesidad
-- Cuando las Cortes estén disueltas
-- Por delegación de las Cortes mediante ley de bases
-- Siempre que lo apruebe el Consejo de Estado
+- Cuando las Cortes Generales estén disueltas
+- Por delegación de las Cortes en una ley de bases
+- Previo dictamen favorable del Consejo de Estado
 E: Art. 86.1 CE.
 
-P: ¿Cuál de estas materias NO puede regular un decreto-ley?
-+ Los derechos, deberes y libertades de los ciudadanos regulados en el Título I
-- La regulación de un sector económico en crisis
-- Medidas tributarias urgentes que no afecten al deber de contribuir
-- Medidas urgentes en materia de transporte marítimo
-E: Art. 86.1 CE: no puede afectar a las instituciones básicas del Estado, a los derechos, deberes y libertades del Título I, al régimen de las Comunidades Autónomas ni al Derecho electoral general.
+P: De acuerdo con el artículo 86.1 de la Constitución Española, ¿qué materia NO puede regular un decreto-ley?
++ Los derechos, deberes y libertades del Título I
+- La reestructuración de un sector económico en crisis
+- Las medidas urgentes en materia de transporte marítimo
+- Las ayudas urgentes a afectados por catástrofes naturales
+E: Art. 86.1 CE: tampoco puede afectar a las instituciones básicas del Estado, al régimen de las Comunidades Autónomas ni al Derecho electoral general.
 
-P: ¿En qué plazo debe el Congreso convalidar o derogar un decreto-ley?
+P: De acuerdo con el artículo 86.2 de la Constitución Española, ¿en qué plazo debe el Congreso convalidar o derogar un decreto-ley?
 + En los treinta días siguientes a su promulgación
 - En los quince días siguientes a su publicación
 - En los dos meses siguientes a su promulgación
 - En los tres meses siguientes a su publicación
 E: Art. 86.2 CE.
 
-P: ¿Cómo se denominan las disposiciones del Gobierno que contienen legislación delegada?
+P: De acuerdo con el artículo 85 de la Constitución Española, ¿cómo se denominan las disposiciones del Gobierno que contienen legislación delegada?
 + Decretos legislativos
 - Decretos-leyes
-- Reales decretos reglamentarios
+- Reales decretos ejecutivos
 - Órdenes ministeriales
 E: Art. 85 CE.
 
-P: ¿Mediante qué norma deben las Cortes delegar en el Gobierno la elaboración de textos articulados?
-+ Una ley de bases
-- Una ley ordinaria
-- Una ley orgánica
-- Un acuerdo del Pleno del Congreso
+P: De acuerdo con el artículo 82.2 de la Constitución Española, ¿mediante qué norma se delega la elaboración de textos articulados?
++ Mediante una ley de bases
+- Mediante una ley ordinaria
+- Mediante una ley orgánica
+- Mediante un acuerdo del Pleno
 E: Art. 82.2 CE. Para refundir varios textos legales en uno solo basta una ley ordinaria.
 
-P: ¿Cuál de estas características NO es propia de la delegación legislativa del artículo 82 CE?
+P: De acuerdo con el artículo 82.3 de la Constitución Española, ¿cuál de estas características NO es propia de la delegación legislativa?
 + Puede concederse por tiempo indeterminado
-- Debe otorgarse de forma expresa para materia concreta
-- Debe fijar un plazo para su ejercicio
+- Debe otorgarse de forma expresa y para materia concreta
+- Debe fijar un plazo para su ejercicio por el Gobierno
 - Se agota por el uso que de ella haga el Gobierno
-E: Art. 82.3 CE: no puede entenderse concedida de modo implícito ni por tiempo indeterminado, ni admite subdelegación.
+E: Art. 82.3 CE: no puede entenderse concedida de modo implícito ni por tiempo indeterminado, ni admite subdelegación a autoridades distintas del Gobierno.
 
-P: ¿Qué prohíbe el artículo 83 CE a las leyes de bases?
-+ Autorizar la modificación de la propia ley de bases y facultar para dictar normas con carácter retroactivo
+P: De acuerdo con el artículo 83 de la Constitución Española, ¿qué NO pueden hacer las leyes de bases?
++ Facultar para dictar normas con carácter retroactivo
+- Fijar los principios y criterios que debe seguir el Gobierno
+- Establecer fórmulas adicionales de control de la delegación
 - Delegar en el Gobierno la elaboración de textos articulados
-- Fijar principios y criterios para el Gobierno
-- Establecer fórmulas adicionales de control
-E: Art. 83 CE.
+E: Art. 83 CE: tampoco pueden autorizar la modificación de la propia ley de bases.
 
 P: ¿Qué norma con rango de ley aprobó el Texto Refundido de la Ley de Puertos del Estado y de la Marina Mercante?
 + El Real Decreto Legislativo 2/2011
 - El Real Decreto-ley 2/2011
-- La Ley 14/2014
+- La Ley 14/2014, de 24 de julio
 - El Real Decreto 2/2011
-E: Es un decreto legislativo de refundición, dictado por delegación de las Cortes.
+E: Es un decreto legislativo de refundición, dictado por delegación de las Cortes (art. 82.5 CE).
 
-P: ¿Qué artículo de la Constitución atribuye al Gobierno la potestad reglamentaria?
+P: ¿Qué artículo de la Constitución Española atribuye al Gobierno la potestad reglamentaria?
 + El artículo 97
 - El artículo 103
 - El artículo 106
 - El artículo 86
 E: Art. 97 CE: el Gobierno ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes.
 
-P: Según el artículo 128 de la Ley 39/2015, ¿a quién corresponde el ejercicio de la potestad reglamentaria?
-+ Al Gobierno de la Nación, a los órganos de Gobierno de las Comunidades Autónomas y a los órganos de gobierno locales
-- Solo al Gobierno de la Nación
-- Al Gobierno y a las Cortes Generales
-- A cualquier órgano administrativo con rango de Director general
-E: Art. 128.1 de la Ley 39/2015.
+P: De acuerdo con el artículo 128.1 de la Ley 39/2015, ¿a quién corresponde el ejercicio de la potestad reglamentaria?
++ Al Gobierno de la Nación y a los órganos de gobierno autonómicos y locales
+- Exclusivamente al Gobierno de la Nación y a sus Comisiones Delegadas
+- Al Gobierno de la Nación y a las Mesas de las Cortes Generales
+- A cualquier órgano administrativo con rango igual o superior a Director general
+E: Art. 128.1 de la Ley 39/2015, de acuerdo con la Constitución, los Estatutos de Autonomía y la normativa de régimen local.
 
-P: ¿Qué NO puede hacer un reglamento según el artículo 128.2 de la Ley 39/2015?
-+ Tipificar infracciones administrativas o establecer sanciones y tributos
-- Desarrollar una ley
-- Regular aspectos organizativos de la Administración
-- Establecer requisitos técnicos dentro del marco de la ley
+P: De acuerdo con el artículo 128.2 de la Ley 39/2015, ¿qué NO puede hacer un reglamento?
++ Tipificar infracciones o establecer sanciones
+- Desarrollar los preceptos de una ley
+- Regular la organización administrativa
+- Fijar requisitos técnicos en el marco legal
 E: Art. 128.2: sin perjuicio de su función de desarrollo o colaboración con la ley, no puede tipificar delitos, faltas o infracciones, establecer penas o sanciones, ni tributos u otras prestaciones patrimoniales públicas.
 
-P: ¿Qué consecuencia tiene un reglamento que vulnera la Constitución, las leyes o regula materias reservadas a la ley?
+P: De acuerdo con el artículo 47.2 de la Ley 39/2015, ¿qué consecuencia tiene un reglamento que vulnera las leyes o regula materias reservadas a la ley?
 + Es nulo de pleno derecho
-- Es anulable
-- Es válido hasta que lo derogue otro reglamento
-- Es irregular pero eficaz
-E: Art. 47.2 de la Ley 39/2015.
+- Es anulable a instancia de parte
+- Es válido hasta que se derogue
+- Es irregular pero plenamente eficaz
+E: Art. 47.2 de la Ley 39/2015: también los que vulneren la Constitución u otras disposiciones de rango superior o establezcan la retroactividad de disposiciones sancionadoras no favorables.
 
-P: Según el artículo 24.2 de la Ley 50/1997, ¿cuál es la jerarquía de los reglamentos estatales?
-+ Primero, los aprobados por real decreto del Presidente del Gobierno o del Consejo de Ministros; después, los aprobados por orden ministerial
-- Primero, las órdenes ministeriales; después, los reales decretos
-- Todos tienen el mismo rango
-- Primero, las resoluciones de los Secretarios de Estado; después, los reales decretos
-E: Art. 24.2 de la Ley 50/1997, texto consolidado.
+P: De acuerdo con el artículo 24.2 de la Ley 50/1997, ¿qué orden jerárquico siguen los reglamentos estatales?
++ Reales decretos primero; órdenes ministeriales después
+- Órdenes ministeriales primero; reales decretos después
+- Todos tienen el mismo rango y rige la norma posterior
+- Resoluciones de Secretarios de Estado; luego reales decretos
+E: Art. 24.2 de la Ley 50/1997: primero los reales decretos del Presidente del Gobierno o del Consejo de Ministros; después, las órdenes ministeriales.
 
-P: ¿Qué forma revisten los acuerdos de las Comisiones Delegadas del Gobierno?
-+ Orden del Ministro competente o del Ministro de la Presidencia
-- Real decreto
+P: De acuerdo con el artículo 24.1 de la Ley 50/1997, ¿qué forma revisten los acuerdos de las Comisiones Delegadas del Gobierno?
++ Orden del Ministro competente
+- Real decreto del Consejo de Ministros
 - Resolución del Secretario de Estado
 - Acuerdo del Consejo de Ministros
-E: Art. 24.1.e) de la Ley 50/1997.
+E: Art. 24.1.e) de la Ley 50/1997: orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros.
 
-P: ¿Qué principio impide que una resolución administrativa concreta vulnere lo establecido en un reglamento, aunque la dicte un órgano superior?
-+ La inderogabilidad singular de los reglamentos
+P: De acuerdo con el artículo 37.1 de la Ley 39/2015, ¿qué principio impide que una resolución singular vulnere un reglamento, aunque la dicte un órgano superior?
++ La inderogabilidad singular
 - La jerarquía normativa
 - La reserva de ley
 - La irretroactividad
 E: Art. 37.1 de la Ley 39/2015.
 
-P: ¿Cómo se denominan los reglamentos que desarrollan una ley concreta?
+P: En la clasificación doctrinal de los reglamentos, ¿cómo se denominan los que desarrollan una ley concreta?
 + Reglamentos ejecutivos
 - Reglamentos independientes
 - Reglamentos de necesidad
 - Reglamentos organizativos
 E: Son los más frecuentes. En el ámbito estatal exigen el dictamen del Consejo de Estado.
 
-P: ¿Qué órgano debe dictaminar los reglamentos ejecutivos del Estado?
-+ El Consejo de Estado
-- El Tribunal Constitucional
-- El Tribunal Supremo
-- La Abogacía del Estado
-E: Ley Orgánica 3/1980 del Consejo de Estado (art. 22.3): su dictamen controla la fidelidad del reglamento a la ley.
+P: De acuerdo con el artículo 22.3 de la Ley Orgánica 3/1980, ¿qué órgano dictamina los reglamentos ejecutivos del Estado?
++ El Consejo de Estado, en Comisión Permanente
+- El Tribunal Constitucional en sus Salas o en Pleno
+- La Sala Tercera del Tribunal Supremo
+- La Abogacía General del Estado
+E: Ley Orgánica 3/1980 del Consejo de Estado (art. 22.3, Comisión Permanente): su dictamen controla la fidelidad del reglamento a la ley.
 
-P: ¿Cuál de estos NO es un principio de buena regulación del artículo 129 de la Ley 39/2015?
+P: De acuerdo con el artículo 129.1 de la Ley 39/2015, ¿cuál de estos NO es un principio de buena regulación?
 + El principio de jerarquía
 - El principio de necesidad
 - El principio de proporcionalidad
 - El principio de eficiencia
 E: Art. 129.1: necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.
 
-P: ¿Qué deben publicar anualmente las Administraciones Públicas según el artículo 132 de la Ley 39/2015?
-+ Un Plan Anual Normativo con las iniciativas legales o reglamentarias que vayan a aprobarse el año siguiente
+P: De acuerdo con el artículo 132 de la Ley 39/2015, ¿qué deben publicar anualmente las Administraciones Públicas?
++ Un Plan Anual Normativo para el año siguiente
 - Un informe de evaluación de todas sus leyes
-- Una memoria de la jurisprudencia aplicada
-- Un catálogo de procedimientos administrativos
-E: Art. 132 de la Ley 39/2015. Se publica en el Portal de la Transparencia.
+- Una memoria anual de la jurisprudencia aplicada
+- Un catálogo actualizado de procedimientos
+E: Art. 132 de la Ley 39/2015: recoge las iniciativas legales o reglamentarias que vayan a aprobarse el año siguiente y se publica en el Portal de la Transparencia.
 
-P: ¿Sobre qué se recaba opinión en la consulta pública previa a la elaboración de una norma?
-+ Los problemas que se pretenden solucionar, la necesidad y oportunidad de la norma, sus objetivos y las posibles alternativas regulatorias y no regulatorias
-- Únicamente el texto articulado definitivo
-- El presupuesto del órgano que la elabora
-- La identidad de los funcionarios que la redactan
-E: Art. 133.1 de la Ley 39/2015 y art. 26.2 de la Ley 50/1997.
+P: De acuerdo con el artículo 133.1 de la Ley 39/2015, ¿sobre qué se recaba opinión en la consulta pública previa?
++ Los problemas que se pretende resolver, la necesidad de la norma y sus alternativas
+- El texto articulado definitivo, tal como se remitirá al Consejo de Ministros
+- El presupuesto del órgano proponente y su plantilla de personal asignada
+- La identidad y la cualificación de los funcionarios que redactan el proyecto
+E: Art. 133.1 de la Ley 39/2015 y art. 26.2 de la Ley 50/1997: problemas, necesidad y oportunidad, objetivos y posibles soluciones alternativas regulatorias y no regulatorias.
 
-P: ¿En cuál de estos casos puede prescindirse de la consulta pública previa?
-+ Cuando se trate de normas presupuestarias u organizativas de la Administración
-- Cuando la norma imponga obligaciones relevantes a los ciudadanos
-- Cuando la norma afecte a derechos fundamentales
-- Cuando la norma la proponga un Secretario de Estado
+P: De acuerdo con el artículo 133.4 de la Ley 39/2015, ¿en qué caso puede prescindirse de la consulta pública previa?
++ En normas presupuestarias u organizativas
+- En normas que impongan obligaciones relevantes
+- En normas que afecten a derechos fundamentales
+- En normas propuestas por un Secretario de Estado
 E: Art. 133.4 de la Ley 39/2015 y art. 26.2 de la Ley 50/1997, que añade otros supuestos, como las razones graves de interés público.
 
-P: ¿Qué artículo de la Constitución exige que la ley regule la audiencia de los ciudadanos en la elaboración de las disposiciones administrativas que les afecten?
+P: ¿Qué artículo de la Constitución Española exige que la ley regule la audiencia de los ciudadanos en la elaboración de las disposiciones administrativas?
 + El artículo 105.a)
 - El artículo 103.1
 - El artículo 9.3
 - El artículo 23.1
-E: Art. 105.a) CE.
+E: Art. 105.a) CE: directamente o a través de las organizaciones y asociaciones reconocidas por la ley.
 
-P: ¿Qué documento debe acompañar a los proyectos de reglamento en el ámbito estatal?
+P: De acuerdo con el artículo 26.3 de la Ley 50/1997, ¿qué documento acompaña a los proyectos de reglamento estatales?
 + La Memoria del Análisis de Impacto Normativo
-- El dictamen del Tribunal de Cuentas
+- El dictamen previo del Tribunal de Cuentas
 - El informe del Defensor del Pueblo
-- La autorización del Congreso
+- La autorización previa del Congreso
 E: Art. 26.3 de la Ley 50/1997.
 
-P: ¿Qué requisito es necesario para que las normas entren en vigor y produzcan efectos jurídicos?
-+ Su publicación en el diario oficial correspondiente
+P: De acuerdo con el artículo 131 de la Ley 39/2015, ¿qué requisito necesitan las normas para entrar en vigor y producir efectos?
++ Su publicación en el diario oficial
 - Su comunicación a las Cortes Generales
-- Su notificación individual a los interesados
+- Su notificación individual a los afectados
 - Su inscripción en un registro de normas
 E: Art. 131 de la Ley 39/2015 y art. 9.3 CE (publicidad de las normas).
 
-P: Salvo que dispongan otra cosa, ¿cuándo entran en vigor las leyes según el artículo 2.1 del Código Civil?
+P: De acuerdo con el artículo 2.1 del Código Civil, ¿cuándo entran en vigor las leyes si no disponen otra cosa?
 + A los veinte días de su completa publicación en el BOE
-- Al día siguiente de su publicación
-- Al mes de su publicación
-- A los quince días de su sanción
+- Al día siguiente de su publicación en el BOE
+- Al mes de su completa publicación en el BOE
+- A los quince días de su sanción por el Rey
 E: Art. 2.1 CC.
 
-P: ¿Qué artículo de la Constitución exige autorización por ley orgánica para los tratados que atribuyen a una organización internacional el ejercicio de competencias derivadas de la Constitución?
+P: ¿Qué artículo de la Constitución Española exige ley orgánica para autorizar tratados que atribuyen a una organización internacional competencias derivadas de la Constitución?
 + El artículo 93
 - El artículo 94.1
 - El artículo 95
 - El artículo 96
 E: Art. 93 CE. Por esta vía se produjo la adhesión de España a las Comunidades Europeas.
 
-P: ¿Cuál de estos tratados requiere autorización previa de las Cortes según el artículo 94.1 CE?
+P: De acuerdo con el artículo 94.1 de la Constitución Española, ¿qué tratados requieren autorización previa de las Cortes?
 + Los de carácter político o militar
 - Todos los convenios técnicos de cooperación
-- Los acuerdos interadministrativos con otros Estados
+- Los acuerdos administrativos entre ministerios
 - Ninguno; basta con informar a las Cámaras
 E: Art. 94.1 CE: también los que afectan a la integridad territorial o a los derechos del Título I, los que implican obligaciones financieras y los que modifican leyes o exigen medidas legislativas.
 
-P: ¿Qué ocurre si un tratado contiene estipulaciones contrarias a la Constitución?
+P: De acuerdo con el artículo 95.1 de la Constitución Española, ¿qué ocurre si un tratado contiene estipulaciones contrarias a la Constitución?
 + Su celebración exige la previa revisión constitucional
 - Se aplica con preferencia sobre la Constitución
-- Se publica igualmente y se inaplica la parte contraria
-- Lo resuelve el Consejo de Estado
-E: Art. 95.1 CE. El Gobierno o cualquiera de las Cámaras puede requerir al Tribunal Constitucional para que declare si existe esa contradicción.
+- Se publica y se inaplica la parte contraria
+- Lo resuelve el Consejo de Estado mediante dictamen
+E: Art. 95 CE. El Gobierno o cualquiera de las Cámaras puede requerir al Tribunal Constitucional para que declare si existe esa contradicción.
 
-P: ¿Cómo pueden derogarse las disposiciones de un tratado internacional válidamente celebrado?
-+ Solo en la forma prevista en el propio tratado o de acuerdo con las normas generales del Derecho internacional
-- Por una ley posterior de las Cortes
-- Por real decreto del Gobierno
-- Por sentencia del Tribunal Supremo
+P: De acuerdo con el artículo 96.1 de la Constitución Española, ¿cómo pueden derogarse las disposiciones de un tratado válidamente celebrado?
++ En la forma prevista en el propio tratado o según el Derecho internacional
+- Mediante una ley posterior aprobada por las Cortes Generales
+- Mediante real decreto del Gobierno, oído el Consejo de Estado
+- Mediante sentencia firme de la Sala Tercera del Tribunal Supremo
 E: Art. 96.1 CE.
 
-P: ¿Cuál de estos convenios internacionales se integra en el Derecho español por la vía del artículo 96 CE?
+P: ¿Cuál de estas normas se integra en el Derecho español por la vía del artículo 96 de la Constitución Española?
 + El Convenio SOLAS
-- El Texto Refundido de la Ley de Puertos y de la Marina Mercante
+- El Texto Refundido de Puertos
 - La Ley de Navegación Marítima
-- El Reglamento de Capitanías Marítimas
-E: Los convenios de la OMI, como SOLAS, MARPOL o STCW, forman parte del ordenamiento interno una vez publicados en el BOE.
+- El Reglamento de Capitanías
+E: Los convenios de la OMI, como SOLAS, MARPOL o STCW, forman parte del ordenamiento interno una vez publicados oficialmente en el BOE.
 
-P: ¿Qué papel tiene la costumbre en el Derecho administrativo?
-+ Un papel residual: solo se admite conforme a la ley o en defecto de ella, nunca contra ella
-- Es la principal fuente del Derecho administrativo
-- Prevalece sobre los reglamentos
-- No se admite en ningún caso
+P: Teniendo en cuenta el artículo 1.3 del Código Civil, ¿qué papel tiene la costumbre en el Derecho administrativo?
++ Residual: conforme a la ley o en su defecto, nunca contra ella
+- Es la principal fuente, por encima de los reglamentos
+- Prevalece sobre los reglamentos si está bien probada
+- No se admite en ningún caso como fuente del Derecho
 E: El Derecho administrativo es esencialmente escrito. La costumbre contra la ley es inaplicable (art. 1.3 CC).
 
-P: ¿Qué exige el artículo 35 de la Ley 39/2015 cuando un acto se aparta del criterio seguido en actuaciones precedentes?
-+ Que el acto sea motivado
-- Que lo autorice el superior jerárquico
+P: De acuerdo con el artículo 35.1.c) de la Ley 39/2015, ¿qué exige un acto que se aparta del criterio seguido en actuaciones precedentes?
++ Que sea motivado
+- Que lo autorice el superior
 - Que se someta a información pública
 - Que lo dictamine el Consejo de Estado
 E: Art. 35.1.c) de la Ley 39/2015. El precedente administrativo no es fuente del Derecho, pero obliga a motivar el cambio de criterio.
 
-P: ¿Cuál de estos es un principio general del Derecho con gran relevancia en el Derecho administrativo?
+P: De acuerdo con el artículo 3.1.e) de la Ley 40/2015, ¿cuál de estos principios debe respetar la actuación de las Administraciones?
 + La confianza legítima
-- La irretroactividad de las leyes favorables
 - La primacía de la costumbre
 - El silencio positivo universal
-E: Junto con la buena fe, la proporcionalidad o la interdicción de la arbitrariedad, informa todo el ordenamiento (art. 3.1.e) de la Ley 40/2015).
+- La irretroactividad de lo favorable
+E: Art. 3.1.e) de la Ley 40/2015: buena fe, confianza legítima y lealtad institucional.
 
-P: ¿Qué sentencia del Tribunal de Justicia consagró el efecto directo del Derecho comunitario?
+P: En la jurisprudencia del Tribunal de Justicia de la Unión Europea, ¿qué sentencia consagró el efecto directo del Derecho comunitario?
 + Van Gend en Loos, de 1963
 - Costa contra ENEL, de 1964
 - Francovich, de 1991
 - Simmenthal, de 1978
-E: Permite a los particulares invocar las normas europeas ante los jueces nacionales.
+E: Permite a los particulares invocar las normas europeas ante los jueces nacionales. Costa contra ENEL consagró la primacía.
 
-P: ¿Qué sentencia del Tribunal de Justicia estableció la responsabilidad del Estado por los daños causados por el incumplimiento del Derecho de la Unión?
+P: En la jurisprudencia del Tribunal de Justicia de la Unión Europea, ¿qué sentencia estableció la responsabilidad del Estado por incumplir el Derecho de la Unión?
 + Francovich, de 1991
 - Van Gend en Loos, de 1963
 - Costa contra ENEL, de 1964
 - Factortame, de 1990
 E: La sentencia Francovich se refería a la falta de transposición de una directiva.
 
-P: ¿Qué forma parte del Derecho originario de la Unión Europea?
-+ Los Tratados constitutivos, sus reformas, los tratados de adhesión y los protocolos
-- Los reglamentos y las directivas
-- Las decisiones de la Comisión
-- Las sentencias del Tribunal de Justicia
-E: El Derecho originario ocupa el nivel más alto. La Carta de Derechos Fundamentales tiene el mismo valor jurídico que los Tratados.
+P: De acuerdo con el artículo 6 del TUE, ¿qué forma parte del Derecho originario de la Unión Europea?
++ Los Tratados, sus reformas, protocolos y tratados de adhesión
+- Los reglamentos y las directivas del Parlamento y el Consejo
+- Las decisiones de la Comisión y las del Consejo Europeo
+- Las sentencias del Tribunal de Justicia y del Tribunal General
+E: El Derecho originario ocupa el nivel más alto. La Carta de Derechos Fundamentales tiene el mismo valor jurídico que los Tratados (art. 6.1 TUE).
 
-P: ¿Qué artículo del TFUE define los actos jurídicos de la Unión?
+P: ¿Qué artículo del Tratado de Funcionamiento de la Unión Europea enumera los actos jurídicos de la Unión?
 + El artículo 288
 - El artículo 267
 - El artículo 294
 - El artículo 352
 E: Art. 288 TFUE: reglamentos, directivas, decisiones, recomendaciones y dictámenes.
 
-P: ¿Qué acto de la Unión tiene alcance general, es obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro?
+P: De acuerdo con el artículo 288 del TFUE, ¿qué acto tiene alcance general, es obligatorio en todos sus elementos y directamente aplicable?
 + El reglamento
 - La directiva
 - La decisión
 - La recomendación
 E: Art. 288 TFUE. No necesita transposición.
 
-P: ¿Qué acto de la Unión obliga al Estado destinatario en cuanto al resultado, dejando a las autoridades nacionales la elección de la forma y los medios?
+P: De acuerdo con el artículo 288 del TFUE, ¿qué acto obliga al Estado en cuanto al resultado, dejándole elegir la forma y los medios?
 + La directiva
 - El reglamento
 - La decisión
 - El dictamen
 E: Art. 288 TFUE. Exige transposición en el plazo fijado.
 
-P: ¿Cuándo puede tener efecto directo vertical una directiva no transpuesta?
-+ Cuando, vencido el plazo de transposición, sus disposiciones sean claras, precisas e incondicionales
-- Nunca, porque siempre exige transposición
+P: Según la jurisprudencia del Tribunal de Justicia, ¿cuándo puede tener efecto directo vertical una directiva no transpuesta?
++ Vencido el plazo, si es clara, precisa e incondicional
+- Nunca, porque siempre exige transposición nacional
 - Desde su publicación, cualquiera que sea su contenido
-- Solo si lo declara el Consejo de Estado
-E: Jurisprudencia del Tribunal de Justicia. El efecto vertical permite invocarla frente al Estado.
+- Solo si así lo declara el Consejo de Estado español
+E: El efecto vertical permite invocarla frente al Estado, no frente a otros particulares.
 
-P: ¿Qué característica tiene la decisión como acto de la Unión?
-+ Es obligatoria en todos sus elementos y, si designa destinatarios, solo para estos
-- No es vinculante
-- Solo obliga en cuanto al resultado
-- Exige siempre transposición
+P: De acuerdo con el artículo 288 del TFUE, ¿qué característica tiene la decisión?
++ Obliga en todos sus elementos; si designa destinatarios, solo a ellos
+- No es vinculante y solo expresa una orientación de la institución
+- Obliga únicamente en cuanto al resultado que debe conseguirse
+- Exige siempre transposición por los Estados miembros destinatarios
 E: Art. 288 TFUE.
 
-P: ¿Qué actos de la Unión no son vinculantes?
+P: De acuerdo con el artículo 288 del TFUE, ¿qué actos de la Unión no son vinculantes?
 + Las recomendaciones y los dictámenes
 - Los reglamentos y las decisiones
 - Las directivas y los dictámenes
 - Las decisiones y las recomendaciones
 E: Art. 288 TFUE.
 
-P: Salvo que fijen otra fecha, ¿cuándo entran en vigor los reglamentos de la Unión?
-+ A los veinte días de su publicación en el Diario Oficial de la Unión Europea
-- Al día siguiente de su publicación
-- Cuando los transponga cada Estado
-- A los tres meses de su adopción
+P: De acuerdo con el artículo 297 del TFUE, ¿cuándo entran en vigor los reglamentos si no fijan otra fecha?
++ A los veinte días de su publicación en el Diario Oficial
+- Al día siguiente de su publicación en el Diario Oficial
+- Cuando cada Estado miembro los incorpore a su Derecho
+- A los tres meses de su adopción por el Consejo
 E: Art. 297 TFUE.
 
-P: ¿Cómo se clasifican las fuentes del Derecho en sentido material?
-+ Como los sujetos con poder para crear normas, como las Cortes, el Gobierno o la Unión Europea
-- Como las formas en que se manifiestan las normas
-- Como las normas no escritas
-- Como las sentencias de los tribunales
-E: En sentido formal, las fuentes son las formas en que las normas se manifiestan: ley, reglamento, tratado.
+P: En la teoría de las fuentes, ¿qué son las fuentes del Derecho en sentido material?
++ Los sujetos con poder para crear normas
+- Las formas en que se manifiestan las normas
+- Las normas no escritas del ordenamiento
+- Las sentencias firmes de los tribunales
+E: Por ejemplo, las Cortes, el Gobierno o la Unión Europea. En sentido formal son las formas en que las normas se manifiestan: ley, reglamento, tratado.
 
-P: ¿Qué ley regula la iniciativa legislativa y la potestad reglamentaria en su Título VI?
+P: ¿Qué ley regula en su Título VI la iniciativa legislativa y la potestad para dictar reglamentos?
 + La Ley 39/2015, de 1 de octubre
 - La Ley 40/2015, de 1 de octubre
 - La Ley 50/1997, de 27 de noviembre
 - La Ley 29/1998, de 13 de julio
-E: Arts. 127 a 133 de la Ley 39/2015. La Ley 50/1997 lo regula para el Gobierno de la Nación en su Título V.
+E: Título VI de la Ley 39/2015 (arts. 127 a 133). La Ley 50/1997 regula en su Título V la iniciativa legislativa y la potestad reglamentaria del Gobierno.
