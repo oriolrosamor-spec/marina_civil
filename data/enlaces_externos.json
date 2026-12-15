@@ -4,5 +4,8 @@
   {"titulo": "Tratado de Funcionamiento de la Unión Europea (versión consolidada)", "boe": "CELEX 12016E", "alcance": "Competencias (arts. 2-6), transportes (arts. 90-100), redes transeuropeas (arts. 170-172)", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E/TXT"},
   {"titulo": "Carta de los Derechos Fundamentales de la Unión Europea", "boe": "CELEX 12016P", "alcance": "Mismo valor jurídico que los Tratados", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016P/TXT"},
   {"titulo": "Breve guía de la UE (Comisión Europea, 2026)", "boe": "op.europa.eu", "alcance": "Divulgativa: datos, hitos, instituciones y políticas", "url": "https://op.europa.eu/webpub/com/short-guide-eu/es/index.html"}
+ ],
+ "E007": [
+  {"titulo": "Instrumento de ratificación de la Convención de las Naciones Unidas sobre el Derecho del Mar, hecha en Montego Bay el 10 de diciembre de 1982", "boe": "BOE-A-1997-3296", "alcance": "Partes I, II, III, V, VI, VII, VIII y XII", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1997-3296"}
  ]
 }

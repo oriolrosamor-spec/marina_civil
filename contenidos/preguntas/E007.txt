@@ -1,0 +1,466 @@
+# E007 · Convención de las Naciones Unidas sobre el Derecho del Mar, 1982 (UNCLOS)
+# Fuente: Instrumento de ratificación de España (BOE-A-1997-3296): partes I, II, III, V, VI, VII, VIII y XII.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: art. 2 (2017 y 2021), art. 33 (2018), art. 95 (2020), art. 19 (2022), art. 18 (2025) y arts. 90 a 92 (2026).
+
+P: De acuerdo con el artículo 1 de la Convención de las Naciones Unidas sobre el Derecho del Mar (CNUDM), ¿qué se entiende por «Zona»?
++ Los fondos marinos y su subsuelo fuera de los límites de la jurisdicción nacional
+- Las aguas situadas entre el mar territorial y el límite de las 200 millas marinas
+- El lecho y el subsuelo de la plataforma continental de los Estados ribereños
+- La alta mar y su espacio aéreo, abiertos a todos los Estados ribereños o sin litoral
+E: Art. 1.1.1) CNUDM. La «Autoridad» es la Autoridad Internacional de los Fondos Marinos.
+
+P: De acuerdo con el artículo 1 de la CNUDM, ¿cuál de estas operaciones NO constituye «vertimiento»?
++ La evacuación de desechos resultante de las operaciones normales del buque
+- La evacuación deliberada de desechos desde una plataforma en el mar
+- El hundimiento deliberado de un buque o de una aeronave en el mar
+- La evacuación deliberada de desechos desde una aeronave en vuelo sobre el mar territorial
+E: Art. 1.1.5) CNUDM: tampoco lo es el depósito de materias con fines distintos de su mera evacuación, si no es contrario a la Convención.
+
+P: De acuerdo con el artículo 2 de la CNUDM, ¿a qué se extiende la soberanía del Estado ribereño sobre su mar territorial?
++ Al espacio aéreo sobre el mar territorial y a su lecho y subsuelo
+- Solo a las aguas del mar territorial, sin incluir el espacio aéreo
+- Al lecho y subsuelo, pero no a las aguas ni al espacio aéreo
+- A las aguas y al espacio aéreo, pero no al lecho ni al subsuelo
+E: Art. 2.2 CNUDM (preguntado en 2017 y 2021). La soberanía se ejerce con arreglo a la Convención (art. 2.3).
+
+P: De acuerdo con el artículo 3 de la CNUDM, ¿hasta qué límite puede un Estado establecer la anchura de su mar territorial?
++ Hasta 12 millas marinas desde las líneas de base
+- Hasta 24 millas marinas desde las líneas de base
+- Hasta 6 millas marinas desde la línea de costa
+- Hasta 3 millas marinas desde la línea de bajamar
+E: Art. 3 CNUDM.
+
+P: De acuerdo con el artículo 5 de la CNUDM, ¿cuál es la línea de base normal para medir la anchura del mar territorial?
++ La línea de bajamar a lo largo de la costa, según las cartas oficiales
+- La línea de pleamar máxima viva equinoccial a lo largo de la costa
+- La línea recta que une los cabos más salientes de la costa del Estado
+- La línea media entre la bajamar y la pleamar en las cartas oficiales
+E: Art. 5 CNUDM: tal como aparece en cartas a gran escala reconocidas oficialmente por el Estado ribereño.
+
+P: De acuerdo con el artículo 7 de la CNUDM, ¿cuándo puede adoptarse el método de líneas de base rectas?
++ Cuando la costa tenga profundas aberturas y escotaduras o una franja de islas próxima
+- Cuando la costa sea rectilínea y la línea de bajamar no figure en las cartas oficiales
+- Cuando el Estado ribereño lo decida libremente, sin necesidad de ningún requisito
+- Solo en las bahías históricas y en los deltas reconocidos por la Organización
+E: Art. 7.1 CNUDM. El trazado no debe apartarse de manera apreciable de la dirección general de la costa (art. 7.3).
+
+P: De acuerdo con el artículo 7.4 de la CNUDM, ¿pueden trazarse líneas de base rectas hacia elevaciones que emerjan en bajamar?
++ No, salvo que tengan faros o instalaciones permanentes sobre el nivel del agua
+- Sí, en todo caso, siempre que estén dentro de las 12 millas de la costa
+- No, en ningún caso, aunque exista un reconocimiento internacional general
+- Sí, siempre que la elevación tenga una superficie mínima de media hectárea
+E: Art. 7.4 CNUDM: o que ese trazado haya sido objeto de un reconocimiento internacional general.
+
+P: De acuerdo con el artículo 8 de la CNUDM, ¿qué condición tienen las aguas situadas en el interior de la línea de base del mar territorial?
++ Son aguas interiores del Estado
+- Son parte del mar territorial
+- Son aguas archipelágicas
+- Son parte de la zona contigua
+E: Art. 8.1 CNUDM. Si una línea recta encierra aguas que antes no lo eran, en ellas existe derecho de paso inocente (art. 8.2).
+
+P: De acuerdo con el artículo 10 de la CNUDM, ¿cuándo puede cerrarse una bahía con una línea de demarcación cuyas aguas sean interiores?
++ Cuando la distancia entre sus puntos naturales de entrada no exceda de 24 millas
+- Cuando la distancia entre sus puntos naturales de entrada no exceda de 12 millas
+- Cuando su superficie no supere la de un semicírculo trazado sobre su boca
+- Cuando la bahía pertenezca a dos o más Estados que lo acuerden entre ellos
+E: Art. 10.4 CNUDM. La escotadura solo es bahía si su superficie es igual o superior a la de un semicírculo cuyo diámetro sea la boca (art. 10.2).
+
+P: De acuerdo con el artículo 11 de la CNUDM, ¿qué construcciones se consideran parte de la costa para delimitar el mar territorial?
++ Las construcciones portuarias permanentes más alejadas de la costa del sistema portuario
+- Las instalaciones costa afuera y las islas artificiales situadas a menos de 12 millas
+- Las plataformas de extracción de hidrocarburos fijadas al lecho del mar territorial
+- Los faros y balizas situados sobre elevaciones que emergen solo en bajamar
+E: Art. 11 CNUDM: las instalaciones costa afuera y las islas artificiales no se consideran construcciones portuarias permanentes.
+
+P: De acuerdo con el artículo 15 de la CNUDM, salvo acuerdo o circunstancias especiales, ¿cómo se delimita el mar territorial entre Estados con costas situadas frente a frente?
++ Por una línea media cuyos puntos sean equidistantes de las líneas de base
+- Por la línea que fije la Organización Marítima Internacional a petición
+- Por una línea perpendicular a la dirección general de la costa de ambos
+- Por el límite exterior de las 12 millas del Estado que primero lo declare
+E: Art. 15 CNUDM, salvo derechos históricos u otras circunstancias especiales.
+
+P: De acuerdo con el artículo 17 de la CNUDM, ¿quiénes gozan del derecho de paso inocente a través del mar territorial?
++ Los buques de todos los Estados, sean ribereños o sin litoral
+- Solo los buques de los Estados ribereños del mismo mar
+- Solo los buques mercantes, con exclusión de los de guerra
+- Solo los buques de Estados con los que exista un tratado
+E: Art. 17 CNUDM.
+
+P: De acuerdo con el artículo 18 de la CNUDM, ¿cómo debe ser el paso por el mar territorial?
++ Rápido e ininterrumpido
+- Libre y sin limitación
+- Previamente autorizado
+- Diurno y con práctico
+E: Art. 18.2 CNUDM: comprende la detención y el fondeo solo como incidentes normales de la navegación, por fuerza mayor o dificultad grave, o para prestar auxilio.
+
+P: De acuerdo con el artículo 18 de la CNUDM, ¿en cuál de estos casos la detención y el fondeo están comprendidos en el paso?
++ Cuando se realicen para prestar auxilio a personas o buques en peligro
+- Cuando se realicen para efectuar labores de pesca en el mar territorial
+- Cuando se realicen para esperar un cambio favorable en los fletes
+- Cuando se realicen para efectuar trasbordos de carga entre buques
+E: Art. 18.2 CNUDM (preguntado en 2025): las labores de pesca no son paso.
+
+P: De acuerdo con el artículo 19 de la CNUDM, ¿cuál de estas actividades hace que el paso de un buque extranjero se considere perjudicial para el Estado ribereño?
++ La realización de actividades de investigación o levantamientos hidrográficos
+- La detención y el fondeo impuestos al buque por un caso de fuerza mayor
+- La navegación por los dispositivos de separación de tráfico designados
+- La navegación en superficie con el pabellón izado de un submarino extranjero
+E: Art. 19.2.j) CNUDM (preguntado en 2022).
+
+P: De acuerdo con el artículo 19.2 de la CNUDM, ¿qué tipo de contaminación hace que el paso no sea inocente?
++ Cualquier acto de contaminación intencional y grave
+- Cualquier descarga, aunque sea accidental o leve
+- Solo la contaminación por hidrocarburos persistentes
+- Solo la que cause daños a las costas del ribereño
+E: Art. 19.2.h) CNUDM.
+
+P: De acuerdo con el artículo 19.2.i) de la CNUDM, ¿qué actividades de pesca hacen que el paso no sea inocente?
++ Cualesquiera actividades de pesca
+- Solo la pesca de arrastre de fondo
+- Solo la pesca de especies protegidas
+- Solo la pesca con fines comerciales
+E: Art. 19.2.i) CNUDM.
+
+P: De acuerdo con el artículo 20 de la CNUDM, ¿cómo deben navegar los submarinos por el mar territorial?
++ En la superficie y enarbolando su pabellón
+- En inmersión, a una profundidad de seguridad
+- En la superficie, sin necesidad de pabellón
+- Solo de noche y acompañados por el ribereño
+E: Art. 20 CNUDM.
+
+P: De acuerdo con el artículo 22.2 de la CNUDM, ¿a qué buques puede exigir el ribereño que limiten su paso a las vías marítimas designadas?
++ A los buques cisterna, los nucleares y los que transporten sustancias peligrosas
+- A todos los buques de pasaje que transporten más de doce pasajeros a bordo y a sus remolcadores
+- A los buques de guerra extranjeros que no hayan notificado su paso
+- A los buques pesqueros que naveguen con los aparejos sin arrumar
+E: Art. 22.2 CNUDM.
+
+P: De acuerdo con el artículo 25.3 de la CNUDM, ¿puede el ribereño suspender temporalmente el paso inocente en su mar territorial?
++ Sí, en determinadas áreas, sin discriminar y tras publicarlo, por su seguridad
+- No, el paso inocente no puede suspenderse en ningún caso ni por ningún motivo
+- Sí, en todo su mar territorial y sin necesidad de publicación previa alguna
+- Sí, pero solo respecto de los buques de los Estados con los que esté en guerra
+E: Art. 25.3 CNUDM: incluidos los ejercicios con armas; la suspensión solo tiene efecto tras su debida publicación.
+
+P: De acuerdo con el artículo 26 de la CNUDM, ¿pueden imponerse gravámenes a los buques extranjeros por su paso por el mar territorial?
++ Solo como remuneración de servicios determinados prestados al buque
+- Sí, por el solo hecho del paso, según el arqueo bruto del buque
+- No, ni siquiera por los servicios que se presten efectivamente al buque
+- Sí, a los buques de Estados que no hayan ratificado la Convención
+E: Art. 26 CNUDM: se impondrán sin discriminación.
+
+P: De acuerdo con el artículo 27 de la CNUDM, ¿en cuál de estos casos puede el ribereño ejercer su jurisdicción penal a bordo de un buque extranjero en paso?
++ Cuando lo solicite el capitán del buque o un cónsul del Estado del pabellón
+- Cuando el delito se haya cometido antes de que el buque entrara en el mar territorial
+- Cuando el delito afecte solo a miembros de la tripulación del propio buque
+- Cuando el buque no haya notificado previamente su paso al Estado ribereño
+E: Art. 27.1 CNUDM: también si el delito tiene consecuencias en el ribereño, perturba la paz o el buen orden, o para reprimir el tráfico de estupefacientes.
+
+P: De acuerdo con el artículo 29 de la CNUDM, ¿qué requisito NO forma parte de la definición de buque de guerra?
++ Que esté inscrito en el registro mercantil del Estado
+- Que pertenezca a las fuerzas armadas de un Estado
+- Que esté bajo el mando de un oficial designado por el gobierno
+- Que su dotación esté sometida a la disciplina militar
+E: Art. 29 CNUDM: además, que lleve los signos exteriores distintivos de los buques de guerra de su nacionalidad.
+
+P: De acuerdo con el artículo 30 de la CNUDM, ¿qué puede hacer el ribereño si un buque de guerra no cumple sus leyes sobre el paso y no acata la invitación a cumplirlas?
++ Exigirle que salga inmediatamente del mar territorial
+- Apresarlo y someter a su capitán a la jurisdicción penal
+- Imponerle una multa y retenerlo hasta que la pague
+- Hundirlo tras emitir una señal visual o auditiva
+E: Art. 30 CNUDM. El Estado del pabellón incurre en responsabilidad internacional por los daños (art. 31).
+
+P: De acuerdo con el artículo 33 de la CNUDM, ¿hasta qué distancia puede extenderse la zona contigua?
++ Hasta 24 millas marinas desde las líneas de base
+- Hasta 12 millas marinas desde las líneas de base
+- Hasta 24 millas marinas desde el límite del mar territorial
+- Hasta 200 millas marinas desde las líneas de base
+E: Art. 33.2 CNUDM (preguntado en 2018).
+
+P: De acuerdo con el artículo 33 de la CNUDM, ¿para qué puede el ribereño tomar medidas de fiscalización en la zona contigua?
++ Para prevenir y sancionar infracciones aduaneras, fiscales, de inmigración o sanitarias
+- Para explotar en exclusiva los recursos vivos y no vivos de sus aguas, su lecho y su subsuelo
+- Para prohibir la navegación de buques extranjeros sin autorización previa
+- Para reservar a sus nacionales la pesca y la investigación científica marina
+E: Art. 33.1 CNUDM: infracciones cometidas en su territorio o en su mar territorial.
+
+P: De acuerdo con el artículo 38 de la CNUDM, ¿de qué derecho gozan todos los buques y aeronaves en los estrechos que unen dos partes de alta mar o de ZEE?
++ Del derecho de paso en tránsito
+- Del derecho de paso inocente
+- Del derecho de libre fondeo
+- Del derecho de persecución
+E: Art. 38.1 CNUDM: libertad de navegación y sobrevuelo exclusivamente para el tránsito rápido e ininterrumpido.
+
+P: De acuerdo con el artículo 44 de la CNUDM, ¿puede suspenderse el paso en tránsito por los estrechos?
++ No, no habrá suspensión alguna del paso en tránsito
+- Sí, por razones de seguridad y tras su publicación
+- Sí, durante la realización de ejercicios con armas
+- Sí, por acuerdo de todos los Estados ribereños
+E: Art. 44 CNUDM: los ribereños tampoco pueden obstaculizarlo y deben dar a conocer los peligros.
+
+P: De acuerdo con el artículo 45 de la CNUDM, ¿qué régimen se aplica en un estrecho formado por una isla del ribereño y su territorio continental, cuando hay al otro lado una ruta igual de conveniente?
++ El paso inocente, que no puede suspenderse
+- El paso en tránsito, que no puede suspenderse
+- El paso inocente, suspendible por seguridad
+- La libertad de navegación propia de la alta mar
+E: Arts. 38.1 y 45 CNUDM.
+
+P: De acuerdo con el artículo 39 de la CNUDM, ¿cuál de estas es una obligación de los buques durante el paso en tránsito?
++ Avanzar sin demora por el estrecho
+- Solicitar autorización al ribereño
+- Llevar práctico a bordo en todo caso
+- Navegar solo con luz diurna
+E: Art. 39.1.a) CNUDM.
+
+P: De acuerdo con el artículo 55 de la CNUDM, ¿dónde se sitúa la zona económica exclusiva?
++ Más allá del mar territorial y adyacente a él
+- Más allá de la zona contigua y sin incluirla
+- Desde la línea de bajamar hasta las 200 millas
+- Desde las 24 millas hasta las 200 millas
+E: Art. 55 CNUDM.
+
+P: De acuerdo con el artículo 57 de la CNUDM, ¿hasta qué distancia puede extenderse la zona económica exclusiva?
++ 200 millas marinas desde las líneas de base
+- 200 millas desde el límite del mar territorial
+- 350 millas marinas desde las líneas de base
+- 188 millas marinas desde las líneas de base
+E: Art. 57 CNUDM.
+
+P: De acuerdo con el artículo 56 de la CNUDM, ¿qué tiene el ribereño en la zona económica exclusiva respecto de los recursos naturales?
++ Derechos de soberanía para explorarlos, explotarlos, conservarlos y administrarlos
+- Plena soberanía sobre las aguas, el espacio aéreo, el lecho y el subsuelo de la zona entera
+- Solo derechos preferentes de pesca, compartidos con los Estados vecinos
+- Solo jurisdicción sobre la investigación científica y el medio marino
+E: Art. 56.1.a) CNUDM: también para la producción de energía del agua, las corrientes y los vientos.
+
+P: De acuerdo con el artículo 58 de la CNUDM, ¿qué libertades conservan todos los Estados en la zona económica exclusiva de otro?
++ Navegación, sobrevuelo y tendido de cables y tuberías submarinos
+- Pesca, investigación científica y construcción de islas artificiales
+- Navegación, pesca y explotación de los recursos del subsuelo
+- Sobrevuelo, investigación científica y extracción de minerales
+E: Art. 58.1 CNUDM.
+
+P: De acuerdo con el artículo 60 de la CNUDM, ¿cuál es la anchura máxima, como regla, de las zonas de seguridad en torno a las instalaciones de la ZEE?
++ 500 metros
+- 1.000 metros
+- 1 milla marina
+- 3 millas marinas
+E: Art. 60.5 CNUDM, salvo excepción autorizada por normas internacionales o recomendación de la organización competente.
+
+P: De acuerdo con el artículo 61 de la CNUDM, ¿quién determina la captura permisible de los recursos vivos en la zona económica exclusiva?
++ El Estado ribereño
+- La Organización Marítima Internacional
+- La organización regional de pesca
+- Los Estados sin litoral de la región
+E: Art. 61.1 CNUDM.
+
+P: De acuerdo con el artículo 62 de la CNUDM, ¿qué debe hacer el ribereño si no tiene capacidad para explotar toda la captura permisible de su ZEE?
++ Dar acceso a otros Estados al excedente mediante acuerdos
+- Reducir la captura permisible hasta su capacidad real
+- Ceder la gestión de la pesca a la organización regional
+- Declarar la zona como reserva de pesca internacional
+E: Art. 62.2 CNUDM, teniendo especialmente en cuenta a los Estados sin litoral y los geográficamente desventajados (arts. 69 y 70).
+
+P: De acuerdo con el artículo 73.3 de la CNUDM, ¿pueden incluir penas privativas de libertad las sanciones por violación de las leyes de pesca en la ZEE?
++ No, salvo acuerdo en contrario entre los Estados interesados
+- Sí, siempre que las imponga un tribunal del Estado ribereño
+- Sí, cuando el buque haya sido apresado en flagrante delito
+- No, en ningún caso, ni aunque lo acuerden los Estados
+E: Art. 73.3 CNUDM. Los buques apresados y sus tripulaciones se liberan con prontitud previa fianza razonable (art. 73.2).
+
+P: De acuerdo con el artículo 74 de la CNUDM, ¿cómo se delimita la ZEE entre Estados con costas adyacentes o situadas frente a frente?
++ Por acuerdo entre ellos, para llegar a una solución equitativa
+- Por la línea media equidistante, sin posibilidad de acuerdo
+- Por decisión del Tribunal Internacional del Derecho del Mar
+- Por el Estado ribereño que primero haya declarado su zona
+E: Art. 74.1 CNUDM, sobre la base del derecho internacional (art. 38 del Estatuto de la Corte Internacional de Justicia).
+
+P: De acuerdo con el artículo 76.1 de la CNUDM, ¿qué comprende la plataforma continental?
++ El lecho y el subsuelo de las áreas submarinas más allá del mar territorial
+- Las aguas suprayacentes al lecho marino desde el mar territorial hasta las 200 millas marinas
+- El lecho, el subsuelo y las aguas de la zona económica exclusiva
+- El fondo oceánico profundo con sus crestas oceánicas y su subsuelo
+E: Art. 76.1 CNUDM: a lo largo de la prolongación natural del territorio hasta el borde exterior del margen continental, o hasta 200 millas.
+
+P: De acuerdo con el artículo 76.5 de la CNUDM, ¿qué límite no puede rebasar la plataforma continental cuando el margen se extiende más allá de 200 millas?
++ 350 millas desde las líneas de base o 100 millas desde la isóbata de 2.500 metros
+- 300 millas desde las líneas de base o 60 millas desde la isóbata de 2.000 metros
+- 400 millas desde las líneas de base o 100 millas desde la isóbata de 3.000 metros
+- 250 millas desde las líneas de base o 50 millas desde el pie del talud continental
+E: Art. 76.5 CNUDM. La información se presenta a la Comisión de Límites de la Plataforma Continental (art. 76.8).
+
+P: De acuerdo con el artículo 77 de la CNUDM, ¿cómo son los derechos del ribereño sobre la plataforma continental?
++ Exclusivos e independientes de su ocupación real o de cualquier declaración
+- Preferentes, y sujetos a una declaración expresa ante las Naciones Unidas
+- Compartidos con los Estados sin litoral de la región en igualdad de condiciones
+- Dependientes de la ocupación efectiva y de la explotación de los recursos
+E: Art. 77.2 y 3 CNUDM: si el ribereño no explora ni explota, nadie puede hacerlo sin su consentimiento expreso.
+
+P: De acuerdo con el artículo 77.4 de la CNUDM, ¿qué recursos vivos se incluyen entre los recursos naturales de la plataforma continental?
++ Las especies sedentarias
+- Las especies altamente migratorias
+- Las especies anádromas
+- Los mamíferos marinos
+E: Art. 77.4 CNUDM, junto a los recursos minerales y no vivos del lecho y del subsuelo.
+
+P: De acuerdo con el artículo 82 de la CNUDM, ¿desde cuándo se pagan contribuciones por explotar la plataforma continental más allá de las 200 millas?
++ Desde el sexto año de producción, con un 1 % que sube hasta el 7 %
+- Desde el primer año de producción, con un 5 % fijo sobre su valor
+- Desde el décimo año de producción, con un 2 % que sube hasta el 10 %
+- Desde el tercer año de producción, con un 1 % fijo sobre su volumen
+E: Art. 82.2 CNUDM: la tasa aumenta un 1 % cada año hasta el duodécimo y se mantiene en el 7 %.
+
+P: De acuerdo con el artículo 86 de la CNUDM, ¿a qué partes del mar se aplican las disposiciones sobre la alta mar?
++ A las no incluidas en la ZEE, el mar territorial, las aguas interiores ni las archipelágicas
+- A todas las aguas situadas más allá de las 24 millas marinas contadas desde las líneas de base
+- A todas las aguas situadas más allá del mar territorial de cualquier Estado ribereño
+- A las aguas situadas sobre la plataforma continental más allá de las 200 millas
+E: Art. 86 CNUDM.
+
+P: De acuerdo con el artículo 87 de la CNUDM, ¿cuál de estas NO es una de las libertades de la alta mar que enumera?
++ La libertad de explotar los minerales de la Zona
+- La libertad de construir islas artificiales
+- La libertad de tender cables y tuberías submarinos
+- La libertad de investigación científica
+E: Art. 87.1 CNUDM: navegación, sobrevuelo, cables y tuberías, islas artificiales, pesca e investigación científica. Los recursos de la Zona se rigen por la parte XI.
+
+P: De acuerdo con el artículo 89 de la CNUDM, ¿puede un Estado someter a su soberanía alguna parte de la alta mar?
++ No, ningún Estado puede pretenderlo legítimamente
+- Sí, si lo declara ante las Naciones Unidas
+- Sí, en las zonas que ocupe de forma efectiva
+- Solo las zonas cubiertas de hielo próximas a su costa
+E: Art. 89 CNUDM. La alta mar se utiliza exclusivamente con fines pacíficos (art. 88).
+
+P: De acuerdo con el artículo 91 de la CNUDM, ¿qué debe existir entre el Estado y el buque al que concede su nacionalidad?
++ Una relación auténtica
+- Una sociedad naviera del Estado
+- Un práctico de su nacionalidad
+- Una hipoteca naval inscrita
+E: Art. 91.1 CNUDM: los buques poseen la nacionalidad del Estado cuyo pabellón están autorizados a enarbolar.
+
+P: De acuerdo con el artículo 92 de la CNUDM, ¿cuál es la condición del buque que navega bajo los pabellones de dos o más Estados utilizándolos a su conveniencia?
++ No puede ampararse en ninguna nacionalidad y puede ser considerado sin nacionalidad
+- Puede elegir en cada momento la nacionalidad que le resulte más favorable
+- Se considera de la nacionalidad del Estado en el que se matriculó en primer lugar
+- Se considera de la nacionalidad del Estado en cuyas aguas se encuentre en ese momento
+E: Art. 92.2 CNUDM (preguntado en 2026).
+
+P: De acuerdo con el artículo 92.1 de la CNUDM, ¿puede un buque cambiar de pabellón durante un viaje o en una escala?
++ No, salvo transferencia efectiva de la propiedad o cambio de registro
+- Sí, libremente, notificándolo al Estado del puerto de escala
+- Sí, con autorización del Estado del pabellón que abandona
+- No, en ningún caso, hasta finalizar el viaje y regresar a su puerto base de matrícula
+E: Art. 92.1 CNUDM.
+
+P: De acuerdo con el artículo 95 de la CNUDM, ¿de qué inmunidad gozan los buques de guerra en la alta mar?
++ De completa inmunidad de jurisdicción respecto de cualquier Estado que no sea el de su pabellón
+- De inmunidad de jurisdicción penal, pero no civil, respecto de los demás Estados
+- De inmunidad solo frente a los Estados ribereños que no hayan ratificado la Convención de 1982
+- De ninguna inmunidad, por estar sometidos a la jurisdicción del Estado más próximo
+E: Art. 95 CNUDM (preguntado en 2020); la misma inmunidad tienen los buques de Estado en servicio oficial no comercial (art. 96).
+
+P: De acuerdo con el artículo 97 de la CNUDM, en caso de abordaje en alta mar, ¿ante quién pueden incoarse procedimientos penales contra el capitán?
++ Ante las autoridades del Estado del pabellón o del Estado de su nacionalidad
+- Ante las autoridades del Estado ribereño más próximo al lugar del abordaje
+- Ante las autoridades del Estado del pabellón del otro buque implicado
+- Ante el Tribunal Internacional del Derecho del Mar, en exclusiva
+E: Art. 97.1 CNUDM. Solo el Estado que expidió el título puede retirarlo (art. 97.2).
+
+P: De acuerdo con el artículo 99 de la CNUDM, ¿qué ocurre con el esclavo que se refugia en un buque, sea cual fuere su pabellón?
++ Queda libre ipso facto
+- Debe ser devuelto a su Estado
+- Queda bajo custodia del capitán
+- Debe desembarcarse en el puerto más próximo
+E: Art. 99 CNUDM.
+
+P: De acuerdo con el artículo 101 de la CNUDM, ¿cuál de estos elementos forma parte de la definición de piratería?
++ Actos cometidos con un propósito personal por la tripulación de un buque privado
+- Actos cometidos por un buque de guerra en servicio contra buques mercantes
+- Actos cometidos dentro del mar territorial de un Estado contra buques en paso
+- Actos cometidos por motivos políticos por la tripulación de un buque de Estado
+E: Art. 101 CNUDM: contra un buque en alta mar o en un lugar no sometido a la jurisdicción de ningún Estado.
+
+P: De acuerdo con el artículo 105 de la CNUDM, ¿quién puede apresar un buque pirata en la alta mar?
++ Cualquier Estado
+- Solo el Estado del pabellón
+- Solo el Estado ribereño más próximo
+- Solo las fuerzas de Naciones Unidas
+E: Art. 105 CNUDM: los tribunales del Estado que haya efectuado el apresamiento deciden las penas.
+
+P: De acuerdo con el artículo 110 de la CNUDM, ¿en cuál de estos casos tiene un buque de guerra derecho de visita sobre un buque extranjero en alta mar?
++ Cuando haya motivo razonable para sospechar que el buque no tiene nacionalidad
+- Cuando el buque transporte mercancías peligrosas sin el debido manifiesto
+- Cuando el buque navegue a una velocidad superior a la permitida en la zona
+- Cuando el buque haya descargado hidrocarburos en la zona económica exclusiva
+E: Art. 110.1 CNUDM: también por sospecha de piratería, trata de esclavos, transmisiones no autorizadas o de que tenga en realidad la misma nacionalidad.
+
+P: De acuerdo con el artículo 111.3 de la CNUDM, ¿cuándo cesa el derecho de persecución?
++ Cuando el buque perseguido entra en el mar territorial de su Estado o de un tercero
+- Cuando el buque perseguido sale de la zona económica exclusiva del perseguidor
+- Cuando el buque perseguido alcanza la alta mar, a más de 200 millas de la costa
+- Cuando han transcurrido veinticuatro horas desde el inicio de la persecución
+E: Art. 111.3 CNUDM. La persecución debe empezar en aguas del perseguidor y continuar sin interrupción (art. 111.1).
+
+P: De acuerdo con el artículo 111.5 de la CNUDM, ¿quién puede ejercer el derecho de persecución?
++ Buques de guerra, aeronaves militares u otros del gobierno autorizados
+- Cualquier buque del Estado ribereño, incluidos los mercantes y pesqueros
+- Solo las patrulleras de la guardia costera del Estado del pabellón
+- Solo los buques de guerra, con exclusión de las aeronaves militares
+E: Art. 111.5 CNUDM: los buques o aeronaves del gobierno deben llevar signos claros y estar autorizados.
+
+P: De acuerdo con el artículo 121 de la CNUDM, ¿qué es una isla?
++ Una extensión natural de tierra, rodeada de agua, que está sobre el nivel de esta en pleamar
+- Una extensión de tierra, natural o artificial, rodeada de agua y apta para habitación humana
+- Una extensión natural de tierra, rodeada de agua, que emerge solo en bajamar
+- Una extensión de tierra rodeada de agua con una superficie mínima de una hectárea
+E: Art. 121.1 CNUDM. La elevación que emerge en bajamar queda sumergida en pleamar (art. 13).
+
+P: De acuerdo con el artículo 121.3 de la CNUDM, ¿qué espacios NO tienen las rocas no aptas para mantener habitación humana o vida económica propia?
++ Zona económica exclusiva ni plataforma continental
+- Mar territorial ni zona contigua
+- Aguas interiores ni mar territorial
+- Zona contigua ni tampoco plataforma continental propia
+E: Art. 121.3 CNUDM.
+
+P: De acuerdo con el artículo 192 de la CNUDM, ¿qué obligación general tienen los Estados respecto del medio marino?
++ Protegerlo y preservarlo
+- Explotarlo de forma exclusiva
+- Declararlo patrimonio nacional
+- Indemnizar todo daño causado
+E: Art. 192 CNUDM. Los Estados tienen el derecho soberano de explotar sus recursos de forma compatible con esa obligación (art. 193).
+
+P: De acuerdo con el artículo 198 de la CNUDM, ¿qué debe hacer un Estado que tenga conocimiento de un daño inminente o real al medio marino por contaminación?
++ Notificarlo inmediatamente a los Estados que puedan resultar afectados
+- Esperar a que el Estado del pabellón del buque inicie las actuaciones
+- Comunicarlo al Tribunal Internacional del Derecho del Mar en un mes
+- Adoptar medidas solo dentro de su propio mar territorial y su ZEE
+E: Art. 198 CNUDM: también a las organizaciones internacionales competentes; los Estados elaborarán planes de emergencia (art. 199).
+
+P: De acuerdo con el artículo 210.3 de la CNUDM, ¿qué exigen las normas para prevenir la contaminación por vertimiento?
++ Que el vertimiento no se realice sin autorización de las autoridades competentes
+- Que el vertimiento se realice solo más allá de las 200 millas marinas de la costa del Estado
+- Que el vertimiento se notifique a la Organización Marítima Internacional
+- Que el vertimiento se realice solo desde buques del Estado del pabellón
+E: Art. 210.3 CNUDM.
+
+P: De acuerdo con el artículo 218 de la CNUDM, ¿qué puede hacer el Estado del puerto respecto de un buque que se encuentre voluntariamente en su puerto?
++ Investigar descargas ilícitas realizadas incluso fuera de sus aguas jurisdiccionales
+- Sancionar solo las descargas realizadas dentro de las aguas del propio puerto
+- Retener el buque indefinidamente hasta que el Estado del pabellón lo reclame
+- Investigar solo las infracciones de las normas internacionales sobre seguridad de la navegación
+E: Art. 218.1 CNUDM: en violación de las reglas y estándares internacionales aplicables.
+
+P: De acuerdo con el artículo 230 de la CNUDM, ¿qué sanciones pueden imponerse por las infracciones de contaminación cometidas por buques extranjeros fuera del mar territorial?
++ Solo sanciones pecuniarias
+- Sanciones pecuniarias y penas de prisión
+- Solo la retención indefinida del buque
+- Solo la expulsión del buque y su tripulación
+E: Art. 230.1 CNUDM. En el mar territorial también, salvo un acto intencional y grave de contaminación (art. 230.2).
+
+P: De acuerdo con el artículo 236 de la CNUDM, ¿a qué buques NO se aplican las disposiciones sobre protección y preservación del medio marino?
++ A los buques de guerra y de Estado destinados a un servicio público no comercial
+- A los buques mercantes de menos de 400 toneladas de arqueo bruto en servicio
+- A los buques de Estados que no hayan ratificado la Convención de 1982
+- A los buques pesqueros que faenen en la zona económica exclusiva del ribereño
+E: Art. 236 CNUDM, aunque cada Estado velará por que procedan de manera compatible con la Convención.
