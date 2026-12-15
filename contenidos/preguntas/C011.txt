@@ -1,408 +1,409 @@
 # C011 · Los contratos del sector público (I)
 # Fuentes: Ley 9/2017, de Contratos del Sector Público (BOE-A-2017-12902) consolidada, umbrales vigentes en 2026, y resumen C011.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 
 P: ¿Qué norma regula con carácter general los contratos del sector público?
 + La Ley 9/2017, de 8 de noviembre
 - La Ley 30/2007, de 30 de octubre
 - El Real Decreto Legislativo 3/2011
 - La Ley 40/2015, de 1 de octubre
-E: La Ley 9/2017, de Contratos del Sector Público, es la norma vigente; derogó el TRLCSP (RDLeg. 3/2011).
+E: La Ley 9/2017, de Contratos del Sector Público (LCSP), es la norma vigente; derogó el TRLCSP (RDLeg. 3/2011).
 
-P: ¿Qué Directivas europeas transpone la Ley 9/2017?
+P: ¿Qué Directivas europeas transpone la Ley 9/2017, de Contratos del Sector Público?
 + Las Directivas 2014/23/UE y 2014/24/UE
 - Las Directivas 2004/17/CE y 2004/18/CE
 - Las Directivas 2014/25/UE y 2009/81/CE
-- La Directiva 2006/123/CE de servicios
+- La Directiva 2006/123/CE, de servicios
 E: La LCSP transpone la Directiva 2014/23/UE (concesiones) y la 2014/24/UE (contratación pública).
 
 P: ¿Qué norma regula la contratación en los sectores del agua, la energía, los transportes y los servicios postales?
 + El Real Decreto-ley 3/2020
 - La Ley 24/2011
-- La Ley 9/2017 sin especialidades
+- La Ley 9/2017, sin especialidades
 - El Real Decreto 1098/2001
 E: El RDL 3/2020 transpone la Directiva 2014/25/UE sobre sectores especiales.
 
 P: ¿Qué ley regula los contratos del sector público en los ámbitos de la defensa y la seguridad?
 + La Ley 24/2011
 - El Real Decreto-ley 3/2020
-- La Ley 9/2017 en su Libro IV
+- El Libro IV de la Ley 9/2017
 - La Ley Orgánica 5/2005
-E: Los contratos de defensa y seguridad se rigen por la Ley 24/2011, de 1 de agosto.
+E: Ley 24/2011, de 1 de agosto.
 
-P: ¿Qué reglamento sigue vigente en lo que no se oponga a la LCSP?
-+ El Reglamento General aprobado por el Real Decreto 1098/2001
-- El Reglamento aprobado por el Real Decreto 817/2009 en su totalidad
+P: ¿Qué reglamento sigue vigente en lo que no se oponga a la Ley 9/2017, de Contratos del Sector Público?
++ El aprobado por el Real Decreto 1098/2001
+- El aprobado por el Real Decreto 817/2009, completo
 - El Reglamento de Contratos del Estado de 1975
-- No existe desarrollo reglamentario vigente
-E: El RGLCAP (RD 1098/2001) sigue vigente en lo que no se oponga a la Ley 9/2017.
+- Ninguno; no hay desarrollo reglamentario vigente
+E: El Reglamento General de la Ley de Contratos de las Administraciones Públicas (RD 1098/2001).
 
-P: ¿Cuál de los siguientes NO figura entre los principios enunciados en el art. 1 LCSP?
-+ Preferencia de las empresas nacionales
-- Libertad de acceso a las licitaciones
-- Publicidad y transparencia de los procedimientos
-- No discriminación e igualdad de trato entre los licitadores
-E: Art. 1.1 LCSP: libertad de acceso, publicidad y transparencia, no discriminación e igualdad de trato; la preferencia nacional sería discriminatoria.
+P: De acuerdo con el artículo 1.1 de la Ley 9/2017, ¿cuál de estos NO es un principio de la contratación pública?
++ La preferencia de las empresas nacionales
+- La libertad de acceso a las licitaciones
+- La publicidad y transparencia de los procedimientos
+- La no discriminación e igualdad de trato
+E: Art. 1.1 LCSP. La preferencia nacional sería discriminatoria.
 
-P: Según el art. 1 LCSP, ¿qué oferta debe seleccionarse?
-+ La oferta económicamente más ventajosa
+P: De acuerdo con el artículo 1.1 de la Ley 9/2017, ¿qué oferta debe seleccionarse?
++ La económicamente más ventajosa
 - La de menor precio en todo caso
 - La de la empresa de mayor tamaño
-- La primera presentada
-E: Art. 1.1 LCSP: selección de la oferta económicamente más ventajosa, con definición previa de necesidades y salvaguarda de la competencia.
+- La primera que se haya presentado
+E: Art. 1.1 LCSP: con definición previa de necesidades y salvaguarda de la libre competencia.
 
-P: ¿Qué criterios obliga la LCSP a incorporar de manera transversal en la contratación?
-+ Criterios sociales y medioambientales
-- Criterios exclusivamente de precio
-- Criterios de nacionalidad
-- Criterios de antigüedad de la empresa
-E: Art. 1.3 LCSP: se incorporarán de manera transversal y preceptiva criterios sociales y medioambientales, y se facilitará el acceso de las pymes.
+P: De acuerdo con el artículo 1.3 de la Ley 9/2017, ¿qué criterios deben incorporarse de manera transversal en la contratación?
++ Sociales y medioambientales
+- Exclusivamente de precio
+- De nacionalidad del licitador
+- De antigüedad de la empresa
+E: Art. 1.3 LCSP: de manera transversal y preceptiva, y se facilitará el acceso de las pymes.
 
-P: ¿Cuándo es oneroso un contrato a efectos de la LCSP?
-+ Cuando el contratista obtiene algún tipo de beneficio económico, directo o indirecto
+P: De acuerdo con el artículo 2.1 de la Ley 9/2017, ¿cuándo es oneroso un contrato?
++ Cuando el contratista obtiene algún beneficio económico
 - Solo cuando la Administración paga un precio en dinero
-- Cuando el contrato supera los 15.000 euros
-- Cuando se formaliza en escritura pública
-E: Art. 2.1 LCSP: hay onerosidad cuando el contratista obtenga algún beneficio económico, ya sea de forma directa o indirecta.
+- Cuando el valor del contrato supera los 15.000 euros
+- Cuando el contrato se formaliza en escritura pública
+E: Art. 2.1 LCSP: beneficio económico directo o indirecto.
 
-P: ¿Qué artículo de la LCSP define el ámbito subjetivo de aplicación?
+P: ¿Qué artículo de la Ley 9/2017 define el ámbito subjetivo de aplicación?
 + El artículo 3
 - El artículo 2
 - El artículo 12
 - El artículo 25
 E: Art. 3 LCSP: enumera las entidades que forman parte del sector público a efectos de la ley.
 
-P: ¿Cuál de estas entidades es poder adjudicador según el art. 3.3 LCSP?
+P: De acuerdo con el artículo 3.3 de la Ley 9/2017, ¿cuál de estas entidades es poder adjudicador?
 + Las fundaciones públicas
-- Las empresas privadas concesionarias
-- Los partidos políticos en todo caso
+- Las empresas concesionarias privadas
+- Los partidos políticos, en todo caso
 - Las comunidades de propietarios
-E: Art. 3.3 LCSP: son poderes adjudicadores las Administraciones Públicas, las fundaciones públicas, las Mutuas colaboradoras con la Seguridad Social y otros entes controlados.
+E: Art. 3.3 LCSP: Administraciones Públicas, fundaciones públicas, Mutuas colaboradoras con la Seguridad Social y otros entes controlados.
 
-P: Para ser poder adjudicador sin ser Administración, una entidad debe haber sido creada para satisfacer necesidades de interés general…
-+ que no tengan carácter industrial o mercantil, y estar financiada o controlada mayoritariamente por poderes adjudicadores
-- de carácter industrial o mercantil, sin control público
-- solo en el ámbito local
-- con independencia de quién la financie o controle
-E: Art. 3.3.d) LCSP: necesidades de interés general sin carácter industrial o mercantil y financiación, control o designación mayoritaria por poderes adjudicadores.
+P: De acuerdo con el artículo 3.3.d) de la Ley 9/2017, ¿qué necesidades debe satisfacer una entidad no Administración para ser poder adjudicador?
++ De interés general sin carácter industrial o mercantil
+- De interés general con carácter industrial o mercantil
+- Exclusivamente necesidades del ámbito local
+- Cualesquiera, con independencia de su control
+E: Art. 3.3.d) LCSP: además, debe estar financiada, controlada o con órganos designados mayoritariamente por poderes adjudicadores.
 
-P: ¿Cuántos niveles de sujeción distingue la LCSP dentro del sector público?
-+ Tres: Administraciones Públicas, poderes adjudicadores no Administración y resto de entidades del sector público
-- Dos: Administraciones y empresas
-- Uno: todo el sector público aplica igual régimen
-- Cuatro, según el territorio
-E: Art. 3 LCSP: los tres círculos tienen distinta intensidad de aplicación de la ley.
+P: De acuerdo con el artículo 3 de la Ley 9/2017, ¿cuántos niveles de sujeción distingue la ley dentro del sector público?
++ Tres
+- Dos
+- Uno
+- Cuatro
+E: Art. 3 LCSP: Administraciones Públicas, poderes adjudicadores que no son Administración y resto de entidades del sector público, con distinta intensidad de aplicación de la ley.
 
-P: ¿Están sujetas a la LCSP las relaciones de servicio de los funcionarios públicos?
+P: De acuerdo con el artículo 11.1 de la Ley 9/2017, ¿están sujetas a la ley las relaciones de servicio de los funcionarios?
 + No, están excluidas
 - Sí, como contratos de servicios
-- Sí, como contratos administrativos especiales
-- Solo las de funcionarios interinos
-E: Art. 11.1 LCSP: la relación de servicio de los funcionarios y los contratos laborales quedan excluidos.
+- Sí, como contratos especiales
+- Solo las de los interinos
+E: Art. 11.1 LCSP: también los contratos laborales.
 
-P: ¿Se rigen por la LCSP las relaciones con los usuarios de un servicio público mediante tasa, tarifa o precio público de aplicación general?
+P: De acuerdo con el artículo 11.2 de la Ley 9/2017, ¿se rigen por la ley las relaciones con usuarios que pagan una tasa o tarifa de aplicación general?
 + No, están excluidas
 - Sí, como concesión de servicios
 - Sí, como contrato privado
-- Solo si superan los umbrales armonizados
-E: Art. 11.2 LCSP: se excluyen las relaciones con usuarios que abonan una tarifa, tasa o precio público de aplicación general.
+- Solo si superan los umbrales
+E: Art. 11.2 LCSP.
 
-P: ¿Qué régimen tienen las autorizaciones y concesiones sobre bienes de dominio público?
-+ Están excluidas de la LCSP y se rigen por su legislación específica
+P: De acuerdo con el artículo 9.1 de la Ley 9/2017, ¿qué régimen tienen las autorizaciones y concesiones sobre bienes de dominio público?
++ Se rigen por su legislación específica
 - Son contratos de concesión de obras
-- Son contratos de servicios
-- Son contratos mixtos
-E: Art. 9.1 LCSP: se excluyen y se regulan por su legislación específica, salvo previsión expresa.
+- Son contratos de servicios típicos
+- Son contratos mixtos de la LCSP
+E: Art. 9.1 LCSP: están excluidas, salvo previsión expresa.
 
-P: ¿Qué artículo de la LCSP excluye los convenios sin naturaleza contractual?
+P: ¿Qué artículo de la Ley 9/2017 excluye los convenios sin naturaleza contractual?
 + El artículo 6
 - El artículo 4
 - El artículo 32
 - El artículo 47
-E: Art. 6 LCSP: excluye los convenios entre entidades públicas, y con particulares, cuyo contenido no sea el de un contrato.
+E: Art. 6 LCSP: convenios entre entidades públicas, y con particulares, cuyo contenido no sea el de un contrato.
 
-P: ¿Qué son los encargos a medios propios personificados?
-+ Ejecuciones directas de prestaciones a través de entidades controladas, que no tienen la consideración de contrato
-- Contratos de servicios adjudicados sin publicidad
-- Convenios con particulares
-- Subcontrataciones del contratista principal
-E: Art. 32 LCSP: el poder adjudicador ejecuta prestaciones a través de un medio propio a cambio de una compensación; no es un contrato.
+P: De acuerdo con el artículo 32 de la Ley 9/2017, ¿qué son los encargos a medios propios personificados?
++ Ejecuciones a través de entidades controladas, que no son contratos
+- Contratos de servicios adjudicados sin ninguna publicidad
+- Convenios suscritos con particulares para fines de interés general
+- Subcontrataciones parciales realizadas por el contratista principal
+E: Art. 32 LCSP: el poder adjudicador ejecuta prestaciones a través de un medio propio a cambio de una compensación.
 
-P: ¿Qué porcentaje de su actividad debe realizar el medio propio para el poder adjudicador que le hace el encargo?
-+ Más del 80 por ciento
-- Más del 50 por ciento
-- El 100 por ciento
-- Más del 60 por ciento
-E: Art. 32.2.b) LCSP: más del 80 por ciento de sus actividades deben llevarse a cabo en el ejercicio de cometidos confiados por quien lo controla.
+P: De acuerdo con el artículo 32.2.b) de la Ley 9/2017, ¿qué parte de su actividad debe dedicar el medio propio a quien lo controla?
++ Más del 80 %
+- Más del 50 %
+- El 100 %
+- Más del 60 %
+E: Art. 32.2.b) LCSP: más del 80 % de sus actividades en el ejercicio de cometidos confiados por quien lo controla.
 
-P: ¿Cuál es el umbral de regulación armonizada para los contratos de obras y concesiones vigente en 2026?
+P: De acuerdo con el artículo 20.1 de la Ley 9/2017 y los umbrales vigentes en 2026, ¿cuál es el umbral armonizado de obras y concesiones?
 + 5.404.000 euros
 - 5.538.000 euros
 - 3.000.000 euros
 - 1.000.000 euros
 E: Art. 20.1 LCSP (umbrales actualizados): obras, concesión de obras y concesión de servicios de valor estimado igual o superior a 5.404.000 euros.
 
-P: ¿Cuál es el umbral de regulación armonizada para suministros y servicios de la Administración General del Estado en 2026?
+P: De acuerdo con los artículos 21 y 22 de la Ley 9/2017, ¿cuál es el umbral armonizado de suministros y servicios de la AGE en 2026?
 + 140.000 euros
 - 216.000 euros
 - 750.000 euros
 - 40.000 euros
-E: Arts. 21.1.a) y 22.1.a) LCSP: 140.000 euros para la AGE, sus OOAA y las Entidades Gestoras de la Seguridad Social.
+E: Arts. 21.1.a) y 22.1.a) LCSP: para la AGE, sus organismos autónomos y las Entidades Gestoras de la Seguridad Social.
 
-P: ¿Qué umbral se aplica a los suministros y servicios de entidades del sector público distintas de la AGE?
+P: De acuerdo con el artículo 22.1.b) de la Ley 9/2017, ¿qué umbral se aplica a los suministros y servicios de entidades distintas de la AGE?
 + 216.000 euros
 - 140.000 euros
 - 5.404.000 euros
 - 100.000 euros
-E: Art. 22.1.b) LCSP: 216.000 euros para entidades distintas de la AGE, sus OOAA o Entidades Gestoras.
+E: Art. 22.1.b) LCSP (umbral vigente en 2026).
 
-P: ¿Cuál es el umbral para los servicios sociales y otros servicios específicos del anexo IV?
+P: De acuerdo con el artículo 22.1.c) de la Ley 9/2017, ¿cuál es el umbral de los servicios sociales y otros servicios específicos del anexo IV?
 + 750.000 euros
 - 216.000 euros
 - 1.000.000 euros
 - 140.000 euros
-E: Art. 22.1.c) LCSP: 750.000 euros para los servicios sociales y otros servicios específicos del anexo IV.
+E: Art. 22.1.c) LCSP.
 
-P: ¿Cada cuánto actualiza la Comisión Europea los umbrales de regulación armonizada?
+P: ¿Cada cuánto actualiza la Comisión Europea los umbrales de regulación armonizada que recoge la Ley 9/2017?
 + Cada dos años
 - Cada año
 - Cada cinco años
-- Solo cuando lo pide el Estado
-E: Los umbrales se revisan cada dos años por reglamento de la Comisión; la LCSP los incorpora (DA y arts. 20-22).
+- Solo a petición del Estado
+E: Los umbrales se revisan cada dos años por reglamento de la Comisión.
 
-P: ¿Dónde deben publicarse, además, los anuncios de los contratos sujetos a regulación armonizada?
+P: De acuerdo con el artículo 135 de la Ley 9/2017, ¿dónde deben publicarse, además, los anuncios de los contratos sujetos a regulación armonizada?
 + En el Diario Oficial de la Unión Europea
 - En el Boletín Oficial del Registro Mercantil
-- Únicamente en el tablón de anuncios del órgano
-- En el boletín de la provincia exclusivamente
-E: Los contratos SARA exigen publicidad en el DOUE, además del perfil de contratante (art. 135 LCSP).
+- Solo en el tablón de anuncios del órgano
+- Solo en el boletín oficial de la provincia
+E: Art. 135 LCSP: además del perfil de contratante.
 
-P: ¿Quién representa a las entidades del sector público en materia contractual?
+P: De acuerdo con el artículo 61.1 de la Ley 9/2017, ¿quién representa a las entidades del sector público en materia contractual?
 + Los órganos de contratación
 - Los responsables del contrato
 - Las mesas de contratación
 - Los interventores delegados
-E: Art. 61.1 LCSP: la representación corresponde a los órganos de contratación, unipersonales o colegiados.
+E: Art. 61.1 LCSP: unipersonales o colegiados.
 
-P: ¿Quiénes son los órganos de contratación de la Administración General del Estado?
+P: De acuerdo con el artículo 323.1 de la Ley 9/2017, ¿quiénes son los órganos de contratación de la Administración General del Estado?
 + Los Ministros y los Secretarios de Estado
-- Los Delegados del Gobierno
-- Los Subsecretarios en exclusiva
-- El Consejo de Ministros en todo caso
-E: Art. 323.1 LCSP: los Ministros y los Secretarios de Estado son los órganos de contratación de la AGE.
+- Los Delegados y Subdelegados del Gobierno
+- Los Subsecretarios, de forma exclusiva
+- El Consejo de Ministros, en todo caso
+E: Art. 323.1 LCSP.
 
-P: ¿Pueden los órganos de contratación delegar sus competencias?
-+ Sí, pueden delegar o desconcentrar con las formalidades aplicables
-- No, nunca
+P: De acuerdo con el artículo 61.2 de la Ley 9/2017, ¿pueden los órganos de contratación delegar sus competencias?
++ Sí, pueden delegarlas o desconcentrarlas
+- No, son siempre indelegables
 - Solo en los contratos menores
-- Solo con autorización del Consejo de Ministros
-E: Art. 61.2 LCSP: podrán delegar o desconcentrar sus competencias y facultades.
+- Solo si lo autoriza el Consejo de Ministros
+E: Art. 61.2 LCSP: con las formalidades aplicables.
 
-P: ¿Qué figura debe designar el órgano de contratación para supervisar la ejecución del contrato?
+P: De acuerdo con el artículo 62.1 de la Ley 9/2017, ¿qué figura designa el órgano de contratación para supervisar la ejecución?
 + El responsable del contrato
 - El interventor del contrato
 - El letrado del contrato
-- El delegado de obra del contratista
-E: Art. 62.1 LCSP: los órganos de contratación deberán designar un responsable del contrato.
+- El delegado del contratista
+E: Art. 62.1 LCSP.
 
-P: ¿A través de qué medio se difunde el perfil de contratante?
+P: De acuerdo con el artículo 63.1 de la Ley 9/2017, ¿a través de qué medio se difunde el perfil de contratante?
 + Exclusivamente a través de Internet
-- En el BOE en papel
+- En el BOE, en su edición en papel
 - En el tablón físico del órgano
 - Mediante circulares internas
-E: Art. 63.1 LCSP: los órganos de contratación difundirán exclusivamente a través de Internet su perfil de contratante.
+E: Art. 63.1 LCSP.
 
-P: ¿Quién pone a disposición de los órganos de contratación la Plataforma de Contratación del Sector Público?
+P: De acuerdo con el artículo 347.1 de la Ley 9/2017, ¿quién pone a disposición la Plataforma de Contratación del Sector Público?
 + La Dirección General del Patrimonio del Estado
 - La Oficina Independiente de Regulación y Supervisión
-- El Tribunal de Cuentas
-- La Intervención General del Estado
-E: Art. 347.1 LCSP: la Dirección General del Patrimonio del Estado del Ministerio de Hacienda pone a disposición la plataforma.
+- El Tribunal de Cuentas, en su sección de fiscalización
+- La Intervención General de la Administración del Estado
+E: Art. 347.1 LCSP: dependiente del Ministerio de Hacienda.
 
-P: ¿Qué naturaleza tiene la Oficina Independiente de Regulación y Supervisión de la Contratación?
-+ Órgano colegiado de los del art. 19 de la Ley 40/2015
-- Organismo autónomo
-- Entidad pública empresarial
-- Sociedad mercantil estatal
-E: Art. 332.1 LCSP: se crea como órgano colegiado de los previstos en el art. 19 de la Ley 40/2015, para velar por la correcta aplicación de la legislación.
+P: De acuerdo con el artículo 332.1 de la Ley 9/2017, ¿qué naturaleza tiene la Oficina Independiente de Regulación y Supervisión de la Contratación?
++ Órgano colegiado del artículo 19 de la Ley 40/2015
+- Organismo autónomo adscrito a Hacienda
+- Entidad pública empresarial independiente
+- Sociedad mercantil estatal de capital público
+E: Art. 332.1 LCSP: vela por la correcta aplicación de la legislación de contratos.
 
-P: ¿Cuál de estas NO es una condición de aptitud para contratar con el sector público?
+P: De acuerdo con el artículo 65.1 de la Ley 9/2017, ¿cuál de estas NO es una condición de aptitud para contratar con el sector público?
 + Tener domicilio social en España
 - Tener plena capacidad de obrar
 - No estar incurso en prohibición de contratar
-- Acreditar solvencia económica, financiera y técnica o profesional
-E: Art. 65.1 LCSP: pueden contratar personas naturales o jurídicas, españolas o extranjeras, con capacidad, sin prohibición y con solvencia o clasificación.
+- Acreditar la solvencia exigida
+E: Art. 65.1 LCSP: pueden contratar personas naturales o jurídicas, españolas o extranjeras.
 
-P: ¿Además de la solvencia, qué puede exigirse al contratista para realizar la prestación?
+P: De acuerdo con el artículo 65.2 de la Ley 9/2017, además de la solvencia, ¿qué debe tener el contratista para realizar la prestación?
 + La habilitación empresarial o profesional exigible
-- La nacionalidad española
-- Una antigüedad mínima de diez años
-- La inscripción en el Registro Civil
-E: Art. 65.2 LCSP: deberán contar con la habilitación empresarial o profesional que sea exigible.
+- La nacionalidad española o de un Estado de la UE
+- Una antigüedad mínima de diez años en el sector
+- La inscripción previa en el Registro Mercantil
+E: Art. 65.2 LCSP.
 
-P: ¿A partir de qué valor estimado es exigible la clasificación en los contratos de obras?
+P: De acuerdo con el artículo 77.1.a) de la Ley 9/2017, ¿a partir de qué valor estimado es exigible la clasificación en los contratos de obras?
 + 500.000 euros
 - 40.000 euros
 - 1.000.000 euros
 - 5.404.000 euros
-E: Art. 77.1.a) LCSP: para obras de valor estimado igual o superior a 500.000 euros será requisito indispensable la clasificación.
+E: Art. 77.1.a) LCSP: igual o superior a 500.000 euros.
 
-P: ¿Cuándo deben formalizar en escritura pública su unión las UTE?
-+ Una vez efectuada la adjudicación a su favor
-- Antes de presentar la oferta
-- En el momento de la licitación
-- Nunca es necesario
-E: Art. 69.1 LCSP: no es necesaria la formalización en escritura pública hasta que se haya efectuado la adjudicación.
+P: De acuerdo con el artículo 69.1 de la Ley 9/2017, ¿cuándo deben formalizar en escritura pública su unión las UTE?
++ Una vez adjudicado el contrato a su favor
+- Antes de presentar la oferta en la licitación
+- En el momento de publicarse la licitación
+- Nunca; no es necesaria la escritura pública
+E: Art. 69.1 LCSP.
 
-P: ¿Cómo responden frente a la Administración los empresarios agrupados en una UTE?
-+ Solidariamente, con un representante único
-- Mancomunadamente, cada uno por su cuota
-- Solo responde la empresa mayoritaria
+P: De acuerdo con el artículo 69.3 de la Ley 9/2017, ¿cómo responden los empresarios agrupados en una UTE?
++ Solidariamente
+- Mancomunadamente
+- Solo la mayoritaria
 - Subsidiariamente
-E: Art. 69.3 LCSP: quedarán obligados solidariamente y deberán nombrar un representante o apoderado único.
+E: Art. 69.3 LCSP: deben nombrar un representante o apoderado único.
 
-P: ¿Cuál de estas circunstancias es una prohibición de contratar del art. 71 LCSP?
-+ Haber sido condenado por sentencia firme por cohecho o fraude
-- Tener pérdidas en el último ejercicio
-- Ser una empresa de nueva creación
-- Ser una persona física
+P: De acuerdo con el artículo 71.1.a) de la Ley 9/2017, ¿cuál de estas circunstancias es una prohibición de contratar?
++ Una condena firme por cohecho o fraude
+- Haber tenido pérdidas en el último ejercicio
+- Ser una empresa de reciente creación
+- Contratar como persona física y no jurídica
 E: Art. 71.1.a) LCSP: condena firme por terrorismo, corrupción, tráfico de influencias, cohecho, fraudes, delitos contra la Hacienda Pública, etc.
 
-P: ¿Es causa de prohibición de contratar no estar al corriente de las obligaciones tributarias o con la Seguridad Social?
+P: De acuerdo con el artículo 71.1.d) de la Ley 9/2017, ¿es prohibición de contratar no estar al corriente con Hacienda o la Seguridad Social?
 + Sí
 - No, solo afecta a la solvencia
 - Solo en contratos armonizados
 - Solo si la deuda supera 100.000 euros
-E: Art. 71.1.d) LCSP: no hallarse al corriente de obligaciones tributarias o de Seguridad Social impide contratar.
+E: Art. 71.1.d) LCSP.
 
-P: ¿Qué es un contrato de obras?
-+ El que tiene por objeto la ejecución de una obra, aislada o con la redacción del proyecto, o trabajos del Anexo I
+P: De acuerdo con el artículo 13.1 de la Ley 9/2017, ¿qué es un contrato de obras?
++ El que tiene por objeto ejecutar una obra o trabajos del Anexo I
 - El que tiene por objeto la adquisición de bienes muebles
-- El que tiene por objeto una actividad de hacer distinta de una obra
-- La gestión de un servicio público
-E: Art. 13.1 LCSP: ejecución de una obra, aislada o conjuntamente con la redacción del proyecto, o realización de trabajos del Anexo I.
+- El que tiene por objeto una prestación de hacer distinta
+- El que encomienda la gestión de un servicio público
+E: Art. 13.1 LCSP: aislada o conjuntamente con la redacción del proyecto.
 
-P: ¿En qué consiste la contraprestación del concesionario en la concesión de obras?
-+ En el derecho a explotar la obra, solo o acompañado de un precio
-- En un precio cierto pagado al finalizar la obra
-- En la propiedad de la obra construida
-- En una subvención de capital
-E: Art. 14.1 LCSP: la contraprestación consiste en el derecho a explotar la obra o en dicho derecho acompañado de un precio.
+P: De acuerdo con el artículo 14.1 de la Ley 9/2017, ¿en qué consiste la contraprestación del concesionario de obras?
++ En el derecho a explotar la obra, con o sin precio
+- En un precio cierto pagado al terminar la obra
+- En la propiedad definitiva de la obra construida
+- En una subvención de capital no reintegrable
+E: Art. 14.1 LCSP.
 
-P: ¿Qué elemento caracteriza a las concesiones frente a los contratos de obras o servicios?
-+ La transferencia al concesionario del riesgo operacional
-- La duración inferior a un año
-- La ausencia de precio
-- La adjudicación directa
-E: Arts. 14.4 y 15.2 LCSP: el derecho de explotación implica la transferencia del riesgo operacional (de demanda, de suministro o ambos).
+P: De acuerdo con los artículos 14.4 y 15.2 de la Ley 9/2017, ¿qué caracteriza a las concesiones frente a los contratos de obras o servicios?
++ La transferencia del riesgo operacional
+- Una duración siempre inferior a un año
+- La ausencia total de precio a pagar
+- La adjudicación directa sin licitación
+E: Riesgo de demanda, de suministro o ambos.
 
-P: ¿Qué es el riesgo de demanda?
-+ El que se debe a la demanda real de las obras o servicios objeto del contrato
-- El riesgo de que la Administración no pague
-- El riesgo de fuerza mayor
-- El riesgo de que el contratista quiebre
-E: Art. 14.4 LCSP: riesgo de demanda es el debido a la demanda real de las obras o servicios.
+P: De acuerdo con el artículo 14.4 de la Ley 9/2017, ¿qué es el riesgo de demanda?
++ El debido a la demanda real de las obras o servicios
+- El riesgo de que la Administración no pague el precio
+- El riesgo derivado de supuestos de fuerza mayor
+- El riesgo de insolvencia o quiebra del contratista
+E: Art. 14.4 LCSP.
 
-P: ¿Qué se encomienda en un contrato de concesión de servicios?
-+ La gestión de un servicio de titularidad o competencia del poder adjudicador
-- La ejecución de una obra pública
-- La adquisición de suministros
-- La prestación de servicios personales de funcionarios
-E: Art. 15.1 LCSP: se encomienda a título oneroso la gestión de un servicio cuya prestación sea de su titularidad o competencia.
+P: De acuerdo con el artículo 15.1 de la Ley 9/2017, ¿qué se encomienda en un contrato de concesión de servicios?
++ La gestión de un servicio de su titularidad o competencia
+- La ejecución de una obra pública de ingeniería civil
+- La adquisición de suministros y bienes muebles
+- Los servicios personales de los funcionarios públicos
+E: Art. 15.1 LCSP: a título oneroso.
 
-P: ¿Qué objeto tiene el contrato de suministro?
-+ La adquisición, el arrendamiento financiero o el arrendamiento de productos o bienes muebles
-- La ejecución de obras de ingeniería civil
-- Las prestaciones de hacer
-- La explotación de un servicio público
-E: Art. 16.1 LCSP: adquisición, arrendamiento financiero o arrendamiento, con o sin opción de compra, de productos o bienes muebles.
+P: De acuerdo con el artículo 16.1 de la Ley 9/2017, ¿qué objeto tiene el contrato de suministro?
++ Adquirir o arrendar productos o bienes muebles
+- Ejecutar obras de ingeniería civil del Anexo I
+- Realizar prestaciones de hacer de cualquier tipo
+- Explotar un servicio público con riesgo operacional
+E: Art. 16.1 LCSP: adquisición, arrendamiento financiero o arrendamiento, con o sin opción de compra.
 
-P: ¿Qué objeto tiene el contrato de servicios?
-+ Prestaciones de hacer consistentes en una actividad o dirigidas a un resultado distinto de una obra o suministro
-- La adquisición de bienes inmuebles
-- La gestión de un servicio con riesgo operacional
-- La ejecución de una obra del Anexo I
-E: Art. 17 LCSP: prestaciones de hacer consistentes en el desarrollo de una actividad o dirigidas a la obtención de un resultado distinto de una obra o suministro.
+P: De acuerdo con el artículo 17 de la Ley 9/2017, ¿qué objeto tiene el contrato de servicios?
++ Prestaciones de hacer distintas de una obra o suministro
+- La adquisición de bienes inmuebles por la Administración
+- La gestión de un servicio con transferencia del riesgo
+- La ejecución de una obra de las previstas en el Anexo I
+E: Art. 17 LCSP: desarrollo de una actividad o resultado distinto de una obra o suministro.
 
-P: ¿Qué es un contrato mixto?
-+ El que contiene prestaciones correspondientes a contratos de distinta clase
-- El celebrado entre dos Administraciones
-- El que combina financiación pública y privada
+P: De acuerdo con el artículo 18.1 de la Ley 9/2017, ¿qué es un contrato mixto?
++ El que contiene prestaciones de contratos de distinta clase
+- El celebrado entre dos Administraciones Públicas distintas
+- El que combina financiación pública y financiación privada
 - El que se rige a la vez por el Derecho español y el europeo
-E: Art. 18.1 LCSP: contrato mixto es el que contiene prestaciones correspondientes a otro u otros de distinta clase.
+E: Art. 18.1 LCSP.
 
-P: ¿Cuándo pueden fusionarse prestaciones de distintos contratos en un contrato mixto?
-+ Cuando estén directamente vinculadas y formen una unidad funcional
-- Siempre que lo decida el contratista
-- Solo en contratos menores
-- Nunca, la LCSP lo prohíbe
-E: Art. 34.2 LCSP: solo si las prestaciones están directamente vinculadas y mantienen relaciones de complementariedad que exijan tratarlas como unidad funcional.
+P: De acuerdo con el artículo 34.2 de la Ley 9/2017, ¿cuándo pueden fusionarse prestaciones de distintos contratos en uno mixto?
++ Si están vinculadas y forman una unidad funcional
+- Siempre que lo decida el contratista adjudicatario
+- Solo en los contratos menores de obras y servicios
+- Nunca, porque la ley lo prohíbe expresamente
+E: Art. 34.2 LCSP: directamente vinculadas y con relaciones de complementariedad.
 
-P: ¿Qué carácter tienen los contratos típicos celebrados por una Administración Pública?
-+ Administrativo, con algunas excepciones como los servicios financieros
-- Privado en todo caso
-- Laboral
-- Mixto
-E: Art. 25.1.a) LCSP: tienen carácter administrativo, salvo excepciones (servicios financieros, creación artística, suscripción a revistas y bases de datos).
+P: De acuerdo con el artículo 25.1.a) de la Ley 9/2017, ¿qué carácter tienen los contratos típicos celebrados por una Administración Pública?
++ Administrativo, con excepciones
+- Privado, en todo caso
+- Laboral, por su objeto
+- Mixto, según la fase
+E: Art. 25.1.a) LCSP: salvo excepciones como los servicios financieros, la creación artística o la suscripción a revistas y bases de datos.
 
-P: ¿Cuál de estos contratos de una Administración tiene carácter privado?
-+ La suscripción a revistas, publicaciones periódicas y bases de datos
-- El contrato de obras
-- La concesión de servicios
-- El contrato de suministro de material de oficina
-E: Art. 25.1.a).2.º LCSP: tienen carácter privado los contratos cuyo objeto sea la suscripción a revistas, publicaciones periódicas y bases de datos.
+P: De acuerdo con el artículo 25.1.a) de la Ley 9/2017, ¿cuál de estos contratos de una Administración tiene carácter privado?
++ La suscripción a revistas y bases de datos
+- El contrato de obras de una carretera
+- La concesión de servicios de transporte
+- El suministro de material de oficina
+E: Art. 25.1.a).2.º LCSP.
 
-P: ¿Qué son los contratos administrativos especiales?
-+ Los vinculados al giro o tráfico específico de la Administración o que satisfacen directamente una finalidad pública de su competencia
-- Los que superan los umbrales armonizados
-- Los contratos menores
+P: De acuerdo con el artículo 25.1.b) de la Ley 9/2017, ¿qué son los contratos administrativos especiales?
++ Los vinculados al giro o tráfico específico de la Administración
+- Los que superan los umbrales de regulación armonizada
+- Los contratos menores de obras, suministros y servicios
 - Los celebrados por sociedades mercantiles públicas
-E: Art. 25.1.b) LCSP: contratos declarados así por ley o con naturaleza administrativa especial por su vinculación al giro o tráfico de la Administración.
+E: Art. 25.1.b) LCSP: o los declarados así por ley.
 
-P: En los contratos privados de las Administraciones, ¿qué fases se rigen por la LCSP?
+P: De acuerdo con el artículo 26.2 de la Ley 9/2017, ¿qué fases de los contratos privados de las Administraciones se rigen por la ley?
 + La preparación y la adjudicación
 - Solo los efectos y la extinción
-- Todas las fases
-- Ninguna
-E: Art. 26.2 LCSP: la preparación y adjudicación se rigen por la LCSP; los efectos, modificación y extinción, por el Derecho privado (con salvedades).
+- Todas las fases del contrato
+- Ninguna de sus fases
+E: Art. 26.2 LCSP: los efectos, modificación y extinción se rigen por el Derecho privado (con salvedades).
 
-P: ¿Qué orden jurisdiccional conoce de los efectos y la extinción de los contratos administrativos?
+P: De acuerdo con el artículo 27.1.a) de la Ley 9/2017, ¿qué orden jurisdiccional conoce de los efectos y la extinción de los contratos administrativos?
 + El contencioso-administrativo
-- El civil
-- El social
-- El penal
-E: Art. 27.1.a) LCSP: el orden contencioso-administrativo conoce de la preparación, adjudicación, efectos, modificación y extinción de los contratos administrativos.
+- El civil, salvo en la adjudicación
+- El social, si hay personal afectado
+- El mercantil, en caso de concurso
+E: Art. 27.1.a) LCSP: también de su preparación, adjudicación y modificación.
 
-P: ¿Cuál es el valor estimado máximo de un contrato menor de obras?
+P: De acuerdo con el artículo 118.1 de la Ley 9/2017, ¿cuál es el valor estimado máximo de un contrato menor de obras?
 + Inferior a 40.000 euros
 - Inferior a 15.000 euros
 - Inferior a 50.000 euros
 - Inferior a 100.000 euros
-E: Art. 118.1 LCSP: son menores los contratos de obras de valor estimado inferior a 40.000 euros.
+E: Art. 118.1 LCSP.
 
-P: ¿Cuál es el valor estimado máximo de un contrato menor de suministro o servicios?
+P: De acuerdo con el artículo 118.1 de la Ley 9/2017, ¿cuál es el valor estimado máximo de un contrato menor de suministro o servicios?
 + Inferior a 15.000 euros
 - Inferior a 40.000 euros
 - Inferior a 18.000 euros
 - Inferior a 60.000 euros
-E: Art. 118.1 LCSP: suministros o servicios de valor estimado inferior a 15.000 euros.
+E: Art. 118.1 LCSP.
 
-P: ¿Cuál es la duración máxima de un contrato menor?
-+ Un año, sin posibilidad de prórroga
-- Dos años, prorrogables por otro
-- Seis meses
-- Cuatro años
-E: Art. 29.8 LCSP: los contratos menores no podrán tener una duración superior a un año ni ser objeto de prórroga.
+P: De acuerdo con el artículo 29.8 de la Ley 9/2017, ¿cuál es la duración máxima de un contrato menor?
++ Un año, sin prórroga
+- Dos años, prorrogables
+- Seis meses, prorrogables
+- Cuatro años, sin prórroga
+E: Art. 29.8 LCSP.
 
-P: ¿A partir de qué valor estimado son susceptibles de recurso especial los contratos de obras?
-+ Superior a tres millones de euros
-- Superior a 500.000 euros
-- Superior a 5.404.000 euros
-- Superior a 40.000 euros
-E: Art. 44.1.a) LCSP: obras de valor estimado superior a tres millones de euros, y suministros y servicios superiores a cien mil euros.
+P: De acuerdo con el artículo 44.1.a) de la Ley 9/2017, ¿a partir de qué valor estimado cabe recurso especial en los contratos de obras?
++ Más de tres millones de euros
+- Más de quinientos mil euros
+- Más de 5.404.000 euros
+- Más de cuarenta mil euros
+E: Art. 44.1.a) LCSP: y suministros y servicios de valor estimado superior a cien mil euros.
 
-P: ¿Qué órgano resuelve el recurso especial en materia de contratación en el ámbito estatal?
+P: De acuerdo con el artículo 45.1 de la Ley 9/2017, ¿qué órgano resuelve el recurso especial en materia de contratación en el ámbito estatal?
 + El Tribunal Administrativo Central de Recursos Contractuales
 - La Junta Consultiva de Contratación Pública del Estado
-- El Tribunal de Cuentas
-- La Audiencia Nacional
-E: Art. 45.1 LCSP: el TACRC, órgano especializado con plena independencia funcional, adscrito al Ministerio de Hacienda.
+- La Sección de Enjuiciamiento del Tribunal de Cuentas
+- La Sala de lo Contencioso de la Audiencia Nacional
+E: Art. 45.1 LCSP: órgano especializado con plena independencia funcional, adscrito al Ministerio de Hacienda.
