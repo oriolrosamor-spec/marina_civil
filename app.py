@@ -438,6 +438,10 @@ def _pestana_test(anio, info, docs):
                    + (f" {info['aprobados_nota'][0].upper()}{info['aprobados_nota'][1:]}." if info.get("aprobados_nota") else ""))
     if info.get("plantilla") == "provisional":
         st.warning("Este año solo disponemos de la plantilla provisional del Tribunal: alguna respuesta pudo cambiar tras las alegaciones.")
+    if not _meta_examenes().get(str(anio), {}).get("temario_actual"):
+        st.info("📜 **Examen de un temario anterior.** Algunas preguntas se basan en normas ya derogadas o sustituidas "
+                "(por ejemplo, el RD 973/2009 de titulaciones, hoy RD 269/2022). Úsalo para ver el estilo del Tribunal "
+                "y qué materias pregunta; para estudiar, usa los tests de cada tema, que están actualizados.")
     if info.get("anuladas"):
         st.caption("Pregunta(s) anulada(s) por el Tribunal, que no se incluyen en el test: "
                    + ", ".join(str(n) for n in info["anuladas"]) + ".")

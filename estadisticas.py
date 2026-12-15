@@ -197,6 +197,8 @@ def renderizar_estadisticas(ir_a_tema=None):
             idx = sorted((i for i, p in enumerate(q) if p.get("tema") == cod), key=lambda i: (q[i]["anio"], q[i]["n"]))
             if ir_a_tema and st.button(f"Abrir el tema {cod}", icon=":material/arrow_forward:", key="est_ir"):
                 ir_a_tema(cod)
+            st.caption("Referencia del estilo y de lo que pregunta el Tribunal. Las preguntas de temarios anteriores "
+                       "pueden citar normas ya derogadas: para estudiar, usa los tests del tema.")
             _ver_preguntas(q, idx, "t1")
 
     # --- Casi nunca salen
@@ -226,7 +228,8 @@ def renderizar_estadisticas(ir_a_tema=None):
     # --- Preguntas repetidas
     with t4:
         st.markdown(f"**{len(grupos)} preguntas** han salido en más de una convocatoria (casi literales). "
-                    "Es lo más rentable de estudiar: el Tribunal tira cada vez más de su propio archivo.")
+                    "Sirven para ver qué contenidos repite el Tribunal; las de convocatorias antiguas pueden basarse en normas "
+                    "ya sustituidas, así que estudia esos contenidos con los tests del tema, que están actualizados.")
         temas_rep = sorted({q[g[-1]].get("tema") or "—" for g in grupos})
         filtro = st.selectbox("Filtrar por tema", ["Todos"] + temas_rep, key="est_rep",
                               format_func=lambda c: c if c in ("Todos", "—") else f"{c} · {_titulo(c)}")

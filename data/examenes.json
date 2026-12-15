@@ -18,7 +18,8 @@
   },
   "segundo_ejercicio": {},
   "tercer_ejercicio": {},
-  "cuarto_ejercicio": {}
+  "cuarto_ejercicio": {},
+  "temario_actual": true
  },
  "2025": {
   "convocatoria": "Resolución de 10 de enero de 2025, de la Subsecretaría",
@@ -38,7 +39,8 @@
   },
   "segundo_ejercicio": {},
   "tercer_ejercicio": {},
-  "cuarto_ejercicio": {}
+  "cuarto_ejercicio": {},
+  "temario_actual": false
  },
  "2024": {
   "convocatoria": "Resolución de 23 de febrero de 2024, de la Subsecretaría",
@@ -59,7 +61,8 @@
   },
   "segundo_ejercicio": {},
   "tercer_ejercicio": {},
-  "cuarto_ejercicio": {}
+  "cuarto_ejercicio": {},
+  "temario_actual": false
  },
  "2022": {
   "convocatoria": "Resolución de 14 de septiembre de 2022, de la Subsecretaría",
@@ -81,7 +84,8 @@
   "cuarto_ejercicio": {
    "nota": "Formato anterior: 4 bloques comunes + 1 bloque de especialidad (Náutica, Máquinas o Radioelectrónica), 4 horas, máximo 30 puntos y mínimo 15.",
    "fecha": "Abril 2023"
-  }
+  },
+  "temario_actual": false
  },
  "2021": {
   "convocatoria": "Resolución de 16 de septiembre de 2021, de la Subsecretaría (acceso libre)",
@@ -104,7 +108,8 @@
   },
   "cuarto_ejercicio": {
    "nota": "Formato anterior: parte común de 5 bloques + 1 bloque de especialidad (Náutica, Radiocomunicaciones o Máquinas), 4 horas. Máximo 30 puntos, mínimo 15."
-  }
+  },
+  "temario_actual": false
  },
  "2020": {
   "convocatoria": "Resolución de 8 de junio de 2020, de la Subsecretaría (acceso libre)",
@@ -129,7 +134,8 @@
   },
   "cuarto_ejercicio": {
    "nota": "Formato anterior: parte común de 5 bloques + 1 bloque de especialidad (Náutica, Radiocomunicaciones o Máquinas), 4 horas. Máximo 30 puntos, mínimo 15."
-  }
+  },
+  "temario_actual": false
  },
  "2018": {
   "convocatoria": "Resolución de 22 de enero de 2019, de la Subsecretaría (OEP 2018, 15 plazas, acceso libre y promoción interna; BOE de 2 de febrero de 2019, corregida el 22 de marzo de 2019)",
@@ -155,7 +161,8 @@
   "cuarto_ejercicio": {
    "fecha": "Septiembre 2019",
    "nota": "Formato anterior: supuesto práctico con parte común y especialidad (Náutica, Máquinas o Radioelectrónica), hasta 4 horas, con documentación propia. Máximo 30 puntos, mínimo 15."
-  }
+  },
+  "temario_actual": false
  },
  "2017": {
   "convocatoria": "Resolución de 4 de diciembre de 2017, de la Subsecretaría (acceso libre y promoción interna)",
@@ -179,6 +186,7 @@
   },
   "cuarto_ejercicio": {
    "nota": "Formato anterior: supuesto práctico con parte común y especialidad (Náutica, Máquinas o Radioelectrónica), hasta 4 horas, con documentación propia. Máximo 30 puntos, mínimo 15."
-  }
+  },
+  "temario_actual": false
  }
 }

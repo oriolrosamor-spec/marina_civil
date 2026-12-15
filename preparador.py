@@ -24,7 +24,7 @@ DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Doming
 REPARTO_FASES = {"cero": (0.60, 0.25), "repaso": (0.40, 0.40)}  # 1.ª vuelta, 2.ª vuelta; el resto, simulacros
 NOTA_TEMA_OK = 12  # sobre 20, para dar por bueno el test de un tema en el día
 ETIQUETA_SIMULACRO = "Simulacro"
-ETIQUETA_OFICIALES = "Oficiales del día"
+ETIQUETA_OFICIALES = "Preguntas del día"
 
 
 # ====================================================================== capitanito
@@ -259,10 +259,22 @@ def _nombre(cod):
 
 
 # ====================================================================== simulacros
+def _anios_temario_actual():
+    """Convocatorias cuyo examen es del temario vigente (las demás solo cuentan para estadísticas)."""
+    ruta = BASE_DIR / "data" / "examenes.json"
+    meta = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+    return {a for a, m in meta.items() if m.get("temario_actual")}
+
+
 @st.cache_data(ttl=600)
 def _bolsas():
-    """Preguntas disponibles por tema: {codigo: [(ruta_csv, id), ...]} de los bancos y de los exámenes oficiales."""
+    """Preguntas para practicar por tema: {codigo: [(ruta_csv, id, origen), ...]}.
+
+    Solo material del temario vigente: nuestros bancos (hechos sobre la norma actual) y los
+    exámenes oficiales del mismo temario. Los exámenes antiguos solo sirven para estadísticas.
+    """
     bolsas = {}
+    vigentes = _anios_temario_actual()
     for (tipo, cod), mats in inventario().items():
         for ruta in mats.get("tests", []):
             try:
@@ -273,6 +285,8 @@ def _bolsas():
                 if isinstance(texto, str):
                     bolsas.setdefault(cod, []).append((str(ruta), id_pregunta(texto), "propia"))
     for ruta in sorted((MAT_DIR / "examenes").glob("*/EX*_1_Test.csv")):
+        if ruta.parent.name not in vigentes:
+            continue
         df = pd.read_csv(ruta, encoding="utf-8-sig", dtype=str)
         for _, f in df.iterrows():
             if isinstance(f.get("tema"), str) and f["tema"]:
@@ -282,7 +296,7 @@ def _bolsas():
 
 def _generar_simulacro(semilla, pesos):
     """25 comunes + 75 específicas, como mucho una o dos por tema y en el orden del temario.
-    La mitad aproximada de las preguntas sale de exámenes oficiales."""
+    Cuando el tema tiene preguntas del examen oficial del temario vigente, la mitad aproximada sale de ahí."""
     rnd = random.Random(semilla)
     bolsas = _bolsas()
     elegidas = []
@@ -324,14 +338,17 @@ def _generar_simulacro(semilla, pesos):
 
 
 def _oficiales_del_dia(estado, hoy, n=10):
-    """Preguntas oficiales de temas ya trabajados (o, si no hay, de los más preguntados)."""
+    """Preguntas tipo examen de los temas ya trabajados (o, si no hay, de los que más caen):
+    primero las del examen oficial del temario vigente y después de nuestros bancos."""
     bolsas = _bolsas()
     trabajados = [c for c, e in estado.items() if e["notas"] or e["estudiado"]]
-    base = trabajados or ["C001", "C004", "E003", "E004", "E046", "E101"]
-    pool = [b for c in base for b in bolsas.get(c, []) if b[2] == "oficial"]
+    base = trabajados or ["C001", "C004", "E001", "E003", "E004", "E046"]
     rnd = random.Random(hoy.isoformat())
+    ofi = [b for c in base for b in bolsas.get(c, []) if b[2] == "oficial"]
+    pro = [b for c in base for b in bolsas.get(c, []) if b[2] == "propia"]
+    pool = rnd.sample(ofi, len(ofi))[: n // 2] + rnd.sample(pro, len(pro))
     vistos, salida = set(), []
-    for b in rnd.sample(pool, len(pool)):
+    for b in pool:
         if b[1] not in vistos:
             vistos.add(b[1])
             salida.append(b)
@@ -576,8 +593,9 @@ def _pestana_hoy(hoy, tareas, estado, tests_hoy, fallos, plan, ir_a_tema):
         hecho = any(r.get("tema") == "Repaso de fallos" for r in tests_hoy)
         _meta(hecho, f"Repasa tus fallos ({len(fallos)} pendientes)", "En «Tests y repaso» → «Repasar mis fallos».")
     hecho_of = any(r.get("tema") == ETIQUETA_OFICIALES for r in tests_hoy)
-    _meta(hecho_of, "10 preguntas de exámenes oficiales", "Aquí debajo: cambian cada día.")
-    with st.expander("Preguntas oficiales del día", expanded=not hecho_of):
+    _meta(hecho_of, "10 preguntas tipo examen de tus temas",
+          "Aquí debajo: del examen oficial de 2026 (mismo temario) y de nuestros bancos. Cambian cada día.")
+    with st.expander("Preguntas del día", expanded=not hecho_of):
         rutas, ids = _oficiales_del_dia(estado, hoy)
         if ids:
             renderizar_test(rutas, key=f"ofi_{hoy.isoformat()}", etiqueta=ETIQUETA_OFICIALES, orden_fijo=ids)
@@ -655,7 +673,8 @@ def _pestana_como_vamos(estado, pesos, nota_est, cortes, historial, fallos):
 def _pestana_simulacros(hoy, pesos, historial):
     st.markdown("Simulacro con el formato real del 1.er ejercicio: **25 preguntas comunes y 75 específicas**, "
                 "repartidas por el temario como hace el Tribunal (más peso a los temas que más pregunta), en orden "
-                "de temario y mezclando preguntas de exámenes oficiales y de nuestros bancos. 3 horas; cada error resta 1/3.")
+                "de temario. Solo material del temario vigente: nuestros bancos y el examen oficial de 2026. "
+                "3 horas; cada error resta 1/3.")
     clave = "prep_sim_semilla"
     if st.button("Generar un simulacro nuevo", type="primary", icon=":material/casino:"):
         st.session_state[clave] = random.randrange(10**9)
