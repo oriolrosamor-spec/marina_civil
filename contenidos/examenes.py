@@ -29,6 +29,8 @@ def generar(anio):
         w = csv.writer(f, quoting=csv.QUOTE_ALL)
         w.writerow(["pregunta", "opcion_a", "opcion_b", "opcion_c", "opcion_d", "correcta", "explicacion", "numero", "tema"])
         for p in datos["preguntas"]:
+            if p.get("anulada"):
+                continue  # anulada por el Tribunal: no tiene respuesta correcta
             expl = p.get("explicacion") or ""
             fuente = f"Examen {anio}, pregunta {p['n']}. Respuesta según la plantilla {plantilla} del Tribunal."
             if p.get("tema"):

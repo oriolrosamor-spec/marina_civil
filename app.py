@@ -412,6 +412,11 @@ def _pestana_test(anio, info, docs):
                    + (f" {info['aprobados_nota'][0].upper()}{info['aprobados_nota'][1:]}." if info.get("aprobados_nota") else ""))
     if info.get("plantilla") == "provisional":
         st.warning("Este año solo disponemos de la plantilla provisional del Tribunal: alguna respuesta pudo cambiar tras las alegaciones.")
+    if info.get("anuladas"):
+        st.caption("Pregunta(s) anulada(s) por el Tribunal, que no se incluyen en el test: "
+                   + ", ".join(str(n) for n in info["anuladas"]) + ".")
+    if info.get("nota_ocr"):
+        st.caption(info["nota_ocr"])
     csvs = [d for d in docs if d.name == f"EX{anio}_1_Test.csv"]
     if csvs:
         with st.container(border=True):

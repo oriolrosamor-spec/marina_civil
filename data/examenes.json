@@ -81,5 +81,103 @@
   "cuarto_ejercicio": {
    "nota": "Formato anterior: 4 bloques comunes + 1 bloque de especialidad (Náutica, Máquinas o Radioelectrónica), 4 horas, máximo 30 puntos y mínimo 15."
   }
+ },
+ "2021": {
+  "convocatoria": "Resolución de 16 de septiembre de 2021, de la Subsecretaría (acceso libre)",
+  "temario": "Temario anterior: 20 preguntas del epígrafe I (Administración) y 80 del epígrafe II (Administración Marítima).",
+  "primer_ejercicio": {
+   "fecha": "Diciembre 2021",
+   "comunes": 20,
+   "especificas": 80,
+   "plantilla": "provisional",
+   "anuladas": [],
+   "aprobados": null,
+   "presentados": null,
+   "corte": "Máximo 20 puntos, mínimo 10 (equivale a 50 puntos directos sobre 100)"
+  },
+  "segundo_ejercicio": {
+   "nota": "Formato anterior: Parte A escrita (traducción inglés-castellano y redacción en inglés, 30 min cada una, sin diccionario) y Parte B oral (lectura y 10 min de preguntas). Máximo 20 puntos, mínimo 10. Texto de 2021: guía consolidada de la OMI sobre instalaciones portuarias de recepción (MARPOL)."
+  },
+  "tercer_ejercicio": {
+   "nota": "Formato anterior: exposición oral de 3 temas (1 de 2 sacados del epígrafe I y 2 de 4 del epígrafe II), 30 min más 15 min de preguntas del Tribunal. Máximo 30 puntos, mínimo 15."
+  },
+  "cuarto_ejercicio": {
+   "nota": "Formato anterior: parte común de 5 bloques + 1 bloque de especialidad (Náutica, Radiocomunicaciones o Máquinas), 4 horas. Máximo 30 puntos, mínimo 15."
+  }
+ },
+ "2020": {
+  "convocatoria": "Resolución de 8 de junio de 2020, de la Subsecretaría (acceso libre)",
+  "temario": "Temario anterior: 20 preguntas del epígrafe I (Administración) y 80 del epígrafe II (Administración Marítima).",
+  "primer_ejercicio": {
+   "fecha": "Octubre 2020",
+   "comunes": 20,
+   "especificas": 80,
+   "plantilla": "definitiva",
+   "anuladas": [
+    51
+   ],
+   "aprobados": null,
+   "presentados": null,
+   "corte": "Máximo 20 puntos, mínimo 10 (equivale a 50 puntos directos sobre 100)"
+  },
+  "segundo_ejercicio": {
+   "nota": "Formato anterior: Parte A escrita (traducción inglés-castellano y redacción en inglés, 30 min cada una, sin diccionario) y Parte B oral (lectura y 10 min de preguntas). Máximo 20 puntos, mínimo 10. Texto de 2020: declaración conjunta sobre la gente de mar como trabajadores esenciales (COVID-19)."
+  },
+  "tercer_ejercicio": {
+   "nota": "Formato anterior: exposición oral de 3 temas (1 de 2 sacados del epígrafe I y 2 de 4 del epígrafe II), 30 min más 15 min de preguntas del Tribunal. Máximo 30 puntos, mínimo 15."
+  },
+  "cuarto_ejercicio": {
+   "nota": "Formato anterior: parte común de 5 bloques + 1 bloque de especialidad (Náutica, Radiocomunicaciones o Máquinas), 4 horas. Máximo 30 puntos, mínimo 15."
+  }
+ },
+ "2018": {
+  "convocatoria": "Resolución de 22 de enero de 2019, de la Subsecretaría (OEP 2018, 15 plazas, acceso libre y promoción interna; BOE de 2 de febrero de 2019, corregida el 22 de marzo de 2019)",
+  "temario": "Temario anterior: 20 preguntas del epígrafe I (Administración) y 80 del epígrafe II (Administración Marítima).",
+  "primer_ejercicio": {
+   "fecha": "Mayo 2019",
+   "comunes": 20,
+   "especificas": 80,
+   "plantilla": "definitiva",
+   "anuladas": [
+    13
+   ],
+   "aprobados": null,
+   "presentados": null,
+   "corte": "Máximo 20 puntos, mínimo 10 (equivale a 50 puntos directos sobre 100)"
+  },
+  "segundo_ejercicio": {
+   "nota": "Formato anterior: Parte A escrita (traducción inglés-castellano y redacción en inglés, 30 min cada una, sin diccionario) y Parte B oral (lectura y 10 min de preguntas). Máximo 20 puntos, mínimo 10. Texto de traducción: lecciones aprendidas de un abordaje con niebla."
+  },
+  "tercer_ejercicio": {
+   "nota": "Formato anterior: exposición oral de 3 temas (1 de 2 sacados del epígrafe I y 2 de 4 del epígrafe II), 30 min más 15 min de preguntas del Tribunal. Máximo 30 puntos, mínimo 15."
+  },
+  "cuarto_ejercicio": {
+   "fecha": "Septiembre 2019",
+   "nota": "Formato anterior: supuesto práctico con parte común y especialidad (Náutica, Máquinas o Radioelectrónica), hasta 4 horas, con documentación propia. Máximo 30 puntos, mínimo 15."
+  }
+ },
+ "2017": {
+  "convocatoria": "Resolución de 4 de diciembre de 2017, de la Subsecretaría (acceso libre y promoción interna)",
+  "temario": "Temario anterior: 20 preguntas del epígrafe I (Administración) y 80 del epígrafe II (Administración Marítima).",
+  "primer_ejercicio": {
+   "fecha": "Abril 2018",
+   "comunes": 20,
+   "especificas": 80,
+   "plantilla": "definitiva",
+   "anuladas": [],
+   "aprobados": null,
+   "presentados": null,
+   "corte": "Máximo 20 puntos, mínimo 10 (equivale a 50 puntos directos sobre 100)",
+   "nota_ocr": "El cuestionario original es un escaneo: el texto del test se ha obtenido por OCR y revisado."
+  },
+  "segundo_ejercicio": {
+   "nota": "Formato anterior: Parte A escrita (traducción inglés-castellano y redacción en inglés, 30 min cada una, sin diccionario) y Parte B oral (lectura y 10 min de preguntas). Máximo 20 puntos, mínimo 10. Textos de 2017: traducción sobre la contribución de la OMI al desarrollo marítimo sostenible y redacción «Marine casualties and marine incidents»."
+  },
+  "tercer_ejercicio": {
+   "nota": "Formato anterior: exposición oral de 3 temas (1 de 2 sacados del epígrafe I y 2 de 4 del epígrafe II), 30 min más 15 min de preguntas del Tribunal. Máximo 30 puntos, mínimo 15."
+  },
+  "cuarto_ejercicio": {
+   "nota": "Formato anterior: supuesto práctico con parte común y especialidad (Náutica, Máquinas o Radioelectrónica), hasta 4 horas, con documentación propia. Máximo 30 puntos, mínimo 15."
+  }
  }
 }
