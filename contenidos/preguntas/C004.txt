@@ -1,366 +1,367 @@
 # C004 · La Administración General del Estado
-# Fuentes: CE (arts. 97, 103 y 154), Ley 40/2015 (Título I) y Ley 50/1997 consolidadas, TRLPEMM y resumen C004.
+# Fuentes: CE (arts. 97, 98, 103 y 154), Ley 40/2015 (Título I) y Ley 50/1997 consolidadas, TRLPEMM y resumen C004.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 
-P: ¿Qué principios enumera el artículo 103.1 CE para la actuación de la Administración Pública?
-+ Eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho
-- Legalidad, publicidad, igualdad, mérito y capacidad
-- Autonomía, solidaridad, unidad y lealtad institucional
-- Eficiencia, transparencia, participación y rendición de cuentas
-E: Art. 103.1 CE: la Administración sirve con objetividad los intereses generales.
+P: De acuerdo con el artículo 103.1 de la Constitución Española, ¿con qué principios actúa la Administración Pública?
++ Eficacia, jerarquía, descentralización, desconcentración y coordinación
+- Legalidad, publicidad, igualdad, mérito, capacidad y transparencia
+- Autonomía, solidaridad, unidad, lealtad institucional y cooperación
+- Eficiencia, transparencia, participación, simplicidad y rendición de cuentas
+E: Art. 103.1 CE: la Administración sirve con objetividad los intereses generales y actúa de acuerdo con esos principios, con sometimiento pleno a la ley y al Derecho.
 
-P: ¿Qué ley regula hoy la organización y funcionamiento de la Administración General del Estado?
-+ La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-- La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común
-- La Ley 6/1997, de Organización y Funcionamiento de la Administración General del Estado
-- La Ley 50/1997, del Gobierno, en exclusiva
-E: La Ley 40/2015 derogó la Ley 6/1997 (LOFAGE) y regula la AGE en su Título I.
+P: ¿Qué norma derogó la Ley 6/1997, de Organización y Funcionamiento de la Administración General del Estado (LOFAGE)?
++ La Ley 40/2015, de Régimen Jurídico del Sector Público
+- La Ley 39/2015, del Procedimiento Administrativo Común
+- La Ley 50/1997, del Gobierno, en su redacción de 2015
+- El Real Decreto Legislativo 5/2015, del Empleado Público
+E: La Ley 40/2015 derogó la LOFAGE y regula hoy la AGE en su Título I.
 
-P: ¿Con qué tipo de personalidad jurídica actúa la Administración General del Estado?
+P: De acuerdo con el artículo 3.4 de la Ley 40/2015, ¿con qué personalidad jurídica actúa cada Administración Pública?
 + Con personalidad jurídica única
+- Con una personalidad por cada Ministerio
 - Sin personalidad jurídica propia
-- Con una personalidad jurídica distinta para cada Ministerio
-- Con personalidad jurídica compartida con el Gobierno
-E: Art. 3.4 de la Ley 40/2015: cada Administración actúa para cumplir sus fines con personalidad jurídica única.
+- Con personalidad compartida con el Gobierno
+E: Art. 3.4 de la Ley 40/2015: cada una de las Administraciones Públicas actúa para el cumplimiento de sus fines con personalidad jurídica única.
 
-P: ¿En qué dos ámbitos se organiza la Administración General del Estado según la Ley 40/2015?
-+ La organización central y la organización territorial, además de la Administración en el exterior
-- La Administración consultiva y la Administración activa
-- La Administración institucional y la corporativa
-- Los servicios integrados y los no integrados, exclusivamente
+P: De acuerdo con el artículo 55 de la Ley 40/2015, ¿cómo se estructura la Administración General del Estado?
++ En organización central, organización territorial y Administración en el exterior
+- En Administración activa, Administración consultiva y Administración de control
+- En Administración institucional, Administración corporativa y Administración local
+- En servicios integrados, servicios no integrados y servicios comunes del Departamento
 E: Art. 55 de la Ley 40/2015.
 
-P: ¿Qué órganos son órganos superiores de la organización central de la AGE?
+P: De acuerdo con el artículo 55.3 de la Ley 40/2015, ¿qué órganos son órganos superiores de la organización central?
 + Los Ministros y los Secretarios de Estado
 - Los Subsecretarios y los Secretarios generales
 - Los Directores generales y los Subdirectores generales
 - El Presidente del Gobierno y los Delegados del Gobierno
-E: Art. 55.3 de la Ley 40/2015.
+E: Art. 55.3.a) de la Ley 40/2015.
 
-P: ¿Cuál de estos es un órgano directivo y no superior de la organización central?
+P: De acuerdo con el artículo 55.3.b) de la Ley 40/2015, ¿cuál de estos es un órgano directivo de la organización central?
 + El Subsecretario
 - El Ministro
 - El Secretario de Estado
-- El Presidente del Gobierno
-E: Art. 55.3 de la Ley 40/2015. Son órganos directivos los Subsecretarios y Secretarios generales, los Secretarios generales técnicos y Directores generales, y los Subdirectores generales.
+- El Vicepresidente del Gobierno
+E: Art. 55.3.b): son órganos directivos los Subsecretarios y Secretarios generales, los Secretarios generales técnicos y Directores generales, y los Subdirectores generales. (Pregunta muy similar en el examen de 2025.)
 
-P: En la organización territorial de la AGE, ¿qué órganos tienen la consideración de órganos directivos?
-+ Los Delegados del Gobierno en las Comunidades Autónomas y los Subdelegados del Gobierno en las provincias
-- Los Directores insulares y los jefes de las Capitanías Marítimas
-- Los Ministros y los Delegados del Gobierno
-- Los Presidentes de las Comunidades Autónomas
+P: De acuerdo con el artículo 55.4 de la Ley 40/2015, ¿qué órganos directivos existen en la organización territorial de la AGE?
++ Los Delegados del Gobierno en las Comunidades Autónomas y los Subdelegados en las provincias
+- Los Directores insulares y los Capitanes Marítimos de cada puerto de interés general
+- Los Ministros y los Delegados del Gobierno en las Comunidades Autónomas
+- Los Presidentes de las Comunidades Autónomas y los Subdelegados en las provincias
 E: Art. 55.4 de la Ley 40/2015. Los Delegados tienen rango de Subsecretario y los Subdelegados, de Subdirector general.
 
-P: ¿Quién crea, modifica y suprime los Ministerios?
-+ El Presidente del Gobierno, mediante real decreto
-- El Consejo de Ministros, mediante real decreto
-- Las Cortes Generales, mediante ley
-- Cada Ministro, mediante orden ministerial
+P: De acuerdo con el artículo 57.3 de la Ley 40/2015, ¿cómo se crean, modifican y suprimen los Ministerios?
++ Por real decreto del Presidente del Gobierno
+- Por real decreto del Consejo de Ministros
+- Por ley ordinaria de las Cortes Generales
+- Por orden del Ministro de Hacienda
 E: Art. 57.3 de la Ley 40/2015 y art. 2.2.j) de la Ley 50/1997.
 
-P: ¿Cómo se crean, modifican y suprimen las Direcciones generales y las Subdirecciones generales de un Ministerio?
-+ Por real decreto del Consejo de Ministros, a iniciativa del Ministro interesado y a propuesta del Ministro competente en organización administrativa
-- Por orden del propio Ministro
+P: De acuerdo con el artículo 59.1 de la Ley 40/2015, ¿cómo se crean las Direcciones generales y las Subdirecciones generales?
++ Por real decreto del Consejo de Ministros
 - Por real decreto del Presidente del Gobierno
-- Por ley de las Cortes Generales
-E: Art. 59.1 de la Ley 40/2015. Los órganos de nivel inferior a Subdirección general se crean por orden del Ministro, previa autorización (art. 59.2).
+- Por orden del Ministro del Departamento
+- Por resolución del Subsecretario del Departamento
+E: Art. 59.1: real decreto del Consejo de Ministros, a iniciativa del Ministro interesado y a propuesta del Ministro competente en organización administrativa. Los órganos inferiores a Subdirección general se crean por orden ministerial, previa autorización (art. 59.2).
 
-P: ¿Quién es el superior jerárquico directo de los Secretarios de Estado?
-+ El Ministro
+P: De acuerdo con el artículo 61 de la Ley 40/2015, ¿quién es el superior jerárquico directo de los Secretarios de Estado?
++ El Ministro del Departamento
 - El Presidente del Gobierno
-- El Subsecretario
+- El Subsecretario del Departamento
 - El Vicepresidente del Gobierno
 E: Art. 61 de la Ley 40/2015: el Ministro es jefe superior del Departamento y superior jerárquico directo de los Secretarios de Estado.
 
-P: ¿Cuál de estas funciones corresponde al Ministro como titular del Departamento?
-+ Ejercer la potestad reglamentaria en las materias propias de su Departamento
+P: De acuerdo con el artículo 61 de la Ley 40/2015, ¿cuál de estas funciones corresponde al Ministro?
++ Ejercer la potestad reglamentaria en las materias de su Departamento
 - Ostentar la representación ordinaria del Ministerio
-- Dirigir los servicios comunes del Ministerio
-- Tramitar los recursos contra actos del Departamento
-E: Art. 61 de la Ley 40/2015 y art. 4 de la Ley 50/1997. La representación ordinaria y los servicios comunes corresponden al Subsecretario.
+- Dirigir y coordinar los servicios comunes del Ministerio
+- Tramitar y proponer la resolución de los recursos administrativos
+E: Art. 61 de la Ley 40/2015 y art. 4 de la Ley 50/1997. La representación ordinaria y los servicios comunes corresponden al Subsecretario (art. 63); los recursos, a la Secretaría General Técnica.
 
-P: ¿Qué órgano es directamente responsable de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento?
+P: De acuerdo con el artículo 62 de la Ley 40/2015, ¿qué órgano es directamente responsable de la ejecución de la acción del Gobierno en un sector de actividad específica?
 + El Secretario de Estado
 - El Subsecretario
 - El Secretario general técnico
 - El Director general
 E: Art. 62 de la Ley 40/2015.
 
-P: ¿Quién ostenta la representación ordinaria del Ministerio y dirige sus servicios comunes?
+P: De acuerdo con el artículo 63 de la Ley 40/2015, ¿quién ostenta la representación ordinaria del Ministerio y dirige sus servicios comunes?
 + El Subsecretario
 - El Secretario de Estado
 - El Ministro
 - El Secretario general técnico
-E: Art. 63 de la Ley 40/2015.
+E: Art. 63.1 de la Ley 40/2015.
 
-P: ¿Cómo se nombra a los Subsecretarios?
-+ Por real decreto del Consejo de Ministros, a propuesta del Ministro, entre funcionarios de carrera del Subgrupo A1
-- Por orden ministerial, entre cualquier persona con titulación superior
+P: De acuerdo con el artículo 63.2 de la Ley 40/2015, ¿cómo se nombra a los Subsecretarios?
++ Por real decreto del Consejo de Ministros, entre funcionarios del Subgrupo A1
+- Por orden del Ministro, entre personas con titulación universitaria superior
 - Por real decreto del Presidente del Gobierno, por libre designación sin requisitos
-- Mediante concurso de méritos entre funcionarios del Subgrupo A2
-E: Art. 63.2 de la Ley 40/2015.
+- Por concurso de méritos entre funcionarios de los Subgrupos A1 y A2
+E: Art. 63.2: real decreto del Consejo de Ministros, a propuesta del titular del Ministerio, entre funcionarios de carrera del Subgrupo A1.
 
-P: ¿De qué órgano depende la Secretaría General Técnica?
+P: De acuerdo con el artículo 65 de la Ley 40/2015, ¿de qué órgano dependen los Secretarios generales técnicos?
 + Del Subsecretario
 - Del Secretario de Estado
 - Directamente del Ministro
-- Del Director general de servicios
-E: Art. 65 de la Ley 40/2015. Los Secretarios generales técnicos tienen categoría de Director general.
+- Del Director general de Servicios
+E: Art. 65.1 de la Ley 40/2015. Tienen categoría de Director general.
 
-P: ¿Qué funciones corresponden típicamente a la Secretaría General Técnica?
-+ Las relativas a la producción normativa, la asistencia jurídica, los informes, las publicaciones y la tramitación de recursos
-- La dirección de la política sectorial del Departamento
-- La representación del Gobierno en las Comunidades Autónomas
-- La gestión de los puertos de interés general
-E: Art. 65 de la Ley 40/2015.
+P: De acuerdo con el artículo 65 de la Ley 40/2015, ¿qué funciones corresponden a los Secretarios generales técnicos?
++ Producción normativa, asistencia jurídica y publicaciones
+- Dirección de la política sectorial del Departamento
+- Representación del Gobierno en cada Comunidad Autónoma
+- Gestión económica y patrimonial de los puertos estatales
+E: Art. 65.1 de la Ley 40/2015: competencias sobre producción normativa, asistencia jurídica y publicaciones, además de las que les atribuya el real decreto de estructura.
 
-P: ¿Qué rango tienen los Secretarios generales de un Ministerio?
+P: De acuerdo con el artículo 64 de la Ley 40/2015, ¿qué rango tienen los Secretarios generales?
 + Rango de Subsecretario
 - Rango de Secretario de Estado
 - Rango de Director general
 - Rango de Subdirector general
-E: Art. 64 de la Ley 40/2015.
+E: Art. 64.2 de la Ley 40/2015.
 
-P: ¿Entre quiénes se nombra, como regla general, a los Directores generales?
-+ Entre funcionarios de carrera del Subgrupo A1, salvo que el real decreto de estructura permita, motivadamente, otro perfil
-- Entre cualquier ciudadano mayor de edad
-- Entre los Subdirectores generales con más antigüedad
-- Entre los miembros de las Cortes Generales
-E: Art. 66.2 de la Ley 40/2015. Se nombran por real decreto del Consejo de Ministros.
+P: De acuerdo con el artículo 66.2 de la Ley 40/2015, ¿entre quiénes se nombra, como regla general, a los Directores generales?
++ Entre funcionarios de carrera del Subgrupo A1
+- Entre los Subdirectores generales más antiguos
+- Entre cualquier ciudadano con titulación superior
+- Entre funcionarios de los Subgrupos A1 y A2
+E: Art. 66.2: nombrados por real decreto del Consejo de Ministros entre funcionarios de carrera A1, salvo que el real decreto de estructura permita motivadamente otro perfil.
 
-P: ¿Quién nombra a los Subdirectores generales?
-+ El Ministro o el Secretario de Estado del que dependan, entre funcionarios de carrera del Subgrupo A1
-- El Consejo de Ministros, por real decreto
-- El Presidente del Gobierno
-- El Subsecretario, por concurso abierto
-E: Art. 67.2 de la Ley 40/2015.
+P: De acuerdo con el artículo 67.2 de la Ley 40/2015, ¿quién nombra a los Subdirectores generales?
++ El Ministro o el Secretario de Estado del que dependan
+- El Consejo de Ministros, mediante real decreto
+- El Presidente del Gobierno, a propuesta del Ministro
+- El Subsecretario, mediante concurso de méritos
+E: Art. 67.2: se nombran y cesan por el Ministro o el Secretario de Estado del que dependan, entre funcionarios de carrera del Subgrupo A1.
 
-P: ¿Qué órganos son responsables inmediatos de la ejecución de los proyectos, objetivos o actividades asignados dentro de una Dirección general?
+P: De acuerdo con el artículo 67.1 de la Ley 40/2015, ¿qué órganos son responsables inmediatos de la ejecución de los proyectos de una Dirección general?
 + Los Subdirectores generales
 - Los Directores generales
 - Los Secretarios generales técnicos
-- Los jefes de negociado
+- Los jefes de servicio
 E: Art. 67.1 de la Ley 40/2015.
 
-P: Según la Ley 40/2015, ¿qué criterio rige el nombramiento de los titulares de los órganos directivos?
-+ La competencia profesional y la experiencia
-- La confianza política exclusivamente
-- La antigüedad en el Cuerpo
-- El sorteo entre funcionarios A1
+P: De acuerdo con el artículo 55.6 de la Ley 40/2015, ¿con qué criterio se nombra a los titulares de los órganos directivos?
++ Competencia profesional y experiencia
+- Confianza política del Ministro
+- Antigüedad en el Cuerpo de origen
+- Méritos académicos y de investigación
 E: Art. 55.6 de la Ley 40/2015.
 
-P: ¿Cuál de estas es una característica de la competencia de los órganos administrativos según la Ley 40/2015?
-+ Es irrenunciable y se ejerce por los órganos que la tengan atribuida como propia, salvo delegación o avocación
-- Es renunciable con autorización del superior jerárquico
-- Puede transferirse libremente entre órganos de distintas Administraciones
-- Se presume en favor del órgano de menor rango
-E: Art. 8.1 de la Ley 40/2015.
+P: De acuerdo con el artículo 8.1 de la Ley 40/2015, ¿cómo es la competencia de los órganos administrativos?
++ Irrenunciable, salvo delegación o avocación
+- Renunciable con autorización del superior
+- Transferible entre órganos de cualquier Administración
+- Presunta en favor del órgano de menor rango
+E: Art. 8.1 de la Ley 40/2015: la competencia es irrenunciable y se ejerce por los órganos que la tengan atribuida como propia, salvo delegación o avocación.
 
-P: ¿Qué técnica permite a un órgano superior asumir el conocimiento de un asunto que corresponde a un órgano dependiente?
+P: De acuerdo con el artículo 10 de la Ley 40/2015, ¿qué técnica permite a un órgano superior asumir un asunto de un órgano dependiente?
 + La avocación
 - La delegación de competencias
 - La encomienda de gestión
 - La suplencia
 E: Art. 10 de la Ley 40/2015: se acuerda motivadamente y se notifica a los interesados.
 
-P: ¿Supone cesión de la titularidad de la competencia la encomienda de gestión?
-+ No; solo se encargan actividades de carácter material o técnico, y la competencia sigue en el órgano encomendante
-- Sí, siempre
-- Sí, si se formaliza por real decreto
-- Solo cuando se hace a favor de otra Administración
-E: Art. 11 de la Ley 40/2015.
+P: De acuerdo con el artículo 11 de la Ley 40/2015, ¿supone la encomienda de gestión cesión de la titularidad de la competencia?
++ No; solo se encargan actividades materiales o técnicas
+- Sí, siempre que se publique en el Boletín Oficial
+- Sí, cuando se formaliza mediante real decreto
+- Solo si se hace a favor de otra Administración
+E: Art. 11.2 de la Ley 40/2015: no supone cesión de la titularidad ni de los elementos sustantivos de su ejercicio.
 
-P: ¿Qué figura permite que, en caso de vacante, ausencia o enfermedad, el titular de un órgano sea sustituido temporalmente?
+P: De acuerdo con el artículo 13 de la Ley 40/2015, ¿qué figura cubre la vacante, ausencia o enfermedad del titular de un órgano?
 + La suplencia
 - La avocación
 - La delegación de firma
 - La encomienda de gestión
-E: Art. 13 de la Ley 40/2015: no implica alteración de la competencia.
+E: Art. 13 de la Ley 40/2015: la suplencia no implica alteración de la competencia.
 
-P: ¿Qué requisito de quórum exige, como regla general, la constitución válida de un órgano colegiado?
-+ La presencia del Presidente y del Secretario, o de quienes los sustituyan, y de la mitad, al menos, de sus miembros
-- La presencia de dos tercios de sus miembros
-- La presencia de todos sus miembros
-- Solo la presencia del Presidente
-E: Art. 17.2 de la Ley 40/2015.
+P: De acuerdo con el artículo 12 de la Ley 40/2015, ¿qué figura permite delegar la firma de resoluciones sin alterar la competencia?
++ La delegación de firma
+- La delegación de competencias
+- La avocación
+- La suplencia
+E: Art. 12 de la Ley 40/2015: las resoluciones indican esta circunstancia y la autoridad de procedencia.
 
-P: ¿Cómo se adoptan los acuerdos en los órganos colegiados, como regla general?
+P: De acuerdo con el artículo 9.2.c) de la Ley 40/2015, ¿puede delegarse la resolución de recursos en el órgano que dictó el acto recurrido?
++ No, está expresamente prohibido
+- Sí, con autorización del Ministro
+- Sí, salvo en el recurso extraordinario de revisión
+- Solo en los recursos de alzada
+E: Art. 9.2.c) de la Ley 40/2015.
+
+P: De acuerdo con el artículo 17.2 de la Ley 40/2015, ¿qué quórum exige la constitución válida de un órgano colegiado?
++ Presidente, Secretario y la mitad, al menos, de sus miembros
+- Presidente y dos tercios, al menos, de sus miembros
+- La totalidad de sus miembros, presentes o representados
+- Presidente, Secretario y un tercio de sus miembros
+E: Art. 17.2 de la Ley 40/2015 (o quienes sustituyan a Presidente y Secretario).
+
+P: De acuerdo con el artículo 17.5 de la Ley 40/2015, ¿cómo se adoptan, como regla general, los acuerdos de los órganos colegiados?
 + Por mayoría de votos
 - Por unanimidad
 - Por mayoría de dos tercios
-- Por decisión del Presidente oído el Secretario
+- Por mayoría absoluta de miembros
 E: Art. 17.5 de la Ley 40/2015. El Presidente dirime los empates con su voto de calidad, salvo en los colegiados de representación de intereses.
 
-P: ¿Qué artículo de la Constitución prevé la figura del Delegado del Gobierno en las Comunidades Autónomas?
+P: ¿Qué artículo de la Constitución Española prevé la figura del Delegado nombrado por el Gobierno en cada Comunidad Autónoma?
 + El artículo 154
 - El artículo 97
 - El artículo 103
 - El artículo 141
 E: Art. 154 CE: el Delegado dirige la Administración del Estado en el territorio de la Comunidad y la coordina, cuando proceda, con la autonómica.
 
-P: ¿Cómo se nombra a los Delegados del Gobierno?
-+ Por real decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno
-- Por el Presidente de la Comunidad Autónoma
-- Por orden del Ministro de Política Territorial
-- Por elección de la Asamblea Legislativa autonómica
+P: De acuerdo con el artículo 72.4 de la Ley 40/2015, ¿cómo se nombra a los Delegados del Gobierno?
++ Por real decreto del Consejo de Ministros, a propuesta del Presidente
+- Por decreto del Presidente de la Comunidad Autónoma correspondiente
+- Por orden del Ministro de Política Territorial, oída la Comunidad
+- Por elección de la Asamblea Legislativa de la Comunidad Autónoma
 E: Art. 72.4 de la Ley 40/2015.
 
-P: ¿Qué rango tienen los Delegados del Gobierno?
+P: De acuerdo con el artículo 72.3 de la Ley 40/2015, ¿qué rango tienen los Delegados del Gobierno?
 + Rango de Subsecretario
 - Rango de Ministro
 - Rango de Secretario de Estado
 - Rango de Director general
 E: Art. 72.3 de la Ley 40/2015.
 
-P: ¿Cuál de estas funciones corresponde al Delegado del Gobierno?
-+ Proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana a través de las Fuerzas y Cuerpos de Seguridad del Estado
-- Aprobar las leyes autonómicas
-- Nombrar a los consejeros autonómicos
+P: De acuerdo con el artículo 73 de la Ley 40/2015, ¿cuál de estas funciones corresponde al Delegado del Gobierno?
++ Proteger los derechos y garantizar la seguridad ciudadana
+- Aprobar los reglamentos de la Comunidad Autónoma
+- Nombrar a los consejeros del Gobierno autonómico
 - Dirigir la Administración de la Comunidad Autónoma
-E: Art. 73 de la Ley 40/2015.
+E: Art. 73 de la Ley 40/2015: protege el libre ejercicio de los derechos y libertades y garantiza la seguridad ciudadana a través de los Subdelegados y las Fuerzas y Cuerpos de Seguridad del Estado.
 
-P: ¿Cuál es la dependencia de los Delegados del Gobierno?
-+ Orgánica del Presidente del Gobierno y funcional del Ministerio competente por razón de la materia
-- Orgánica y funcional del Ministerio del Interior
-- Orgánica del Presidente de la Comunidad Autónoma
-- Orgánica y funcional del Ministerio de Hacienda
-E: Art. 72.3 de la Ley 40/2015, texto consolidado. Las Delegaciones como órganos están adscritas al Ministerio competente en organización territorial (art. 69.3).
+P: De acuerdo con el artículo 72.3 de la Ley 40/2015, ¿de quién dependen los Delegados del Gobierno?
++ Orgánicamente del Presidente del Gobierno; funcionalmente, del Ministerio competente
+- Orgánica y funcionalmente del Ministerio del Interior en todas las materias
+- Orgánicamente del Presidente autonómico; funcionalmente, del Ministro competente
+- Orgánica y funcionalmente del Ministerio de Hacienda y Función Pública
+E: Art. 72.3 de la Ley 40/2015, texto consolidado. Las Delegaciones están adscritas al Ministerio competente en organización territorial (art. 69.3).
 
-P: ¿Dónde existe un Subdelegado del Gobierno?
-+ En cada provincia, salvo en las Comunidades Autónomas uniprovinciales, donde sus funciones las asume el Delegado
-- En cada municipio de más de 50.000 habitantes
-- En cada isla
-- Solo en las capitales de las Comunidades Autónomas
-E: Art. 69 y art. 74 de la Ley 40/2015. Excepcionalmente puede crearse en una Comunidad uniprovincial cuando lo aconsejen razones de población.
+P: De acuerdo con los artículos 69 y 74 de la Ley 40/2015, ¿dónde existe un Subdelegado del Gobierno?
++ En cada provincia, salvo en las Comunidades uniprovinciales
+- En cada municipio de más de cincuenta mil habitantes
+- En cada isla con Cabildo o Consejo insular propio
+- Solo en la capital de cada Comunidad Autónoma
+E: Arts. 69 y 74 de la Ley 40/2015. En las uniprovinciales el Delegado asume sus funciones, aunque puede crearse por razones de población.
 
-P: ¿Quién nombra a los Subdelegados del Gobierno?
-+ El Delegado del Gobierno, por libre designación, entre funcionarios de carrera del Subgrupo A1
-- El Consejo de Ministros, por real decreto
-- El Ministro del Interior
+P: De acuerdo con el artículo 74 de la Ley 40/2015, ¿quién nombra a los Subdelegados del Gobierno?
++ El Delegado del Gobierno, por libre designación
+- El Consejo de Ministros, mediante real decreto
+- El Ministro del Interior, oído el Delegado
 - El Presidente de la Diputación Provincial
-E: Art. 74 de la Ley 40/2015: entre funcionarios del Estado, de las Comunidades o de las Entidades Locales del Subgrupo A1. Tienen nivel de Subdirector general.
+E: Art. 74 de la Ley 40/2015: entre funcionarios de carrera del Estado, de las Comunidades o de las Entidades Locales del Subgrupo A1. Tienen nivel de Subdirector general.
 
-P: ¿Qué órganos de la AGE pueden existir en las islas, bajo la dependencia del Delegado del Gobierno?
+P: De acuerdo con el artículo 70 de la Ley 40/2015, ¿qué órganos de la AGE pueden existir en las islas?
 + Los Directores insulares
 - Los Cabildos insulares
 - Los Consejos insulares
-- Los Subdelegados insulares de Defensa
-E: Art. 70 de la Ley 40/2015.
+- Los Subdelegados insulares
+E: Art. 70 de la Ley 40/2015: dependen jerárquicamente del Delegado del Gobierno o del Subdelegado, en su caso.
 
-P: ¿Cómo se denominan los servicios territoriales de los Ministerios que no se integran en las Delegaciones del Gobierno?
+P: De acuerdo con el artículo 71 de la Ley 40/2015, ¿cómo se denominan los servicios territoriales no integrados en las Delegaciones del Gobierno?
 + Servicios no integrados
 - Servicios delegados
-- Servicios autonómicos
-- Servicios desconcentrados de la Comunidad
-E: Arts. 55.1 y 71 de la Ley 40/2015: la regla general es la gestión territorial integrada en las Delegaciones del Gobierno.
+- Servicios desconcentrados
+- Servicios periféricos autónomos
+E: Arts. 55.1 y 71 de la Ley 40/2015: la regla general es la integración de los servicios territoriales en las Delegaciones del Gobierno.
 
-P: ¿Qué órgano colegiado asiste al Delegado del Gobierno para coordinar la Administración del Estado en el territorio?
-+ La Comisión territorial de asistencia al Delegado del Gobierno
-- La Conferencia Sectorial
-- El Consejo de Gobierno autonómico
+P: De acuerdo con el artículo 79 de la Ley 40/2015, ¿qué órgano colegiado asiste al Delegado del Gobierno en las Comunidades pluriprovinciales?
++ La Comisión territorial de asistencia al Delegado
+- La Conferencia Sectorial de la Comunidad Autónoma
 - La Comisión General de Secretarios de Estado y Subsecretarios
-E: Art. 79 de la Ley 40/2015: existe en las Comunidades pluriprovinciales y la integran el Delegado y los Subdelegados.
+- El Consejo de Gobierno de la Comunidad Autónoma
+E: Art. 79 de la Ley 40/2015: la integran el Delegado y los Subdelegados del Gobierno.
 
-P: ¿Qué artículo de la Constitución atribuye al Gobierno la dirección de la Administración civil y militar y la potestad reglamentaria?
+P: De acuerdo con el artículo 72.1 de la Ley 40/2015, ¿qué órganos representan al Gobierno en el territorio de la Comunidad Autónoma?
++ Los Delegados del Gobierno
+- Los Subdelegados del Gobierno
+- Los Directores insulares
+- Los Presidentes autonómicos
+E: Art. 72.1 de la Ley 40/2015.
+
+P: ¿Qué artículo de la Constitución Española atribuye al Gobierno la dirección de la Administración civil y militar y la potestad reglamentaria?
 + El artículo 97
-- El artículo 103
 - El artículo 98
+- El artículo 103
 - El artículo 154
-E: Art. 97 CE: el Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado.
+E: Art. 97 CE: el Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado; ejerce la función ejecutiva y la potestad reglamentaria.
 
-P: ¿Quiénes componen el Gobierno según el artículo 98 CE?
-+ El Presidente, los Vicepresidentes en su caso, los Ministros y los demás miembros que establezca la ley
-- El Presidente y los Secretarios de Estado
-- Los Ministros y los Subsecretarios
-- El Presidente, los Ministros y los Delegados del Gobierno
+P: De acuerdo con el artículo 98.1 de la Constitución Española, ¿quiénes componen el Gobierno?
++ Presidente, Vicepresidentes, Ministros y demás miembros que fije la ley
+- Presidente, Ministros, Secretarios de Estado y Subsecretarios
+- Presidente, Ministros y Delegados del Gobierno en las Comunidades
+- Presidente, Vicepresidentes y los Secretarios de Estado de cada área
 E: Art. 98.1 CE. Según la Ley 50/1997, solo son miembros el Presidente, los Vicepresidentes y los Ministros.
 
 P: ¿Qué denominación recibió en noviembre de 2023 el Ministerio del que depende la Marina Mercante?
 + Ministerio de Transportes y Movilidad Sostenible
-- Ministerio de Fomento
 - Ministerio de Transportes, Movilidad y Agenda Urbana
-- Ministerio de Infraestructuras y Vivienda
+- Ministerio de Fomento, Transportes y Vivienda
+- Ministerio de Infraestructuras y Movilidad Sostenible
 E: La reestructuración de noviembre de 2023 separó las competencias de vivienda en un Ministerio propio.
 
 P: ¿En qué órgano superior del Ministerio de Transportes se integra la Dirección General de la Marina Mercante?
 + En la Secretaría de Estado de Transportes y Movilidad Sostenible
-- En la Subsecretaría
-- En la Secretaría General Técnica
-- En Puertos del Estado
+- En la Subsecretaría de Transportes y Movilidad Sostenible
+- En la Secretaría General Técnica del Ministerio
+- En la Secretaría General de Infraestructuras
 E: La DGMM depende de la Secretaría de Estado de Transportes y Movilidad Sostenible.
 
-P: ¿Cuáles son los órganos periféricos de la Dirección General de la Marina Mercante?
+P: De acuerdo con el Real Decreto 638/2007, ¿cuáles son los órganos periféricos de la Dirección General de la Marina Mercante?
 + Las Capitanías Marítimas
 - Las Autoridades Portuarias
 - Las Delegaciones del Gobierno
-- Los Centros de Coordinación de Salvamento
-E: Las Capitanías Marítimas ejercen las funciones de navegación, seguridad marítima, salvamento y lucha contra la contaminación en cada puerto (RD 638/2007).
+- Los Centros de Salvamento
+E: Las Capitanías Marítimas ejercen las funciones de navegación, seguridad marítima, salvamento y lucha contra la contaminación (RD 638/2007).
 
-P: ¿Cuál de estas funciones corresponde a la Dirección General de la Marina Mercante?
+P: De acuerdo con el artículo 263 del TRLPEMM, ¿cuál de estas funciones corresponde a la Dirección General de la Marina Mercante?
 + La inspección y certificación de buques civiles españoles
 - La gestión económica de los puertos de interés general
-- La gestión del dominio público portuario
-- La construcción de infraestructuras portuarias
+- La gestión del dominio público portuario estatal
+- La construcción de infraestructuras portuarias estatales
 E: Art. 263 del TRLPEMM. La gestión portuaria corresponde a Puertos del Estado y a las Autoridades Portuarias.
 
-P: ¿Qué naturaleza jurídica tiene la Sociedad de Salvamento y Seguridad Marítima (SASEMAR)?
-+ Es una entidad pública empresarial
-- Es una sociedad mercantil estatal
-- Es un organismo autónomo
-- Es una fundación del sector público
+P: De acuerdo con el artículo 267 del TRLPEMM, ¿qué naturaleza jurídica tiene la Sociedad de Salvamento y Seguridad Marítima (SASEMAR)?
++ Entidad pública empresarial
+- Sociedad mercantil estatal
+- Organismo autónomo
+- Fundación del sector público
 E: Art. 267 del TRLPEMM. Está adscrita al Ministerio de Transportes a través de la DGMM.
 
-P: ¿Qué organismo público coordina y controla la eficiencia del sistema portuario de titularidad estatal?
+P: De acuerdo con el artículo 17 del TRLPEMM, ¿qué organismo coordina y controla la eficiencia del sistema portuario estatal?
 + Puertos del Estado
 - La Dirección General de la Marina Mercante
-- SASEMAR
+- La Sociedad de Salvamento y Seguridad Marítima
 - La Secretaría General Técnica del Ministerio
 E: Art. 17 del TRLPEMM.
 
-P: ¿Qué tipo de órgano son las Comisiones Delegadas del Gobierno?
+P: De acuerdo con el artículo 6 de la Ley 50/1997, del Gobierno, ¿qué son las Comisiones Delegadas del Gobierno?
 + Órganos colegiados del Gobierno
 - Órganos unipersonales de la AGE
-- Organismos públicos con personalidad jurídica
+- Organismos públicos con personalidad
 - Órganos consultivos de las Cortes
 E: Art. 6 de la Ley 50/1997. Sus acuerdos revisten la forma de orden ministerial.
 
-P: ¿Qué órgano colegiado prepara las sesiones del Consejo de Ministros?
+P: De acuerdo con el artículo 8 de la Ley 50/1997, del Gobierno, ¿qué órgano prepara las sesiones del Consejo de Ministros?
 + La Comisión General de Secretarios de Estado y Subsecretarios
-- La Comisión Delegada para Asuntos Económicos
-- El Consejo de Estado
-- La Conferencia de Presidentes
+- La Comisión Delegada del Gobierno para Asuntos Económicos
+- El Consejo de Estado en Pleno o en Comisión Permanente
+- La Conferencia de Presidentes de las Comunidades Autónomas
 E: Art. 8 de la Ley 50/1997.
 
-P: ¿Cuál de estas unidades se sitúa por debajo de las Subdirecciones generales en la estructura de un Ministerio?
-+ Las áreas, servicios, secciones y negociados
-- Las Secretarías de Estado
-- Las Direcciones generales
-- Las Secretarías generales
-E: Art. 56 de la Ley 40/2015: las unidades administrativas son los elementos organizativos básicos.
+P: De acuerdo con el artículo 56 de la Ley 40/2015, ¿qué unidades se sitúan por debajo de las Subdirecciones generales?
++ Áreas, servicios, secciones y negociados
+- Secretarías de Estado y Subsecretarías
+- Direcciones generales y Secretarías generales
+- Delegaciones y Subdelegaciones del Gobierno
+E: Art. 56 de la Ley 40/2015: las unidades administrativas son los elementos organizativos básicos de las estructuras orgánicas.
 
-P: ¿Qué requisito exige la Ley 40/2015 para crear un órgano administrativo?
-+ Determinar su forma de integración en la Administración y su dependencia jerárquica, delimitar sus funciones y competencias y dotarlo de los créditos necesarios
-- Que lo autorice una ley orgánica
-- Que lo apruebe el Consejo de Estado
-- Que tenga al menos tres miembros
-E: Art. 5.3 de la Ley 40/2015. No pueden crearse órganos que dupliquen otros existentes si no se suprime o restringe la competencia de estos.
-
-P: ¿Qué figura permite al titular de un órgano delegar la firma de sus resoluciones sin alterar la competencia?
-+ La delegación de firma
-- La delegación de competencias
-- La avocación
-- La suplencia
-E: Art. 12 de la Ley 40/2015: las resoluciones indican que se dictan por autorización y la autoridad de procedencia.
-
-P: ¿Pueden delegarse las competencias relativas a la resolución de recursos en los órganos que dictaron los actos recurridos?
-+ No, está prohibido
-- Sí, siempre
-- Sí, con autorización del Consejo de Ministros
-- Solo en los recursos de alzada
-E: Art. 9.2.c) de la Ley 40/2015.
-
-P: ¿Qué órganos de la AGE representan al Gobierno en el territorio de la Comunidad Autónoma?
-+ Los Delegados del Gobierno
-- Los Subdelegados del Gobierno
-- Los Directores insulares
-- Los Capitanes Marítimos
-E: Art. 72.1 de la Ley 40/2015.
+P: De acuerdo con el artículo 5.3 de la Ley 40/2015, ¿qué exige la creación de un órgano administrativo?
++ Fijar su integración y dependencia, sus funciones y dotarlo de créditos
+- Que lo autorice una ley orgánica aprobada por las Cortes Generales
+- Que emita dictamen favorable el Consejo de Estado en Pleno
+- Que cuente con al menos tres miembros y un Secretario
+E: Art. 5.3 de la Ley 40/2015. No pueden crearse órganos que dupliquen otros existentes si no se suprime o restringe la competencia de estos (art. 5.4).
