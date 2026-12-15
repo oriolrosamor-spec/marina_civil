@@ -1,0 +1,655 @@
+"""«Mi preparador»: plan personal hasta el examen, metas diarias y semanales,
+cómo vamos (nota estimada frente a los cortes reales), sugerencias y simulacros.
+
+Todo se calcula a partir de lo que ya guarda la plataforma (notas y fallos de cada
+usuario) más un pequeño archivo de plan por usuario: datos/plan_<usuario>.json.
+"""
+
+import json
+import random
+from datetime import date, datetime, timedelta
+
+import pandas as pd
+import streamlit as st
+
+import almacen
+from comun import BASE_DIR, BLOQUES, MAT_DIR, ZONA, inventario, tema_desde_codigo, titulo_corto
+from estadisticas import _firma as firma_examenes
+from estadisticas import _tabla_temas
+from motor_test import id_pregunta, renderizar_test
+from progreso import cargar_fallos, cargar_historial, usuario_id
+
+FECHA_EXAMEN_ESTIMADA = date(2027, 3, 27)  # convocatoria publicada el 11/12/2026; en años anteriores, ~3-4 meses después
+DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
+REPARTO_FASES = {"cero": (0.60, 0.25), "repaso": (0.40, 0.40)}  # 1.ª vuelta, 2.ª vuelta; el resto, simulacros
+NOTA_TEMA_OK = 12  # sobre 20, para dar por bueno el test de un tema en el día
+ETIQUETA_SIMULACRO = "Simulacro"
+ETIQUETA_OFICIALES = "Oficiales del día"
+
+
+# ====================================================================== capitanito
+CAPITAN_SVG = """
+<svg class="capi" viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg" aria-label="Capitanito con prismáticos">
+  <path d="M28 130 Q28 94 60 91 Q92 94 92 130 Z" fill="#0b2e59"/>
+  <path d="M51 92 L60 104 L69 92 Z" fill="#ffffff"/>
+  <circle cx="60" cy="111" r="2.6" fill="#f2b705"/><circle cx="60" cy="121" r="2.6" fill="#f2b705"/>
+  <path d="M34 100 Q30 84 42 76" stroke="#0b2e59" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M86 100 Q90 84 78 76" stroke="#0b2e59" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <circle cx="60" cy="62" r="25" fill="#f6c9a0"/>
+  <path d="M37 64 Q38 93 60 93 Q82 93 83 64 Q73 79 60 79 Q47 79 37 64 Z" fill="#eef1f4"/>
+  <path d="M53 82 Q60 88 67 82" stroke="#8a5a3a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <circle cx="40" cy="70" r="3.5" fill="#f4a3a3" opacity=".7"/><circle cx="80" cy="70" r="3.5" fill="#f4a3a3" opacity=".7"/>
+  <path d="M33 47 Q33 25 60 23 Q87 25 87 47 Z" fill="#ffffff" stroke="#cfd6de" stroke-width="1.5"/>
+  <rect x="34" y="41" width="52" height="7" rx="2" fill="#0b2e59"/>
+  <ellipse cx="60" cy="36" rx="6" ry="4.5" fill="#f2b705"/>
+  <path d="M60 33 v6 M57.5 37 q2.5 3 5 0" stroke="#0b2e59" stroke-width="1.2" fill="none"/>
+  <path d="M29 48 Q60 59 91 48 L91 52 Q60 63 29 52 Z" fill="#14213d"/>
+  <g class="binos">
+    <rect x="55" y="57" width="10" height="6" rx="2" fill="#374151"/>
+    <circle cx="49" cy="62" r="9" fill="#1f2937"/><circle cx="71" cy="62" r="9" fill="#1f2937"/>
+    <circle cx="49" cy="62" r="5.5" fill="#60a5fa"/><circle cx="71" cy="62" r="5.5" fill="#60a5fa"/>
+    <circle class="brillo" cx="47" cy="60" r="1.8" fill="#ffffff"/><circle class="brillo" cx="69" cy="60" r="1.8" fill="#ffffff"/>
+  </g>
+  <circle cx="41" cy="73" r="5.5" fill="#f6c9a0"/><circle cx="79" cy="73" r="5.5" fill="#f6c9a0"/>
+</svg>
+"""
+
+ESTILO_CAPITAN = """
+<style>
+.capi-wrap{display:flex;gap:14px;align-items:flex-start;margin:4px 0 14px 0}
+.capi{width:96px;min-width:96px;height:auto;animation:capi-bob 3.2s ease-in-out infinite}
+.capi .brillo{animation:capi-brillo 2.6s ease-in-out infinite}
+@keyframes capi-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes capi-brillo{0%,70%,100%{opacity:1}80%{opacity:.15}}
+.capi-bocadillo{position:relative;background:#f1f5fb;border:1px solid #d6e2f2;border-radius:14px;padding:12px 16px;
+  color:#0b2e59;font-size:.97rem;line-height:1.45;flex:1}
+.capi-bocadillo:before{content:"";position:absolute;left:-9px;top:26px;border-width:8px 9px 8px 0;border-style:solid;
+  border-color:transparent #d6e2f2 transparent transparent}
+.capi-bocadillo b.capi-nombre{display:block;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:#1b64be;margin-bottom:4px}
+.capi-bocadillo ul{margin:.3rem 0 0 1.1rem;padding:0}
+@media (prefers-reduced-motion: reduce){.capi,.capi .brillo{animation:none}}
+</style>
+"""
+
+
+def capitan(frases, saludo=None):
+    """Capitanito con prismáticos y un bocadillo con sus mensajes."""
+    cuerpo = f"<p style='margin:0'>{saludo}</p>" if saludo else ""
+    if frases:
+        cuerpo += "<ul>" + "".join(f"<li>{f}</li>" for f in frases) + "</ul>"
+    st.markdown(
+        ESTILO_CAPITAN + f'<div class="capi-wrap">{CAPITAN_SVG}<div class="capi-bocadillo">'
+        f'<b class="capi-nombre">El capitán</b>{cuerpo}</div></div>',
+        unsafe_allow_html=True,
+    )
+
+
+# ====================================================================== datos
+def _hoy():
+    return datetime.now(ZONA).date()
+
+
+def _ruta_plan(uid):
+    return f"datos/plan_{uid}.json"
+
+
+def cargar_plan():
+    uid = usuario_id()
+    if not uid:
+        return None
+    if "cache_plan" not in st.session_state:
+        datos, _ = almacen.leer_json(_ruta_plan(uid), {})
+        st.session_state["cache_plan"] = datos or {}
+    return st.session_state["cache_plan"] or None
+
+
+def _guardar_plan(mutar):
+    uid = usuario_id()
+    ok = almacen.actualizar_json(_ruta_plan(uid), mutar, "Plan del preparador", {})
+    st.session_state.pop("cache_plan", None)
+    return ok
+
+
+def _fecha_registro(r):
+    try:
+        return datetime.strptime(r["fecha"], "%d/%m/%Y %H:%M").date()
+    except (KeyError, ValueError):
+        return None
+
+
+def _temas_orden():
+    """Temario en orden de estudio: específicas en orden, con un común intercalado cada ~6."""
+    esp = [f"E{n:03d}" for n in range(1, BLOQUES["especificas"]["total"] + 1)]
+    com = [f"C{n:03d}" for n in range(1, BLOQUES["comunes"]["total"] + 1)]
+    cada = max(1, round(len(esp) / len(com)))
+    orden, ic = [], 0
+    for i, cod in enumerate(esp, 1):
+        orden.append(cod)
+        if i % cada == 0 and ic < len(com):
+            orden.append(com[ic])
+            ic += 1
+    return orden + com[ic:]
+
+
+@st.cache_data
+def _pesos_examen(_firma):
+    """Frecuencia de cada tema en el test oficial: {codigo: (preguntas, convocatorias, n_convocatorias)}."""
+    df = _tabla_temas(_firma)
+    n = int(df["Convocatorias"].max() or 1)
+    return {r["Código"]: (int(r["Preguntas"]), int(r["Convocatorias"]), n) for _, r in df.iterrows()}
+
+
+def _dias_estudio(plan):
+    inicio = date.fromisoformat(plan["inicio"])
+    examen = date.fromisoformat(plan["fecha_examen"])
+    dias = set(plan.get("dias", list(range(6))))
+    d, salida = inicio, []
+    while d < examen:
+        if d.weekday() in dias:
+            salida.append(d)
+        d += timedelta(days=1)
+    return salida
+
+
+@st.cache_data
+def _calendario(plan_json, _firma):
+    """Reparte el temario en los días de estudio. Devuelve {fecha_iso: [(fase, codigo, parte, partes)]}."""
+    plan = json.loads(plan_json)
+    dias = _dias_estudio(plan)
+    if not dias:
+        return {}, {}
+    pesos = _pesos_examen(_firma)
+    f1, f2 = REPARTO_FASES.get(plan.get("nivel", "cero"), REPARTO_FASES["cero"])
+    n1 = max(1, round(len(dias) * f1))
+    n2 = max(1, round(len(dias) * f2)) if len(dias) - n1 > 1 else 0
+    fases = [("1.ª vuelta", dias[:n1]), ("2.ª vuelta", dias[n1:n1 + n2]), ("Simulacros", dias[n1 + n2:])]
+    orden = _temas_orden()
+    peso = {c: 0.8 + 0.6 * (pesos.get(c, (0, 0, 1))[1] / pesos.get(c, (0, 0, 1))[2]) for c in orden}
+    agenda, limites = {}, {}
+    for fase, dias_fase in fases[:2]:
+        if not dias_fase:
+            continue
+        total = sum(peso.values())
+        escala = len(dias_fase) / total
+        acum = 0.0
+        for cod in orden:
+            a, b = acum * escala, (acum + peso[cod]) * escala
+            acum += peso[cod]
+            primeros = int(a)
+            ultimos = max(primeros, int(b - 1e-9))
+            partes = ultimos - primeros + 1
+            for k, idx in enumerate(range(primeros, min(ultimos, len(dias_fase) - 1) + 1), 1):
+                agenda.setdefault(dias_fase[idx].isoformat(), []).append((fase, cod, k, partes))
+            limites.setdefault(fase, {})[cod] = dias_fase[min(ultimos, len(dias_fase) - 1)].isoformat()
+    for d in fases[2][1]:
+        agenda.setdefault(d.isoformat(), []).append(("Simulacros", "", 1, 1))
+    return agenda, {f: [d.isoformat() for d in ds] for f, ds in fases} | {"_limites": limites}
+
+
+def _estado_temas(historial, plan):
+    """{codigo: {"notas": [..], "ultima": fecha, "estudiado": fecha}} a partir del historial y el plan."""
+    estado = {}
+    for r in historial:
+        cod = r.get("tema", "")
+        if not tema_desde_codigo(cod)[0]:
+            continue
+        e = estado.setdefault(cod, {"notas": [], "ultima": None, "estudiado": None})
+        e["notas"].append(float(r.get("nota", 0)))
+        f = _fecha_registro(r)
+        if f and (not e["ultima"] or f > e["ultima"]):
+            e["ultima"] = f
+    for cod, f in (plan or {}).get("estudiados", {}).items():
+        e = estado.setdefault(cod, {"notas": [], "ultima": None, "estudiado": None})
+        e["estudiado"] = date.fromisoformat(f)
+    return estado
+
+
+def _dominio(e):
+    if not e or (not e["notas"] and not e["estudiado"]):
+        return "Sin empezar", 0.0
+    if not e["notas"]:
+        return "Estudiado, sin test", 0.0
+    media = sum(e["notas"][-3:]) / len(e["notas"][-3:])
+    if media >= 15:
+        return "Dominado", media
+    if media >= 10:
+        return "Aprobado", media
+    return "A reforzar", media
+
+
+def _nota_estimada(estado, pesos):
+    """Nota directa estimada sobre 100 en el test (25 comunes + 75 específicas), ponderando cada tema
+    por lo que pregunta el Tribunal. Un tema sin test cuenta como dejado en blanco (0)."""
+    total = 0.0
+    for prefijo, n_preg in (("C", 25), ("E", 75)):
+        temas = [c for c in pesos if c.startswith(prefijo)]
+        w = {c: pesos[c][0] + 1 for c in temas}
+        sw = sum(w.values())
+        for c in temas:
+            e = estado.get(c)
+            s = (sum(e["notas"][-3:]) / len(e["notas"][-3:]) / 20) if e and e["notas"] else 0.0
+            total += n_preg * w[c] / sw * s
+    return total
+
+
+def _cortes():
+    ruta = BASE_DIR / "data" / "examenes.json"
+    meta = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+    cortes = {a: m["primer_ejercicio"]["nota_minima"] for a, m in meta.items()
+              if m.get("primer_ejercicio", {}).get("nota_minima")}
+    return dict(sorted(cortes.items(), reverse=True))
+
+
+def _racha(historial, plan, hoy):
+    activos = {_fecha_registro(r) for r in historial} | {date.fromisoformat(f) for f in (plan or {}).get("estudiados", {}).values()}
+    activos.discard(None)
+    d = hoy if hoy in activos else hoy - timedelta(days=1)
+    n = 0
+    while d in activos:
+        n += 1
+        d -= timedelta(days=1)
+    return n, (max(activos) if activos else None)
+
+
+def _nombre(cod):
+    tipo, num = tema_desde_codigo(cod)
+    return f"{cod} · {titulo_corto(tipo, num, 55)}" if tipo else cod
+
+
+# ====================================================================== simulacros
+@st.cache_data(ttl=600)
+def _bolsas():
+    """Preguntas disponibles por tema: {codigo: [(ruta_csv, id), ...]} de los bancos y de los exámenes oficiales."""
+    bolsas = {}
+    for (tipo, cod), mats in inventario().items():
+        for ruta in mats.get("tests", []):
+            try:
+                df = pd.read_csv(ruta, encoding="utf-8-sig", dtype=str)
+            except Exception:
+                continue
+            for texto in df.get("pregunta", []):
+                if isinstance(texto, str):
+                    bolsas.setdefault(cod, []).append((str(ruta), id_pregunta(texto), "propia"))
+    for ruta in sorted((MAT_DIR / "examenes").glob("*/EX*_1_Test.csv")):
+        df = pd.read_csv(ruta, encoding="utf-8-sig", dtype=str)
+        for _, f in df.iterrows():
+            if isinstance(f.get("tema"), str) and f["tema"]:
+                bolsas.setdefault(f["tema"], []).append((str(ruta), id_pregunta(f["pregunta"]), "oficial"))
+    return bolsas
+
+
+def _generar_simulacro(semilla, pesos):
+    """25 comunes + 75 específicas, como mucho una o dos por tema y en el orden del temario.
+    La mitad aproximada de las preguntas sale de exámenes oficiales."""
+    rnd = random.Random(semilla)
+    bolsas = _bolsas()
+    elegidas = []
+    for prefijo, n in (("C", 25), ("E", 75)):
+        temas = [c for c in sorted(pesos) if c.startswith(prefijo) and bolsas.get(c)]
+        if not temas:
+            continue
+        cupo = {c: 0 for c in temas}
+        if len(temas) >= n:  # específicas: muestreo ponderado sin repetición
+            pool = temas[:]
+            while sum(cupo.values()) < n and pool:
+                w = [pesos[c][0] + 1 for c in pool]
+                c = rnd.choices(pool, weights=w)[0]
+                cupo[c] = 1
+                pool.remove(c)
+        else:  # comunes: uno de cada tema y el resto, a los más preguntados
+            for c in temas:
+                cupo[c] = 1
+            extra = sorted(temas, key=lambda c: -(pesos[c][0] + rnd.random()))
+            i = 0
+            while sum(cupo.values()) < n:
+                cupo[extra[i % len(extra)]] += 1
+                i += 1
+        for c in temas:
+            if not cupo[c]:
+                continue
+            ofi = [b for b in bolsas[c] if b[2] == "oficial"]
+            pro = [b for b in bolsas[c] if b[2] == "propia"]
+            usados = set()
+            for _ in range(cupo[c]):
+                fuente = ofi if ofi and (rnd.random() < 0.5 or not pro) else pro
+                candidatos = [b for b in fuente if b[1] not in usados] or [b for b in bolsas[c] if b[1] not in usados]
+                if candidatos:
+                    b = rnd.choice(candidatos)
+                    usados.add(b[1])
+                    elegidas.append(b)
+    rutas = sorted({b[0] for b in elegidas})
+    return rutas, [b[1] for b in elegidas]
+
+
+def _oficiales_del_dia(estado, hoy, n=10):
+    """Preguntas oficiales de temas ya trabajados (o, si no hay, de los más preguntados)."""
+    bolsas = _bolsas()
+    trabajados = [c for c, e in estado.items() if e["notas"] or e["estudiado"]]
+    base = trabajados or ["C001", "C004", "E003", "E004", "E046", "E101"]
+    pool = [b for c in base for b in bolsas.get(c, []) if b[2] == "oficial"]
+    rnd = random.Random(hoy.isoformat())
+    vistos, salida = set(), []
+    for b in rnd.sample(pool, len(pool)):
+        if b[1] not in vistos:
+            vistos.add(b[1])
+            salida.append(b)
+        if len(salida) == n:
+            break
+    return sorted({b[0] for b in salida}), [b[1] for b in salida]
+
+
+# ====================================================================== interfaz
+def _formulario_plan(plan=None):
+    plan = plan or {}
+    with st.form("form_plan"):
+        c1, c2 = st.columns(2)
+        fecha = c1.date_input(
+            "Fecha del examen (1.er ejercicio)",
+            value=date.fromisoformat(plan["fecha_examen"]) if plan.get("fecha_examen") else FECHA_EXAMEN_ESTIMADA,
+            min_value=_hoy() + timedelta(days=7), format="DD/MM/YYYY",
+            help="Si aún no se conoce, deja la estimación (unos 3-4 meses después de la convocatoria) y cámbiala cuando se publique.",
+        )
+        horas = c2.slider("Horas de estudio al día", 1.0, 10.0, float(plan.get("horas", 4)), 0.5)
+        dias = st.multiselect("Días que estudias", list(range(7)), default=plan.get("dias", list(range(6))),
+                              format_func=lambda d: DIAS[d])
+        nivel = st.radio("¿Desde dónde partes?", ["cero", "repaso"], horizontal=True,
+                         index=0 if plan.get("nivel", "cero") == "cero" else 1,
+                         format_func=lambda n: "Empiezo de cero" if n == "cero" else "Ya he estudiado el temario: toca repasar")
+        enviar = st.form_submit_button("Trazar mi rumbo", type="primary", icon=":material/explore:")
+    if enviar:
+        if not dias:
+            st.error("Elige al menos un día de estudio.")
+            return False
+        nuevo = {"fecha_examen": fecha.isoformat(), "horas": horas, "dias": sorted(dias), "nivel": nivel,
+                 "inicio": plan.get("inicio") or _hoy().isoformat(), "estudiados": plan.get("estudiados", {})}
+        if _guardar_plan(lambda _: nuevo):
+            st.toast("Rumbo trazado. ¡Avante toda!", icon="⚓")
+            st.rerun()
+        else:
+            st.error("No se ha podido guardar el plan. Inténtalo de nuevo.")
+    return False
+
+
+def _meta(hecho, texto, detalle=""):
+    icono = "✅" if hecho else "⬜"
+    estilo = "color:#6b7280;text-decoration:line-through" if hecho else ""
+    st.markdown(f"{icono} <span style='{estilo}'>{texto}</span>" + (f"  \n<small>{detalle}</small>" if detalle else ""),
+                unsafe_allow_html=True)
+
+
+def _marcar_estudiado(cod):
+    hoy = _hoy().isoformat()
+
+    def mutar(p):
+        p.setdefault("estudiados", {})[cod] = hoy
+        return p
+
+    _guardar_plan(mutar)
+    st.rerun()
+
+
+def renderizar_preparador(ir_a_tema=None):
+    st.title("Mi preparador")
+    uid = usuario_id()
+    if not uid:
+        capitan(["Te preparo un <b>plan día a día hasta el examen</b>, con metas diarias y semanales.",
+                 "Te digo <b>cómo vas</b>: tu nota estimada frente a los cortes reales de otros años.",
+                 "Y te propongo <b>simulacros</b> como el del Tribunal: 25 comunes + 75 específicas."],
+                saludo="¡Ah del barco! Soy tu capitán de preparación.")
+        st.info("Accede con tu usuario desde la barra lateral para que pueda trazarte el rumbo. La clave es gratuita.")
+        return
+
+    plan = cargar_plan()
+    if not plan:
+        capitan(["Dime cuándo es el examen y cuánto tiempo puedes dedicarle.",
+                 "Con eso reparto los 118 temas, dejo semanas de repaso y simulacros al final, "
+                 "y cada día te digo qué toca."],
+                saludo="¡Bienvenido a bordo! Antes de zarpar, tracemos el rumbo.")
+        _formulario_plan()
+        return
+
+    hoy = _hoy()
+    firma = firma_examenes()
+    pesos = _pesos_examen(firma)
+    historial = cargar_historial()
+    fallos = cargar_fallos()
+    estado = _estado_temas(historial, plan)
+    agenda, fases = _calendario(json.dumps(plan, sort_keys=True), firma)
+    examen = date.fromisoformat(plan["fecha_examen"])
+    quedan = (examen - hoy).days
+    hoy_iso = hoy.isoformat()
+    tareas_hoy = agenda.get(hoy_iso, [])
+    fase_hoy = tareas_hoy[0][0] if tareas_hoy else next(
+        (f for f in ("1.ª vuelta", "2.ª vuelta", "Simulacros") if any(d >= hoy_iso for d in fases.get(f, []))), "Simulacros")
+    tests_hoy = [r for r in historial if _fecha_registro(r) == hoy]
+    racha, ultimo_dia = _racha(historial, plan, hoy)
+
+    # ritmo: temas previstos hasta ayer en la fase actual frente a temas trabajados
+    limites = fases.get("_limites", {})
+    if fase_hoy in limites:
+        previstos = [c for c, d in limites[fase_hoy].items() if d < hoy_iso]
+    else:
+        previstos = list(limites.get("1.ª vuelta", {}))
+    inicio_fase = (fases.get(fase_hoy) or [plan["inicio"]])[0]
+    hechos = [c for c, e in estado.items()
+              if (e["estudiado"] and e["estudiado"].isoformat() >= inicio_fase)
+              or (e["ultima"] and e["ultima"].isoformat() >= inicio_fase)]
+    desfase = len(hechos) - len(previstos)
+    nota_est = _nota_estimada(estado, pesos)
+    cortes = _cortes()
+
+    # --- el capitán
+    frases = _sugerencias(hoy, quedan, estado, pesos, fallos, desfase, racha, ultimo_dia, nota_est, cortes, historial, fase_hoy)
+    capitan(frases, saludo=_saludo(hoy, quedan, fase_hoy))
+
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Días para el examen", max(0, quedan), help=f"Examen previsto el {examen.strftime('%d/%m/%Y')}.")
+    c2.metric("Fase", fase_hoy)
+    c3.metric("Racha", f"{racha} día{'s' if racha != 1 else ''}", help="Días seguidos con algún test o tema estudiado.")
+    c4.metric("Ritmo", "Al día" if desfase == 0 else f"{desfase:+d} tema{'s' if abs(desfase) != 1 else ''}",
+              delta=None if desfase == 0 else ("adelantado" if desfase > 0 else "retrasado"),
+              delta_color="normal" if desfase >= 0 else "inverse")
+
+    t_hoy, t_semana, t_como, t_sim, t_plan = st.tabs(
+        ["🧭 Hoy", "📅 Esta semana", "📈 Cómo vamos", "📝 Simulacros", "⚙️ Mi plan"])
+
+    with t_hoy:
+        _pestana_hoy(hoy, tareas_hoy, estado, tests_hoy, fallos, plan, ir_a_tema)
+    with t_semana:
+        _pestana_semana(hoy, agenda, estado, historial, plan)
+    with t_como:
+        _pestana_como_vamos(estado, pesos, nota_est, cortes, historial, fallos)
+    with t_sim:
+        _pestana_simulacros(hoy, pesos, historial)
+    with t_plan:
+        st.markdown(f"**Rumbo actual:** examen el **{examen.strftime('%d/%m/%Y')}**, {plan['horas']:g} h/día, "
+                    f"{', '.join(DIAS[d].lower() for d in plan['dias'])}.")
+        for f in ("1.ª vuelta", "2.ª vuelta", "Simulacros"):
+            ds = fases.get(f, [])
+            if ds:
+                st.markdown(f"- **{f}:** del {date.fromisoformat(ds[0]).strftime('%d/%m')} al "
+                            f"{date.fromisoformat(ds[-1]).strftime('%d/%m/%Y')} ({len(ds)} días de estudio)")
+        st.caption("La 1.ª vuelta recorre todo el temario dando más tiempo a los temas que más pregunta el Tribunal; "
+                   "la 2.ª vuelta es de repaso; la última fase es de simulacros y temas flojos.")
+        with st.expander("Cambiar mi plan"):
+            _formulario_plan(plan)
+        if st.button("Borrar el plan y empezar de nuevo", icon=":material/restart_alt:"):
+            _guardar_plan(lambda _: {})
+            st.rerun()
+
+
+def _saludo(hoy, quedan, fase):
+    hora = datetime.now(ZONA).hour
+    franja = "¡Buenos días" if hora < 14 else ("¡Buenas tardes" if hora < 21 else "¡Buenas noches")
+    if quedan <= 0:
+        return f"{franja}, marinero! Ha llegado el día: mucha calma y a por ello. ⚓"
+    return f"{franja}! Quedan <b>{quedan} días</b> para el examen. Estamos en la <b>{fase.lower()}</b>."
+
+
+def _sugerencias(hoy, quedan, estado, pesos, fallos, desfase, racha, ultimo_dia, nota_est, cortes, historial, fase):
+    frases = []
+    if ultimo_dia and (hoy - ultimo_dia).days >= 3:
+        frases.append(f"Llevas <b>{(hoy - ultimo_dia).days} días</b> sin abrir un tema. Hoy, aunque sea uno corto: la constancia gana oposiciones.")
+    elif racha >= 3:
+        frases.append(f"¡{racha} días seguidos! Buen viento: mantén el rumbo.")
+    if desfase < -2:
+        frases.append(f"Vamos <b>{-desfase} temas por detrás</b> del plan. Añade un tema extra un par de días esta semana "
+                      "o ajusta la fecha en «Mi plan».")
+    elif desfase > 3:
+        frases.append(f"Vas <b>{desfase} temas por delante</b>. Aprovecha para repasar los flojos.")
+    # temas flojos que caen mucho
+    flojos = sorted(
+        [c for c, e in estado.items() if e["notas"] and _dominio(e)[1] < 10],
+        key=lambda c: -pesos.get(c, (0, 0, 1))[1])
+    if flojos:
+        c = flojos[0]
+        p = pesos.get(c, (0, 0, 1))
+        frases.append(f"<b>{c}</b> ha salido en {p[1]} de {p[2]} convocatorias y tu media es "
+                      f"{_dominio(estado[c])[1]:.1f}/20: merece otra pasada.")
+    # repaso espaciado
+    olvidados = [c for c, e in estado.items() if e["ultima"] and (hoy - e["ultima"]).days >= 21 and _dominio(e)[0] != "Dominado"]
+    if olvidados:
+        frases.append(f"Hace más de 3 semanas que no tocas <b>{', '.join(sorted(olvidados)[:3])}</b>: un test rápido para que no se olvide.")
+    estudiados_sin_test = [c for c, e in estado.items() if e["estudiado"] and not e["notas"]]
+    if estudiados_sin_test:
+        frases.append(f"Has estudiado <b>{', '.join(sorted(estudiados_sin_test)[:3])}</b> pero aún no has hecho su test.")
+    if len(fallos) >= 30:
+        frases.append(f"Tienes <b>{len(fallos)} preguntas falladas</b> pendientes: dedica 15 minutos a «Repasar mis fallos».")
+    ult_sim = max((_fecha_registro(r) for r in historial if r.get("tema") == ETIQUETA_SIMULACRO), default=None)
+    if fase != "1.ª vuelta" and (not ult_sim or (hoy - ult_sim).days > 10):
+        frases.append("Toca <b>simulacro completo</b> esta semana (pestaña «Simulacros»).")
+    if cortes and estado:
+        corte = list(cortes.values())[0]
+        if nota_est >= corte:
+            frases.append(f"Con lo que llevas, tu nota estimada ({nota_est:.0f}/100) ya supera el último corte ({corte:g}). ¡A consolidar!")
+    if not frases:
+        frases.append("Hoy, a por las metas del día. Paso a paso se llega a puerto.")
+    return frases[:4]
+
+
+def _pestana_hoy(hoy, tareas, estado, tests_hoy, fallos, plan, ir_a_tema):
+    if not tareas:
+        st.success("Hoy no es día de estudio en tu plan. Descansa, que también cuenta. (Si te apetece, un test de fallos nunca sobra.)")
+        return
+    st.markdown(f"#### Metas de hoy · {DIAS[hoy.weekday()].lower()} {hoy.strftime('%d/%m')}")
+    temas_hoy_test = {r.get("tema") for r in tests_hoy if float(r.get("nota", 0)) >= NOTA_TEMA_OK}
+    for fase, cod, parte, partes in tareas:
+        if not cod:
+            hecho = any(r.get("tema") == ETIQUETA_SIMULACRO for r in tests_hoy)
+            _meta(hecho, "Simulacro completo o test de tus temas flojos", "Pestaña «Simulacros».")
+            continue
+        e = estado.get(cod, {})
+        trozo = f" (parte {parte} de {partes})" if partes > 1 else ""
+        verbo = "Estudia" if fase == "1.ª vuelta" else "Repasa"
+        estudiado_hoy = bool(e and e.get("estudiado") == hoy)
+        c1, c2, c3 = st.columns([6, 2, 2])
+        with c1:
+            _meta(estudiado_hoy, f"{verbo} <b>{_nombre(cod)}</b>{trozo}",
+                  "Resumen, audio y esquemas en la ficha del tema.")
+        if ir_a_tema and c2.button("Abrir tema", key=f"hoy_ir_{cod}_{parte}", icon=":material/menu_book:"):
+            ir_a_tema(cod)
+        if not estudiado_hoy and c3.button("Hecho", key=f"hoy_ok_{cod}_{parte}", icon=":material/check:"):
+            _marcar_estudiado(cod)
+        if parte == partes:
+            _meta(cod in temas_hoy_test, f"Test de {cod} con {NOTA_TEMA_OK}/20 o más",
+                  "Desde la pestaña «Test» del tema (cuenta el mejor intento de hoy).")
+    if fallos:
+        hecho = any(r.get("tema") == "Repaso de fallos" for r in tests_hoy)
+        _meta(hecho, f"Repasa tus fallos ({len(fallos)} pendientes)", "En «Tests y repaso» → «Repasar mis fallos».")
+    hecho_of = any(r.get("tema") == ETIQUETA_OFICIALES for r in tests_hoy)
+    _meta(hecho_of, "10 preguntas de exámenes oficiales", "Aquí debajo: cambian cada día.")
+    with st.expander("Preguntas oficiales del día", expanded=not hecho_of):
+        rutas, ids = _oficiales_del_dia(estado, hoy)
+        if ids:
+            renderizar_test(rutas, key=f"ofi_{hoy.isoformat()}", etiqueta=ETIQUETA_OFICIALES, orden_fijo=ids)
+
+
+def _pestana_semana(hoy, agenda, estado, historial, plan):
+    lunes = hoy - timedelta(days=hoy.weekday())
+    semana = [lunes + timedelta(days=i) for i in range(7)]
+    temas = []
+    for d in semana:
+        for fase, cod, parte, partes in agenda.get(d.isoformat(), []):
+            if cod and cod not in temas:
+                temas.append(cod)
+    tests_semana = [r for r in historial if (f := _fecha_registro(r)) and lunes <= f <= semana[-1]]
+    hechos = [c for c in temas if (e := estado.get(c)) and (
+        (e["estudiado"] and e["estudiado"] >= lunes) or (e["ultima"] and e["ultima"] >= lunes))]
+    sim = any(r.get("tema") == ETIQUETA_SIMULACRO for r in tests_semana)
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Temas de la semana", f"{len(hechos)} de {len(temas)}")
+    c2.metric("Tests esta semana", len(tests_semana))
+    c3.metric("Nota media semanal", f"{sum(r['nota'] for r in tests_semana) / len(tests_semana):.1f}" if tests_semana else "—")
+    if temas:
+        st.progress(len(hechos) / len(temas), text="Objetivo semanal de temas")
+    st.markdown("#### Objetivos de la semana")
+    _meta(len(hechos) >= len(temas) and bool(temas), f"Trabajar los {len(temas)} temas previstos")
+    _meta(len(tests_semana) >= 5, "Hacer al menos 5 tests", f"Llevas {len(tests_semana)}.")
+    _meta(sim, "Un simulacro (o un examen oficial completo)" if any(
+        c == "" for d in semana for _, c, _, _ in agenda.get(d.isoformat(), [])) else "Un examen oficial o simulacro (opcional en 1.ª vuelta)")
+    st.markdown("#### Calendario")
+    filas = []
+    for d in semana:
+        tareas = agenda.get(d.isoformat(), [])
+        texto = " · ".join((f"{c}" + (f" ({p}/{n})" if n > 1 else "")) if c else "Simulacro" for _, c, p, n in tareas) or "Descanso"
+        hechos_dia = sum(1 for r in historial if _fecha_registro(r) == d)
+        filas.append({"Día": f"{DIAS[d.weekday()]} {d.strftime('%d/%m')}", "Toca": texto,
+                      "Tests hechos": hechos_dia, "Hoy": "👉" if d == hoy else ""})
+    st.dataframe(pd.DataFrame(filas), hide_index=True, use_container_width=True)
+
+
+def _pestana_como_vamos(estado, pesos, nota_est, cortes, historial, fallos):
+    st.markdown("#### Nota estimada en el test")
+    c1, c2 = st.columns([2, 3])
+    c1.metric("Nota directa estimada", f"{nota_est:.1f} / 100",
+              help="Con tus últimas notas por tema, ponderadas por lo que pregunta el Tribunal. "
+                   "Los temas sin test cuentan como dejados en blanco.")
+    with c2:
+        for anio, corte in list(cortes.items())[:3]:
+            falta = corte - nota_est
+            st.markdown(f"- Corte **{anio}**: {corte:g} → " + ("✅ lo superarías" if falta <= 0 else f"te faltan **{falta:.1f}** puntos"))
+    st.progress(min(1.0, nota_est / 100), text="Camino hasta el aprobado (el corte suele estar entre 50 y 55)")
+
+    st.markdown("#### Dominio del temario")
+    filas = []
+    for cod in _temas_orden():
+        e = estado.get(cod)
+        est, media = _dominio(e)
+        p = pesos.get(cod, (0, 0, 1))
+        filas.append({"Tema": _nombre(cod), "Estado": est, "Media (últimos 3)": round(media, 2) if e and e["notas"] else None,
+                      "Tests": len(e["notas"]) if e else 0, "En examen": f"{p[1]} de {p[2]}",
+                      "Última vez": e["ultima"].strftime("%d/%m") if e and e["ultima"] else ""})
+    df = pd.DataFrame(filas)
+    cuenta = df["Estado"].value_counts()
+    cols = st.columns(5)
+    for col, est in zip(cols, ["Dominado", "Aprobado", "A reforzar", "Estudiado, sin test", "Sin empezar"]):
+        col.metric(est, int(cuenta.get(est, 0)))
+    filtro = st.segmented_control("Ver", ["Todos", "A reforzar", "Sin empezar", "Dominado"], default="Todos",
+                                  key="prep_filtro") or "Todos"
+    vista = df if filtro == "Todos" else df[df["Estado"] == filtro]
+    st.dataframe(vista, hide_index=True, use_container_width=True, height=380,
+                 column_config={"Media (últimos 3)": st.column_config.ProgressColumn(
+                     "Media (últimos 3)", min_value=0, max_value=20, format="%.1f")})
+    st.caption(f"Preguntas falladas pendientes de repaso: {len(fallos)}.")
+
+
+def _pestana_simulacros(hoy, pesos, historial):
+    st.markdown("Simulacro con el formato real del 1.er ejercicio: **25 preguntas comunes y 75 específicas**, "
+                "repartidas por el temario como hace el Tribunal (más peso a los temas que más pregunta), en orden "
+                "de temario y mezclando preguntas de exámenes oficiales y de nuestros bancos. 3 horas; cada error resta 1/3.")
+    clave = "prep_sim_semilla"
+    if st.button("Generar un simulacro nuevo", type="primary", icon=":material/casino:"):
+        st.session_state[clave] = random.randrange(10**9)
+        for k in [k for k in st.session_state if k.startswith("test_simulacro")]:
+            del st.session_state[k]
+    sims = [r for r in historial if r.get("tema") == ETIQUETA_SIMULACRO]
+    if sims:
+        st.caption("Tus simulacros: " + " · ".join(f"{r['fecha'][:5]} → {r['nota'] * 5:.1f}/100" for r in sims[-6:]))
+    semilla = st.session_state.get(clave)
+    if semilla is None:
+        return
+    rutas, ids = _generar_simulacro(semilla, pesos)
+    if not ids:
+        st.info("Todavía no hay suficientes preguntas para generar un simulacro.")
+        return
+    renderizar_test(rutas, key=f"simulacro_{semilla}", etiqueta=ETIQUETA_SIMULACRO, orden_fijo=ids)

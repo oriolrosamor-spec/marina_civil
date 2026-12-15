@@ -64,12 +64,14 @@ def calcular_nota(aciertos, fallos, total):
 
 
 # ---------------------------------------------------------------- interfaz
-def renderizar_test(rutas, key, etiqueta, solo_fallos=False, oficial=False, tras_resultado=None):
+def renderizar_test(rutas, key, etiqueta, solo_fallos=False, oficial=False, tras_resultado=None, orden_fijo=None):
     """Muestra un test sobre las preguntas de ``rutas``.
 
     etiqueta: código con el que se guarda la nota (p. ej. «C001» o «Mixto»).
     oficial: examen oficial completo (orden del Tribunal y todas las preguntas por defecto).
     tras_resultado: función opcional que recibe la nota (sobre 20) y muestra una comparación.
+    orden_fijo: lista de ids de pregunta; si se da, el test empieza directamente en modo examen
+        con esas preguntas y en ese orden (simulacros del preparador).
     """
     banco = cargar_preguntas(tuple(str(r) for r in rutas))
     if not banco:
@@ -78,6 +80,11 @@ def renderizar_test(rutas, key, etiqueta, solo_fallos=False, oficial=False, tras
 
     estado_key = f"test_{key}"
     estado = st.session_state.get(estado_key)
+    if estado is None and orden_fijo:
+        validos = {p["id"] for p in banco}
+        estado = {"modo": "examen", "orden": [i for i in orden_fijo if i in validos], "i": 0,
+                  "resp": {}, "comprobada": False, "terminado": False, "guardado": False}
+        st.session_state[estado_key] = estado
     if estado is None:
         _configurar(banco, estado_key, solo_fallos, oficial)
         return

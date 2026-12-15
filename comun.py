@@ -2,6 +2,7 @@
 
 import base64
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -47,9 +48,50 @@ def epigrafe(tipo, num):
     return cargar_temario().get(tipo, {}).get(str(int(num)), f"Tema {int(num)}")
 
 
+# Nombres largos de normas que se repiten en muchos epígrafes: se abrevian en los títulos cortos
+# para que quepa lo que distingue un tema de otro (capítulo, anexo, parte...).
+ABREVIATURAS = [
+    ("Texto Refundido de la Ley de Puertos del Estado y de la Marina Mercante, aprobado por Real Decreto Legislativo 2/2011, de 5 de septiembre", "TRLPEMM"),
+    ("Ley 14/2014, de 24 de julio, de Navegación Marítima", "Ley de Navegación Marítima"),
+    ("Convenio Internacional para prevenir la contaminación por los buques, 1973 (MARPOL)", "MARPOL"),
+    ("Convenio Internacional para la Seguridad de la Vida Humana en el Mar, 1974 (SOLAS)", "SOLAS"),
+    ("Convenio SOLAS 1974", "SOLAS"),
+]
+_SUBDIVISIONES = ("Capítulo", "Anexo", "Parte", "Libro", "Título", "Protocolo")
+
+
+def _frases(texto):
+    for largo, corto in ABREVIATURAS:
+        texto = texto.replace(largo, corto)
+    return [f.rstrip(".") for f in texto.split(". ") if f.strip()]
+
+
+@st.cache_data
+def _bases_repetidas():
+    """Primeras frases (ya abreviadas) que comparten varios temas del mismo bloque."""
+    repetidas = set()
+    for tipo, temas in cargar_temario().items():
+        vistas = {}
+        for txt in temas.values():
+            base = _frases(txt)[0] if txt else ""
+            vistas[base] = vistas.get(base, 0) + 1
+        repetidas |= {b for b, n in vistas.items() if n > 1}
+    return repetidas
+
+
 def titulo_corto(tipo, num, maximo=70):
-    """Primera frase del epígrafe oficial, recortada."""
-    texto = epigrafe(tipo, num).split(". ")[0].rstrip(".")
+    """Primera frase del epígrafe oficial, recortada. Si varios temas empiezan igual (SOLAS, MARPOL...),
+    añade la frase siguiente (capítulo, anexo...) para distinguirlos."""
+    frases = _frases(epigrafe(tipo, num))
+    texto = frases[0] if frases else f"Tema {int(num)}"
+    i = 1
+    if len(frases) > 1 and (texto in _bases_repetidas() or frases[1].startswith(_SUBDIVISIONES)):
+        texto = f"{texto} · {frases[1]}"
+        i = 2
+    # «Capítulo V» o «Anexo I» a secas dicen poco: se añade de qué tratan
+    while i < len(frases) and len(cola := re.split(r"[:·]", texto)[-1].strip()) < 22 and cola.startswith(_SUBDIVISIONES):
+        texto = f"{texto}. {frases[i]}"
+        i += 1
     return texto if len(texto) <= maximo else texto[: maximo - 1].rstrip() + "…"
 
 

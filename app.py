@@ -14,6 +14,7 @@ from comun import (
 )
 from estadisticas import renderizar_estadisticas, resumen_tema
 from motor_test import renderizar_test
+from preparador import renderizar_preparador
 from progreso import cargar_fallos, cargar_historial, renderizar_panel_progreso, usuario_id
 from sorteo import renderizar_sorteo_bolas
 from usuarios import renderizar_acceso_lateral
@@ -57,6 +58,9 @@ def pagina_inicio():
     else:
         st.title("Cuerpo Especial Facultativo de Marina Civil 2027")
     st.caption("Plataforma **no oficial** de preparación · Convocatoria 2026 (OEP 2025)")
+    if usuario_id():
+        st.page_link(PAGINAS["preparador"], label="🧭 Mi preparador: tus metas de hoy, tu ritmo y tu nota estimada",
+                     icon=":material/arrow_forward:")
 
     # --- Continuar estudiando
     if usuario_id():
@@ -373,6 +377,10 @@ def _comparar_con_cortes(nota20, total):
         st.dataframe(pd.DataFrame(filas), hide_index=True, use_container_width=True)
 
 
+def pagina_preparador():
+    renderizar_preparador(ir_a_tema=ir_a_tema)
+
+
 def pagina_estadisticas():
     renderizar_estadisticas(ir_a_tema=ir_a_tema)
 
@@ -440,6 +448,7 @@ def _pestana_test(anio, info, docs):
 # ====================================================================== NAVEGACIÓN
 PAGINAS = {
     "inicio": st.Page(pagina_inicio, title="Inicio", icon=":material/home:", default=True),
+    "preparador": st.Page(pagina_preparador, title="Mi preparador", icon=":material/explore:", url_path="preparador"),
     "convocatoria": st.Page(pagina_convocatoria, title="Convocatoria", icon=":material/gavel:", url_path="convocatoria"),
     "comunes": st.Page(pagina_comunes, title="Materias Comunes", icon=":material/menu_book:", url_path="comunes"),
     "especificas": st.Page(pagina_especificas, title="Materias Específicas", icon=":material/sailing:", url_path="especificas"),
@@ -458,7 +467,7 @@ hay_ingles = bool(archivos_carpeta("ingles", "textos")) or (MAT_DIR / "ingles" /
 hay_supuestos = bool(archivos_carpeta("supuestos_practicos", extensiones={".pdf"}))
 
 menu = {
-    "": [PAGINAS["inicio"], PAGINAS["convocatoria"]],
+    "": [PAGINAS["inicio"], PAGINAS["preparador"], PAGINAS["convocatoria"]],
     "Estudiar": [PAGINAS["comunes"], PAGINAS["especificas"]]
     + ([PAGINAS["audios"]] if hay_audios else []),
     "Practicar": [PAGINAS["tests"], PAGINAS["examenes"], PAGINAS["estadisticas"], PAGINAS["sorteo"]]
