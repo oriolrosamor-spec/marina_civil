@@ -10,5 +10,10 @@
  ],
  "E010": [
   {"titulo": "Real Decreto 175/2026, de 4 de marzo, de traspaso de funciones y servicios a la Comunidad Autónoma del País Vasco en materia de ejecución de la legislación del Estado sobre salvamento marítimo", "boe": "BOE-A-2026-5309", "alcance": "Texto íntegro", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-5309"}
+ ],
+ "E011": [
+  {"titulo": "Convenio Constitutivo de la Organización Marítima Internacional, hecho en Ginebra el 6 de marzo de 1948. Corrección al texto español (texto revisado)", "boe": "BOE-A-1989-5520", "alcance": "Texto completo revisado (numeración anterior a 2008)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-5520"},
+  {"titulo": "Enmiendas al Convenio Constitutivo de la OMI: institucionalización del Comité de Facilitación y nueva numeración (Resolución A.724(17))", "boe": "BOE-A-2008-2589", "alcance": "Arts. 11, 15, 21, 25, 47-51, 61 y 62; en vigor desde el 7-12-2008", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-2589"},
+  {"titulo": "Enmiendas al Convenio Constitutivo de la OMI: composición del Consejo (Resolución A.735(18))", "boe": "BOE-A-2002-2638", "alcance": "Arts. 16, 17 y 19.b); en vigor desde el 7-11-2002", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-2638"}
  ]
 }

@@ -1,0 +1,424 @@
+# E011 · Organización Marítima Internacional (OMI). Convenio Constitutivo de 1948
+# Fuentes: texto español revisado del Convenio Constitutivo (BOE-A-1989-5520), enmiendas de 1991 sobre el Comité de Facilitación y nueva numeración (BOE-A-2008-2589 y BOE-A-2008-12653) y enmiendas de 1993 sobre el Consejo (BOE-A-2002-2638).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida. Artículos con la numeración vigente desde 2008.
+# Incluye las cuestiones preguntadas por el Tribunal: art. 17 (2021 y 2024), art. 11 y comités (2022 y 2025) y art. 26 (2026).
+
+P: De acuerdo con el artículo 1 del Convenio Constitutivo de la OMI, ¿en qué cuestiones debe alentar la Organización la adopción de normas tan elevadas como resulte factible?
++ Seguridad marítima, eficiencia de la navegación y prevención y contención de la contaminación por buques
+- Fletes, tarifas portuarias y condiciones de competencia entre las empresas de navegación marítima
+- Pesca marítima, conservación de los recursos vivos y delimitación de los espacios marítimos
+- Relaciones laborales a bordo, salarios mínimos de la gente de mar y seguridad social marítima
+E: Art. 1.a) Convenio OMI: también atender las cuestiones administrativas y jurídicas relacionadas.
+
+P: De acuerdo con el artículo 1 del Convenio Constitutivo de la OMI, ¿constituye discriminación la ayuda de un Gobierno a su marina mercante nacional?
++ No, si no se funda en medidas que restrinjan la libertad de los buques de cualquier pabellón
+- Sí, en todo caso, porque falsea la competencia en la navegación comercial internacional
+- No, siempre que la autorice previamente el Consejo de la Organización por mayoría simple
+- Sí, salvo que se destine exclusivamente a fines de seguridad nacional del Estado que la otorga
+E: Art. 1.b) Convenio OMI: la ayuda para su desarrollo y a fines de seguridad nacional no es en sí discriminación con esa condición.
+
+P: De acuerdo con el artículo 1 del Convenio Constitutivo de la OMI, ¿qué cuestiones puede examinar la Organización a petición de cualquier órgano u organismo especializado de las Naciones Unidas?
++ Las relativas a la navegación marítima y sus efectos en el medio marino
+- Las relativas a la pesca marítima y a la conservación de sus recursos
+- Las relativas a los conflictos armados en el mar y al derecho de presa
+- Las relativas al transporte multimodal terrestre y aéreo de mercancías
+E: Art. 1.d) Convenio OMI.
+
+P: De acuerdo con el artículo 2 del Convenio Constitutivo de la OMI, ¿cuál de estas es una función de la Organización?
++ Propiciar la preparación de proyectos de convenios y convocar las conferencias necesarias
+- Aprobar con carácter obligatorio para los Estados los convenios elaborados por sus comités
+- Inspeccionar los buques de los Estados miembros en sus puertos como Estado rector del puerto
+- Imponer sanciones a los Estados miembros que incumplan los convenios internacionales
+E: Art. 2.b) Convenio OMI: también recomendarlos a los Gobiernos y organizaciones intergubernamentales.
+
+P: De acuerdo con el artículo 3 del Convenio Constitutivo de la OMI, ¿qué se exige para que la Organización examine una cuestión de prácticas restrictivas desleales de empresas navieras?
++ Que haya sido objeto de negociaciones directas previas entre los miembros interesados y lo pida uno de ellos
+- Que lo solicite el Consejo de Seguridad de las Naciones Unidas o la Asamblea General de la Organización
+- Que lo acuerden por unanimidad todos los miembros del Consejo reunidos en sesión extraordinaria
+- Que la empresa afectada presente una reclamación por escrito ante el Secretario General
+E: Art. 3 Convenio OMI: y que no sea susceptible de solución por los procedimientos normales del sector.
+
+P: De acuerdo con el artículo 4 del Convenio Constitutivo de la OMI, ¿quiénes pueden ser miembros de la Organización?
++ Todos los Estados, conforme a las disposiciones de la parte III
+- Solo los Estados miembros de las Naciones Unidas con litoral
+- Solo los Estados con una flota superior a 1.000.000 de toneladas
+- Los Estados y las organizaciones regionales de integración económica
+E: Art. 4 Convenio OMI.
+
+P: De acuerdo con el artículo 7 del Convenio Constitutivo de la OMI, ¿qué mayoría debe aprobar la solicitud de ingreso de un Estado que no sea miembro de las Naciones Unidas ni invitado a la Conferencia de 1948?
++ Dos tercios de los miembros, exceptuados los miembros asociados
+- La mayoría simple de los miembros presentes y votantes de la Asamblea
+- Tres cuartos de los miembros del Consejo, incluidos los asociados
+- La unanimidad de los miembros del Consejo, previa consulta a la ONU
+E: Art. 7 Convenio OMI: previa recomendación del Consejo.
+
+P: De acuerdo con el artículo 8 del Convenio Constitutivo de la OMI, ¿quién puede constituirse en miembro asociado de la Organización?
++ Un territorio o grupo de territorios al que el miembro responsable o la ONU haya declarado aplicable el Convenio
+- Una organización no gubernamental con estatuto consultivo reconocido por el Consejo de la Organización
+- Un Estado sin litoral que no tenga marina mercante propia ni buques inscritos en sus registros
+- Una organización intergubernamental regional con competencias atribuidas en materia de transporte marítimo
+E: Art. 8 Convenio OMI, mediante notificación escrita al Secretario General de las Naciones Unidas.
+
+P: De acuerdo con el artículo 9 del Convenio Constitutivo de la OMI, ¿qué limitaciones tienen los miembros asociados?
++ No tienen derecho de voto ni son elegibles para formar parte del Consejo
+- No pueden asistir a la Asamblea ni a las reuniones de los comités técnicos
+- No contribuyen a los gastos ni pueden presentar propuestas de enmienda
+- No pueden formar parte del Comité de Seguridad Marítima ni del Comité Jurídico
+E: Art. 9 Convenio OMI: con esas limitaciones tienen los derechos y obligaciones de los miembros.
+
+P: De acuerdo con el artículo 10 del Convenio Constitutivo de la OMI, ¿qué impide a un Estado constituirse en miembro o seguir siéndolo?
++ Una resolución en contra de la Asamblea General de las Naciones Unidas
+- Una resolución en contra del Consejo de Seguridad de las Naciones Unidas
+- Una decisión en contra del Consejo de la OMI adoptada por mayoría simple
+- Una sentencia en contra de la Corte Internacional de Justicia de La Haya
+E: Art. 10 Convenio OMI.
+
+P: De acuerdo con el artículo 11 del Convenio Constitutivo de la OMI, ¿cuál de estos comités NO forma parte de la estructura de la Organización?
++ El Comité de Protección Marítima (MPC)
+- El Comité de Seguridad Marítima (MSC)
+- El Comité de Facilitación (FAL)
+- El Comité de Cooperación Técnica (TC)
+E: Art. 11 Convenio OMI: Asamblea, Consejo, MSC, LEG, MEPC, TC, FAL, órganos auxiliares y Secretaría.
+
+P: De acuerdo con el artículo 11 del Convenio Constitutivo de la OMI, ¿cuántos comités enumera el Convenio?
++ Cinco
+- Tres
+- Cuatro
+- Seis
+E: Art. 11 Convenio OMI, en la redacción de las enmiendas de 1991 que añadieron el Comité de Facilitación.
+
+P: De acuerdo con las enmiendas al Convenio Constitutivo de la OMI aprobadas por la Resolución A.724(17), ¿qué comité se institucionalizó en el Convenio?
++ El Comité de Facilitación
+- El Comité de Cooperación Técnica
+- El Comité de Protección del Medio Marino
+- El Comité Jurídico de la Organización
+E: Resolución A.724(17), de 7 de noviembre de 1991 (BOE-A-2008-2589): nueva parte XI, arts. 47 a 51. En vigor desde el 7 de diciembre de 2008.
+
+P: De acuerdo con el artículo 12 del Convenio Constitutivo de la OMI, ¿quiénes integran la Asamblea?
++ Todos los miembros
+- Los miembros del Consejo
+- Los Estados ribereños
+- Los miembros con derecho a voto
+E: Art. 12 Convenio OMI.
+
+P: De acuerdo con el artículo 13 del Convenio Constitutivo de la OMI, ¿con qué periodicidad se reúne la Asamblea en sesiones ordinarias?
++ Una vez cada dos años
+- Una vez al año
+- Una vez cada tres años
+- Dos veces al año
+E: Art. 13 Convenio OMI.
+
+P: De acuerdo con el artículo 13 del Convenio Constitutivo de la OMI, ¿cuándo se celebra una sesión extraordinaria de la Asamblea?
++ Con 60 días de antelación, si lo pide un tercio de los miembros o lo estima necesario el Consejo
+- Con 30 días de antelación, si lo pide la mitad de los miembros o lo solicita el Secretario General
+- Con 90 días de antelación, si lo acuerda el Consejo por unanimidad de sus miembros presentes
+- Con 15 días de antelación, si lo solicita cualquiera de los comités de la Organización
+E: Art. 13 Convenio OMI.
+
+P: De acuerdo con el artículo 14 del Convenio Constitutivo de la OMI, ¿qué constituye quórum en las reuniones de la Asamblea?
++ La mayoría de los miembros que no sean miembros asociados
+- Dos tercios de todos los miembros, incluidos los asociados
+- La mitad más uno de los miembros del Consejo de la OMI
+- Un tercio de los miembros que no sean miembros asociados
+E: Art. 14 Convenio OMI.
+
+P: De acuerdo con el artículo 15 del Convenio Constitutivo de la OMI, ¿qué elige la Asamblea en cada periodo de sesiones ordinario?
++ Un presidente y dos vicepresidentes
+- Un presidente y un vicepresidente
+- Un presidente y tres vicepresidentes
+- Un presidente, que es el Secretario General
+E: Art. 15.a) Convenio OMI: permanecen en funciones hasta el siguiente periodo de sesiones ordinario.
+
+P: De acuerdo con el artículo 15 del Convenio Constitutivo de la OMI, ¿qué función de la Asamblea NO puede delegarse en el Consejo?
++ Recomendar a los miembros la aprobación de reglas y directrices de seguridad y contra la contaminación
+- Examinar los informes del Consejo y resolver las cuestiones que este le haya remitido
+- Aprobar el programa de trabajo y someter a votación el presupuesto de la Organización
+- Constituir los órganos auxiliares temporales que juzgue necesarios para su labor
+E: Art. 15.j) y m) Convenio OMI.
+
+P: De acuerdo con el artículo 15 del Convenio Constitutivo de la OMI, ¿a quién corresponde aprobar el programa de trabajo de la Organización?
++ A la Asamblea
+- Al Consejo
+- Al Secretario General
+- Al Comité de Seguridad Marítima
+E: Art. 15.f) Convenio OMI. El Consejo lo establece y somete a la Asamblea (art. 21.a).
+
+P: De acuerdo con el artículo 16 del Convenio Constitutivo de la OMI, en su redacción vigente, ¿cuántos miembros integran el Consejo?
++ 40 miembros elegidos por la Asamblea
+- 32 miembros elegidos por la Asamblea
+- 24 miembros elegidos por la Asamblea
+- 52 miembros elegidos por la Asamblea
+E: Art. 16 Convenio OMI, según la Resolución A.735(18) de 1993, en vigor desde el 7 de noviembre de 2002 (BOE-A-2002-2638).
+
+P: De acuerdo con el artículo 17 del Convenio Constitutivo de la OMI, ¿cuántos miembros del Consejo serán Estados con los mayores intereses en el comercio marítimo internacional?
++ Diez
+- Ocho
+- Quince
+- Veinte
+E: Art. 17.b) Convenio OMI. En los exámenes de 2021 y 2024 el Tribunal dio por correcto que España forma parte del Consejo en esta categoría.
+
+P: De acuerdo con el artículo 17 del Convenio Constitutivo de la OMI, ¿qué criterio se sigue para elegir a diez de los miembros del Consejo, además de los de comercio y de intereses especiales?
++ Ser Estados con los mayores intereses en la provisión de servicios marítimos internacionales
+- Ser Estados con los mayores intereses en el tráfico de cruceros y de pasaje internacional
+- Ser Estados con los mayores intereses en la provisión de servicios portuarios internacionales
+- Ser Estados con las mayores contribuciones al presupuesto ordinario de la Organización
+E: Art. 17.a) Convenio OMI.
+
+P: De acuerdo con el artículo 17 del Convenio Constitutivo de la OMI, ¿qué deben garantizar los veinte miembros del Consejo elegidos por intereses especiales en el transporte marítimo o la navegación?
++ La representación de todas las grandes regiones geográficas del mundo
+- La representación de los Estados sin litoral y de los menos adelantados
+- La representación paritaria de los Estados de pabellón y de los portuarios
+- La representación de los Estados con mayor tonelaje de buques pesqueros
+E: Art. 17.c) Convenio OMI.
+
+P: De acuerdo con el artículo 18 del Convenio Constitutivo de la OMI, ¿hasta cuándo continúan en funciones los miembros del Consejo?
++ Hasta el término del siguiente periodo de sesiones ordinario de la Asamblea
+- Durante cuatro años, renovándose la mitad del Consejo cada dos años
+- Hasta que la Asamblea les revoque, sin límite temporal y sin reelección
+- Durante un año, renovable por una sola vez por decisión del propio Consejo
+E: Art. 18 Convenio OMI: los miembros son reelegibles.
+
+P: De acuerdo con el artículo 19 del Convenio Constitutivo de la OMI, en su redacción vigente, ¿cuántos miembros del Consejo constituyen quórum?
++ Veintiséis
+- Veintiuno
+- Veinte
+- Treinta y dos
+E: Art. 19.b) Convenio OMI, según la Resolución A.735(18).
+
+P: De acuerdo con el artículo 19 del Convenio Constitutivo de la OMI, ¿cuántos miembros del Consejo pueden pedir que se convoque una reunión?
++ Por lo menos cuatro
+- Por lo menos diez
+- Un tercio de ellos
+- La mayoría absoluta
+E: Art. 19.c) Convenio OMI: se reúne transcurrido un mes de aviso desde la convocatoria o la solicitud.
+
+P: De acuerdo con el artículo 20 del Convenio Constitutivo de la OMI, ¿cómo participa en el Consejo un miembro que no forma parte de él en una cuestión de interés especial para ese miembro?
++ Participa sin derecho a voto en las deliberaciones, a invitación del Consejo
+- Participa con derecho a voto, sustituyendo temporalmente a otro miembro
+- No puede participar, pero puede presentar alegaciones escritas a la Asamblea
+- Participa con voz y voto si lo autoriza previamente el Secretario General
+E: Art. 20 Convenio OMI.
+
+P: De acuerdo con el artículo 22 del Convenio Constitutivo de la OMI, ¿cómo se nombra al Secretario General?
++ Lo nombra el Consejo con la aprobación de la Asamblea
+- Lo nombra la Asamblea a propuesta del Comité de Seguridad Marítima
+- Lo nombra el Secretario General de las Naciones Unidas
+- Lo eligen los miembros por mayoría de dos tercios en votación secreta
+E: Art. 22 Convenio OMI.
+
+P: De acuerdo con el artículo 26 del Convenio Constitutivo de la OMI, ¿cómo actúa el Consejo entre los periodos de sesiones de la Asamblea?
++ Desempeña todas las funciones de la Organización, salvo la de formular recomendaciones del artículo 15.j)
+- Actúa como órgano supremo de la Organización y aprueba los convenios internacionales elaborados
+- Actúa solo como órgano técnico encargado de la seguridad marítima y de la protección del medio marino
+- Se limita a preparar el presupuesto, sin poder ajustar el programa de trabajo de la Organización
+E: Art. 26 Convenio OMI: coordina además las actividades de los órganos y puede ajustar el programa de trabajo.
+
+P: De acuerdo con el artículo 25 del Convenio Constitutivo de la OMI, ¿qué requisito tienen los acuerdos que concierte el Consejo con otras organizaciones?
++ Están sujetos a la aprobación de la Asamblea
+- Están sujetos a la ratificación de todos los miembros
+- Están sujetos al visto bueno del Secretario General de la ONU
+- No requieren aprobación posterior de ningún órgano
+E: Art. 25.a) Convenio OMI.
+
+P: De acuerdo con el artículo 27 del Convenio Constitutivo de la OMI, ¿quiénes integran el Comité de Seguridad Marítima?
++ Todos los miembros
+- Los miembros del Consejo
+- Dieciséis miembros elegidos
+- Los Estados de abanderamiento
+E: Art. 27 Convenio OMI. Lo mismo ocurre en los demás comités (arts. 32, 37, 42 y 47).
+
+P: De acuerdo con el artículo 28 del Convenio Constitutivo de la OMI, ¿cuál de estas cuestiones corresponde al Comité de Seguridad Marítima?
++ La investigación de siniestros marítimos y el salvamento de bienes y personas
+- La preparación de los proyectos de convenios sobre responsabilidad civil
+- La ejecución de los proyectos de cooperación técnica con fondos de la ONU
+- La facilitación de los trámites de entrada y salida de buques en puerto
+E: Art. 28.a) Convenio OMI: también ayudas a la navegación, construcción y equipo, dotación, abordajes y mercancías peligrosas.
+
+P: De acuerdo con el artículo 28 del Convenio Constitutivo de la OMI, ¿qué Comité examina las reglas destinadas a prevenir abordajes?
++ El Comité de Seguridad Marítima
+- El Comité Jurídico
+- El Comité de Facilitación
+- El Comité de Protección del Medio Marino
+E: Art. 28.a) Convenio OMI.
+
+P: De acuerdo con el artículo 30 del Convenio Constitutivo de la OMI, ¿con qué frecuencia mínima se reúne el Comité de Seguridad Marítima?
++ Por lo menos una vez al año
+- Por lo menos dos veces al año
+- Una vez cada dos años
+- Cuando lo convoque la Asamblea
+E: Art. 30 Convenio OMI: elige anualmente su Mesa y establece su reglamento interior.
+
+P: De acuerdo con el artículo 31 del Convenio Constitutivo de la OMI, ¿a qué se ajusta el Comité de Seguridad Marítima cuando ejerce funciones conferidas por otro convenio internacional?
++ A las disposiciones de ese convenio, especialmente a sus reglas de procedimiento
+- Exclusivamente al reglamento interior aprobado por la Asamblea de la Organización
+- A las instrucciones que le dicte en cada caso el Consejo de la Organización
+- A las normas de la Convención de Viena sobre el Derecho de los Tratados
+E: Art. 31 Convenio OMI, a reserva del art. 27.
+
+P: De acuerdo con el artículo 33 del Convenio Constitutivo de la OMI, ¿qué cuestiones examina el Comité Jurídico?
++ Todas las cuestiones de orden jurídico que sean competencia de la Organización
+- Solo las cuestiones de responsabilidad civil por daños debidos a la contaminación
+- Los litigios entre miembros sobre la interpretación del Convenio Constitutivo
+- Las reclamaciones del personal de la Secretaría contra la Organización
+E: Art. 33.a) Convenio OMI. Los litigios de interpretación se remiten a la Asamblea (art. 74).
+
+P: De acuerdo con el artículo 34 del Convenio Constitutivo de la OMI, ¿qué somete el Comité Jurídico a la consideración del Consejo?
++ Los proyectos de convenios internacionales y de enmiendas que haya elaborado
+- Las sentencias dictadas en los litigios entre los miembros de la Organización
+- Los presupuestos de la Organización y el informe sobre su ejecución financiera
+- Las solicitudes de ingreso de los nuevos miembros de la Organización
+E: Art. 34 Convenio OMI, junto con un informe de su labor.
+
+P: De acuerdo con el artículo 38 del Convenio Constitutivo de la OMI, ¿qué examina el Comité de Protección del Medio Marino?
++ Toda cuestión sobre la prevención y contención de la contaminación del mar ocasionada por los buques
+- Toda cuestión sobre la contaminación marina procedente de fuentes terrestres y de la atmósfera
+- Toda cuestión sobre la conservación de los recursos vivos marinos y la pesca en alta mar
+- Toda cuestión sobre los vertidos de buques en aguas interiores de los Estados miembros
+E: Art. 38 Convenio OMI.
+
+P: De acuerdo con el artículo 38 del Convenio Constitutivo de la OMI, ¿con qué organizaciones promueve la cooperación el Comité de Protección del Medio Marino?
++ Con organizaciones regionales que se ocupen de la contaminación del mar por buques
+- Con las sociedades de clasificación reconocidas por los Estados de abanderamiento
+- Con las asociaciones de armadores y de aseguradores de responsabilidad civil
+- Con los institutos hidrográficos y meteorológicos nacionales de los miembros
+E: Art. 38.d) Convenio OMI.
+
+P: De acuerdo con el artículo 43 del Convenio Constitutivo de la OMI, ¿qué examina el Comité de Cooperación Técnica?
++ La ejecución de proyectos de cooperación técnica con fondos de la ONU o en fideicomiso
+- La homologación técnica de los equipos de seguridad que se instalan en los buques
+- La cooperación entre los servicios de salvamento marítimo de los Estados miembros
+- La armonización de las normas técnicas de construcción de buques pesqueros
+E: Art. 43.a) Convenio OMI: también revisa el trabajo de la Secretaría en cooperación técnica (art. 43.b).
+
+P: De acuerdo con el artículo 48 del Convenio Constitutivo de la OMI, ¿qué examina el Comité de Facilitación?
++ Las cuestiones relativas a la facilitación del tráfico marítimo internacional
+- Las cuestiones relativas a la financiación de los proyectos de cooperación técnica
+- Las cuestiones relativas a la facilitación de las inspecciones de buques en puerto
+- Las cuestiones relativas a la facilitación de las operaciones de salvamento marítimo
+E: Art. 48 Convenio OMI, introducido por la Resolución A.724(17).
+
+P: De acuerdo con el artículo 49 del Convenio Constitutivo de la OMI, ¿qué somete el Comité de Facilitación a la consideración del Consejo?
++ Las recomendaciones y directrices que haya preparado y un informe de su labor
+- Los proyectos de convenios de facilitación, para su aprobación definitiva
+- Las propuestas de presupuesto de la Organización para el bienio siguiente
+- Las solicitudes de exención de formalidades presentadas por los navieros
+E: Art. 49 Convenio OMI.
+
+P: De acuerdo con el artículo 52 del Convenio Constitutivo de la OMI, ¿quién es el más alto funcionario administrativo de la Organización?
++ El Secretario General
+- El Presidente del Consejo
+- El Presidente de la Asamblea
+- El Presidente del MSC
+E: Art. 52 Convenio OMI: nombra al personal de la Secretaría, a reserva del art. 22.
+
+P: De acuerdo con el artículo 54 del Convenio Constitutivo de la OMI, ¿con qué periodicidad prepara el Secretario General los proyectos de presupuesto?
++ Con carácter bienal, indicando por separado los cálculos de cada año
+- Con carácter anual, junto con los estados de cuentas del ejercicio
+- Con carácter cuatrienal, coincidiendo con el plan estratégico
+- Con carácter trienal, a propuesta del Comité de Cooperación Técnica
+E: Art. 54 Convenio OMI: los estados de cuentas son anuales.
+
+P: De acuerdo con el artículo 56 del Convenio Constitutivo de la OMI, ¿qué deben hacer el Secretario General y el personal de la Secretaría en el cumplimiento de sus deberes?
++ No solicitar ni recibir instrucciones de ningún Gobierno ni de autoridad ajena a la Organización
+- Seguir las instrucciones del Gobierno del Estado de su nacionalidad en las cuestiones técnicas
+- Recibir instrucciones del Consejo de Seguridad de la ONU en las cuestiones de seguridad marítima
+- Atender las instrucciones del Estado de la sede en materia de funcionamiento de la Secretaría
+E: Art. 56 Convenio OMI: los miembros respetan el carácter exclusivamente internacional de sus funciones.
+
+P: De acuerdo con el artículo 58 del Convenio Constitutivo de la OMI, ¿quién sufraga los gastos de las delegaciones en las reuniones de la Organización?
++ Cada miembro, los de su propia delegación
+- La Organización, con cargo a su presupuesto
+- El Estado de la sede de la Organización
+- El Consejo, mediante un fondo común
+E: Art. 58 Convenio OMI: emolumentos, viajes y demás gastos.
+
+P: De acuerdo con el artículo 60 del Convenio Constitutivo de la OMI, ¿cómo se reparten los gastos de la Organización entre sus miembros?
++ La Asamblea los prorratea con una escala que fija tras examinar las propuestas del Consejo
+- El Consejo los reparte a partes iguales entre todos los miembros de la Organización
+- Se reparten en proporción al número de buques inscritos en el registro de cada miembro
+- El Secretario General los reparte según la escala de cuotas de las Naciones Unidas
+E: Art. 60.b) Convenio OMI. La Asamblea examina y aprueba también el presupuesto (art. 60.a).
+
+P: De acuerdo con el artículo 61 del Convenio Constitutivo de la OMI, ¿qué consecuencia tiene que un miembro incumpla sus obligaciones financieras durante un año desde su vencimiento?
++ Carece de voto en la Asamblea, el Consejo y los comités, salvo exención de la Asamblea
+- Queda suspendido como miembro hasta que pague, por decisión del Secretario General
+- Pierde su puesto en el Consejo, aunque mantiene el voto en la Asamblea y los comités
+- Se le impone un recargo del 10 por ciento sobre la cuota pendiente de pago
+E: Art. 61 Convenio OMI, en la redacción de 1991 que incluye el Comité de Facilitación.
+
+P: De acuerdo con el artículo 62 del Convenio Constitutivo de la OMI, ¿cómo se toman, como regla general, las decisiones de sus órganos?
++ Por mayoría de votos de los miembros presentes y votantes
+- Por mayoría absoluta de todos los miembros de la Organización
+- Por consenso, sin votación, salvo petición de un tercio de los miembros
+- Por mayoría de dos tercios de los miembros presentes y votantes
+E: Art. 62.b) Convenio OMI: las que requieren dos tercios, por dos tercios de los miembros presentes.
+
+P: De acuerdo con el artículo 62 del Convenio Constitutivo de la OMI, ¿cómo se consideran los miembros que se abstienen de votar?
++ Como no votantes
+- Como votos en contra
+- Como votos a favor
+- Como ausentes
+E: Art. 62.c) Convenio OMI: «presentes y votantes» son los que emiten voto afirmativo o negativo.
+
+P: De acuerdo con el artículo 63 del Convenio Constitutivo de la OMI, ¿cómo puede cambiarse la sede de la Organización, establecida en Londres?
++ Por decisión de la Asamblea por mayoría de dos tercios
+- Por decisión del Consejo por mayoría simple
+- Por enmienda del Convenio aceptada por todos los miembros
+- Por acuerdo entre el Secretario General y el Reino Unido
+E: Art. 63.b) Convenio OMI. La Asamblea puede reunirse fuera de la sede si el Consejo lo juzga necesario (art. 63.c).
+
+P: De acuerdo con el artículo 64 del Convenio Constitutivo de la OMI, ¿con qué carácter está vinculada la Organización a las Naciones Unidas?
++ Como organismo especializado en navegación marítima y sus efectos en el medio marino
+- Como órgano subsidiario de la Asamblea General de las Naciones Unidas
+- Como comisión regional del Consejo Económico y Social de las Naciones Unidas
+- Como programa autónomo del Programa de las Naciones Unidas para el Medio Ambiente
+E: Art. 64 Convenio OMI, conforme al art. 57 de la Carta y mediante acuerdo del art. 63 de la Carta.
+
+P: De acuerdo con el artículo 67 del Convenio Constitutivo de la OMI, ¿con qué organizaciones puede concertar la OMI arreglos de consulta y colaboración?
++ Con organizaciones internacionales no gubernamentales
+- Solo con organismos especializados de la ONU
+- Solo con organizaciones regionales de la UE
+- Con empresas navieras de los Estados miembros
+E: Art. 67 Convenio OMI, en las cuestiones de su competencia.
+
+P: De acuerdo con el artículo 71 del Convenio Constitutivo de la OMI, ¿cuándo entra en vigor una enmienda al Convenio?
++ Doce meses después de su aceptación por dos tercios de los miembros, sin contar los asociados
+- Seis meses después de su aprobación por la Asamblea por mayoría de dos tercios
+- Al día siguiente de su depósito ante el Secretario General de las Naciones Unidas
+- Cuando la acepten todos los miembros, incluidos los miembros asociados
+E: Art. 71 Convenio OMI: entra en vigor para todos los miembros.
+
+P: De acuerdo con el artículo 71 del Convenio Constitutivo de la OMI, ¿con qué antelación mínima envía el Secretario General a los miembros los proyectos de enmienda?
++ Seis meses antes de su examen por la Asamblea
+- Tres meses antes de su examen por la Asamblea
+- Un año antes de su examen por el Consejo
+- Sesenta días antes de su examen por el Consejo
+E: Art. 71 Convenio OMI.
+
+P: De acuerdo con el artículo 75 del Convenio Constitutivo de la OMI, ¿qué se hace con una cuestión jurídica que no puede resolverse por los medios del artículo 74?
++ Se remite a la Corte Internacional de Justicia para que emita una opinión consultiva
+- Se somete a un tribunal arbitral compuesto por tres árbitros nombrados por las partes
+- Se remite al Tribunal Internacional del Derecho del Mar para una sentencia vinculante
+- Se somete al Consejo de Seguridad de las Naciones Unidas para su decisión definitiva
+E: Art. 75 Convenio OMI, conforme al art. 96 de la Carta de las Naciones Unidas.
+
+P: De acuerdo con el artículo 78 del Convenio Constitutivo de la OMI, ¿cuándo surte efecto el retiro de un miembro?
++ Doce meses después de que el Secretario General de la ONU reciba la notificación escrita
+- Seis meses después de que el Secretario General de la OMI reciba la notificación escrita
+- En la fecha en que la Asamblea tome conocimiento de la notificación del miembro
+- Al término del bienio presupuestario en curso, una vez saldadas sus cuotas
+E: Art. 78.a) Convenio OMI.
+
+P: De acuerdo con el artículo 79 del Convenio Constitutivo de la OMI, ¿qué requisito se fijó para su entrada en vigor?
++ La adhesión de 21 Estados, siete de ellos con al menos 1.000.000 de toneladas brutas cada uno
+- La adhesión de 35 Estados que representen al menos el 50 por ciento del tonelaje mundial
+- La ratificación de todos los Estados invitados a la Conferencia Marítima de Ginebra de 1948
+- La adhesión de 15 Estados, cinco de ellos con al menos 500.000 toneladas brutas cada uno
+E: Art. 79 Convenio OMI.
+
+P: De acuerdo con el artículo 81 del Convenio Constitutivo de la OMI, ¿qué textos del Convenio son igualmente auténticos?
++ El español, el francés y el inglés
+- El inglés y el francés, únicamente
+- Los seis idiomas oficiales de la ONU
+- El inglés, el francés y el ruso
+E: Art. 81 Convenio OMI: el Convenio se depositó ante el Secretario General de las Naciones Unidas.
