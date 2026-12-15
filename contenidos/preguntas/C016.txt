@@ -1,0 +1,380 @@
+# C016 · Protección de datos, transparencia y gobierno abierto
+# Fuentes: art. 18.4 y 105.b) CE, Reglamento (UE) 2016/679 (RGPD), LO 3/2018 (BOE-A-2018-16673) y Ley 19/2013 (BOE-A-2013-12887) consolidadas, y resumen C016.
+
+P: ¿Qué artículo de la Constitución limita el uso de la informática para garantizar el honor y la intimidad?
++ El artículo 18.4
+- El artículo 20.1
+- El artículo 105.b)
+- El artículo 24.2
+E: Art. 18.4 CE: la ley limitará el uso de la informática para garantizar el honor y la intimidad; el TC lo configura como derecho fundamental autónomo (STC 292/2000).
+
+P: ¿Qué norma europea es la base del régimen de protección de datos?
++ El Reglamento (UE) 2016/679, General de Protección de Datos
+- La Directiva 95/46/CE, vigente
+- El Reglamento (UE) 910/2014
+- La Directiva (UE) 2019/1024
+E: El RGPD (Reglamento (UE) 2016/679) es directamente aplicable desde el 25 de mayo de 2018 y derogó la Directiva 95/46/CE.
+
+P: ¿Qué ley orgánica adapta el ordenamiento español al RGPD?
++ La Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales
+- La Ley Orgánica 15/1999
+- La Ley 19/2013
+- La Ley Orgánica 1/1982
+E: Art. 1 LOPDGDD: la LO 3/2018 adapta el ordenamiento al RGPD y garantiza los derechos digitales.
+
+P: ¿En qué artículo del RGPD se enuncian los principios del tratamiento?
++ En el artículo 5
+- En el artículo 6
+- En el artículo 9
+- En el artículo 33
+E: Art. 5 RGPD: licitud, lealtad y transparencia; limitación de la finalidad; minimización; exactitud; limitación del plazo de conservación; integridad y confidencialidad; responsabilidad proactiva.
+
+P: ¿Qué principio exige que los datos sean adecuados, pertinentes y limitados a lo necesario?
++ La minimización de datos
+- La exactitud
+- La limitación de la finalidad
+- La responsabilidad proactiva
+E: Art. 5.1.c) RGPD: minimización de datos.
+
+P: ¿Qué principio obliga al responsable a cumplir y poder demostrar el cumplimiento de los principios?
++ La responsabilidad proactiva
+- La transparencia
+- La integridad y confidencialidad
+- La lealtad
+E: Art. 5.2 RGPD: el responsable será responsable del cumplimiento y capaz de demostrarlo (responsabilidad proactiva o accountability).
+
+P: ¿Qué principio impide tratar los datos de manera incompatible con los fines para los que se recogieron?
++ La limitación de la finalidad
+- La minimización
+- La exactitud
+- La limitación del plazo de conservación
+E: Art. 5.1.b) RGPD: recogidos con fines determinados, explícitos y legítimos, sin tratamiento ulterior incompatible.
+
+P: ¿Qué artículo del RGPD recoge las bases de legitimación del tratamiento?
++ El artículo 6
+- El artículo 5
+- El artículo 15
+- El artículo 37
+E: Art. 6.1 RGPD: consentimiento, contrato, obligación legal, intereses vitales, interés público o poderes públicos, e interés legítimo.
+
+P: ¿Cuál es la base de legitimación más habitual de los tratamientos de las Administraciones Públicas?
++ El cumplimiento de una misión de interés público o el ejercicio de poderes públicos
+- El interés legítimo del responsable
+- El consentimiento en todo caso
+- La ejecución de un contrato privado
+E: Art. 6.1.e) RGPD: tratamiento necesario para una misión realizada en interés público o en el ejercicio de poderes públicos.
+
+P: ¿Pueden las autoridades públicas invocar el interés legítimo para sus tratamientos en el ejercicio de sus funciones?
++ No
+- Sí, siempre
+- Solo con autorización de la AEPD
+- Solo para datos de salud
+E: Art. 6.1, párrafo segundo, RGPD: el interés legítimo no se aplica al tratamiento realizado por autoridades públicas en el ejercicio de sus funciones.
+
+P: ¿Cuál de estos datos es una categoría especial del art. 9 RGPD?
++ Los datos relativos a la salud
+- El número de teléfono
+- La dirección postal
+- El número de cuenta bancaria
+E: Art. 9.1 RGPD: origen étnico, opiniones políticas, religión, afiliación sindical, datos genéticos, biométricos, salud, vida u orientación sexual.
+
+P: ¿A partir de qué edad puede un menor prestar por sí mismo el consentimiento al tratamiento en España?
++ Mayor de catorce años
+- Mayor de dieciséis años
+- Mayor de trece años
+- Mayor de dieciocho años
+E: Art. 7.1 LOPDGDD: el tratamiento de datos de un menor solo podrá fundarse en su consentimiento cuando sea mayor de catorce años.
+
+P: ¿Cuál de estos NO es un derecho del interesado reconocido en el RGPD?
++ El derecho de veto sobre las leyes
+- El derecho de acceso
+- El derecho de supresión
+- El derecho a la portabilidad
+E: Arts. 15 a 22 RGPD: acceso, rectificación, supresión, limitación, portabilidad, oposición y no ser objeto de decisiones automatizadas.
+
+P: ¿Con qué otro nombre se conoce el derecho de supresión?
++ Derecho al olvido
+- Derecho de bloqueo
+- Derecho de cancelación preventiva
+- Derecho de rectificación
+E: Art. 17 RGPD: derecho de supresión («el derecho al olvido»).
+
+P: ¿En qué plazo general debe responder el responsable a una solicitud de ejercicio de derechos?
++ Un mes, prorrogable dos meses más en casos complejos
+- Diez días
+- Tres meses
+- Quince días hábiles
+E: Art. 12.3 RGPD: sin dilación indebida y a más tardar en un mes, prorrogable otros dos meses.
+
+P: ¿Pueden ejercerse los derechos mediante representante?
++ Sí, legal o voluntario
+- No, solo personalmente
+- Solo por representante legal
+- Solo ante notario
+E: Art. 12.1 LOPDGDD: podrán ejercerse directamente o por medio de representante legal o voluntario.
+
+P: ¿Quién determina los fines y medios del tratamiento?
++ El responsable del tratamiento
+- El encargado del tratamiento
+- El delegado de protección de datos
+- El interesado
+E: Art. 4.7 RGPD: responsable es quien determina los fines y medios del tratamiento.
+
+P: ¿Quién trata datos por cuenta del responsable?
++ El encargado del tratamiento
+- El delegado de protección de datos
+- La autoridad de control
+- El tercero
+E: Art. 4.8 RGPD: encargado es quien trata datos personales por cuenta del responsable.
+
+P: ¿En qué plazo debe notificarse una violación de seguridad a la autoridad de control?
++ En 72 horas desde que se tenga constancia, si es posible
+- En 24 horas
+- En un mes
+- En diez días hábiles
+E: Art. 33.1 RGPD: sin dilación indebida y, de ser posible, a más tardar 72 horas después de haber tenido constancia.
+
+P: ¿Cuándo es obligatoria una evaluación de impacto?
++ Cuando sea probable que el tratamiento entrañe un alto riesgo para los derechos y libertades
+- En todo tratamiento
+- Nunca, es voluntaria
+- Solo en tratamientos en papel
+E: Art. 35.1 RGPD: cuando sea probable que un tipo de tratamiento entrañe un alto riesgo para los derechos y libertades.
+
+P: ¿Qué obligación del RGPD exige integrar la protección de datos desde el inicio del diseño?
++ La protección de datos desde el diseño y por defecto
+- El registro de actividades
+- La evaluación de impacto
+- La notificación de brechas
+E: Art. 25 RGPD: protección de datos desde el diseño y por defecto.
+
+P: ¿Deben las autoridades y organismos públicos designar un delegado de protección de datos?
++ Sí, siempre (salvo tribunales en función judicial)
+- No, nunca
+- Solo si tienen más de 250 empleados
+- Solo si tratan datos de salud
+E: Art. 37.1.a) RGPD: cuando el tratamiento lo lleve a cabo una autoridad u organismo público, excepto tribunales en ejercicio de su función judicial.
+
+P: ¿Qué naturaleza tiene la Agencia Española de Protección de Datos?
++ Autoridad administrativa independiente de ámbito estatal
+- Organismo autónomo dependiente de Justicia
+- Dirección General de un Ministerio
+- Órgano del Consejo General del Poder Judicial
+E: Art. 44.1 LOPDGDD: autoridad administrativa independiente de ámbito estatal, con personalidad jurídica propia.
+
+P: ¿Quién nombra a la Presidencia de la AEPD?
++ El Gobierno, a propuesta del Ministerio de Justicia
+- El Congreso por mayoría absoluta
+- El Rey a propuesta del CGPJ
+- El Defensor del Pueblo
+E: Art. 48.3 LOPDGDD: nombrados por el Gobierno, a propuesta del Ministerio de Justicia, previa comparecencia ante el Congreso.
+
+P: ¿En qué plazo prescriben las infracciones muy graves en materia de protección de datos?
++ Tres años
+- Dos años
+- Un año
+- Cinco años
+E: Art. 72.1 LOPDGDD: las infracciones muy graves prescribirán a los tres años.
+
+P: ¿En qué plazo prescriben las infracciones graves?
++ Dos años
+- Tres años
+- Un año
+- Seis meses
+E: Art. 73 LOPDGDD: las infracciones graves prescribirán a los dos años.
+
+P: ¿En qué plazo prescriben las sanciones de importe igual o inferior a 40.000 euros?
++ Un año
+- Dos años
+- Tres años
+- Seis meses
+E: Art. 78.1.a) LOPDGDD: las sanciones de importe igual o inferior a 40.000 euros prescriben en un año.
+
+P: ¿Qué régimen se aplica a las Administraciones Públicas que cometen infracciones de protección de datos?
++ Se declara la infracción y se ordenan medidas correctoras, sin multa administrativa
+- Se les impone la multa máxima del RGPD
+- Quedan exentas de toda responsabilidad
+- Se les aplica el régimen de las empresas privadas
+E: Art. 77.2 LOPDGDD: resolución declarando la infracción y medidas para que cese o se corrija, con excepción de la multa del art. 58.2.i) RGPD.
+
+P: ¿Qué artículo de la Constitución prevé el acceso de los ciudadanos a los archivos y registros administrativos?
++ El artículo 105.b)
+- El artículo 18.4
+- El artículo 23.1
+- El artículo 9.3
+E: Art. 105.b) CE: acceso a archivos y registros, salvo en lo que afecte a la seguridad y defensa, la averiguación de delitos y la intimidad.
+
+P: ¿Qué ley regula la transparencia, el acceso a la información pública y el buen gobierno?
++ La Ley 19/2013, de 9 de diciembre
+- La Ley 39/2015
+- La Ley Orgánica 3/2018
+- La Ley 37/2007
+E: Art. 1 Ley 19/2013: objeto de ampliar la transparencia, regular el derecho de acceso y establecer obligaciones de buen gobierno.
+
+P: ¿Qué es la publicidad activa?
++ La obligación de publicar de oficio, de forma periódica y actualizada, información relevante
+- La respuesta a solicitudes de acceso
+- La publicidad institucional en medios
+- La notificación de actos administrativos
+E: Art. 5.1 Ley 19/2013: publicarán de forma periódica y actualizada la información relevante para la transparencia.
+
+P: ¿Qué instrumento de la AGE facilita el acceso a la información de publicidad activa?
++ El Portal de la Transparencia
+- La Base de Datos Nacional de Subvenciones
+- El perfil de contratante
+- El Punto de Acceso General únicamente
+E: Art. 10.1 Ley 19/2013: la AGE desarrollará un Portal de la Transparencia.
+
+P: ¿Quiénes son titulares del derecho de acceso a la información pública?
++ Todas las personas
+- Solo los ciudadanos españoles
+- Solo los interesados en un procedimiento
+- Solo los periodistas
+E: Art. 12 Ley 19/2013: todas las personas tienen derecho a acceder a la información pública.
+
+P: ¿Qué se entiende por información pública?
++ Contenidos o documentos en poder de los sujetos obligados, elaborados o adquiridos en el ejercicio de sus funciones
+- Solo los documentos publicados en el BOE
+- Solo las resoluciones firmes
+- Cualquier opinión de un empleado público
+E: Art. 13 Ley 19/2013: contenidos o documentos, cualquiera que sea su formato, que obren en poder de los sujetos obligados.
+
+P: ¿Debe el solicitante motivar su solicitud de acceso?
++ No está obligado, aunque puede exponer sus motivos
+- Sí, siempre
+- Sí, si la información es extensa
+- Solo si es una persona jurídica
+E: Art. 17.3 Ley 19/2013: el solicitante no está obligado a motivar su solicitud.
+
+P: ¿Cuál de estos NO es un límite del derecho de acceso del art. 14 Ley 19/2013?
++ La comodidad del órgano administrativo
+- La seguridad nacional
+- Los intereses económicos y comerciales
+- El secreto profesional y la propiedad intelectual
+E: Art. 14.1 Ley 19/2013: seguridad nacional, defensa, relaciones exteriores, seguridad pública, intereses económicos, secreto profesional, entre otros.
+
+P: ¿Cómo deben aplicarse los límites al derecho de acceso?
++ De forma justificada y proporcionada, atendiendo a un posible interés público o privado superior
+- De forma automática
+- A discreción del órgano sin motivación
+- Solo si lo pide un tercero
+E: Art. 14.2 Ley 19/2013: aplicación justificada y proporcionada (test del daño y del interés público).
+
+P: Si la información contiene datos sobre ideología, religión o afiliación sindical, ¿cuándo puede darse el acceso?
++ Solo con consentimiento expreso y por escrito del afectado, salvo que los hubiera hecho públicos
+- Siempre que se pida
+- Con autorización del superior jerárquico
+- Nunca
+E: Art. 15.1 Ley 19/2013: consentimiento expreso y por escrito, salvo que el afectado los hubiera hecho manifiestamente públicos.
+
+P: ¿Cuál de estas es causa de inadmisión de una solicitud de acceso?
++ Que la información requiera una acción previa de reelaboración
+- Que el solicitante no motive su solicitud
+- Que el solicitante sea extranjero
+- Que la información esté en formato electrónico
+E: Art. 18.1.c) Ley 19/2013: información para cuya divulgación sea necesaria una acción previa de reelaboración.
+
+P: ¿Es causa de inadmisión que la información tenga carácter auxiliar o de apoyo, como borradores o notas?
++ Sí
+- No, nunca
+- Solo si son anteriores a cinco años
+- Solo en la Administración local
+E: Art. 18.1.b) Ley 19/2013: información auxiliar o de apoyo: notas, borradores, opiniones, resúmenes, comunicaciones e informes internos.
+
+P: ¿En qué plazo debe resolverse una solicitud de acceso?
++ Un mes desde la recepción, ampliable por otro mes
+- Tres meses
+- Diez días
+- Seis meses
+E: Art. 20.1 Ley 19/2013: plazo máximo de un mes, ampliable por otro mes por volumen o complejidad.
+
+P: ¿Qué sentido tiene el silencio en las solicitudes de acceso a la información?
++ Desestimatorio
+- Estimatorio
+- No existe silencio
+- Estimatorio si es información medioambiental
+E: Art. 20.4 Ley 19/2013: transcurrido el plazo sin resolución se entenderá desestimada la solicitud.
+
+P: ¿Por qué vía se realiza preferentemente el acceso a la información?
++ Por vía electrónica
+- En papel por correo certificado
+- Presencialmente en la oficina
+- Por teléfono
+E: Art. 22.1 Ley 19/2013: el acceso se realizará preferentemente por vía electrónica.
+
+P: ¿Qué carácter tiene la reclamación ante el Consejo de Transparencia y Buen Gobierno?
++ Potestativo y previo a la vía contencioso-administrativa
+- Obligatorio en todo caso
+- Posterior a la sentencia
+- Sustitutivo de la vía judicial
+E: Art. 24.1 Ley 19/2013: reclamación potestativa y previa a la impugnación en vía contencioso-administrativa.
+
+P: ¿En qué plazo se interpone la reclamación ante el CTBG?
++ Un mes desde el día siguiente a la notificación o a la producción del silencio
+- Diez días
+- Tres meses
+- Dos meses
+E: Art. 24.2 Ley 19/2013: en el plazo de un mes.
+
+P: ¿Qué naturaleza tiene la reclamación del art. 24 respecto a los recursos administrativos?
++ Es sustitutiva de los recursos administrativos
+- Es complementaria del recurso de alzada
+- Es un recurso judicial
+- Es una queja ante el Defensor del Pueblo
+E: Art. 23.1 Ley 19/2013: la reclamación tiene la consideración de sustitutiva de los recursos administrativos.
+
+P: ¿Por cuánto tiempo se nombra al Presidente del Consejo de Transparencia y Buen Gobierno?
++ Cinco años, no renovable
+- Cuatro años, renovable
+- Seis años, renovable una vez
+- Indefinidamente
+E: Art. 37.1 Ley 19/2013: nombrado por un período no renovable de cinco años mediante Real Decreto.
+
+P: ¿Cuál de estos forma parte de la Comisión de Transparencia y Buen Gobierno?
++ Un representante del Tribunal de Cuentas
+- Un representante de los sindicatos
+- Un magistrado del Tribunal Supremo
+- El Fiscal General del Estado
+E: Art. 36.2 Ley 19/2013: Presidente, un Diputado, un Senador, representantes del Tribunal de Cuentas, Defensor del Pueblo, AEPD, y otros.
+
+P: ¿A quiénes se aplica el título II de la Ley 19/2013 (buen gobierno) en la AGE?
++ A los miembros del Gobierno, los Secretarios de Estado y el resto de altos cargos
+- A todos los funcionarios
+- Al personal laboral
+- A los contratistas
+E: Art. 25.1 Ley 19/2013: miembros del Gobierno, Secretarios de Estado y altos cargos de la AGE y del sector público estatal.
+
+P: ¿Cuál de estos es un principio general de buen gobierno del art. 26?
++ Actuar con transparencia de acuerdo con los principios de eficacia, economía y eficiencia
+- Actuar con discrecionalidad absoluta
+- Favorecer a los afines políticos
+- Ocultar la información a los ciudadanos
+E: Art. 26.2.a).1.º Ley 19/2013: transparencia en la gestión, con eficacia, economía y eficiencia, para satisfacer el interés general.
+
+P: ¿Cuál de estos es un principio de actuación del art. 26.2.b)?
++ Guardar la debida reserva respecto a los hechos o informaciones conocidos por razón del cargo
+- Aceptar regalos que superen los usos habituales
+- Compatibilizar libremente cualquier actividad
+- Delegar la responsabilidad en los subordinados
+E: Art. 26.2.b).2.º Ley 19/2013: guardarán la debida reserva respecto a los hechos o informaciones conocidos con motivo u ocasión del cargo.
+
+P: ¿Cuáles son los pilares del gobierno abierto?
++ Transparencia, participación, colaboración y rendición de cuentas
+- Jerarquía, centralización y secreto
+- Eficacia, coordinación y desconcentración
+- Legalidad, tipicidad y proporcionalidad
+E: El gobierno abierto se basa en transparencia, participación y colaboración ciudadana y rendición de cuentas.
+
+P: ¿Qué iniciativa internacional impulsa el gobierno abierto mediante planes de acción nacionales?
++ La Alianza para el Gobierno Abierto (Open Government Partnership)
+- La Organización Mundial del Comercio
+- El Consejo de Europa
+- La OTAN
+E: España forma parte de la Alianza para el Gobierno Abierto desde 2011 y aprueba planes de acción periódicos.
+
+P: ¿Qué ley regula la reutilización de la información del sector público?
++ La Ley 37/2007
+- La Ley 19/2013
+- La Ley 40/2015
+- La Ley 11/2007
+E: La Ley 37/2007, de 16 de noviembre, regula la reutilización de la información del sector público (datos abiertos).
