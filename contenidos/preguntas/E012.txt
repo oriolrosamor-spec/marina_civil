@@ -1,0 +1,417 @@
+# E012 · Agencia Europea de Seguridad Marítima (EMSA) y Comité COSS
+# Fuentes: Reglamento (UE) 2025/2434, de 26 de noviembre de 2025, relativo a la EMSA (DOUE de 29/12/2025, BOE DOUE-L-2025-82042), que deroga el Reglamento (CE) 1406/2002; Reglamento (CE) 2099/2002, de 5 de noviembre de 2002, Comité COSS (BOE DOUE-L-2002-82128).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: denominación del Comité COSS (2017); tareas de la Agencia y sanciones (2018) y reuniones ordinarias del Consejo de Administración (2022), estas dos con la numeración del Reglamento 2025/2434.
+
+P: De acuerdo con el artículo 1 del Reglamento (UE) 2025/2434, ¿qué relación tiene la Agencia que crea con la creada por el Reglamento (CE) n.º 1406/2002?
++ La sustituye y le sucede
+- Coexiste con ella hasta 2031
+- La absorbe como centro regional
+- Queda subordinada a ella
+E: Art. 1.1 Reglamento 2025/2434: la nueva Agencia sustituirá y sucederá a la creada por el Reglamento 1406/2002, que queda derogado (art. 41).
+
+P: De acuerdo con el artículo 1 del Reglamento (UE) 2025/2434, ¿a quién asiste la Agencia Europea de Seguridad Marítima en la aplicación del Derecho de la Unión relativo al transporte marítimo?
++ A los Estados miembros y a la Comisión
+- Solo al Parlamento Europeo y al Consejo
+- A las organizaciones reconocidas y navieras
+- Solo a la Organización Marítima Internacional
+E: Art. 1.3: asistencia técnica, operativa y científica a los Estados miembros y a la Comisión.
+
+P: De acuerdo con el artículo 1 del Reglamento (UE) 2025/2434, la asistencia que presta la Agencia y las tareas de los artículos 4 a 11 se entenderán:
++ Sin perjuicio de los derechos y responsabilidades de los Estados miembros
+- Como sustitución de las competencias de los Estados de abanderamiento
+- Como funciones exclusivas que los Estados miembros ya no pueden ejercer
+- Subordinadas a la autorización previa de la Organización Marítima Internacional
+E: Art. 1.5 Reglamento 2025/2434.
+
+P: De acuerdo con el artículo 2 del Reglamento (UE) 2025/2434, ¿cuál de estos es uno de los objetivos principales de la Agencia?
++ Reducir las emisiones de gases de efecto invernadero de los buques
+- Fijar las tarifas portuarias de los puertos de interés general de la Unión
+- Gestionar los registros de buques de los Estados miembros
+- Expedir los títulos profesionales de la gente de mar europea
+E: Art. 2.1: seguridad y protección marítimas, reducción de emisiones de GEI, sostenibilidad, prevención y lucha contra la contaminación.
+
+P: De acuerdo con el artículo 2 del Reglamento (UE) 2025/2434, el objetivo de seguridad marítima de la Agencia es garantizar un nivel elevado, uniforme y eficaz dirigido a:
++ La reducción máxima de los accidentes
+- La reducción de los costes de flete
+- La armonización de los salarios a bordo
+- La supresión de los controles en puerto
+E: Art. 2.1 Reglamento 2025/2434.
+
+P: De acuerdo con el artículo 2 del Reglamento (UE) 2025/2434, además de la contaminación causada por buques, ¿qué otra contaminación marina entra en los objetivos de la Agencia?
++ La causada por instalaciones de hidrocarburos y de gas
+- La causada por vertidos urbanos de origen terrestre
+- La causada por la actividad agrícola de las cuencas
+- La causada por la pesca deportiva en aguas costeras
+E: Art. 2.1: lucha contra la contaminación marina causada por instalaciones de hidrocarburos y de gas.
+
+P: De acuerdo con el artículo 3 del Reglamento (UE) 2025/2434, ¿cuál de estas es una tarea de asistencia técnica horizontal de la Agencia?
++ Asistir a la Comisión en el seguimiento de la aplicación del Derecho de la Unión
+- Decidir las sanciones a los Estados miembros por sus incumplimientos
+- Interponer recursos por incumplimiento ante el Tribunal de Justicia
+- Aprobar las leyes nacionales de transposición de las directivas
+E: Art. 3.1.a): seguimiento de la aplicación, en particular con visitas e inspecciones (art. 10). La Agencia no sanciona a los Estados (pregunta de 2018).
+
+P: De acuerdo con el Reglamento (UE) 2025/2434, que sustituye al Reglamento 1406/2002, NO es una tarea de la Agencia:
++ Decidir las sanciones a los Estados miembros derivadas de sus visitas
+- Colaborar con los Estados miembros en actividades de formación
+- Facilitar la cooperación en la investigación de siniestros marítimos
+- Asistir a la Comisión en la preparación y actualización de la legislación de la Unión
+E: Arts. 3, 4.4 y 10: la Agencia asiste, forma y coopera; las visitas terminan en un informe a la Comisión y al Estado, no en sanciones.
+
+P: De acuerdo con el artículo 3 del Reglamento (UE) 2025/2434, ¿quién aprueba las actividades de formación que la Agencia proporciona a los Estados miembros?
++ El Consejo de Administración
+- El Consejo de la Unión Europea
+- El Tribunal de Cuentas Europeo
+- El Parlamento Europeo en pleno
+E: Art. 3.2: se desarrollan en consulta con los Estados miembros y la Comisión y las aprueba el Consejo de Administración (art. 17).
+
+P: De acuerdo con el artículo 4 del Reglamento (UE) 2025/2434, ¿con qué periodicidad presenta la Agencia a la Comisión un informe sobre los avances en seguridad marítima?
++ Cada tres años
+- Cada seis meses
+- Cada año natural
+- Cada cinco años
+E: Art. 4.1. También son trienales los informes de sostenibilidad (art. 5.11) y de descarbonización (art. 6.6).
+
+P: De acuerdo con el artículo 4 del Reglamento (UE) 2025/2434, en relación con la Directiva 2009/16/CE sobre control por el Estado del puerto, la Agencia:
++ Asiste a la Comisión con la base de datos de inspecciones
+- Realiza ella misma las inspecciones de todos los buques
+- Decide la detención de los buques en los puertos de la Unión
+- Sustituye al Memorando de París en la selección de buques
+E: Art. 4.3: base de datos de inspecciones, herramienta de validación y programa de formación de inspectores conforme al Memorando de París.
+
+P: De acuerdo con el artículo 4 del Reglamento (UE) 2025/2434, ¿cuándo presta la Agencia apoyo operativo a las investigaciones de seguridad marítima de los Estados miembros?
++ A petición de sus autoridades de investigación y sin conflicto de intereses
+- Siempre, porque dirige todas las investigaciones de siniestros de la Unión
+- Solo cuando el siniestro afecte a buques de pabellón de un tercer país
+- Nunca, porque las investigaciones son competencia exclusiva nacional
+E: Art. 4.4 Reglamento 2025/2434.
+
+P: De acuerdo con el artículo 4 del Reglamento (UE) 2025/2434, en relación con las organizaciones reconocidas, la Agencia proporciona a la Comisión:
++ Un dictamen sobre su evaluación y asistencia sobre medidas correctoras o multas
+- La autorización definitiva para actuar en nombre de los Estados de abanderamiento
+- La retirada directa del reconocimiento sin intervención de ninguna institución
+- La fijación de las tarifas que cobran por los reconocimientos y la certificación
+E: Art. 4.6 (Reglamento 391/2009).
+
+P: De acuerdo con el artículo 4 del Reglamento (UE) 2025/2434, ¿qué estadísticas analiza la Agencia de conformidad con la Directiva (UE) 2022/993?
++ Las estadísticas sobre la gente de mar
+- Las estadísticas de capturas pesqueras
+- Las estadísticas de tráfico de cruceros
+- Las estadísticas de precios del combustible
+E: Art. 4.9; a petición del Consejo de Administración, también deficiencias del CTM 2006 detectadas en inspecciones.
+
+P: De acuerdo con el artículo 5 del Reglamento (UE) 2025/2434, ¿cuándo presta la Agencia sus medios operativos adicionales de lucha contra la contaminación?
++ A petición del Estado miembro bajo cuya autoridad se realiza la limpieza
+- De oficio, en cualquier vertido detectado en aguas de la Unión
+- Solo cuando lo ordene el Comité COSS por mayoría cualificada
+- Solo en alta mar y nunca en aguas de soberanía de un Estado
+E: Art. 5.1: sin perjuicio de la responsabilidad de los Estados ribereños de disponer de mecanismos propios.
+
+P: De acuerdo con el artículo 5 del Reglamento (UE) 2025/2434, ¿a través de qué mecanismo se transmiten, cuando proceda, las solicitudes de lucha contra la contaminación?
++ El Mecanismo de Protección Civil de la Unión
+- El Mecanismo Europeo de Estabilidad Financiera
+- El Fondo internacional de indemnización FIDAC
+- El Comité de Seguridad Marítima de la OMI
+E: Art. 5.1 Reglamento 2025/2434 (Decisión 1313/2013/UE).
+
+P: De acuerdo con el artículo 5 del Reglamento (UE) 2025/2434, ¿qué es CleanSeaNet?
++ El servicio europeo por satélite para detectar la contaminación
+- El sistema de identificación y seguimiento de largo alcance de buques
+- La ventanilla única marítima europea para las formalidades de escala
+- La base de datos de inspecciones del Memorando de París
+E: Art. 5.3.a): forma parte del SafeSeaNet y apoya la persecución de descargas ilegales (Directiva 2005/35/CE).
+
+P: De acuerdo con el artículo 5 del Reglamento (UE) 2025/2434, ¿con qué otra agencia de la Unión coopera expresamente la EMSA en materia de sostenibilidad medioambiental?
++ La Agencia Europea de Control de la Pesca
+- La Agencia de la Unión para la Ciberseguridad
+- La Agencia Europea de Medicamentos
+- La Agencia de Seguridad Aérea de la Unión
+E: Art. 5.4, conforme a los acuerdos tripartitos del art. 12.2.
+
+P: De acuerdo con el artículo 6 del Reglamento (UE) 2025/2434, ¿en la aplicación de qué Reglamento asiste la Agencia manteniendo la base de datos FuelEU?
++ Reglamento (UE) 2023/1805
+- Reglamento (UE) 2015/757 (MRV)
+- Reglamento (UE) 2019/1239
+- Reglamento (CE) 725/2004
+E: Art. 6.2: FuelEU Maritime. El 2015/757 es el de seguimiento de emisiones (MRV), el 2019/1239 el EMSWe y el 725/2004 la protección.
+
+P: De acuerdo con el artículo 6 del Reglamento (UE) 2025/2434, ¿qué otra norma aplica la Agencia, junto a FuelEU y al Reglamento 2015/757, en materia de descarbonización?
++ La Directiva 2003/87/CE de comercio de derechos de emisión
+- La Directiva 2009/45/CE sobre buques de pasaje nacionales
+- La Directiva 2002/59/CE de seguimiento del tráfico marítimo
+- La Directiva 2014/90/UE sobre equipos marinos
+E: Art. 6.4 Reglamento 2025/2434, respecto del sector marítimo.
+
+P: De acuerdo con el artículo 7 del Reglamento (UE) 2025/2434, ¿en qué presta la Agencia asistencia técnica a la Comisión en materia de protección marítima?
++ En las inspecciones del artículo 9.4 del Reglamento (CE) 725/2004
+- En la persecución penal de los actos de piratería en alta mar
+- En la expedición de los certificados internacionales del Código PBIP
+- En el armamento y despliegue de guardias de seguridad a bordo
+E: Art. 7.1; el art. 7.2 añade orientación sobre ciberresiliencia e incidentes de ciberseguridad.
+
+P: De acuerdo con el artículo 8 del Reglamento (UE) 2025/2434, ¿qué sistema desarrolla, mantiene y explota la Agencia en el ámbito de la Directiva 2002/59/CE?
++ El Centro Europeo de Datos LRIT y el SafeSeaNet
+- El Sistema Mundial de Socorro y Seguridad Marítimos
+- La red de estaciones costeras de radiocomunicaciones
+- Los dispositivos de separación del tráfico de la OMI
+E: Art. 8.2, además del sistema internacional de intercambio de datos LRIT.
+
+P: De acuerdo con el artículo 8 del Reglamento (UE) 2025/2434, la transmisión de información LRIT por la Agencia estará sujeta a:
++ El consentimiento del Estado de abanderamiento
+- La autorización previa del Comité COSS
+- La aprobación del Consejo de la Unión
+- La petición expresa del capitán del buque
+E: Art. 8.3 y 8.4 Reglamento 2025/2434.
+
+P: De acuerdo con el artículo 8 del Reglamento (UE) 2025/2434, ¿qué horario tiene el centro de datos de conocimiento de la situación en el mar que gestiona la Agencia?
++ Veinticuatro horas al día, siete días a la semana
+- Laborables de 8 a 20 horas, hora de Lisboa
+- Solo durante las crisis declaradas por la Comisión
+- Doce horas al día y guardias en fines de semana
+E: Art. 8.4: apoya en seguridad, emergencias, piratería y medidas restrictivas de la Unión.
+
+P: De acuerdo con el artículo 8 del Reglamento (UE) 2025/2434, ¿qué componente del programa Copernicus ayuda a gestionar la Agencia?
++ El de vigilancia marítima del Servicio de Seguridad
+- El de vigilancia atmosférica y de calidad del aire
+- El de cambio climático y temperatura del océano
+- El de gestión de emergencias por incendios forestales
+E: Art. 8.6 Reglamento 2025/2434.
+
+P: De acuerdo con el artículo 8 del Reglamento (UE) 2025/2434, el Entorno Común de Intercambio de Información (ECII) es:
++ Una solución voluntaria de interoperabilidad entre autoridades civiles y militares
+- Un sistema obligatorio que sustituye a todos los sistemas nacionales de información
+- Una base de datos de la OMI sobre certificados de la gente de mar
+- Un registro público de buques detenidos en los puertos de la Unión
+E: Art. 8.7: completa la información de los sistemas obligatorios.
+
+P: De acuerdo con el artículo 10 del Reglamento (UE) 2025/2434, ¿cuándo realiza la Agencia visitas a los Estados miembros?
++ Si la Comisión le delega esa tarea, según el método del Consejo de Administración
+- Siempre que lo decida el director ejecutivo sin consultar a nadie
+- Solo cuando lo solicite el propio Estado miembro que va a ser visitado
+- Cuando lo acuerde el Comité COSS por mayoría de sus representantes
+E: Art. 10.1: método con enfoque integrado (Estado de abanderamiento, rector del puerto o ribereño).
+
+P: De acuerdo con el artículo 10 del Reglamento (UE) 2025/2434, ¿qué documento presentan los funcionarios de la Agencia habilitados para realizar una visita?
++ Una decisión escrita del director ejecutivo
+- Una orden judicial del Estado visitado
+- Un mandato firmado por el Comité COSS
+- Una autorización del Consejo de la Unión
+E: Art. 10.2: la decisión indica la finalidad y los objetivos de la misión.
+
+P: De acuerdo con el artículo 10 del Reglamento (UE) 2025/2434, ¿qué puede inspeccionar la Agencia en terceros países en nombre de la Comisión?
++ La formación y titulación de la gente de mar
+- Los astilleros que construyen buques de guerra
+- Las tripulaciones de los buques de recreo
+- Los puertos deportivos y las marinas privadas
+E: Art. 10.3 (Directiva 2022/993); también las organizaciones reconocidas y, art. 10.4, las instalaciones de reciclado.
+
+P: De acuerdo con el artículo 10 del Reglamento (UE) 2025/2434, al término de cada visita o inspección la Agencia:
++ Redacta un informe que remite a la Comisión y al Estado miembro
+- Impone las sanciones económicas que correspondan al Estado
+- Publica una lista de Estados incumplidores en el Diario Oficial
+- Archiva el expediente sin comunicarlo al Estado miembro afectado
+E: Art. 10.5: el informe sigue un modelo establecido por la Comisión.
+
+P: De acuerdo con el artículo 11 del Reglamento (UE) 2025/2434, ¿ante qué organismos ayuda la Agencia a los Estados miembros y a la Comisión a contribuir a su labor técnica?
++ La OMI, la OIT en transporte marítimo y el Memorando de París
+- La OTAN, la Unión Africana y el Consejo de Europa
+- La OACI, la OMC y el Banco Mundial
+- La FAO, la UNESCO y la OMS
+E: Art. 11.1 Reglamento 2025/2434.
+
+P: De acuerdo con el artículo 11 del Reglamento (UE) 2025/2434, ¿ante qué Delegación de la Unión puede el director ejecutivo destinar personal para apoyar la labor en la OMI?
++ Ante el Reino Unido
+- Ante los Estados Unidos
+- Ante la Santa Sede
+- Ante Suiza
+E: Art. 11.1: la OMI tiene su sede en Londres; requiere consentimiento previo de la Comisión y del Consejo de Administración.
+
+P: De acuerdo con el artículo 12 del Reglamento (UE) 2025/2434, ¿con qué agencias coopera la EMSA en las funciones de guardacostas?
++ Frontex y la Agencia Europea de Control de la Pesca
+- Europol y la Agencia Europea de Medio Ambiente
+- Eurojust y la Agencia de Seguridad Aérea
+- ENISA y la Agencia Ferroviaria de la Unión
+E: Art. 12.1: cooperación en el marco de un acuerdo de colaboración tripartito (art. 12.2).
+
+P: De acuerdo con el artículo 15 del Reglamento (UE) 2025/2434, ¿cuántos representantes de la Comisión con derecho a voto forman parte del Consejo de Administración?
++ Cuatro
+- Dos
+- Veintisiete
+- Ocho
+E: Art. 15.1: un representante por Estado miembro y cuatro de la Comisión, todos con voto.
+
+P: De acuerdo con el artículo 15 del Reglamento (UE) 2025/2434, los cuatro profesionales de los sectores afectados que forman parte del Consejo de Administración:
++ Los nombra la Comisión y no tienen derecho a voto
+- Los eligen los Estados miembros y tienen voto
+- Los nombra el Parlamento Europeo y tienen voto
+- Los designa la OMI y solo tienen voz consultiva
+E: Art. 15.1: uno de ellos representa a las autoridades de investigación de seguridad marítima.
+
+P: De acuerdo con el artículo 15 del Reglamento (UE) 2025/2434, ¿cuál es la duración del mandato de los miembros del Consejo de Administración?
++ Cuatro años, renovable
+- Tres años, no renovable
+- Cinco años, no renovable
+- Dos años, renovable una vez
+E: Art. 15.3 Reglamento 2025/2434.
+
+P: De acuerdo con el artículo 16 del Reglamento (UE) 2025/2434, ¿quién nombra al director ejecutivo de la Agencia?
++ El Consejo de Administración
+- El Parlamento Europeo
+- El Consejo de la Unión
+- El Comité COSS
+E: Art. 16.1.p) y art. 21.1: por mayoría de dos tercios, a partir de una lista propuesta por la Comisión.
+
+P: De acuerdo con el artículo 16 del Reglamento (UE) 2025/2434, ¿qué mayoría exige la adopción del documento único de programación por el Consejo de Administración?
++ Dos tercios de los miembros con derecho a voto
+- Mayoría simple de los miembros presentes
+- Unanimidad de los representantes de los Estados
+- Tres quintos de todos los miembros del Consejo
+E: Art. 16.1.b); la misma mayoría se exige para el presupuesto, el informe anual y el reglamento interno.
+
+P: De acuerdo con el artículo 16 del Reglamento (UE) 2025/2434, ¿a más tardar en qué fecha presenta el Consejo de Administración el informe anual de actividades consolidado?
++ El 1 de julio de cada año
+- El 31 de enero de cada año
+- El 30 de noviembre de cada año
+- El 31 de diciembre de cada año
+E: Art. 16.1.d): al Parlamento Europeo, al Consejo, a la Comisión, al Tribunal de Cuentas y a los Estados miembros.
+
+P: De acuerdo con el artículo 17 del Reglamento (UE) 2025/2434, ¿a más tardar cuándo aprueba el Consejo de Administración el documento único de programación?
++ El 30 de noviembre de cada año
+- El 31 de diciembre de cada año
+- El 1 de julio de cada año
+- El 31 de marzo del año siguiente
+E: Art. 17.1: sobre un proyecto del director ejecutivo y teniendo en cuenta el dictamen de la Comisión.
+
+P: De acuerdo con el artículo 18 del Reglamento (UE) 2025/2434, ¿cómo se elige al presidente del Consejo de Administración?
++ Entre los miembros con voto, por mayoría de dos tercios
+- Lo designa directamente la Comisión entre sus representantes
+- Por turno rotatorio anual entre los Estados miembros
+- Lo nombra el Parlamento Europeo previa audiencia
+E: Art. 18.1; mandato de cuatro años, prorrogable una vez (art. 18.3).
+
+P: De acuerdo con el artículo 19 del Reglamento (UE) 2025/2434, ¿con qué frecuencia celebra el Consejo de Administración reuniones ordinarias?
++ Dos veces al año
+- Una vez al año
+- Cuatro veces al año
+- Una vez al mes
+E: Art. 19.3; también se reúne por iniciativa del presidente o a petición de la Comisión o de un tercio de los Estados miembros (pregunta de 2022).
+
+P: De acuerdo con los artículos 19 y 20 del Reglamento (UE) 2025/2434, en relación con el Consejo de Administración, el director ejecutivo:
++ Participa en las deliberaciones pero no en las votaciones
+- Preside las reuniones y dirime los empates con su voto
+- No puede asistir a ninguna de las reuniones del Consejo
+- Vota en todas las decisiones salvo las presupuestarias
+E: Art. 19.2 (salvo conflicto de intereses) y art. 20.3. Las funciones de secretaría corresponden a la Agencia (art. 19.7).
+
+P: De acuerdo con el artículo 19 del Reglamento (UE) 2025/2434, ¿quién se encarga de las funciones de secretaría del Consejo de Administración?
++ La Agencia
+- La Comisión
+- El presidente
+- Un Estado miembro
+E: Art. 19.7 Reglamento 2025/2434.
+
+P: De acuerdo con el artículo 20 del Reglamento (UE) 2025/2434, salvo disposición en contrario, ¿cómo adopta sus decisiones el Consejo de Administración?
++ Por mayoría absoluta de los miembros con derecho a voto
+- Por unanimidad de todos sus miembros presentes en la sesión
+- Por mayoría simple de los miembros presentes
+- Por mayoría de cuatro quintos de los Estados
+E: Art. 20.1; cada miembro dispone de un voto (art. 20.3).
+
+P: De acuerdo con el artículo 21 del Reglamento (UE) 2025/2434, ¿cuál es la duración del mandato del director ejecutivo de la Agencia?
++ Cinco años, prorrogable una vez por no más de cinco años
+- Cuatro años, renovable sin límite de mandatos
+- Seis años, sin posibilidad de prórroga ni de nueva candidatura
+- Tres años, prorrogable dos veces por igual plazo
+E: Art. 21.4 y 21.5 Reglamento 2025/2434.
+
+P: De acuerdo con el artículo 22 del Reglamento (UE) 2025/2434, ¿quién es el representante legal de la Agencia?
++ El director ejecutivo
+- El presidente del Consejo
+- El comisario de Transportes
+- El vicepresidente del Consejo
+E: Art. 22.4 y art. 31.3 Reglamento 2025/2434.
+
+P: De acuerdo con el artículo 31 del Reglamento (UE) 2025/2434, ¿dónde tiene su sede la Agencia Europea de Seguridad Marítima?
++ En Lisboa (Portugal)
+- En Bruselas (Bélgica)
+- En Londres (Reino Unido)
+- En La Haya (Países Bajos)
+E: Art. 31.4. Puede haber centros regionales si lo decide el Consejo de Administración a petición de la Comisión (art. 31.5).
+
+P: De acuerdo con el artículo 41 del Reglamento (UE) 2025/2434, ¿qué norma queda derogada?
++ El Reglamento (CE) n.º 1406/2002
+- El Reglamento (CE) n.º 2099/2002 (COSS)
+- La Directiva 2002/59/CE
+- El Reglamento (CE) n.º 725/2004
+E: Art. 41. El Reglamento 2099/2002 (COSS) sigue vigente.
+
+P: De acuerdo con el artículo 1 del Reglamento (CE) n.º 2099/2002, ¿cómo se denomina el comité cuyo objetivo es acelerar la actualización de la legislación marítima y facilitar sus modificaciones conforme evolucionen los instrumentos internacionales?
++ COSS
+- MSC
+- MEPC
+- HLSGC
+E: Art. 1: Comité de seguridad marítima y prevención de la contaminación por los buques, «Comité COSS» (pregunta de 2017). MSC y MEPC son comités de la OMI.
+
+P: De acuerdo con el artículo 1 del Reglamento (CE) n.º 2099/2002, ¿cuál es uno de los objetivos del Reglamento?
++ Centralizar las tareas de los comités marítimos en un comité único
+- Crear la Agencia Europea de Seguridad Marítima con sede en Lisboa
+- Establecer el régimen de control de los buques por el Estado del puerto
+- Fijar los requisitos de formación de la gente de mar europea
+E: Art. 1.a); el art. 1.b) añade acelerar la actualización de la legislación marítima.
+
+P: De acuerdo con el artículo 2 del Reglamento (CE) n.º 2099/2002, ¿qué se entiende por «instrumentos internacionales»?
++ Los convenios, códigos y normas de la OMI, la OIT o un memorando de acuerdo
+- Solo los tratados ratificados por todos los Estados miembros de la Unión
+- Los reglamentos y directivas de la Unión en materia de transporte marítimo
+- Las normas técnicas de las sociedades de clasificación reconocidas
+E: Art. 2.1: convenios, protocolos, resoluciones, códigos, circulares… de una conferencia, la OMI, la OIT o las partes en un memorando de acuerdo.
+
+P: De acuerdo con el artículo 3 del Reglamento (CE) n.º 2099/2002, ¿a quién asiste el Comité COSS?
++ A la Comisión
+- Al Parlamento Europeo
+- A la Agencia EMSA
+- A la Secretaría de la OMI
+E: Art. 3.1: «La Comisión estará asistida por el Comité COSS». El Comité aprueba su reglamento interno (art. 3.3).
+
+P: De acuerdo con el artículo 4 del Reglamento (CE) n.º 2099/2002, ¿qué instrumentos internacionales se aplican a efectos de la legislación marítima de la Unión?
++ Los que han entrado en vigor, con sus enmiendas más recientes no excluidas
+- Solo los vigentes en la fecha de adopción de cada directiva o reglamento
+- Los que el Comité COSS haya traducido a todas las lenguas oficiales
+- Solo los ratificados expresamente por el Parlamento Europeo
+E: Art. 4: técnica de la «versión vigente», salvo las enmiendas excluidas por el control de la conformidad (art. 5).
+
+P: De acuerdo con el artículo 5 del Reglamento (CE) n.º 2099/2002, ¿para qué sirve el procedimiento de control de la conformidad?
++ Para excluir enmiendas internacionales que rebajen el nivel de seguridad de la Unión
+- Para comprobar que los buques cumplen los convenios en las inspecciones en puerto
+- Para certificar que los equipos marinos llevan el marcado de conformidad
+- Para verificar que las navieras cumplen las normas de la competencia
+E: Art. 5.2: también cuando la enmienda sea incompatible con la legislación marítima de la Unión.
+
+P: De acuerdo con el artículo 5 del Reglamento (CE) n.º 2099/2002, ¿quién puede iniciar el procedimiento de control de la conformidad?
++ La Comisión, por iniciativa propia o a instancias de un Estado miembro
+- Cualquier naviera afectada mediante recurso ante el Comité COSS
+- La Agencia EMSA por decisión de su director ejecutivo
+- El Secretario General de la OMI a petición de la Unión
+E: Art. 5.3 Reglamento 2099/2002.
+
+P: De acuerdo con el artículo 5 del Reglamento (CE) n.º 2099/2002, ¿cuándo debe haber finalizado el procedimiento de control de la conformidad?
++ Al menos un mes antes del fin del plazo de aceptación tácita de la enmienda
+- Dentro de los seis meses siguientes a la entrada en vigor de la enmienda
+- Antes de que la enmienda se publique en el Diario Oficial de la Unión
+- En el plazo de un año desde que la enmienda se adopta en la OMI
+E: Art. 5.3, párrafo tercero: o un mes antes de la fecha prevista de entrada en vigor.
+
+P: De acuerdo con el artículo 5 del Reglamento (CE) n.º 2099/2002, mientras dura el procedimiento de control de la conformidad, los Estados miembros:
++ Se abstienen de incorporar la enmienda a su Derecho nacional
+- Deben aplicar la enmienda de forma provisional e inmediata
+- Pueden aplicarla solo a los buques de su propio pabellón
+- Deben denunciar el convenio internacional afectado
+E: Art. 5.4 Reglamento 2099/2002.
+
+P: De acuerdo con el artículo 6 del Reglamento (CE) n.º 2099/2002, ¿cómo se da a conocer el texto de las enmiendas internacionales integradas en la legislación marítima de la Unión?
++ Se publican, con carácter informativo, en el Diario Oficial
+- Se notifican individualmente a cada naviera por la EMSA
+- Se publican solo en la página web de la OMI en inglés
+- Se comunican a los capitanes por avisos a los navegantes
+E: Art. 6 Reglamento 2099/2002.
