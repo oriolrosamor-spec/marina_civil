@@ -1,0 +1,401 @@
+# E004 · TRLPEMM (1): disposiciones generales y sistema portuario estatal
+# Fuente: RDLeg 2/2011 (BOE-A-2011-16467) consolidado: título preliminar; libro I, títulos I, IV, V y VI.
+
+P: ¿Qué norma aprobó el Texto Refundido de la Ley de Puertos del Estado y de la Marina Mercante?
++ El Real Decreto Legislativo 2/2011, de 5 de septiembre
+- La Ley 27/1992, de 24 de noviembre
+- La Ley 14/2014, de 24 de julio
+- El Real Decreto 638/2007
+E: El TRLPEMM fue aprobado por el RDLeg 2/2011, refundiendo la Ley 27/1992 y sus reformas.
+
+P: ¿Qué superficie mínima de agua exige el art. 2 TRLPEMM para considerar un puerto marítimo?
++ Media hectárea
+- Una hectárea
+- Diez hectáreas
+- No se exige superficie mínima
+E: Art. 2.2.a): superficie de agua de extensión no inferior a media hectárea, con abrigo y profundidad adecuados.
+
+P: ¿Cuál de estas actividades NO es actividad comercial portuaria según el art. 3?
++ El tráfico de pasajeros local o de ría
+- La estiba y desestiba de mercancías
+- El avituallamiento de buques
+- La reparación de buques
+E: Art. 3.2: el tráfico de pasajeros es actividad comercial portuaria siempre que no sea local o de ría.
+
+P: ¿Dónde figuran los puertos de interés general?
++ En el anexo I del TRLPEMM
+- En una orden ministerial anual
+- En los estatutos de autonomía
+- En el Plan Estratégico de Puertos del Estado
+E: Art. 4.1 TRLPEMM.
+
+P: ¿Cuál de estas circunstancias NO determina por sí sola la calificación de un puerto como de interés general?
++ Que tenga una dársena deportiva
+- Que se efectúen en él actividades comerciales marítimas internacionales
+- Que su zona de influencia afecte de forma relevante a más de una comunidad autónoma
+- Que sea esencial para la seguridad del tráfico marítimo, especialmente en territorios insulares
+E: Art. 4.1 TRLPEMM.
+
+P: ¿Cómo se efectúa el cambio de clasificación de un puerto de interés general?
++ Por el Gobierno, mediante real decreto, con audiencia de la comunidad autónoma
+- Por orden del Ministro de Transportes
+- Por ley de las Cortes Generales
+- Por acuerdo de la Autoridad Portuaria
+E: Art. 4.2 TRLPEMM.
+
+P: ¿Qué precepto constitucional atribuye al Estado la competencia exclusiva sobre los puertos de interés general?
++ El artículo 149.1.20.ª
+- El artículo 148.1.6.ª
+- El artículo 149.1.13.ª
+- El artículo 132
+E: Art. 11.1 TRLPEMM y anexo I.
+
+P: ¿Qué transporte marítimo queda fuera del concepto de Marina Mercante del art. 6?
++ El realizado exclusivamente entre puertos de una misma comunidad autónoma con competencias, sin conexión con otros ámbitos
+- El cabotaje entre la Península y Canarias
+- La navegación exterior
+- El transporte de mercancías peligrosas
+E: Art. 6.1.a) TRLPEMM.
+
+P: ¿Cuál de estos NO figura entre los objetivos de la política de Marina Mercante del art. 7?
++ La fijación de los precios del transporte marítimo
+- La tutela de la seguridad de la vida humana en la mar
+- La protección del medio ambiente marino
+- La promoción de las autopistas del mar
+E: Art. 7 TRLPEMM.
+
+P: ¿Hasta qué distancia se extiende la zona contigua?
++ Veinticuatro millas náuticas desde las líneas de base
+- Doce millas
+- Doscientas millas
+- Treinta y seis millas
+E: Art. 8.1 TRLPEMM.
+
+P: ¿Cómo se denomina la navegación entre puertos españoles y puertos situados fuera de las zonas de soberanía o jurisdicción española?
++ Navegación exterior
+- Navegación extranacional
+- Navegación de cabotaje
+- Navegación interior
+E: Art. 8.2 TRLPEMM.
+
+P: ¿Qué es la navegación extranacional?
++ La que se efectúa entre puertos o puntos situados fuera de las zonas de soberanía o jurisdicción española
+- La que realizan buques extranjeros en aguas españolas
+- La que une la Península con Ceuta y Melilla
+- La que se realiza en la zona económica exclusiva
+E: Art. 8.2 TRLPEMM.
+
+P: ¿Qué es la navegación interior?
++ La que transcurre íntegramente dentro de un puerto o de otras aguas interiores marítimas españolas
+- La que se realiza por ríos y lagos
+- La que se realiza entre puertos de una misma provincia
+- La que se realiza dentro del mar territorial
+E: Art. 8.2 TRLPEMM.
+
+P: ¿Qué buques excluye expresamente el concepto de buque mercante del TRLPEMM?
++ Los dedicados a la pesca
+- Los de pasaje
+- Los de recreo con fines comerciales
+- Los remolcadores
+E: Art. 9.3: buque mercante es el civil utilizado con propósito mercantil, excluidos los dedicados a la pesca.
+
+P: ¿Qué se entiende por buque civil?
++ Cualquier embarcación, plataforma o artefacto flotante apto para navegar y no afecto a la defensa nacional
+- Solo los buques de más de 24 metros
+- Los buques no inscritos en la Lista Oficial
+- Los buques propiedad de particulares
+E: Art. 9.2 TRLPEMM.
+
+P: ¿Quién designa a los órganos de gobierno de las Autoridades Portuarias?
++ Las comunidades autónomas, en los términos de la ley
+- El Ministro de Transportes
+- Puertos del Estado
+- El Consejo de Ministros
+E: Art. 11.2 TRLPEMM.
+
+P: ¿A qué competencia de Puertos del Estado se refiere el control de eficiencia?
++ Al control del sistema portuario de titularidad estatal y de las Autoridades Portuarias
+- Al control de los buques extranjeros
+- Al control de la flota pesquera
+- Al control de las tasas de la Marina Mercante
+E: Art. 17.a) y 18.1.b) TRLPEMM.
+
+P: ¿A través de qué instrumento define Puertos del Estado los objetivos de gestión de cada Autoridad Portuaria?
++ Los Planes de Empresa
+- Las Ordenanzas Portuarias
+- La Delimitación de Espacios y Usos Portuarios
+- Los Pliegos de Prescripciones Particulares
+E: Art. 18.1.a) TRLPEMM.
+
+P: ¿Cuántos miembros, además del Presidente, integran el Consejo Rector de Puertos del Estado?
++ Entre doce y quince, designados por el Ministro
+- Entre diez y trece
+- Nueve
+- Veinte
+E: Art. 21.1 TRLPEMM; mandato de cuatro años renovables (21.3).
+
+P: ¿Cómo se nombra al Presidente de Puertos del Estado?
++ Por el Gobierno, mediante real decreto, a propuesta del Ministro
+- Por el Consejo Rector
+- Por las comunidades autónomas
+- Por concurso de méritos
+E: Art. 22.1 TRLPEMM.
+
+P: ¿De quién dependen las Autoridades Portuarias?
++ Del Ministerio, a través de Puertos del Estado
+- De las comunidades autónomas
+- De las Capitanías Marítimas
+- De los ayuntamientos
+E: Art. 24.1 TRLPEMM.
+
+P: ¿A qué ordenamiento ajustan sus actividades las Autoridades Portuarias, como regla general?
++ Al ordenamiento jurídico privado, salvo en el ejercicio de funciones de poder público
+- Exclusivamente al Derecho administrativo
+- Al Derecho laboral
+- Al Derecho autonómico
+E: Art. 24.2 TRLPEMM.
+
+P: ¿Qué órgano de la Autoridad Portuaria es de gestión?
++ El Director
+- El Presidente
+- El Consejo de Administración
+- El Consejo de Navegación y Puerto
+E: Art. 29 TRLPEMM: gobierno (Consejo y Presidente), gestión (Director) y asistencia (Consejo de Navegación y Puerto).
+
+P: ¿Quién es miembro nato del Consejo de Administración de la Autoridad Portuaria?
++ El Capitán Marítimo
+- El alcalde del municipio
+- El Delegado del Gobierno
+- El Director de la Autoridad Portuaria
+E: Art. 30.1.b) TRLPEMM.
+
+P: ¿Cuántos vocales, con carácter general, designa la comunidad autónoma en el Consejo de Administración?
++ Entre 10 y 13, hasta 16 en Canarias y Baleares
+- Entre 5 y 8
+- Exactamente 12
+- Entre 15 y 20
+E: Art. 30.1.c) TRLPEMM.
+
+P: ¿Qué representación corresponde a los municipios en el Consejo de Administración de la Autoridad Portuaria?
++ El 33 % del resto de los miembros
+- La mitad de los vocales
+- Un único vocal
+- Ninguna
+E: Art. 30.2.d) TRLPEMM.
+
+P: ¿Quién designa al Presidente de una Autoridad Portuaria?
++ El órgano competente de la comunidad autónoma o de Ceuta y Melilla
+- El Ministro de Transportes
+- El Presidente de Puertos del Estado
+- El Consejo de Administración
+E: Art. 31.1 TRLPEMM.
+
+P: ¿Cómo se nombra al Director de la Autoridad Portuaria?
++ Por mayoría absoluta del Consejo de Administración, a propuesta del Presidente
+- Por el Ministro de Transportes
+- Por la comunidad autónoma
+- Por Puertos del Estado
+E: Art. 33.1 TRLPEMM.
+
+P: ¿Qué experiencia mínima en técnicas y gestión portuaria se exige al Director?
++ Cinco años
+- Tres años
+- Diez años
+- Ninguna
+E: Art. 33.1 TRLPEMM: titulación superior, reconocido prestigio y al menos cinco años de experiencia.
+
+P: ¿A quién asiste e informa el Consejo de Navegación y Puerto?
++ A la Capitanía Marítima y al Presidente de la Autoridad Portuaria
+- Al Ministro de Transportes
+- A Puertos del Estado
+- A la Sociedad de Salvamento
+E: Art. 34.1 TRLPEMM.
+
+P: ¿Qué se prohíbe en el dominio público portuario según el art. 62?
++ Los vertidos o emisiones contaminantes procedentes de buques o medios flotantes
+- Las obras de relleno para ampliar el puerto
+- El atraque de buques extranjeros
+- El almacenamiento de mercancías
+E: Art. 62.1 TRLPEMM; las obras de relleno no se consideran vertidos.
+
+P: ¿Con qué periodicidad aprueban las Autoridades Portuarias el Plan de Recepción de Residuos?
++ Cada tres años
+- Cada año
+- Cada cinco años
+- Cada diez años
+E: Art. 63.1 TRLPEMM.
+
+P: ¿Qué se exige cuando un dragado puede afectar a la seguridad de la navegación?
++ Informe previo y favorable de la Administración Marítima
+- Autorización del Consejo de Ministros
+- Informe de la comunidad autónoma
+- Nada adicional
+E: Art. 64.1 TRLPEMM.
+
+P: ¿Quién controla en el ámbito portuario la normativa sobre mercancías peligrosas?
++ La Autoridad Portuaria, sin perjuicio de otras competencias
+- Exclusivamente la Capitanía Marítima
+- La Guardia Civil
+- El consignatario
+E: Art. 65.1 TRLPEMM.
+
+P: ¿Qué legislación se aplica supletoriamente al dominio público portuario estatal?
++ La legislación de costas
+- La legislación de aguas continentales
+- El Código Civil
+- La legislación urbanística
+E: Art. 67.1 TRLPEMM.
+
+P: ¿Mediante qué instrumento se determina la zona de servicio de un puerto estatal?
++ La Orden Ministerial de Delimitación de los Espacios y Usos Portuarios
+- El Plan de Empresa
+- El Reglamento de Explotación y Policía
+- Un real decreto del Gobierno
+E: Art. 69.1 TRLPEMM.
+
+P: ¿Cuál de estos NO es un uso portuario del art. 72?
++ El uso residencial
+- El uso pesquero
+- El uso náutico-deportivo
+- El uso comercial
+E: Art. 72.1 TRLPEMM.
+
+P: ¿Qué circunstancias exigen autorización o concesión para usar el dominio público portuario?
++ Exclusividad, intensidad, peligrosidad o rentabilidad
+- Solo la ocupación de más de 100 m²
+- Solo el uso por extranjeros
+- Cualquier tránsito por el puerto
+E: Art. 73.2 TRLPEMM.
+
+P: ¿Cuál es el plazo máximo de una autorización de ocupación del dominio público portuario?
++ Tres años, incluidas prórrogas
+- Cinco años
+- Un año
+- Diez años
+E: Art. 75.1 TRLPEMM.
+
+P: ¿Con qué carácter se otorgan las autorizaciones demaniales?
++ A título de precario
+- Con carácter indefinido
+- En régimen de exclusividad
+- Con derecho a indemnización en caso de revocación
+E: Art. 75.2 TRLPEMM.
+
+P: ¿Cuándo se exige concesión para ocupar el dominio público portuario?
++ Para obras o instalaciones no desmontables o usos por plazo superior a tres años
+- Para cualquier ocupación superior a un mes
+- Solo para terminales de contenedores
+- Solo para usos náutico-deportivos
+E: Art. 81.1 TRLPEMM.
+
+P: ¿Cuál es el plazo máximo de las concesiones demaniales portuarias?
++ 50 años
+- 30 años
+- 75 años
+- 99 años
+E: Art. 82.1 TRLPEMM.
+
+P: ¿Pueden revocarse las autorizaciones con derecho a indemnización?
++ No, se revocan unilateralmente y sin indemnización en los supuestos legales
+- Sí, siempre
+- Sí, si llevan más de un año
+- Solo si lo acuerda Puertos del Estado
+E: Art. 97.1 TRLPEMM.
+
+P: ¿Qué plazo de impago de tasas es causa de caducidad de una concesión?
++ Doce meses
+- Seis meses
+- Tres meses
+- Veinticuatro meses
+E: Art. 98.1.b) TRLPEMM: seis meses en autorizaciones y doce en concesiones.
+
+P: ¿Qué incremento sobre el proyecto autorizado es causa de caducidad?
++ Más del 10 % de superficie, volumen o altura
+- Más del 25 %
+- Más del 5 %
+- Cualquier incremento
+E: Art. 98.1.e) TRLPEMM.
+
+P: ¿Qué figura permite a la Autoridad Portuaria recuperar una concesión por razones de interés general con indemnización?
++ El rescate
+- La caducidad
+- La revocación
+- La renuncia
+E: Art. 99 TRLPEMM.
+
+P: ¿En qué marco se desarrolla la actividad portuaria según el art. 104?
++ En un marco de libre y leal competencia entre operadores
+- En régimen de monopolio de la Autoridad Portuaria
+- En régimen de concesión exclusiva
+- En régimen de precios regulados para todos los servicios
+E: Art. 104.1 TRLPEMM.
+
+P: ¿Cuál de estas es una clase de servicio del art. 104.3 TRLPEMM?
++ Servicio de señalización marítima
+- Servicio de inspección de buques
+- Servicio de salvamento marítimo
+- Servicio de aduanas
+E: Art. 104.3: generales, portuarios, comerciales y de señalización marítima.
+
+P: ¿Cuál de estos es un servicio general de la Autoridad Portuaria?
++ La ordenación, coordinación y control del tráfico portuario
+- El practicaje
+- El remolque portuario
+- La manipulación de mercancías
+E: Art. 106.a) TRLPEMM.
+
+P: ¿Cuáles son los servicios técnico-náuticos?
++ Practicaje, remolque portuario y amarre y desamarre
+- Practicaje, señalización y dragado
+- Remolque, salvamento y amarre
+- Pasaje, mercancías y desechos
+E: Art. 108.2.a) TRLPEMM.
+
+P: ¿Qué título habilita para prestar un servicio portuario?
++ Una licencia de la Autoridad Portuaria, reglada y no exclusiva
+- Una concesión demanial
+- Una autorización de la Capitanía Marítima
+- Un contrato de servicios con Puertos del Estado
+E: Art. 109.2 TRLPEMM.
+
+P: ¿Cuál es el plazo máximo de la licencia del servicio de practicaje?
++ 10 años
+- 6 años
+- 20 años
+- 50 años
+E: Art. 114.1.a) TRLPEMM.
+
+P: ¿Cuál es el plazo máximo de la licencia del servicio de amarre y desamarre?
++ 6 años
+- 10 años
+- 4 años
+- 15 años
+E: Art. 114.1.b) TRLPEMM.
+
+P: ¿Quién determina que el servicio de practicaje es obligatorio en un puerto?
++ La Administración Marítima
+- La Autoridad Portuaria
+- Puertos del Estado
+- La corporación de prácticos
+E: Art. 126.2 TRLPEMM, que también permite establecer exenciones.
+
+P: ¿En qué consiste el servicio de practicaje?
++ En el asesoramiento a los capitanes, prestado a bordo, para la entrada, la salida y las maniobras en puerto
+- En el remolque de buques en la bocana
+- En la vigilancia del tráfico desde tierra
+- En el amarre de buques
+E: Art. 126.1 TRLPEMM.
+
+P: ¿Cuándo hay autoprestación según el art. 133?
++ Cuando el titular de una terminal de uso particular se presta a sí mismo los servicios al pasaje o de manipulación de mercancías
+- Cuando la Autoridad Portuaria presta directamente un servicio
+- Cuando el capitán maniobra sin práctico
+- Cuando un remolcador presta servicio a otro
+E: Art. 133.1 TRLPEMM.
+
+P: ¿Qué son los servicios comerciales portuarios?
++ Las actividades comerciales vinculadas a la actividad portuaria que no tienen el carácter de servicios portuarios
+- Los servicios técnico-náuticos
+- Los servicios generales prestados gratuitamente
+- Los servicios de señalización marítima
+E: Art. 138.1 TRLPEMM.
