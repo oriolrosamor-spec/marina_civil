@@ -1,408 +1,409 @@
 # C015 · El régimen jurídico del empleo público
 # Fuentes: arts. 23.2 y 103.3 CE, TREBEP (RDLeg. 5/2015, BOE-A-2015-11719) y Ley 53/1984 (BOE-A-1985-151) consolidados, y resumen C015.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 
-P: ¿Qué artículo de la Constitución reconoce el derecho a acceder en condiciones de igualdad a las funciones y cargos públicos?
+P: ¿Qué artículo de la Constitución Española reconoce el derecho a acceder en condiciones de igualdad a las funciones y cargos públicos?
 + El artículo 23.2
 - El artículo 14
 - El artículo 35.1
 - El artículo 103.1
-E: Art. 23.2 CE: derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes.
+E: Art. 23.2 CE: con los requisitos que señalen las leyes.
 
-P: ¿Qué artículo de la Constitución remite a la ley el acceso a la función pública de acuerdo con los principios de mérito y capacidad?
+P: ¿Qué artículo de la Constitución Española remite a la ley el acceso a la función pública de acuerdo con el mérito y la capacidad?
 + El artículo 103.3
 - El artículo 23.1
 - El artículo 106.1
 - El artículo 149.1.1.ª
-E: Art. 103.3 CE: la ley regulará el estatuto de los funcionarios, el acceso de acuerdo con mérito y capacidad, la sindicación y las incompatibilidades.
+E: Art. 103.3 CE: la ley regulará el estatuto de los funcionarios, el acceso, la sindicación y las incompatibilidades.
 
-P: ¿Qué título competencial atribuye al Estado las bases del régimen estatutario de los funcionarios?
-+ El artículo 149.1.18.ª CE
-- El artículo 149.1.7.ª CE
-- El artículo 148.1.1.ª CE
-- El artículo 149.1.13.ª CE
-E: Art. 149.1.18.ª CE: competencia exclusiva del Estado sobre las bases del régimen jurídico de las AAPP y del régimen estatutario de sus funcionarios.
+P: ¿Qué precepto de la Constitución Española atribuye al Estado las bases del régimen estatutario de los funcionarios?
++ El artículo 149.1.18.ª
+- El artículo 149.1.7.ª
+- El artículo 148.1.1.ª
+- El artículo 149.1.13.ª
+E: Art. 149.1.18.ª CE: bases del régimen jurídico de las Administraciones Públicas y del régimen estatutario de sus funcionarios.
 
 P: ¿Qué norma aprueba el texto refundido del Estatuto Básico del Empleado Público?
-+ El Real Decreto Legislativo 5/2015, de 30 de octubre
++ El Real Decreto Legislativo 5/2015
 - La Ley 7/2007, de 12 de abril
 - La Ley 30/1984, de 2 de agosto
 - El Real Decreto Legislativo 2/2015
-E: El TREBEP se aprobó por el RDLeg. 5/2015, de 30 de octubre, que refundió la Ley 7/2007 y otras normas.
+E: RDLeg. 5/2015, de 30 de octubre (TREBEP), que refundió la Ley 7/2007 y otras normas. El RDLeg. 2/2015 es el Estatuto de los Trabajadores.
 
 P: ¿Qué ley regula las incompatibilidades del personal al servicio de las Administraciones Públicas?
 + La Ley 53/1984, de 26 de diciembre
 - La Ley 3/2015, de 30 de marzo
 - La Ley 19/2013, de 9 de diciembre
 - La Ley 30/1984, de 2 de agosto
-E: La Ley 53/1984, de 26 de diciembre, regula las incompatibilidades del personal al servicio de las AAPP.
+E: La Ley 3/2015 regula el ejercicio del alto cargo y la Ley 19/2013, la transparencia.
 
-P: ¿Quiénes son empleados públicos según el art. 8 TREBEP?
-+ Quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales
-- Solo los funcionarios de carrera
+P: De acuerdo con el artículo 8.1 del TREBEP, ¿quiénes son empleados públicos?
++ Quienes prestan funciones retribuidas en las AAPP
+- Solo los funcionarios de carrera de cualquier Administración
 - Cualquier persona que contrate con la Administración
-- Los cargos electos
-E: Art. 8.1 TREBEP: son empleados públicos quienes desempeñan funciones retribuidas en las AAPP al servicio de los intereses generales.
+- Los cargos electos de las Administraciones territoriales
+E: Art. 8.1 TREBEP: al servicio de los intereses generales.
 
-P: ¿Cuál de estas NO es una clase de empleado público del art. 8.2 TREBEP?
+P: De acuerdo con el artículo 8.2 del TREBEP, ¿cuál de estas NO es una clase de empleado público?
 + El contratista de servicios
 - El funcionario interino
 - El personal laboral
 - El personal eventual
-E: Art. 8.2 TREBEP: funcionarios de carrera, funcionarios interinos, personal laboral (fijo, indefinido o temporal) y personal eventual.
+E: Art. 8.2 TREBEP: funcionarios de carrera, interinos, personal laboral (fijo, indefinido o temporal) y personal eventual.
 
-P: ¿Qué relación vincula al funcionario de carrera con la Administración?
-+ Una relación estatutaria regulada por el Derecho Administrativo
-- Un contrato laboral
+P: De acuerdo con el artículo 9.1 del TREBEP, ¿qué relación vincula al funcionario de carrera con la Administración?
++ Una relación estatutaria administrativa
+- Un contrato de trabajo de duración indefinida
 - Un contrato administrativo de servicios
-- Una relación mercantil
-E: Art. 9.1 TREBEP: relación estatutaria regulada por el Derecho Administrativo para servicios profesionales retribuidos de carácter permanente.
+- Una relación mercantil de arrendamiento
+E: Art. 9.1 TREBEP: para servicios profesionales retribuidos de carácter permanente.
 
-P: ¿A quién corresponde en exclusiva el ejercicio de funciones que impliquen participación en las potestades públicas?
+P: De acuerdo con el artículo 9.2 del TREBEP, ¿a quién corresponden en exclusiva las funciones que implican participación en las potestades públicas?
 + A los funcionarios públicos
 - Al personal laboral fijo
 - Al personal eventual
 - Al personal directivo
-E: Art. 9.2 TREBEP: corresponden exclusivamente a los funcionarios públicos.
+E: Art. 9.2 TREBEP: también las de salvaguardia de los intereses generales.
 
-P: ¿Cuál es el plazo máximo de interinidad por vacante sin cobertura por funcionario de carrera?
+P: De acuerdo con el artículo 10 del TREBEP, ¿cuál es el plazo máximo de interinidad por vacante sin funcionario de carrera?
 + Tres años
 - Un año
 - Cinco años
 - Nueve meses
-E: Art. 10.1.a) y 10.4 TREBEP: plazas vacantes, por un máximo de tres años.
+E: Art. 10.1.a) y 10.4 TREBEP.
 
-P: ¿Cuánto puede durar el nombramiento de interino por exceso o acumulación de tareas?
-+ Un máximo de nueve meses dentro de un periodo de dieciocho meses
-- Seis meses dentro de un año
-- Tres años
-- Doce meses dentro de veinticuatro
-E: Art. 10.1.d) TREBEP: por plazo máximo de nueve meses, dentro de un periodo de dieciocho meses.
+P: De acuerdo con el artículo 10.1.d) del TREBEP, ¿cuánto puede durar el nombramiento de interino por exceso o acumulación de tareas?
++ Nueve meses en un periodo de dieciocho
+- Seis meses en un periodo de doce
+- Tres años, sin posibilidad de prórroga
+- Doce meses en un periodo de veinticuatro
+E: Art. 10.1.d) TREBEP.
 
-P: ¿Cuál es la duración máxima de los programas de carácter temporal que justifican un nombramiento interino?
-+ Tres años, ampliable hasta doce meses más por las leyes de Función Pública
-- Dos años sin posible ampliación
-- Cinco años
-- Nueve meses
-E: Art. 10.1.c) TREBEP: no superior a tres años, ampliable hasta doce meses más.
+P: De acuerdo con el artículo 10.1.c) del TREBEP, ¿cuál es la duración máxima de los programas temporales que justifican un nombramiento interino?
++ Tres años, ampliables doce meses
+- Dos años, sin ampliación posible
+- Cinco años, ampliables un año
+- Nueve meses, sin ampliación
+E: Art. 10.1.c) TREBEP: la ampliación la pueden prever las leyes de Función Pública.
 
-P: ¿Cómo se formaliza la relación del personal laboral?
-+ Mediante contrato de trabajo formalizado por escrito
+P: De acuerdo con el artículo 11.1 del TREBEP, ¿cómo se formaliza la relación del personal laboral?
++ Mediante contrato de trabajo por escrito
 - Mediante nombramiento publicado en el BOE
-- Mediante toma de posesión
-- Mediante acuerdo verbal
-E: Art. 11.1 TREBEP: contrato de trabajo formalizado por escrito en cualquiera de las modalidades de la legislación laboral.
+- Mediante toma de posesión del puesto
+- Mediante acuerdo verbal con el órgano
+E: Art. 11.1 TREBEP: en cualquiera de las modalidades de la legislación laboral.
 
-P: ¿Qué funciones realiza el personal eventual?
-+ Solo funciones expresamente calificadas como de confianza o asesoramiento especial
-- Funciones de autoridad
-- Funciones directivas profesionales
-- Cualquier función administrativa
-E: Art. 12.1 TREBEP: con carácter no permanente, solo funciones de confianza o asesoramiento especial.
+P: De acuerdo con el artículo 12.1 del TREBEP, ¿qué funciones realiza el personal eventual?
++ Solo de confianza o asesoramiento especial
+- Funciones que implican ejercicio de autoridad
+- Funciones directivas de carácter profesional
+- Cualquier función administrativa ordinaria
+E: Art. 12.1 TREBEP: con carácter no permanente.
 
-P: ¿Cuándo cesa en todo caso el personal eventual?
-+ Cuando cesa la autoridad a la que presta la función de confianza o asesoramiento
-- A los cuatro años
-- Al cumplir 65 años
+P: De acuerdo con el artículo 12.3 del TREBEP, ¿cuándo cesa en todo caso el personal eventual?
++ Cuando cesa la autoridad a la que asesora
+- Al cumplir cuatro años en el puesto
+- Al cumplir los sesenta y cinco años
 - Al terminar el ejercicio presupuestario
-E: Art. 12.3 TREBEP: nombramiento y cese libres; cesa en todo caso con la autoridad a la que asesora.
+E: Art. 12.3 TREBEP: su nombramiento y cese son libres.
 
-P: ¿Puede la condición de personal eventual constituir mérito para el acceso a la función pública?
+P: De acuerdo con el artículo 12.4 del TREBEP, ¿puede la condición de personal eventual constituir mérito para el acceso a la función pública?
 + No
 - Sí, en todo caso
 - Sí, en la fase de concurso
-- Solo para la promoción interna
-E: Art. 12.4 TREBEP: no podrá constituir mérito para el acceso o la promoción interna.
+- Solo en la promoción interna
+E: Art. 12.4 TREBEP: tampoco para la promoción interna.
 
-P: ¿Qué principios rigen la designación del personal directivo profesional?
-+ Mérito y capacidad, idoneidad, publicidad y concurrencia
-- Libre designación política sin publicidad
-- Antigüedad exclusivamente
-- Sorteo entre funcionarios
-E: Art. 13.2 TREBEP: designación con mérito y capacidad e idoneidad, mediante procedimientos con publicidad y concurrencia.
+P: De acuerdo con el artículo 13.2 del TREBEP, ¿qué principios rigen la designación del personal directivo profesional?
++ Mérito, idoneidad, publicidad y concurrencia
+- Libre designación política, sin ninguna publicidad
+- Antigüedad en el servicio, de forma exclusiva
+- Sorteo entre los funcionarios del Subgrupo A1
+E: Art. 13.2 TREBEP.
 
-P: ¿Qué título se exige para acceder a los cuerpos del Grupo A?
+P: De acuerdo con el artículo 76 del TREBEP, ¿qué título se exige para acceder a los cuerpos del Grupo A?
 + Título universitario de Grado
 - Título de Técnico Superior
-- Título de Bachiller
-- Graduado en ESO
-E: Art. 76 TREBEP: para el Grupo A (subgrupos A1 y A2), título universitario de Grado, salvo que la ley exija otro.
+- Título de Bachiller o Técnico
+- Graduado en Educación Secundaria
+E: Art. 76 TREBEP: subgrupos A1 y A2, salvo que la ley exija otro título.
 
-P: ¿Qué título se exige para el Grupo B?
+P: De acuerdo con el artículo 76 del TREBEP, ¿qué título se exige para el Grupo B?
 + Técnico Superior
 - Grado universitario
 - Bachiller o Técnico
 - Graduado en ESO
-E: Art. 76 TREBEP: para el Grupo B se exigirá el título de Técnico Superior.
+E: Art. 76 TREBEP.
 
-P: ¿Qué título se exige para el subgrupo C1?
+P: De acuerdo con el artículo 76 del TREBEP, ¿qué título se exige para el Subgrupo C1?
 + Bachiller o Técnico
 - Graduado en ESO
 - Técnico Superior
 - Grado universitario
-E: Art. 76 TREBEP: C1, título de Bachiller o Técnico; C2, Graduado en Educación Secundaria Obligatoria.
+E: Art. 76 TREBEP: para C2, Graduado en Educación Secundaria Obligatoria.
 
-P: ¿Qué determina la clasificación de los cuerpos del Grupo A en A1 o A2?
-+ El nivel de responsabilidad de las funciones y las características de las pruebas de acceso
-- La antigüedad del funcionario
-- La Comunidad Autónoma de destino
-- El sexo del aspirante
-E: Art. 76 TREBEP: en función del nivel de responsabilidad y de las características de las pruebas de acceso.
+P: De acuerdo con el artículo 76 del TREBEP, ¿qué determina la clasificación de los cuerpos del Grupo A en A1 o A2?
++ La responsabilidad y las pruebas de acceso
+- La antigüedad acumulada por el funcionario
+- La Comunidad Autónoma del puesto de destino
+- La titulación de posgrado del aspirante
+E: Art. 76 TREBEP: nivel de responsabilidad de las funciones y características de las pruebas de acceso.
 
-P: ¿Qué principios constitucionales rigen el acceso al empleo público según el art. 55 TREBEP?
+P: De acuerdo con el artículo 55.1 del TREBEP, ¿qué principios constitucionales rigen el acceso al empleo público?
 + Igualdad, mérito y capacidad
 - Confianza, lealtad y antigüedad
 - Discrecionalidad y oportunidad
 - Jerarquía y descentralización
-E: Art. 55.1 TREBEP: derecho de acceso de acuerdo con los principios constitucionales de igualdad, mérito y capacidad.
+E: Art. 55.1 TREBEP.
 
-P: ¿Cuál de estos NO es un principio del art. 55.2 TREBEP para los procesos selectivos?
-+ Preferencia de los aspirantes locales
-- Publicidad de las convocatorias y sus bases
-- Transparencia
-- Imparcialidad y profesionalidad de los órganos de selección
-E: Art. 55.2 TREBEP: publicidad, transparencia, imparcialidad y profesionalidad, independencia, adecuación, agilidad.
+P: De acuerdo con el artículo 55.2 del TREBEP, ¿cuál de estos NO es un principio de los procesos selectivos?
++ La preferencia de los aspirantes locales
+- La publicidad de convocatorias y bases
+- La transparencia del proceso selectivo
+- La imparcialidad de los órganos de selección
+E: Art. 55.2 TREBEP: también profesionalidad, independencia, adecuación y agilidad.
 
-P: ¿Qué edad mínima se exige para participar en los procesos selectivos?
+P: De acuerdo con el artículo 56.1.c) del TREBEP, ¿qué edad mínima se exige para participar en los procesos selectivos?
 + Dieciséis años
 - Dieciocho años
 - Veintiún años
 - Catorce años
-E: Art. 56.1.c) TREBEP: tener cumplidos dieciséis años y no exceder de la edad máxima de jubilación forzosa.
+E: Art. 56.1.c) TREBEP: y no exceder de la edad máxima de jubilación forzosa.
 
-P: ¿Puede establecerse una edad máxima de acceso distinta de la de jubilación forzosa?
+P: De acuerdo con el artículo 56.1.c) del TREBEP, ¿puede fijarse una edad máxima de acceso distinta de la de jubilación forzosa?
 + Sí, pero solo por ley
 - Sí, en cada convocatoria
-- No, nunca
+- No, en ningún caso
 - Sí, por orden ministerial
-E: Art. 56.1.c) TREBEP: solo por ley podrá establecerse otra edad máxima.
+E: Art. 56.1.c) TREBEP.
 
-P: ¿Cuál de estos es un requisito general de acceso del art. 56 TREBEP?
-+ No haber sido separado del servicio mediante expediente disciplinario
+P: De acuerdo con el artículo 56.1.d) del TREBEP, ¿cuál de estos es un requisito general de acceso?
++ No haber sido separado del servicio
 - Estar empadronado en la localidad
-- Tener carné de conducir
+- Tener el permiso de conducir
 - Estar afiliado a un sindicato
-E: Art. 56.1.d) TREBEP: no haber sido separado mediante expediente disciplinario ni hallarse inhabilitado.
+E: Art. 56.1.d) TREBEP: mediante expediente disciplinario, ni hallarse inhabilitado.
 
-P: ¿Pueden los nacionales de otros Estados de la UE acceder como funcionarios?
-+ Sí, salvo a empleos que impliquen participación en el poder público o la salvaguardia de los intereses del Estado
-- No, nunca
-- Solo como personal eventual
-- Sí, a cualquier empleo sin excepción
-E: Art. 57.1 TREBEP: en igualdad de condiciones, salvo empleos con ejercicio de poder público o salvaguardia de intereses del Estado.
+P: De acuerdo con el artículo 57.1 del TREBEP, ¿pueden los nacionales de otros Estados de la Unión Europea acceder como funcionarios?
++ Sí, salvo empleos con ejercicio de poder público
+- No, el acceso está reservado a los españoles
+- Solo como personal eventual de confianza
+- Sí, a cualquier empleo y sin excepción
+E: Art. 57.1 TREBEP: ni empleos de salvaguardia de los intereses del Estado.
 
-P: ¿Cómo pueden acceder los extranjeros con residencia legal en España?
-+ Como personal laboral, en igualdad de condiciones que los españoles
+P: De acuerdo con el artículo 57.4 del TREBEP, ¿cómo pueden acceder los extranjeros con residencia legal en España?
++ Como personal laboral
 - Como funcionarios de carrera
 - Solo como personal eventual
 - No pueden acceder
-E: Art. 57.4 TREBEP: los extranjeros con residencia legal pueden acceder como personal laboral en igualdad de condiciones.
+E: Art. 57.4 TREBEP: en igualdad de condiciones que los españoles.
 
-P: ¿Qué cupo mínimo de vacantes se reserva a personas con discapacidad en las ofertas de empleo público?
-+ No inferior al siete por ciento
-- No inferior al cinco por ciento
-- No inferior al tres por ciento
-- No inferior al diez por ciento
-E: Art. 59.1 TREBEP: un cupo no inferior al siete por ciento de las vacantes.
+P: De acuerdo con el artículo 59.1 del TREBEP, ¿qué cupo mínimo de vacantes se reserva a personas con discapacidad?
++ No inferior al 7 %
+- No inferior al 5 %
+- No inferior al 3 %
+- No inferior al 10 %
+E: Art. 59.1 TREBEP: en las ofertas de empleo público.
 
-P: ¿Qué carácter tienen los órganos de selección?
-+ Colegiado, conforme a los principios de imparcialidad y profesionalidad
+P: De acuerdo con el artículo 60.1 del TREBEP, ¿qué carácter tienen los órganos de selección?
++ Colegiado
 - Unipersonal
 - Político
 - Sindical
-E: Art. 60.1 TREBEP: serán colegiados, con imparcialidad y profesionalidad, tendiendo a la paridad entre mujer y hombre.
+E: Art. 60.1 TREBEP: con imparcialidad y profesionalidad, tendiendo a la paridad entre mujer y hombre.
 
-P: ¿Quiénes NO pueden formar parte de los órganos de selección?
-+ El personal de elección o designación política, los funcionarios interinos y el personal eventual
+P: De acuerdo con el artículo 60.2 del TREBEP, ¿quiénes NO pueden formar parte de los órganos de selección?
++ El personal político, el interino y el eventual
 - Los funcionarios de carrera del mismo cuerpo
-- Los expertos en la materia
-- Los funcionarios de otras Administraciones
-E: Art. 60.2 TREBEP: no podrán formar parte el personal de elección o designación política, los interinos y el eventual.
+- Los expertos de reconocida competencia técnica
+- Los funcionarios de carrera de otras Administraciones
+E: Art. 60.2 TREBEP: personal de elección o designación política, funcionarios interinos y personal eventual.
 
-P: ¿A qué título se pertenece a un órgano de selección?
-+ Siempre a título individual
-- En representación de un sindicato
-- En representación de una asociación profesional
+P: De acuerdo con el artículo 60.3 del TREBEP, ¿a qué título se pertenece a un órgano de selección?
++ A título individual
+- En representación sindical
+- En representación profesional
 - Por cuenta del Ministro
-E: Art. 60.3 TREBEP: la pertenencia será siempre a título individual, sin representación ni por cuenta de nadie.
+E: Art. 60.3 TREBEP: sin representación ni por cuenta de nadie.
 
-P: ¿Cuáles son los sistemas selectivos de funcionarios de carrera?
+P: De acuerdo con el artículo 61.6 del TREBEP, ¿cuáles son los sistemas selectivos de funcionarios de carrera?
 + Oposición y concurso-oposición
 - Concurso y libre designación
-- Entrevista y sorteo
+- Entrevista y sorteo público
 - Oposición y libre designación
-E: Art. 61.6 TREBEP: oposición y concurso-oposición; solo por ley y excepcionalmente, concurso de méritos.
+E: Art. 61.6 TREBEP: solo por ley y excepcionalmente, concurso de méritos.
 
-P: ¿Cuál de estos es un sistema selectivo del personal laboral fijo?
+P: De acuerdo con el artículo 61.7 del TREBEP, ¿cuál de estos es un sistema selectivo del personal laboral fijo?
 + El concurso de valoración de méritos
-- La libre designación
-- La comisión de servicios
+- La libre designación por el órgano
+- La comisión de servicios temporal
 - La redistribución de efectivos
 E: Art. 61.7 TREBEP: oposición, concurso-oposición o concurso de valoración de méritos.
 
-P: ¿Qué carácter tienen los procesos selectivos?
-+ Abierto, garantizando la libre concurrencia
-- Cerrado, solo para personal de la Administración
-- Secreto
-- Restringido a nacionales
-E: Art. 61.1 TREBEP: tendrán carácter abierto y garantizarán la libre concurrencia, sin perjuicio de la promoción interna.
+P: De acuerdo con el artículo 61.1 del TREBEP, ¿qué carácter tienen los procesos selectivos?
++ Abierto, con libre concurrencia
+- Cerrado al personal propio
+- Secreto hasta su resolución
+- Restringido a los nacionales
+E: Art. 61.1 TREBEP: sin perjuicio de la promoción interna.
 
-P: ¿En qué orden se adquiere la condición de funcionario de carrera?
-+ Superación del proceso, nombramiento, acatamiento de la Constitución y toma de posesión
+P: De acuerdo con el artículo 62.1 del TREBEP, ¿en qué orden se adquiere la condición de funcionario de carrera?
++ Superación del proceso, nombramiento, acatamiento y toma de posesión
 - Nombramiento, superación del proceso, toma de posesión y acatamiento
-- Toma de posesión, nombramiento y superación del proceso
-- Acatamiento, superación del proceso y nombramiento
-E: Art. 62.1 TREBEP: por el cumplimiento sucesivo de esos cuatro requisitos.
+- Toma de posesión, nombramiento, acatamiento y superación del proceso
+- Acatamiento, superación del proceso, toma de posesión y nombramiento
+E: Art. 62.1 TREBEP: cumplimiento sucesivo de esos requisitos (acatamiento de la Constitución y, en su caso, del Estatuto de Autonomía).
 
-P: ¿Dónde se publica el nombramiento como funcionario de carrera?
+P: De acuerdo con el artículo 62.1.b) del TREBEP, ¿dónde se publica el nombramiento como funcionario de carrera?
 + En el Diario Oficial correspondiente
 - En el tablón de anuncios del centro
-- En el perfil de contratante
-- No se publica
-E: Art. 62.1.b) TREBEP: nombramiento por el órgano competente, publicado en el Diario Oficial correspondiente.
+- En el perfil de contratante del órgano
+- No se publica; solo se notifica
+E: Art. 62.1.b) TREBEP.
 
-P: ¿Cuál de estas es causa de pérdida de la condición de funcionario de carrera?
+P: De acuerdo con el artículo 63 del TREBEP, ¿cuál de estas es causa de pérdida de la condición de funcionario de carrera?
 + La pérdida de la nacionalidad
 - El traslado a otra provincia
 - La excedencia voluntaria
-- El cambio de cuerpo por promoción interna
-E: Art. 63 TREBEP: renuncia, pérdida de nacionalidad, jubilación total, separación firme e inhabilitación firme.
+- La promoción a otro cuerpo
+E: Art. 63 TREBEP: renuncia, pérdida de nacionalidad, jubilación total, separación del servicio e inhabilitación absoluta o especial firmes.
 
-P: ¿Qué instrumento recoge las necesidades de personal de nuevo ingreso con asignación presupuestaria?
+P: De acuerdo con el artículo 70.1 del TREBEP, ¿qué instrumento recoge las necesidades de personal de nuevo ingreso con asignación presupuestaria?
 + La Oferta de empleo público
 - La relación de puestos de trabajo
-- El plan estratégico de subvenciones
-- El catálogo de cuerpos
-E: Art. 70.1 TREBEP: serán objeto de la Oferta de empleo público o instrumento similar.
+- El plan estratégico de recursos
+- El catálogo de cuerpos y escalas
+E: Art. 70.1 TREBEP: u otro instrumento similar.
 
-P: ¿En qué plazo debe ejecutarse la oferta de empleo público?
-+ En el plazo improrrogable de tres años
-- En un año
-- En dos años prorrogables
-- En cinco años
-E: Art. 70.1 TREBEP: la ejecución deberá desarrollarse dentro del plazo improrrogable de tres años.
+P: De acuerdo con el artículo 70.1 del TREBEP, ¿en qué plazo debe ejecutarse la oferta de empleo público?
++ Tres años, improrrogables
+- Un año, prorrogable
+- Dos años, prorrogables
+- Cinco años, improrrogables
+E: Art. 70.1 TREBEP.
 
-P: ¿Qué instrumento organizativo estructura los puestos de trabajo?
+P: De acuerdo con el artículo 74 del TREBEP, ¿con qué instrumento estructuran las Administraciones su organización de puestos?
 + La relación de puestos de trabajo
-- La Oferta de empleo público
-- El convenio colectivo
-- El presupuesto de gastos
-E: Art. 74 TREBEP: las AAPP estructurarán su organización a través de relaciones de puestos de trabajo u otros instrumentos similares.
+- La Oferta de empleo público anual
+- El convenio colectivo único
+- El presupuesto de gastos de personal
+E: Art. 74 TREBEP: u otros instrumentos organizativos similares.
 
-P: ¿En qué principios se basa la provisión de puestos de trabajo?
+P: De acuerdo con el artículo 78.1 del TREBEP, ¿en qué principios se basa la provisión de puestos de trabajo?
 + Igualdad, mérito, capacidad y publicidad
 - Confianza y discrecionalidad absoluta
-- Antigüedad exclusivamente
-- Proximidad geográfica
-E: Art. 78.1 TREBEP: procedimientos basados en los principios de igualdad, mérito, capacidad y publicidad.
+- Antigüedad en el servicio, en exclusiva
+- Proximidad geográfica y arraigo familiar
+E: Art. 78.1 TREBEP.
 
-P: ¿Cuál es el procedimiento normal de provisión de puestos?
+P: De acuerdo con el artículo 79.1 del TREBEP, ¿cuál es el procedimiento normal de provisión de puestos?
 + El concurso
 - La libre designación
 - La comisión de servicios
 - La adscripción provisional
-E: Art. 79.1 TREBEP: el concurso es el procedimiento normal, con valoración de méritos por órganos colegiados técnicos.
+E: Art. 79.1 TREBEP: con valoración de méritos por órganos colegiados de carácter técnico.
 
-P: ¿En qué consiste la libre designación?
-+ En la apreciación discrecional por el órgano competente de la idoneidad de los candidatos, con convocatoria pública
-- En la elección por sorteo
-- En la valoración de méritos por un órgano técnico
-- En el nombramiento sin convocatoria
-E: Art. 80.1 TREBEP: apreciación discrecional de la idoneidad de los candidatos, con convocatoria pública.
+P: De acuerdo con el artículo 80.1 del TREBEP, ¿en qué consiste la libre designación?
++ En apreciar discrecionalmente la idoneidad, con convocatoria pública
+- En elegir al candidato mediante sorteo entre los aspirantes
+- En valorar los méritos por un órgano colegiado de carácter técnico
+- En nombrar al candidato directamente, sin ninguna convocatoria
+E: Art. 80.1 TREBEP.
 
-P: ¿Qué derecho reconoce el art. 82 TREBEP a las víctimas de violencia de género que deban abandonar su puesto?
-+ El traslado a otro puesto de su cuerpo o escala de análogas características
-- La excedencia forzosa sin derechos
-- La jubilación anticipada
-- La pérdida de la condición de funcionaria
-E: Art. 82.1 TREBEP: derecho al traslado a otro puesto propio de su cuerpo, escala o categoría, sin necesidad de vacante de necesaria cobertura.
+P: De acuerdo con el artículo 82.1 del TREBEP, ¿qué derecho tienen las víctimas de violencia de género que deban abandonar su puesto?
++ El traslado a otro puesto análogo
+- La excedencia forzosa sin reserva de puesto
+- La jubilación anticipada sin reducción
+- La suspensión de funciones con sueldo
+E: Art. 82.1 TREBEP: de su cuerpo, escala o categoría, sin necesidad de vacante de necesaria cobertura.
 
-P: ¿Cuál de estas NO es una situación administrativa del funcionario de carrera del art. 85 TREBEP?
+P: De acuerdo con el artículo 85.1 del TREBEP, ¿cuál de estas NO es una situación administrativa del funcionario de carrera?
 + Comisión de servicios
 - Servicio activo
 - Servicios especiales
 - Excedencia
-E: Art. 85.1 TREBEP: servicio activo, servicios especiales, servicio en otras AAPP, excedencia y suspensión de funciones.
+E: Art. 85.1 TREBEP: servicio activo, servicios especiales, servicio en otras AAPP, excedencia y suspensión de funciones. La comisión de servicios es una forma de provisión.
 
-P: ¿Cuál es el principio general de la Ley 53/1984?
-+ La dedicación a un solo puesto de trabajo en el sector público, salvo excepciones
+P: De acuerdo con el artículo 1.1 de la Ley 53/1984, ¿cuál es el principio general en materia de incompatibilidades?
++ La dedicación a un solo puesto público
 - La libre compatibilidad de puestos públicos
-- La prohibición absoluta de actividades privadas
+- La prohibición de toda actividad privada
 - La compatibilidad automática con la docencia
-E: Art. 1.1 Ley 53/1984: no se puede compatibilizar con un segundo puesto en el sector público, salvo en los supuestos previstos.
+E: Art. 1.1 Ley 53/1984: salvo en los supuestos previstos en la ley.
 
-P: ¿Puede percibirse más de una remuneración con cargo a los presupuestos de las AAPP?
-+ No, salvo en los supuestos previstos en la ley
-- Sí, sin límite
-- Sí, hasta tres remuneraciones
+P: De acuerdo con el artículo 1.2 de la Ley 53/1984, ¿puede percibirse más de una remuneración con cargo a los presupuestos públicos?
++ No, salvo en los supuestos legales
+- Sí, sin ningún límite de cuantía
+- Sí, hasta un máximo de tres
 - Solo con autorización sindical
-E: Art. 1.2 Ley 53/1984: no se podrá percibir más de una remuneración con cargo a los presupuestos públicos, salvo excepciones.
+E: Art. 1.2 Ley 53/1984.
 
-P: ¿Con qué es incompatible, en cualquier caso, el desempeño de un puesto público?
-+ Con cualquier actividad que pueda menoscabar el cumplimiento de sus deberes o comprometer su imparcialidad o independencia
-- Con cualquier actividad de ocio
+P: De acuerdo con el artículo 1.3 de la Ley 53/1984, ¿con qué es incompatible en todo caso el desempeño de un puesto público?
++ Con actividades que comprometan su imparcialidad
+- Con cualquier actividad de ocio o deportiva
 - Con la administración del patrimonio personal
-- Con la participación en seminarios
-E: Art. 1.3 Ley 53/1984: incompatible con cualquier cargo o actividad que pueda menoscabar sus deberes o comprometer su imparcialidad.
+- Con la asistencia a seminarios y congresos
+E: Art. 1.3 Ley 53/1984: o que puedan menoscabar el cumplimiento de sus deberes o su independencia.
 
-P: ¿En qué funciones se admite con carácter general un segundo puesto en el sector público?
-+ En las funciones docente y sanitaria, en los términos de la ley
+P: De acuerdo con el artículo 3.1 de la Ley 53/1984, ¿en qué funciones se admite con carácter general un segundo puesto público?
++ En las docentes y sanitarias
 - En las funciones de policía
-- En las funciones de gestión económica
+- En las de gestión económica
 - En las funciones de inspección
-E: Art. 3.1 Ley 53/1984: solo en los supuestos previstos para las funciones docente y sanitaria y otros tasados.
+E: Art. 3.1 Ley 53/1984: en los términos de la ley y otros supuestos tasados.
 
-P: ¿Qué actividad pública puede autorizarse como compatible a un funcionario?
-+ Profesor universitario asociado a tiempo parcial
+P: De acuerdo con el artículo 4.1 de la Ley 53/1984, ¿qué actividad pública puede autorizarse como compatible a un funcionario?
++ Profesor asociado a tiempo parcial
 - Un segundo puesto de director general
-- Un segundo puesto de funcionario a tiempo completo
+- Un segundo puesto a tiempo completo
 - Cualquier puesto de libre designación
-E: Art. 4.1 Ley 53/1984: puesto docente como profesor universitario asociado en régimen de dedicación no superior a tiempo parcial.
+E: Art. 4.1 Ley 53/1984.
 
-P: ¿Qué actividades privadas están prohibidas por el art. 11 Ley 53/1984?
-+ Las que se relacionen directamente con las que desarrolle el departamento u organismo de destino
-- Todas las actividades privadas sin excepción
-- Solo las actividades agrícolas
-- Ninguna
-E: Art. 11.1 Ley 53/1984: actividades privadas relacionadas directamente con las del departamento, organismo o entidad de destino.
+P: De acuerdo con el artículo 11.1 de la Ley 53/1984, ¿qué actividades privadas están prohibidas?
++ Las relacionadas directamente con las de su destino
+- Todas las actividades privadas, sin ninguna excepción
+- Solo las actividades agrícolas y ganaderas
+- Ninguna; las actividades privadas son libres
+E: Art. 11.1 Ley 53/1984: del departamento, organismo o entidad donde esté destinado.
 
-P: ¿En qué asuntos no puede ejercer actividades privadas el personal público, según el art. 12?
-+ En los que esté interviniendo, haya intervenido en los dos últimos años o tenga que intervenir por su puesto
-- En los asuntos de los últimos diez años
-- En los asuntos de otras Administraciones
-- No existe esa prohibición
-E: Art. 12.1.a) Ley 53/1984: asuntos en que intervenga, haya intervenido en los dos últimos años o tenga que intervenir.
+P: De acuerdo con el artículo 12.1.a) de la Ley 53/1984, ¿en qué asuntos no puede ejercer actividades privadas el personal público?
++ En los que intervenga o haya intervenido en dos años
+- En todos los asuntos de los últimos diez años
+- En los asuntos tramitados por otras Administraciones
+- En ninguno; no existe esa prohibición legal
+E: Art. 12.1.a) Ley 53/1984: o tenga que intervenir por razón de su puesto.
 
-P: ¿Qué se requiere para ejercer actividades profesionales o mercantiles fuera de las AAPP?
+P: De acuerdo con el artículo 14 de la Ley 53/1984, ¿qué se requiere para ejercer actividades profesionales fuera de las Administraciones?
 + El previo reconocimiento de compatibilidad
 - Una simple comunicación posterior
-- Nada
+- Nada; el ejercicio privado es libre
 - La autorización del Defensor del Pueblo
-E: Art. 14 Ley 53/1984: requerirá el previo reconocimiento de compatibilidad.
+E: Art. 14 Ley 53/1984.
 
-P: ¿En qué plazo debe dictarse la resolución sobre compatibilidad para actividades privadas?
+P: De acuerdo con el artículo 14 de la Ley 53/1984, ¿en qué plazo se resuelve sobre la compatibilidad para actividades privadas?
 + Dos meses
 - Un mes
 - Seis meses
 - Quince días
-E: Art. 14 Ley 53/1984: la resolución motivada se dictará en el plazo de dos meses.
+E: Art. 14 Ley 53/1984: resolución motivada.
 
-P: ¿Hasta qué cuantía del complemento específico puede reconocerse, por excepción, compatibilidad para actividades privadas?
-+ Que no supere el 30 por 100 de la retribución básica, excluida la antigüedad
-- Que no supere el 50 por 100 de las retribuciones totales
-- Que no supere el 10 por 100 del sueldo
-- Sin límite
-E: Art. 16.4 Ley 53/1984: complementos específicos cuya cuantía no supere el 30 por 100 de su retribución básica, excluida la antigüedad.
+P: De acuerdo con el artículo 16.4 de la Ley 53/1984, ¿hasta qué cuantía del complemento específico cabe excepcionalmente la compatibilidad para actividades privadas?
++ Hasta el 30 % de la retribución básica
+- Hasta el 50 % de las retribuciones totales
+- Hasta el 10 % del sueldo base anual
+- Sin límite, si lo autoriza el Ministro
+E: Art. 16.4 Ley 53/1984: excluida la antigüedad.
 
-P: ¿Cuál de estas actividades está exceptuada del régimen de incompatibilidades?
-+ La administración del patrimonio personal o familiar
-- El ejercicio de la abogacía en asuntos del propio departamento
-- Un segundo puesto público a tiempo completo
-- La gerencia de una empresa contratista del propio organismo
-E: Art. 19.a) Ley 53/1984: exceptuadas las derivadas de la administración del patrimonio personal o familiar.
+P: De acuerdo con el artículo 19.a) de la Ley 53/1984, ¿cuál de estas actividades está exceptuada del régimen de incompatibilidades?
++ Administrar el patrimonio personal o familiar
+- Ejercer la abogacía en asuntos del departamento
+- Ocupar un segundo puesto público a tiempo completo
+- Dirigir una empresa contratista del propio organismo
+E: Art. 19.a) Ley 53/1984.
 
-P: ¿Cómo se sanciona el incumplimiento del régimen de incompatibilidades?
-+ Conforme al régimen disciplinario aplicable
-- Con multa de tráfico
-- Mediante sanción tributaria
-- No se sanciona
-E: Art. 20.1 Ley 53/1984: será sancionado conforme al régimen disciplinario de aplicación.
+P: De acuerdo con el artículo 20.1 de la Ley 53/1984, ¿cómo se sanciona el incumplimiento del régimen de incompatibilidades?
++ Conforme al régimen disciplinario
+- Con una multa de carácter tributario
+- Mediante sanción penal en todo caso
+- No se sanciona; solo se advierte
+E: Art. 20.1 Ley 53/1984.
