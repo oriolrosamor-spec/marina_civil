@@ -12,6 +12,7 @@ from comun import (
     es_nuevo, estado_temario, fecha_ultimo_commit, formatear_fecha, inventario, materiales_tema,
     mostrar_documento, nombre_legible, selector_documento, tarjeta, tema_desde_codigo, titulo_corto,
 )
+from estadisticas import renderizar_estadisticas, resumen_tema
 from motor_test import renderizar_test
 from progreso import cargar_fallos, cargar_historial, renderizar_panel_progreso, usuario_id
 from sorteo import renderizar_sorteo_bolas
@@ -204,6 +205,14 @@ def pagina_bloque(tipo):
     num = c1.selectbox("Tema", numeros, format_func=etiqueta, key=f"tema_{tipo}")
     cod = codigo_tema(tipo, num)
     st.markdown(f'<div class="epigrafe">{epigrafe(tipo, num)}</div>', unsafe_allow_html=True)
+    n_of, n_conv, n_tot, anios_of = resumen_tema(cod)
+    if n_tot:
+        if n_of:
+            fuego = " 🔥" if n_conv >= n_tot - 1 else ""
+            st.caption(f"📊 En el test oficial: **{n_of} pregunta{'s' if n_of != 1 else ''}** en **{n_conv} de {n_tot}** "
+                       f"convocatorias ({', '.join(map(str, anios_of))}){fuego}")
+        else:
+            st.caption(f"📊 En el test oficial: no ha salido en ninguna de las {n_tot} convocatorias analizadas.")
     enlaces = enlaces_normativa(cod)
     if enlaces:
         with st.expander(f"Normativa oficial ({len(enlaces)})", icon=":material/gavel:"):
@@ -364,6 +373,10 @@ def _comparar_con_cortes(nota20, total):
         st.dataframe(pd.DataFrame(filas), hide_index=True, use_container_width=True)
 
 
+def pagina_estadisticas():
+    renderizar_estadisticas(ir_a_tema=ir_a_tema)
+
+
 def pagina_examenes():
     st.title("Exámenes oficiales")
     st.caption(
@@ -432,6 +445,7 @@ PAGINAS = {
     "especificas": st.Page(pagina_especificas, title="Materias Específicas", icon=":material/sailing:", url_path="especificas"),
     "tests": st.Page(pagina_tests, title="Tests y repaso", icon=":material/quiz:", url_path="tests"),
     "examenes": st.Page(pagina_examenes, title="Exámenes oficiales", icon=":material/history_edu:", url_path="examenes"),
+    "estadisticas": st.Page(pagina_estadisticas, title="Estadísticas de examen", icon=":material/insights:", url_path="estadisticas"),
     "sorteo": st.Page(pagina_sorteo, title="Simulacro de bolas", icon=":material/casino:", url_path="simulacro"),
     "audios": st.Page(pagina_audios, title="Audios", icon=":material/headphones:", url_path="audios"),
     "ingles": st.Page(pagina_ingles, title="Inglés", icon=":material/translate:", url_path="ingles"),
@@ -447,7 +461,7 @@ menu = {
     "": [PAGINAS["inicio"], PAGINAS["convocatoria"]],
     "Estudiar": [PAGINAS["comunes"], PAGINAS["especificas"]]
     + ([PAGINAS["audios"]] if hay_audios else []),
-    "Practicar": [PAGINAS["tests"], PAGINAS["examenes"], PAGINAS["sorteo"]]
+    "Practicar": [PAGINAS["tests"], PAGINAS["examenes"], PAGINAS["estadisticas"], PAGINAS["sorteo"]]
     + ([PAGINAS["ingles"]] if hay_ingles else [])
     + ([PAGINAS["supuestos"]] if hay_supuestos else []),
     "Tu cuenta": [PAGINAS["progreso"]],
