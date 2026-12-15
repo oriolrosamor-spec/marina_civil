@@ -1,464 +1,486 @@
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # E003 · LNM (3): contratos de utilización del buque, contratos auxiliares y accidentes de la navegación
 # Fuente: Ley 14/2014 (BOE-A-2014-7877) consolidada, arts. 188-391.
 
-P: ¿Qué se obliga a entregar el arrendador en el contrato de arrendamiento de buque?
-+ Un buque determinado, para que el arrendatario lo use temporalmente a cambio de un precio cierto
-- Un espacio de carga a bordo
-- Un servicio de transporte con dotación propia
-- La gestión comercial del buque
+P: De acuerdo con el artículo 188 de la Ley 14/2014, de Navegación Marítima, ¿qué se obliga a entregar el arrendador en el contrato de arrendamiento de buque?
++ Un buque determinado, para su uso temporal por un precio cierto
+- Un espacio de carga a bordo del buque, por un flete pactado
+- Un servicio de transporte con la dotación propia del arrendador
+- La gestión comercial y náutica del buque por cuenta ajena
 E: Art. 188 LNM: el arrendador se obliga, a cambio de un precio cierto, a entregar un buque determinado para su uso temporal.
 
-P: ¿Qué forma exige la LNM para el contrato de arrendamiento de buque?
+P: Según el artículo 189 de la Ley 14/2014, de Navegación Marítima, ¿qué forma exige la ley para el contrato de arrendamiento de buque?
 + Escrita
 - Escritura pública
-- Ninguna, basta el acuerdo verbal
-- Visado consular
+- Verbal o escrita
+- Visada por el cónsul
 E: Art. 189 LNM: el contrato de arrendamiento de buque constará por escrito.
 
-P: ¿Qué requisito hace oponible a terceros de buena fe el arrendamiento de buque?
+P: De acuerdo con el artículo 190 de la Ley 14/2014, de Navegación Marítima, ¿qué requisito hace oponible a terceros de buena fe el arrendamiento de buque?
 + Su inscripción en el Registro de Bienes Muebles
-- Su anotación en el Rol de Despacho
-- Su comunicación a la Capitanía Marítima
-- Su publicación en el BOE
+- Su anotación en el Rol de Despacho y Dotación
+- Su comunicación previa a la Capitanía Marítima
+- Su elevación a escritura pública ante notario
 E: Art. 190 LNM: para ser opuesto a terceros de buena fe debe figurar inscrito en el Registro de Bienes Muebles.
 
-P: ¿Puede el arrendatario subarrendar el buque libremente?
+P: Según el artículo 199 de la Ley 14/2014, de Navegación Marítima, ¿puede el arrendatario subarrendar el buque libremente?
 + No, necesita el consentimiento del arrendador
-- Sí, siempre
+- Sí, siempre que el arrendamiento siga vigente
 - Sí, si el subarriendo es por menos de un año
-- Solo a otro armador español
+- Solo a un armador inscrito en el Registro Especial
 E: Art. 199 LNM: el arrendatario no podrá subarrendar el buque ni ceder el contrato sin consentimiento del arrendador.
 
-P: ¿En qué plazo prescriben las acciones derivadas del arrendamiento de buque?
+P: De acuerdo con el artículo 202 de la Ley 14/2014, de Navegación Marítima, ¿en qué plazo prescriben las acciones derivadas del arrendamiento de buque?
 + Un año
 - Dos años
 - Seis meses
 - Cinco años
 E: Art. 202 LNM: prescriben en un año desde la terminación del contrato o la devolución del buque, si fuera posterior.
 
-P: ¿Cómo denomina también la LNM al contrato de transporte marítimo de mercancías?
+P: Según el artículo 203 de la Ley 14/2014, de Navegación Marítima, ¿cómo denomina también la ley al contrato de transporte marítimo de mercancías?
 + Fletamento
-- Arrendamiento a casco desnudo
-- Consignación
+- Arrendamiento de buque
+- Consignación de buque
 - Remolque transporte
 E: Art. 203 LNM: el contrato de transporte marítimo de mercancías también se denomina fletamento.
 
-P: En el fletamento por tiempo, ¿quién asume la gestión comercial del buque?
+P: De acuerdo con el artículo 204.2 de la Ley 14/2014, de Navegación Marítima, en el fletamento por tiempo, ¿quién asume la gestión comercial del buque?
 + El fletador
 - El porteador
 - El consignatario
 - El capitán
 E: Art. 204.2 LNM: el fletador por tiempo asume la gestión comercial y, salvo pacto, los gastos variables de explotación.
 
-P: En el fletamento por viaje, ¿de cuenta de quién son, salvo pacto, los gastos variables de explotación?
+P: Según el artículo 204.2 de la Ley 14/2014, de Navegación Marítima, en el fletamento por viaje, ¿de cuenta de quién son, salvo pacto, los gastos variables de explotación?
 + Del porteador
 - Del fletador
 - Del destinatario
-- Se reparten por mitad
+- De ambos, por mitad
 E: Art. 204.2 LNM: en el fletamento por viaje los gastos variables son por cuenta del porteador.
 
-P: ¿En qué consiste el fletamento por tiempo?
-+ El porteador realiza todos los viajes que el fletador vaya ordenando durante el periodo pactado
-- El porteador realiza un viaje determinado
-- El fletador recibe la posesión del buque
-- Se transportan mercancías determinadas por su peso
+P: De acuerdo con el artículo 204.1 de la Ley 14/2014, de Navegación Marítima, ¿en qué consiste el fletamento por tiempo?
++ El porteador hace los viajes que ordene el fletador durante el plazo pactado
+- El porteador realiza uno o varios viajes determinados en el contrato
+- El fletador recibe la posesión del buque y lo explota con su dotación
+- El porteador transporta mercancías determinadas por su peso o volumen
 E: Art. 204.1 LNM.
 
-P: ¿En qué momento debe existir el estado de navegabilidad que exige el art. 212 LNM?
-+ Al emprender el viaje o cada uno de los viajes que incluya el contrato
-- Solo al final del viaje
-- Solo al firmar el contrato
-- En la última inspección anual
+P: Según el artículo 212.2 de la Ley 14/2014, de Navegación Marítima, ¿en qué momento debe existir el estado de navegabilidad que exige la ley?
++ Al emprender el viaje o cada uno de los viajes pactados
+- Al firmar el contrato, sin que importe su estado posterior
+- Durante todo el viaje, sin interrupción hasta la descarga
+- En la última inspección anual de la Administración Marítima
 E: Art. 212.2 LNM: debe existir al emprender el viaje; al recibir la carga, el buque debe ser al menos capaz de conservarla con seguridad.
 
-P: ¿Cuándo puede el porteador embarcar mercancía sobre cubierta?
-+ Si el fletador lo acepta expresamente o es conforme con los usos o reglamentaciones
-- Siempre que haya espacio
-- Nunca
-- Solo si son mercancías peligrosas
+P: De acuerdo con el artículo 219 de la Ley 14/2014, de Navegación Marítima, ¿cuándo puede el porteador embarcar mercancía sobre cubierta?
++ Si el fletador lo acepta o lo permiten los usos o reglamentos
+- Siempre que haya espacio y lo autorice la Capitanía Marítima
+- Solo si se trata de mercancías peligrosas debidamente estibadas
+- Solo si se avisa al destinatario antes de la salida del buque
 E: Art. 219 LNM.
 
-P: ¿Qué se exige para embarcar mercancías peligrosas?
-+ Declaración previa de su naturaleza al porteador y su consentimiento
-- Solo el pago de un recargo
-- Autorización de la Armada
-- Nada si van en contenedor
+P: Según el artículo 232.1 de la Ley 14/2014, de Navegación Marítima, ¿qué se exige para embarcar mercancías peligrosas?
++ Declarar su naturaleza al porteador y obtener su consentimiento
+- Pagar un recargo sobre el flete y comunicarlo a la Capitanía
+- Obtener la autorización de la Armada y de la Autoridad Portuaria
+- Nada especial, si van debidamente estibadas en contenedor
 E: Art. 232.1 LNM: previa declaración y consentimiento del porteador, con marcado y etiquetado por el cargador.
 
-P: ¿Qué puede ocurrir con las mercancías peligrosas embarcadas sin declaración?
-+ Pueden ser desembarcadas, destruidas o transformadas en inofensivas
-- Deben transportarse a destino sin más
-- Se confiscan por la Capitanía
-- Se devuelven al cargador a costa del porteador
+P: De acuerdo con el artículo 232.2 de la Ley 14/2014, de Navegación Marítima, ¿qué puede ocurrir con las mercancías peligrosas embarcadas sin declaración?
++ Pueden desembarcarse, destruirse o hacerse inofensivas
+- Deben transportarse a destino sin ninguna otra medida
+- Se confiscan por la Capitanía Marítima del puerto de carga
+- Se devuelven al cargador a costa del porteador en todo caso
 E: Art. 232.2 LNM.
 
-P: Salvo pacto, ¿qué días se excluyen del cómputo de la plancha?
-+ Los festivos según el calendario oficial o los usos del puerto
-- Ninguno
-- Los sábados únicamente
-- Los días de navegación
+P: Según el artículo 239.1 de la Ley 14/2014, de Navegación Marítima, salvo pacto, ¿qué días se excluyen del cómputo de la plancha?
++ Los festivos oficiales o según los usos del puerto
+- Ninguno, la plancha corre de forma continuada
+- Únicamente los sábados y domingos de cada semana
+- Los días en que el buque permanece fondeado en rada
 E: Art. 239.1 LNM; tampoco cuentan los periodos en que resulte imposible trabajar por causas fortuitas (239.2).
 
-P: ¿Cuándo se inicia, salvo pacto, el cómputo de la plancha?
-+ Cuando el buque llega al muelle designado, está preparado y el fletador ha recibido la comunicación
-- Al zarpar del puerto de origen
-- Al fondear en rada
-- A la mañana siguiente de la llegada
+P: De acuerdo con el artículo 240 de la Ley 14/2014, de Navegación Marítima, ¿cuándo se inicia, salvo pacto, el cómputo de la plancha?
++ Cuando el buque llega al muelle, está listo y se ha avisado al fletador
+- Cuando el buque zarpa del puerto de origen con destino al de carga
+- Cuando el buque fondea en rada, aunque no tenga muelle asignado
+- A las ocho horas del día siguiente al de la llegada del buque a puerto
 E: Art. 240 LNM.
 
-P: ¿Qué ocurre al terminar la plancha sin concluir la carga o la descarga?
-+ Comienza automáticamente el periodo de demoras
-- El contrato se resuelve
-- El buque debe zarpar
-- Se abre un nuevo plazo de plancha
+P: Según el artículo 241.1 de la Ley 14/2014, de Navegación Marítima, ¿qué ocurre al terminar la plancha sin concluir la carga o la descarga?
++ Empieza automáticamente el periodo de demoras
+- El contrato se resuelve por incumplimiento
+- El buque debe zarpar con la carga ya embarcada
+- Se abre de oficio un nuevo plazo de plancha
 E: Art. 241.1 LNM.
 
-P: ¿Quién debe entregar el conocimiento de embarque al cargador?
+P: De acuerdo con el artículo 246.1 de la Ley 14/2014, de Navegación Marítima, ¿quién debe entregar el conocimiento de embarque al cargador?
 + El porteador, el capitán o el agente del porteador
-- El destinatario
-- La Autoridad Portuaria
-- El práctico
+- El destinatario, al recibir las mercancías en destino
+- La Autoridad Portuaria, al autorizar la carga
+- El consignatario del cargador, en nombre de este
 E: Art. 246.1 LNM: una vez las mercancías a bordo.
 
-P: ¿Cómo se transmite un conocimiento de embarque a la orden?
+P: Según el artículo 250.2 de la Ley 14/2014, de Navegación Marítima, ¿cómo se transmite un conocimiento de embarque a la orden?
 + Por endoso
 - Por simple entrega
 - Por cesión de créditos
 - Por escritura pública
 E: Art. 250.2 LNM: al portador por entrega, a la orden por endoso y nominativos por cesión.
 
-P: ¿Qué naturaleza tiene la carta de porte marítimo?
-+ Documento no negociable que no es título-valor
-- Título-valor a la orden
-- Título ejecutivo
-- Documento de nacionalidad del buque
+P: De acuerdo con el artículo 268 de la Ley 14/2014, de Navegación Marítima, ¿qué naturaleza tiene la carta de porte marítimo?
++ Un documento no negociable que no es título-valor
+- Un título-valor a la orden transmisible por endoso
+- Un título ejecutivo con fuerza de sentencia firme
+- Un documento de nacionalidad y matrícula del buque
 E: Art. 268 LNM.
 
-P: ¿Qué efecto procesal atribuye la LNM al conocimiento de embarque?
+P: Según el artículo 253 de la Ley 14/2014, de Navegación Marítima, ¿qué efecto procesal atribuye la ley al conocimiento de embarque?
 + Tiene aparejada ejecución
-- Ninguno
-- Es prueba plena irrefutable
-- Sustituye a la sentencia
+- No tiene efecto procesal alguno
+- Hace prueba plena e irrefutable
+- Equivale a una sentencia firme
 E: Art. 253 LNM: tendrá aparejada ejecución de la obligación de entrega.
 
-P: ¿Frente a quién no se admite prueba en contrario del contenido del conocimiento si no hay reservas?
-+ Frente al tercero, incluido el destinatario, que lo adquirió de buena fe y sin culpa grave
-- Frente al cargador
-- Frente al fletador por tiempo
-- Frente a la Administración Marítima
+P: De acuerdo con el artículo 256.2 de la Ley 14/2014, de Navegación Marítima, ¿frente a quién no se admite prueba en contrario del contenido del conocimiento si no hay reservas?
++ Frente al tercero de buena fe y sin culpa grave, incluido el destinatario
+- Frente al cargador que entregó las mercancías al porteador para su transporte
+- Frente al fletador por tiempo que explota comercialmente el buque
+- Frente a la Administración Marítima que inspecciona el buque en puerto
 E: Art. 256.2 LNM.
 
-P: ¿Puede emitirse el conocimiento de embarque en soporte electrónico?
+P: Según los artículos 262 y 264 de la Ley 14/2014, de Navegación Marítima, ¿puede emitirse el conocimiento de embarque en soporte electrónico?
 + Sí, con el mismo régimen y efectos que el de papel
-- No, debe ser siempre en papel
-- Solo en el transporte multimodal
-- Solo si lo autoriza la Capitanía
+- No, debe emitirse siempre en papel y firmado
+- Solo en el transporte multimodal con tramo marítimo
+- Solo si lo autoriza expresamente la Capitanía Marítima
 E: Arts. 262 y 264 LNM.
 
-P: ¿Qué carácter tiene el régimen de responsabilidad del porteador por pérdida, daño o retraso?
+P: De acuerdo con el artículo 277.1 de la Ley 14/2014, de Navegación Marítima, ¿qué carácter tiene el régimen de responsabilidad del porteador por pérdida, daño o retraso?
 + Imperativo
 - Dispositivo
 - Supletorio
 - Voluntario
 E: Art. 277.1 LNM: no tienen efecto las cláusulas que atenúen la responsabilidad en perjuicio del destinatario.
 
-P: ¿A qué cifras se limita, salvo valor declarado, la responsabilidad del porteador por pérdida o daño?
-+ A las del Convenio de conocimientos de embarque y sus Protocolos (Reglas de La Haya-Visby)
-- Al valor del buque
-- A dos veces y media el flete
-- No hay limitación
+P: Según el artículo 282.1 de la Ley 14/2014, de Navegación Marítima, ¿a qué cifras se limita, salvo valor declarado, la responsabilidad del porteador por pérdida o daño?
++ A las de las Reglas de La Haya-Visby
+- Al valor del buque al final del viaje
+- A dos veces y media el flete pactado
+- A las de las Reglas de Hamburgo
 E: Art. 282.1 LNM.
 
-P: ¿A qué se limita la responsabilidad del porteador por retraso?
-+ A dos veces y media el flete de las mercancías afectadas, sin exceder del flete total
-- Al valor de las mercancías
-- Al doble del flete total
-- A dos DEG por kilogramo
+P: De acuerdo con el artículo 283.1 de la Ley 14/2014, de Navegación Marítima, ¿a qué se limita la responsabilidad del porteador por retraso?
++ A dos veces y media su flete, sin exceder del flete total
+- Al valor de las mercancías afectadas por el retraso
+- Al doble del flete total del contrato de transporte
+- A dos derechos especiales de giro por kilogramo
 E: Art. 283.1 LNM.
 
-P: ¿En qué plazo debe avisarse al porteador de un daño aparente?
-+ Durante el siguiente día laborable al de la entrega
-- En tres días laborables
-- En diez días laborables
-- En un mes
+P: Según el artículo 285.1 de la Ley 14/2014, de Navegación Marítima, ¿en qué plazo debe avisarse al porteador de un daño aparente?
++ Durante el día laborable siguiente a la entrega
+- En los tres días laborables siguientes a la entrega
+- En los diez días laborables siguientes a la entrega
+- En el mes siguiente a la entrega de las mercancías
 E: Art. 285.1 LNM: el día laborable siguiente; si no son aparentes, en los tres días laborables siguientes.
 
-P: ¿En qué plazo debe avisarse por escrito del retraso en la entrega?
+P: De acuerdo con el artículo 285.2 de la Ley 14/2014, de Navegación Marítima, ¿en qué plazo debe avisarse por escrito del retraso en la entrega?
 + En los diez días laborables siguientes a la entrega
-- En el siguiente día laborable
-- En tres días laborables
-- En un año
+- En el día laborable siguiente al de la entrega
+- En los tres días laborables siguientes a la entrega
+- En el año siguiente a la fecha de la entrega
 E: Art. 285.2 LNM.
 
-P: ¿Qué se presume si el destinatario omite el aviso de daños o lo da fuera de plazo?
-+ Que las mercancías se entregaron tal como se describían en el conocimiento, salvo prueba en contrario
-- Que el porteador es culpable
-- Que el contrato es nulo
-- Que el destinatario renuncia al flete
+P: Según el artículo 285.3 de la Ley 14/2014, de Navegación Marítima, ¿qué se presume si el destinatario omite el aviso de daños o lo da fuera de plazo?
++ Que se entregaron como describe el conocimiento, salvo prueba en contrario
+- Que el porteador es responsable de los daños, salvo prueba de fuerza mayor
+- Que el contrato es nulo y el destinatario queda liberado de pagar el flete
+- Que el destinatario renuncia a toda acción contra el porteador y el fletador
 E: Art. 285.3 LNM.
 
-P: ¿En qué plazo prescriben las acciones nacidas del contrato de fletamento?
+P: De acuerdo con el artículo 286.1 de la Ley 14/2014, de Navegación Marítima, ¿en qué plazo prescriben las acciones nacidas del contrato de fletamento?
 + Un año
 - Dos años
 - Tres años
 - Seis meses
 E: Art. 286.1 LNM.
 
-P: ¿A qué supuestos NO se aplica el régimen del contrato de pasaje?
+P: Según el artículo 287.2 de la Ley 14/2014, de Navegación Marítima, ¿a qué supuestos NO se aplica el régimen del contrato de pasaje?
 + Al transporte amistoso y al pasaje clandestino
 - Al transporte gratuito por un porteador de pasajeros
-- Al pasaje con vehículo
-- Al pasaje en cruceros
+- Al pasaje con vehículo en línea regular de cabotaje
+- Al pasaje en cruceros turísticos con escalas
 E: Art. 287.2 LNM: sí se aplica a los transportes gratuitos realizados por un porteador marítimo de pasajeros.
 
-P: ¿Qué convenio rige la responsabilidad del porteador de pasajeros?
+P: De acuerdo con el artículo 298.1 de la Ley 14/2014, de Navegación Marítima, ¿qué convenio rige la responsabilidad del porteador de pasajeros?
 + El Convenio de Atenas de 1974 (PAL) y sus protocolos
-- El Convenio de Bruselas de 1910
-- Las Reglas de Hamburgo
-- El Convenio de Londres de 1989
+- El Convenio de Bruselas de 1910 sobre abordaje
+- Las Reglas de Hamburgo sobre transporte de mercancías
+- El Convenio de Londres de 1989 sobre salvamento
 E: Art. 298.1 LNM.
 
-P: ¿A partir de cuántos pasajeros es obligatorio el seguro de responsabilidad del porteador efectivo?
+P: Según el artículo 300.1 de la Ley 14/2014, de Navegación Marítima, ¿a partir de cuántos pasajeros es obligatorio el seguro de responsabilidad del porteador efectivo?
 + Más de doce pasajeros
-- Más de cincuenta
-- Más de cien
-- Cualquier número
+- Más de cincuenta pasajeros
+- Más de cien pasajeros
+- Cualquier número de pasajeros
 E: Art. 300.1 LNM.
 
-P: ¿Qué acción tiene el perjudicado frente al asegurador del pasaje?
+P: De acuerdo con el artículo 300.2 de la Ley 14/2014, de Navegación Marítima, ¿qué acción tiene el perjudicado frente al asegurador del pasaje?
 + Acción directa hasta el límite de la suma asegurada
-- Ninguna, solo contra el porteador
+- Ninguna, solo puede dirigirse contra el porteador
 - Acción subsidiaria tras la insolvencia del porteador
-- Acción solo administrativa
+- Solo una reclamación administrativa ante la Capitanía
 E: Art. 300.2 LNM.
 
-P: En el remolque transporte, salvo pacto, ¿a quién corresponde la dirección de la maniobra?
+P: Según el artículo 302.1 de la Ley 14/2014, de Navegación Marítima, en el remolque transporte, salvo pacto, ¿a quién corresponde la dirección de la maniobra?
 + Al capitán del remolcador
 - Al mando del buque remolcado
-- Al práctico
+- Al práctico del puerto
 - A la Capitanía Marítima
 E: Art. 302.1 LNM.
 
-P: En el remolque maniobra, salvo pacto, ¿quién dirige la maniobra?
+P: De acuerdo con el artículo 303 de la Ley 14/2014, de Navegación Marítima, en el remolque maniobra, salvo pacto, ¿quién dirige la maniobra?
 + El mando del buque remolcado
 - El capitán del remolcador
-- El práctico
-- El consignatario
+- El práctico del puerto
+- El consignatario del buque
 E: Art. 303 LNM.
 
-P: ¿Cómo responden los armadores ante terceros por los daños causados por el tren de remolque?
-+ Solidariamente, salvo que uno pruebe que el daño no deriva de su elemento
-- Solo el armador del remolcador
-- Solo el armador del remolcado
-- Mancomunadamente por mitades
+P: Según el artículo 304.2 de la Ley 14/2014, de Navegación Marítima, ¿cómo responden los armadores ante terceros por los daños causados por el tren de remolque?
++ Solidariamente, salvo que uno pruebe que el daño no es de su elemento
+- Solo el armador del remolcador, que dirige siempre la maniobra
+- Solo el armador del remolcado, como titular del buque principal
+- Mancomunadamente y por mitades, con independencia de la culpa
 E: Art. 304.2 LNM.
 
-P: ¿Qué caracteriza la remuneración del remolque de fortuna?
-+ Es adecuada y no está condicionada al éxito de la operación
-- Solo se debe si hay resultado útil
-- Equivale al premio de salvamento
-- Es gratuita
+P: De acuerdo con el artículo 305 de la Ley 14/2014, de Navegación Marítima, ¿qué caracteriza la remuneración del remolque de fortuna?
++ Es adecuada y no depende del éxito de la operación
+- Solo se debe si la operación tiene un resultado útil
+- Equivale en todo caso al premio de salvamento
+- Es gratuita, por el deber de auxilio en la mar
 E: Art. 305 LNM.
 
-P: ¿Qué finalidad tiene el arrendamiento náutico?
+P: Según el artículo 307 de la Ley 14/2014, de Navegación Marítima, ¿qué finalidad tiene el arrendamiento náutico?
 + Exclusivamente deportiva o recreativa
-- Comercial de transporte de mercancías
-- Pesquera
-- Investigación científica
+- Comercial, de transporte de mercancías
+- Pesquera, de altura o de bajura
+- De investigación científica marina
 E: Art. 307 LNM; puede ser con o sin dotación (art. 308).
 
-P: ¿Qué aspectos puede comprender el contrato de gestión naval?
-+ La gestión comercial, náutica, laboral o aseguradora del buque
-- Solo la gestión del despacho en puerto
-- Solo el practicaje
-- La propiedad del buque
+P: De acuerdo con el artículo 314 de la Ley 14/2014, de Navegación Marítima, ¿qué aspectos puede comprender el contrato de gestión naval?
++ La gestión comercial, náutica, laboral o aseguradora
+- Solo la gestión del despacho y la estancia en puerto
+- Solo el practicaje y el remolque en aguas portuarias
+- La transmisión de la propiedad del buque gestionado
 E: Art. 314 LNM.
 
-P: ¿Cómo responde el gestor naval de los daños extracontractuales a terceros?
+P: Según el artículo 318 de la Ley 14/2014, de Navegación Marítima, ¿cómo responde el gestor naval de los daños extracontractuales a terceros?
 + Solidariamente con el armador
-- No responde
-- Subsidiariamente
-- Solo si actuó con dolo
+- Subsidiariamente al armador
+- No responde frente a terceros
+- Solo si actuó con dolo o culpa grave
 E: Art. 318 LNM.
 
-P: ¿De qué se ocupa el consignatario de buques?
-+ De las gestiones necesarias para el despacho y atención del buque en puerto por cuenta del armador o naviero
-- Del asesoramiento náutico en la maniobra
-- De la carga y estiba de mercancías
-- De la clasificación del buque
+P: De acuerdo con el artículo 319 de la Ley 14/2014, de Navegación Marítima, ¿de qué se ocupa el consignatario de buques?
++ De las gestiones del buque en puerto por cuenta del armador o naviero
+- Del asesoramiento al capitán en las maniobras de entrada y salida
+- De la carga, estiba y descarga de las mercancías en la terminal
+- De la clasificación del buque y de la emisión de sus certificados
 E: Art. 319 LNM.
 
-P: ¿Responde el consignatario ante los destinatarios por los daños a las mercancías?
-+ No, pero debe recibir sus reclamaciones, que surten efecto como si se hicieran al armador
-- Sí, solidariamente con el porteador
-- Sí, en exclusiva
-- Solo si firmó el conocimiento
+P: Según el artículo 322 de la Ley 14/2014, de Navegación Marítima, ¿responde el consignatario ante los destinatarios por los daños a las mercancías?
++ No, pero recibe sus reclamaciones con efecto frente al armador
+- Sí, responde solidariamente con el porteador de los daños
+- Sí, responde en exclusiva por ser quien atiende al buque
+- Solo si firmó el conocimiento de embarque en nombre propio
 E: Art. 322 LNM.
 
-P: ¿Cuál es la prestación del práctico según el contrato de practicaje?
-+ Asesorar al capitán en las maniobras para la segura navegación por aguas portuarias o adyacentes
-- Asumir el mando del buque en puerto
-- Remolcar el buque
-- Inspeccionar los certificados del buque
+P: De acuerdo con el artículo 325 de la Ley 14/2014, de Navegación Marítima, ¿cuál es la prestación del práctico según el contrato de practicaje?
++ Asesorar al capitán en las maniobras en aguas portuarias o adyacentes
+- Asumir el mando del buque durante su estancia en aguas portuarias
+- Remolcar el buque hasta el atraque asignado por la Autoridad Portuaria
+- Inspeccionar los certificados del buque antes de autorizar su entrada
 E: Art. 325 LNM.
 
-P: ¿Sustituye la presencia del práctico a bordo la autoridad del capitán?
-+ No, el capitán conserva la superior autoridad en el gobierno y dirección náutica
-- Sí, en aguas portuarias
-- Sí, si el práctico ejecuta la maniobra
-- Solo en buques extranjeros
+P: Según el artículo 327 de la Ley 14/2014, de Navegación Marítima, ¿sustituye la presencia del práctico a bordo la autoridad del capitán?
++ No, el capitán conserva la superior autoridad náutica
+- Sí, mientras el buque navegue en aguas portuarias
+- Sí, cuando el práctico ejecuta él mismo la maniobra
+- Solo en el caso de buques de pabellón extranjero
 E: Art. 327 LNM.
 
-P: En caso de culpa compartida en el practicaje, ¿quiénes responden solidariamente además del práctico?
+P: De acuerdo con el artículo 328.3 de la Ley 14/2014, de Navegación Marítima, en caso de culpa compartida en el practicaje, ¿quiénes responden solidariamente además del práctico?
 + El capitán y el armador
 - La Autoridad Portuaria
-- El consignatario
+- El consignatario del buque
 - La corporación de prácticos
 E: Art. 328.3 LNM.
 
-P: ¿A cuánto se limita la responsabilidad del operador de manipulación portuaria por pérdida o daño?
-+ A dos derechos especiales de giro por kilogramo de peso bruto
-- A 666,67 DEG por bulto
-- A dos veces y media el flete
-- Al valor declarado en todo caso
+P: Según el artículo 334.1.a) de la Ley 14/2014, de Navegación Marítima, ¿a cuánto se limita la responsabilidad del operador de manipulación portuaria por pérdida o daño?
++ A dos DEG por kilogramo de peso bruto
+- A 666,67 DEG por bulto o unidad de carga
+- A dos veces y media la tarifa del servicio
+- Al valor declarado de la mercancía, en todo caso
 E: Art. 334.1.a) LNM.
 
-P: ¿En qué plazo prescriben las reclamaciones contra el operador de manipulación portuaria?
+P: De acuerdo con el artículo 337 de la Ley 14/2014, de Navegación Marítima, ¿en qué plazo prescriben las reclamaciones contra el operador de manipulación portuaria?
 + Dos años desde la entrega
-- Un año
-- Seis meses
-- Tres años
+- Un año desde la entrega
+- Seis meses desde la entrega
+- Tres años desde el daño
 E: Art. 337 LNM.
 
-P: ¿Qué convenio rige el abordaje junto a la LNM?
-+ El Convenio de Bruselas de 23 de septiembre de 1910
+P: Según el artículo 339.1 de la Ley 14/2014, de Navegación Marítima, ¿qué convenio rige el abordaje junto a la ley?
++ El Convenio de Bruselas de 1910
 - El Convenio de Londres de 1989
 - El Convenio de Atenas de 1974
-- El COLREG 1972 en exclusiva
+- El COLREG de 1972, en exclusiva
 E: Art. 339.1 LNM.
 
-P: ¿Se rigen por las normas del abordaje los daños causados sin contacto?
-+ Sí, cuando derivan de una maniobra incorrecta en la navegación
-- No, nunca
-- Solo entre buques de Estado
-- Solo si hay víctimas
+P: De acuerdo con el artículo 339.3 de la Ley 14/2014, de Navegación Marítima, ¿se rigen por las normas del abordaje los daños causados sin contacto?
++ Sí, si derivan de una maniobra incorrecta
+- No, nunca, pues falta el contacto material
+- Solo cuando se trata de buques de Estado
+- Solo si hay víctimas personales en el siniestro
 E: Art. 339.3 LNM.
 
-P: ¿Quién debe probar la culpa y la relación de causalidad en el abordaje?
+P: Según el artículo 340.2 de la Ley 14/2014, de Navegación Marítima, ¿quién debe probar la culpa y la relación de causalidad en el abordaje?
 + Quien reclama la indemnización
-- El armador demandado
-- La Capitanía Marítima
-- Se presumen
+- El armador demandado en el pleito
+- La Capitanía Marítima, de oficio
+- Nadie, ambas se presumen por ley
 E: Art. 340.2 LNM.
 
-P: En el abordaje por culpa compartida, si no puede fijarse el grado de culpa, ¿cómo se reparte la responsabilidad?
+P: De acuerdo con el artículo 341.2 de la Ley 14/2014, de Navegación Marítima, en el abordaje por culpa compartida, si no puede fijarse el grado de culpa, ¿cómo se reparte la responsabilidad?
 + A partes iguales
-- Según el tonelaje de cada buque
-- Íntegramente al buque que navegaba más rápido
+- Según el arqueo de cada buque
+- Al buque que navegaba más rápido
 - Según el valor de cada buque
 E: Art. 341.2 LNM.
 
-P: ¿Cómo responden los armadores frente a terceros en el abordaje por culpa compartida?
-+ Solidariamente, con acción de regreso según el grado de culpa
-- Mancomunadamente
-- Solo el de mayor culpa
-- No responden ante terceros
+P: Según el artículo 342 de la Ley 14/2014, de Navegación Marítima, ¿cómo responden los armadores frente a terceros en el abordaje por culpa compartida?
++ Solidariamente, con regreso según su grado de culpa
+- Mancomunadamente, cada uno por su parte de culpa
+- Solo responde el armador del buque con mayor culpa
+- No responden frente a terceros, solo entre ellos
 E: Art. 342 LNM.
 
-P: ¿Qué define el acto de avería gruesa?
-+ Un daño o gasto extraordinario causado intencionada y razonablemente para la salvación común
-- Cualquier daño fortuito sufrido por el buque
-- El daño causado por abordaje
-- El gasto ordinario de la navegación
+P: De acuerdo con el artículo 347 de la Ley 14/2014, de Navegación Marítima, ¿qué define el acto de avería gruesa?
++ Un daño o gasto extraordinario, intencionado y razonable, para la salvación común
+- Cualquier daño fortuito sufrido por el buque o la carga durante el viaje
+- El daño que sufre un buque abordado por culpa exclusiva del otro buque
+- El gasto ordinario de la navegación, como el combustible o el practicaje
 E: Art. 347 LNM.
 
-P: ¿Cómo se soporta la avería gruesa?
-+ Por los titulares de los intereses en riesgo, en proporción y con el límite del valor salvado
-- Solo por el armador
-- Solo por los cargadores
-- Por el Estado del pabellón
+P: Según el artículo 349 de la Ley 14/2014, de Navegación Marítima, ¿cómo se soporta la avería gruesa?
++ Por todos los intereses en riesgo, en proporción a su valor salvado
+- Solo por el armador, como titular del buque que ordenó el acto
+- Solo por los cargadores, ya que el acto beneficia a la carga
+- Por el Estado del pabellón, a través de su fondo de averías
 E: Art. 349 LNM.
 
-P: ¿Cuándo prescribe el derecho a exigir la contribución a la avería gruesa?
-+ Al año de terminar el viaje en que tuvo lugar
-- A los dos años del accidente
-- A los seis meses de la descarga
-- A los tres años
+P: De acuerdo con el artículo 355 de la Ley 14/2014, de Navegación Marítima, ¿cuándo prescribe el derecho a exigir la contribución a la avería gruesa?
++ Al año de terminar el viaje en que ocurrió
+- A los dos años de producirse el accidente
+- A los seis meses de la descarga de la carga
+- A los tres años de liquidarse la avería
 E: Art. 355 LNM.
 
-P: ¿Qué convenio rige el salvamento marítimo?
-+ El Convenio de Londres de 28 de abril de 1989
+P: Según el artículo 357 de la Ley 14/2014, de Navegación Marítima, ¿qué convenio rige el salvamento marítimo?
++ El Convenio de Londres de 1989
 - El Convenio de Bruselas de 1910
-- El Convenio SAR de 1979
+- El Convenio SAR de Hamburgo de 1979
 - El Convenio de Atenas de 1974
 E: Art. 357 LNM.
 
-P: ¿Cuál es el límite máximo del premio de salvamento?
+P: De acuerdo con el artículo 362.1 de la Ley 14/2014, de Navegación Marítima, ¿cuál es el límite máximo del premio de salvamento?
 + El valor del buque y demás bienes salvados
-- El doble del valor salvado
-- El valor del buque salvador
-- No tiene límite
+- El doble del valor del buque salvado
+- El valor del buque salvador y su carga
+- No tiene límite, lo fija el tribunal
 E: Art. 362.1 LNM: requiere resultado útil y no puede exceder del valor de lo salvado.
 
-P: Salvo pacto, ¿cómo se reparte el premio de salvamento entre armador y dotación del buque salvador?
+P: Según el artículo 363.1 de la Ley 14/2014, de Navegación Marítima, salvo pacto, ¿cómo se reparte el premio de salvamento entre armador y dotación del buque salvador?
 + Un tercio para el armador y dos tercios para la dotación
-- Mitad y mitad
+- Mitad para el armador y mitad para la dotación
 - Dos tercios para el armador y un tercio para la dotación
-- Todo para el armador
+- Todo para el armador, que paga después a la dotación
 E: Art. 363.1 LNM; no se aplica a remolcadores ni a buques de salvamento.
 
-P: ¿A quién debe comunicarse el salvamento de bienes de propiedad desconocida?
+P: De acuerdo con el artículo 368.1 de la Ley 14/2014, de Navegación Marítima, ¿a quién debe comunicarse el salvamento de bienes de propiedad desconocida?
 + A la Armada, en el primer puerto de escala
-- A la Autoridad Portuaria
-- Al Registro de Bienes Muebles
-- Al consulado del pabellón
+- A la Autoridad Portuaria del puerto de destino
+- Al Registro de Bienes Muebles del puerto de llegada
+- Al consulado del pabellón del buque salvado
 E: Art. 368.1 LNM.
 
-P: ¿Pierde el propietario la propiedad de un buque por el solo hecho de su naufragio?
-+ No, solo se produce abandono por voluntad expresa de su titular
-- Sí, automáticamente
-- Sí, a los seis meses
-- Sí, si el buque se hunde en alta mar
+P: Según el artículo 373.1 de la Ley 14/2014, de Navegación Marítima, ¿pierde el propietario la propiedad de un buque por el solo hecho de su naufragio?
++ No, solo hay abandono por voluntad expresa del titular
+- Sí, de forma automática desde el momento del hundimiento
+- Sí, si no lo reclama en los seis meses siguientes
+- Sí, si el buque se hunde en aguas de alta mar
 E: Art. 373.1 LNM.
 
-P: ¿Cuándo adquiere el Estado la propiedad de un buque hundido en el mar territorial español?
-+ A los tres años del naufragio, salvo buques de Estado
-- Al año
-- A los diez años
-- Nunca
+P: De acuerdo con el artículo 374.1 de la Ley 14/2014, de Navegación Marítima, ¿cuándo adquiere el Estado la propiedad de un buque hundido en el mar territorial español?
++ A los tres años del naufragio
+- Al año del naufragio
+- A los diez años del naufragio
+- Nunca, sigue siendo del armador
 E: Art. 374.1 LNM.
 
-P: ¿Quién autoriza la extracción de buques hundidos en aguas interiores o mar territorial?
+P: Según el artículo 377 de la Ley 14/2014, de Navegación Marítima, ¿quién autoriza la extracción de buques hundidos en aguas interiores o mar territorial?
 + La Armada
 - La Capitanía Marítima
 - La Autoridad Portuaria
 - El Ministerio de Cultura
 E: Art. 377 LNM.
 
-P: ¿Qué naturaleza tienen los buques de Estado españoles naufragados?
-+ Bienes de dominio público estatal, inalienables, imprescriptibles e inembargables
-- Bienes patrimoniales enajenables
-- Res nullius
-- Propiedad de quien los extraiga
+P: De acuerdo con el artículo 382.1 de la Ley 14/2014, de Navegación Marítima, ¿qué naturaleza tienen los buques de Estado españoles naufragados?
++ Bienes de dominio público estatal, inalienables e inembargables
+- Bienes patrimoniales del Estado, enajenables por subasta pública
+- Bienes sin dueño (res nullius), de quien primero los ocupe
+- Bienes de quien los extraiga, previa autorización de la Armada
 E: Art. 382.1 LNM.
 
-P: ¿En qué se basa la responsabilidad del armador por daños de contaminación?
+P: Según el artículo 386.1 de la Ley 14/2014, de Navegación Marítima, ¿en qué se basa la responsabilidad del armador por daños de contaminación?
 + En el mero hecho de su producción
 - En la culpa probada del capitán
 - En la culpa grave del armador
-- En el dolo
+- En el dolo del armador o del capitán
 E: Art. 386.1 LNM: responsabilidad objetiva con exoneraciones tasadas.
 
-P: ¿Cuál de estas NO es causa de exoneración del armador por daños de contaminación?
+P: De acuerdo con el artículo 386.1 de la Ley 14/2014, de Navegación Marítima, ¿cuál de estas NO es causa de exoneración del armador por daños de contaminación?
 + El error náutico del capitán
 - La fuerza mayor inevitable
-- La negligencia de la autoridad responsable de las ayudas a la navegación
+- La negligencia en las ayudas a la navegación
 - La acción intencional de un tercero
 E: Art. 386.1 LNM.
 
-P: ¿Qué hace la Administración Marítima con un buque sin seguro de contaminación obligatorio?
-+ Prohíbe su navegación y, si es extranjero, deniega su entrada o salida de puerto
-- Le impone solo una multa
-- Lo deja navegar con pasavante
-- Exige un aval bancario
+P: Según el artículo 390 de la Ley 14/2014, de Navegación Marítima, ¿qué hace la Administración Marítima con un buque sin seguro de contaminación obligatorio?
++ Prohíbe su navegación y, si es extranjero, su entrada o salida
+- Le impone una multa, pero le permite seguir navegando
+- Le expide un pasavante hasta que contrate el seguro
+- Le exige un aval bancario por el valor del buque
 E: Art. 390 LNM.
+
+P: De acuerdo con el artículo 256.1 de la Ley 14/2014, de Navegación Marítima, salvo prueba en contrario, el conocimiento de embarque:
++ Hará fe de la entrega de las mercancías por el cargador al porteador, con las características y estado que figuren en él
+- Hará fe de la entrega de las mercancías por el porteador al destinatario, con las características y estado que figuren en él
+- Hará fe solo del pago del flete por el cargador, sin efecto alguno sobre el estado o características de las mercancías
+- Hará fe de la recepción de las mercancías por el consignatario en destino, con independencia de las reservas incluidas
+E: Art. 256.1 LNM: salvo prueba en contrario, el conocimiento hará fe de la entrega de las mercancías por el cargador al porteador para su transporte y entrega en destino con las características y en el estado que figuren en el documento (examen 2024).
+
+P: Según el artículo 358.1 de la Ley 14/2014, de Navegación Marítima, ¿qué se considera salvamento?
++ Todo acto para auxiliar a un buque o recuperar bienes en peligro en aguas navegables, salvo continentales no comunicadas con el mar
+- Solo el auxilio a buques en peligro en el mar territorial español, excluidos los bienes y las demás aguas navegables
+- Todo acto para auxiliar a un buque o recuperar bienes, incluidos los fijados de forma permanente e intencional a la costa
+- Solo la recuperación de bienes hundidos, incluido el patrimonio cultural subacuático, en cualesquiera aguas navegables
+E: Art. 358 LNM: salvamento es todo acto para auxiliar o asistir a un buque, embarcación o artefacto naval, o salvaguardar o recuperar otros bienes en peligro en cualesquiera aguas navegables, excepto las continentales no comunicadas con el mar. No lo es la asistencia a bienes fijados permanentemente a la costa (358.2) ni las operaciones sobre patrimonio cultural subacuático (358.3) (examen 2024).
+
+P: De acuerdo con el artículo 327 de la Ley 14/2014, de Navegación Marítima, sobre la presencia de práctico a bordo, señale la afirmación que NO es correcta:
++ La maniobra náutica deberá ser ejecutada en todo caso por el capitán del buque
+- No exime al oficial encargado de la guardia de sus deberes de seguridad de la navegación
+- El asesoramiento del práctico puede manifestarse mediante instrucciones directas de maniobra
+- El práctico puede ejecutar la maniobra por sí mismo con consentimiento expreso o tácito del capitán
+E: Art. 327 LNM: la presencia de práctico no exime al oficial de guardia ni sustituye la autoridad del capitán, pero el asesoramiento puede darse con instrucciones directas de maniobra o incluso ejecutando el práctico la maniobra con consentimiento expreso o tácito del capitán. Es falso que deba ejecutarla siempre el capitán (examen 2025).
