@@ -1,394 +1,395 @@
 # C012 · Los contratos del sector público (II)
 # Fuentes: Ley 9/2017, de Contratos del Sector Público (BOE-A-2017-12902) consolidada, y resumen C012.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 
-P: Según el art. 28 LCSP, ¿qué contratos pueden celebrar las entidades del sector público?
-+ Solo los necesarios para el cumplimiento y realización de sus fines institucionales
-- Cualquier contrato que deseen, sin justificación
-- Solo contratos de obras
+P: De acuerdo con el artículo 28.1 de la Ley 9/2017, ¿qué contratos pueden celebrar las entidades del sector público?
++ Solo los necesarios para sus fines institucionales
+- Cualquier contrato que deseen, sin justificarlo
+- Solo contratos de obras y de suministro
 - Solo los autorizados por el Consejo de Ministros
-E: Art. 28.1 LCSP: no podrán celebrar otros contratos que los necesarios para sus fines institucionales, determinando con precisión la necesidad.
+E: Art. 28.1 LCSP: determinando con precisión la necesidad que pretenden cubrir.
 
-P: ¿Qué artículo de la LCSP regula las consultas preliminares del mercado?
+P: ¿Qué artículo de la Ley 9/2017 regula las consultas preliminares del mercado?
 + El artículo 115
 - El artículo 116
 - El artículo 28
 - El artículo 145
 E: Art. 115 LCSP: estudios de mercado y consultas a operadores para preparar la licitación e informarles de los planes.
 
-P: ¿Qué límite tienen las consultas preliminares del mercado?
-+ No pueden restringir la competencia ni otorgar ventajas a quienes participen
+P: De acuerdo con el artículo 115 de la Ley 9/2017, ¿qué límite tienen las consultas preliminares del mercado?
++ No pueden restringir la competencia
 - Solo pueden dirigirse a empresas españolas
-- Deben ser secretas
-- Solo pueden hacerse en contratos menores
-E: Art. 115 LCSP: las consultas no podrán tener el efecto de restringir o limitar la competencia ni otorgar ventajas a los participantes.
+- Deben ser secretas para los demás licitadores
+- Solo pueden hacerse en los contratos menores
+E: Art. 115 LCSP: no pueden otorgar ventajas a quienes participen.
 
-P: ¿Cómo se inicia el expediente de contratación?
-+ Por el órgano de contratación, motivando la necesidad del contrato
-- Por solicitud de un licitador
-- Por el Interventor General
-- Por la mesa de contratación
-E: Art. 116.1 LCSP: el expediente se iniciará por el órgano de contratación motivando la necesidad del contrato.
+P: De acuerdo con el artículo 116.1 de la Ley 9/2017, ¿cómo se inicia el expediente de contratación?
++ Por el órgano de contratación, motivando la necesidad
+- Por solicitud de un licitador interesado en el contrato
+- Por el Interventor General de la Administración del Estado
+- Por la mesa de contratación, a propuesta del responsable
+E: Art. 116.1 LCSP.
 
-P: ¿Qué resolución pone fin a la preparación y abre el procedimiento de adjudicación?
-+ La resolución motivada del órgano de contratación que aprueba el expediente
-- La formalización del contrato
+P: De acuerdo con el artículo 117.1 de la Ley 9/2017, ¿qué resolución abre el procedimiento de adjudicación?
++ La que aprueba el expediente de contratación
+- La formalización del contrato en documento
 - La propuesta de la mesa de contratación
-- El anuncio en el DOUE
-E: Art. 117.1 LCSP: completado el expediente, se dicta resolución motivada aprobándolo y disponiendo la apertura del procedimiento; implica también la aprobación del gasto.
+- El anuncio publicado en el Diario Oficial UE
+E: Art. 117.1 LCSP: resolución motivada del órgano de contratación; implica también la aprobación del gasto.
 
-P: ¿Cuál es la regla general sobre la división del objeto del contrato en lotes?
-+ Debe preverse la división en lotes siempre que la naturaleza o el objeto lo permitan
-- Está prohibida
+P: De acuerdo con el artículo 99.3 de la Ley 9/2017, ¿cuál es la regla general sobre la división del objeto en lotes?
++ Debe preverse si el objeto lo permite
+- Está prohibida salvo autorización
 - Solo se permite en contratos de obras
-- Requiere autorización del Consejo de Ministros
-E: Art. 99.3 LCSP: siempre que la naturaleza o el objeto lo permitan, deberá preverse la división en lotes; la decisión de no dividir debe justificarse.
+- Requiere acuerdo del Consejo de Ministros
+E: Art. 99.3 LCSP: la decisión de no dividir debe justificarse en el expediente.
 
-P: En la tramitación urgente, ¿qué ocurre con los plazos de licitación, adjudicación y formalización?
-+ Se reducen a la mitad, con algunas excepciones
-- Se reducen a una cuarta parte
-- Se mantienen iguales
-- Se suprimen
-E: Art. 119.2.b) LCSP: los plazos se reducirán a la mitad, salvo excepciones como el plazo de quince días hábiles del recurso especial.
+P: De acuerdo con el artículo 119.2.b) de la Ley 9/2017, en la tramitación urgente, ¿qué ocurre con los plazos de licitación, adjudicación y formalización?
++ Se reducen a la mitad, con excepciones
+- Se reducen a una cuarta parte del plazo
+- Se mantienen iguales que en la ordinaria
+- Se suprimen todos los plazos de licitación
+E: Art. 119.2.b) LCSP: salvo excepciones como el plazo de quince días hábiles del recurso especial.
 
-P: ¿Qué justifica la tramitación urgente?
-+ Una necesidad inaplazable o razones de interés público que aconsejen acelerar la adjudicación
-- La conveniencia del contratista
+P: De acuerdo con el artículo 119.1 de la Ley 9/2017, ¿qué justifica la tramitación urgente?
++ Una necesidad inaplazable o razones de interés público
+- La conveniencia del contratista para empezar antes
 - El cierre del ejercicio presupuestario en todo caso
-- La existencia de un único licitador
-E: Art. 119.1 LCSP: contratos cuya celebración responda a una necesidad inaplazable o cuya adjudicación sea preciso acelerar por razones de interés público.
+- La existencia de un único licitador en el mercado
+E: Art. 119.1 LCSP: contratos cuya adjudicación sea preciso acelerar por razones de interés público.
 
-P: ¿Qué supuestos permiten la tramitación de emergencia?
-+ Acontecimientos catastróficos, situaciones de grave peligro o necesidades de la defensa nacional
-- Retrasos en la tramitación ordinaria
-- Contratos de importe inferior a 15.000 euros
-- Fin del plazo de un contrato anterior
-E: Art. 120.1 LCSP: cuando la Administración tenga que actuar de manera inmediata por esas causas.
+P: De acuerdo con el artículo 120.1 de la Ley 9/2017, ¿qué supuestos permiten la tramitación de emergencia?
++ Catástrofes, grave peligro o necesidades de la defensa
+- Retrasos acumulados en la tramitación ordinaria del expediente
+- Contratos de importe inferior a quince mil euros sin IVA
+- La terminación del plazo de un contrato anterior en vigor
+E: Art. 120.1 LCSP: cuando la Administración tenga que actuar de manera inmediata.
 
-P: En la tramitación de emergencia, ¿es necesario tramitar expediente de contratación?
-+ No, el órgano puede ordenar directamente la ejecución de lo necesario
-- Sí, con plazos reducidos a la mitad
-- Sí, en procedimiento abierto simplificado
+P: De acuerdo con el artículo 120.1.a) de la Ley 9/2017, en la tramitación de emergencia, ¿es necesario tramitar expediente de contratación?
++ No, puede ordenarse directamente la ejecución
+- Sí, con todos los plazos reducidos a la mitad
+- Sí, por el procedimiento abierto simplificado
 - Solo si el importe supera los umbrales armonizados
-E: Art. 120.1.a) LCSP: sin obligación de tramitar expediente, podrá ordenar la ejecución de lo necesario.
+E: Art. 120.1.a) LCSP: sin obligación de tramitar expediente.
 
-P: ¿Cuándo deben aprobarse los pliegos de cláusulas administrativas particulares?
-+ Antes de la licitación, previamente a la autorización del gasto o conjuntamente con ella
-- Después de la adjudicación
-- En el momento de la formalización
-- Una vez iniciada la ejecución
-E: Art. 122.1 LCSP: se aprobarán previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación.
+P: De acuerdo con el artículo 122.1 de la Ley 9/2017, ¿cuándo se aprueban los pliegos de cláusulas administrativas particulares?
++ Antes de la licitación, con la autorización del gasto o antes
+- Después de la adjudicación, al notificarla a los licitadores
+- En el momento de la formalización del contrato administrativo
+- Una vez iniciada la ejecución, con el acta de comprobación
+E: Art. 122.1 LCSP: previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación.
 
-P: ¿Qué recoge el pliego de prescripciones técnicas?
-+ Las características técnicas que debe reunir la prestación
+P: De acuerdo con los artículos 123 a 126 de la Ley 9/2017, ¿qué recoge el pliego de prescripciones técnicas?
++ Las características técnicas de la prestación
 - Los derechos y obligaciones jurídicas de las partes
 - La composición de la mesa de contratación
 - Las causas de prohibición de contratar
-E: Arts. 123 a 126 LCSP: el PPT define las prescripciones técnicas que han de regir la realización de la prestación.
+E: El PPT define las prescripciones técnicas que han de regir la realización de la prestación.
 
-P: ¿Pueden las prescripciones técnicas mencionar una marca o procedimiento concreto?
-+ No, salvo que lo justifique el objeto del contrato y con la mención «o equivalente»
-- Sí, siempre
-- Sí, si la marca es española
-- Solo en contratos de obras
-E: Art. 126.6 LCSP: no harán referencia a marcas o procedimientos concretos que favorezcan o descarten empresas, salvo justificación y con la mención «o equivalente».
+P: De acuerdo con el artículo 126.6 de la Ley 9/2017, ¿pueden las prescripciones técnicas mencionar una marca concreta?
++ Solo si se justifica, con «o equivalente»
+- Sí, siempre que se motive en el expediente
+- Sí, cuando la marca sea de origen español
+- Solo en contratos de obras de gran importe
+E: Art. 126.6 LCSP: no harán referencia a marcas o procedimientos concretos que favorezcan o descarten empresas.
 
-P: ¿Qué deben incluir obligatoriamente los pliegos en cuanto a condiciones especiales de ejecución?
-+ Al menos una de carácter social, ético, medioambiental o de innovación
-- Ninguna, son siempre voluntarias
-- Al menos tres de carácter económico
-- Solo condiciones de precio
-E: Art. 202.1 LCSP: en el pliego deberá establecerse al menos una de las condiciones especiales de ejecución enumeradas en el apartado 2.
+P: De acuerdo con el artículo 202.1 de la Ley 9/2017, ¿cuántas condiciones especiales de ejecución deben incluir los pliegos como mínimo?
++ Al menos una social, ética, ambiental o de innovación
+- Ninguna; las condiciones especiales son voluntarias
+- Al menos tres de carácter económico o financiero
+- Solo las relativas al precio y a la forma de pago
+E: Art. 202.1 LCSP: al menos una de las enumeradas en el apartado 2.
 
-P: ¿Cuáles son los procedimientos ordinarios de adjudicación?
+P: De acuerdo con el artículo 131.2 de la Ley 9/2017, ¿cuáles son los procedimientos ordinarios de adjudicación?
 + El abierto y el restringido
-- El negociado sin publicidad y el diálogo competitivo
+- El negociado y el diálogo competitivo
 - El contrato menor y la emergencia
-- El concurso de proyectos y la asociación para la innovación
-E: Art. 131.2 LCSP: la adjudicación se realizará ordinariamente mediante el procedimiento abierto o el restringido.
+- El concurso de proyectos y la asociación
+E: Art. 131.2 LCSP.
 
-P: ¿En qué principio se basan los criterios de adjudicación?
-+ La mejor relación calidad-precio
-- El menor plazo de ejecución
-- El precio más alto
-- La antigüedad del licitador
-E: Art. 145.1 LCSP: pluralidad de criterios de adjudicación en base a la mejor relación calidad-precio.
+P: De acuerdo con el artículo 145.1 de la Ley 9/2017, ¿en qué se basan los criterios de adjudicación?
++ En la mejor relación calidad-precio
+- En el menor plazo de ejecución ofertado
+- En el precio más alto de los ofertados
+- En la antigüedad de la empresa licitadora
+E: Art. 145.1 LCSP: pluralidad de criterios.
 
-P: ¿Qué requisito deben cumplir los criterios de adjudicación?
+P: De acuerdo con el artículo 145.5 de la Ley 9/2017, ¿qué requisito deben cumplir los criterios de adjudicación?
 + Estar vinculados al objeto del contrato
-- Ser siempre subjetivos
+- Ser siempre de carácter subjetivo
 - Referirse a la nacionalidad del licitador
 - Ser secretos hasta la adjudicación
-E: Art. 145.5 LCSP: los criterios deben estar vinculados al objeto del contrato, formularse objetivamente y garantizar la competencia efectiva.
+E: Art. 145.5 LCSP: formularse objetivamente y garantizar la competencia efectiva.
 
-P: Cuando se usan varios criterios, ¿a cuáles debe darse preponderancia si es posible?
-+ A los evaluables mediante la aplicación de fórmulas
+P: De acuerdo con el artículo 146.2 de la Ley 9/2017, ¿a qué criterios se da preponderancia cuando se usan varios?
++ A los evaluables mediante fórmulas
 - A los que dependen de un juicio de valor
-- Al criterio de experiencia
+- Al criterio de experiencia de la empresa
 - Al criterio de cercanía geográfica
-E: Art. 146.2 LCSP: se dará preponderancia a los criterios valorables mediante cifras o porcentajes obtenidos por fórmulas.
+E: Art. 146.2 LCSP: siempre que sea posible.
 
-P: Si los criterios de juicio de valor pesan más que los automáticos, ¿quién los valora?
-+ Un comité de expertos con un mínimo de tres miembros
-- El propio órgano de contratación
-- El licitador mejor clasificado
-- La Intervención General
-E: Art. 146.2.a) LCSP: corresponde a un comité de expertos con cualificación apropiada, con un mínimo de tres miembros.
+P: De acuerdo con el artículo 146.2.a) de la Ley 9/2017, si los criterios de juicio de valor pesan más que los automáticos, ¿quién los valora?
++ Un comité de expertos de al menos tres miembros
+- El propio órgano de contratación, sin asistencia
+- El licitador que haya quedado mejor clasificado
+- La Intervención General, mediante informe técnico
+E: Art. 146.2.a) LCSP: con cualificación apropiada; o un organismo técnico especializado.
 
-P: ¿Qué órgano asiste al órgano de contratación en las Administraciones Públicas?
+P: De acuerdo con el artículo 326 de la Ley 9/2017, ¿qué órgano asiste al órgano de contratación en las Administraciones Públicas?
 + La mesa de contratación
 - El comité de dirección
 - El responsable del contrato
-- El tribunal de recursos contractuales
-E: Art. 326 LCSP: los órganos de contratación de las Administraciones estarán asistidos por una mesa de contratación.
+- El tribunal de recursos
+E: Art. 326 LCSP.
 
-P: ¿Qué debe hacerse ante una oferta incursa en presunción de anormalidad?
-+ Requerir al licitador para que la justifique y, si no es viable, excluirla
-- Adjudicar el contrato automáticamente
-- Excluirla sin audiencia
+P: De acuerdo con el artículo 149 de la Ley 9/2017, ¿qué debe hacerse ante una oferta incursa en presunción de anormalidad?
++ Pedir al licitador que la justifique
+- Adjudicar el contrato a esa oferta
+- Excluirla sin dar audiencia previa
 - Elevarla al Consejo de Estado
-E: Art. 149.4 y 6 LCSP: se requiere al licitador para que justifique su oferta; si no queda justificada, se excluye.
+E: Art. 149.4 y 6 LCSP: si no queda justificada, se excluye.
 
-P: ¿Cómo clasifica la mesa las proposiciones?
+P: De acuerdo con el artículo 150.1 de la Ley 9/2017, ¿cómo clasifica la mesa las proposiciones?
 + Por orden decreciente
 - Por orden de presentación
 - Por orden alfabético
-- Por sorteo
-E: Art. 150.1 LCSP: la mesa clasificará, por orden decreciente, las proposiciones presentadas.
+- Por sorteo público
+E: Art. 150.1 LCSP.
 
-P: ¿Qué plazo tiene el licitador mejor clasificado para presentar la documentación requerida?
+P: De acuerdo con el artículo 150.2 de la Ley 9/2017, ¿qué plazo tiene el licitador mejor clasificado para presentar la documentación?
 + Diez días hábiles
 - Cinco días naturales
 - Quince días hábiles
-- Un mes
-E: Art. 150.2 LCSP: dentro del plazo de diez días hábiles desde el siguiente al requerimiento.
+- Un mes natural
+E: Art. 150.2 LCSP: desde el siguiente al requerimiento.
 
-P: ¿Qué importe tiene la garantía definitiva?
-+ El 5 por 100 del precio final ofertado, excluido el IVA
-- El 3 por 100 del presupuesto base de licitación
-- El 10 por 100 del precio con IVA
-- El 2 por 100 del valor estimado
-E: Art. 107.1 LCSP: garantía de un 5 por 100 del precio final ofertado, excluido el IVA.
+P: De acuerdo con el artículo 107.1 de la Ley 9/2017, ¿qué importe tiene la garantía definitiva?
++ El 5 % del precio final ofertado, sin IVA
+- El 3 % del presupuesto base de licitación
+- El 10 % del precio ofertado, con IVA
+- El 2 % del valor estimado del contrato
+E: Art. 107.1 LCSP.
 
-P: ¿En qué documento se formalizan los contratos de las Administraciones Públicas?
-+ En documento administrativo, que es título suficiente para acceder a cualquier registro
-- En escritura pública obligatoriamente
-- En documento privado
+P: De acuerdo con el artículo 153.1 de la Ley 9/2017, ¿en qué documento se formalizan los contratos de las Administraciones Públicas?
++ En documento administrativo
+- En escritura pública obligatoria
+- En documento privado firmado
 - En acta notarial de presencia
-E: Art. 153.1 LCSP: se formalizan en documento administrativo; el contratista puede pedir escritura pública a su costa.
+E: Art. 153.1 LCSP: es título suficiente para acceder a cualquier registro; el contratista puede pedir escritura pública a su costa.
 
-P: Si el contrato es susceptible de recurso especial, ¿cuándo puede formalizarse?
-+ No antes de quince días hábiles desde la remisión de la notificación de la adjudicación
-- Inmediatamente tras la adjudicación
-- A los diez días naturales
-- Al mes de la publicación
-E: Art. 153.3 LCSP: la formalización no podrá efectuarse antes de que transcurran quince días hábiles.
+P: De acuerdo con el artículo 153.3 de la Ley 9/2017, si el contrato admite recurso especial, ¿cuándo puede formalizarse?
++ Tras quince días hábiles desde la notificación
+- Inmediatamente después de dictarse la adjudicación
+- A los diez días naturales de publicarse la adjudicación
+- Al mes de publicarse la adjudicación en el perfil
+E: Art. 153.3 LCSP: desde la remisión de la notificación de la adjudicación.
 
-P: ¿Puede ejecutarse un contrato antes de su formalización?
-+ No, salvo en la tramitación de emergencia
-- Sí, siempre que haya adjudicación
+P: De acuerdo con el artículo 153.6 de la Ley 9/2017, ¿puede ejecutarse un contrato antes de formalizarlo?
++ No, salvo en caso de emergencia
+- Sí, siempre que se haya adjudicado
 - Sí, en todos los contratos urgentes
 - Sí, si lo autoriza la mesa
-E: Art. 153.6 LCSP: no podrá iniciarse la ejecución sin su previa formalización, salvo en el supuesto del art. 120.
+E: Art. 153.6 LCSP: salvo en el supuesto del art. 120.
 
-P: Si la no formalización es imputable a la Administración, ¿qué derecho tiene el contratista?
-+ A ser indemnizado de los daños y perjuicios que la demora le ocasione
-- A ejecutar el contrato sin formalizarlo
-- A una penalidad del 3%
-- A ninguno
-E: Art. 153.5 LCSP: se indemnizará al contratista de los daños y perjuicios que la demora le pudiera ocasionar.
+P: De acuerdo con el artículo 153.5 de la Ley 9/2017, si la falta de formalización es imputable a la Administración, ¿qué derecho tiene el contratista?
++ A ser indemnizado por la demora
+- A ejecutar el contrato sin formalizar
+- A una penalidad fija del 3 %
+- A ninguno, salvo pacto expreso
+E: Art. 153.5 LCSP: de los daños y perjuicios que la demora le pudiera ocasionar.
 
-P: ¿Qué caracteriza al procedimiento abierto?
-+ Todo empresario interesado puede presentar proposición, sin negociación
+P: De acuerdo con el artículo 156.1 de la Ley 9/2017, ¿qué caracteriza al procedimiento abierto?
++ Cualquier empresario puede licitar, sin negociación
 - Solo pueden licitar las empresas invitadas
 - Se negocian las condiciones con los candidatos
-- Se dialoga para desarrollar soluciones
-E: Art. 156.1 LCSP: todo empresario interesado podrá presentar una proposición, quedando excluida toda negociación.
+- Se dialoga con ellos para desarrollar soluciones
+E: Art. 156.1 LCSP.
 
-P: ¿Hasta qué valor estimado puede usarse el procedimiento abierto simplificado en obras?
+P: De acuerdo con el artículo 159.1.a) de la Ley 9/2017, ¿hasta qué valor estimado cabe el procedimiento abierto simplificado en obras?
 + Hasta 2.000.000 de euros
 - Hasta 5.404.000 euros
 - Hasta 80.000 euros
 - Hasta 500.000 euros
-E: Art. 159.1.a) LCSP: valor estimado igual o inferior a 2.000.000 de euros en obras; en suministros y servicios, inferior a los umbrales armonizados.
+E: Art. 159.1.a) LCSP: igual o inferior a 2.000.000 de euros en obras; en suministros y servicios, inferior a los umbrales armonizados.
 
-P: ¿Cuál es el límite del procedimiento abierto simplificado abreviado (súper simplificado) en obras?
-+ Valor estimado inferior a 80.000 euros
-- Valor estimado inferior a 40.000 euros
-- Valor estimado inferior a 60.000 euros
-- Valor estimado inferior a 2.000.000 euros
-E: Art. 159.6 LCSP: obras de valor estimado inferior a 80.000 euros.
+P: De acuerdo con el artículo 159.6 de la Ley 9/2017, ¿cuál es el límite del procedimiento abierto simplificado abreviado en obras?
++ Inferior a 80.000 euros
+- Inferior a 40.000 euros
+- Inferior a 60.000 euros
+- Inferior a 2.000.000 euros
+E: Art. 159.6 LCSP (el llamado «súper simplificado»).
 
-P: ¿Cuál es el límite del súper simplificado en suministros y servicios?
-+ Valor estimado inferior a 60.000 euros
-- Valor estimado inferior a 15.000 euros
-- Valor estimado inferior a 80.000 euros
-- Valor estimado inferior a 140.000 euros
-E: Art. 159.6 LCSP: suministros y servicios de valor estimado inferior a 60.000 euros, salvo prestaciones de carácter intelectual.
+P: De acuerdo con el artículo 159.6 de la Ley 9/2017, ¿cuál es el límite del procedimiento abreviado en suministros y servicios?
++ Inferior a 60.000 euros
+- Inferior a 15.000 euros
+- Inferior a 80.000 euros
+- Inferior a 140.000 euros
+E: Art. 159.6 LCSP: salvo prestaciones de carácter intelectual.
 
-P: ¿Qué contratos de servicios no pueden seguir el procedimiento súper simplificado?
-+ Los que tengan por objeto prestaciones de carácter intelectual
-- Los de limpieza
-- Los de mantenimiento
-- Los de seguridad
-E: Art. 159.6 LCSP: excepto los que tengan por objeto prestaciones de carácter intelectual.
+P: De acuerdo con el artículo 159.6 de la Ley 9/2017, ¿qué contratos de servicios no pueden seguir el procedimiento abreviado?
++ Los de prestaciones intelectuales
+- Los de limpieza de edificios
+- Los de mantenimiento de equipos
+- Los de seguridad y vigilancia
+E: Art. 159.6 LCSP.
 
-P: En el procedimiento restringido, ¿quién puede presentar proposiciones?
-+ Solo los empresarios seleccionados por el órgano de contratación en atención a su solvencia
-- Cualquier empresario interesado
-- Solo las pymes
-- Solo los empresarios clasificados en el grupo A
-E: Art. 160.2 LCSP: solo podrán presentar proposiciones los empresarios que, a su solicitud y por su solvencia, sean seleccionados.
+P: De acuerdo con el artículo 160.2 de la Ley 9/2017, en el procedimiento restringido, ¿quién puede presentar proposiciones?
++ Solo los seleccionados por su solvencia
+- Cualquier empresario interesado en el contrato
+- Solo las pequeñas y medianas empresas
+- Solo los clasificados en el grupo A de obras
+E: Art. 160.2 LCSP: a su solicitud.
 
-P: ¿Cuál es el número mínimo de empresarios a invitar en el procedimiento restringido?
+P: De acuerdo con el artículo 162.2 de la Ley 9/2017, ¿cuál es el número mínimo de empresarios a invitar en el procedimiento restringido?
 + Cinco
 - Tres
 - Diez
 - Dos
-E: Art. 162.2 LCSP: el número mínimo de empresarios a invitar no podrá ser inferior a cinco.
+E: Art. 162.2 LCSP.
 
-P: ¿Cuándo pueden utilizarse los procedimientos con negociación?
+P: De acuerdo con los artículos 167 y 168 de la Ley 9/2017, ¿cuándo pueden utilizarse los procedimientos con negociación?
 + Solo en los supuestos tasados por la ley
 - Siempre que el órgano lo considere conveniente
-- En todos los contratos menores
-- En cualquier contrato inferior a un millón de euros
-E: Arts. 167 y 168 LCSP: la licitación con negociación y el negociado sin publicidad solo caben en los supuestos tasados.
+- En todos los contratos menores sin excepción
+- En cualquier contrato inferior a un millón
+E: La licitación con negociación y el negociado sin publicidad solo caben en los supuestos tasados.
 
-P: ¿Es supuesto del negociado sin publicidad que en un procedimiento abierto no se haya presentado ninguna oferta adecuada?
-+ Sí, si no se modifican sustancialmente las condiciones originales
-- No, nunca
-- Solo en contratos de obras de más de 5 millones
-- Solo si lo autoriza la Comisión Europea
-E: Art. 168.a).1.º LCSP: no se haya presentado ninguna oferta, ninguna oferta adecuada o ninguna solicitud de participación adecuada.
+P: De acuerdo con el artículo 168.a) de la Ley 9/2017, ¿cabe el negociado sin publicidad si en un procedimiento abierto no hubo ninguna oferta adecuada?
++ Sí, sin modificar sustancialmente las condiciones
+- No, en ningún caso puede utilizarse
+- Solo en obras de más de cinco millones
+- Solo con autorización de la Comisión Europea
+E: Art. 168.a).1.º LCSP: ninguna oferta, ninguna oferta adecuada o ninguna solicitud de participación adecuada.
 
-P: ¿Qué procedimiento se usa en contratos particularmente complejos para desarrollar soluciones con los candidatos?
+P: De acuerdo con el artículo 172.1 de la Ley 9/2017, ¿qué procedimiento se usa en contratos complejos para desarrollar soluciones con los candidatos?
 + El diálogo competitivo
-- El procedimiento abierto simplificado
+- El abierto simplificado
 - El contrato menor
 - La subasta electrónica
-E: Art. 172.1 LCSP: la mesa especial de diálogo competitivo dirige un diálogo con los candidatos para desarrollar soluciones.
+E: Art. 172.1 LCSP: la mesa especial de diálogo competitivo dirige el diálogo.
 
-P: ¿Qué finalidad tiene la asociación para la innovación?
-+ Desarrollar productos, servicios u obras innovadores y comprarlos después
-- Asociar empresas en UTE
-- Financiar investigación sin contrato posterior
-- Contratar servicios de consultoría jurídica
-E: Art. 177.1 LCSP: desarrollo de productos, servicios u obras innovadores y la compra ulterior de los resultantes.
+P: De acuerdo con el artículo 177.1 de la Ley 9/2017, ¿qué finalidad tiene la asociación para la innovación?
++ Desarrollar productos innovadores y comprarlos después
+- Agrupar empresas en una unión temporal para licitar
+- Financiar investigación sin contrato posterior alguno
+- Contratar servicios de consultoría jurídica especializada
+E: Art. 177.1 LCSP: productos, servicios u obras innovadores y la compra ulterior de los resultantes.
 
-P: ¿Para qué se utiliza el concurso de proyectos?
-+ Para obtener planos o proyectos, sobre todo en arquitectura, urbanismo, ingeniería y procesamiento de datos
-- Para seleccionar al personal del órgano de contratación
+P: De acuerdo con el artículo 183.1 de la Ley 9/2017, ¿para qué se utiliza el concurso de proyectos?
++ Para obtener planos o proyectos
+- Para seleccionar al personal del órgano
 - Para adjudicar suministros de material
-- Para resolver recursos contractuales
-E: Art. 183.1 LCSP: procedimientos encaminados a la obtención de planos o proyectos, principalmente en esos campos.
+- Para resolver los recursos contractuales
+E: Art. 183.1 LCSP: principalmente en arquitectura, urbanismo, ingeniería y procesamiento de datos.
 
-P: ¿Cuál de las siguientes NO es una prerrogativa de la Administración en los contratos administrativos?
-+ Ceder el contrato a un tercero sin consentimiento del contratista
-- Interpretar los contratos
-- Modificarlos por razones de interés público
-- Acordar su resolución
-E: Art. 190 LCSP: interpretar, resolver dudas, modificar, declarar la responsabilidad del contratista, suspender, acordar la resolución y determinar sus efectos.
+P: De acuerdo con el artículo 190 de la Ley 9/2017, ¿cuál de estas NO es una prerrogativa de la Administración en los contratos administrativos?
++ Ceder el contrato a un tercero libremente
+- Interpretar el contrato y resolver sus dudas
+- Modificarlo por razones de interés público
+- Acordar su resolución y determinar sus efectos
+E: Art. 190 LCSP: también declarar la responsabilidad del contratista y suspender la ejecución.
 
-P: ¿Con arreglo a qué principio se ejecuta el contrato?
+P: De acuerdo con el artículo 197 de la Ley 9/2017, ¿con arreglo a qué principio se ejecuta el contrato?
 + A riesgo y ventura del contratista
 - A riesgo y ventura de la Administración
-- Por reparto igualitario de riesgos
-- Por cuenta y riesgo del responsable del contrato
-E: Art. 197 LCSP: la ejecución se realizará a riesgo y ventura del contratista, sin perjuicio del art. 239 para obras (fuerza mayor).
+- Con reparto igualitario de los riesgos
+- Por cuenta del responsable del contrato
+E: Art. 197 LCSP, sin perjuicio del art. 239 para obras (fuerza mayor).
 
-P: ¿En qué plazo debe la Administración pagar el precio?
-+ Dentro de los treinta días siguientes a la aprobación de las certificaciones o documentos de conformidad
-- Dentro de los sesenta días siguientes a la factura
-- Dentro de los seis meses
-- Al final del ejercicio presupuestario
-E: Art. 198.4 LCSP: obligación de abonar el precio dentro de los treinta días siguientes.
+P: De acuerdo con el artículo 198.4 de la Ley 9/2017, ¿en qué plazo debe la Administración pagar el precio?
++ En treinta días desde la certificación
+- En sesenta días desde recibir la factura
+- En seis meses desde la recepción
+- Al cierre del ejercicio presupuestario
+E: Art. 198.4 LCSP: desde la aprobación de las certificaciones o documentos de conformidad.
 
-P: Si la demora en el pago de la Administración supera seis meses, ¿qué puede hacer el contratista?
-+ Resolver el contrato y ser resarcido de los perjuicios
-- Solo reclamar intereses
-- Suspender el contrato indefinidamente sin consecuencias
-- Nada, debe seguir ejecutando
-E: Art. 198.6 LCSP: el contratista tendrá derecho a resolver el contrato y al resarcimiento de los perjuicios.
+P: De acuerdo con el artículo 198.6 de la Ley 9/2017, si la demora en el pago supera seis meses, ¿qué puede hacer el contratista?
++ Resolver el contrato y ser resarcido
+- Solo reclamar los intereses de demora
+- Suspenderlo indefinidamente sin consecuencias
+- Nada; debe seguir ejecutando el contrato
+E: Art. 198.6 LCSP: con resarcimiento de los perjuicios.
 
-P: ¿Necesita la constitución en mora del contratista intimación previa de la Administración?
+P: De acuerdo con el artículo 193.2 de la Ley 9/2017, ¿necesita la constitución en mora del contratista intimación previa?
 + No
-- Sí, siempre por escrito
-- Sí, mediante requerimiento notarial
-- Solo en contratos de obras
-E: Art. 193.2 LCSP: la constitución en mora del contratista no precisará intimación previa.
+- Sí, por escrito
+- Sí, notarial
+- Solo en obras
+E: Art. 193.2 LCSP.
 
-P: Ante la demora del contratista, ¿qué puede hacer la Administración?
+P: De acuerdo con el artículo 193.3 de la Ley 9/2017, ¿qué puede hacer la Administración ante la demora del contratista?
 + Resolver el contrato o imponer penalidades diarias
-- Solo resolver el contrato
-- Solo ampliar el plazo
-- Nada hasta la finalización del plazo de garantía
-E: Art. 193.3 LCSP: podrá optar indistintamente por la resolución o por la imposición de penalidades diarias.
+- Únicamente resolver el contrato por incumplimiento
+- Únicamente ampliar el plazo de ejecución
+- Nada hasta que termine el plazo de garantía
+E: Art. 193.3 LCSP: puede optar indistintamente.
 
-P: ¿Hasta qué porcentaje del precio inicial puede modificarse un contrato si la modificación está prevista en el pliego?
-+ Hasta un 20 por ciento
-- Hasta un 10 por ciento
-- Hasta un 50 por ciento
+P: De acuerdo con el artículo 204.1 de la Ley 9/2017, ¿hasta qué porcentaje del precio inicial puede modificarse un contrato si el pliego lo prevé?
++ Hasta un 20 %
+- Hasta un 10 %
+- Hasta un 50 %
 - Sin límite
-E: Art. 204.1 LCSP: hasta un máximo del veinte por ciento del precio inicial, si el PCAP lo advierte expresamente.
+E: Art. 204.1 LCSP: si el pliego de cláusulas administrativas particulares lo advierte expresamente.
 
-P: En las modificaciones no previstas por prestaciones adicionales o circunstancias sobrevenidas, ¿qué límite cuantitativo rige?
-+ El 50 por ciento del precio inicial, IVA excluido
-- El 20 por ciento
-- El 10 por ciento
-- El 100 por ciento
-E: Art. 205.2 LCSP: la modificación no puede exceder, aislada o conjuntamente, del 50 por ciento del precio inicial, IVA excluido.
+P: De acuerdo con el artículo 205.2 de la Ley 9/2017, ¿qué límite tienen las modificaciones no previstas por prestaciones adicionales o circunstancias sobrevenidas?
++ El 50 % del precio inicial, sin IVA
+- El 20 % del precio inicial, con IVA
+- El 10 % del precio inicial, sin IVA
+- El 100 % del precio de adjudicación
+E: Art. 205.2 LCSP: aislada o conjuntamente.
 
-P: ¿Qué se exige para la cesión del contrato?
-+ La autorización previa y expresa del órgano de contratación, entre otros requisitos
-- Solo la comunicación posterior
-- El acuerdo del Consejo de Ministros
-- Ningún requisito
-E: Art. 214.2.a) LCSP: el órgano de contratación debe autorizar, de forma previa y expresa, la cesión.
+P: De acuerdo con el artículo 214.2.a) de la Ley 9/2017, ¿qué se exige para la cesión del contrato?
++ Autorización previa y expresa del órgano
+- Solo una comunicación posterior al órgano
+- Acuerdo del Consejo de Ministros en todo caso
+- Ningún requisito, si el cesionario es solvente
+E: Art. 214.2.a) LCSP, entre otros requisitos.
 
-P: ¿Cuál es la regla general sobre la subcontratación?
-+ El contratista puede subcontratar parcialmente según lo que dispongan los pliegos
-- Está prohibida
-- Solo cabe con autorización del Ministro
-- Debe subcontratar al menos el 50%
-E: Art. 215.1 LCSP: el contratista podrá concertar con terceros la realización parcial de la prestación con sujeción a los pliegos.
+P: De acuerdo con el artículo 215.1 de la Ley 9/2017, ¿cuál es la regla general sobre la subcontratación?
++ Cabe la subcontratación parcial según los pliegos
+- Está prohibida en todos los contratos públicos
+- Solo cabe con autorización expresa del Ministro
+- Debe subcontratarse al menos la mitad del objeto
+E: Art. 215.1 LCSP.
 
-P: ¿Cuándo se entiende cumplido el contrato?
-+ Cuando el contratista ha realizado la totalidad de la prestación a satisfacción de la Administración
-- Cuando se paga el precio
-- Al formalizarse el contrato
-- Al vencer el plazo de garantía
-E: Art. 210.1 LCSP: cumplido cuando haya realizado la totalidad de la prestación a satisfacción de la Administración, lo que se constata en un acto formal de recepción.
+P: De acuerdo con el artículo 210.1 de la Ley 9/2017, ¿cuándo se entiende cumplido el contrato?
++ Al realizar toda la prestación a satisfacción
+- Cuando la Administración paga el precio
+- Cuando se formaliza el contrato
+- Cuando vence el plazo de garantía
+E: Art. 210.1 LCSP: se constata en un acto formal de recepción.
 
-P: ¿Cuándo se devuelve la garantía definitiva?
-+ Tras el vencimiento del plazo de garantía y el cumplimiento satisfactorio del contrato
-- Al adjudicar el contrato
-- Al formalizar el contrato
-- Inmediatamente tras la recepción
-E: Art. 111.1 LCSP: no será devuelta hasta el vencimiento del plazo de garantía y el cumplimiento satisfactorio.
+P: De acuerdo con el artículo 111.1 de la Ley 9/2017, ¿cuándo se devuelve la garantía definitiva?
++ Vencido el plazo de garantía, si se cumplió
+- Al adjudicarse el contrato al licitador
+- Al formalizarse el contrato administrativo
+- Inmediatamente después de la recepción
+E: Art. 111.1 LCSP: tras el cumplimiento satisfactorio.
 
-P: ¿Cuál de estas es causa de resolución del contrato del art. 211 LCSP?
+P: De acuerdo con el artículo 211.1 de la Ley 9/2017, ¿cuál de estas es causa de resolución del contrato?
 + La declaración de concurso del contratista
 - El cambio de titular del órgano de contratación
-- La subida del IPC
+- La subida del índice de precios al consumo
 - La finalización del ejercicio presupuestario
-E: Art. 211.1.b) LCSP: la declaración de concurso o de insolvencia es causa de resolución.
+E: Art. 211.1.b) LCSP: concurso o declaración de insolvencia.
 
-P: ¿Es causa de resolución el mutuo acuerdo entre la Administración y el contratista?
+P: De acuerdo con el artículo 211.1.c) de la Ley 9/2017, ¿es causa de resolución el mutuo acuerdo entre la Administración y el contratista?
 + Sí
-- No, solo cabe resolución unilateral
-- Solo en contratos privados
-- Solo si lo autoriza el Consejo de Estado
-E: Art. 211.1.c) LCSP: el mutuo acuerdo entre la Administración y el contratista es causa de resolución.
+- No, solo cabe la resolución unilateral
+- Solo en los contratos privados
+- Solo con dictamen del Consejo de Estado
+E: Art. 211.1.c) LCSP.
 
-P: ¿Qué retraso injustificado sobre el plan de trabajos se considera en todo caso demora que permite resolver?
-+ Superior a un tercio del plazo de duración inicial del contrato
-- Superior a una semana
-- Superior a la mitad del plazo
-- Superior a dos años
-E: Art. 211.1.d) LCSP: retraso injustificado por plazo superior a un tercio del plazo de duración inicial, incluidas las prórrogas.
+P: De acuerdo con el artículo 211.1.d) de la Ley 9/2017, ¿qué retraso injustificado sobre el plan de trabajos permite resolver en todo caso?
++ Superior a un tercio del plazo inicial
+- Superior a una semana natural
+- Superior a la mitad del plazo inicial
+- Superior a dos años desde el inicio
+E: Art. 211.1.d) LCSP: incluidas las prórrogas.
 
-P: Si el contrato se resuelve por incumplimiento culpable del contratista, ¿qué consecuencia se produce?
-+ Se le incauta la garantía y debe indemnizar los daños y perjuicios
-- Se le devuelve la garantía con intereses
-- Se le adjudica otro contrato
-- No hay consecuencias
-E: Art. 213.3 LCSP: cuando el contrato se resuelva por incumplimiento culpable, le será incautada la garantía y, además, indemnizará a la Administración los daños y perjuicios en lo que excedan de su importe.
+P: De acuerdo con el artículo 213.3 de la Ley 9/2017, si el contrato se resuelve por incumplimiento culpable del contratista, ¿qué consecuencia se produce?
++ Se incauta la garantía y debe indemnizar
+- Se le devuelve la garantía con sus intereses
+- Se le adjudica otro contrato en compensación
+- No hay consecuencias económicas para él
+E: Art. 213.3 LCSP: indemniza los daños y perjuicios en lo que excedan del importe de la garantía.
