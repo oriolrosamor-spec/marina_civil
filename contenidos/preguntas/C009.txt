@@ -1,366 +1,367 @@
 # C009 · La potestad sancionadora y la responsabilidad patrimonial
 # Fuentes: Ley 40/2015 (arts. 25-37) y Ley 39/2015 (arts. 63-65, 67, 81, 85, 89-92, 96) consolidadas, y resumen C009.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 
-P: ¿Qué artículo de la Constitución consagra el principio de legalidad en materia sancionadora?
+P: ¿Qué artículo de la Constitución Española consagra el principio de legalidad en materia sancionadora?
 + El artículo 25.1
 - El artículo 9.1
 - El artículo 24.2
 - El artículo 106.2
 E: Art. 25.1 CE: nadie puede ser condenado o sancionado por acciones u omisiones que no constituyan delito, falta o infracción administrativa según la legislación vigente en aquel momento.
 
-P: ¿Qué rango debe tener la norma que reconozca la potestad sancionadora de las Administraciones?
+P: De acuerdo con el artículo 25.1 de la Ley 40/2015, ¿qué rango debe tener la norma que reconozca la potestad sancionadora?
 + Rango de ley
 - Rango reglamentario
 - Orden ministerial
 - Cualquier norma escrita
 E: Art. 25.1 de la Ley 40/2015.
 
-P: ¿Puede la Administración imponer sanciones que impliquen privación de libertad?
-+ No, en ningún caso, ni directa ni subsidiariamente
+P: De acuerdo con el artículo 29.1 de la Ley 40/2015, ¿puede la Administración imponer sanciones que impliquen privación de libertad?
++ No, ni directa ni subsidiariamente
 - Sí, por un máximo de seis días
-- Sí, con autorización judicial
-- Solo en el ámbito militar o disciplinario
+- Sí, previa autorización judicial
+- Solo en el ámbito disciplinario
 E: Art. 29.1 de la Ley 40/2015 y art. 25.3 CE para la Administración civil.
 
-P: ¿Cuándo tienen efecto retroactivo las disposiciones sancionadoras?
-+ Cuando favorezcan al presunto infractor o al infractor, también en cuanto a la tipificación, la sanción y la prescripción
-- Nunca
-- Siempre
-- Solo si lo dispone expresamente el reglamento
-E: Art. 26.2 de la Ley 40/2015, incluso respecto de las sanciones pendientes de cumplimiento.
+P: De acuerdo con el artículo 26.2 de la Ley 40/2015, ¿cuándo tienen efecto retroactivo las disposiciones sancionadoras?
++ Cuando favorecen al infractor
+- Nunca, en ningún supuesto
+- Siempre, en todos los casos
+- Cuando lo prevea un reglamento
+E: Art. 26.2: también en cuanto a la tipificación, la sanción y los plazos de prescripción, incluso respecto de las sanciones pendientes de cumplimiento.
 
-P: ¿Qué disposiciones sancionadoras se aplican, como regla general?
-+ Las vigentes en el momento de producirse los hechos
-- Las vigentes en el momento de dictarse la resolución
+P: De acuerdo con el artículo 26.1 de la Ley 40/2015, ¿qué disposiciones sancionadoras se aplican como regla general?
++ Las vigentes al producirse los hechos
+- Las vigentes al dictarse la resolución
 - Las vigentes al iniciarse el procedimiento
 - Las más gravosas para el infractor
 E: Art. 26.1 de la Ley 40/2015.
 
-P: ¿Cómo clasifica la ley las infracciones administrativas?
+P: De acuerdo con el artículo 27.1 de la Ley 40/2015, ¿cómo se clasifican las infracciones administrativas?
 + En leves, graves y muy graves
 - En faltas y delitos
 - En menores, mayores y extraordinarias
 - En simples y cualificadas
 E: Art. 27.1 de la Ley 40/2015.
 
-P: ¿Qué pueden hacer los reglamentos respecto de las infracciones y sanciones establecidas en la ley?
-+ Introducir especificaciones o graduaciones que, sin crear nuevas infracciones ni alterar su naturaleza o límites, contribuyan a identificarlas mejor
-- Crear nuevas infracciones
-- Aumentar las sanciones previstas en la ley
-- Nada; está totalmente prohibida su intervención
-E: Art. 27.3 de la Ley 40/2015.
+P: De acuerdo con el artículo 27.3 de la Ley 40/2015, ¿qué pueden hacer los reglamentos respecto de las infracciones y sanciones legales?
++ Introducir especificaciones o graduaciones
+- Crear nuevas infracciones no previstas
+- Aumentar las sanciones fijadas en la ley
+- Nada; su intervención está prohibida
+E: Art. 27.3: sin constituir nuevas infracciones o sanciones ni alterar su naturaleza o límites, contribuyendo a su más correcta identificación.
 
-P: ¿Cabe aplicar por analogía las normas que definen infracciones y sanciones?
+P: De acuerdo con el artículo 27.4 de la Ley 40/2015, ¿cabe aplicar por analogía las normas que definen infracciones y sanciones?
 + No
-- Sí, cuando haya laguna legal
-- Sí, si favorece a la Administración
-- Solo en infracciones leves
+- Sí, si hay laguna legal
+- Sí, si favorece al interés público
+- Solo en las infracciones leves
 E: Art. 27.4 de la Ley 40/2015.
 
-P: ¿A qué título deben ser responsables los sujetos sancionados?
+P: De acuerdo con el artículo 28.1 de la Ley 40/2015, ¿a qué título responden los sujetos sancionados?
 + A título de dolo o culpa
-- A título de responsabilidad objetiva
+- Por responsabilidad objetiva
 - Solo a título de dolo
-- Por el simple resultado dañoso
+- Por el simple resultado
 E: Art. 28.1 de la Ley 40/2015: rige el principio de culpabilidad.
 
-P: ¿Es compatible la sanción con la exigencia de reponer la situación alterada a su estado originario?
-+ Sí, y también con la indemnización de los daños y perjuicios causados
-- No, son incompatibles
+P: De acuerdo con el artículo 28.2 de la Ley 40/2015, ¿es compatible la sanción con la exigencia de reponer la situación alterada?
++ Sí, y también con la indemnización
+- No, son incompatibles entre sí
 - Solo si el infractor lo acepta
-- Solo en infracciones muy graves
+- Solo en las infracciones muy graves
 E: Art. 28.2 de la Ley 40/2015.
 
-P: ¿Qué exige el principio de proporcionalidad respecto de las sanciones pecuniarias?
-+ Que la comisión de la infracción no resulte más beneficiosa para el infractor que el cumplimiento de la norma infringida
-- Que nunca superen 3.000 euros
-- Que sean iguales para todos los infractores
-- Que se fijen siempre en el grado máximo
+P: De acuerdo con el artículo 29.2 de la Ley 40/2015, ¿qué exige la proporcionalidad respecto de las sanciones pecuniarias?
++ Que infringir no salga más rentable que cumplir
+- Que nunca superen los 3.000 euros en ningún caso
+- Que sean idénticas para todos los infractores
+- Que se impongan siempre en su grado máximo
 E: Art. 29.2 de la Ley 40/2015.
 
-P: ¿Cuál de estos NO es un criterio de graduación de la sanción del artículo 29.3?
-+ La situación económica de la Administración sancionadora
-- El grado de culpabilidad o la existencia de intencionalidad
-- La continuidad o persistencia en la conducta infractora
-- La reincidencia
+P: De acuerdo con el artículo 29.3 de la Ley 40/2015, ¿cuál de estos NO es un criterio de graduación de la sanción?
++ La situación económica de la Administración
+- El grado de culpabilidad o intencionalidad
+- La continuidad o persistencia en la conducta
+- La reincidencia del infractor
 E: Art. 29.3: culpabilidad o intencionalidad, continuidad, naturaleza de los perjuicios y reincidencia.
 
-P: ¿Qué se entiende por reincidencia según el artículo 29.3.d)?
-+ La comisión en el término de un año de más de una infracción de la misma naturaleza, declarada por resolución firme en vía administrativa
-- Cualquier infracción anterior, sin límite temporal
-- La comisión de dos infracciones en el mismo día
-- La comisión de una infracción tras una condena penal
-E: Art. 29.3.d) de la Ley 40/2015.
+P: De acuerdo con el artículo 29.3.d) de la Ley 40/2015, ¿qué se entiende por reincidencia?
++ Reiterar en un año infracciones de igual naturaleza, con firmeza
+- Cualquier infracción anterior del mismo sujeto, sin límite temporal
+- La comisión de dos infracciones distintas en un mismo día
+- La comisión de una infracción tras haber sido condenado penalmente
+E: Art. 29.3.d) de la Ley 40/2015: declarada por resolución firme en vía administrativa.
 
-P: Si de la comisión de una infracción deriva necesariamente la de otra, ¿qué sanción se impone?
-+ Únicamente la correspondiente a la infracción más grave cometida
+P: De acuerdo con el artículo 29.5 de la Ley 40/2015, si de una infracción deriva necesariamente otra, ¿qué sanción se impone?
++ Solo la de la infracción más grave
 - La suma de todas las sanciones
 - La de la infracción menos grave
 - La que elija el instructor
 E: Art. 29.5 de la Ley 40/2015.
 
-P: Si la ley no fija otro plazo, ¿cuándo prescriben las infracciones muy graves?
+P: De acuerdo con el artículo 30.1 de la Ley 40/2015, si la ley no fija otro plazo, ¿cuándo prescriben las infracciones muy graves?
 + A los tres años
 - A los dos años
 - A los cinco años
 - Al año
 E: Art. 30.1 de la Ley 40/2015: muy graves a los tres años, graves a los dos y leves a los seis meses.
 
-P: Si la ley no fija otro plazo, ¿cuándo prescriben las infracciones leves?
+P: De acuerdo con el artículo 30.1 de la Ley 40/2015, si la ley no fija otro plazo, ¿cuándo prescriben las infracciones leves?
 + A los seis meses
 - Al año
 - A los tres meses
 - A los dos años
 E: Art. 30.1 de la Ley 40/2015.
 
-P: Si la ley no fija otro plazo, ¿cuándo prescriben las sanciones impuestas por faltas leves?
+P: De acuerdo con el artículo 30.1 de la Ley 40/2015, si la ley no fija otro plazo, ¿cuándo prescriben las sanciones por faltas leves?
 + Al año
 - A los seis meses
 - A los dos años
 - A los tres meses
 E: Art. 30.1: las sanciones por faltas muy graves prescriben a los tres años, por graves a los dos y por leves al año.
 
-P: En las infracciones continuadas o permanentes, ¿desde cuándo corre el plazo de prescripción?
-+ Desde que finalizó la conducta infractora
+P: De acuerdo con el artículo 30.2 de la Ley 40/2015, en las infracciones continuadas o permanentes, ¿desde cuándo corre la prescripción?
++ Desde que finalizó la conducta
 - Desde que se inició la conducta
-- Desde que la Administración tuvo conocimiento
-- Desde la denuncia
+- Desde que la Administración la conoció
+- Desde la presentación de la denuncia
 E: Art. 30.2 de la Ley 40/2015.
 
-P: ¿Qué interrumpe la prescripción de las infracciones?
-+ La iniciación, con conocimiento del interesado, de un procedimiento sancionador
-- La simple denuncia de un particular
-- Las actuaciones previas reservadas sin conocimiento del interesado
-- La publicación de la norma sancionadora
+P: De acuerdo con el artículo 30.2 de la Ley 40/2015, ¿qué interrumpe la prescripción de las infracciones?
++ La iniciación del procedimiento con conocimiento del interesado
+- La simple denuncia presentada por un particular afectado
+- Las actuaciones previas reservadas, sin conocimiento del interesado
+- La publicación oficial de la norma sancionadora aplicable
 E: Art. 30.2: el plazo se reinicia si el expediente se paraliza más de un mes por causa no imputable al presunto responsable.
 
-P: ¿Qué principio impide sancionar unos hechos ya sancionados penal o administrativamente cuando hay identidad de sujeto, hecho y fundamento?
-+ El principio non bis in idem
-- El principio de tipicidad
-- El principio de irretroactividad
-- El principio de proporcionalidad
+P: De acuerdo con el artículo 31.1 de la Ley 40/2015, ¿qué principio impide sancionar dos veces los mismos hechos con identidad de sujeto, hecho y fundamento?
++ Non bis in idem
+- Tipicidad
+- Irretroactividad
+- Proporcionalidad
 E: Art. 31.1 de la Ley 40/2015.
 
-P: ¿Cómo se inician siempre los procedimientos de naturaleza sancionadora?
+P: De acuerdo con el artículo 63.1 de la Ley 39/2015, ¿cómo se inician siempre los procedimientos sancionadores?
 + De oficio, por acuerdo del órgano competente
-- A solicitud del denunciante
-- A solicitud del presunto infractor
-- Por resolución judicial
+- A solicitud del denunciante afectado
+- A solicitud del propio presunto infractor
+- Por resolución judicial firme previa
 E: Art. 63.1 de la Ley 39/2015.
 
-P: ¿Qué separación exige el artículo 63 de la Ley 39/2015 en el procedimiento sancionador?
-+ Entre la fase instructora y la sancionadora, encomendadas a órganos distintos
+P: De acuerdo con el artículo 63.1 de la Ley 39/2015, ¿qué separación se exige en el procedimiento sancionador?
++ Entre la fase instructora y la sancionadora
 - Entre la fase de prueba y la de alegaciones
-- Entre el órgano de iniciación y el de notificación
+- Entre el órgano que inicia y el que notifica
 - Entre la Administración central y la periférica
-E: Art. 63.1 de la Ley 39/2015.
+E: Art. 63.1: encomendadas a órganos distintos.
 
-P: ¿Puede imponerse una sanción sin haber tramitado el procedimiento?
+P: De acuerdo con el artículo 63.2 de la Ley 39/2015, ¿puede imponerse una sanción sin haber tramitado el procedimiento?
 + No, en ningún caso
-- Sí, en infracciones leves
+- Sí, en las infracciones leves
 - Sí, si el infractor reconoce los hechos
-- Sí, en caso de urgencia
+- Sí, en caso de urgencia justificada
 E: Art. 63.2 de la Ley 39/2015.
 
-P: ¿A quién debe notificarse siempre el acuerdo de iniciación de un procedimiento sancionador?
-+ A los interesados, entendiendo en todo caso por tal al inculpado
-- Solo al denunciante
-- Solo al instructor
-- Al Ministerio Fiscal
+P: De acuerdo con el artículo 64.1 de la Ley 39/2015, ¿a quién se notifica siempre el acuerdo de iniciación de un procedimiento sancionador?
++ Al instructor y a los interesados, incluido el inculpado
+- Solo al denunciante que presentó la denuncia inicial
+- Solo al órgano competente para resolver el procedimiento
+- Al Ministerio Fiscal, por si hubiera indicios de delito
 E: Art. 64.1 de la Ley 39/2015. Al denunciante solo se le comunica si las normas lo prevén.
 
-P: ¿Qué derecho del presunto responsable deriva del artículo 24.2 CE y rige en el procedimiento sancionador?
-+ La presunción de no existencia de responsabilidad mientras no se demuestre lo contrario
-- El derecho a la doble instancia administrativa
-- El derecho a que la sanción sea siempre leve
-- El derecho a no ser notificado
-E: Art. 53.2.b) de la Ley 39/2015.
+P: De acuerdo con el artículo 53.2.b) de la Ley 39/2015, ¿qué derecho tiene el presunto responsable en el procedimiento sancionador?
++ A la presunción de no existencia de responsabilidad
+- A la doble instancia administrativa obligatoria
+- A que la sanción se imponga en grado mínimo
+- A no ser notificado hasta la resolución final
+E: Art. 53.2.b): mientras no se demuestre lo contrario. Deriva del art. 24.2 CE.
 
-P: Si el infractor reconoce su responsabilidad y la sanción es solo pecuniaria, ¿qué reducción mínima se aplica?
-+ Al menos el 20 % sobre el importe de la sanción propuesta
-- El 50 %
-- El 10 %
-- Ninguna
+P: De acuerdo con el artículo 85.3 de la Ley 39/2015, si el infractor reconoce su responsabilidad y la sanción es solo pecuniaria, ¿qué reducción mínima se aplica?
++ Al menos el 20 %
+- Al menos el 50 %
+- Como máximo el 10 %
+- Ninguna reducción
 E: Art. 85.3 de la Ley 39/2015. La misma reducción se aplica al pago voluntario y ambas son acumulables.
 
-P: ¿Qué efecto tiene el pago voluntario de una sanción pecuniaria antes de la resolución?
-+ La terminación del procedimiento, salvo en lo relativo a la reposición de la situación alterada o la indemnización de daños
+P: De acuerdo con el artículo 85.2 de la Ley 39/2015, ¿qué efecto tiene el pago voluntario de la sanción pecuniaria antes de resolver?
++ La terminación del procedimiento
 - Ninguno; el procedimiento continúa
 - La anulación de la infracción
-- La suspensión del procedimiento durante un año
-E: Art. 85.2 de la Ley 39/2015.
+- La suspensión durante un año
+E: Art. 85.2: salvo en lo relativo a la reposición de la situación alterada o la indemnización de daños.
 
-P: ¿Puede la resolución sancionadora aceptar hechos distintos de los determinados en el curso del procedimiento?
-+ No, con independencia de su diferente valoración jurídica
+P: De acuerdo con el artículo 90.2 de la Ley 39/2015, ¿puede la resolución sancionadora aceptar hechos distintos de los fijados en el procedimiento?
++ No
 - Sí, si constan en otro expediente
 - Sí, si los aporta un tercero
-- Sí, si lo motiva
+- Sí, siempre que se motive
+E: Art. 90.2: con independencia de su diferente valoración jurídica.
+
+P: De acuerdo con el artículo 90.2 de la Ley 39/2015, si el órgano que resuelve aprecia mayor gravedad que la propuesta, ¿qué debe hacer?
++ Notificarlo al inculpado para que alegue en quince días
+- Imponer directamente la sanción de mayor gravedad
+- Devolver el expediente al denunciante para que informe
+- Archivar el procedimiento e iniciar uno nuevo de oficio
 E: Art. 90.2 de la Ley 39/2015.
 
-P: Si el órgano que resuelve considera que la infracción reviste mayor gravedad que la propuesta, ¿qué debe hacer?
-+ Notificarlo al inculpado para que aporte alegaciones en un plazo de quince días
-- Imponer directamente la sanción más grave
-- Devolver el expediente al denunciante
-- Archivar el procedimiento
-E: Art. 90.2 de la Ley 39/2015.
-
-P: ¿Cuándo es ejecutiva la resolución sancionadora?
-+ Cuando no quepa contra ella ningún recurso ordinario en vía administrativa
-- Desde que se dicta
+P: De acuerdo con el artículo 90.3 de la Ley 39/2015, ¿cuándo es ejecutiva la resolución sancionadora?
++ Cuando ya no quepa recurso ordinario administrativo
+- Desde el mismo momento en que se dicta
 - Desde que se notifica, aunque quepa alzada
-- Cuando la confirme un juez
+- Cuando la confirme el juez de lo contencioso
 E: Art. 90.3 de la Ley 39/2015, en relación con el art. 98.1.b).
 
-P: ¿Qué artículo de la Constitución reconoce el derecho de los particulares a ser indemnizados por las lesiones causadas por el funcionamiento de los servicios públicos?
+P: ¿Qué artículo de la Constitución Española reconoce el derecho a ser indemnizado por las lesiones causadas por el funcionamiento de los servicios públicos?
 + El artículo 106.2
 - El artículo 103.1
 - El artículo 33.3
 - El artículo 9.3
 E: Art. 106.2 CE, salvo en los casos de fuerza mayor.
 
-P: ¿Qué funcionamiento de los servicios públicos puede generar responsabilidad patrimonial?
-+ Tanto el normal como el anormal
-- Solo el anormal
-- Solo el normal
-- Solo el ilegal declarado por sentencia
+P: De acuerdo con el artículo 32.1 de la Ley 40/2015, ¿qué funcionamiento de los servicios públicos puede generar responsabilidad patrimonial?
++ El normal y el anormal
+- Solo el funcionamiento anormal
+- Solo el funcionamiento normal
+- Solo el declarado ilegal
 E: Art. 32.1 de la Ley 40/2015: es una responsabilidad objetiva.
 
-P: ¿En qué casos excluye la ley la responsabilidad patrimonial aunque haya daño?
-+ En los casos de fuerza mayor o de daños que el particular tenga el deber jurídico de soportar
-- En los casos de funcionamiento normal del servicio
-- Cuando el daño sea inferior a 600 euros
-- Cuando el daño lo cause un funcionario interino
+P: De acuerdo con el artículo 32.1 de la Ley 40/2015, ¿en qué casos se excluye la responsabilidad patrimonial aunque haya daño?
++ Fuerza mayor o daños que hay deber jurídico de soportar
+- Funcionamiento normal del servicio público afectado
+- Daños de importe inferior a 600 euros por persona
+- Daños causados por un funcionario interino
 E: Art. 32.1 de la Ley 40/2015.
 
-P: ¿Qué requisitos debe reunir el daño indemnizable?
-+ Ser efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas
-- Ser grave y de imposible reparación
-- Ser superior a 3.000 euros
-- Estar declarado por un juez penal
-E: Art. 32.2 de la Ley 40/2015.
+P: De acuerdo con el artículo 32.2 de la Ley 40/2015, ¿qué requisitos debe reunir el daño indemnizable?
++ Efectivo, evaluable económicamente e individualizado
+- Grave, permanente y de imposible reparación
+- Superior a 3.000 euros y debidamente acreditado
+- Declarado previamente por un juez de lo penal
+E: Art. 32.2: individualizado con relación a una persona o grupo de personas.
 
-P: ¿Presupone la anulación de un acto administrativo el derecho a indemnización?
+P: De acuerdo con el artículo 32.1 de la Ley 40/2015, ¿presupone la anulación de un acto el derecho a indemnización?
 + No, por sí misma no lo presupone
-- Sí, siempre
-- Sí, si la anula un tribunal
-- Sí, si el acto era favorable
+- Sí, en todos los casos sin excepción
+- Sí, si la anulación la acuerda un tribunal
+- Sí, si el acto anulado era favorable
 E: Art. 32.1 de la Ley 40/2015.
 
-P: ¿Son indemnizables los daños derivados de hechos que no se pudieron prever o evitar según el estado de la ciencia o de la técnica de ese momento?
-+ No, sin perjuicio de las prestaciones que las leyes puedan establecer
+P: De acuerdo con el artículo 34.1 de la Ley 40/2015, ¿son indemnizables los daños que no se pudieron prever según el estado de la ciencia o la técnica?
++ No
 - Sí, siempre
 - Sí, si son daños personales
 - Solo en el ámbito sanitario
-E: Art. 34.1 de la Ley 40/2015, la cláusula de los riesgos del desarrollo.
+E: Art. 34.1: cláusula de los riesgos del desarrollo, sin perjuicio de las prestaciones que las leyes puedan establecer.
 
-P: ¿A quién exigen los particulares la indemnización por los daños causados por autoridades y personal al servicio de la Administración?
-+ Directamente a la Administración correspondiente
+P: De acuerdo con el artículo 36.1 de la Ley 40/2015, ¿a quién exigen los particulares la indemnización por daños causados por el personal de la Administración?
++ Directamente a la Administración
 - Directamente al funcionario causante
-- A la compañía aseguradora del funcionario
+- A la aseguradora del funcionario
 - Al Ministerio Fiscal
 E: Art. 36.1 de la Ley 40/2015.
 
-P: ¿Cuándo debe la Administración ejercer la acción de regreso contra sus autoridades y personal?
-+ Cuando hayan incurrido en dolo, o en culpa o negligencia graves
-- Siempre que haya indemnizado
-- Nunca
-- Solo si lo pide el lesionado
-E: Art. 36.2 de la Ley 40/2015: se exige de oficio, previa instrucción de un procedimiento.
+P: De acuerdo con el artículo 36.2 de la Ley 40/2015, ¿cuándo ejerce la Administración la acción de regreso contra su personal?
++ Si hubo dolo, o culpa o negligencia graves
+- Siempre que haya pagado una indemnización
+- Nunca; la responsabilidad es solo pública
+- Solo si lo solicita expresamente el lesionado
+E: Art. 36.2: se exige de oficio, previa instrucción de un procedimiento.
 
-P: ¿Cómo responden las Administraciones cuando de la gestión dimanante de fórmulas conjuntas de actuación se deriva responsabilidad?
+P: De acuerdo con el artículo 33.1 de la Ley 40/2015, ¿cómo responden las Administraciones en las fórmulas conjuntas de actuación?
 + De forma solidaria
 - De forma mancomunada
-- Solo responde la Administración de mayor rango
+- Solo la de mayor rango
 - No responde ninguna
 E: Art. 33.1 de la Ley 40/2015.
 
-P: ¿Cuál es el plazo para reclamar la responsabilidad patrimonial de la Administración?
-+ Un año desde el hecho o acto que motive la indemnización o desde que se manifieste su efecto lesivo
+P: De acuerdo con el artículo 67.1 de la Ley 39/2015, ¿cuál es el plazo para reclamar la responsabilidad patrimonial?
++ Un año
 - Dos meses
 - Cuatro años
 - Seis meses
-E: Art. 67.1 de la Ley 39/2015.
+E: Art. 67.1: desde el hecho o acto que motive la indemnización o desde que se manifieste su efecto lesivo.
 
-P: En los daños de carácter físico o psíquico, ¿desde cuándo comienza el plazo para reclamar?
-+ Desde la curación o la determinación del alcance de las secuelas
+P: De acuerdo con el artículo 67.1 de la Ley 39/2015, en los daños físicos o psíquicos, ¿desde cuándo empieza el plazo para reclamar?
++ Desde la curación o fijación de secuelas
 - Desde el accidente, en todo caso
-- Desde la primera visita médica
-- Desde la sentencia penal
-E: Art. 67.1 de la Ley 39/2015.
+- Desde la primera asistencia médica
+- Desde la sentencia penal firme
+E: Art. 67.1: desde la curación o la determinación del alcance de las secuelas.
 
-P: ¿Cuándo es preceptivo el dictamen del Consejo de Estado en los procedimientos de responsabilidad patrimonial de la AGE?
-+ Cuando la indemnización reclamada sea de cuantía igual o superior a 50.000 euros, o a la que establezca la normativa autonómica
-- Siempre
-- Nunca
+P: De acuerdo con el artículo 81.2 de la Ley 39/2015, ¿cuándo es preceptivo el dictamen del Consejo de Estado en la responsabilidad patrimonial de la AGE?
++ Si se reclaman 50.000 euros o más
+- En todos los casos, sin excepción
+- Nunca; es siempre facultativo
 - Solo si el daño es personal
-E: Art. 81.2 de la Ley 39/2015.
+E: Art. 81.2: cuantía igual o superior a 50.000 euros o la que establezca la normativa autonómica.
 
-P: ¿Quién resuelve los procedimientos de responsabilidad patrimonial en la Administración General del Estado?
-+ El Ministro respectivo, o el Consejo de Ministros en los casos del artículo 32.3 de la Ley 40/2015 o cuando una ley lo disponga
-- El Subsecretario del Ministerio
+P: De acuerdo con el artículo 92 de la Ley 39/2015, ¿quién resuelve la responsabilidad patrimonial en la AGE?
++ El Ministro respectivo
+- El Subsecretario
 - El Delegado del Gobierno
 - El Consejo de Estado
-E: Art. 92 de la Ley 39/2015. El art. 32.3 se refiere a la responsabilidad del Estado legislador.
+E: Art. 92: o el Consejo de Ministros en los casos del art. 32.3 de la Ley 40/2015 (Estado legislador) o cuando una ley lo disponga.
 
-P: Transcurridos seis meses desde el inicio de un procedimiento de responsabilidad patrimonial sin resolución, ¿cómo puede entenderse la reclamación?
+P: De acuerdo con el artículo 91.3 de la Ley 39/2015, transcurridos seis meses sin resolución, ¿cómo puede entenderse la reclamación de responsabilidad patrimonial?
 + Desestimada
 - Estimada
 - Caducada
 - Archivada sin efectos
 E: Art. 91.3 de la Ley 39/2015.
 
-P: ¿Pone fin a la vía administrativa la resolución de un procedimiento de responsabilidad patrimonial?
-+ Sí, cualquiera que sea el tipo de relación, pública o privada, de que derive
-- No, cabe recurso de alzada
+P: De acuerdo con el artículo 114.1.e) de la Ley 39/2015, ¿pone fin a la vía administrativa la resolución de responsabilidad patrimonial?
++ Sí, cualquiera que sea la relación de la que derive
+- No, contra ella cabe siempre recurso de alzada
 - Solo si la dicta el Consejo de Ministros
-- Solo si es estimatoria
-E: Art. 114.1.e) de la Ley 39/2015.
+- Solo si la resolución es estimatoria
+E: Art. 114.1.e): cualquiera que sea el tipo de relación, pública o privada.
 
-P: ¿Puede terminar el procedimiento de responsabilidad patrimonial mediante acuerdo con el interesado?
-+ Sí, mediante terminación convencional
-- No, siempre requiere resolución unilateral
-- Solo si la cuantía es inferior a 6.000 euros
-- Solo por orden judicial
+P: De acuerdo con los artículos 86 y 91.1 de la Ley 39/2015, ¿puede terminar la responsabilidad patrimonial mediante acuerdo con el interesado?
++ Sí, por terminación convencional
+- No, requiere resolución unilateral
+- Solo si se reclaman menos de 6.000 euros
+- Solo por orden del juez competente
 E: Art. 86 y art. 91.1 de la Ley 39/2015.
 
-P: ¿Qué criterios se utilizan para calcular la indemnización?
-+ Los de la legislación fiscal, de expropiación forzosa y demás normas aplicables, ponderando las valoraciones del mercado
-- Los que fije libremente el interesado
-- Un baremo fijo de 1.000 euros por día de baja
-- Los que fije el Consejo de Estado en cada caso, sin norma de referencia
-E: Art. 34.2 de la Ley 40/2015. En los daños por muerte o lesiones corporales puede tomarse como referencia el baremo de los seguros obligatorios.
+P: De acuerdo con el artículo 34.2 de la Ley 40/2015, ¿qué criterios se usan para calcular la indemnización?
++ Los de la legislación fiscal y de expropiación forzosa
+- Los que fije libremente el propio interesado
+- Un baremo fijo de mil euros por cada día de baja
+- Los que fije el Consejo de Estado en cada caso
+E: Art. 34.2: y demás normas aplicables, ponderando las valoraciones del mercado. En los daños por muerte o lesiones corporales puede tomarse como referencia el baremo de los seguros obligatorios.
 
-P: ¿Cuándo surge la responsabilidad del Estado legislador por la aplicación de actos legislativos no expropiatorios?
-+ Cuando así se establezca en los propios actos legislativos y en los términos que estos especifiquen
-- Siempre que una ley cause un daño
-- Nunca
-- Solo si lo declara el Defensor del Pueblo
-E: Art. 32.3 de la Ley 40/2015, que también la prevé en los casos de ley declarada inconstitucional o de norma contraria al Derecho de la Unión.
+P: De acuerdo con el artículo 32.3 de la Ley 40/2015, ¿cuándo responde el Estado legislador por actos legislativos no expropiatorios?
++ Cuando lo establezcan los propios actos legislativos
+- Siempre que una ley cause un daño a un particular
+- Nunca; la ley no puede generar responsabilidad
+- Solo si lo declara así el Defensor del Pueblo
+E: Art. 32.3, que también la prevé en los casos de ley declarada inconstitucional o de norma contraria al Derecho de la Unión.
 
-P: ¿Qué procedimiento puede seguirse cuando la relación de causalidad, la valoración del daño y la cuantía de la indemnización son inequívocas?
+P: De acuerdo con el artículo 96.4 de la Ley 39/2015, ¿qué procedimiento cabe si la causalidad, el daño y la cuantía son inequívocos?
 + La tramitación simplificada
-- El procedimiento de revisión de oficio
+- La revisión de oficio
 - El procedimiento sancionador
 - La declaración de lesividad
 E: Art. 96.4 de la Ley 39/2015.
 
-P: ¿Puede iniciarse de oficio un procedimiento de responsabilidad patrimonial?
-+ Sí, aunque no haya reclamación del interesado, siempre que no haya prescrito su derecho
+P: De acuerdo con el artículo 65.1 de la Ley 39/2015, ¿puede iniciarse de oficio un procedimiento de responsabilidad patrimonial?
++ Sí, si no ha prescrito el derecho
 - No, solo a solicitud del interesado
 - Solo por denuncia de un tercero
 - Solo por orden del Consejo de Ministros
-E: Art. 65.1 de la Ley 39/2015.
+E: Art. 65.1: aunque no haya reclamación del interesado, siempre que no haya prescrito su derecho a la reclamación.
 
-P: ¿Qué debe especificar la reclamación de responsabilidad patrimonial presentada por el interesado?
-+ Las lesiones producidas, la presunta relación de causalidad, la evaluación económica si es posible y el momento en que se produjo la lesión
-- Solo la cuantía reclamada
-- Solo la identidad del funcionario responsable
-- Un informe pericial obligatorio
-E: Art. 67.2 de la Ley 39/2015.
+P: De acuerdo con el artículo 67.2 de la Ley 39/2015, ¿qué debe especificar la reclamación de responsabilidad patrimonial?
++ Lesiones, causalidad, evaluación económica y fecha
+- Solo la cuantía que se reclama a la Administración
+- Solo la identidad del funcionario responsable del daño
+- Un informe pericial obligatorio firmado por un perito
+E: Art. 67.2: las lesiones producidas, la presunta relación de causalidad, la evaluación económica si es posible y el momento en que se produjo la lesión.
 
-P: ¿Qué régimen se aplica a la responsabilidad de la Administración cuando actúa en relaciones de Derecho privado?
-+ El mismo de los artículos 32 y siguientes de la Ley 40/2015
+P: De acuerdo con el artículo 35 de la Ley 40/2015, ¿qué régimen se aplica cuando la Administración actúa en relaciones de Derecho privado?
++ El de los artículos 32 y siguientes de la Ley 40/2015
 - El del Código Civil, ante la jurisdicción civil
 - El de la Ley de Contratos del Sector Público
-- No responde en esos casos
+- Ninguno; no responde en esos casos
 E: Art. 35 de la Ley 40/2015, incluso cuando concurra con sujetos de Derecho privado.
