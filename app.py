@@ -14,7 +14,7 @@ from comun import (
 )
 from estadisticas import renderizar_estadisticas, resumen_tema
 from motor_test import renderizar_test
-from preparador import renderizar_preparador
+from preparador import boton_leido, renderizar_preparador
 from progreso import cargar_fallos, cargar_historial, renderizar_panel_progreso, usuario_id
 from sorteo import renderizar_sorteo_bolas
 from usuarios import renderizar_acceso_lateral
@@ -240,9 +240,14 @@ def pagina_bloque(tipo):
                 for r in rutas:
                     st.markdown(f"**{nombre_legible(r)}**")
                     st.audio(r)
+                st.divider()
+                boton_leido(cod, "He escuchado el audio")
             else:
                 doc = selector_documento(rutas, "Documento", key=f"doc_{cod}_{cat}")
                 mostrar_documento(doc)
+                if cat == "resumenes":
+                    st.divider()
+                    boton_leido(cod, "He leído el resumen")
 
 
 def pagina_comunes():

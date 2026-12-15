@@ -241,7 +241,9 @@ def _cortes():
 
 
 def _racha(historial, plan, hoy):
-    activos = {_fecha_registro(r) for r in historial} | {date.fromisoformat(f) for f in (plan or {}).get("estudiados", {}).values()}
+    activos = ({_fecha_registro(r) for r in historial}
+               | {date.fromisoformat(f) for f in (plan or {}).get("estudiados", {}).values()}
+               | {date.fromisoformat(f) for _, f in (plan or {}).get("lecturas", [])})
     activos.discard(None)
     d = hoy if hoy in activos else hoy - timedelta(days=1)
     n = 0
@@ -382,10 +384,27 @@ def _marcar_estudiado(cod):
 
     def mutar(p):
         p.setdefault("estudiados", {})[cod] = hoy
+        p.setdefault("lecturas", []).append([cod, hoy])
         return p
 
     _guardar_plan(mutar)
     st.rerun()
+
+
+def boton_leido(cod, texto="He leído el resumen"):
+    """Botón para la ficha del tema: anota en el plan que hoy se ha estudiado el tema."""
+    if not usuario_id():
+        st.caption("⚓ Accede con tu usuario y el capitán irá anotando lo que estudias.")
+        return
+    plan = cargar_plan() or {}
+    ultima = plan.get("estudiados", {}).get(cod)
+    if ultima == _hoy().isoformat():
+        st.success(f"⚓ Anotado en tu plan: hoy has estudiado {cod}. Ahora, a por su test.", icon=":material/check_circle:")
+        return
+    detalle = f" · la última vez fue el {date.fromisoformat(ultima).strftime('%d/%m')}" if ultima else ""
+    st.caption(f"Cuando termines, márcalo y el capitán lo apuntará en tu plan{detalle}.")
+    if st.button(f"✅ {texto}", key=f"leido_{cod}_{texto}", type="primary"):
+        _marcar_estudiado(cod)
 
 
 def renderizar_preparador(ir_a_tema=None):
@@ -400,7 +419,7 @@ def renderizar_preparador(ir_a_tema=None):
         return
 
     plan = cargar_plan()
-    if not plan:
+    if not plan or not plan.get("fecha_examen"):
         capitan(["Dime cuándo es el examen y cuánto tiempo puedes dedicarle.",
                  "Con eso reparto los 118 temas, dejo semanas de repaso y simulacros al final, "
                  "y cada día te digo qué toca."],
@@ -545,7 +564,7 @@ def _pestana_hoy(hoy, tareas, estado, tests_hoy, fallos, plan, ir_a_tema):
         c1, c2, c3 = st.columns([6, 2, 2])
         with c1:
             _meta(estudiado_hoy, f"{verbo} <b>{_nombre(cod)}</b>{trozo}",
-                  "Resumen, audio y esquemas en la ficha del tema.")
+                  "Abre la ficha del tema y, al acabar el resumen, pulsa «He leído el resumen» (o «Hecho» aquí).")
         if ir_a_tema and c2.button("Abrir tema", key=f"hoy_ir_{cod}_{parte}", icon=":material/menu_book:"):
             ir_a_tema(cod)
         if not estudiado_hoy and c3.button("Hecho", key=f"hoy_ok_{cod}_{parte}", icon=":material/check:"):
