@@ -1,0 +1,403 @@
+# E009 · Estructura y competencias de la Administración marítima (1)
+# Fuentes: Real Decreto 253/2024, de 12 de marzo (texto consolidado, BOE-A-2024-4865) y Real Decreto 638/2007, de 18 de mayo (texto consolidado, BOE-A-2007-10951).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal sobre el RD 638/2007: art. 9.2 (2017), art. 14 (2020), art. 9.4 (2021), art. 11 (2022 y 2026), art. 4 (2024) y art. 10 (2025 y 2026).
+
+P: De acuerdo con el artículo 1 del Real Decreto 253/2024, ¿cuál de estos órganos depende directamente del titular del Ministerio de Transportes y Movilidad Sostenible?
++ La Subsecretaría de Transportes y Movilidad Sostenible
+- La Secretaría General de Transportes Aéreo y Marítimo
+- La Dirección General de la Marina Mercante del Ministerio
+- La Secretaría General de Transporte Terrestre del Ministerio
+E: Art. 1.2 RD 253/2024: dependen directamente del titular la Secretaría de Estado, la Subsecretaría y el Defensor/a de Víctimas de Accidentes de Transporte Colectivo.
+
+P: De acuerdo con el artículo 1 del Real Decreto 253/2024, ¿qué secretarías generales dependen de la Secretaría de Estado de Transportes y Movilidad Sostenible?
++ Las de Transporte Terrestre, Transportes Aéreo y Marítimo y Movilidad Sostenible
+- Las de Infraestructuras, Transportes y Agenda Urbana, sin otras secretarías
+- Las de Transportes Aéreo y Marítimo y Movilidad Sostenible, únicamente
+- Las de Transporte Terrestre, Puertos del Estado y Aviación Civil, únicamente
+E: Art. 1.2.a) y 2.6 RD 253/2024.
+
+P: De acuerdo con el artículo 1 del Real Decreto 253/2024, ¿qué rango tiene el Defensor/a de Víctimas de Accidentes de Transporte Colectivo?
++ Rango de Subsecretaría
+- Rango de Secretaría de Estado
+- Rango de dirección general
+- Rango de subdirección general
+E: Art. 1.2.c) RD 253/2024: depende directamente de la persona titular del Ministerio.
+
+P: De acuerdo con el artículo 1 del Real Decreto 253/2024, ¿qué rango tiene el titular del Gabinete del Ministro de Transportes y Movilidad Sostenible?
++ Rango de director general
+- Rango de subsecretario
+- Rango de secretario general
+- Rango de subdirector general
+E: Art. 1.3 RD 253/2024.
+
+P: De acuerdo con el artículo 1 del Real Decreto 253/2024, ¿cuál de estas materias corresponde al Ministerio de Transportes y Movilidad Sostenible?
++ Los servicios estatales de astronomía, geodesia, geofísica y cartografía
+- La gestión del dominio público marítimo-terrestre y la protección de costas
+- La ordenación de la pesca marítima en aguas exteriores y la flota pesquera
+- La meteorología marítima y las predicciones del estado de la mar
+E: Art. 1.1 RD 253/2024. También le corresponde la ordenación normativa de los servicios postales.
+
+P: De acuerdo con el artículo 2 del Real Decreto 253/2024, ¿qué ente público está adscrito al Ministerio a través de la Secretaría de Estado de Transportes y Movilidad Sostenible?
++ Puertos del Estado y, a través de él, las Autoridades Portuarias
+- La Sociedad de Salvamento y Seguridad Marítima y sus centros
+- La Agencia Estatal de Seguridad Aérea, con autonomía funcional
+- La Comisión Nacional de Salvamento Marítimo y sus comités
+E: Art. 2.9.a) RD 253/2024. SASEMAR y la Comisión Nacional de Salvamento se adscriben a la Secretaría General de Transportes Aéreo y Marítimo (art. 7).
+
+P: De acuerdo con el artículo 2 del Real Decreto 253/2024, ¿qué órgano con rango de subdirección general depende directamente de la Secretaría de Estado para coordinar las crisis?
++ El Observatorio para la coordinación y prevención de crisis en los modos de transporte
+- El Centro Nacional de Coordinación de Salvamento Marítimo de la Dirección General
+- La Comisión Permanente de Investigación de Accidentes e Incidentes Marítimos
+- La Subdirección General de Seguridad, Contaminación e Inspección Marítima
+E: Art. 2.8 RD 253/2024.
+
+P: De acuerdo con el artículo 2 del Real Decreto 253/2024, ¿a quién corresponde definir los objetivos de planificación portuaria e inversiones en puertos de interés general?
++ A la Secretaría de Estado de Transportes y Movilidad Sostenible
+- A la Dirección General de la Marina Mercante del Ministerio
+- A la Secretaría General de Transportes Aéreo y Marítimo
+- A la Subsecretaría de Transportes y Movilidad Sostenible
+E: Art. 2.3.o) RD 253/2024.
+
+P: De acuerdo con el artículo 2 del Real Decreto 253/2024, ¿con qué organismo mantiene relaciones la Secretaría de Estado en materia de investigación de accidentes marítimos?
++ Con la Autoridad Administrativa Independiente para la Investigación Técnica de Accidentes e Incidentes
+- Con la Comisión de Investigación de Accidentes e Incidentes Marítimos adscrita a la Marina Mercante
+- Con la Agencia Europea de Seguridad Marítima, a través de la Representación Permanente ante la UE
+- Con el Tribunal Marítimo Central de la Armada, en los términos de la Ley de Navegación Marítima
+E: Art. 2.5.e) y 2.11 RD 253/2024: la Autoridad investiga accidentes e incidentes ferroviarios, marítimos y de aviación civil.
+
+P: De acuerdo con el artículo 7 del Real Decreto 253/2024, ¿qué rango tiene la Secretaría General de Transportes Aéreo y Marítimo?
++ Rango de subsecretaría
+- Rango de Secretaría de Estado
+- Rango de dirección general
+- Rango de subdirección general
+E: Art. 7.1 RD 253/2024.
+
+P: De acuerdo con el artículo 7 del Real Decreto 253/2024, ¿qué órganos directivos dependen de la Secretaría General de Transportes Aéreo y Marítimo?
++ La Dirección General de Aviación Civil y la Dirección General de la Marina Mercante
+- La Dirección General de la Marina Mercante y el ente público Puertos del Estado
+- La Dirección General de la Marina Mercante y la Sociedad de Salvamento Marítimo
+- La Dirección General de Aviación Civil y la Agencia Estatal de Seguridad Aérea
+E: Art. 7.2 RD 253/2024.
+
+P: De acuerdo con el artículo 7 del Real Decreto 253/2024, ¿cómo está adscrita la Sociedad de Salvamento y Seguridad Marítima (SASEMAR)?
++ A la Secretaría General de Transportes Aéreo y Marítimo, a través de la DGMM
+- Directamente al titular del Ministerio, a través de su Gabinete y sin otros órganos
+- A la Secretaría de Estado, a través del ente público Puertos del Estado
+- A la Subsecretaría del Ministerio, a través de la Secretaría General Técnica
+E: Art. 7.5 RD 253/2024, bajo la superior dirección del titular de la Secretaría de Estado.
+
+P: De acuerdo con el artículo 7 del Real Decreto 253/2024, ¿cómo está adscrita la Comisión Nacional de Salvamento Marítimo?
++ A la Secretaría General de Transportes Aéreo y Marítimo, a través de la DGMM
+- A la Secretaría de Estado de Transportes, a través de su Gabinete y del Observatorio de crisis
+- Al Ministerio del Interior, a través de la Dirección General de Protección Civil y Emergencias
+- A la Sociedad de Salvamento y Seguridad Marítima, a través de su Consejo de Administración
+E: Art. 7.6 RD 253/2024.
+
+P: De acuerdo con el artículo 7 del Real Decreto 253/2024, ¿a quién corresponde proponer los servicios mínimos para asegurar los servicios esenciales de transporte marítimo?
++ A la Secretaría General de Transportes Aéreo y Marítimo
+- A la Dirección General de la Marina Mercante del Ministerio
+- A la Subsecretaría de Transportes y Movilidad Sostenible
+- A la Delegación del Gobierno de la Comunidad Autónoma
+E: Art. 7.1.f) RD 253/2024. La determinación corresponde a la Secretaría de Estado (art. 2.3.y).
+
+P: De acuerdo con el artículo 9 del Real Decreto 253/2024, ¿cómo se define la Dirección General de la Marina Mercante?
++ Órgano competente para la ordenación general de la navegación marítima y de la flota civil española
+- Órgano competente para la gestión de los puertos de interés general y de las Autoridades Portuarias
+- Órgano competente para la prestación del servicio público de salvamento de la vida humana en la mar
+- Órgano competente para la investigación técnica de los accidentes e incidentes marítimos en España
+E: Art. 9.1 RD 253/2024, en los términos del TRLPEMM y de la Ley 14/2014, de Navegación Marítima.
+
+P: De acuerdo con el artículo 9 del Real Decreto 253/2024, ¿qué función corresponde a la Dirección General de la Marina Mercante?
++ El control del tráfico marítimo y del despacho, y el registro y abanderamiento de buques
+- La ejecución material de las operaciones de salvamento con sus propias unidades marítimas
+- La gestión del dominio público portuario estatal y la aprobación de sus planes de utilización
+- La investigación técnica de los accidentes marítimos y la emisión de sus recomendaciones
+E: Art. 9.1.a) RD 253/2024.
+
+P: De acuerdo con el artículo 9 del Real Decreto 253/2024, ¿qué riesgos incluye expresamente la función de seguridad y protección marítimas de la DGMM?
++ Los riesgos cibernéticos marítimos
+- Los riesgos sísmicos y de maremoto
+- Los riesgos laborales de estibadores
+- Los riesgos financieros de navieras
+E: Art. 9.1.b) RD 253/2024.
+
+P: De acuerdo con el artículo 9 del Real Decreto 253/2024, ¿en qué órgano de señalización marítima participa la Dirección General de la Marina Mercante?
++ En la Comisión de Faros
+- En el Consejo Rector de Puertos
+- En la Comisión Hidrográfica
+- En el Consejo de Navegación y Puerto
+E: Art. 9.1.b) RD 253/2024: «u otros instrumentos de colaboración institucional en materia de señalización marítima».
+
+P: De acuerdo con el artículo 9 del Real Decreto 253/2024, ¿qué certificado expide y renueva la DGMM conforme al Convenio 188 de la OIT?
++ El Certificado de Trabajo en la Pesca
+- El Certificado de Trabajo Marítimo
+- El Certificado de Dotación Mínima
+- El Certificado de Gestión de la Seguridad
+E: Art. 9.1.g) RD 253/2024. El Certificado de Trabajo Marítimo corresponde al MLC 2006 (letra f).
+
+P: De acuerdo con el artículo 9 del Real Decreto 253/2024, ¿qué función corresponde a la DGMM en relación con las emergencias marítimas?
++ Su coordinación y la activación de los equipos de evaluación de emergencias
+- Su dirección operativa con medios propios aéreos y marítimos de intervención
+- Su declaración formal, que corresponde en exclusiva al Consejo de Ministros
+- Su gestión económica, mediante la recuperación de costes de las navieras
+E: Art. 9.1.c) RD 253/2024: también el seguimiento y control de su actividad, formación y adiestramiento.
+
+P: De acuerdo con el artículo 9 del Real Decreto 253/2024, ¿qué instalaciones menciona expresamente al fijar las condiciones de seguridad marítima de las plataformas en el medio marino?
++ Las dedicadas a la producción de energía eólica marina
+- Las dedicadas a la acuicultura en mar abierto
+- Las dedicadas al almacenamiento de hidrocarburos
+- Las dedicadas a la desalación de agua de mar
+E: Art. 9.1.o) RD 253/2024.
+
+P: De acuerdo con el artículo 9 del Real Decreto 253/2024, ¿a qué Subdirección General corresponde la elaboración y propuesta de la normativa marítima?
++ A la de Normativa Marítima y Cooperación Internacional
+- A la de Seguridad, Contaminación e Inspección Marítima
+- A la de Coordinación y Gestión Administrativa
+- A la Secretaría General Técnica del Ministerio
+E: Art. 9.2.b) RD 253/2024: letras p), q), r) y s).
+
+P: De acuerdo con el artículo 9 del Real Decreto 253/2024, ¿a qué Subdirección General corresponde la coordinación, inspección y seguimiento de las Capitanías y Distritos Marítimos?
++ A la de Coordinación y Gestión Administrativa
+- A la de Seguridad, Contaminación e Inspección Marítima
+- A la de Normativa Marítima y Cooperación Internacional
+- A la Subdirección General de Relaciones Internacionales
+E: Art. 9.1.x) y 9.2.c) RD 253/2024.
+
+P: De acuerdo con el artículo 9 del Real Decreto 253/2024, ¿a qué Subdirección General corresponden las inspecciones de buques como Estado rector del puerto?
++ A la de Seguridad, Contaminación e Inspección Marítima
+- A la de Normativa Marítima y Cooperación Internacional
+- A la de Coordinación y Gestión Administrativa
+- Al Gabinete Técnico de la Secretaría General
+E: Art. 9.1.i) y 9.2.a) RD 253/2024.
+
+P: De acuerdo con el artículo 9 del Real Decreto 253/2024, ¿a quién alcanza la gestión de las bonificaciones al transporte marítimo que corresponde a la DGMM?
++ A los residentes en Canarias, Illes Balears, Ceuta y Melilla y a las familias numerosas
+- A todos los ciudadanos de la Unión Europea que viajen a territorios no peninsulares
+- A los residentes en Canarias y Baleares, con exclusión de Ceuta y Melilla
+- A los estudiantes y pensionistas de cualquier Comunidad Autónoma costera
+E: Art. 9.1.w) RD 253/2024.
+
+P: De acuerdo con el artículo 1 del Real Decreto 638/2007, ¿en qué se estructura la Administración marítima periférica?
++ En Capitanías Marítimas y Distritos Marítimos
+- En Capitanías de primera, segunda y tercera categoría
+- En Provincias Marítimas y Ayudantías de Marina
+- En Capitanías Marítimas y Centros de Salvamento
+E: Art. 1.2 RD 638/2007.
+
+P: De acuerdo con el artículo 2 del Real Decreto 638/2007, ¿qué se exige para crear una Capitanía Marítima?
++ Que concurra alguno o algunos de los requisitos que enumera el artículo
+- Que concurran a la vez todos los requisitos que enumera el artículo
+- Que exista al menos un puerto de interés general y otro autonómico
+- Que lo solicite la Comunidad Autónoma con informe de la Autoridad Portuaria
+E: Art. 2 RD 638/2007: puertos de interés general, intensidad del tráfico o condiciones técnicas o geográficas.
+
+P: De acuerdo con el artículo 3 del Real Decreto 638/2007, ¿mediante qué norma se crean las Capitanías Marítimas?
++ Mediante orden ministerial
+- Mediante real decreto
+- Mediante resolución de la DGMM
+- Mediante acuerdo del Consejo de Ministros
+E: Art. 3.2 RD 638/2007. El procedimiento se inicia por la Secretaría General con informe de la Delegación del Gobierno.
+
+P: De acuerdo con el artículo 4 del Real Decreto 638/2007, ¿cuál de estos espacios NO comprende el ámbito geográfico de competencias de las Capitanías Marítimas?
++ Las aguas continentales sin comunicación con el mar no utilizadas por buques de navegación marítima
+- Las desembocaduras de los ríos y sus aguas hasta donde se haga sensible el efecto de las mareas
+- Los tramos navegables de los ríos hasta donde existan puertos de interés general
+- Los espacios terrestres con instalaciones cuya inspección corresponda a la Capitanía
+E: Art. 4 RD 638/2007, letras a) a c).
+
+P: De acuerdo con el artículo 4 del Real Decreto 638/2007, ¿qué aguas marítimas comprende el ámbito de cada Capitanía Marítima?
++ Las comprendidas entre las líneas de rumbo que parten hacia el mar desde los puntos fijados en la costa
+- Las comprendidas dentro de las doce millas del mar territorial frente a su provincia administrativa
+- Las comprendidas dentro de la zona de servicio de los puertos de interés general de su ámbito
+- Las comprendidas entre los meridianos que pasan por los límites de su provincia administrativa
+E: Art. 4.b) RD 638/2007: aguas donde España ejerce soberanía, derechos soberanos o jurisdicción, y las adyacentes a las islas situadas entre esas líneas.
+
+P: De acuerdo con el artículo 5 del Real Decreto 638/2007, ¿qué naturaleza tienen los Distritos Marítimos?
++ Órganos administrativos dependientes del Capitán Marítimo
+- Órganos dependientes directamente de la Delegación del Gobierno
+- Órganos dependientes de la Comunidad Autónoma correspondiente
+- Órganos dependientes directamente de la Autoridad Portuaria
+E: Art. 5.1 RD 638/2007: al frente de cada Distrito hay un Jefe de Distrito.
+
+P: De acuerdo con el artículo 5 del Real Decreto 638/2007, ¿qué criterio NO se tiene en cuenta para fijar el número de Distritos de cada Capitanía?
++ La población de los municipios costeros
+- El volumen de la flota de la zona
+- La existencia de instalaciones portuarias
+- La intensidad de la actividad náutico-deportiva
+E: Art. 5.2 RD 638/2007.
+
+P: De acuerdo con el artículo 5 del Real Decreto 638/2007, ¿a propuesta de quién se crean o suprimen los Distritos Marítimos?
++ De la Dirección General de la Marina Mercante, previo informe del Capitán Marítimo
+- Del Capitán Marítimo, previo informe de la Delegación del Gobierno correspondiente
+- De la Comunidad Autónoma, previo informe de la Dirección General de la Marina Mercante
+- Del Ayuntamiento afectado, previo informe de la Autoridad Portuaria correspondiente
+E: Art. 5.3 RD 638/2007: se resuelve por orden conjunta de los ministros competentes.
+
+P: De acuerdo con el artículo 5 del Real Decreto 638/2007, ¿qué existe en la sede de cada Capitanía Marítima?
++ Una Jefatura de Distrito
+- Un Centro de Salvamento
+- Un Consejo de Navegación
+- Una Delegación de Puertos
+E: Art. 5.4 RD 638/2007: el Capitán atribuye sus funciones a la unidad que resulte de los criterios del Director General.
+
+P: De acuerdo con el artículo 6 del Real Decreto 638/2007, ¿de quién dependen orgánica y funcionalmente las Capitanías y los Distritos Marítimos?
++ Del Ministerio, a través de la Dirección General de la Marina Mercante
+- De la Delegación del Gobierno en la Comunidad Autónoma respectiva
+- De la Subdelegación del Gobierno en la provincia correspondiente
+- Del ente público Puertos del Estado y de las Autoridades Portuarias
+E: Art. 6 RD 638/2007 (hoy Ministerio de Transportes y Movilidad Sostenible).
+
+P: De acuerdo con el artículo 7 del Real Decreto 638/2007, ¿cómo se prestan los servicios de salvamento y lucha contra la contaminación de SASEMAR en el ámbito de una Capitanía?
++ Bajo la dirección y con sujeción a las instrucciones del Capitán Marítimo correspondiente
+- Con plena autonomía operativa, informando al Capitán Marítimo una vez concluidos
+- Bajo la dirección del Delegado del Gobierno, oída la Capitanía Marítima correspondiente
+- Bajo la dirección de la Autoridad Portuaria cuando el suceso ocurra en aguas del puerto
+E: Art. 7.2 RD 638/2007, sin perjuicio de los protocolos entre SASEMAR y la DGMM.
+
+P: De acuerdo con el artículo 7 del Real Decreto 638/2007, ¿con qué periodicidad facilitan las Capitanías información al Centro para la Prevención y Lucha contra la Contaminación Marítima y del Litoral?
++ Cada tres meses y de forma inmediata si se produce un suceso de contaminación
+- Cada mes y, además, en el plazo de veinticuatro horas desde cualquier suceso
+- Cada seis meses, salvo que se produzca un suceso de contaminación grave
+- Una vez al año, mediante la memoria de actividades de la Capitanía Marítima
+E: Art. 7.3 RD 638/2007.
+
+P: De acuerdo con el artículo 8 del Real Decreto 638/2007, ¿a quién deben comunicar las autoridades portuarias, además de al Capitán Marítimo, las obras que afecten a los accesos al puerto?
++ Al Instituto Hidrográfico de la Marina
+- Al Centro Nacional de Coordinación de Salvamento
+- A la Corporación de prácticos del puerto
+- A la Comisión de Faros del Ministerio
+E: Art. 8.1 RD 638/2007: para su toma de razón en los portulanos y su difusión en avisos a los navegantes.
+
+P: De acuerdo con el artículo 8 del Real Decreto 638/2007, ¿cómo se fija el nuevo punto de embarque de los prácticos cuando unas obras alteran la navegación segura?
++ Lo establece la autoridad portuaria con informe vinculante del Capitán Marítimo, oída la Corporación de prácticos
+- Lo establece el Capitán Marítimo con informe no vinculante de la autoridad portuaria y de los propios prácticos
+- Lo establece la Corporación de prácticos con la conformidad de la autoridad portuaria y de la Capitanía
+- Lo establece la Dirección General de la Marina Mercante a propuesta de la Corporación de prácticos
+E: Art. 8.3 RD 638/2007.
+
+P: De acuerdo con el artículo 9 del Real Decreto 638/2007, ¿con dependencia orgánica y funcional de quién organiza el Capitán Marítimo las tareas de la Capitanía del modo que considere más eficaz?
++ De la Dirección General de la Marina Mercante
+- De la Subdirección General de Tráfico Marítimo
+- De la Delegación del Gobierno correspondiente
+- De la Subdelegación del Gobierno en la provincia
+E: Art. 9.2 RD 638/2007, bajo la superior dirección de la Secretaría General.
+
+P: De acuerdo con el artículo 9 del Real Decreto 638/2007, ¿quién sustituye al Capitán Marítimo en caso de vacante, ausencia o enfermedad?
++ El titular de la unidad administrativa que designe la Dirección General de la Marina Mercante
+- El titular de la unidad administrativa que haya designado previamente el propio Capitán Marítimo
+- El funcionario de mayor rango de la Capitanía o, a igualdad de rango, el de mayor antigüedad
+- El Jefe del Distrito Marítimo de la sede de la Capitanía, por ministerio del real decreto
+E: Art. 9.4 RD 638/2007.
+
+P: De acuerdo con el artículo 9 del Real Decreto 638/2007, ¿qué ejerce el Capitán Marítimo respecto de los Distritos Marítimos de su ámbito?
++ Su dirección y coordinación
+- Su creación y supresión
+- Su inspección y sanción
+- Su financiación y gestión
+E: Art. 9.1 RD 638/2007: además, la jefatura de las unidades administrativas de la Capitanía.
+
+P: De acuerdo con el artículo 10 del Real Decreto 638/2007, ¿qué corresponde al Capitán Marítimo en relación con la exención de la obligatoriedad del practicaje?
++ Proponer a la DGMM la resolución de los expedientes de exención
+- Resolver directamente los expedientes de exención del servicio
+- Informar con carácter vinculante las exenciones de la Autoridad Portuaria
+- Autorizar las exenciones previa conformidad de la Corporación de prácticos
+E: Art. 10.m) RD 638/2007.
+
+P: De acuerdo con el artículo 10 del Real Decreto 638/2007, ¿cuál de estas funciones NO corresponde al Capitán Marítimo?
++ Resolver los expedientes de exención de la obligatoriedad del servicio de practicaje
+- Autorizar el fondeo fuera de las aguas de servicio de los puertos de interés general
+- Proponer a la autoridad portuaria el cierre del puerto por razones de protección
+- Resolver las tripulaciones mínimas de seguridad de embarcaciones de menos de 24 m
+E: Art. 10 RD 638/2007: en practicaje solo propone la resolución a la DGMM (letra m).
+
+P: De acuerdo con el artículo 10 del Real Decreto 638/2007, ¿de qué embarcaciones resuelve el Capitán Marítimo los expedientes de tripulaciones mínimas de seguridad?
++ De las de eslora (L) inferior a 24 metros
+- De las de eslora (L) inferior a 15 metros
+- De las de eslora (L) igual o superior a 24 metros
+- De todas, con independencia de su eslora
+E: Art. 10.k) RD 638/2007.
+
+P: De acuerdo con el artículo 10 del Real Decreto 638/2007, ¿a quién comunica el Capitán Marítimo los siniestros, accidentes y sucesos ocurridos en aguas de su competencia?
++ A la Dirección General de la Marina Mercante
+- A la Delegación del Gobierno de la Comunidad
+- Al Instituto Hidrográfico de la Marina
+- A la Autoridad Portuaria más próxima
+E: Art. 10.c) RD 638/2007. El art. 7.4 añade la comunicación a las Administraciones territoriales que puedan verse afectadas.
+
+P: De acuerdo con el artículo 10 del Real Decreto 638/2007, ¿en qué términos puede el Capitán Marítimo prohibir o restringir la navegación?
++ Para determinadas zonas y por tiempo limitado, por razones de seguridad o de lucha contra la contaminación
+- Para todo el litoral de su Capitanía y por tiempo indefinido, previa autorización del Consejo de Ministros
+- Solo dentro de la zona de servicio de los puertos de interés general, a petición de la Autoridad Portuaria
+- Solo respecto de buques extranjeros, previa comunicación al Estado del pabellón a través de la DGMM
+E: Art. 10.h) RD 638/2007: también para determinados buques civiles por prevención de actividades ilícitas.
+
+P: De acuerdo con el artículo 10 del Real Decreto 638/2007, ¿a quién solicita el Capitán Marítimo medidas para exigir al naviero el cumplimiento de sus obligaciones en caso de accidente?
++ A la autoridad judicial competente
+- Al Ministerio Fiscal de la provincia
+- A la Delegación del Gobierno
+- Al Tribunal Marítimo Central
+E: Art. 10.e) RD 638/2007.
+
+P: De acuerdo con el artículo 10 del Real Decreto 638/2007, ¿qué corresponde al Capitán Marítimo respecto de las operaciones de carga o descarga en puertos españoles por razones de seguridad marítima?
++ Proponer a las autoridades portuarias su autorización o prohibición
+- Autorizarlas o prohibirlas directamente en la zona de servicio del puerto
+- Informar a posteriori a la DGMM de las operaciones que se hayan realizado
+- Inspeccionarlas a solicitud del consignatario y del propio capitán del buque
+E: Art. 10.n) RD 638/2007, con funciones plenas fuera de la zona de servicio de los puertos.
+
+P: De acuerdo con el artículo 11 del Real Decreto 638/2007, ¿qué actividades de registro corresponden a los Jefes de Distrito Marítimo?
++ Las de buques y embarcaciones menores de 24 metros, salvo bajas por exportación y patentes de navegación
+- Las de todos los buques civiles, incluidas las bajas por exportación y las patentes de navegación
+- Solo la expedición de las patentes de navegación de buques menores de 24 metros de eslora
+- Solo las bajas por exportación de buques y embarcaciones menores de 24 metros de eslora
+E: Art. 11.2.a) RD 638/2007.
+
+P: De acuerdo con el artículo 11 del Real Decreto 638/2007, ¿cuál de estas funciones NO corresponde a los Jefes de Distrito Marítimo?
++ Autorizar el fondeo en aguas adyacentes a las zonas de servicio de puertos de interés general
+- El despacho de buques y las funciones administrativas de enrolamiento y desenrolamiento
+- La tramitación de los expedientes de expedición, revalidación y renovación de títulos
+- La colaboración con las autoridades en playas para la seguridad de actividades de baño
+E: Art. 11.2.g) RD 638/2007: el fondeo que autorizan es el de aguas adyacentes a puertos gestionados por las CC. AA. que no formen parte de la zona de servicio de un puerto de interés general.
+
+P: De acuerdo con el artículo 11 del Real Decreto 638/2007, ¿qué hacen los Jefes de Distrito respecto de las medidas de policía y sancionadoras?
++ Informar y proponer su adopción a la Capitanía Marítima competente
+- Imponer directamente las sanciones por infracciones leves y graves
+- Resolver los recursos de alzada contra las sanciones del Capitán
+- Ejecutar las sanciones que imponga la Delegación del Gobierno
+E: Art. 11.2.e) RD 638/2007.
+
+P: De acuerdo con el artículo 11 del Real Decreto 638/2007, ¿puede el Capitán Marítimo encomendar otras funciones a los Jefes de Distrito?
++ Sí, puede delegar en ellos las que estime conveniente para un funcionamiento más eficaz
+- No, sus funciones son exclusivamente las enumeradas en el artículo 11.2 del real decreto
+- Sí, pero solo con autorización previa de la Delegación del Gobierno en la Comunidad
+- Solo las de inspección de buques, previa conformidad de la Dirección General
+E: Art. 11.3 RD 638/2007.
+
+P: De acuerdo con el artículo 12 del Real Decreto 638/2007, ¿cuál de estos NO es uno de los ámbitos funcionales en que se organiza la Capitanía Marítima?
++ Gestión del dominio público portuario
+- Ordenación de la navegación
+- Prevención y lucha contra la contaminación
+- Asuntos generales, jurídicos y sancionadores
+E: Art. 12.1 RD 638/2007: también seguridad marítima.
+
+P: De acuerdo con el artículo 13 del Real Decreto 638/2007, ¿en qué condiciones pueden los Jefes de Distrito inspeccionar buques civiles españoles?
++ Si tienen la titulación correspondiente a la actividad inspectora y siguen las instrucciones del Capitán
+- En todo caso, por ser el Jefe de Distrito la autoridad marítima de su ámbito territorial propio
+- Solo si se trata de embarcaciones de recreo de menos de 24 metros de eslora (L)
+- Solo con autorización expresa de la Dirección General de la Marina Mercante en cada caso concreto
+E: Art. 13.2.a) RD 638/2007, conforme al Reglamento de inspección y certificación de buques civiles.
+
+P: De acuerdo con el artículo 14 del Real Decreto 638/2007, ¿quién resuelve los recursos administrativos contra las resoluciones y actos de trámite de los Capitanes y Jefes de Distrito?
++ El Director General de la Marina Mercante
+- El Capitán Marítimo del que dependen
+- El Secretario General de Transportes
+- El Delegado del Gobierno correspondiente
+E: Art. 14.1 RD 638/2007.
+
+P: De acuerdo con la disposición adicional única del Real Decreto 638/2007, ¿qué pasaron a ser las antiguas Capitanías Marítimas de segunda y tercera categoría?
++ Distritos Marítimos
+- Capitanías Marítimas
+- Ayudantías de Marina
+- Jefaturas Provinciales
+E: DA única.2 RD 638/2007. Las de primera categoría, y la de segunda de Eivissa/Formentera, pasaron a ser Capitanías.
