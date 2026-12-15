@@ -421,3 +421,12 @@ P: De acuerdo con el artículo 120 de la Ley de Expropiación Forzosa, ¿qué me
 - La retasación de oficio de todos los justiprecios
 - La expropiación por interés social de las empresas
 E: Art. 120 LEF: sin las formalidades ordinarias, con derecho a indemnización.
+
+# Ampliación por cobertura de contenidos preguntados por el Tribunal.
+
+P: De acuerdo con el artículo 35 de la Ley de Expropiación Forzosa, ¿qué requisitos tiene la resolución del Jurado que fija el justo precio?
++ Ha de ser motivada y se notifica a la Administración y al propietario
+- No necesita motivación y solo se notifica a la Administración
+- Ha de ser motivada y solo se publica en el boletín oficial
+- Se adopta por unanimidad y se comunica al Ministerio Fiscal
+E: Art. 35 LEF: la resolución, necesariamente motivada, pone fin a la vía administrativa y contra ella cabe recurso contencioso-administrativo.

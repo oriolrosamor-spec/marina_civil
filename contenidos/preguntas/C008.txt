@@ -386,3 +386,12 @@ P: De acuerdo con el artículo 112.2 de la Ley 39/2015, ¿qué recurso puede sus
 - El recurso contencioso
 - La revisión de oficio
 E: Art. 112.2 de la Ley 39/2015. También el de reposición, respetando su carácter potestativo.
+
+# Ampliación por cobertura de contenidos preguntados por el Tribunal.
+
+P: De acuerdo con el artículo 112.1 de la Ley 39/2015, ¿en qué pueden fundarse los recursos de alzada y potestativo de reposición?
++ En cualquiera de los motivos de nulidad o anulabilidad
+- Solo en los motivos de nulidad de pleno derecho
+- Solo en la aparición de documentos de valor esencial
+- En motivos de oportunidad o conveniencia del acto
+E: Art. 112.1 de la Ley 39/2015, que remite a los arts. 47 y 48.

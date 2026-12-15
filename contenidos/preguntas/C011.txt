@@ -407,3 +407,33 @@ P: De acuerdo con el artículo 45.1 de la Ley 9/2017, ¿qué órgano resuelve el
 - La Sección de Enjuiciamiento del Tribunal de Cuentas
 - La Sala de lo Contencioso de la Audiencia Nacional
 E: Art. 45.1 LCSP: órgano especializado con plena independencia funcional, adscrito al Ministerio de Hacienda.
+
+# Ampliación por cobertura de contenidos preguntados por el Tribunal.
+
+P: De acuerdo con el artículo 99.2 de la Ley 9/2017, ¿puede fraccionarse un contrato del sector público?
++ No, si la finalidad es disminuir su cuantía y eludir la publicidad o el procedimiento
+- Sí, libremente, siempre que cada lote no supere el umbral del contrato menor
+- Sí, con autorización previa del Consejo de Ministros en todo caso
+- No, en ningún caso, ni siquiera mediante la división en lotes
+E: Art. 99.2 LCSP. La división en lotes (art. 99.3) es la regla general y no supone fraccionamiento indebido.
+
+P: De acuerdo con el artículo 37.1 de la Ley 9/2017, ¿pueden las entidades del sector público contratar verbalmente?
++ No, salvo que el contrato tenga carácter de emergencia
+- Sí, en los contratos menores de importe inferior a 3.000 euros
+- Sí, cuando así lo autorice el órgano de contratación
+- No, en ningún caso, ni siquiera en la tramitación de emergencia
+E: Art. 37.1 LCSP, en relación con el art. 120.1.
+
+P: De acuerdo con los artículos 12 a 18 de la Ley 9/2017, ¿qué tipos de contratos regula la ley?
++ Obras, concesión de obras, concesión de servicios, suministro, servicios y mixtos
+- Obras, gestión de servicios públicos, suministro, consultoría y asistencia
+- Obras, concesión de obras, colaboración público-privada, suministro y servicios
+- Obras, suministro, servicios, arrendamiento, compraventa y mixtos
+E: Arts. 12 a 18 LCSP. La Ley 9/2017 suprimió el contrato de gestión de servicios públicos y el de colaboración público-privada.
+
+P: De acuerdo con el artículo 25.1 de la Ley 9/2017, ¿a qué régimen jurídico pueden estar sometidos los contratos del sector público?
++ Al de derecho administrativo o al de derecho privado
+- Exclusivamente al régimen de derecho administrativo
+- Exclusivamente al régimen de derecho privado
+- Al de derecho laboral o al de derecho mercantil
+E: Art. 25.1 LCSP: los contratos del sector público pueden ser administrativos o privados.

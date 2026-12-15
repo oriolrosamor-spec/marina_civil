@@ -750,3 +750,33 @@ P: Según el artículo 164.2 de la Constitución, si se declara inconstitucional
 - Queda suspendida hasta que las Cortes aprueben una nueva redacción
 - Sigue vigente en la parte no afectada durante un plazo máximo de un año
 E: Art. 164.2 CE.
+
+# Ampliación por cobertura de contenidos preguntados por el Tribunal.
+
+P: De acuerdo con el artículo 59.4 de la Constitución, si no hubiere ninguna persona a quien corresponda la Regencia, ¿quién la nombra?
++ Las Cortes Generales, y se compondrá de una, tres o cinco personas
+- El Gobierno, y se compondrá de una sola persona de nacionalidad española
+- El Congreso de los Diputados, y se compondrá de una o de tres personas
+- El Tribunal Constitucional, a propuesta del Presidente del Gobierno
+E: Art. 59.4 CE.
+
+P: De acuerdo con los artículos 166 y 87.1 y 2 de la Constitución, ¿cuál de los siguientes NO tiene iniciativa de reforma constitucional?
++ Los ciudadanos, mediante la iniciativa legislativa popular
+- Las Asambleas legislativas de las Comunidades Autónomas
+- El Senado, en los términos previstos en su Reglamento
+- El Gobierno, mediante acuerdo del Consejo de Ministros
+E: Art. 166 CE: la iniciativa de reforma se ejerce en los términos del art. 87.1 y 2 (Gobierno, Congreso, Senado y Asambleas de las CCAA). La iniciativa popular del art. 87.3 queda excluida.
+
+P: De acuerdo con el artículo 62.d) de la Constitución, ¿a quién corresponde proponer el candidato a Presidente del Gobierno?
++ Al Rey, en los términos previstos en la Constitución
+- Al Presidente del Congreso, tras consultar a los grupos
+- Al Congreso de los Diputados, por mayoría absoluta
+- Al Consejo de Ministros saliente, en funciones
+E: Art. 62.d) CE: corresponde al Rey proponer el candidato a Presidente del Gobierno y, en su caso, nombrarlo, así como poner fin a sus funciones. La propuesta la refrenda el Presidente del Congreso (art. 64.1).
+
+P: De acuerdo con el artículo 62 de la Constitución, ¿cuál de estas funciones NO corresponde al Rey?
++ Disolver las Cortes Generales cuando lo estime necesario
+- Expedir los decretos acordados en el Consejo de Ministros
+- Ejercer el derecho de gracia con arreglo a la ley
+- Ostentar el mando supremo de las Fuerzas Armadas
+E: Art. 62.b) CE: el Rey convoca y disuelve las Cortes y convoca elecciones "en los términos previstos en la Constitución", no a su libre criterio.

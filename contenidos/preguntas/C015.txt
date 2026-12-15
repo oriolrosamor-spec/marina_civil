@@ -407,3 +407,33 @@ P: De acuerdo con el artículo 20.1 de la Ley 53/1984, ¿cómo se sanciona el in
 - Mediante sanción penal en todo caso
 - No se sanciona; solo se advierte
 E: Art. 20.1 Ley 53/1984.
+
+# Ampliación por cobertura de contenidos preguntados por el Tribunal.
+
+P: De acuerdo con el artículo 15 del TREBEP, ¿qué tipo de derecho es la libertad sindical de los empleados públicos?
++ Un derecho individual ejercido colectivamente
+- Un derecho exclusivamente colectivo
+- Un derecho individual de ejercicio personal
+- Un derecho reservado a los funcionarios
+E: Art. 15 TREBEP: libertad sindical, negociación colectiva, huelga, planteamiento de conflictos colectivos y reunión.
+
+P: De acuerdo con el artículo 15.c) del TREBEP, ¿con qué garantía se ejerce el derecho de huelga de los empleados públicos?
++ Con el mantenimiento de los servicios esenciales de la comunidad
+- Con la autorización previa del Ministerio para la Función Pública
+- Con un preaviso mínimo de dos meses a la Administración
+- Con la aprobación de la Mesa General de Negociación
+E: Art. 15.c) TREBEP, en relación con el art. 28.2 CE.
+
+P: De acuerdo con el artículo 14.a) del TREBEP, ¿qué derecho individual corresponde a los funcionarios de carrera?
++ La inamovilidad en la condición de funcionario de carrera
+- La inamovilidad en el puesto de trabajo que desempeñen
+- La permanencia en la misma localidad durante toda su carrera
+- El ascenso automático de grado por antigüedad
+E: Art. 14.a) TREBEP: la inamovilidad se refiere a la condición de funcionario de carrera, no al puesto concreto.
+
+P: De acuerdo con el artículo 87.1.b) del TREBEP, ¿en qué situación queda un funcionario autorizado a realizar una misión de un año en la Organización Marítima Internacional?
++ En servicios especiales
+- En servicio activo
+- En excedencia voluntaria por interés particular
+- En servicios en otras Administraciones Públicas
+E: Art. 87.1.b) TREBEP: misión por periodo determinado superior a seis meses en organismos internacionales, gobiernos o entidades públicas extranjeras o en programas de cooperación internacional.

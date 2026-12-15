@@ -365,3 +365,33 @@ P: De acuerdo con el artículo 35 de la Ley 40/2015, ¿qué régimen se aplica c
 - El de la Ley de Contratos del Sector Público
 - Ninguno; no responde en esos casos
 E: Art. 35 de la Ley 40/2015, incluso cuando concurra con sujetos de Derecho privado.
+
+# Ampliación por cobertura de contenidos preguntados por el Tribunal.
+
+P: De acuerdo con los artículos 25 a 31 de la Ley 40/2015, ¿cuáles son los principios de la potestad sancionadora?
++ Legalidad, irretroactividad, tipicidad, responsabilidad, proporcionalidad, prescripción y concurrencia de sanciones
+- Legalidad, jerarquía, tipicidad, culpabilidad, oportunidad, caducidad y acumulación de sanciones
+- Legalidad, retroactividad, tipicidad, solidaridad, proporcionalidad, prescripción y non bis in idem
+- Legalidad, irretroactividad, publicidad, responsabilidad, eficacia, caducidad y concurrencia de sanciones
+E: Capítulo III del Título preliminar de la Ley 40/2015 (arts. 25 a 31).
+
+P: De acuerdo con el artículo 34.3 de la Ley 40/2015, ¿con referencia a qué día se calcula la cuantía de la indemnización por responsabilidad patrimonial?
++ Al día en que la lesión efectivamente se produjo
+- Al día en que se presentó la reclamación
+- Al día en que se dicta la resolución
+- Al día en que se notifica la resolución
+E: Art. 34.3: sin perjuicio de su actualización a la fecha de la resolución, conforme al Índice de Garantía de la Competitividad, y de los intereses de demora.
+
+P: De acuerdo con el artículo 34.4 de la Ley 40/2015, ¿puede sustituirse la indemnización por una compensación en especie o abonarse mediante pagos periódicos?
++ Sí, si es más adecuado, conviene al interés público y hay acuerdo con el interesado
+- Sí, por decisión unilateral de la Administración, sin acuerdo del interesado
+- No, la indemnización debe abonarse siempre en dinero y en un solo pago
+- Solo cuando la cuantía supere el límite fijado por la Ley de Presupuestos
+E: Art. 34.4 de la Ley 40/2015.
+
+P: De acuerdo con el artículo 81.1 de la Ley 39/2015, en los procedimientos de responsabilidad patrimonial, ¿qué informe es preceptivo y en qué plazo se emite?
++ El del servicio cuyo funcionamiento causó la lesión, en diez días
+- El del Consejo de Estado, en el plazo de dos meses
+- El de la Intervención General, en el plazo de quince días
+- El de la Abogacía del Estado, en el plazo de un mes
+E: Art. 81.1 de la Ley 39/2015. El dictamen del Consejo de Estado se exige en el art. 81.2 para reclamaciones de 50.000 euros o más.

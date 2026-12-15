@@ -393,3 +393,12 @@ P: De acuerdo con el artículo 39.4 de la Ley 39/2015, ¿qué deben hacer los ó
 - Cumplirlos solo si dependen jerárquicamente del órgano
 - Pedir autorización al superior común para aplicarlos
 E: Art. 39.4 de la Ley 39/2015: aunque pertenezcan a otra Administración.
+
+# Ampliación por cobertura de contenidos preguntados por el Tribunal.
+
+P: De acuerdo con el artículo 52.3 de la Ley 39/2015, ¿cómo se convalida un acto anulable cuyo vicio consiste en la falta de alguna autorización?
++ Mediante el otorgamiento de la autorización por el órgano competente
+- Mediante su revisión de oficio con dictamen del Consejo de Estado
+- Mediante la declaración de lesividad para el interés público
+- Mediante la conversión del acto en otro distinto que sea válido
+E: Art. 52.3 de la Ley 39/2015.

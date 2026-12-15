@@ -421,3 +421,12 @@ P: De acuerdo con el artículo 132 de la Ley 47/2003, General Presupuestaria, ¿
 - Un año
 - Treinta días
 E: Art. 132 LGP: por delegación de las Cortes, desde su recepción.
+
+# Ampliación por cobertura de contenidos preguntados por el Tribunal.
+
+P: De acuerdo con el artículo 15 de la Ley 47/2003, General Presupuestaria, ¿en qué plazo prescriben con carácter general los derechos de la Hacienda Pública estatal?
++ A los cuatro años
+- A los cinco años
+- A los tres años
+- A los diez años
+E: Art. 15.1 LGP: prescribe a los cuatro años el derecho a reconocer o liquidar créditos y el derecho al cobro de los créditos reconocidos o liquidados, salvo lo que dispongan las leyes reguladoras de cada recurso.

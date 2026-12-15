@@ -365,3 +365,33 @@ P: De acuerdo con el artículo 5.3 de la Ley 40/2015, ¿qué exige la creación 
 - Que emita dictamen favorable el Consejo de Estado en Pleno
 - Que cuente con al menos tres miembros y un Secretario
 E: Art. 5.3 de la Ley 40/2015. No pueden crearse órganos que dupliquen otros existentes si no se suprime o restringe la competencia de estos (art. 5.4).
+
+# Ampliación por cobertura de contenidos preguntados por el Tribunal.
+
+P: De acuerdo con el artículo 6.1 de la Ley 40/2015, ¿mediante qué instrumentos pueden los órganos administrativos dirigir las actividades de sus órganos jerárquicamente dependientes?
++ Mediante instrucciones y órdenes de servicio
+- Mediante circulares y resoluciones de avocación
+- Mediante encomiendas de gestión y convenios
+- Mediante delegaciones de firma y de competencia
+E: Art. 6.1 de la Ley 40/2015. Si así lo establece una disposición específica o se estima conveniente, se publican en el boletín oficial correspondiente.
+
+P: De acuerdo con el artículo 3.2 de la Ley 40/2015, ¿cómo se relacionan entre sí las Administraciones Públicas y sus órganos y entidades?
++ A través de medios electrónicos
+- Preferentemente por correo certificado
+- Por el medio que elija el órgano emisor
+- Por escrito en soporte papel, como regla
+E: Art. 3.2 de la Ley 40/2015: medios electrónicos que aseguren la interoperabilidad y seguridad de los sistemas y la protección de los datos personales.
+
+P: De acuerdo con el artículo 4.1 de la Ley 40/2015, ¿qué principio deben aplicar las Administraciones que establezcan medidas que limiten el ejercicio de derechos o exijan requisitos para una actividad?
++ El principio de proporcionalidad
+- El principio de jerarquía normativa
+- El principio de confianza legítima
+- El principio de descentralización
+E: Art. 4.1 de la Ley 40/2015: aplicarán el principio de proporcionalidad, eligiendo la medida menos restrictiva y motivando su necesidad.
+
+P: En la estructura del Ministerio de Transportes y Movilidad Sostenible, ¿qué rango tiene la Secretaría General de Transporte Aéreo y Marítimo?
++ Rango de Subsecretaría
+- Rango de Secretaría de Estado
+- Rango de Dirección General
+- Rango de Subdirección General
+E: Las Secretarías Generales tienen rango de Subsecretaría. La Secretaría General de Transporte Aéreo y Marítimo depende de la Secretaría de Estado de Transportes y Movilidad Sostenible, y de ella depende la Dirección General de la Marina Mercante.

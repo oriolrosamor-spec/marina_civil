@@ -421,3 +421,40 @@ P: De acuerdo con el artículo 96.6 de la Ley 39/2015, ¿cuál es el plazo para 
 - Tres meses
 - Seis meses
 E: Art. 96.6: salvo que reste menos para su tramitación ordinaria.
+
+# Ampliación por cobertura de contenidos preguntados por el Tribunal.
+
+P: De acuerdo con el artículo 70.1 de la Ley 39/2015, ¿cómo se denomina el conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución administrativa?
++ Expediente administrativo
+- Registro administrativo
+- Archivo administrativo
+- Procedimiento administrativo
+E: Art. 70.1 de la Ley 39/2015: incluye también las diligencias encaminadas a ejecutarla.
+
+P: De acuerdo con el artículo 13 de la Ley 39/2015, ¿cuál de los siguientes NO es un derecho de las personas en sus relaciones con las Administraciones Públicas?
++ A obtener la publicación en el BOE de los actos que les afecten
+- A ser asistidas en el uso de medios electrónicos
+- A utilizar las lenguas oficiales en el territorio de su Comunidad Autónoma
+- A exigir las responsabilidades de las Administraciones y autoridades
+E: Art. 13 de la Ley 39/2015: incluye además comunicarse a través del Punto de Acceso General electrónico, el acceso a la información pública, el trato respetuoso y la protección de datos.
+
+P: De acuerdo con el artículo 19.1 de la Ley 39/2015, ¿cuándo es obligatoria la comparecencia de las personas ante las oficinas públicas?
++ Solo cuando así esté previsto en una norma con rango de ley
+- Siempre que lo acuerde el órgano instructor de forma motivada
+- Cuando lo establezca una orden ministerial o una norma reglamentaria
+- En todos los procedimientos iniciados a solicitud del interesado
+E: Art. 19.1 de la Ley 39/2015, ya sea la comparecencia presencial o por medios electrónicos.
+
+P: De acuerdo con el artículo 11.1 de la Ley 39/2015, ¿qué basta con carácter general para realizar cualquier actuación prevista en el procedimiento administrativo?
++ Que los interesados acrediten previamente su identidad
+- Que los interesados firmen electrónicamente cada trámite
+- Que los interesados aporten copia compulsada del DNI
+- Que los interesados comparezcan ante el órgano instructor
+E: Art. 11.1: acreditar la identidad por cualquiera de los medios de identificación previstos en la ley. La firma solo se exige para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir y renunciar (art. 11.2).
+
+P: De acuerdo con el artículo 14.2.a) de la Ley 39/2015, ¿cómo deben relacionarse con la Dirección General de la Marina Mercante las empresas navieras constituidas como sociedades?
++ A través de medios electrónicos, para cualquier trámite del procedimiento
+- Por el medio que elijan en cada momento, electrónico o en papel
+- En papel, salvo que hayan optado expresamente por la vía electrónica
+- Electrónicamente solo para presentar la solicitud inicial
+E: Art. 14.2.a): las personas jurídicas están obligadas a relacionarse por medios electrónicos para la realización de cualquier trámite de un procedimiento administrativo.

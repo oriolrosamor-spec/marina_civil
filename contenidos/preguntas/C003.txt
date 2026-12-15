@@ -407,3 +407,12 @@ P: De acuerdo con el artículo 140 de la Constitución Española, ¿quién elige
 - Solo los vecinos, directamente
 - El Delegado del Gobierno
 E: Art. 140 CE. Según la legislación electoral, los eligen los Concejales, salvo en concejo abierto, donde los eligen directamente los vecinos.
+
+# Ampliación por cobertura de contenidos preguntados por el Tribunal.
+
+P: De acuerdo con el artículo 11.2 de la Ley 7/1985, Reguladora de las Bases del Régimen Local, ¿cuáles son los elementos del Municipio?
++ El territorio, la población y la organización
+- El territorio, el Ayuntamiento y el Alcalde
+- La población, el Pleno y la Junta de Gobierno
+- El término municipal, el padrón y la hacienda
+E: Art. 11.2 LBRL.
