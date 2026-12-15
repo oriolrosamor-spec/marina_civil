@@ -1,394 +1,395 @@
 # C006 · El acto administrativo
 # Fuentes: Ley 39/2015 consolidada (arts. 34-46 y 97-105), Ley 40/2015 y resumen C006.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 
-P: ¿Qué artículo de la Ley 39/2015 regula la producción y el contenido de los actos administrativos?
+P: ¿Qué artículo de la Ley 39/2015, del Procedimiento Administrativo Común, regula la producción y el contenido de los actos?
 + El artículo 34
 - El artículo 47
 - El artículo 21
 - El artículo 128
 E: Art. 34.1: los actos se producen por el órgano competente, ajustándose a los requisitos y al procedimiento establecido.
 
-P: Según el artículo 34.2 de la Ley 39/2015, ¿cómo debe ser el contenido de los actos administrativos?
-+ Se ajustará a lo dispuesto por el ordenamiento jurídico y será determinado y adecuado a los fines de aquellos
-- Será libremente fijado por el órgano que los dicta
-- Deberá coincidir con la solicitud del interesado
-- Se limitará a lo previsto en el reglamento orgánico del Ministerio
+P: De acuerdo con el artículo 34.2 de la Ley 39/2015, ¿cómo debe ser el contenido de los actos administrativos?
++ Ajustado al ordenamiento, determinado y adecuado a sus fines
+- Libremente fijado por el órgano que los dicta en cada caso
+- Coincidente en todo caso con lo solicitado por el interesado
+- Limitado a lo previsto en el reglamento orgánico del Ministerio
 E: Art. 34.2 de la Ley 39/2015.
 
-P: ¿Qué elemento del acto administrativo se refiere al órgano que lo dicta y a su competencia?
+P: En la teoría de los elementos del acto administrativo, ¿qué elemento se refiere al órgano que lo dicta y a su competencia?
 + El elemento subjetivo
 - El elemento objetivo
 - El elemento formal
 - El elemento causal
-E: Los elementos del acto son subjetivo (órgano competente), objetivo (contenido y causa, fin) y formal (procedimiento y forma).
+E: Los elementos del acto son subjetivo (órgano competente), objetivo (contenido, causa y fin) y formal (procedimiento y forma).
 
-P: ¿Cómo se denomina el vicio consistente en ejercer potestades administrativas para fines distintos de los fijados por el ordenamiento?
+P: De acuerdo con el artículo 48.1 de la Ley 39/2015 y el artículo 70.2 de la Ley 29/1998, ¿cómo se llama el ejercicio de potestades para fines distintos de los fijados por el ordenamiento?
 + Desviación de poder
 - Incompetencia manifiesta
 - Falta de motivación
 - Defecto de forma
-E: Art. 48.1 de la Ley 39/2015 y art. 70.2 de la Ley 29/1998: es causa de anulabilidad.
+E: Es causa de anulabilidad (art. 48.1 de la Ley 39/2015).
 
-P: ¿Cuál de estos actos debe ser motivado según el artículo 35 de la Ley 39/2015?
-+ Los actos que limiten derechos subjetivos o intereses legítimos
-- Todos los actos de trámite
-- Los actos que estimen íntegramente la solicitud del interesado
-- Los actos de comunicación interna entre órganos
-E: Art. 35.1.a). La motivación consiste en una sucinta referencia de hechos y fundamentos de derecho.
+P: De acuerdo con el artículo 35.1.a) de la Ley 39/2015, ¿cuál de estos actos debe ser motivado?
++ Los que limiten derechos subjetivos o intereses legítimos
+- Todos los actos de trámite, sin ninguna excepción
+- Los que estimen íntegramente lo solicitado por el interesado
+- Las comunicaciones internas entre órganos del Departamento
+E: Art. 35.1.a) de la Ley 39/2015.
 
-P: ¿Qué deben contener los actos que deban ser motivados?
+P: De acuerdo con el artículo 35.1 de la Ley 39/2015, ¿qué deben contener los actos que han de ser motivados?
 + Una sucinta referencia de hechos y fundamentos de derecho
 - Un informe jurídico completo de la Abogacía del Estado
-- La transcripción íntegra de las normas aplicables
-- El dictamen del Consejo de Estado
+- La transcripción íntegra de todas las normas aplicables
+- El dictamen previo del Consejo de Estado o equivalente
 E: Art. 35.1 de la Ley 39/2015.
 
-P: ¿Deben motivarse los actos que se separen del criterio seguido en actuaciones precedentes o del dictamen de órganos consultivos?
+P: De acuerdo con el artículo 35.1.c) de la Ley 39/2015, ¿deben motivarse los actos que se separen del criterio seguido en actuaciones precedentes?
 + Sí, siempre
 - Solo si lo pide el interesado
-- No, nunca
+- No, en ningún caso
 - Solo en el ámbito sancionador
-E: Art. 35.1.c) de la Ley 39/2015.
+E: Art. 35.1.c): también los que se separen del dictamen de órganos consultivos.
 
-P: ¿Cuál de estos actos NO figura entre los que deben motivarse según el artículo 35?
-+ Los actos de nombramiento de funcionarios por concurso
-- Los actos que rechacen pruebas propuestas por los interesados
-- Los acuerdos de aplicación de la tramitación de urgencia
-- Los actos que resuelvan procedimientos de responsabilidad patrimonial
+P: De acuerdo con el artículo 35.1 de la Ley 39/2015, ¿cuál de estos actos NO figura entre los que deben motivarse?
++ El nombramiento de funcionarios por concurso
+- El rechazo de pruebas propuestas por los interesados
+- El acuerdo de aplicación de la tramitación de urgencia
+- La resolución de un procedimiento de responsabilidad patrimonial
 E: Art. 35.1: se motivan, entre otros, los actos que rechazan pruebas (f), los acuerdos de urgencia o ampliación de plazos (e) y los que resuelven procedimientos sancionadores o de responsabilidad patrimonial (h).
 
-P: ¿Deben motivarse los actos dictados en el ejercicio de potestades discrecionales?
-+ Sí, así como los que deban serlo en virtud de disposición legal o reglamentaria
+P: De acuerdo con el artículo 35.1.i) de la Ley 39/2015, ¿deben motivarse los actos dictados en ejercicio de potestades discrecionales?
++ Sí, deben motivarse
 - No, la discrecionalidad excluye la motivación
-- Solo si son desfavorables
+- Solo si son desfavorables para el interesado
 - Solo cuando lo exija el Consejo de Estado
-E: Art. 35.1.i) de la Ley 39/2015.
+E: Art. 35.1.i) de la Ley 39/2015, así como los que deban serlo en virtud de disposición legal o reglamentaria expresa.
 
-P: ¿Deben motivarse las propuestas de resolución en los procedimientos sancionadores?
+P: De acuerdo con el artículo 35.1.h) de la Ley 39/2015, ¿deben motivarse las propuestas de resolución en los procedimientos sancionadores?
 + Sí
 - No, solo la resolución final
 - Solo si el interesado formula alegaciones
 - Solo en las sanciones muy graves
 E: Art. 35.1.h) de la Ley 39/2015.
 
-P: ¿Cómo deben producirse, como regla general, los actos administrativos según el artículo 36 de la Ley 39/2015?
-+ Por escrito a través de medios electrónicos, salvo que su naturaleza exija otra forma más adecuada
-- Verbalmente, con constancia posterior
+P: De acuerdo con el artículo 36.1 de la Ley 39/2015, ¿cómo se producen, como regla general, los actos administrativos?
++ Por escrito y a través de medios electrónicos
+- Verbalmente, con constancia escrita posterior
 - Por escrito en papel con firma manuscrita
-- En la forma que elija el interesado
-E: Art. 36.1 de la Ley 39/2015.
+- En la forma que libremente elija el interesado
+E: Art. 36.1: salvo que su naturaleza exija otra forma más adecuada de expresión y constancia.
 
-P: Cuando un órgano ejerce su competencia de forma verbal, ¿quién efectúa y firma la constancia escrita del acto, si es necesaria?
-+ El titular del órgano inferior o el funcionario que la reciba oralmente
-- El propio titular del órgano que lo dictó
-- El interesado
-- Un notario
+P: De acuerdo con el artículo 36.2 de la Ley 39/2015, si un órgano ejerce su competencia de forma verbal, ¿quién firma la constancia escrita del acto?
++ El órgano inferior o el funcionario que lo reciba
+- El propio titular del órgano que dictó el acto verbal
+- El interesado, en presencia de dos testigos
+- Un notario designado por el órgano competente
 E: Art. 36.2: debe expresarse en la comunicación la autoridad de la que procede.
 
-P: ¿Pueden refundirse en un único acto varios actos de la misma naturaleza, como nombramientos o licencias?
-+ Sí, especificando las personas u otras circunstancias que individualicen los efectos para cada interesado
-- No, cada acto debe dictarse por separado
+P: De acuerdo con el artículo 36.3 de la Ley 39/2015, ¿pueden refundirse en un único acto varios actos de la misma naturaleza, como nombramientos o licencias?
++ Sí, individualizando los efectos para cada interesado
+- No, cada acto debe dictarse siempre por separado
 - Solo con autorización del Consejo de Ministros
 - Solo si los interesados lo solicitan conjuntamente
-E: Art. 36.3 de la Ley 39/2015.
+E: Art. 36.3 de la Ley 39/2015: se especifican las personas u otras circunstancias que individualicen los efectos.
 
-P: ¿Qué principio se recoge en el artículo 37 de la Ley 39/2015?
+P: ¿Qué principio recoge el artículo 37 de la Ley 39/2015?
 + La inderogabilidad singular de los reglamentos
-- La ejecutividad de los actos
-- La irretroactividad de las disposiciones sancionadoras
-- La presunción de validez
-E: Art. 37.1: las resoluciones administrativas de carácter particular no pueden vulnerar lo establecido en una disposición de carácter general, aunque procedan de un órgano de igual o superior jerarquía.
+- La ejecutividad inmediata de los actos
+- La irretroactividad de las normas sancionadoras
+- La presunción de validez de los actos
+E: Art. 37.1: las resoluciones de carácter particular no pueden vulnerar una disposición de carácter general, aunque procedan de un órgano de igual o superior jerarquía.
 
-P: ¿Qué consecuencia tienen las resoluciones que vulneren una disposición reglamentaria o incurran en las causas del artículo 47?
+P: De acuerdo con el artículo 37.2 de la Ley 39/2015, ¿qué consecuencia tienen las resoluciones que vulneran una disposición reglamentaria?
 + Son nulas
 - Son anulables
 - Son válidas pero ineficaces
 - Son irregulares sin consecuencias
-E: Art. 37.2 de la Ley 39/2015.
+E: Art. 37.2 de la Ley 39/2015: también las que incurran en alguna de las causas del art. 47.
 
-P: Según el artículo 39 de la Ley 39/2015, ¿desde cuándo producen efectos los actos administrativos?
-+ Desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa
+P: De acuerdo con el artículo 39.1 de la Ley 39/2015, ¿desde cuándo producen efectos los actos administrativos?
++ Desde la fecha en que se dicten
 - Desde su publicación en el BOE
 - Desde que adquieren firmeza
-- A los veinte días de su notificación
-E: Art. 39.1: los actos se presumen válidos y producen efectos desde que se dictan.
+- A los veinte días de notificarse
+E: Art. 39.1: salvo que en ellos se disponga otra cosa.
 
-P: ¿Qué presunción afecta a los actos de las Administraciones sujetos al Derecho administrativo?
+P: De acuerdo con el artículo 39.1 de la Ley 39/2015, ¿qué presunción ampara a los actos de las Administraciones sujetos al Derecho administrativo?
 + La presunción de validez
-- La presunción de nulidad hasta su notificación
-- La presunción de irregularidad
 - La presunción de firmeza
+- La presunción de acierto
+- La presunción de nulidad
 E: Art. 39.1 de la Ley 39/2015.
 
-P: ¿Cuándo queda demorada la eficacia de un acto?
-+ Cuando así lo exija su contenido o esté supeditada a su notificación, publicación o aprobación superior
-- Siempre hasta que transcurra el plazo de recurso
-- Cuando el interesado lo solicite
-- Nunca; los actos son siempre eficaces desde que se dictan
+P: De acuerdo con el artículo 39.2 de la Ley 39/2015, ¿cuándo queda demorada la eficacia de un acto?
++ Cuando lo exija su contenido o dependa de su notificación o publicación
+- Siempre, hasta que transcurra el plazo para interponer el recurso que proceda
+- Cuando el interesado lo solicite por escrito antes de que se le notifique el acto
+- Nunca, porque los actos administrativos son siempre eficaces desde que se dictan
 E: Art. 39.2 de la Ley 39/2015.
 
-P: ¿En qué casos puede otorgarse excepcionalmente eficacia retroactiva a un acto?
-+ Cuando se dicte en sustitución de actos anulados o produzca efectos favorables al interesado, si concurren los requisitos legales
-- Siempre que lo decida el órgano competente
-- Cuando sea un acto sancionador
-- Cuando lo pida cualquier tercero
-E: Art. 39.3: los supuestos de hecho debían existir ya en la fecha a la que se retrotrae la eficacia, y no deben lesionarse derechos o intereses de otras personas.
+P: De acuerdo con el artículo 39.3 de la Ley 39/2015, ¿cuándo puede otorgarse eficacia retroactiva a un acto?
++ Cuando sustituya a actos anulados o produzca efectos favorables
+- Siempre que lo decida motivadamente el órgano competente
+- Cuando se trate de un acto sancionador de carácter firme
+- Cuando lo solicite cualquier tercero con interés legítimo
+E: Art. 39.3: en los favorables, si los supuestos de hecho ya existían en la fecha a la que se retrotrae la eficacia y no se lesionan derechos o intereses de otras personas.
 
-P: ¿Pueden los actos administrativos sancionadores desfavorables tener eficacia retroactiva?
-+ No; la Constitución garantiza la irretroactividad de las disposiciones sancionadoras no favorables
-- Sí, siempre
+P: De acuerdo con el artículo 9.3 de la Constitución Española, ¿pueden tener eficacia retroactiva las disposiciones sancionadoras desfavorables?
++ No, se garantiza su irretroactividad
 - Sí, si lo acuerda el Consejo de Ministros
-- Sí, en materia de tráfico marítimo
+- Sí, en materia de seguridad marítima
+- Sí, siempre que se motive su necesidad
 E: Art. 9.3 CE y art. 26 de la Ley 40/2015.
 
-P: ¿En qué plazo debe cursarse la notificación de un acto?
-+ Dentro de los diez días siguientes a la fecha en que se haya dictado
-- Dentro del mes siguiente
-- Dentro de los tres días siguientes
-- Dentro de los quince días hábiles siguientes
+P: De acuerdo con el artículo 40.2 de la Ley 39/2015, ¿en qué plazo debe cursarse la notificación de un acto?
++ En los diez días siguientes a la fecha en que se dicte
+- En el mes siguiente a la fecha en que se dicte
+- En los tres días siguientes a la fecha en que se dicte
+- En los quince días hábiles siguientes a su firma
 E: Art. 40.2 de la Ley 39/2015.
 
-P: ¿Cuál de estos elementos debe contener la notificación según el artículo 40.2?
-+ El texto íntegro de la resolución, si pone fin o no a la vía administrativa, los recursos procedentes, el órgano ante el que presentarlos y el plazo
-- Solo el sentido del fallo
-- El texto de la resolución y la firma del interesado
-- Solo los recursos procedentes
-E: Art. 40.2 de la Ley 39/2015.
+P: De acuerdo con el artículo 40.2 de la Ley 39/2015, ¿qué debe contener la notificación?
++ Texto íntegro, si pone fin a la vía administrativa, recursos, órgano y plazo
+- Solo el sentido del fallo y la fecha en la que se dictó la resolución
+- El texto íntegro de la resolución y la firma manuscrita del interesado
+- Solo la indicación de los recursos procedentes y el plazo para interponerlos
+E: Art. 40.2 de la Ley 39/2015: con indicación de si el acto pone fin o no a la vía administrativa, los recursos procedentes, el órgano ante el que presentarlos y el plazo.
 
-P: ¿Desde cuándo surte efecto una notificación que contiene el texto íntegro del acto pero omite alguno de los demás requisitos?
-+ Desde que el interesado realice actuaciones que supongan el conocimiento del contenido y alcance del acto, o interponga el recurso procedente
-- Nunca; es nula
-- Desde su envío, sin más
-- A los seis meses de su práctica
-E: Art. 40.3 de la Ley 39/2015.
+P: De acuerdo con el artículo 40.3 de la Ley 39/2015, ¿cuándo surte efecto una notificación con el texto íntegro pero sin los demás requisitos?
++ Cuando el interesado actúe conociendo el acto o lo recurra
+- Nunca, porque es nula de pleno derecho por defecto formal
+- Desde su envío, sin necesidad de ninguna otra circunstancia
+- A los seis meses de su práctica, si el interesado no reclama
+E: Art. 40.3: desde que el interesado realice actuaciones que supongan el conocimiento del contenido y alcance del acto, o interponga el recurso procedente.
 
-P: A efectos de entender cumplida la obligación de notificar dentro del plazo máximo del procedimiento, ¿qué basta?
-+ La notificación que contenga al menos el texto íntegro de la resolución, así como el intento de notificación debidamente acreditado
-- La firma del acto por el órgano competente
-- La publicación del acto en la sede electrónica de otra Administración
-- La remisión del acto al Archivo
-E: Art. 40.4 de la Ley 39/2015.
+P: De acuerdo con el artículo 40.4 de la Ley 39/2015, ¿qué basta para cumplir la obligación de notificar en el plazo máximo del procedimiento?
++ La notificación con el texto íntegro o el intento acreditado
+- La firma de la resolución por el órgano competente
+- La publicación del acto en la sede de otra Administración
+- La remisión del expediente completo al Archivo central
+E: Art. 40.4: la notificación que contenga al menos el texto íntegro de la resolución, así como el intento de notificación debidamente acreditado.
 
-P: ¿Cuál es el medio preferente de notificación según la Ley 39/2015?
+P: De acuerdo con el artículo 41.1 de la Ley 39/2015, ¿cuál es el medio preferente de notificación?
 + Los medios electrónicos
 - El correo certificado
-- La comparecencia personal en la oficina
+- La comparecencia personal
 - El anuncio en el BOE
 E: Art. 41.1 de la Ley 39/2015.
 
-P: Si al practicar una notificación en papel en el domicilio no se halla presente el interesado, ¿quién puede hacerse cargo de ella?
-+ Cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad
-- Solo un familiar mayor de edad
-- Solo el representante legal acreditado
-- Nadie; debe intentarse de nuevo
-E: Art. 42.2 de la Ley 39/2015.
+P: De acuerdo con el artículo 42.2 de la Ley 39/2015, si el interesado no está en su domicilio, ¿quién puede hacerse cargo de una notificación en papel?
++ Cualquier persona mayor de catorce años que esté allí
+- Solo un familiar mayor de edad que conviva con él
+- Solo el representante legal debidamente acreditado
+- Nadie; debe intentarse de nuevo al día siguiente
+E: Art. 42.2 de la Ley 39/2015: haciendo constar su identidad.
 
-P: Si nadie se hace cargo de una notificación en papel, ¿cuándo debe repetirse el intento?
-+ Una sola vez y en una hora distinta dentro de los tres días siguientes
-- Dos veces más dentro de la semana siguiente
-- Una sola vez al día siguiente a la misma hora
+P: De acuerdo con el artículo 42.2 de la Ley 39/2015, si nadie se hace cargo de una notificación en papel, ¿cuándo se repite el intento?
++ Una vez, a hora distinta, en los tres días siguientes
+- Dos veces más, en la semana siguiente al primero
+- Una vez, a la misma hora, al día siguiente hábil
 - No se repite; se publica directamente en el BOE
 E: Art. 42.2 de la Ley 39/2015.
 
-P: Si el primer intento de notificación en papel se hizo antes de las quince horas, ¿cuándo debe hacerse el segundo?
-+ Después de las quince horas, con al menos tres horas de diferencia entre ambos intentos
-- Antes de las quince horas del día siguiente
-- A cualquier hora, sin margen mínimo
-- Después de las veinte horas
-E: Art. 42.2 de la Ley 39/2015, y viceversa.
+P: De acuerdo con el artículo 42.2 de la Ley 39/2015, si el primer intento en papel se hizo antes de las quince horas, ¿cuándo se hace el segundo?
++ Después de las quince horas, con tres horas de margen
+- Antes de las quince horas del día hábil siguiente
+- A cualquier hora del día, sin margen mínimo exigido
+- Después de las veinte horas del día siguiente
+E: Art. 42.2 de la Ley 39/2015, y viceversa: al menos tres horas de diferencia entre ambos intentos.
 
-P: ¿Cuándo se entienden practicadas las notificaciones por medios electrónicos?
-+ En el momento en que se produzca el acceso a su contenido
-- En el momento en que se envían
-- A los tres días de su puesta a disposición
-- Cuando el interesado firme un acuse en papel
+P: De acuerdo con el artículo 43.2 de la Ley 39/2015, ¿cuándo se entienden practicadas las notificaciones electrónicas?
++ Cuando se accede a su contenido
+- Cuando se envían al interesado
+- A los tres días de ponerse a disposición
+- Cuando se firma un acuse en papel
 E: Art. 43.2 de la Ley 39/2015.
 
-P: ¿Cuándo se entiende rechazada una notificación electrónica obligatoria o elegida por el interesado?
-+ Cuando transcurran diez días naturales desde su puesta a disposición sin que se acceda a su contenido
-- Cuando transcurran quince días hábiles
-- Cuando transcurra un mes
-- Nunca se entiende rechazada
-E: Art. 43.2 de la Ley 39/2015.
+P: De acuerdo con el artículo 43.2 de la Ley 39/2015, ¿cuándo se entiende rechazada una notificación electrónica?
++ A los diez días naturales sin acceder a su contenido
+- A los quince días hábiles sin acceder a su contenido
+- Al mes de su puesta a disposición sin abrirla
+- Nunca se entiende rechazada; se reitera en papel
+E: Art. 43.2 de la Ley 39/2015: diez días naturales desde su puesta a disposición, cuando la notificación electrónica sea obligatoria o la haya elegido el interesado.
 
-P: ¿Cómo se practica la notificación cuando los interesados son desconocidos, se ignora el lugar de notificación o, intentada, no se pudo practicar?
-+ Mediante anuncio publicado en el Boletín Oficial del Estado
+P: De acuerdo con el artículo 44 de la Ley 39/2015, ¿cómo se notifica cuando el interesado es desconocido o no se pudo practicar la notificación?
++ Mediante anuncio en el Boletín Oficial del Estado
 - Mediante anuncio en un diario de difusión nacional
-- Por edicto en el tablón del Ministerio exclusivamente
-- Mediante requerimiento a la Policía
+- Por edicto en el tablón del Ministerio, exclusivamente
+- Mediante requerimiento a las Fuerzas de Seguridad
 E: Art. 44 de la Ley 39/2015. Previamente y con carácter facultativo, puede publicarse en otros boletines o tablones.
 
-P: ¿En qué casos se sustituye la notificación por la publicación del acto?
-+ Cuando el acto tenga por destinatario una pluralidad indeterminada de personas, y en los procedimientos selectivos o de concurrencia competitiva
-- Siempre que el acto sea favorable
-- Cuando lo pida el interesado
-- Cuando el acto sea sancionador
-E: Art. 45.1 de la Ley 39/2015.
+P: De acuerdo con el artículo 45.1 de la Ley 39/2015, ¿cuándo se sustituye la notificación por la publicación del acto?
++ Cuando el acto se dirija a una pluralidad indeterminada
+- Siempre que el acto sea favorable para todos sus destinatarios
+- Cuando el interesado lo solicite expresamente y por escrito
+- Cuando el acto imponga una sanción de carácter muy grave
+E: Art. 45.1 de la Ley 39/2015: también en los procedimientos selectivos o de concurrencia competitiva.
 
-P: ¿Qué elementos debe contener la publicación de un acto?
-+ Los mismos que el artículo 40.2 exige a las notificaciones
-- Solo el extracto del acto
-- Solo la identidad de los interesados
-- Ninguno en especial
+P: De acuerdo con el artículo 45.2 de la Ley 39/2015, ¿qué elementos debe contener la publicación de un acto?
++ Los que el artículo 40.2 exige a las notificaciones
+- Solo un extracto del acto y su fecha de firma
+- Solo la identidad completa de los interesados
+- Ninguno en especial; basta el texto del acto
 E: Art. 45.2 de la Ley 39/2015.
 
-P: ¿Qué significa que los actos administrativos sean ejecutivos?
-+ Que son inmediatamente eficaces y obligan desde que se dictan, sin necesidad de intervención judicial
+P: De acuerdo con los artículos 38 y 98 de la Ley 39/2015, ¿qué significa que los actos administrativos sean ejecutivos?
++ Que obligan desde que se dictan, sin intervención judicial
 - Que solo pueden ejecutarse tras una sentencia firme
-- Que solo pueden ejecutarse si el interesado los consiente
+- Que solo se ejecutan si el interesado los consiente
 - Que se ejecutan exclusivamente por la Policía
 E: Arts. 38 y 98 de la Ley 39/2015.
 
-P: ¿Cuál de estos supuestos impide que un acto sea inmediatamente ejecutivo?
-+ Que sea una resolución sancionadora contra la que quepa algún recurso en vía administrativa, incluido el potestativo de reposición
-- Que el acto sea desfavorable
-- Que el interesado anuncie que va a recurrir
-- Que el acto no haya sido publicado en el BOE
-E: Art. 98.1.b) de la Ley 39/2015. Tampoco hay ejecutividad si se suspende el acto, si una disposición lo establece o si se necesita aprobación superior.
+P: De acuerdo con el artículo 98.1.b) de la Ley 39/2015, ¿qué supuesto impide que un acto sea inmediatamente ejecutivo?
++ Ser una sanción aún recurrible en vía administrativa
+- Que el acto sea desfavorable para su destinatario
+- Que el interesado anuncie que va a recurrirlo
+- Que el acto no se haya publicado en el BOE
+E: Art. 98.1.b), incluido el potestativo de reposición. Tampoco hay ejecutividad si se suspende el acto, si una disposición lo establece o si se necesita aprobación superior.
 
-P: ¿Qué principio debe respetarse siempre en la ejecución forzosa?
+P: De acuerdo con el artículo 100.1 de la Ley 39/2015, ¿qué principio debe respetarse siempre en la ejecución forzosa?
 + El principio de proporcionalidad
 - El principio de jerarquía normativa
 - El principio de publicidad
 - El principio de competencia
 E: Art. 100.1 de la Ley 39/2015.
 
-P: ¿Cuál de estos NO es un medio de ejecución forzosa previsto en el artículo 100?
+P: De acuerdo con el artículo 100.1 de la Ley 39/2015, ¿cuál de estos NO es un medio de ejecución forzosa?
 + La sanción administrativa
 - El apremio sobre el patrimonio
 - La ejecución subsidiaria
 - La compulsión sobre las personas
-E: Los medios son el apremio sobre el patrimonio, la ejecución subsidiaria, la multa coercitiva y la compulsión sobre las personas.
+E: Art. 100.1: apremio sobre el patrimonio, ejecución subsidiaria, multa coercitiva y compulsión sobre las personas.
 
-P: Si son admisibles varios medios de ejecución forzosa, ¿cuál debe elegirse?
-+ El menos restrictivo de la libertad individual
-- El más rápido
+P: De acuerdo con el artículo 100.2 de la Ley 39/2015, si son admisibles varios medios de ejecución forzosa, ¿cuál debe elegirse?
++ El menos restrictivo de la libertad
+- El más rápido para la Administración
 - El más económico para la Administración
-- El que elija el interesado
+- El que elija libremente el interesado
 E: Art. 100.2 de la Ley 39/2015.
 
-P: ¿Qué necesita la Administración para entrar en el domicilio del afectado en la ejecución forzosa?
-+ El consentimiento del titular o, en su defecto, autorización judicial
-- Solo una orden del Delegado del Gobierno
-- Solo la notificación previa del acto
-- Una resolución del Ministro competente
+P: De acuerdo con el artículo 100.3 de la Ley 39/2015, ¿qué necesita la Administración para entrar en el domicilio del afectado en una ejecución forzosa?
++ Su consentimiento o, en su defecto, autorización judicial
+- Una orden del Delegado del Gobierno en la Comunidad
+- La notificación previa del acto que se va a ejecutar
+- Una resolución expresa del Ministro competente
 E: Art. 100.3 de la Ley 39/2015 y art. 18.2 CE.
 
-P: ¿Qué medio de ejecución forzosa procede cuando hay que satisfacer una cantidad líquida?
+P: De acuerdo con el artículo 101.1 de la Ley 39/2015, ¿qué medio de ejecución procede para satisfacer una cantidad líquida?
 + El apremio sobre el patrimonio
 - La ejecución subsidiaria
 - La compulsión sobre las personas
 - La multa coercitiva
 E: Art. 101.1 de la Ley 39/2015: se sigue el procedimiento de apremio.
 
-P: ¿Puede imponerse a los administrados una obligación pecuniaria no establecida en una norma de rango legal?
+P: De acuerdo con el artículo 101.2 de la Ley 39/2015, ¿puede imponerse una obligación pecuniaria no establecida por norma de rango legal?
 + No
 - Sí, mediante orden ministerial
 - Sí, mediante resolución motivada
-- Sí, si el importe es inferior a 3.000 euros
+- Sí, si no supera los 3.000 euros
 E: Art. 101.2 de la Ley 39/2015.
 
-P: ¿Cuándo procede la ejecución subsidiaria?
-+ Cuando se trate de actos que, por no ser personalísimos, pueden ser realizados por sujeto distinto del obligado
-- Cuando se trate de obligaciones personalísimas de no hacer
-- Cuando haya que cobrar una cantidad líquida
-- Cuando lo pida el obligado
+P: De acuerdo con el artículo 102.1 de la Ley 39/2015, ¿cuándo procede la ejecución subsidiaria?
++ En actos no personalísimos que puede realizar otra persona
+- En obligaciones personalísimas de no hacer o soportar
+- Cuando haya que cobrar una cantidad líquida al obligado
+- Cuando lo solicite expresamente el propio obligado
 E: Art. 102.1: la Administración realiza el acto, por sí o por terceros, a costa del obligado.
 
-P: ¿Puede liquidarse de forma provisional el importe de la ejecución subsidiaria antes de realizarla?
+P: De acuerdo con el artículo 102.4 de la Ley 39/2015, ¿puede liquidarse provisionalmente el importe de la ejecución subsidiaria antes de realizarla?
 + Sí, a reserva de la liquidación definitiva
-- No, solo después de realizarla
-- Solo si lo autoriza un juez
-- Solo si el obligado lo acepta
+- No, solo puede liquidarse una vez realizada
+- Solo si lo autoriza previamente un juez
+- Solo si el obligado lo acepta por escrito
 E: Art. 102.4 de la Ley 39/2015.
 
-P: ¿Qué requisito exige la imposición de multas coercitivas?
-+ Que lo autoricen las leyes, en la forma y cuantía que estas determinen
-- Que lo autorice un reglamento ministerial
-- Que el obligado haya sido sancionado previamente
-- Que lo apruebe el Consejo de Ministros
+P: De acuerdo con el artículo 103.1 de la Ley 39/2015, ¿qué requisito exige la imposición de multas coercitivas?
++ Que lo autoricen las leyes, en la forma y cuantía que fijen
+- Que lo autorice un reglamento aprobado por orden ministerial
+- Que el obligado haya sido sancionado antes por los mismos hechos
+- Que lo apruebe el Consejo de Ministros en cada caso concreto
 E: Art. 103.1 de la Ley 39/2015.
 
-P: ¿Qué relación tiene la multa coercitiva con las sanciones?
-+ Es independiente de ellas y compatible con ellas
-- Las sustituye
+P: De acuerdo con el artículo 103.2 de la Ley 39/2015, ¿qué relación tiene la multa coercitiva con las sanciones?
++ Es independiente y compatible con ellas
+- Las sustituye en todos los casos
 - Es incompatible con cualquier sanción
-- Solo puede imponerse si no hay sanción
+- Solo se impone si no hay sanción previa
 E: Art. 103.2 de la Ley 39/2015.
 
-P: ¿Qué obligaciones pueden ejecutarse por compulsión directa sobre las personas?
-+ Las obligaciones personalísimas de no hacer o soportar, cuando la ley lo autorice expresamente
-- Cualquier obligación de pago
-- Las obligaciones de hacer no personalísimas
-- Cualquier obligación, si el obligado se resiste
+P: De acuerdo con el artículo 104.1 de la Ley 39/2015, ¿qué obligaciones pueden ejecutarse por compulsión sobre las personas?
++ Las personalísimas de no hacer o soportar, si la ley lo autoriza
+- Cualquier obligación de pago de una cantidad líquida y exigible
+- Las obligaciones de hacer que no tengan carácter personalísimo
+- Cualquier obligación, siempre que el obligado oponga resistencia
 E: Art. 104.1 de la Ley 39/2015, con respeto a la dignidad y a los derechos constitucionales.
 
-P: Si no se realiza una prestación personalísima de hacer, ¿qué consecuencia se produce?
-+ El obligado debe resarcir los daños y perjuicios, que se liquidan y cobran en vía administrativa
-- Se le impone una pena de prisión
-- Se archiva el procedimiento
-- Se ejecuta mediante compulsión física
+P: De acuerdo con el artículo 104.2 de la Ley 39/2015, ¿qué ocurre si no se cumple una prestación personalísima de hacer?
++ El obligado debe resarcir los daños y perjuicios
+- Se impone al obligado una pena de prisión por desobediencia
+- Se archiva el procedimiento sin más consecuencias
+- Se ejecuta la prestación mediante compulsión física
 E: Art. 104.2 de la Ley 39/2015.
 
-P: ¿Qué requisito previo exige la ejecución forzosa de un acto?
-+ El apercibimiento previo al interesado
+P: De acuerdo con el artículo 99 de la Ley 39/2015, ¿qué requisito previo exige la ejecución forzosa de un acto?
++ El apercibimiento previo
 - La firmeza judicial del acto
-- La autorización del Consejo de Estado
+- El dictamen del Consejo de Estado
 - La publicación del acto en el BOE
-E: Art. 99 de la Ley 39/2015: la ejecución forzosa exige apercibimiento previo, salvo que se suspenda la ejecución o la Constitución o la ley exijan la intervención de un órgano judicial.
+E: Art. 99: salvo que se suspenda la ejecución o la Constitución o la ley exijan la intervención de un órgano judicial.
 
-P: ¿Qué artículo de la Ley 39/2015 regula la ejecución forzosa de los actos?
+P: ¿Qué artículo de la Ley 39/2015 regula la ejecución forzosa de los actos administrativos?
 + El artículo 99
 - El artículo 47
 - El artículo 37
 - El artículo 128
 E: Art. 99 de la Ley 39/2015, dentro del Capítulo VII del Título IV.
 
-P: ¿Cuál es la diferencia esencial entre un acto administrativo y una disposición de carácter general?
-+ El reglamento innova el ordenamiento con carácter general y abstracto, mientras el acto lo aplica a supuestos concretos
-- El acto tiene rango de ley y el reglamento no
-- El acto solo puede dictarlo el Gobierno
-- No hay diferencias jurídicas
+P: Según la doctrina sobre la Ley 39/2015, ¿cuál es la diferencia esencial entre un acto administrativo y un reglamento?
++ El reglamento innova el ordenamiento; el acto lo aplica a casos concretos
+- El acto tiene rango de ley y el reglamento tiene rango inferior
+- El acto solo puede dictarlo el Gobierno y el reglamento cualquier órgano
+- No hay diferencias jurídicas entre ambos tipos de actuación
 E: El reglamento se integra en el ordenamiento y no se agota con su aplicación. El acto, aunque tenga destinatarios plurales, se agota con su cumplimiento.
 
-P: ¿Qué régimen de invalidez tiene un reglamento que vulnera la ley?
+P: De acuerdo con el artículo 47.2 de la Ley 39/2015, ¿qué régimen de invalidez tiene un reglamento que vulnera la ley?
 + Nulidad de pleno derecho
 - Anulabilidad
 - Irregularidad no invalidante
 - Revocación libre
 E: Art. 47.2 de la Ley 39/2015. Los actos, en cambio, pueden ser nulos o anulables.
 
-P: ¿Cómo se denominan los actos que ponen fin al procedimiento decidiendo sobre el fondo del asunto?
-+ Actos definitivos o resolutorios
+P: Teniendo en cuenta el artículo 112.1 de la Ley 39/2015, ¿cómo se denominan los actos que ponen fin al procedimiento decidiendo sobre el fondo?
++ Actos definitivos
 - Actos de trámite
 - Actos firmes
 - Actos presuntos
-E: Los actos de trámite solo son recurribles si deciden el fondo, determinan la imposibilidad de continuar, producen indefensión o perjuicio irreparable (art. 112.1 de la Ley 39/2015).
+E: Los actos de trámite solo son recurribles si deciden el fondo, determinan la imposibilidad de continuar, producen indefensión o perjuicio irreparable (art. 112.1).
 
-P: ¿Qué son los actos firmes?
-+ Los que no pueden ser recurridos por haber transcurrido los plazos o haberse agotado los recursos
+P: En la clasificación de los actos administrativos, ¿qué son los actos firmes?
++ Los que ya no admiten recurso ordinario
 - Los dictados por órganos superiores
 - Los que ponen fin a la vía administrativa
-- Los firmados electrónicamente
-E: Contra ellos solo cabe, en su caso, el recurso extraordinario de revisión o la revisión de oficio.
+- Los firmados con firma electrónica
+E: Por haber transcurrido los plazos o haberse agotado los recursos. Contra ellos solo cabe, en su caso, el recurso extraordinario de revisión o la revisión de oficio.
 
-P: ¿Cuál es la diferencia entre actos favorables y desfavorables o de gravamen?
-+ Los favorables amplían la esfera jurídica del destinatario y los de gravamen la restringen
-- Los favorables siempre son reglados y los desfavorables discrecionales
-- Los favorables no requieren notificación
-- Los de gravamen no pueden recurrirse
+P: En la clasificación de los actos administrativos, ¿qué distingue a los actos favorables de los de gravamen?
++ Unos amplían la esfera jurídica del destinatario y otros la restringen
+- Los favorables son siempre reglados y los de gravamen siempre discrecionales
+- Los favorables no requieren notificación y los de gravamen sí la requieren
+- Los de gravamen no pueden recurrirse y los favorables sí pueden recurrirse
 E: La distinción importa, por ejemplo, para la motivación (art. 35.1.a) y la retroactividad (art. 39.3).
 
-P: ¿Qué son los actos reglados?
-+ Aquellos en los que la ley determina de forma completa la decisión que debe adoptarse
-- Aquellos en los que la Administración elige libremente entre varias soluciones
-- Los dictados por órganos colegiados
-- Los que regulan una materia por reglamento
+P: En la clasificación de los actos administrativos, ¿qué son los actos reglados?
++ Aquellos en que la ley determina por completo la decisión
+- Aquellos en que se elige libremente entre varias soluciones
+- Los dictados por órganos colegiados de la Administración
+- Los que regulan una materia mediante un reglamento
 E: En los discrecionales, la norma deja a la Administración un margen de apreciación, que debe motivarse (art. 35.1.i).
 
-P: ¿Qué deben hacer los órganos administrativos respecto de las normas y actos dictados por otros órganos en el ejercicio de su propia competencia?
-+ Observarlos, aunque no dependan jerárquicamente entre sí o pertenezcan a otra Administración
-- Revisarlos de oficio
-- Solo cumplirlos si dependen jerárquicamente de ellos
-- Solicitar autorización para aplicarlos
-E: Art. 39.4 de la Ley 39/2015.
+P: De acuerdo con el artículo 39.4 de la Ley 39/2015, ¿qué deben hacer los órganos con los actos dictados por otros órganos en el ejercicio de su competencia?
++ Observarlos, aunque no dependan jerárquicamente entre sí
+- Revisarlos de oficio antes de aplicarlos en su ámbito
+- Cumplirlos solo si dependen jerárquicamente del órgano
+- Pedir autorización al superior común para aplicarlos
+E: Art. 39.4 de la Ley 39/2015: aunque pertenezcan a otra Administración.
