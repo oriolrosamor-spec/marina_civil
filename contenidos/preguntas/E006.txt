@@ -1,388 +1,431 @@
 # E006 · TRLPEMM (3): régimen de policía (libro III, arts. 295-322)
-# Estilo examen: el enunciado cita la norma y el artículo.
 # Fuente: RDLeg 2/2011 (BOE-A-2011-16467), texto consolidado.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: art. 298 (2022 y 2025), art. 299 (2021, 2024 y 2026), art. 302 (2020), arts. 307 y 308 (2021 y 2022) y art. 312.12 (2020).
 
-P: Según el artículo 295 del Real Decreto Legislativo 2/2011 (TRLPEMM), ¿quién elabora el Reglamento de Explotación y Policía de los puertos?
-+ El Organismo Público Puertos del Estado
-- Cada Autoridad Portuaria
-- La Dirección General de la Marina Mercante
-- El Ministerio del Interior
+P: De acuerdo con el artículo 295.1 del TRLPEMM, ¿quién elabora el Reglamento de Explotación y Policía de los puertos de titularidad estatal?
++ Puertos del Estado, con audiencia de las Autoridades Portuarias
+- Cada Autoridad Portuaria, con informe de la Capitanía Marítima
+- La Dirección General de la Marina Mercante, con informe de Interior
+- El Ministerio del Interior, con audiencia de Puertos del Estado
 E: Art. 295.1: lo elabora Puertos del Estado, con audiencia de las Autoridades Portuarias e informes de la DGMM y de Interior; lo aprueba el Ministerio.
 
-P: De acuerdo con el artículo 295.1 del TRLPEMM, el informe de la Dirección General de la Marina Mercante sobre el Reglamento de Explotación y Policía es:
-+ Vinculante en lo relativo a seguridad de buques y navegación, salvamento y contaminación desde buques
-- Facultativo y no vinculante
-- Vinculante en todas las materias
-- Innecesario
+P: De acuerdo con el artículo 295.1 del TRLPEMM, ¿qué carácter tiene el informe de la Dirección General de la Marina Mercante sobre el Reglamento de Explotación y Policía?
++ Vinculante en seguridad de buques y navegación, salvamento y contaminación desde buques
+- Vinculante en todas las materias del Reglamento, incluidas las tarifas portuarias
+- Facultativo y no vinculante, al tratarse de una norma de ámbito portuario
+- Vinculante solo en lo relativo a las mercancías peligrosas y su manipulación
 E: Art. 295.1 TRLPEMM.
 
-P: Según el artículo 295 del TRLPEMM, ¿qué incluye como anexo el Reglamento de Explotación y Policía?
+P: De acuerdo con el artículo 295.1 del TRLPEMM, ¿qué incluye como anexo el Reglamento de Explotación y Policía?
 + Un modelo de Ordenanzas Portuarias
 - El Plan de Recepción de Residuos
-- Las tarifas de los servicios portuarios
-- La Delimitación de Espacios y Usos Portuarios
+- El cuadro de tarifas portuarias
+- La Delimitación de Espacios y Usos
 E: Art. 295.1 TRLPEMM.
 
-P: Conforme al artículo 295.3 del TRLPEMM, las Ordenanzas Portuarias las aprueba la Autoridad Portuaria con:
-+ Informe vinculante de la Capitanía Marítima en los aspectos de competencia de la DGMM
-- Aprobación del Consejo de Ministros
-- Informe no vinculante de la comunidad autónoma
-- Autorización de Puertos del Estado
+P: De acuerdo con el artículo 295.3 del TRLPEMM, ¿con qué informe aprueba la Autoridad Portuaria sus Ordenanzas Portuarias?
++ Con informe vinculante de la Capitanía Marítima en lo que es competencia de la DGMM
+- Con informe no vinculante de la comunidad autónoma y aprobación del Ministerio
+- Con autorización previa de Puertos del Estado y del Consejo de Ministros
+- Con informe facultativo de la Capitanía Marítima y del ayuntamiento afectado
 E: Art. 295.3 TRLPEMM.
 
-P: Según el artículo 296 del TRLPEMM, ¿a qué órgano corresponden las funciones de policía especial atribuidas a la Autoridad Portuaria?
+P: De acuerdo con el artículo 296.1 del TRLPEMM, ¿a qué órgano corresponden las funciones de policía especial atribuidas a la Autoridad Portuaria?
 + Al Consejo de Administración
-- Al Director
-- Al Capitán Marítimo
-- A la Guardia Civil
+- Al Director de la Autoridad
+- Al Capitán Marítimo del puerto
+- A la Guardia Civil del puerto
 E: Art. 296.1 TRLPEMM.
 
-P: De acuerdo con el artículo 296.2 del TRLPEMM, el personal de la Autoridad Portuaria adscrito al Servicio de Policía tiene la consideración de:
-+ Agente de la autoridad de la Administración portuaria
-- Miembro de las Fuerzas y Cuerpos de Seguridad del Estado
+P: De acuerdo con el artículo 296.2 del TRLPEMM, ¿qué consideración tiene el personal de la Autoridad Portuaria adscrito al Servicio de Policía?
++ Agente de la autoridad
+- Fuerza y Cuerpo de Seguridad
 - Vigilante de seguridad privada
-- Inspector de buques
+- Inspector de buques civiles
 E: Art. 296.2 TRLPEMM, con obligación de colaborar con las Fuerzas y Cuerpos de Seguridad.
 
-P: Según el artículo 297 del TRLPEMM, ¿qué medidas puede adoptar el Ministerio, a través de Autoridades Portuarias y Capitanías, respecto de los buques que vulneren la seguridad de la navegación o el medio marino?
-+ Visitar, inspeccionar, condicionar el fondeo, apresar e iniciar procedimientos judiciales
-- Solo imponer multas leves
-- Únicamente comunicarlo al Estado del pabellón
-- Solo denegar el despacho
-E: Art. 297.1 TRLPEMM.
+P: De acuerdo con el artículo 297.1 del TRLPEMM, ¿qué medidas pueden adoptarse frente a los buques que vulneren la seguridad de la navegación o el medio marino?
++ Visitarlos, inspeccionarlos, condicionar su fondeo, apresarlos e iniciar procedimientos judiciales
+- Únicamente imponerles multas por infracción leve y comunicarlo al Estado del pabellón del buque
+- Únicamente denegarles el despacho de salida hasta que paguen las tasas portuarias pendientes
+- Únicamente expulsarlos de las aguas interiores, sin posibilidad de inspección ni de apresamiento
+E: Art. 297.1 TRLPEMM: a través de las Autoridades Portuarias y las Capitanías Marítimas.
 
-P: Conforme al artículo 298 del TRLPEMM, si un buque estorba el libre acceso a un puerto o sale a la mar con incumplimiento grave de las normas de despacho, ¿quién puede adoptar de inmediato las medidas precisas?
-+ La Capitanía Marítima
-- La Autoridad Portuaria exclusivamente
-- El Ministerio Fiscal
-- El Juzgado de guardia
-E: Art. 298 TRLPEMM: el Capitán Marítimo puede imponer la detención, fondeo y retención del buque.
+P: De acuerdo con el artículo 298 del TRLPEMM, si un buque estorba el libre acceso a un puerto o el libre tránsito por un canal, ¿quién puede adoptar de inmediato las medidas precisas?
++ La Capitanía Marítima competente
+- La Autoridad Portuaria, en exclusiva
+- El Ministerio Fiscal, de oficio
+- El Juzgado de guardia del lugar
+E: Art. 298 TRLPEMM (preguntado en 2025): también si el buque sale a la mar con incumplimiento grave de las normas de despacho o desobedece órdenes de la Capitanía.
 
-P: Según el artículo 298 del TRLPEMM, ¿durante cuánto tiempo puede el Capitán Marítimo imponer la detención y retención del buque?
-+ Durante el tiempo imprescindible, hasta que se restablezca la normalidad
-- Un máximo de 24 horas
-- Un máximo de 72 horas
-- Hasta que lo decida un juez
+P: De acuerdo con el artículo 298 del TRLPEMM, para restablecer la libre navegación, ¿a quién da sus órdenes el Capitán Marítimo?
++ Al capitán del buque o a quien haga sus veces, y las cumplen todos los que estén a bordo
+- Al consignatario del buque, que debe trasladarlas al naviero en un plazo de 24 horas
+- Al práctico de servicio, que asume desde ese momento el mando de la maniobra del buque
+- Al Presidente de la Autoridad Portuaria, que las ejecuta con sus propios medios
+E: Art. 298 TRLPEMM (preguntado en 2022), sin perjuicio de las acciones de los perjudicados.
+
+P: De acuerdo con el artículo 298 del TRLPEMM, ¿durante cuánto tiempo puede el Capitán Marítimo imponer la detención, fondeo y retención del buque?
++ El tiempo imprescindible hasta restablecer la normalidad
+- Un máximo de 72 horas, prorrogables por el juez
+- Un máximo de 24 horas, sin posibilidad de prórroga
+- Hasta que se dicte resolución sancionadora firme
 E: Art. 298 TRLPEMM.
 
-P: De acuerdo con el artículo 299 del TRLPEMM, ¿quién es la autoridad competente para decidir sobre los buques necesitados de asistencia?
+P: De acuerdo con el artículo 299.1 del TRLPEMM, ¿quién es la autoridad competente para tomar decisiones sobre la acogida de buques necesitados de asistencia en lugares de refugio?
 + El Director General de la Marina Mercante
-- El Capitán Marítimo del puerto más cercano
+- El Capitán Marítimo del puerto más próximo
 - El Presidente de Puertos del Estado
-- El Delegado del Gobierno
-E: Art. 299.1 TRLPEMM.
+- El Delegado del Gobierno en la comunidad
+E: Art. 299.1 TRLPEMM (preguntado en 2021, 2024 y 2026).
 
-P: Según el artículo 299.1 del TRLPEMM, el Director General de la Marina Mercante adopta sus decisiones sobre buques necesitados de asistencia:
+P: De acuerdo con el artículo 299.1 del TRLPEMM, ¿cómo adopta sus decisiones el Director General de la Marina Mercante sobre los buques necesitados de asistencia?
 + Con plena independencia de criterio, pudiendo asesorarse por un Comité técnico
-- Previo acuerdo del Consejo de Ministros
-- Previo informe vinculante de la comunidad autónoma
-- Por mayoría del Comité técnico
+- Previo acuerdo del Consejo de Ministros, a propuesta del Ministro de Transportes
+- Previo informe vinculante de la comunidad autónoma en cuyo litoral se encuentre
+- Por mayoría del Comité técnico, del que forma parte como presidente con voto
 E: Art. 299.1 TRLPEMM.
 
-P: Conforme al artículo 299.2 del TRLPEMM, ¿puede condicionarse la acogida de un buque en un lugar de refugio a la existencia de un seguro o garantía?
-+ No
-- Sí, siempre
-- Sí, si el buque es extranjero
-- Sí, si transporta hidrocarburos
+P: De acuerdo con el artículo 299.2 del TRLPEMM, ¿puede condicionarse la acogida de un buque en un lugar de refugio a la existencia de un seguro o garantía?
++ No, la acogida no puede condicionarse a ello
+- Sí, en todo caso y con independencia del buque
+- Solo si el buque es de pabellón no comunitario
+- Solo si el buque transporta hidrocarburos
 E: Art. 299.2 TRLPEMM.
 
-P: Según el artículo 299.2 del TRLPEMM, ¿puede el Director General de la Marina Mercante imponer la acogida de un buque en un lugar de refugio?
-+ Sí, si considera que es la mejor solución para la vida humana y el medio ambiente marino
-- No, solo puede recomendarla
-- Solo con el consentimiento de la comunidad autónoma
-- Solo con autorización judicial
+P: De acuerdo con el artículo 299.2 del TRLPEMM, ¿puede el Director General de la Marina Mercante imponer la acogida de un buque en un lugar de refugio?
++ Sí, si es la mejor solución para la vida humana y el medio ambiente marino
+- No, solo puede recomendarla al puerto o a la Administración competente
+- Solo con el consentimiento previo de la comunidad autónoma afectada
+- Solo con autorización del juez de lo contencioso-administrativo
 E: Art. 299.2 TRLPEMM.
 
-P: De acuerdo con el artículo 299.3 del TRLPEMM, la información facilitada a los Estados vecinos sobre los planes de acogida está sometida a:
-+ La obligación de confidencialidad
-- Publicación en el BOE
-- Libre acceso por cualquier ciudadano
-- Traducción jurada obligatoria
+P: De acuerdo con el artículo 299.3 del TRLPEMM, ¿a qué está sometida la información facilitada a los Estados vecinos sobre los planes de acogida de buques?
++ A la obligación de confidencialidad
+- A su publicación en el Boletín Oficial
+- Al libre acceso de cualquier ciudadano
+- A su traducción jurada obligatoria
 E: Art. 299.3 TRLPEMM.
 
-P: Según el artículo 300 del TRLPEMM, en caso de peligro a bordo, ¿quién puede adoptar con carácter extraordinario medidas de policía?
+P: De acuerdo con el artículo 300 del TRLPEMM, en caso de peligro a bordo, ¿quién puede adoptar con carácter extraordinario medidas de policía?
 + El capitán del buque o quien haga sus veces
-- Solo el Capitán Marítimo
-- El armador
-- El oficial de guardia exclusivamente
+- Únicamente el Capitán Marítimo del puerto
+- El armador, desde tierra y por radio
+- Únicamente el oficial de guardia en el puente
 E: Art. 300 TRLPEMM.
 
-P: Conforme al artículo 301 del TRLPEMM, para prevenir actividades ilícitas, ¿quién puede restringir la navegación de determinadas categorías de buques civiles en aguas interiores, mar territorial o zona contigua?
+P: De acuerdo con el artículo 301 del TRLPEMM, para prevenir actividades ilícitas, ¿quién puede restringir la navegación de determinadas categorías de buques civiles en aguas interiores, mar territorial o zona contigua?
 + El Gobierno
 - La Autoridad Portuaria
 - El Capitán Marítimo
-- La Armada por sí sola
+- La Armada, por sí sola
 E: Art. 301 TRLPEMM.
 
-P: Según el artículo 302 del TRLPEMM, ¿a quién corresponde la propiedad de los buques abandonados en la zona de servicio del puerto?
+P: De acuerdo con el artículo 302.1 del TRLPEMM, ¿a quién corresponde la propiedad de los buques abandonados en la zona de servicio del puerto?
 + Al Estado
 - A la Autoridad Portuaria
 - A la comunidad autónoma
-- Al consignatario
+- Al consignatario del buque
 E: Art. 302.1 TRLPEMM.
 
-P: De acuerdo con el artículo 302.2 del TRLPEMM, ¿cuánto tiempo debe permanecer un buque sin actividad y sin pagar tasas para poder declararse abandonado?
+P: De acuerdo con el artículo 302.2 del TRLPEMM, ¿durante cuánto tiempo debe permanecer un buque sin actividad y sin pagar las tasas para poder declararse abandonado?
 + Más de tres meses
 - Más de un mes
 - Más de seis meses
 - Más de un año
-E: Art. 302.2 TRLPEMM.
+E: Art. 302.2 TRLPEMM: atracado, amarrado o fondeado en el mismo lugar del puerto.
 
-P: Según el artículo 302 del TRLPEMM, ¿qué órgano declara el abandono de un buque?
+P: De acuerdo con el artículo 302.2 del TRLPEMM, ¿qué órgano declara el abandono de un buque en un puerto de interés general?
 + El Consejo de Administración de la Autoridad Portuaria
-- El Capitán Marítimo
-- El Director General de la Marina Mercante
-- El juez de lo mercantil
-E: Art. 302.2 TRLPEMM, previo procedimiento con audiencia del propietario, naviero, capitán o consignatario.
+- El Capitán Marítimo, previo informe de la Autoridad Portuaria
+- El Director General de la Marina Mercante, a propuesta del puerto
+- El juez de lo mercantil, a instancia de la Autoridad Portuaria
+E: Art. 302.2 TRLPEMM (preguntado en 2020), previo procedimiento con audiencia del propietario, naviero, capitán o consignatario.
 
-P: Conforme al artículo 302.3 del TRLPEMM, una vez declarado el abandono, ¿qué puede hacer la Autoridad Portuaria con el buque?
-+ Venderlo en pública subasta o hundirlo si lo aconsejan razones de seguridad marítima
-- Solo devolverlo al armador
-- Adjudicarlo directamente a un astillero
-- Incorporarlo a su flota
-E: Art. 302.3 TRLPEMM.
+P: De acuerdo con el artículo 302.3 del TRLPEMM, una vez declarado el abandono, ¿qué puede hacer la Autoridad Portuaria con el buque?
++ Venderlo en pública subasta o hundirlo si lo aconseja la seguridad marítima
+- Devolverlo al armador, una vez pagadas las tasas y gastos del procedimiento
+- Adjudicarlo directamente a un astillero para su desguace inmediato
+- Incorporarlo a su patrimonio como embarcación auxiliar del puerto
+E: Art. 302.3 TRLPEMM: el producto de la venta se ingresa en el Tesoro, previa detracción de tasas, tarifas y gastos.
 
-P: Según el artículo 303 del TRLPEMM, las operaciones de desguace de buques en aguas portuarias requieren:
+P: De acuerdo con el artículo 303 del TRLPEMM, ¿qué requieren las operaciones de desguace de buques en aguas portuarias?
 + Informe vinculante del Capitán Marítimo
-- Solo autorización municipal
+- Únicamente licencia del ayuntamiento
 - Informe facultativo de Puertos del Estado
-- Ningún requisito específico
+- Autorización del Consejo de Ministros
 E: Art. 303 TRLPEMM.
 
-P: De acuerdo con el artículo 304 del TRLPEMM, ante un buque con peligro de hundimiento en el puerto, la Autoridad Portuaria requiere al naviero, armador o consignatario:
+P: De acuerdo con el artículo 304.1 del TRLPEMM, ante un buque con peligro de hundimiento en el puerto, ¿con qué informe requiere la Autoridad Portuaria al naviero, armador o consignatario?
 + Previo informe de la Capitanía Marítima
-- Sin necesidad de informe alguno
-- Previo informe de la Armada
-- Previa autorización judicial
+- Previo informe del Ministerio de Defensa
+- Previa autorización judicial expresa
+- Sin necesidad de informe ni autorización
 E: Art. 304.1 TRLPEMM.
 
-P: Según el artículo 304.1 del TRLPEMM, el informe de las administraciones pesquera y de medio ambiente sobre el lugar de hundimiento se entiende positivo si no se emite en:
-+ Quince días o el plazo fijado por urgencia
-- Un mes
-- Tres días
-- Seis meses
+P: De acuerdo con el artículo 304.1 del TRLPEMM, ¿cuándo se entiende positivo el informe de las Administraciones pesquera y ambiental sobre el lugar de hundimiento de un buque?
++ Si no se emite en quince días o en el plazo fijado por urgencia
+- Si no se emite en el plazo de un mes desde la solicitud
+- Si no se emite en tres días hábiles desde la solicitud
+- Nunca, el informe es siempre expreso y preceptivo
 E: Art. 304.1 TRLPEMM.
 
-P: Conforme al artículo 305 del TRLPEMM, las infracciones administrativas se clasifican en:
-+ Leves, graves y muy graves
-- Leves y graves
-- Simples y cualificadas
-- Administrativas y penales
+P: De acuerdo con el artículo 305.2 del TRLPEMM, ¿cómo se clasifican las infracciones administrativas?
++ En leves, graves y muy graves
+- En leves y graves únicamente
+- En simples y cualificadas
+- En administrativas y penales
 E: Art. 305.2 TRLPEMM.
 
-P: Según el artículo 307 del TRLPEMM, es infracción grave la conducta que cause daños o perjuicios:
-+ Superiores a 1.200 euros e inferiores a 6.000 euros
-- Superiores a 6.000 euros
-- Inferiores a 600 euros
-- Superiores a 60.000 euros
-E: Art. 307 TRLPEMM.
+P: De acuerdo con el artículo 307 del TRLPEMM, ¿qué daños o perjuicios convierten una conducta en infracción grave?
++ Los superiores a 1.200 euros e inferiores a 6.000 euros
+- Los superiores a 6.000 euros e inferiores a 60.000 euros
+- Los superiores a 600 euros e inferiores a 1.200 euros
+- Los superiores a 60.000 euros, en todo caso
+E: Art. 307 TRLPEMM. Los daños superiores a 6.000 euros son infracción muy grave (art. 308).
 
-P: De acuerdo con el artículo 308 del TRLPEMM, es infracción muy grave la que ocasiona lesión con baja por incapacidad laboral:
+P: De acuerdo con el artículo 308 del TRLPEMM, ¿qué baja por incapacidad laboral convierte una conducta en infracción muy grave?
 + Superior a siete días
 - De cualquier duración
 - Superior a treinta días
 - Superior a tres días
 E: Art. 308 TRLPEMM; la baja no superior a siete días es grave (art. 307).
 
-P: Según el artículo 307 del TRLPEMM, la reincidencia en infracciones leves antes de su prescripción constituye:
-+ Infracción grave
-- Infracción muy grave
-- Infracción leve agravada
-- Delito
+P: De acuerdo con el artículo 307 del TRLPEMM, ¿qué constituye la reincidencia en infracciones leves antes de su prescripción?
++ Una infracción grave
+- Una infracción muy grave
+- Una infracción leve agravada
+- Un delito contra la seguridad
 E: Art. 307 TRLPEMM; la reincidencia en graves es muy grave (art. 308).
 
-P: Conforme al artículo 309 del TRLPEMM, ¿en qué plazo prescriben las infracciones muy graves?
+P: De acuerdo con el artículo 307.1.e) del TRLPEMM, ¿cómo se califica el ofrecimiento de dinero o dádivas al personal de la Autoridad Portuaria o Marítima para captar su voluntad?
++ Como infracción grave
+- Como infracción leve
+- Como infracción muy grave
+- No está tipificada en la ley
+E: Art. 307.1.e) TRLPEMM (preguntado en 2021); también la solicitud o aceptación de dádivas por ese personal.
+
+P: De acuerdo con los artículos 307 y 308 del TRLPEMM, ¿cuál de estas infracciones NO es grave, sino muy grave?
++ El vertido no autorizado desde buques en la Zona I, interior de las aguas portuarias
+- El vertido no autorizado desde buques en la Zona II, exterior de las aguas portuarias
+- El incumplimiento de la normativa establecida para las operaciones de estiba y desestiba
+- El ofrecimiento de dádivas al personal de la Autoridad Portuaria para captar su voluntad
+E: Art. 308.1.b) TRLPEMM (preguntado en 2022): el vertido en Zona I es muy grave; en Zona II es grave (art. 307.1.b).
+
+P: De acuerdo con el artículo 309.1 del TRLPEMM, ¿en qué plazo prescriben las infracciones muy graves?
 + Cinco años
 - Tres años
 - Un año
 - Diez años
-E: Art. 309.1: muy graves 5 años, graves 3 años, leves 1 año.
+E: Art. 309.1: muy graves 5 años, graves 3 años, leves 1 año, desde la total consumación de la conducta.
 
-P: Según el artículo 309 del TRLPEMM, ¿en qué plazo prescriben las infracciones graves?
+P: De acuerdo con el artículo 309.1 del TRLPEMM, ¿en qué plazo prescriben las infracciones graves?
 + Tres años
 - Cinco años
 - Dos años
 - Un año
 E: Art. 309.1 TRLPEMM.
 
+P: De acuerdo con el artículo 312.12 del TRLPEMM, ¿en qué plazo prescriben las sanciones impuestas por infracciones graves?
++ Tres años
+- Dos años
+- Cinco años
+- Un año
+E: Art. 312.12 TRLPEMM (preguntado en 2020): cinco años las de muy graves, tres las de graves y uno las de leves. Coinciden con los plazos de las infracciones.
+
 P: De acuerdo con el artículo 309.3 del TRLPEMM, cualquiera que sea el tiempo transcurrido desde la infracción, ¿qué se exigirá siempre?
-+ La restitución de las cosas y su reposición a su estado anterior
-- El pago de la multa
-- La inhabilitación del infractor
-- La retención del buque
++ La restitución de las cosas y su reposición al estado anterior
+- El pago íntegro de la multa, aunque haya prescrito la infracción
+- La inhabilitación del infractor para obtener títulos portuarios
+- La retención del buque hasta que se abonen todas las tasas
 E: Art. 309.3 TRLPEMM.
 
-P: Según el artículo 310 del TRLPEMM, en las infracciones relacionadas con el buque, ¿quién es responsable?
+P: De acuerdo con el artículo 310 del TRLPEMM, en las infracciones relacionadas con el buque, ¿quién es responsable?
 + El naviero o, en su defecto, el capitán
-- Siempre el práctico
-- La Autoridad Portuaria
-- El fletador
+- El práctico que asesoró la maniobra
+- La Autoridad Portuaria del puerto
+- El fletador o, en su defecto, el cargador
 E: Art. 310.1.b) TRLPEMM.
 
-P: Conforme al artículo 310 del TRLPEMM, cuando la infracción está relacionada con la estancia del buque en puerto, el consignatario responde:
+P: De acuerdo con el artículo 310 del TRLPEMM, cuando la infracción está relacionada con la estancia del buque en puerto, ¿cómo responde el consignatario?
 + Solidariamente con el naviero
-- Subsidiariamente
-- En exclusiva
-- No responde
+- Subsidiariamente del capitán
+- En exclusiva, sin el naviero
+- No responde en ningún caso
 E: Art. 310.1.b) TRLPEMM.
 
-P: Según el artículo 310 del TRLPEMM, en las infracciones atribuidas a la manipulación de mercancías responden solidariamente:
-+ El personal que las manipula y la empresa estibadora, y subsidiariamente el consignatario de las mercancías
-- Solo el capitán
-- Solo el destinatario
-- La Autoridad Portuaria y el consignatario
+P: De acuerdo con el artículo 310 del TRLPEMM, ¿quién responde de las infracciones atribuidas a la manipulación de mercancías?
++ El personal que las manipula y la empresa estibadora, y subsidiariamente el consignatario de la carga
+- El capitán del buque, en exclusiva, por ser el responsable de la carga mientras esté a bordo
+- El destinatario de las mercancías, solidariamente con el cargador y con el transitario
+- La Autoridad Portuaria y el consignatario del buque, solidariamente y por partes iguales
 E: Art. 310.1.c) TRLPEMM.
 
-P: De acuerdo con el artículo 311.2 del TRLPEMM, si un mismo hecho constituye dos o más infracciones:
-+ Se toma en consideración únicamente la que comporte mayor sanción
-- Se suman todas las sanciones
-- Se impone la de menor sanción
-- Se archiva el expediente
+P: De acuerdo con el artículo 311.2 del TRLPEMM, si un mismo hecho constituye dos o más infracciones, ¿cómo se sanciona?
++ Se considera solo la que comporte mayor sanción
+- Se suman las sanciones de todas las infracciones
+- Se impone la que comporte la menor sanción
+- Se archiva el expediente por falta de tipicidad
 E: Art. 311.2 TRLPEMM.
 
-P: Según el artículo 311.3 del TRLPEMM, si la infracción pudiera ser constitutiva de delito:
+P: De acuerdo con el artículo 311.3 del TRLPEMM, ¿qué ocurre si la infracción pudiera ser constitutiva de delito?
 + Se da traslado al Ministerio Fiscal y se suspende el procedimiento sancionador
-- Se impone la sanción administrativa y después se comunica al juez
-- Se archiva definitivamente el expediente
-- Se duplica la multa
+- Se impone primero la sanción administrativa y después se comunica al juez
+- Se archiva definitivamente el expediente sin dar traslado a ningún órgano
+- Se duplica la cuantía de la multa y se comunica a la Fiscalía de Medio Ambiente
 E: Art. 311.3 TRLPEMM; la sanción penal excluye la administrativa.
 
-P: Conforme al artículo 311.3 del TRLPEMM, durante la suspensión del procedimiento por posible delito, las medidas administrativas para salvaguardar la seguridad marítima:
+P: De acuerdo con el artículo 311.3 del TRLPEMM, durante la suspensión del procedimiento por posible delito, ¿qué ocurre con las medidas administrativas para salvaguardar la seguridad marítima?
 + Deben cumplirse de modo inmediato
-- Quedan también suspendidas
+- Quedan suspendidas con el procedimiento
 - Se aplazan hasta la sentencia firme
-- Quedan sin efecto
+- Quedan sin efecto de forma definitiva
 E: Art. 311.3 TRLPEMM.
 
-P: Según el artículo 312 del TRLPEMM, ¿cuál es la multa máxima por infracción leve?
+P: De acuerdo con el artículo 312.1 del TRLPEMM, ¿cuál es la multa máxima por infracción leve?
 + 60.000 euros
 - 6.000 euros
 - 120.000 euros
 - 180.000 euros
 E: Art. 312.1 TRLPEMM.
 
-P: De acuerdo con el artículo 312 del TRLPEMM, ¿hasta qué cuantía puede sancionarse una infracción grave contra la seguridad marítima?
+P: De acuerdo con el artículo 312.2.b) del TRLPEMM, ¿hasta qué cuantía puede sancionarse una infracción grave contra la seguridad marítima?
 + 180.000 euros
 - 60.000 euros
 - 601.000 euros
 - 901.000 euros
 E: Art. 312.2.b) TRLPEMM.
 
-P: Según el artículo 312 del TRLPEMM, ¿cuál es la multa máxima por infracción muy grave por contaminación del medio marino?
-+ 3.005.000 euros
-- 901.000 euros
-- 601.000 euros
-- 1.202.000 euros
-E: Art. 312.3.d) TRLPEMM.
-
-P: Conforme al artículo 312 del TRLPEMM, ¿hasta qué cuantía puede sancionarse una infracción muy grave contra la seguridad marítima?
-+ 901.000 euros
-- 3.005.000 euros
-- 300.000 euros
-- 180.000 euros
-E: Art. 312.3.b) TRLPEMM.
-
-P: Según el artículo 312 del TRLPEMM, ¿hasta qué cuantía puede sancionarse una infracción grave por contaminación del medio marino?
+P: De acuerdo con el artículo 312.2.d) del TRLPEMM, ¿hasta qué cuantía puede sancionarse una infracción grave por contaminación del medio marino?
 + 601.000 euros
 - 180.000 euros
 - 120.000 euros
 - 3.005.000 euros
 E: Art. 312.2.d) TRLPEMM.
 
-P: De acuerdo con el artículo 312.6 del TRLPEMM, en las infracciones muy graves puede acordarse como sanción complementaria:
+P: De acuerdo con el artículo 312.3.b) del TRLPEMM, ¿hasta qué cuantía puede sancionarse una infracción muy grave contra la seguridad marítima?
++ 901.000 euros
+- 3.005.000 euros
+- 300.000 euros
+- 601.000 euros
+E: Art. 312.3.b) TRLPEMM.
+
+P: De acuerdo con el artículo 312.3.d) del TRLPEMM, ¿cuál es la multa máxima por infracción muy grave por contaminación del medio marino?
++ 3.005.000 euros
+- 901.000 euros
+- 601.000 euros
+- 1.202.000 euros
+E: Art. 312.3.d) TRLPEMM; la misma cuantía rige para la prestación de servicios portuarios (312.3.e).
+
+P: De acuerdo con el artículo 312.3.c) del TRLPEMM, ¿hasta qué cuantía puede sancionarse una infracción muy grave contra la ordenación del tráfico marítimo?
++ 300.000 euros
+- 120.000 euros
+- 901.000 euros
+- 3.005.000 euros
+E: Art. 312.3.c) TRLPEMM; la grave, hasta 120.000 euros (312.2.c).
+
+P: De acuerdo con el artículo 312.6 del TRLPEMM, ¿qué sanción complementaria puede acordarse en las infracciones muy graves?
 + La retención del buque o impedir su entrada o sus operaciones de carga y descarga
-- La pérdida de la nacionalidad del buque
-- El arresto del capitán
-- La disolución de la naviera
+- La pérdida de la nacionalidad española del buque y su baja inmediata en el Registro
+- El arresto del capitán del buque durante un plazo máximo de treinta días
+- La disolución de la empresa naviera y la cancelación de su inscripción registral
 E: Art. 312.6 TRLPEMM.
 
-P: Según el artículo 313 del TRLPEMM, ¿cuál de estas NO es una medida no sancionadora?
-+ La multa
+P: De acuerdo con el artículo 312.5 del TRLPEMM, ¿cuándo puede condonarse parcialmente la multa?
++ Si el infractor corrige la situación creada, previo requerimiento y en plazo
+- Si el infractor paga la multa en los quince días siguientes a la notificación
+- Si el infractor es una empresa naviera con buques inscritos en el Registro Especial
+- Si la infracción se ha cometido por primera vez y es de carácter leve
+E: Art. 312.5 TRLPEMM: lo acuerda el órgano competente para imponer la multa.
+
+P: De acuerdo con el artículo 313.1 del TRLPEMM, ¿cuál de estas NO es una medida no sancionadora?
++ La multa por infracción grave
 - La restitución de las cosas a su estado anterior
-- La denegación de escala, salida, carga o descarga del buque
+- La denegación de escala, salida o carga del buque
 - La caducidad del título administrativo
 E: Art. 313.1 TRLPEMM.
 
-P: Conforme al artículo 314 del TRLPEMM, ¿cuál de estos NO es un criterio de graduación de las multas?
+P: De acuerdo con el artículo 314.1 del TRLPEMM, ¿cuál de estos NO es un criterio de graduación de las multas?
 + La nacionalidad del infractor
-- El beneficio obtenido
-- La intencionalidad o negligencia
-- El daño causado
+- El beneficio obtenido por el infractor
+- La intencionalidad o la negligencia
+- El daño causado por la infracción
 E: Art. 314.1 TRLPEMM.
 
-P: Según el artículo 315 del TRLPEMM, ¿quién es competente para sancionar las infracciones leves contra la seguridad marítima?
+P: De acuerdo con el artículo 315.1.b) del TRLPEMM, ¿quién es competente para sancionar las infracciones leves contra la seguridad marítima?
 + El Capitán Marítimo
 - El Consejo de Administración de la Autoridad Portuaria
 - El Director General de la Marina Mercante
-- El Ministro
-E: Art. 315.1.b) TRLPEMM.
+- El Ministro de Transportes y Movilidad Sostenible
+E: Art. 315.1.b) TRLPEMM; también las leves contra la ordenación del tráfico y por contaminación desde buques.
 
-P: De acuerdo con el artículo 315 del TRLPEMM, ¿quién sanciona las infracciones graves contra la seguridad y protección marítimas?
+P: De acuerdo con el artículo 315.1.d) del TRLPEMM, ¿quién sanciona las infracciones graves contra la seguridad y protección marítimas?
 + El Director General de la Marina Mercante
-- El Capitán Marítimo
-- El Consejo de Administración de la Autoridad Portuaria
+- El Capitán Marítimo del puerto
+- El Consejo de Administración del puerto
 - El Secretario de Estado de Transportes
 E: Art. 315.1.d) TRLPEMM.
 
-P: Según el artículo 315 del TRLPEMM, ¿quién sanciona las infracciones leves relativas al uso del puerto?
+P: De acuerdo con el artículo 315.1.a) del TRLPEMM, ¿quién sanciona las infracciones leves relativas al uso del puerto?
 + El Consejo de Administración de la Autoridad Portuaria
-- El Capitán Marítimo
-- El Presidente de Puertos del Estado
+- El Capitán Marítimo del puerto, por delegación
+- El Presidente de Puertos del Estado, previo informe
 - El Director General de la Marina Mercante
 E: Art. 315.1.a) TRLPEMM.
 
-P: Conforme al artículo 315 del TRLPEMM, las infracciones muy graves de cuantía superior a 1.202.000 euros las sanciona:
+P: De acuerdo con el artículo 315.1 del TRLPEMM, ¿quién sanciona las infracciones muy graves de cuantía superior a 1.202.000 euros?
 + El Ministro de Transportes
 - El Secretario de Estado de Transportes
 - El Director General de la Marina Mercante
 - El Consejo de Ministros
 E: Art. 315.1.f) TRLPEMM; por debajo de esa cuantía, el Secretario de Estado (315.1.e).
 
-P: Según el artículo 316.3 del TRLPEMM, cuando los daños sean de difícil evaluación, la indemnización se fija aplicando:
-+ El criterio que proporcione el mayor valor entre coste de reposición, valor de los bienes y beneficio del infractor
-- Siempre el valor de los bienes dañados
-- El criterio que proporcione el menor valor
-- Un baremo fijo por tonelada de registro
+P: De acuerdo con el artículo 316.3 del TRLPEMM, cuando los daños sean de difícil evaluación, ¿qué criterio se aplica para fijar la indemnización?
++ El que dé el mayor valor entre reposición, valor de los bienes y beneficio obtenido
+- El que dé el menor valor entre reposición, valor de los bienes y beneficio obtenido
+- Siempre el valor de mercado de los bienes dañados en la fecha de la infracción
+- Un baremo fijo por tonelada de registro bruto del buque causante del daño
 E: Art. 316.3 TRLPEMM.
 
-P: De acuerdo con el artículo 318 del TRLPEMM, el importe de las multas e indemnizaciones puede exigirse:
+P: De acuerdo con el artículo 318.1 del TRLPEMM, ¿por qué vía puede exigirse el importe de las multas e indemnizaciones?
 + Por la vía administrativa de apremio
-- Solo por la vía judicial civil
-- Solo mediante retención del buque
-- Por compensación con subvenciones
+- Únicamente por la vía judicial civil
+- Únicamente mediante la retención del buque
+- Por compensación con las subvenciones
 E: Art. 318.1 TRLPEMM.
 
-P: Según el artículo 319 del TRLPEMM, ¿dónde debe consignar el capitán los hechos cometidos a bordo que puedan constituir infracción?
+P: De acuerdo con el artículo 319 del TRLPEMM, ¿dónde debe consignar el capitán los hechos cometidos a bordo que puedan constituir infracción?
 + En el Diario de Navegación o en el Rol de Despacho y Dotación
-- En el Cuaderno de Máquinas
-- En un acta notarial
-- En el conocimiento de embarque
+- En el Cuaderno de Máquinas o en el registro de hidrocarburos
+- En un acta notarial levantada en el primer puerto de escala
+- En el conocimiento de embarque o en el manifiesto de carga
 E: Art. 319 TRLPEMM.
 
-P: Conforme al artículo 319 del TRLPEMM, si el interesado se niega a firmar el asiento del capitán, ¿quién lo suscribe?
+P: De acuerdo con el artículo 319 del TRLPEMM, si el interesado se niega a firmar el asiento del capitán, ¿quién lo suscribe?
 + Dos testigos
 - El primer oficial
 - El consignatario
-- Nadie, basta la firma del capitán
+- El Capitán Marítimo
 E: Art. 319 TRLPEMM.
 
-P: Según el artículo 320 del TRLPEMM, la retención cautelar del buque ordenada por el Capitán Marítimo puede sustituirse por:
-+ Aval o garantía suficiente
-- Una declaración jurada del capitán
-- El pago del 10 % de la multa
-- Nada, es insustituible
+P: De acuerdo con el artículo 320 del TRLPEMM, ¿por qué puede sustituirse la retención cautelar del buque ordenada por el Capitán Marítimo?
++ Por aval o garantía suficiente a juicio de la Dirección General de la Marina Mercante
+- Por una declaración jurada del capitán de que el buque volverá a puerto
+- Por el pago anticipado del 10 % de la multa que pudiera llegar a imponerse
+- No puede sustituirse por nada hasta que recaiga resolución sancionadora firme
 E: Art. 320 TRLPEMM.
 
-P: De acuerdo con el artículo 320 del TRLPEMM, ¿quién puede imponer excepcionalmente la retención cautelar inmediata de un buque?
+P: De acuerdo con el artículo 320 del TRLPEMM, ¿quién puede imponer excepcionalmente la retención cautelar inmediata de un buque cuando se requiera su asunción inmediata?
 + El Director de la Autoridad Portuaria
-- El práctico
-- El consignatario
+- El práctico de servicio en el puerto
+- El consignatario del buque retenido
 - El Presidente de la comunidad autónoma
 E: Art. 320 TRLPEMM.
 
-P: Según el artículo 321 del TRLPEMM, ¿puede la Administración marítima retener o expulsar un buque a petición de otros órganos de la Administración General del Estado?
+P: De acuerdo con el artículo 321.1 del TRLPEMM, ¿puede la Administración marítima retener o expulsar un buque a petición de otros órganos de la Administración General del Estado?
 + Sí, previa solicitud motivada y si la medida es proporcionada
-- No, nunca
-- Solo con autorización judicial
-- Solo si el buque es de pabellón español
+- No, solo puede hacerlo por motivos de seguridad marítima propios
+- Solo con autorización judicial previa y audiencia del naviero
+- Solo si el buque enarbola pabellón español y está en puerto
 E: Art. 321.1 TRLPEMM.
