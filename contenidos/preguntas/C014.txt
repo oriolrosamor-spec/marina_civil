@@ -1,0 +1,422 @@
+# C014 · El régimen jurídico de las subvenciones públicas
+# Fuentes: Ley 38/2003, General de Subvenciones (BOE-A-2003-20977) consolidada, RD 887/2006, y resumen C014.
+
+P: ¿Qué ley regula con carácter general las subvenciones públicas?
++ La Ley 38/2003, de 17 de noviembre, General de Subvenciones
+- La Ley 47/2003, General Presupuestaria
+- La Ley 9/2017, de Contratos del Sector Público
+- La Ley 58/2003, General Tributaria
+E: La Ley 38/2003, General de Subvenciones (LGS), es la norma básica; se desarrolla por el RD 887/2006.
+
+P: ¿Qué norma aprueba el Reglamento de la Ley General de Subvenciones?
++ El Real Decreto 887/2006
+- El Real Decreto 1098/2001
+- El Real Decreto 2188/1995
+- El Real Decreto 424/2017
+E: El Reglamento de la LGS se aprobó por el Real Decreto 887/2006, de 21 de julio.
+
+P: ¿En qué modalidad de actividad administrativa se encuadran las subvenciones?
++ En la actividad de fomento
+- En la actividad de policía
+- En la actividad de servicio público
+- En la actividad sancionadora
+E: La subvención es la técnica típica de la actividad de fomento: estimular a los particulares hacia fines de interés general.
+
+P: Según el art. 2 LGS, ¿qué es una subvención?
++ Toda disposición dineraria sin contraprestación directa, afectada a un objetivo y destinada al fomento de una actividad de utilidad pública o interés social
+- Cualquier entrega de bienes en especie a particulares
+- Un préstamo reintegrable a interés de mercado
+- El pago del precio de un contrato público
+E: Art. 2.1 LGS: disposición dineraria sin contraprestación directa, sujeta a un objetivo y con finalidad de fomento de utilidad pública o interés social.
+
+P: ¿Cuál de estos es un requisito del concepto de subvención?
++ Que la entrega se realice sin contraprestación directa de los beneficiarios
+- Que el beneficiario sea siempre una persona pública
+- Que la entrega sea en especie
+- Que se devuelva con intereses
+E: Art. 2.1.a) LGS: la entrega debe realizarse sin contraprestación directa de los beneficiarios.
+
+P: ¿Están sujetas a la LGS las aportaciones dinerarias entre Administraciones para financiar globalmente su actividad?
++ No, están fuera de su ámbito
+- Sí, como subvenciones nominativas
+- Sí, en concurrencia competitiva
+- Solo las de las Comunidades Autónomas
+E: Art. 2.2 LGS: no están comprendidas las aportaciones dinerarias entre Administraciones para financiar globalmente su actividad.
+
+P: ¿Cuál de los siguientes está excluido del ámbito de la LGS?
++ Los premios otorgados sin previa solicitud del beneficiario
+- Las ayudas a la renovación de flota pesquera
+- Las subvenciones nominativas
+- Las subvenciones en concurrencia competitiva
+E: Art. 4.a) LGS: quedan excluidos los premios que se otorguen sin la previa solicitud del beneficiario.
+
+P: ¿Se rigen por la LGS las subvenciones de la Ley Orgánica del Régimen Electoral General?
++ No, están excluidas
+- Sí, íntegramente
+- Solo en materia de reintegro
+- Solo en materia de control
+E: Art. 4.b) LGS: excluidas las subvenciones previstas en la LO 5/1985, del Régimen Electoral General.
+
+P: ¿Cuál de los siguientes NO es un principio de gestión del art. 8.3 LGS?
++ Discrecionalidad absoluta del órgano concedente
+- Publicidad, transparencia y concurrencia
+- Eficacia en el cumplimiento de objetivos
+- Eficiencia en la asignación de recursos
+E: Art. 8.3 LGS: publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación; eficacia; y eficiencia.
+
+P: ¿Qué instrumento debe concretar con carácter previo los objetivos, plazos, costes y financiación de las subvenciones?
++ El plan estratégico de subvenciones
+- La convocatoria
+- La resolución de concesión
+- La cuenta justificativa
+E: Art. 8.1 LGS: con carácter previo se concretarán en un plan estratégico de subvenciones los objetivos y efectos, plazo, costes y financiación.
+
+P: ¿Dónde se publican las bases reguladoras de cada tipo de subvención?
++ En el BOE o en el diario oficial correspondiente
+- Solo en la sede electrónica
+- En el tablón del órgano concedente
+- No se publican
+E: Art. 9.3 LGS: las bases reguladoras se publicarán en el BOE o en el diario oficial correspondiente.
+
+P: ¿Cuál de estos es un requisito para el otorgamiento de una subvención según el art. 9.4 LGS?
++ La existencia de crédito adecuado y suficiente
+- La conformidad del Tribunal de Cuentas
+- La previa autorización de la Comisión Europea en todo caso
+- La firma de un contrato administrativo
+E: Art. 9.4 LGS: competencia del órgano, crédito adecuado y suficiente, procedimiento aplicable, fiscalización previa y aprobación del gasto.
+
+P: En la AGE, ¿cómo se aprueban las bases reguladoras de las subvenciones?
++ Por orden ministerial, previo informe de los servicios jurídicos y de la Intervención Delegada
+- Por real decreto del Consejo de Ministros siempre
+- Por resolución del Director General
+- Por ley de Cortes
+E: Art. 17.1 LGS: los ministros establecerán las bases por orden ministerial, previo informe de los servicios jurídicos y de la Intervención Delegada.
+
+P: ¿Cómo aprueban las corporaciones locales las bases reguladoras de sus subvenciones?
++ En el marco de las bases de ejecución del presupuesto o mediante ordenanza general o específica
+- Por orden ministerial
+- Por decreto del Alcalde sin más trámite
+- Por ley autonómica
+E: Art. 17.2 LGS: a través de las bases de ejecución del presupuesto, una ordenanza general o una ordenanza específica.
+
+P: ¿Quiénes son órganos competentes para conceder subvenciones en la AGE?
++ Los Ministros y los Secretarios de Estado
+- Los Subdirectores Generales
+- Los Delegados del Gobierno
+- El Interventor General
+E: Art. 10.1 LGS: los Ministros y los Secretarios de Estado, y los presidentes o directores de organismos dependientes, previa consignación presupuestaria.
+
+P: ¿Qué autorización requiere la concesión de subvenciones de cuantía superior a 12 millones de euros?
++ La previa autorización del Consejo de Ministros
+- La del Congreso de los Diputados
+- La del Tribunal de Cuentas
+- La de la Comisión Europea
+E: Art. 10.2 LGS: la concesión de subvenciones superiores a 12 millones de euros requerirá la previa autorización del Consejo de Ministros.
+
+P: ¿Quién tiene la consideración de beneficiario de una subvención?
++ Quien haya de realizar la actividad que fundamentó su otorgamiento o se encuentre en la situación que legitima su concesión
+- El órgano que concede la subvención
+- La entidad que distribuye los fondos
+- Cualquier ciudadano que la solicite
+E: Art. 11.1 LGS: beneficiario es la persona que ha de realizar la actividad o se encuentra en la situación que legitima la concesión.
+
+P: ¿Qué es una entidad colaboradora?
++ La que, en nombre y por cuenta del órgano concedente, entrega y distribuye los fondos a los beneficiarios
+- La que recibe la subvención para sí
+- El órgano que instruye el procedimiento
+- La entidad que audita las cuentas
+E: Art. 12.1 LGS: actúa en nombre y por cuenta del órgano concedente, entrega y distribuye los fondos o colabora en la gestión.
+
+P: ¿Cuál de estas es una obligación del beneficiario?
++ Justificar ante el órgano concedente el cumplimiento de los requisitos y la realización de la actividad
+- Devolver siempre la subvención con intereses
+- Publicar la convocatoria
+- Constituir garantía definitiva del 5%
+E: Art. 14.1.b) LGS: justificar el cumplimiento de requisitos y condiciones, la realización de la actividad y el cumplimiento de la finalidad.
+
+P: ¿Qué sistema opera como sistema nacional de publicidad de subvenciones?
++ La Base de Datos Nacional de Subvenciones
+- La Plataforma de Contratación del Sector Público
+- El Portal de Transparencia exclusivamente
+- El Registro Mercantil
+E: Art. 18.1 LGS: la Base de Datos Nacional de Subvenciones (BDNS) opera como sistema nacional de publicidad.
+
+P: ¿Cuál es el procedimiento ordinario de concesión de subvenciones?
++ El de concurrencia competitiva
+- La concesión directa
+- El procedimiento negociado
+- La adjudicación por sorteo
+E: Art. 22.1 LGS: el procedimiento ordinario se tramitará en régimen de concurrencia competitiva.
+
+P: ¿En qué consiste la concurrencia competitiva?
++ En comparar las solicitudes para establecer una prelación según criterios previamente fijados y adjudicar a las de mayor valoración
+- En conceder la subvención al primer solicitante
+- En repartir el crédito a partes iguales entre todos
+- En negociar con cada solicitante
+E: Art. 22.1 LGS: comparación de solicitudes, prelación según criterios de las bases y convocatoria, con el límite del crédito disponible.
+
+P: ¿Cómo se inicia el procedimiento de concesión en concurrencia competitiva?
++ Siempre de oficio, mediante convocatoria
+- A solicitud del interesado
+- Por denuncia
+- Por orden del Tribunal de Cuentas
+E: Art. 23.1 y 2 LGS: se inicia siempre de oficio, mediante convocatoria aprobada por el órgano competente.
+
+P: ¿Qué órgano instruye el procedimiento de concesión?
++ El designado en la convocatoria
+- Siempre el Ministro
+- El Consejo de Ministros
+- La Intervención Delegada
+E: Art. 24.1 LGS: la instrucción corresponde al órgano que se designe en la convocatoria.
+
+P: ¿Qué órgano evalúa las solicitudes en concurrencia competitiva y emite informe?
++ Un órgano colegiado
+- El beneficiario
+- La entidad colaboradora
+- El Tribunal de Cuentas
+E: Arts. 22.1 y 24.4 LGS: la propuesta se formula a través de un órgano colegiado que emite informe con el resultado de la evaluación.
+
+P: ¿Qué plazo de alegaciones se concede tras notificar la propuesta de resolución provisional?
++ Diez días
+- Quince días
+- Veinte días
+- Un mes
+E: Art. 24.4 LGS: se concederá un plazo de 10 días para presentar alegaciones.
+
+P: ¿Puede prescindirse del trámite de audiencia en la concesión?
++ Sí, cuando solo se tengan en cuenta los hechos y alegaciones aducidos por los interesados
+- No, nunca
+- Sí, siempre que lo decida el instructor
+- Solo en las subvenciones nominativas
+E: Art. 24.4 LGS: se podrá prescindir cuando no figuren ni se tengan en cuenta otros hechos ni alegaciones que los aducidos por los interesados; la propuesta provisional será entonces definitiva.
+
+P: ¿Crea la propuesta de resolución derechos a favor del beneficiario propuesto?
++ No, mientras no se le notifique la resolución de concesión
+- Sí, desde que se formula
+- Sí, desde la propuesta provisional
+- Solo si no hay alegaciones
+E: Art. 24.6 LGS: las propuestas de resolución no crean derecho alguno a favor del beneficiario propuesto frente a la Administración.
+
+P: ¿Cuál es el plazo máximo general para resolver y notificar la concesión?
++ Seis meses
+- Tres meses
+- Un año
+- Diez días
+E: Art. 25.4 LGS: no podrá exceder de seis meses, salvo norma con rango de ley o normativa de la UE.
+
+P: ¿Desde cuándo se computa el plazo de resolución en concurrencia competitiva?
++ Desde la publicación de la convocatoria, salvo que esta posponga sus efectos
+- Desde la presentación de cada solicitud
+- Desde la propuesta provisional
+- Desde la aprobación de las bases
+E: Art. 25.4 LGS: se computa a partir de la publicación de la convocatoria, salvo que posponga sus efectos.
+
+P: ¿Qué efecto tiene el vencimiento del plazo sin resolución expresa?
++ Legitima a entender desestimada la solicitud por silencio administrativo
+- La subvención se entiende concedida
+- Se archiva el procedimiento sin efectos
+- Se prorroga el plazo automáticamente
+E: Art. 25.5 LGS: el vencimiento del plazo legitima a los interesados para entender desestimada la solicitud.
+
+P: ¿Cuál de estas subvenciones puede concederse de forma directa?
++ Las previstas nominativamente en los Presupuestos
+- Las convocadas mediante concurrencia competitiva
+- Las que superen 12 millones de euros en todo caso
+- Ninguna, siempre hay concurrencia
+E: Art. 22.2.a) LGS: pueden concederse directamente las previstas nominativamente en los Presupuestos.
+
+P: ¿Qué se entiende por subvención nominativa?
++ Aquella cuya dotación presupuestaria y beneficiario aparecen determinados en los estados de gasto del Presupuesto
+- La que se concede a una persona física
+- La que lleva el nombre del Ministro
+- La concedida por sorteo
+E: Art. 22.2.a) LGS: al menos su dotación presupuestaria y beneficiario deben aparecer determinados en los estados de gasto.
+
+P: ¿Puede concederse directamente una subvención cuyo otorgamiento o cuantía venga impuesto por una norma de rango legal?
++ Sí
+- No
+- Solo si es inferior a 60.000 euros
+- Solo con autorización del Tribunal de Cuentas
+E: Art. 22.2.b) LGS: se conceden directamente las impuestas por una norma de rango legal, que seguirán su propio procedimiento.
+
+P: ¿Qué razones permiten excepcionalmente la concesión directa del art. 22.2.c) LGS?
++ Razones de interés público, social, económico o humanitario que dificulten su convocatoria pública
+- La urgencia de fin de ejercicio
+- La preferencia por un beneficiario conocido
+- El escaso importe de la subvención
+E: Art. 22.2.c) LGS: con carácter excepcional, cuando se acrediten razones de interés público, social, económico o humanitario.
+
+P: ¿Cuál es el instrumento habitual para canalizar las subvenciones nominativas?
++ El convenio
+- El contrato de servicios
+- La orden de bases
+- La convocatoria pública
+E: Art. 28.1 LGS: los convenios serán el instrumento habitual para canalizar las subvenciones nominativas.
+
+P: ¿Cuándo subcontrata un beneficiario a efectos de la LGS?
++ Cuando concierta con terceros la ejecución total o parcial de la actividad subvencionada
+- Cuando compra material para realizar la actividad
+- Cuando contrata personal propio
+- Cuando paga impuestos
+E: Art. 29.1 LGS: concertar con terceros la ejecución de la actividad objeto de la subvención; no lo es contratar los gastos para realizarla por sí mismo.
+
+P: Si las bases no fijan porcentaje, ¿hasta qué porcentaje puede subcontratarse la actividad?
++ Hasta el 50 por ciento del importe de la actividad subvencionada
+- Hasta el 20 por ciento
+- Hasta el 100 por ciento
+- No puede subcontratarse nada
+E: Art. 29.2 LGS: en defecto de previsión, hasta un porcentaje que no exceda del 50 por ciento.
+
+P: ¿Cuándo se exige contrato escrito y autorización previa para la subcontratación?
++ Cuando excede del 20 por ciento del importe de la subvención y supera 60.000 euros
+- Siempre
+- Cuando excede del 50 por ciento
+- Cuando supera 15.000 euros
+E: Art. 29.3 LGS: si la actividad concertada excede del 20% de la subvención y supera 60.000 euros, contrato escrito y autorización previa.
+
+P: ¿Qué implica la resolución de concesión desde el punto de vista presupuestario?
++ El compromiso del gasto correspondiente
+- La aprobación del gasto
+- El reconocimiento de la obligación
+- El pago material
+E: Art. 34.2 LGS: la resolución de concesión conllevará el compromiso del gasto correspondiente.
+
+P: ¿Cuándo se realiza, con carácter general, el pago de la subvención?
++ Previa justificación de la realización de la actividad
+- Antes de la convocatoria
+- En el momento de la solicitud
+- Al cabo de cuatro años
+E: Art. 34.3 LGS: el pago se realizará previa justificación, aunque caben pagos anticipados y a cuenta si lo prevén las bases.
+
+P: ¿Cuál de estas NO es una forma de justificación prevista en el art. 30 LGS?
++ La declaración responsable verbal
+- La cuenta justificativa del gasto realizado
+- La acreditación por módulos
+- La presentación de estados contables
+E: Art. 30.1 LGS: cuenta justificativa, módulos o estados contables, según la normativa reguladora.
+
+P: ¿Qué gastos son subvencionables?
++ Los que respondan de manera indubitada a la naturaleza de la actividad, sean estrictamente necesarios y se realicen en plazo
+- Todos los gastos del beneficiario
+- Solo los gastos de personal
+- Los intereses deudores de cuentas bancarias
+E: Art. 31.1 LGS: gastos que respondan indubitadamente a la naturaleza de la actividad, sean necesarios y se realicen en el plazo.
+
+P: ¿Quién comprueba la adecuada justificación de la subvención?
++ El órgano concedente
+- El beneficiario
+- La BDNS
+- El Consejo de Estado
+E: Art. 32.1 LGS: el órgano concedente comprobará la justificación, la realización de la actividad y el cumplimiento de la finalidad.
+
+P: ¿Qué órgano ejerce el control financiero de las subvenciones de la AGE?
++ La Intervención General de la Administración del Estado
+- El Tribunal Constitucional
+- La Dirección General de Presupuestos
+- La Abogacía del Estado
+E: Art. 44 LGS: el control financiero se ejercerá por la IGAE respecto de beneficiarios y entidades colaboradoras.
+
+P: ¿Cuál de estas es causa de nulidad de la resolución de concesión según el art. 36 LGS?
++ La carencia o insuficiencia de crédito
+- El retraso en la justificación
+- El cambio de domicilio del beneficiario
+- La subcontratación autorizada
+E: Art. 36.1.b) LGS: son causas de nulidad las de la ley de procedimiento y la carencia o insuficiencia de crédito.
+
+P: ¿Cuál de estas es causa de reintegro del art. 37 LGS?
++ Obtener la subvención falseando las condiciones requeridas
+- Justificar en plazo la actividad
+- Recibir un pago anticipado previsto en las bases
+- Solicitar una ampliación de plazo
+E: Art. 37.1.a) LGS: obtención de la subvención falseando las condiciones requeridas u ocultando las que lo hubieran impedido.
+
+P: ¿Es causa de reintegro el incumplimiento total o parcial del objetivo o la actividad?
++ Sí
+- No, solo el incumplimiento total
+- Solo si hay dolo
+- Solo en subvenciones superiores a 60.000 euros
+E: Art. 37.1.b) LGS: incumplimiento total o parcial del objetivo, actividad o proyecto que fundamenta la concesión.
+
+P: ¿Es causa de reintegro la justificación insuficiente?
++ Sí, junto con la falta de justificación
+- No, solo la falta total de justificación
+- Solo si lo pide el beneficiario
+- Solo en concesión directa
+E: Art. 37.1.c) LGS: incumplimiento de la obligación de justificación o la justificación insuficiente.
+
+P: ¿Desde cuándo se exige el interés de demora en el reintegro?
++ Desde el momento del pago de la subvención
+- Desde la notificación del acuerdo de reintegro
+- Desde la concesión
+- Desde la convocatoria
+E: Art. 37.1 LGS: interés de demora desde el pago hasta que se acuerde la procedencia del reintegro o se ingrese, si es anterior.
+
+P: ¿Qué naturaleza tienen las cantidades a reintegrar?
++ Ingresos de Derecho público
+- Deudas civiles
+- Ingresos privados del Estado
+- Créditos laborales
+E: Art. 38.1 LGS: tienen la consideración de ingresos de derecho público, aplicándose la LGP para su cobranza.
+
+P: ¿Cuál es el interés de demora aplicable en materia de subvenciones?
++ El interés legal del dinero incrementado en un 25 por ciento, salvo que la LPGE establezca otro
+- El interés legal sin incremento
+- El euríbor más un punto
+- Un 10 por ciento fijo
+E: Art. 38.2 LGS: interés legal del dinero incrementado en un 25 por ciento, salvo que la LPGE establezca otro diferente.
+
+P: ¿Cuándo prescribe el derecho de la Administración a reconocer o liquidar el reintegro?
++ A los cuatro años
+- A los cinco años
+- Al año
+- A los diez años
+E: Art. 39.1 LGS: prescribirá a los cuatro años el derecho a reconocer o liquidar el reintegro.
+
+P: Con carácter general, ¿desde cuándo se computa la prescripción del reintegro?
++ Desde que venció el plazo para presentar la justificación
+- Desde la convocatoria
+- Desde la solicitud
+- Desde la publicación en la BDNS
+E: Art. 39.2.a) LGS: desde el momento en que venció el plazo para presentar la justificación.
+
+P: ¿Qué órgano es competente para exigir el reintegro?
++ El órgano concedente
+- La Agencia Tributaria en todo caso
+- El Tribunal de Cuentas
+- El órgano colegiado de evaluación
+E: Art. 41.1 LGS: el órgano concedente será el competente para exigir el reintegro.
+
+P: ¿Cuál es el plazo máximo para resolver y notificar el procedimiento de reintegro?
++ Doce meses desde el acuerdo de iniciación
+- Seis meses
+- Tres meses
+- Cuatro años
+E: Art. 42.4 LGS: el plazo máximo será de 12 meses desde la fecha del acuerdo de iniciación.
+
+P: ¿Entre qué cuantías está comprendida la multa fija en materia de subvenciones?
++ Entre 75 y 6.000 euros
+- Entre 300 y 30.000 euros
+- Entre 60 y 600 euros
+- Entre 1.000 y 100.000 euros
+E: Art. 59.2 LGS: la multa fija estará comprendida entre 75 y 6.000 euros.
+
+P: ¿Sobre qué se aplica la sanción pecuniaria proporcional?
++ Sobre la cantidad indebidamente obtenida, aplicada o no justificada
+- Sobre el patrimonio total del beneficiario
+- Sobre el crédito presupuestario total
+- Sobre la facturación anual del beneficiario
+E: Art. 59.2 LGS: se aplicará sobre la cantidad indebidamente obtenida, aplicada o no justificada.
+
+P: ¿En qué plazo prescriben las infracciones en materia de subvenciones?
++ Cuatro años desde su comisión
+- Tres años
+- Seis meses
+- Un año
+E: Art. 65.1 LGS: las infracciones prescribirán en el plazo de cuatro años desde que se cometieron.
+
+P: ¿Quién impone las sanciones en materia de subvenciones de la AGE?
++ Los Ministros o Secretarios de Estado de los departamentos concedentes
+- La IGAE
+- Los jueces de lo contencioso
+- El Tribunal de Cuentas
+E: Art. 66.1 LGS: las sanciones serán acordadas e impuestas por los ministros o secretarios de Estado concedentes.
