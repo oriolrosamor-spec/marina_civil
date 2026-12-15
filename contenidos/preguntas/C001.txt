@@ -1,0 +1,752 @@
+# C001 · Constitución Española de 1978 (test general)
+# Estilo examen: el enunciado cita el artículo; opciones de longitud parecida y distractores tomados de la propia CE.
+# Fuente: Constitución Española (texto consolidado, BOE-A-1978-31229), con las reformas de 1992, 2011, 2024 y 2026.
+
+P: Según la Constitución Española de 1978, ¿en qué fecha la aprobaron las Cortes Generales?
++ El 31 de octubre de 1978
+- El 6 de diciembre de 1978
+- El 27 de diciembre de 1978
+- El 29 de diciembre de 1978
+E: Aprobada por las Cortes el 31 de octubre de 1978, ratificada en referéndum el 6 de diciembre, sancionada por el Rey el 27 de diciembre y publicada en el BOE el 29 de diciembre de 1978.
+
+P: Conforme a la disposición final de la Constitución Española, ¿cuándo entró en vigor?
++ El mismo día de la publicación de su texto oficial en el BOE
+- El día de su sanción por el Rey ante las Cortes Generales
+- A los veinte días de su publicación en el Boletín Oficial
+- El día siguiente a su ratificación en referéndum nacional
+E: Disposición final CE: entra en vigor el día de la publicación de su texto oficial en el BOE (29 de diciembre de 1978).
+
+P: ¿Cuál es la estructura del articulado de la Constitución Española de 1978?
++ 169 artículos en un Título Preliminar y diez Títulos
+- 169 artículos en un Título Preliminar y once Títulos
+- 170 artículos en un Título Preliminar y diez Títulos
+- 168 artículos en un Título Preliminar y nueve Títulos
+E: La CE tiene un Preámbulo, un Título Preliminar, diez Títulos (I a X) y 169 artículos.
+
+P: ¿Qué disposiciones contiene la parte final de la Constitución Española de 1978?
++ 4 adicionales, 9 transitorias, 1 derogatoria y 1 final
+- 4 adicionales, 10 transitorias, 1 derogatoria y 1 final
+- 3 adicionales, 9 transitorias, 1 derogatoria y 2 finales
+- 5 adicionales, 9 transitorias, 2 derogatorias y 1 final
+E: Cuatro disposiciones adicionales, nueve transitorias, una derogatoria y una final.
+
+P: Según el artículo 1.1 de la Constitución, ¿cuáles son los valores superiores del ordenamiento jurídico?
++ La libertad, la justicia, la igualdad y el pluralismo político
+- La libertad, la justicia, la igualdad y la solidaridad territorial
+- La libertad, la seguridad jurídica, la igualdad y el pluralismo político
+- La dignidad, la justicia, la igualdad y el pluralismo político
+E: Art. 1.1 CE.
+
+P: Según el artículo 1, apartados 2 y 3, de la Constitución, ¿dónde reside la soberanía nacional y cuál es la forma política del Estado?
++ En el pueblo español; Monarquía parlamentaria
+- En las Cortes Generales; Monarquía parlamentaria
+- En el pueblo español; Monarquía constitucional
+- En la Nación española; Monarquía constitucional
+E: Art. 1.2 CE: la soberanía nacional reside en el pueblo español; art. 1.3: la forma política es la Monarquía parlamentaria.
+
+P: Según el artículo 2 de la Constitución, ¿en qué se fundamenta esta?
++ En la indisoluble unidad de la Nación española, patria común e indivisible
+- En la libre unión de las nacionalidades y regiones que integran España
+- En el pacto entre el Estado y los territorios históricos con régimen foral
+- En la soberanía compartida del pueblo español y sus comunidades autónomas
+E: Art. 2 CE, que además reconoce el derecho a la autonomía de nacionalidades y regiones y la solidaridad entre ellas.
+
+P: Según el artículo 3.1 de la Constitución, respecto del castellano, todos los españoles tienen:
++ El deber de conocerlo y el derecho a usarlo
+- El derecho a conocerlo y el deber de usarlo
+- El derecho y el deber de conocerlo y usarlo
+- El derecho a conocerlo y a usarlo, sin deber alguno
+E: Art. 3.1 CE.
+
+P: Según el artículo 4.1 de la Constitución, ¿cómo es la bandera de España?
++ Tres franjas horizontales roja, amarilla y roja, la amarilla de doble anchura
+- Tres franjas horizontales roja, amarilla y roja, las tres de igual anchura
+- Tres franjas verticales roja, amarilla y roja, la amarilla de doble anchura
+- Tres franjas horizontales roja, amarilla y roja, la amarilla de triple anchura
+E: Art. 4.1 CE. El art. 5 fija la capital en la villa de Madrid.
+
+P: Según los artículos 6 y 7 de la Constitución, ¿qué se exige a partidos políticos, sindicatos y asociaciones empresariales?
++ Que su estructura interna y funcionamiento sean democráticos
+- Que se inscriban en un registro público con carácter constitutivo
+- Que su creación sea autorizada previamente por el Ministerio del Interior
+- Que su financiación sea exclusivamente pública y fiscalizada por las Cortes
+E: Arts. 6 y 7 CE: creación y actividad libres dentro del respeto a la Constitución y a la ley, y estructura y funcionamiento democráticos.
+
+P: Según el artículo 8.2 de la Constitución, ¿qué norma regula las bases de la organización militar?
++ Una ley orgánica
+- Una ley ordinaria
+- Un real decreto-ley
+- Un real decreto legislativo
+E: Art. 8.2 CE.
+
+P: ¿Cuál de los siguientes principios NO figura en el artículo 9.3 de la Constitución?
++ El principio de eficacia de la Administración
+- La interdicción de la arbitrariedad de los poderes públicos
+- La jerarquía normativa y la publicidad de las normas
+- La responsabilidad de los poderes públicos
+E: El art. 9.3 garantiza legalidad, jerarquía normativa, publicidad, irretroactividad de disposiciones sancionadoras no favorables, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad. La eficacia es un principio de la Administración (art. 103.1).
+
+P: ¿Cuántas reformas ha tenido la Constitución Española hasta 2026 y qué artículos han afectado?
++ Cuatro: arts. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026)
+- Tres: arts. 13.2 (1992), 135 (2011) y 49 (2024)
+- Cuatro: arts. 13.2 (1992), 57.1 (2014), 135 (2011) y 49 (2024)
+- Cinco: arts. 13.2, 49, 57.1, 69.3 y 135
+E: Reformas de 27 de agosto de 1992 (art. 13.2), 27 de septiembre de 2011 (art. 135), 15 de febrero de 2024 (art. 49) y 19 de mayo de 2026 (art. 69.3, BOE-A-2026-10881).
+
+P: Según el artículo 167 de la Constitución, ¿qué mayoría exige inicialmente el procedimiento ordinario de reforma?
++ Tres quintos de cada una de las Cámaras
+- Dos tercios de cada una de las Cámaras
+- Mayoría absoluta de cada una de las Cámaras
+- Dos tercios del Congreso y mayoría absoluta del Senado
+E: Art. 167.1 CE. Si no hay acuerdo, tras una Comisión paritaria, el Congreso puede aprobarla por dos tercios si el Senado votó a favor por mayoría absoluta (art. 167.2).
+
+P: Según el artículo 167.3 de la Constitución, ¿cuándo se somete a referéndum una reforma tramitada por el procedimiento ordinario?
++ Si lo solicita una décima parte de los miembros de cualquiera de las Cámaras en quince días
+- Siempre, una vez aprobada por las Cortes, en el plazo de treinta días
+- Si lo solicita la quinta parte de los Diputados en el plazo de quince días
+- Si lo pide el Gobierno o la mayoría de las Asambleas autonómicas
+E: Art. 167.3 CE: referéndum facultativo a solicitud de una décima parte de los miembros de cualquiera de las Cámaras dentro de los quince días siguientes.
+
+P: Según el artículo 168 de la Constitución, ¿qué partes exigen el procedimiento agravado de reforma?
++ Título Preliminar, Sección 1.ª del Capítulo II del Título I y Título II
+- Título Preliminar, Sección 2.ª del Capítulo II del Título I y Título VIII
+- Título Preliminar, Capítulo III del Título I y Título X
+- Sección 1.ª del Capítulo II del Título I, Título III y Título IX
+E: Art. 168.1 CE: revisión total o parcial que afecte al Título Preliminar, a la Sección 1.ª del Capítulo II del Título I o al Título II.
+
+P: Según el artículo 169 de la Constitución, ¿cuándo no puede iniciarse una reforma constitucional?
++ En tiempo de guerra o de vigencia de los estados de alarma, excepción o sitio
+- Durante la tramitación de una moción de censura o de una cuestión de confianza
+- En tiempo de guerra o durante los seis meses previos a unas elecciones generales
+- Únicamente durante la vigencia de los estados de excepción y de sitio
+E: Art. 169 CE.
+
+P: Según el artículo 10.2 de la Constitución, las normas sobre derechos fundamentales se interpretarán de conformidad con:
++ La Declaración Universal de Derechos Humanos y los tratados sobre esas materias ratificados por España
+- La jurisprudencia del Tribunal Supremo y las leyes orgánicas que desarrollen dichos derechos
+- El Convenio Europeo de Derechos Humanos exclusivamente, por ser el único tratado vinculante
+- Los principios generales del Derecho y la costumbre internacional reconocida por España
+E: Art. 10.2 CE.
+
+P: Según los artículos 11.2 y 12 de la Constitución, ¿cuál es la mayoría de edad y qué se garantiza a los españoles de origen?
++ 18 años; ningún español de origen podrá ser privado de su nacionalidad
+- 18 años; solo podrán perder la nacionalidad por sentencia penal firme
+- 21 años; ningún español de origen podrá ser privado de su nacionalidad
+- 18 años; podrán ser privados de ella por residir diez años en el extranjero
+E: Art. 12 CE (mayoría de edad a los 18 años) y art. 11.2 CE.
+
+P: Según el artículo 13.2 de la Constitución, ¿en qué elecciones pueden los extranjeros ser electores y elegibles?
++ En las municipales, según criterios de reciprocidad fijados por tratado o ley
+- En las municipales y autonómicas, tras cinco años de residencia legal
+- En las municipales y europeas, solo si son nacionales de la Unión Europea
+- En ninguna, pues el artículo 23 se reserva en exclusiva a los españoles
+E: Art. 13.2 CE, reformado en 1992 para permitir también el sufragio pasivo en las municipales.
+
+P: Según el artículo 13.3 de la Constitución, ¿qué delitos quedan excluidos de la extradición?
++ Los delitos políticos, sin que se consideren tales los actos de terrorismo
+- Los delitos políticos y los de terrorismo cuando tengan motivación ideológica
+- Los delitos castigados en el Estado requirente con la pena de muerte
+- Los delitos cometidos en territorio español por nacionales del Estado requirente
+E: Art. 13.3 CE.
+
+P: Según el artículo 14 de la Constitución, ¿qué causas de discriminación prohíbe expresamente?
++ Nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social
+- Nacimiento, raza, sexo, idioma, nacionalidad o cualquier otra condición personal o patrimonial
+- Raza, sexo, religión, ideología, orientación sexual o cualquier otra circunstancia personal o social
+- Nacimiento, raza, sexo, religión, vecindad civil o cualquier otra condición económica o social
+E: Art. 14 CE.
+
+P: Según el artículo 15 de la Constitución, ¿qué salvedad existe a la abolición de la pena de muerte?
++ Lo que dispongan las leyes penales militares para tiempos de guerra
+- Lo que dispongan las leyes penales para el estado de sitio
+- Los delitos de terrorismo con resultado de muerte en tiempo de paz
+- Ninguna, pues fue suprimida por la Ley Orgánica 11/1995
+E: El art. 15 CE salva lo que puedan disponer las leyes penales militares para tiempos de guerra. (La LO 11/1995 la abolió también en ese ámbito, pero el texto constitucional mantiene la salvedad.)
+
+P: Según el artículo 16 de la Constitución, señale la afirmación correcta:
++ Ninguna confesión tendrá carácter estatal y nadie podrá ser obligado a declarar sobre sus creencias
+- La religión católica tendrá carácter oficial y se mantendrá cooperación con las demás confesiones
+- Ninguna confesión tendrá carácter estatal y los poderes públicos no cooperarán con ninguna de ellas
+- Solo podrá obligarse a declarar sobre las creencias en el acceso a la función pública docente
+E: Art. 16.2 y 16.3 CE; los poderes públicos mantendrán relaciones de cooperación con la Iglesia Católica y las demás confesiones.
+
+P: Según el artículo 17.2 de la Constitución, ¿cuál es el plazo máximo de la detención preventiva?
++ 72 horas
+- 48 horas
+- 24 horas
+- 96 horas
+E: Art. 17.2 CE: el tiempo estrictamente necesario y, en todo caso, un máximo de 72 horas.
+
+P: Según el artículo 17.4 de la Constitución, ¿qué procedimiento garantiza la inmediata puesta a disposición judicial de una persona detenida ilegalmente?
++ El procedimiento de habeas corpus
+- El recurso de amparo constitucional
+- El procedimiento preferente y sumario
+- La cuestión de inconstitucionalidad
+E: Art. 17.4 CE.
+
+P: Según el artículo 18.2 de la Constitución, ¿en qué casos cabe la entrada o registro en un domicilio?
++ Con consentimiento del titular, con resolución judicial o en caso de flagrante delito
+- Con consentimiento del titular, con resolución judicial o con orden del Ministerio Fiscal
+- Con resolución judicial, en caso de flagrante delito o con orden del Delegado del Gobierno
+- Únicamente con resolución judicial motivada, incluso en caso de flagrante delito
+E: Art. 18.2 CE.
+
+P: Según el artículo 18.3 de la Constitución, ¿qué excepción admite el secreto de las comunicaciones?
++ La resolución judicial
+- La orden del Ministerio Fiscal
+- La autorización del Ministro del Interior
+- Ninguna, el secreto es absoluto
+E: Art. 18.3 CE. El art. 18.4 añade que la ley limitará el uso de la informática para garantizar el honor y la intimidad.
+
+P: Según el artículo 19 de la Constitución, el derecho a entrar y salir libremente de España no podrá ser limitado por motivos:
++ Políticos o ideológicos
+- Penales o de seguridad
+- Sanitarios o de orden público
+- Económicos o fiscales
+E: Art. 19 CE.
+
+P: Según el artículo 20 de la Constitución, ¿qué régimen tienen la censura previa y el secuestro de publicaciones?
++ Se prohíbe toda censura previa y el secuestro solo puede acordarse por resolución judicial
+- Se prohíbe toda censura previa y el secuestro puede acordarlo la autoridad gubernativa
+- Cabe censura previa en estado de alarma y el secuestro requiere resolución judicial
+- Se prohíbe la censura previa salvo en medios públicos y el secuestro lo acuerda el Fiscal
+E: Art. 20.2 y 20.5 CE.
+
+P: Según el artículo 21 de la Constitución, el derecho de reunión pacífica y sin armas:
++ No necesita autorización previa; en lugares de tránsito público requiere comunicación previa
+- Necesita autorización previa solo cuando se ejerce en lugares de tránsito público
+- No necesita autorización ni comunicación previa en ningún caso, salvo en estado de sitio
+- Requiere comunicación previa siempre que concurran más de veinte personas
+E: Art. 21 CE; las reuniones en lugares de tránsito público y manifestaciones solo pueden prohibirse por alteración del orden público con peligro para personas o bienes.
+
+P: Según el artículo 22 de la Constitución, la inscripción de las asociaciones en un registro:
++ Es a los solos efectos de publicidad
+- Es constitutiva de su personalidad
+- Es necesaria para poder ejercer actividades
+- Requiere informe favorable del Ministerio Fiscal
+E: Art. 22.3 CE. Además, solo pueden disolverse o suspenderse por resolución judicial motivada (22.4) y se prohíben las secretas y paramilitares (22.5).
+
+P: ¿Cuál de las siguientes garantías NO está incluida en el artículo 24.2 de la Constitución?
++ El derecho a la doble instancia en todo procedimiento administrativo
+- El derecho a no declarar contra sí mismo y a no confesarse culpable
+- El derecho al Juez ordinario predeterminado por la ley
+- El derecho a un proceso público sin dilaciones indebidas
+E: Art. 24.2 CE.
+
+P: Según el artículo 25.3 de la Constitución, la Administración civil no podrá imponer sanciones que:
++ Directa o subsidiariamente impliquen privación de libertad
+- Superen la cuantía que fije la ley para cada infracción
+- Supongan la inhabilitación para el ejercicio de cargo público
+- Se impongan sin audiencia previa del Ministerio Fiscal
+E: Art. 25.3 CE. El art. 26 prohíbe los Tribunales de Honor en la Administración civil y las organizaciones profesionales.
+
+P: Según el artículo 26 de la Constitución, ¿qué se prohíbe en el ámbito de la Administración civil y de las organizaciones profesionales?
++ Los Tribunales de Honor
+- Los colegios profesionales
+- La jurisdicción militar
+- Los tribunales consuetudinarios
+E: Art. 26 CE.
+
+P: Según el artículo 27 de la Constitución, la enseñanza básica es:
++ Obligatoria y gratuita
+- Obligatoria y de pago con becas
+- Voluntaria y gratuita
+- Obligatoria solo en centros públicos
+E: Art. 27.4 CE. El art. 27.10 reconoce la autonomía de las Universidades.
+
+P: Según el artículo 28.2 de la Constitución, la ley que regule el derecho de huelga establecerá las garantías para asegurar:
++ El mantenimiento de los servicios esenciales de la comunidad
+- La continuidad de los servicios mínimos fijados por los sindicatos
+- La negociación previa obligatoria con la representación empresarial
+- La prohibición de la huelga en los servicios públicos esenciales
+E: Art. 28.2 CE.
+
+P: Según el artículo 29.2 de la Constitución, ¿cómo pueden ejercer el derecho de petición los miembros de las Fuerzas Armadas?
++ Solo individualmente y con arreglo a su legislación específica
+- Solo colectivamente, a través de sus asociaciones profesionales
+- Individual o colectivamente, previa autorización de sus mandos
+- No pueden ejercerlo mientras permanezcan en servicio activo
+E: Art. 29.2 CE.
+
+P: Según el artículo 31.1 de la Constitución, el sistema tributario se inspira en los principios de:
++ Igualdad y progresividad, sin alcance confiscatorio
+- Igualdad y proporcionalidad, sin alcance confiscatorio
+- Capacidad económica y suficiencia, con tipo único
+- Generalidad y progresividad, con alcance redistributivo
+E: Art. 31.1 CE.
+
+P: Según el artículo 33.3 de la Constitución, nadie podrá ser privado de sus bienes y derechos sino por:
++ Causa justificada de utilidad pública o interés social, con indemnización y conforme a la ley
+- Causa justificada de utilidad pública, con indemnización y previa resolución judicial firme
+- Causa de interés general apreciada por el Gobierno, con indemnización fijada por ley anual
+- Causa justificada de utilidad pública o interés social, sin indemnización si así lo dispone una ley
+E: Art. 33.3 CE.
+
+P: ¿Qué derechos regulan los artículos 35 a 38 de la Constitución, dentro de la Sección 2.ª del Capítulo II del Título I?
++ Trabajo, colegios profesionales, negociación colectiva y libertad de empresa
+- Vivienda, protección de la salud, pensiones y medio ambiente adecuado
+- Honor e intimidad, domicilio, secreto de las comunicaciones y residencia
+- Educación, sindicación, huelga y derecho de petición
+E: Arts. 35 (trabajo), 36 (colegios profesionales), 37 (negociación y conflicto colectivo) y 38 (libertad de empresa) CE.
+
+P: Dentro del Capítulo III del Título I de la Constitución, ¿qué artículos reconocen el derecho a la protección de la salud y a un medio ambiente adecuado?
++ Artículo 43 la salud y artículo 45 el medio ambiente
+- Artículo 41 la salud y artículo 45 el medio ambiente
+- Artículo 43 la salud y artículo 47 el medio ambiente
+- Artículo 45 la salud y artículo 43 el medio ambiente
+E: Art. 43 CE (salud) y art. 45 CE (medio ambiente).
+
+P: Según el artículo 49 de la Constitución, reformado en 2024, las personas con discapacidad ejercen los derechos del Título I:
++ En condiciones de libertad e igualdad reales y efectivas
+- Bajo la tutela y protección especial de los poderes públicos
+- En los términos que establezca la ley de servicios sociales
+- Con las limitaciones derivadas de su grado de discapacidad
+E: Art. 49.1 CE, en la redacción de la Reforma de 15 de febrero de 2024.
+
+P: ¿Qué regulan, respectivamente, los artículos 47, 50 y 51 de la Constitución?
++ Vivienda digna, pensiones en la tercera edad y defensa de consumidores
+- Propiedad privada, Seguridad Social y libertad de empresa
+- Vivienda digna, protección de la familia y patrimonio histórico
+- Medio ambiente, pensiones en la tercera edad y acceso a la cultura
+E: Arts. 47, 50 y 51 CE.
+
+P: Según el artículo 53.1 de la Constitución, el ejercicio de los derechos del Capítulo II del Título I:
++ Solo puede regularse por ley, que respetará su contenido esencial
+- Puede regularse por ley o por reglamento, respetando su contenido esencial
+- Solo puede regularse por ley orgánica aprobada por mayoría de tres quintos
+- Puede regularse por decreto-ley en casos de extraordinaria y urgente necesidad
+E: Art. 53.1 CE: vinculan a todos los poderes públicos y su ejercicio se regula solo por ley.
+
+P: Según el artículo 53.2 de la Constitución, ¿qué derechos gozan del procedimiento preferente y sumario y del recurso de amparo?
++ El artículo 14 y la Sección 1.ª del Capítulo II, y el artículo 30 a efectos de amparo
+- Todos los derechos del Capítulo II del Título I, artículos 14 a 38
+- La Sección 1.ª del Capítulo II, artículos 15 a 29, excluido el artículo 14
+- El artículo 14, la Sección 1.ª y los principios rectores del Capítulo III
+E: Art. 53.2 CE; la objeción de conciencia del art. 30 tiene acceso al recurso de amparo.
+
+P: Según el artículo 53.3 de la Constitución, los principios rectores de la política social y económica:
++ Solo pueden alegarse ante la jurisdicción ordinaria según las leyes que los desarrollen
+- Pueden alegarse directamente ante el Tribunal Constitucional en recurso de amparo
+- Pueden alegarse directamente ante cualquier tribunal sin necesidad de desarrollo legal
+- Carecen de valor jurídico y solo orientan la acción del Gobierno
+E: Art. 53.3 CE: informan la legislación, la práctica judicial y la actuación de los poderes públicos.
+
+P: Según el artículo 54 de la Constitución, el Defensor del Pueblo es:
++ Alto comisionado de las Cortes Generales, designado por estas
+- Alto comisionado del Gobierno, nombrado por el Rey
+- Órgano del Consejo General del Poder Judicial
+- Comisionado del Congreso, elegido por sufragio universal
+E: Art. 54 CE: defiende los derechos del Título I, puede supervisar la Administración y se regula por ley orgánica.
+
+P: Según el artículo 55.1 de la Constitución, ¿en qué estados pueden suspenderse con carácter general determinados derechos?
++ En los estados de excepción y de sitio
+- En los estados de alarma, excepción y sitio
+- Solo en el estado de sitio
+- En los estados de alarma y de excepción
+E: Art. 55.1 CE; el estado de alarma no permite la suspensión general de derechos.
+
+P: Según el artículo 55.1 de la Constitución, ¿qué apartado del artículo 17 no puede suspenderse en el estado de excepción?
++ El apartado 3: derechos del detenido a ser informado, a no declarar y a la asistencia de abogado
+- El apartado 2: plazo máximo de setenta y dos horas de la detención preventiva
+- El apartado 4: procedimiento de habeas corpus ante la detención ilegal
+- El apartado 1: derecho a la libertad y a la seguridad personal
+E: Art. 55.1 CE: se exceptúa el apartado 3 del art. 17 para el supuesto de estado de excepción.
+
+P: ¿Cuál de los siguientes derechos NO puede suspenderse al amparo del artículo 55.1 de la Constitución?
++ La libertad ideológica, religiosa y de culto (art. 16)
+- La inviolabilidad del domicilio (art. 18.2)
+- La libertad de circulación y residencia (art. 19)
+- El derecho de reunión (art. 21)
+E: El art. 55.1 CE enumera como suspendibles los arts. 17, 18.2 y 3, 19, 20.1.a) y d) y 20.5, 21, 28.2 y 37.2.
+
+P: Según el artículo 55.2 de la Constitución, ¿qué derechos pueden suspenderse individualmente en investigaciones sobre bandas armadas o terroristas?
++ Los de los artículos 17.2 y 18.2 y 18.3
+- Los de los artículos 17.3 y 18.1
+- Los de los artículos 19 y 20.1
+- Los de los artículos 21 y 22
+E: Art. 55.2 CE, mediante ley orgánica, con intervención judicial y control parlamentario.
+
+P: Según el artículo 55.2 de la Constitución, ¿qué produce la utilización injustificada o abusiva de esas facultades de suspensión?
++ Responsabilidad penal
+- Responsabilidad disciplinaria
+- Responsabilidad patrimonial del Estado
+- La nulidad de las actuaciones exclusivamente
+E: Art. 55.2 CE, último párrafo.
+
+P: Según el artículo 81.1 de la Constitución, ¿qué norma desarrolla los derechos fundamentales y las libertades públicas?
++ La ley orgánica
+- La ley ordinaria
+- El decreto legislativo
+- El real decreto-ley
+E: Art. 81 CE: la ley orgánica requiere mayoría absoluta del Congreso en votación final sobre el conjunto.
+
+P: Según el artículo 64 de la Constitución, ¿quién refrenda la propuesta y el nombramiento del Presidente del Gobierno?
++ El Presidente del Congreso
+- El Presidente del Senado
+- El Ministro de Justicia
+- El Presidente saliente
+E: Art. 64.1 CE. De los actos del Rey responden las personas que los refrendan (art. 64.2), pues el Rey es inviolable (art. 56.3).
+
+P: Según el artículo 66 de la Constitución, ¿qué funciones corresponden a las Cortes Generales?
++ Potestad legislativa, aprobación de los Presupuestos y control del Gobierno
+- Potestad legislativa, potestad reglamentaria y dirección de la política exterior
+- Aprobación de los Presupuestos, elaboración de estos y control de los tribunales
+- Potestad legislativa, control del Gobierno y nombramiento de todos los jueces
+E: Art. 66.2 CE.
+
+P: Según el artículo 67 de la Constitución, señale la afirmación correcta:
++ Nadie puede ser miembro de las dos Cámaras y los parlamentarios no están ligados por mandato imperativo
+- Se puede ser miembro de ambas Cámaras y los parlamentarios están ligados por el mandato de su partido
+- Nadie puede ser miembro de las dos Cámaras y los parlamentarios están ligados por el mandato de sus electores
+- Se puede acumular el acta de Diputado y la de miembro de una Asamblea autonómica sin limitación
+E: Art. 67.1 y 67.2 CE.
+
+P: Según el artículo 68 de la Constitución, ¿cuántos Diputados componen el Congreso?
++ Un mínimo de 300 y un máximo de 400
+- Un mínimo de 300 y un máximo de 350
+- Un mínimo de 350 y un máximo de 400
+- Un mínimo de 250 y un máximo de 400
+E: Art. 68.1 CE; la LOREG fija 350. La circunscripción es la provincia, y Ceuta y Melilla eligen un Diputado cada una (art. 68.2).
+
+P: Según el artículo 68.6 de la Constitución, ¿en qué plazos se celebran las elecciones y se convoca el Congreso electo?
++ Entre 30 y 60 días desde el fin del mandato; convocatoria en los 25 días siguientes
+- Entre 30 y 60 días desde el fin del mandato; convocatoria en los 15 días siguientes
+- Entre 15 y 45 días desde el fin del mandato; convocatoria en los 25 días siguientes
+- Entre 45 y 90 días desde el fin del mandato; convocatoria en los 30 días siguientes
+E: Art. 68.6 CE.
+
+P: Según el artículo 69.3 de la Constitución, tras la reforma de 2026, ¿cuántos Senadores eligen Ibiza y Formentera?
++ Uno cada una, como circunscripciones separadas
+- Uno entre ambas, como circunscripción conjunta
+- Dos cada una, como el resto de islas menores
+- Tres entre ambas, como una de las islas mayores
+E: Art. 69.3 CE, reformado el 19 de mayo de 2026 (BOE-A-2026-10881); Gran Canaria, Mallorca y Tenerife eligen tres cada una.
+
+P: Según el artículo 69 de la Constitución, ¿cuántos Senadores se eligen en cada provincia y cuántos en Ceuta y en Melilla?
++ Cuatro por provincia y dos en Ceuta y dos en Melilla
+- Cuatro por provincia y uno en Ceuta y uno en Melilla
+- Tres por provincia y dos en Ceuta y dos en Melilla
+- Cinco por provincia y dos en Ceuta y dos en Melilla
+E: Art. 69.2 y 69.4 CE. Las comunidades autónomas designan además uno más otro por cada millón de habitantes (69.5).
+
+P: Según el artículo 71.3 de la Constitución, ¿qué órgano es competente en las causas contra Diputados y Senadores?
++ La Sala de lo Penal del Tribunal Supremo
+- La Sala de lo Penal de la Audiencia Nacional
+- El Tribunal Superior de Justicia de Madrid
+- El Pleno del Tribunal Constitucional
+E: Art. 71.3 CE. Gozan de inviolabilidad por las opiniones en el ejercicio de sus funciones (71.1) e inmunidad (71.2).
+
+P: Según los artículos 73.1 y 78.1 de la Constitución, ¿cuáles son los periodos ordinarios de sesiones y el mínimo de miembros de la Diputación Permanente?
++ Septiembre a diciembre y febrero a junio; 21 miembros
+- Septiembre a diciembre y febrero a junio; 15 miembros
+- Octubre a diciembre y febrero a julio; 21 miembros
+- Septiembre a enero y marzo a junio; 25 miembros
+E: Art. 73.1 y 78.1 CE.
+
+P: Según el artículo 75.3 de la Constitución, ¿qué materia NO puede delegarse en las Comisiones Legislativas Permanentes?
++ Los Presupuestos Generales del Estado
+- Las leyes ordinarias de contratos
+- Las leyes de tráfico y circulación
+- Las leyes de régimen local
+E: Art. 75.3 CE: se exceptúan la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos.
+
+P: Según el artículo 82.2 de la Constitución, ¿qué ley se utiliza para delegar en el Gobierno la elaboración de un texto refundido?
++ Una ley ordinaria
+- Una ley de bases
+- Una ley orgánica
+- Una ley marco
+E: Art. 82.2 CE: ley de bases para textos articulados y ley ordinaria para refundir textos (como el RDLeg 2/2011).
+
+P: Según el artículo 86.2 de la Constitución, ¿en qué plazo debe el Congreso convalidar o derogar un decreto-ley?
++ En los treinta días siguientes a su promulgación
+- En los quince días siguientes a su promulgación
+- En los treinta días siguientes a su publicación en el BOE, junto al Senado
+- En el plazo de dos meses desde su promulgación
+E: Art. 86.2 CE. El decreto-ley no puede afectar a las instituciones básicas del Estado, al Título I, al régimen de las CCAA ni al Derecho electoral general (86.1).
+
+P: Según el artículo 87.3 de la Constitución, ¿cuántas firmas acreditadas exige la iniciativa legislativa popular?
++ No menos de 500.000
+- No menos de 250.000
+- No menos de 750.000
+- No menos de 1.000.000
+E: Art. 87.3 CE: no procede en materias de ley orgánica, tributarias, internacionales ni de prerrogativa de gracia.
+
+P: Según los artículos 90 y 91 de la Constitución, ¿de qué plazos disponen el Senado para vetar o enmendar y el Rey para sancionar las leyes?
++ Senado, dos meses; Rey, quince días
+- Senado, un mes; Rey, quince días
+- Senado, dos meses; Rey, treinta días
+- Senado, tres meses; Rey, diez días
+E: Art. 90.2 CE (veinte días naturales en los proyectos urgentes) y art. 91 CE.
+
+P: Según el artículo 92.2 de la Constitución, ¿quién convoca el referéndum consultivo?
++ El Rey, a propuesta del Presidente del Gobierno, previa autorización del Congreso
+- El Rey, a propuesta del Presidente del Gobierno, previa autorización del Senado
+- El Presidente del Gobierno, previo acuerdo del Consejo de Ministros
+- El Rey, a propuesta del Presidente del Congreso, previa autorización de las Cortes
+E: Art. 92.2 CE.
+
+P: Según el artículo 93 de la Constitución, ¿qué norma autoriza los tratados que atribuyen a una organización internacional competencias derivadas de la Constitución?
++ Una ley orgánica
+- Una ley ordinaria
+- Un acuerdo del Consejo de Ministros
+- Una resolución del Congreso
+E: Art. 93 CE.
+
+P: Según el artículo 95 de la Constitución, ¿qué se exige para celebrar un tratado con estipulaciones contrarias a la Constitución?
++ La previa revisión constitucional
+- La previa autorización por ley orgánica
+- El dictamen favorable del Consejo de Estado
+- Su aprobación por mayoría de tres quintos
+E: Art. 95.1 CE; el Gobierno o cualquiera de las Cámaras pueden requerir al TC para que declare si existe contradicción (95.2).
+
+P: Según el artículo 97 de la Constitución, ¿qué corresponde al Gobierno?
++ La función ejecutiva y la potestad reglamentaria
+- La potestad legislativa y la reglamentaria
+- La función ejecutiva y la potestad jurisdiccional
+- La potestad reglamentaria y el control parlamentario
+E: Art. 97 CE: dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado.
+
+P: Según el artículo 99.3 de la Constitución, si el candidato no obtiene la mayoría absoluta en la primera votación de investidura, ¿qué ocurre?
++ Se vota de nuevo 48 horas después y basta la mayoría simple
+- Se vota de nuevo 24 horas después y basta la mayoría simple
+- Se vota de nuevo 48 horas después y se exige la mayoría absoluta
+- Se vota de nuevo cinco días después y basta la mayoría simple
+E: Art. 99.3 CE.
+
+P: Según el artículo 99.5 de la Constitución, ¿qué ocurre si en dos meses desde la primera votación ningún candidato obtiene la confianza?
++ El Rey disuelve ambas Cámaras y convoca elecciones con el refrendo del Presidente del Congreso
+- El Rey disuelve solo el Congreso y convoca elecciones con el refrendo del Presidente del Gobierno
+- El Rey nombra Presidente al candidato que haya obtenido más votos en la última votación
+- El Gobierno en funciones continúa hasta el final de la legislatura sin necesidad de investidura
+E: Art. 99.5 CE.
+
+P: Según los artículos 100 y 101 de la Constitución, ¿quién nombra a los Ministros y cuándo cesa el Gobierno?
++ El Rey a propuesta del Presidente; cesa tras elecciones, pérdida de confianza, dimisión o muerte del Presidente
+- El Presidente del Gobierno; cesa tras elecciones, pérdida de confianza, dimisión o muerte del Presidente
+- El Rey a propuesta del Congreso; cesa tras elecciones, moción de censura o disolución de las Cámaras
+- El Rey a propuesta del Presidente; cesa solo tras elecciones generales o aprobación de una moción de censura
+E: Arts. 100 y 101 CE; el Gobierno cesante continúa en funciones hasta la toma de posesión del nuevo.
+
+P: Según el artículo 102 de la Constitución, la acusación del Presidente del Gobierno por traición o delito contra la seguridad del Estado exige:
++ Iniciativa de la cuarta parte del Congreso y aprobación por su mayoría absoluta
+- Iniciativa de la décima parte del Congreso y aprobación por su mayoría absoluta
+- Iniciativa de la cuarta parte del Congreso y aprobación por tres quintos de las Cámaras
+- Iniciativa del Fiscal General del Estado y autorización por mayoría absoluta del Senado
+E: Art. 102.2 CE; conoce la Sala de lo Penal del Tribunal Supremo (102.1) y no cabe la prerrogativa de gracia (102.3).
+
+P: Según el artículo 103.1 de la Constitución, ¿con arreglo a qué principios actúa la Administración Pública?
++ Eficacia, jerarquía, descentralización, desconcentración y coordinación
+- Eficacia, legalidad, descentralización, autonomía y coordinación
+- Eficiencia, jerarquía, centralización, desconcentración y cooperación
+- Eficacia, jerarquía, unidad de actuación, dependencia y coordinación
+E: Art. 103.1 CE, con sometimiento pleno a la ley y al Derecho.
+
+P: Según el artículo 107 de la Constitución, el Consejo de Estado es:
++ El supremo órgano consultivo del Gobierno
+- El órgano de gobierno del Poder Judicial
+- El supremo órgano fiscalizador de las cuentas
+- El órgano consultivo de las Cortes Generales
+E: Art. 107 CE. El control de la potestad reglamentaria y de la legalidad administrativa corresponde a los Tribunales (art. 106.1).
+
+P: Según el artículo 112 de la Constitución, ¿qué mayoría se requiere para que se entienda otorgada la cuestión de confianza?
++ Mayoría simple de los Diputados
+- Mayoría absoluta de los Diputados
+- Mayoría de tres quintos del Congreso
+- Mayoría simple de ambas Cámaras
+E: Art. 112 CE.
+
+P: Según el artículo 113 de la Constitución, la moción de censura:
++ La propone al menos la décima parte de los Diputados, incluye un candidato y exige mayoría absoluta
+- La propone al menos la quinta parte de los Diputados, incluye un candidato y exige mayoría simple
+- La propone al menos la décima parte de los Diputados, sin candidato, y exige mayoría absoluta
+- La propone el Senado por mayoría absoluta, incluye un candidato y la vota el Congreso
+E: Art. 113 CE: no puede votarse hasta transcurridos cinco días y, si no se aprueba, sus firmantes no pueden presentar otra en el mismo periodo de sesiones.
+
+P: Según el artículo 115 de la Constitución, ¿cuándo no puede proponerse la disolución de las Cámaras?
++ Cuando esté en trámite una moción de censura, ni antes de un año desde la anterior disolución
+- Cuando esté en trámite una cuestión de confianza, ni antes de dos años desde la anterior disolución
+- Cuando esté en trámite una moción de censura, ni antes de seis meses desde la anterior disolución
+- Durante el primer periodo de sesiones, ni antes de un año desde la anterior disolución
+E: Art. 115.2 y 115.3 CE; se salva el supuesto del art. 99.5.
+
+P: Según el artículo 116 de la Constitución, ¿cómo se declara el estado de alarma y cuál es su duración máxima inicial?
++ Por decreto del Gobierno, por un máximo de quince días, dando cuenta al Congreso
+- Por decreto del Gobierno, por un máximo de treinta días, previa autorización del Congreso
+- Por el Congreso por mayoría absoluta, a propuesta exclusiva del Gobierno, sin plazo máximo
+- Por decreto del Gobierno, por un máximo de quince días, previa autorización del Senado
+E: Art. 116.2 CE; la prórroga requiere autorización del Congreso.
+
+P: Según el artículo 116 de la Constitución, ¿cómo se declara el estado de excepción?
++ Por decreto del Gobierno, previa autorización del Congreso, por un máximo de 30 días prorrogables por otros 30
+- Por decreto del Gobierno, dando cuenta al Congreso, por un máximo de 15 días prorrogables
+- Por el Congreso por mayoría absoluta, a propuesta exclusiva del Gobierno, sin plazo máximo
+- Por decreto del Gobierno, previa autorización del Senado, por un máximo de 60 días
+E: Art. 116.3 CE. El estado de sitio lo declara el Congreso por mayoría absoluta a propuesta exclusiva del Gobierno (116.4).
+
+P: Según el artículo 116.5 de la Constitución, mientras esté declarado alguno de los estados excepcionales:
++ No podrá disolverse el Congreso y las Cámaras quedan convocadas si no están en sesiones
+- Podrá disolverse el Congreso si lo autoriza el Senado por mayoría absoluta
+- No podrá disolverse el Senado, pero sí el Congreso a propuesta del Presidente del Gobierno
+- Las Cámaras quedan suspendidas y sus funciones las asume la Diputación Permanente
+E: Art. 116.5 CE.
+
+P: Según el artículo 117.1 de la Constitución, los Jueces y Magistrados son:
++ Independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley
+- Independientes, inamovibles, irresponsables y sometidos a la ley y a la jurisprudencia
+- Independientes, temporales, responsables y sometidos únicamente al imperio de la ley
+- Imparciales, inamovibles, responsables y sometidos a las instrucciones del CGPJ
+E: Art. 117.1 CE.
+
+P: Según el artículo 117 de la Constitución, ¿qué principio rige la organización y funcionamiento de los Tribunales?
++ El principio de unidad jurisdiccional
+- El principio de jerarquía orgánica
+- El principio de pluralidad de jurisdicciones
+- El principio de dependencia del Ministerio de Justicia
+E: Art. 117.5 CE. La potestad jurisdiccional consiste en juzgar y hacer ejecutar lo juzgado (117.3) y se prohíben los Tribunales de excepción (117.6).
+
+P: Según el artículo 119 de la Constitución, la justicia será gratuita:
++ Cuando así lo disponga la ley y, en todo caso, para quienes acrediten insuficiencia de recursos
+- En todos los procesos penales y, en los demás órdenes, cuando así lo disponga la ley
+- Para todos los españoles en cualquier orden jurisdiccional y en todas las instancias
+- Solo para quienes acrediten insuficiencia de recursos y únicamente en el orden penal
+E: Art. 119 CE. El art. 118 obliga a cumplir las sentencias firmes.
+
+P: Según el artículo 120 de la Constitución, ¿cómo son las sentencias?
++ Siempre motivadas y pronunciadas en audiencia pública
+- Motivadas solo en el orden penal y pronunciadas en audiencia pública
+- Siempre motivadas y notificadas por escrito sin audiencia pública
+- Orales en el orden penal y escritas y motivadas en los demás
+E: Art. 120.3 CE. Las actuaciones son públicas y el procedimiento predominantemente oral, sobre todo en lo criminal.
+
+P: Según el artículo 121 de la Constitución, ¿quién responde de los daños causados por error judicial o funcionamiento anormal de la Administración de Justicia?
++ El Estado, conforme a la ley
+- El juez o magistrado causante del daño
+- El Consejo General del Poder Judicial
+- La comunidad autónoma con competencias en justicia
+E: Art. 121 CE.
+
+P: Según el artículo 122.3 de la Constitución, ¿cómo se compone el Consejo General del Poder Judicial?
++ El Presidente del Tribunal Supremo y veinte miembros nombrados por el Rey por cinco años
+- El Presidente del Tribunal Supremo y doce miembros nombrados por el Rey por cinco años
+- El Ministro de Justicia y veinte miembros nombrados por las Cortes por cuatro años
+- El Presidente del Tribunal Supremo y veinte miembros nombrados por el Rey por nueve años
+E: Art. 122.3 CE: doce entre jueces y magistrados, cuatro a propuesta del Congreso y cuatro del Senado, en ambos casos por tres quintos.
+
+P: Según el artículo 123 de la Constitución, ¿quién propone el nombramiento del Presidente del Tribunal Supremo?
++ El Consejo General del Poder Judicial
+- El Gobierno, oído el Consejo de Estado
+- El Pleno del Tribunal Supremo
+- El Congreso por mayoría de tres quintos
+E: Art. 123.2 CE: lo nombra el Rey a propuesta del CGPJ. El TS es el órgano superior en todos los órdenes, salvo en garantías constitucionales (123.1).
+
+P: Según el artículo 124.2 de la Constitución, el Ministerio Fiscal actúa con arreglo a los principios de:
++ Unidad de actuación y dependencia jerárquica, con sujeción a la legalidad e imparcialidad
+- Independencia, inamovilidad y responsabilidad, con sometimiento único al imperio de la ley
+- Eficacia, jerarquía y coordinación, con sometimiento pleno a la ley y al Derecho
+- Unidad jurisdiccional y exclusividad, con sujeción a la legalidad e imparcialidad
+E: Art. 124.2 CE.
+
+P: Según el artículo 124.4 de la Constitución, ¿cómo se nombra al Fiscal General del Estado?
++ Por el Rey, a propuesta del Gobierno, oído el CGPJ
+- Por el Rey, a propuesta del CGPJ, oído el Gobierno
+- Por el Rey, a propuesta del Congreso, oído el Gobierno
+- Por el Gobierno, a propuesta del Ministro de Justicia
+E: Art. 124.4 CE.
+
+P: Según el artículo 125 de la Constitución, ¿qué forma de participación ciudadana en la Justicia se reconoce?
++ La acción popular y la institución del Jurado
+- La elección popular de los jueces de paz
+- El referéndum sobre las leyes procesales
+- La designación de vocales del CGPJ por sufragio
+E: Art. 125 CE; también los Tribunales consuetudinarios y tradicionales. La policía judicial depende de Jueces, Tribunales y Ministerio Fiscal (art. 126).
+
+P: Según el artículo 127.1 de la Constitución, los Jueces, Magistrados y Fiscales en activo no pueden:
++ Desempeñar otros cargos públicos ni pertenecer a partidos o sindicatos
+- Asociarse profesionalmente ni pertenecer a partidos o sindicatos
+- Pertenecer a sindicatos, aunque sí a partidos políticos sin cargo directivo
+- Desempeñar otros cargos públicos, aunque sí pertenecer a sindicatos
+E: Art. 127.1 CE; la ley regula su asociación profesional.
+
+P: Según el Título IX de la Constitución, ¿cuál es la posición del Tribunal Constitucional?
++ Es el intérprete supremo de la Constitución y no forma parte del Poder Judicial
+- Es la cúspide del Poder Judicial junto con el Tribunal Supremo
+- Es una sala especial del Tribunal Supremo para garantías constitucionales
+- Es un órgano consultivo de las Cortes Generales en materia constitucional
+E: Arts. 159 a 165 CE y LO 2/1979: tiene jurisdicción en todo el territorio y es independiente de los demás órganos constitucionales.
+
+P: Según el artículo 159.1 de la Constitución, ¿cómo se proponen los doce miembros del Tribunal Constitucional?
++ Cuatro el Congreso, cuatro el Senado, dos el Gobierno y dos el CGPJ
+- Cuatro el Congreso, cuatro el Senado, dos el Gobierno y dos el Tribunal Supremo
+- Seis el Congreso, cuatro el Senado y dos el Consejo General del Poder Judicial
+- Cuatro el Congreso, cuatro el Senado, dos el Rey y dos el CGPJ
+E: Art. 159.1 CE; Congreso y Senado por mayoría de tres quintos.
+
+P: Según el artículo 159.2 de la Constitución, ¿qué experiencia exige ser miembro del Tribunal Constitucional?
++ Juristas de reconocida competencia con más de quince años de ejercicio profesional
+- Juristas de reconocida competencia con más de diez años de ejercicio profesional
+- Magistrados del Tribunal Supremo con más de quince años de antigüedad en la carrera
+- Juristas de reconocida competencia con más de veinte años de ejercicio profesional
+E: Art. 159.2 CE: magistrados y fiscales, profesores de Universidad, funcionarios públicos y abogados.
+
+P: Según los artículos 159.3 y 160 de la Constitución, ¿cuál es el mandato de los magistrados y del Presidente del Tribunal Constitucional?
++ Nueve años, renovándose por terceras partes cada tres; el Presidente, tres años
+- Nueve años, renovándose por mitades cada cuatro y medio; el Presidente, tres años
+- Seis años, renovándose por terceras partes cada dos; el Presidente, dos años
+- Nueve años, renovándose por terceras partes cada tres; el Presidente, cinco años
+E: Art. 159.3 CE; el Presidente lo nombra el Rey a propuesta del Pleno (art. 160).
+
+P: Según el artículo 159.4 de la Constitución, ¿con qué es compatible la condición de miembro del Tribunal Constitucional?
++ Con ninguna de las demás opciones
+- Con funciones directivas en un partido político
+- Con el ejercicio activo de la carrera judicial
+- Con actividades profesionales o mercantiles
+E: Art. 159.4 CE: es incompatible con todo mandato representativo, cargos políticos o administrativos, funciones directivas en partidos o sindicatos, carreras judicial y fiscal y actividades profesionales o mercantiles.
+
+P: Según el artículo 161.1 de la Constitución, ¿cuál de estas NO es competencia del Tribunal Constitucional?
++ El recurso de casación en unificación de doctrina
+- El recurso de inconstitucionalidad
+- El recurso de amparo
+- Los conflictos de competencia entre el Estado y las CCAA
+E: Art. 161.1 CE; la casación corresponde al Tribunal Supremo.
+
+P: Según el artículo 161.2 de la Constitución, la impugnación por el Gobierno de disposiciones de las comunidades autónomas:
++ Suspende la disposición, y el Tribunal debe ratificar o levantar la suspensión en cinco meses
+- Suspende la disposición, y el Tribunal debe ratificar o levantar la suspensión en tres meses
+- No suspende la disposición, salvo que el Tribunal lo acuerde en el plazo de cinco meses
+- Suspende la disposición hasta que se dicte sentencia, sin plazo máximo
+E: Art. 161.2 CE.
+
+P: Según el artículo 162.1.a) de la Constitución, ¿quiénes están legitimados para interponer el recurso de inconstitucionalidad?
++ Presidente del Gobierno, Defensor del Pueblo, 50 Diputados, 50 Senadores y órganos de las CCAA
+- Presidente del Gobierno, Ministerio Fiscal, 50 Diputados, 50 Senadores y órganos de las CCAA
+- Presidente del Gobierno, Defensor del Pueblo, 25 Diputados, 25 Senadores y órganos de las CCAA
+- Cualquier persona con interés legítimo, el Defensor del Pueblo y el Ministerio Fiscal
+E: Art. 162.1.a) CE: órganos colegiados ejecutivos de las CCAA y, en su caso, sus Asambleas.
+
+P: Según el artículo 162.1.b) de la Constitución, ¿quiénes están legitimados para interponer el recurso de amparo?
++ Toda persona con interés legítimo, el Defensor del Pueblo y el Ministerio Fiscal
+- Solo los españoles con interés legítimo, el Defensor del Pueblo y el Gobierno
+- Toda persona con interés legítimo, 50 Diputados y 50 Senadores
+- El Presidente del Gobierno, el Defensor del Pueblo y el Ministerio Fiscal
+E: Art. 162.1.b) CE: toda persona natural o jurídica que invoque un interés legítimo.
+
+P: Según el artículo 163 de la Constitución, ¿qué efectos tiene el planteamiento de una cuestión de inconstitucionalidad?
++ En ningún caso suspensivos de la ley
+- Suspensivos de la ley en todo el territorio
+- Suspensivos de la ley durante cinco meses
+- Suspensivos solo en el proceso de origen
+E: Art. 163 CE: la plantea un órgano judicial cuando una norma con rango de ley de la que dependa el fallo pueda ser inconstitucional.
+
+P: Según el artículo 164.1 de la Constitución, ¿desde cuándo tienen valor de cosa juzgada las sentencias del Tribunal Constitucional?
++ Desde el día siguiente al de su publicación, sin que quepa recurso alguno
+- Desde su notificación a las partes, sin que quepa recurso alguno
+- Desde el día siguiente al de su publicación, salvo recurso de súplica
+- Desde los veinte días de su publicación, salvo recurso de aclaración
+E: Art. 164.1 CE: se publican en el BOE con los votos particulares.
+
+P: Según el artículo 164.2 de la Constitución, si se declara inconstitucional solo una parte de una ley, ¿qué ocurre con el resto?
++ Sigue vigente en la parte no afectada, salvo que el fallo disponga otra cosa
+- Queda derogada íntegramente, salvo que el fallo disponga otra cosa
+- Queda suspendida hasta que las Cortes aprueben una nueva redacción
+- Sigue vigente en la parte no afectada durante un plazo máximo de un año
+E: Art. 164.2 CE.

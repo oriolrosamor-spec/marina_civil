@@ -15,6 +15,12 @@ El orden de las opciones se baraja de forma reproducible y la letra correcta
 se reparte por igual entre A, B, C y D.
 
 Uso:  python3 contenidos/preguntas.py C002 C003   |   python3 contenidos/preguntas.py todos
+      python3 contenidos/preguntas.py --revisar C002   (solo informa del sesgo de longitud)
+
+Control de calidad: la respuesta correcta no debe delatarse por ser la más larga.
+Por azar lo sería en torno al 25 % de las preguntas; se avisa por encima del 35 %
+y se listan las preguntas en que la correcta supera en más de un 30 % al distractor
+más largo.
 """
 
 import csv
@@ -26,6 +32,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 FUENTE = RAIZ / "contenidos" / "preguntas"
 BLOQUE = {"C": "comunes", "E": "especificas"}
 LETRAS = "ABCD"
+# Bancos cuyo CSV conserva un nombre propio (la app ya los enlaza así)
+NOMBRE = {"C001": "C001_00_General_Test.csv"}
 
 
 def leer(ruta):
@@ -57,13 +65,36 @@ def leer(ruta):
     return preguntas
 
 
+UMBRAL_SESGO = 0.35   # proporción máxima tolerada de preguntas con la correcta como opción más larga
+UMBRAL_RATIO = 1.30   # la correcta no debe superar en más de un 30 % al distractor más largo
+
+
+def sesgo(preguntas, codigo, detalle=True):
+    """Informa de cuántas veces la correcta es la opción más larga y señala los casos claros."""
+    larga, claras = 0, []
+    for q in preguntas:
+        mayor = max(len(m) for m in q["mal"])
+        if len(q["ok"]) > mayor:
+            larga += 1
+        if len(q["ok"]) > UMBRAL_RATIO * mayor:
+            claras.append(q)
+    prop = larga / len(preguntas) if preguntas else 0
+    aviso = "  ⚠ SESGO" if prop > UMBRAL_SESGO else "  ✓"
+    print(f"{codigo}: la correcta es la más larga en {larga}/{len(preguntas)} ({prop:.0%}); "
+          f"claramente más larga en {len(claras)}{aviso}")
+    if detalle:
+        for q in claras:
+            print(f"   l.{q['linea']}: {q['p'][:90]}")
+    return prop, claras
+
+
 def generar(codigo):
     preguntas = leer(FUENTE / f"{codigo}.txt")
     azar = random.Random(codigo)
     # Letras correctas repartidas por igual y barajadas
     letras = [LETRAS[i % 4] for i in range(len(preguntas))]
     azar.shuffle(letras)
-    destino = RAIZ / "materiales" / BLOQUE[codigo[0]] / "tests" / f"{codigo}_01_Banco_Test.csv"
+    destino = RAIZ / "materiales" / BLOQUE[codigo[0]] / "tests" / NOMBRE.get(codigo, f"{codigo}_01_Banco_Test.csv")
     destino.parent.mkdir(parents=True, exist_ok=True)
     with destino.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, quoting=csv.QUOTE_ALL)
@@ -75,15 +106,21 @@ def generar(codigo):
             opciones.insert(LETRAS.index(letra), q["ok"])
             w.writerow([q["p"], *opciones, letra, q["e"]])
     reparto = {l: letras.count(l) for l in LETRAS}
+    sesgo(preguntas, codigo, detalle=False)
     print(f"{codigo}: {len(preguntas)} preguntas → {destino.relative_to(RAIZ)}  {reparto}")
 
 
 def main():
     args = [a.upper() for a in sys.argv[1:]]
+    revisar = "--REVISAR" in args
+    args = [a for a in args if a != "--REVISAR"]
     if not args or args == ["TODOS"]:
         args = sorted(p.stem for p in FUENTE.glob("*.txt"))
     for codigo in args:
-        generar(codigo)
+        if revisar:
+            sesgo(leer(FUENTE / f"{codigo}.txt"), codigo)
+        else:
+            generar(codigo)
 
 
 if __name__ == "__main__":
