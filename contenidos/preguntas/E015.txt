@@ -1,0 +1,417 @@
+# E015 · Real Decreto 269/2022. Títulos profesionales y de competencia de la Marina Mercante
+# Fuentes: Real Decreto 269/2022, de 12 de abril (BOE-A-2022-6047), texto consolidado.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: Patrón Costero Polivalente en buques de pasaje (2020, 2021, 2022 y 2026, hoy DA 2.ª), continuidad de la competencia (2018, hoy art. 61), Operador Restringido en zona A1 (2024) y Oficial de Máquinas de Primera (2025, art. 19).
+
+P: Conforme al Real Decreto 269/2022, ¿qué norma anterior sobre titulaciones profesionales de la Marina Mercante queda expresamente derogada?
++ El Real Decreto 973/2009, de 12 de junio
+- El Real Decreto 36/2014, de 24 de enero
+- El Real Decreto 1561/1995, de 21 de septiembre
+- El Real Decreto 638/2007, de 18 de mayo
+E: Disposición derogatoria única, letra a). El RD 36/2014 regula los títulos del sector pesquero y sigue vigente.
+
+P: De acuerdo con el Real Decreto 269/2022, ¿cuándo entró en vigor?
++ Al mes de su publicación en el BOE
+- Al día siguiente de su publicación en el BOE
+- A los veinte días de su publicación en el BOE
+- A los seis meses de su publicación en el BOE
+E: Disposición final octava.
+
+P: De acuerdo con el artículo 2 del Real Decreto 269/2022, ¿a cuál de estos buques NO se aplica, salvo disposición expresa?
++ A los buques de pesca
+- A los buques de pasaje
+- A los buques de navegación interior
+- A los buques mercantes de carga
+E: Artículo 2.1: tampoco a recreo sin tripulación profesional ni a buques de madera de construcción primitiva.
+
+P: De acuerdo con el Real Decreto 269/2022, los buques de guerra y los buques auxiliares de la Armada:
++ Quedan fuera de su ámbito de aplicación
+- Se rigen por él en todo lo relativo a titulación
+- Solo lo aplican en navegaciones internacionales
+- Lo aplican mediante convenio con la Capitanía Marítima
+E: Artículo 2.2; también los buques de los Cuerpos y Fuerzas de Seguridad.
+
+P: De acuerdo con el artículo 5 del Real Decreto 269/2022, ¿qué se entiende por buque de pasaje?
++ Un buque mercante que transporte más de doce pasajeros
+- Un buque mercante que transporte más de cincuenta pasajeros
+- Cualquier buque civil que lleve algún pasajero a bordo
+- Un buque mercante de más de 500 GT que transporte pasajeros
+E: Artículo 5.f).
+
+P: De acuerdo con el artículo 5 del Real Decreto 269/2022, las navegaciones próximas a la costa son las realizadas cerca de la costa española hasta un límite de:
++ 60 millas desde la línea de bajamar escorada
+- 12 millas desde las líneas de base rectas
+- 150 millas desde la línea de bajamar escorada
+- 24 millas desde la línea de costa continental
+E: Artículo 5.p).
+
+P: De acuerdo con el artículo 5 del Real Decreto 269/2022, la potencia del buque es la máxima potencia propulsora continua que figura consignada en:
++ El certificado de registro del buque
+- El certificado de arqueo del buque
+- El certificado de navegabilidad del buque
+- El rol de despacho y dotación del buque
+E: Artículo 5.n); el arqueo bruto figura en el certificado de arqueo.
+
+P: De acuerdo con el artículo 6 del Real Decreto 269/2022, el título profesional de la Marina Mercante:
++ Acredita las condiciones de obtención, pero por sí mismo no faculta para ejercer a bordo
+- Faculta por sí mismo para ejercer cualquier cargo a bordo de buques españoles
+- Es un certificado de suficiencia expedido por el Instituto Social de la Marina
+- Es un título académico expedido por un centro universitario o de formación profesional
+E: Artículo 6.d); faculta para el ejercicio a bordo la tarjeta profesional (art. 6.e).
+
+P: De acuerdo con el artículo 7 del Real Decreto 269/2022, ¿en cuántos departamentos se clasifican los títulos y las tarjetas profesionales?
++ Tres: puente y cubierta; máquinas; radioelectrónica y radiocomunicaciones
+- Dos: puente y cubierta, y máquinas, con la radio incluida en el puente
+- Cuatro: puente, máquinas, radiocomunicaciones y fonda o servicios
+- Cinco: puente, máquinas, radio, electrotecnia y servicios portuarios
+E: Artículo 7.
+
+P: De acuerdo con el artículo 8 del Real Decreto 269/2022, ¿a qué departamento pertenece la tarjeta profesional de Oficial Electrotécnico?
++ Departamento de máquinas
+- Departamento de radioelectrónica y radiocomunicaciones
+- Departamento de puente y cubierta
+- Departamento de servicios generales del buque
+E: Artículo 8.2.d).
+
+P: De acuerdo con el artículo 9 del Real Decreto 269/2022, ¿quién realiza o reconoce el reconocimiento médico exigido para obtener una tarjeta profesional?
++ Un facultativo del Instituto Social de la Marina o reconocido por este
+- Un médico del Servicio Nacional de Salud de cualquier comunidad autónoma
+- Un facultativo designado por la empresa naviera que contrate al marino
+- Un médico de la Capitanía Marítima del puerto de matrícula del buque
+E: Artículo 9.2.c): conforme a la regla I/9 del STCW y la sección A-I/9 del Código.
+
+P: De acuerdo con el artículo 9 del Real Decreto 269/2022, para la sola expedición de un título profesional NO es necesario acreditar:
++ La edad mínima ni el certificado médico de aptitud física
+- El título académico correspondiente al título profesional
+- Los certificados de suficiencia obligatorios del departamento
+- La superación de las pruebas de idoneidad que se requieran
+E: Artículo 9.1, que remite a los párrafos b) y c) del apartado 2.
+
+P: De acuerdo con el artículo 11 del Real Decreto 269/2022, ¿qué título de radiocomunicaciones se exige para los títulos del departamento de puente y cubierta?
++ Operador General del SMSSM
+- Operador Restringido del SMSSM
+- Oficial Radioelectrónico de Segunda
+- Ninguno, solo se exige en el departamento de radio
+E: Artículo 11.e); además, formación sanitaria específica avanzada.
+
+P: De acuerdo con el Real Decreto 269/2022, ¿qué formación sanitaria se exige para los títulos del departamento de máquinas?
++ Formación sanitaria específica inicial
+- Formación sanitaria específica avanzada
+- Ninguna formación sanitaria específica
+- Curso de médico a bordo de buques de pasaje
+E: Artículo 17.d); en puente y cubierta se exige la avanzada (art. 11.d).
+
+P: De acuerdo con el artículo 12 del Real Decreto 269/2022, ¿qué periodo de embarco se exige para la tarjeta profesional de Capitán de la Marina Mercante?
++ 36 meses como oficial de puente, o 24 si 12 de ellos son de capitán o primer oficial
+- 24 meses como oficial de puente, o 12 si son todos de capitán o primer oficial
+- 48 meses como oficial de puente, sin posibilidad de reducción alguna
+- 12 meses como primer oficial en buques de cualquier arqueo bruto
+E: Artículo 12.2.c): en buques mercantes de arqueo bruto igual o superior a 500.
+
+P: De acuerdo con el artículo 14 del Real Decreto 269/2022, ¿qué periodo de embarco como alumno se exige para la tarjeta de Piloto de Segunda Clase?
++ 12 meses como alumno de puente y cubierta
+- 6 meses como alumno de puente y cubierta
+- 18 meses como alumno de puente y cubierta
+- 24 meses como alumno de puente y cubierta
+E: Artículo 14.2.c), con cometidos de guardia de navegación; además, 18 años y prueba de idoneidad.
+
+P: De acuerdo con el artículo 14 del Real Decreto 269/2022, el Piloto de Segunda Clase puede ejercer como capitán de buques de arqueo bruto inferior a 500 en navegaciones próximas a la costa si:
++ Ha cumplido 20 años y acredita 12 meses de embarco como oficial de puente
+- Ha cumplido 18 años y supera un curso de capitán de la Capitanía Marítima
+- Ha cumplido 25 años y acredita 36 meses de embarco como oficial de puente
+- No puede ejercer como capitán en ningún caso con esa tarjeta profesional
+E: Artículo 14.3.b).
+
+P: De acuerdo con el artículo 15 del Real Decreto 269/2022, ¿cuántos pasajeros como máximo puede llevar el Patrón de Altura que ejerza como capitán en navegaciones próximas a la costa?
++ 350 pasajeros
+- 150 pasajeros
+- 250 pasajeros
+- 500 pasajeros
+E: Artículo 15.3.b): buques inferiores a 500 GT, con 12 meses como oficial.
+
+P: De acuerdo con el artículo 16 del Real Decreto 269/2022, el Patrón de Litoral puede ejercer como oficial de puente y cubierta en buques civiles de arqueo bruto inferior a:
++ 1.600
+- 500
+- 3.000
+- 200
+E: Artículo 16.3.a); como capitán, <200 GT y 250 pasajeros con 12 meses de oficial.
+
+P: De acuerdo con el artículo 18 del Real Decreto 269/2022, los periodos de embarco para la tarjeta de Jefe de Máquinas deben realizarse en buques mercantes de potencia igual o superior a:
++ 750 kW
+- 3.000 kW
+- 350 kW
+- 1.500 kW
+E: Artículo 18.2.c): 36 meses como oficial, o 24 con 12 de jefe o primer oficial.
+
+P: Conforme al artículo 19 del Real Decreto 269/2022, los requisitos específicos para obtener la tarjeta profesional de Oficial de Máquinas de Primera Clase son, entre otros:
++ El título académico de Jefe de Máquinas, 12 meses en buques de 750 kW o más y una prueba
+- El título académico de Jefe de Máquinas y 12 meses de embarco en buques de 350 kW o más
+- Haber ejercido como oficial de máquinas 6 meses desde la emisión de la tarjeta de Oficial
+- Haber ejercido 12 meses como oficial de máquinas en cualquier buque civil de cualquier potencia
+E: Artículo 19.2.b).2.º (pregunta de 2025): la prueba de idoneidad es conforme a la sección A-III/2.
+
+P: De acuerdo con el artículo 20 del Real Decreto 269/2022, ¿qué formación práctica se exige para la tarjeta de Oficial de Máquinas de Segunda Clase?
++ 9 meses de embarco como alumno y 3 meses de formación en taller
+- 12 meses de embarco como alumno, sin formación de taller
+- 6 meses de embarco como alumno y 6 meses de formación en taller
+- 3 meses de embarco como alumno y 9 meses de formación en taller
+E: Artículo 20.2.c): embarco en buques de potencia igual o superior a 750 kW.
+
+P: De acuerdo con el artículo 20 del Real Decreto 269/2022, el Oficial de Máquinas de Segunda Clase puede ejercer como jefe de máquinas en buques de potencia:
++ Inferior a 750 kW
+- Inferior a 3.000 kW
+- Inferior a 1.400 kW
+- Sin limitación de potencia
+E: Artículo 20.3.a); como oficial de máquinas, sin limitación de potencia.
+
+P: De acuerdo con el artículo 21 del Real Decreto 269/2022, la tarjeta de Oficial Electrotécnico faculta para ejercer como oficial electrotécnico en buques civiles:
++ Sin limitación de potencia
+- De potencia inferior a 3.000 kW
+- De potencia inferior a 750 kW
+- Solo de pasaje de transbordo rodado
+E: Artículo 21.3; la tarjeta se expide conforme a la regla III/6.
+
+P: De acuerdo con el artículo 23 del Real Decreto 269/2022, ¿hasta qué potencia puede ejercer como jefe de máquinas el Mecánico Naval con 36 meses de embarco como oficial?
++ 1.400 kW
+- 3.000 kW
+- 6.000 kW
+- 750 kW
+E: Artículo 23.3.d).
+
+P: De acuerdo con el artículo 25 del Real Decreto 269/2022, ¿qué se exige para la tarjeta de Oficial Radioelectrónico de Primera Clase, además del título académico?
++ Haber ejercido 12 meses como Oficial Radioelectrónico de Segunda
+- Haber ejercido 6 meses como Operador General del SMSSM a bordo
+- Haber realizado 24 meses de prácticas en estaciones costeras
+- Haber superado un examen ante la Secretaría de Estado de Telecomunicaciones
+E: Artículo 25.2.b).
+
+P: De acuerdo con el Real Decreto 269/2022, ¿en qué zona marítima, de las definidas en el capítulo IV del Convenio SOLAS, puede ejercer un Operador Restringido del SMSSM?
++ A1
+- A1 y A2
+- A3
+- A4
+E: Artículo 28.3 (pregunta de 2024); el Operador General puede ejercer en cualquier zona (art. 27.3).
+
+P: De acuerdo con el artículo 26 del Real Decreto 269/2022, el Oficial Radioelectrónico de Segunda Clase puede ser responsable del mantenimiento en la mar de los equipos radioelectrónicos, salvo en los buques que naveguen por:
++ La zona marítima A4
+- La zona marítima A1
+- Las zonas marítimas A1 y A2
+- Aguas interiores marítimas
+E: Artículo 26.3.a).
+
+P: De acuerdo con el artículo 37 del Real Decreto 269/2022, ¿qué parte del periodo de embarco puede aprobar el Director General en buques de navegación interior?
++ Hasta la mitad del total requerido
+- Hasta la cuarta parte del total requerido
+- La totalidad del periodo requerido
+- Ninguna parte del periodo requerido
+E: Artículo 37.2, mediante resolución.
+
+P: De acuerdo con el artículo 39 del Real Decreto 269/2022, ¿cuántos meses continuados con el buque atracado, fondeado o sin navegar se admiten como periodo de embarco?
++ No más de 2 meses continuados
+- No más de 6 meses continuados
+- No más de 1 mes continuado
+- Ninguno, debe ser siempre navegando
+E: Artículo 39.1; con turnos en tierra sin desenrolar se admite como máximo el 50 % (art. 39.2).
+
+P: De acuerdo con el artículo 41 del Real Decreto 269/2022, los periodos de embarco dejan de ser válidos para expedir o revalidar un título cuando han transcurrido:
++ 5 años desde su finalización
+- 3 años desde su finalización
+- 10 años desde su finalización
+- 2 años desde su finalización
+E: Artículo 41.1.
+
+P: De acuerdo con el artículo 42 del Real Decreto 269/2022, ¿cuál de estos documentos se requiere para embarcar como alumno?
++ El Documento de Identidad del Marino y la Libreta de Navegación Marítima
+- El título profesional del departamento al que aspira el alumno
+- La tarjeta profesional de Operador General del SMSSM en vigor
+- Un certificado de buena conducta expedido por la Capitanía Marítima
+E: Artículo 42: además, formación básica, certificado médico, certificado de alumno y seguro de accidentes.
+
+P: De acuerdo con el artículo 42 del Real Decreto 269/2022, en el seguro de accidentes del alumno embarcado, ¿quién figura como tomador del seguro?
++ El naviero
+- El propio alumno
+- El centro docente
+- El capitán del buque
+E: Artículo 42.e): el alumno es el asegurado; cubre 36.065 € por fallecimiento y 42.075 € por incapacidad permanente.
+
+P: De acuerdo con el artículo 44 del Real Decreto 269/2022, los alumnos embarcados:
++ Tienen la consideración de oficiales, pero no forman parte de la dotación mínima
+- Tienen la consideración de marineros y forman parte de la dotación mínima
+- Tienen la consideración de pasajeros a efectos de la seguridad del buque
+- Tienen la consideración de oficiales y forman parte de la dotación mínima
+E: Artículo 44: figuran como «oficial alumno de puente y cubierta», «de máquinas», etc.
+
+P: De acuerdo con el artículo 45 del Real Decreto 269/2022, en una situación de emergencia, real o simulada, el alumno:
++ Se pone a las órdenes del capitán o del oficial designado, sin responsabilidad propia
+- Asume las funciones del oficial de guardia al que está asignado en ese momento
+- Debe dirigirse a su puesto de reunión como un pasajero más, sin ningún cometido
+- Asume la dirección del equipo de emergencia de su departamento del buque
+E: Artículo 45.3; el oficial designado debe formar parte de la dotación mínima.
+
+P: De acuerdo con el artículo 47 del Real Decreto 269/2022, se entiende por guardia de navegación el tiempo ejercido como oficial responsable de la guardia durante por lo menos:
++ Ocho horas de cada veinticuatro horas
+- Doce horas de cada veinticuatro horas
+- Cuatro horas de cada veinticuatro horas
+- Seis horas de cada veinticuatro horas
+E: Artículo 47.1; igual para las guardias de máquinas y radioelectrónica.
+
+P: De acuerdo con el artículo 54 del Real Decreto 269/2022, ¿con qué frecuencia mínima se convocan las pruebas de idoneidad?
++ Al menos dos veces al año
+- Al menos una vez al año
+- Al menos tres veces al año
+- Al menos cuatro veces al año
+E: Artículo 54, por resolución del Director General de la Marina Mercante.
+
+P: De acuerdo con el artículo 56 del Real Decreto 269/2022, ¿qué consecuencia tiene la calificación de no apto en dos ocasiones en la prueba de idoneidad?
++ Realizar un periodo de embarco o de taller antes de una nueva prueba
+- La pérdida definitiva del derecho a presentarse a nuevas pruebas
+- Esperar cinco años antes de volver a presentarse a la prueba
+- Repetir la totalidad de los estudios del título académico
+E: Artículo 56.4.
+
+P: De acuerdo con el artículo 58 del Real Decreto 269/2022, el derecho a solicitar la admisión a las pruebas de idoneidad prescribe a los:
++ 5 años desde que se completó el periodo de embarco exigible
+- 3 años desde que se completó el periodo de embarco exigible
+- 10 años desde la obtención del título académico necesario
+- 2 años desde la primera calificación como no apto en la prueba
+E: Artículo 58.1; un nuevo embarco iniciado en 3 meses tras un no apto interrumpe el plazo.
+
+P: De acuerdo con el artículo 59 del Real Decreto 269/2022, ¿con qué validez general se expiden las tarjetas profesionales?
++ 5 años, salvo que su normativa específica disponga un plazo menor
+- 10 años, salvo que su normativa específica disponga un plazo menor
+- Indefinida, mientras el titular conserve la aptitud física
+- 2 años, renovables por periodos iguales sin limitación alguna
+E: Artículo 59.3; los títulos profesionales no tienen caducidad (art. 59.4).
+
+P: De acuerdo con el artículo 61 del Real Decreto 269/2022, ¿con qué antelación a su caducidad puede solicitarse la revalidación de una tarjeta profesional?
++ 6 meses
+- 3 meses
+- 12 meses
+- 1 mes
+E: Artículo 61.2.
+
+P: De acuerdo con el artículo 61 del Real Decreto 269/2022, ¿cuál de estas formas permite demostrar el mantenimiento de la competencia para revalidar una tarjeta profesional?
++ Superar una prueba o un curso de formación aprobados por el Director General de la Marina Mercante
+- Superar una prueba o un curso reconocidos por la DGMM o por cualquier otra Administración marítima
+- Haber trabajado 12 meses en una empresa del sector marítimo durante el último año natural
+- Haber embarcado 10 meses en los 5 años precedentes, o 2 meses en el año previo a la revalidación
+E: Artículo 61.3.c).2.ª (pregunta de 2018, entonces bajo el RD 973/2009).
+
+P: De acuerdo con el artículo 61 del Real Decreto 269/2022, ¿qué periodo de embarco permite revalidar una tarjeta profesional?
++ 12 meses en los 5 años anteriores, o 3 meses en los 6 meses previos a la solicitud
+- 6 meses en los 5 años anteriores, o 1 mes en los 3 meses previos a la solicitud
+- 24 meses en los 5 años anteriores, sin alternativa de embarco reciente
+- 3 meses en los 5 años anteriores, en cualquier cargo de cualquier buque
+E: Artículo 61.3.c).1.ª; también caben 24 meses de funciones equivalentes (3.ª).
+
+P: De acuerdo con el artículo 64 del Real Decreto 269/2022, si el certificado médico declara al marino «apto con restricciones», la tarjeta profesional:
++ Se expedirá o revalidará con expresión de esas restricciones
+- Se denegará hasta que se obtenga un certificado sin restricciones
+- Se expedirá sin restricciones, porque el certificado es favorable
+- Se expedirá solo para buques de navegación interior en todo caso
+E: Artículo 64.2; con «no apto» se deniega (art. 64.1).
+
+P: De acuerdo con el artículo 67 del Real Decreto 269/2022, el reconocimiento de títulos extranjeros que faculten para cargos con nivel de gestión exige, además:
++ Superar un curso o una prueba sobre legislación marítima española
+- Haber embarcado 12 meses en buques de pabellón español
+- Haber obtenido la nacionalidad española o de la Unión Europea
+- Superar un examen de idioma español ante la Capitanía Marítima
+E: Artículo 67.3.
+
+P: De acuerdo con el artículo 68 del Real Decreto 269/2022, ¿por cuánto tiempo puede autorizarse provisionalmente a ejercer mientras se tramita el reconocimiento de un título?
++ Un máximo de 3 meses
+- Un máximo de 6 meses
+- Un máximo de 1 mes
+- Un máximo de 12 meses
+E: Artículo 68.3, si hay razones de urgencia inaplazable y la documentación es completa.
+
+P: De acuerdo con el Real Decreto 269/2022, ¿cómo se reconocen los títulos de competencia de capitanes y oficiales expedidos por Estados de la Unión Europea o del Espacio Económico Europeo?
++ Directamente, con independencia de la nacionalidad del marino
+- Tras un acuerdo bilateral con la Administración de cada Estado
+- Tras un examen completo de las competencias del Código STCW
+- Solo si el marino tiene nacionalidad española o comunitaria
+E: Artículo 69. Los terceros países deben figurar en la lista de la Comisión y tener acuerdo con la DGMM (art. 70).
+
+P: De acuerdo con el artículo 77 del Real Decreto 269/2022, los sistemas de calidad de los centros de formación y de la DGMM se someten a una auditoría independiente y externa a intervalos no superiores a:
++ Cinco años
+- Tres años
+- Dos años
+- Diez años
+E: Artículo 77.1, conforme a la regla I/8 del Convenio STCW.
+
+P: De acuerdo con el artículo 81 del Real Decreto 269/2022, la política escrita sobre alcohol y drogas incluirá como mínimo la prohibición de consumir alcohol:
++ En las cuatro horas anteriores a prestar servicio
+- En las ocho horas anteriores a prestar servicio
+- En las doce horas anteriores a prestar servicio
+- En las dos horas anteriores a prestar servicio
+E: Artículo 81.2; el límite es de 0,05 % en sangre o 0,25 mg/l en aliento (art. 86.3).
+
+P: De acuerdo con el Real Decreto 269/2022, ¿qué infracción comete el capitán o patrón que supera el límite de alcohol establecido en el artículo 86.3?
++ Infracción muy grave
+- Infracción grave
+- Infracción leve
+- Ninguna, solo el resto de la dotación
+E: Artículo 104; para el resto de la dotación es infracción grave (art. 103.1).
+
+P: De acuerdo con el artículo 88 del Real Decreto 269/2022, ¿a quién corresponde declarar el inglés como idioma de trabajo en un buque español?
++ Exclusivamente al capitán, a propuesta del naviero
+- Al naviero, previa autorización de la Capitanía Marítima
+- A la Dirección General de la Marina Mercante, por resolución
+- Al primer oficial de puente, como oficial designado
+E: Artículo 88.2; se anota en el Cuaderno de Bitácora, el Cuaderno de Máquinas y el Diario de Navegación.
+
+P: De acuerdo con el artículo 88 del Real Decreto 269/2022, aunque el idioma de trabajo sea el inglés, ¿qué documento se redactará siempre en español?
++ El Diario de Navegación
+- El plan de protección del buque
+- Las listas de comprobación del puente
+- El manual de gestión de la seguridad
+E: Artículo 88.3: también el Cuaderno de Máquinas y el Rol de Despacho y Dotación.
+
+P: De acuerdo con el artículo 91 del Real Decreto 269/2022, el Patrón Portuario puede ejercer como patrón en buques de arqueo bruto inferior a 100 sin alejarse más de:
++ 3 millas del puerto, embarcadero, playa o bahía de salida
+- 12 millas del puerto, embarcadero, playa o bahía de salida
+- 1 milla del puerto, embarcadero, playa o bahía de salida
+- 6 millas del puerto, embarcadero, playa o bahía de salida
+E: Artículo 91.4.a): con un máximo de 150 pasajeros.
+
+P: De acuerdo con el artículo 94 del Real Decreto 269/2022, ¿qué validez tiene el certificado de Patrón Profesional de Instalaciones y Dársenas Portuarias?
++ 10 años
+- 5 años
+- 3 años
+- Indefinida
+E: Artículo 94.1: lo expiden las capitanías marítimas.
+
+P: De acuerdo con la disposición adicional primera del Real Decreto 269/2022, el Marinero de Primera de Puente puede ejercer el mando de buques civiles de eslora igual o inferior a:
++ 10 metros, con hasta doce pasajeros y en aguas interiores
+- 15 metros, con hasta doce pasajeros y en el mar territorial
+- 12 metros, con hasta cincuenta pasajeros en aguas interiores
+- 24 metros, sin pasajeros y dentro de las 12 millas de la costa
+E: DA 1.ª.1; el Marinero de Primera de Máquinas puede ser jefe de máquinas ≤150 kW en el mar territorial.
+
+P: Conforme al Real Decreto 269/2022, ¿está autorizado un Patrón Costero Polivalente para ejercer el gobierno de un buque de pasaje?
++ Sí, si lo autoriza la Capitanía Marítima, hasta un máximo de 150 pasajeros
+- Sí, hasta 500 pasajeros, solo en navegaciones íntegramente en aguas interiores
+- Sí, si un informe del ISM acredita que no hay capitanes demandantes de empleo
+- No, en ningún caso, porque su tarjeta es del sector pesquero
+E: Disposición adicional segunda (preguntas de 2020, 2021, 2022 y 2026).
+
+P: De acuerdo con la disposición adicional segunda del Real Decreto 269/2022, el Patrón Costero Polivalente autorizado puede gobernar buques mercantes de eslora inferior a 24 m y potencia igual o inferior a:
++ 400 kW, en aguas interiores marítimas españolas
+- 750 kW, en navegaciones próximas a la costa
+- 100 kW, en aguas interiores marítimas españolas
+- 1.000 kW, dentro del mar territorial español
+E: DA 2.ª.1.a); el Patrón Local de Pesca: ≤12 m y ≤100 kW.
+
+P: De acuerdo con la disposición adicional segunda del Real Decreto 269/2022, ¿qué validez máxima tiene la autorización al Patrón Costero Polivalente?
++ 5 años
+- 2 años
+- 10 años
+- 1 año
+E: DA 2.ª.3; para buques de pasaje debe tener además el certificado de la regla V/2 del STCW.
+
+P: De acuerdo con la disposición adicional sexta del Real Decreto 269/2022, el Documento de Identidad del Marino se expide a los españoles conforme a:
++ El Convenio n.º 185 de la OIT
+- El Convenio STCW de la OMI
+- El Convenio de Schengen
+- El Convenio FAL de la OMI
+E: DA 6.ª; lo expide la DGMM o sus órganos periféricos.

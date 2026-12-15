@@ -35,5 +35,8 @@
   {"titulo": "Enmiendas de 2021 al Código de Formación (alta tensión)", "boe": "BOE-A-2023-1600", "alcance": "A-I/1, A-III/1, A-III/6", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-1600"},
   {"titulo": "Enmiendas de 2023 al Código de Formación (títulos electrónicos)", "boe": "BOE-A-2026-8417", "alcance": "Sección A-I/2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8417"},
   {"titulo": "Enmiendas de 2024 al Código de Formación (violencia y acoso)", "boe": "BOE-A-2026-8419", "alcance": "Cuadro A-VI/1-4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8419"}
+ ],
+ "E015": [
+  {"titulo": "Real Decreto 269/2022, de 12 de abril, por el que se regulan los títulos profesionales y de competencia de la Marina Mercante", "boe": "BOE-A-2022-6047", "alcance": "Texto consolidado completo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-6047"}
  ]
 }
