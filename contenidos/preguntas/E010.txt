@@ -2,7 +2,7 @@
 # Fuentes: TRLPEMM, Real Decreto Legislativo 2/2011 (texto consolidado, BOE-A-2011-16467), arts. 264 y 267 a 277; Real Decreto 175/2026, de 4 de marzo (BOE-A-2026-5309).
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # Incluye las cuestiones preguntadas por el Tribunal: art. 271 (2017, 2018 y 2021) y art. 269 (2020). No repite las preguntas de E005 sobre los arts. 264, 267.1, 271.1, 273 y 275.2.
-# El texto del Plan Nacional de Servicios Especiales de Salvamento 2025-2027 no está publicado en el BOE: el Plan se pregunta solo por su régimen legal (art. 264 TRLPEMM) y por el RD 175/2026.
+# Plan Nacional de Servicios Especiales de Salvamento 2025-2027: texto del Ministerio de Transportes y Movilidad Sostenible (septiembre de 2024).
 
 P: De acuerdo con el artículo 264.2 del TRLPEMM, ¿qué deben hacer los planes de salvamento marítimo que aprueben las Comunidades Autónomas competentes?
 + Acomodarse a las directrices sobre movilización y coordinación de recursos del Plan Nacional
@@ -395,3 +395,116 @@ P: De acuerdo con el Real Decreto 175/2026, ¿qué operaciones de salvamento sig
 - Las que se produzcan en aguas interiores de los puertos autonómicos del País Vasco, en exclusiva
 - Ninguna, porque todas las operaciones en aguas territoriales vascas pasan a la Comunidad Autónoma
 E: RD 175/2026, anexo C).f).
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿qué superficie abarca la zona de responsabilidad SAR española?
++ Unos 1,5 millones de km², tres veces el territorio nacional
+- Unos 500.000 km², igual que el territorio nacional
+- Unos 3 millones de km², seis veces el territorio nacional
+- Unos 1,5 millones de km², el doble del territorio nacional
+E: Plan 2025-2027, apartado 2.2: la zona se divide en Atlántico, Estrecho, Mediterráneo y Canarias.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿en cuántas zonas se divide la zona SAR española?
++ En cuatro: Atlántico, Estrecho, Mediterráneo y Canarias
+- En tres: Atlántico, Mediterráneo y Canarias
+- En cinco: Cantábrico, Atlántico, Estrecho, Mediterráneo y Canarias
+- En dos: Península y Canarias
+E: Plan 2025-2027, apartado 2.2.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿cuántos Centros de Coordinación de Salvamento tiene el Ministerio de Transportes?
++ 20, de ellos 19 en la costa y el Centro Nacional en Madrid
+- 30, uno en cada Capitanía Marítima del litoral
+- 11, uno en cada base de helicópteros de salvamento
+- 45, uno por cada estación costera de radio
+E: Plan 2025-2027, apartado 2.3. El Centro Nacional coordina los periféricos y enlaza con los centros internacionales.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿qué Centros de Coordinación de Salvamento supervisan además los Dispositivos de Separación de Tráfico?
++ Finisterre, Tarifa y Almería
+- A Coruña, Las Palmas y Valencia
+- Bilbao, Barcelona y Tenerife
+- Madrid, Cádiz y Cartagena
+E: Plan 2025-2027: dispositivos de Finisterre, Estrecho y Cabo de Gata. A Coruña, Las Palmas y Valencia son los Centros de Comunicaciones Radiomarítimas.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿dónde están los tres Centros de Comunicaciones Radiomarítimas?
++ En A Coruña, Las Palmas y Valencia
+- En Finisterre, Tarifa y Almería
+- En Madrid, Bilbao y Barcelona
+- En Gijón, Cádiz y Palma
+E: Plan 2025-2027: garantizan la escucha permanente 24 horas y trasladan las alertas a los CCS.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿qué cobertura mínima debe dar la red de estaciones costeras en la zona A1?
++ Cobertura VHF en una franja de al menos 35 millas desde la costa
+- Cobertura MF en una franja de al menos 150 millas desde la costa
+- Cobertura HF más allá de las 150 millas desde la costa
+- Cobertura VHF en una franja de al menos 12 millas desde la costa
+E: Plan 2025-2027: A1 VHF (35 millas), A2 MF (150 millas) y A3 HF (más de 150 millas).
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿qué unidades marítimas integran la flota del Ministerio de Transportes?
++ 5 buques polivalentes, 9 remolcadores, 55 Salvamares y 5 Guardamares
+- 9 buques polivalentes, 5 remolcadores, 55 Salvamares y 11 Guardamares
+- 5 buques polivalentes, 11 remolcadores, 44 Salvamares y 9 Guardamares
+- 3 buques polivalentes, 9 remolcadores, 45 Salvamares y 6 Guardamares
+E: Plan 2025-2027, apartado 2.3; se completan con 11 bases de helicópteros y 3 aviones.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿qué medios aéreos tiene el Ministerio de Transportes para el salvamento marítimo?
++ 11 bases de helicópteros y 3 aviones CN 235-300
+- 9 bases de helicópteros y 5 aviones CN 235-300
+- 6 bases de helicópteros y 3 aviones de extinción
+- 20 bases de helicópteros y 2 aviones de patrulla
+E: Plan 2025-2027: SASEMAR es propietaria de 9 helicópteros y el resto son fletados.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿cuántas bases estratégicas de salvamento y lucha contra la contaminación tiene el Ministerio de Transportes?
++ Seis: Fene, Santander, Castellón, Tenerife, Sevilla y Cartagena
+- Cuatro: Fene, Castellón, Sevilla y Cartagena
+- Seis: Gijón, Bilbao, Valencia, Las Palmas, Huelva y Almería
+- Tres: A Coruña, Las Palmas y Valencia
+E: Plan 2025-2027; hay además bases subacuáticas en Fene y Cartagena.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿dónde se encuentra el Centro de Seguridad Marítima Integral Jovellanos?
++ En Veranes, en el concejo de Gijón (Asturias)
+- En Fene, en la provincia de A Coruña (Galicia)
+- En Cartagena, en la Región de Murcia
+- En Madrid, junto al Centro Nacional de Coordinación
+E: Plan 2025-2027: inaugurado en mayo de 1993.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿cuántos ejes de actuación tiene el Plan?
++ Dos: servicio público eficaz y eficiente, e impulso a la sostenibilidad del transporte marítimo
+- Tres: salvamento, lucha contra la contaminación y seguridad del tráfico marítimo
+- Cuatro: medios, formación, digitalización y medio ambiente
+- Seis, uno por cada objetivo estratégico del Plan
+E: Plan 2025-2027, capítulo 6: cada eje tiene cinco líneas de actuación.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿cuál de estas líneas de actuación pertenece al Eje 2, de impulso a la sostenibilidad del transporte marítimo?
++ Prevención de la contaminación y seguridad de los parques eólicos offshore
+- Incorporación y modernización de los medios de salvamento
+- Capacitación profesional del personal de salvamento
+- Transformación digital de comunicaciones y sistemas
+E: Plan 2025-2027: el Eje 2 comprende descarbonización, calidad atmosférica, mares limpios, parques eólicos offshore y divulgación medioambiental.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿qué inversión real total prevé para el periodo 2025-2027?
++ Unos 162,7 millones de euros
+- Unos 219,8 millones de euros
+- Unos 55,8 millones de euros
+- Unos 500 millones de euros
+E: Plan 2025-2027, capítulo 7; 219,8 millones es el total si se incluye la previsión de 2028.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿cuál es la principal fuente de financiación externa de las inversiones del Plan?
++ Un préstamo del Banco Europeo de Inversiones
+- El Fondo de Compensación Interportuario
+- Las tasas de ayudas a la navegación
+- Los fondos de la Agencia Europea de Seguridad Marítima
+E: Plan 2025-2027: junto con las consignaciones de capital de los PGE y el remanente no comprometido de años anteriores.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿quiénes integran el Comité de Dirección del Plan?
++ El Secretario General de Transporte Aéreo y Marítimo, el Director General de la Marina Mercante y el Director de SASEMAR
+- El Ministro de Transportes, el Secretario de Estado de Transportes y el Presidente de Puertos del Estado
+- El Director General de la Marina Mercante, los Capitanes Marítimos y los jefes de los Centros de Coordinación
+- Los representantes de las Comunidades Autónomas costeras y de Ceuta y Melilla, y el Director de SASEMAR
+E: Plan 2025-2027, capítulo 8: es el órgano máximo responsable del Plan y de la consecución de sus objetivos.
+
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿qué órgano, presidido por el Ministro de Transportes, conoce de la planificación y el seguimiento del Plan?
++ La Comisión Nacional de Salvamento Marítimo
+- El Consejo de Administración de SASEMAR
+- El Comité de Dirección del Plan Nacional
+- La Comisión Delegada para Asuntos Económicos
+E: Plan 2025-2027, capítulo 8, y RD 1217/2002: el Comité de Dirección le informa del seguimiento.
+
