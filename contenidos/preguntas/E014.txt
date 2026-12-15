@@ -1,0 +1,424 @@
+# E014 · Código de Formación STCW. Parte A (normas obligatorias)
+# Fuentes: Código de Formación, enmiendas de Manila de 2010 (BOE-A-2012-7389, leído por OCR del suplemento escaneado); enmiendas a la parte A de 2014 (BOE-A-2016-2916), 2015 (BOE-A-2018-14178), 2016 (BOE-A-2018-14217), 2021 (BOE-A-2023-1600), 2023 (BOE-A-2026-8417) y 2024 (BOE-A-2026-8419).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: sección A-III/6 (2017), variación para oficiales de máquinas en viajes próximos a la costa (2020 y 2026), cuadro A-II/4 (2021), niveles de responsabilidad (2022) y desviación de la derrota prevista (2025).
+
+P: De acuerdo con el Código de Formación STCW, ¿qué carácter tienen sus partes A y B?
++ La parte A es obligatoria y la parte B contiene orientaciones recomendadas
+- Las dos partes son obligatorias para todas las Partes en el Convenio
+- La parte A es recomendada y la parte B contiene las normas obligatorias mínimas
+- Las dos partes son orientaciones que cada Parte aplica a su discreción
+E: Regla I/1.2 del anexo e introducción del Código.
+
+P: De acuerdo con el Código de Formación STCW, ¿cómo se numeran las secciones de la parte A?
++ Coinciden con la numeración de las reglas del anexo del Convenio
+- Siguen la numeración de los artículos del Convenio STCW 1978 enmendado
+- Se numeran de forma correlativa e independiente del Convenio
+- Siguen la numeración de los capítulos del Convenio SOLAS
+E: Introducción de la parte A, párrafo 3: por ejemplo, la regla II/1 se desarrolla en la sección A-II/1.
+
+P: Conforme al Código de Formación STCW, con las enmiendas de Manila de 2010, ¿cuáles son los niveles de responsabilidad?
++ Gestión, operacional y apoyo
+- Dirección, gestión y apoyo
+- Mando, guardia y subalterno de apoyo
+- Oficial y subalterno
+E: Introducción de la parte A y sección A-I/1 (pregunta de 2022).
+
+P: De acuerdo con la sección A-I/1 del Código de Formación STCW, ¿quiénes prestan servicio a nivel de gestión?
++ Capitán, primer oficial de puente, jefe de máquinas y primer oficial de máquinas
+- Oficiales encargados de la guardia de navegación y de la guardia de máquinas
+- Marineros de primera de puente y de máquinas y marineros electrotécnicos
+- Radiooperadores del SMSSM y oficiales de protección del buque designados
+E: Sección A-I/1.1.2.
+
+P: De acuerdo con la sección A-I/1 del Código de Formación STCW, enmendada en 2021, ¿en qué nivel de responsabilidad presta servicio el oficial electrotécnico?
++ Nivel operacional
+- Nivel de gestión
+- Nivel de apoyo
+- Nivel de dirección
+E: Sección A-I/1.3.1 tras las enmiendas de 2021 (en vigor el 1 de enero de 2023).
+
+P: De acuerdo con la sección A-I/1 del Código de Formación STCW, el nivel de apoyo corresponde al desempeño de tareas asignadas a bordo:
++ Bajo la dirección de una persona del nivel operacional o de gestión
+- Con plena autonomía y sin supervisión de ningún oficial del buque
+- Bajo la dirección exclusiva del capitán y del jefe de máquinas
+- Por personal de tierra contratado por la compañía para el puerto
+E: Sección A-I/1.1.4.
+
+P: De acuerdo con el Código de Formación STCW, ¿cuál de estas es una de las siete funciones en que se agrupan las normas de competencia?
++ Control del funcionamiento del buque y cuidado de las personas a bordo
+- Gestión comercial del buque y negociación de los fletamentos
+- Administración de la tripulación y nóminas de la gente de mar
+- Relaciones con las autoridades portuarias y consignatarios
+E: Las otras: navegación; carga; maquinaria naval; instalaciones eléctricas, electrónicas y de control; mantenimiento y reparaciones; radiocomunicaciones.
+
+P: De acuerdo con el Código de Formación STCW, ¿qué recoge la columna 4 de los cuadros de normas mínimas de competencia?
++ Los criterios de evaluación de la competencia
+- Los métodos de demostración de la competencia
+- Los conocimientos, comprensión y suficiencia
+- La competencia que debe demostrar el aspirante
+E: Sección A-I/1.1.5: col. 1 competencia, col. 2 conocimientos, col. 3 métodos de demostración, col. 4 criterios de evaluación.
+
+P: De acuerdo con la sección A-I/1 del Código de Formación STCW, ¿qué es una «evaluación independiente»?
++ La realizada por personas cualificadas externas a la unidad o actividad evaluada
+- La que realiza el propio centro de formación sobre sus alumnos al final del curso
+- La que efectúa el capitán del buque sobre los oficiales de su dotación
+- La que realiza el alumno sobre la calidad de los instructores del centro
+E: Sección A-I/1.1.6; la sección A-I/8 la exige a intervalos no superiores a cinco años.
+
+P: De acuerdo con la sección A-I/2 del Código de Formación STCW, enmendada en 2023, en los títulos y refrendos en formato electrónico:
++ No son necesarios el sello oficial, la fotografía ni la firma del marino
+- Es obligatoria la firma manuscrita del capitán en cada página
+- Debe adjuntarse siempre una copia en papel sellada por la Administración emisora
+- Solo pueden emitirse para marineros y nunca para oficiales
+E: Sección A-I/2.4.4 (enmiendas de 2023, en vigor el 1 de enero de 2025).
+
+P: De acuerdo con la sección A-I/3 del Código de Formación STCW, ¿cuál de estos factores se tiene en cuenta al definir los viajes próximos a la costa?
++ La distancia máxima hasta un puerto de refugio
+- La nacionalidad de la tripulación del buque
+- El valor asegurado del buque y de su carga
+- El número de puertos de escala del armador
+E: Sección A-I/3.1.4; también el tipo de buque, su arqueo y potencia, la meteorología y las comunicaciones de salvamento.
+
+P: De acuerdo con la sección A-I/4 del Código de Formación STCW, ¿con qué se iniciará la evaluación de la competencia a bordo durante una inspección?
++ Con la verificación de los títulos de la gente de mar
+- Con un examen escrito a toda la tripulación del buque presente
+- Con un simulacro de abandono del buque cronometrado
+- Con la revisión de los contratos de trabajo a bordo
+E: Sección A-I/4.3; después se puede exigir la demostración de la competencia en el lugar de trabajo.
+
+P: De acuerdo con la sección A-I/4 del Código de Formación STCW, ¿cuándo se evalúa en una inspección la competencia relacionada con la protección?
++ Solo para el personal con tareas de protección y con motivos fundados
+- Siempre, a toda la tripulación y en todas las inspecciones en puerto
+- Nunca, porque la protección no forma parte del Convenio STCW
+- Solo a petición del oficial de protección de la instalación portuaria afectada
+E: Sección A-I/4.6; en los demás casos se limita a verificar títulos y refrendos.
+
+P: De acuerdo con la sección A-I/6 del Código de Formación STCW, ¿qué debe haber adquirido quien efectúe una evaluación de la competencia con simuladores?
++ Experiencia práctica en el tipo de simulador, bajo un evaluador experimentado
+- Un título de capitán y diez años de mando en buques de más de 3.000 GT
+- Una certificación del fabricante del simulador como técnico de mantenimiento
+- Ninguna experiencia específica, basta con conocer la materia evaluada
+E: Sección A-I/6.6.5.
+
+P: De acuerdo con la sección A-I/8 del Código de Formación STCW, ¿con qué periodicidad máxima debe realizarse una evaluación independiente de las actividades de formación y titulación?
++ Cinco años
+- Treinta meses
+- Diez años
+- Dos años
+E: Sección A-I/8.3: los resultados se documentan y se adoptan medidas para paliar las deficiencias.
+
+P: De acuerdo con la sección A-I/9 del Código de Formación STCW, ¿qué normas mínimas deben cumplir las Partes al establecer la aptitud física de la gente de mar?
++ Las normas mínimas de visión en servicio del cuadro A-I/9
+- Las normas de talla y peso mínimos de la Organización Mundial de la Salud
+- Las normas de capacidad pulmonar del Código de sistemas de seguridad
+- Las normas de aptitud deportiva de las federaciones de salvamento
+E: Sección A-I/9.1; también los criterios del párrafo 2 (audición, afecciones, medicación…).
+
+P: De acuerdo con la sección A-I/10 del Código de Formación STCW, ¿qué debe hacer la Administración que retire por razones disciplinarias un refrendo de reconocimiento?
++ Informar de las circunstancias a la Parte que expidió el título
+- Anular directamente el título original expedido por la otra Parte
+- Comunicarlo solo al marino afectado, sin informar a nadie más
+- Publicar el nombre del marino en la lista de la OMI de sancionados
+E: Sección A-I/10.2.
+
+P: De acuerdo con la sección A-I/11 del Código de Formación STCW, ¿qué periodo de embarco permite demostrar la continuidad de la competencia profesional para revalidar un título?
++ 12 meses en los cinco años precedentes, o tres en los seis meses previos
+- 6 meses en los diez años precedentes, o uno en el año previo
+- 24 meses en los cinco años precedentes, sin otra alternativa
+- 3 meses en los cinco años precedentes, en cualquier tipo de buque
+E: Sección A-I/11.1.1; también caben funciones equivalentes, una prueba, cursillos o tres meses como supernumerario.
+
+P: De acuerdo con la sección A-I/11 del Código de Formación STCW, ¿cómo se demuestra la continuidad de la competencia para buques tanque?
++ Con tres meses de embarco en buques tanque en los cinco años precedentes o un curso aprobado
+- Con doce meses de embarco en buques tanque en el último año y un examen ante la Administración
+- Con un certificado de la compañía que acredite buena conducta durante los últimos cinco años
+- Con la simple presentación del título original sin necesidad de embarco ni formación alguna
+E: Sección A-I/11.3.
+
+P: De acuerdo con la sección A-I/14 del Código de Formación STCW, ¿qué debe designar la compañía para la familiarización de la gente de mar recién empleada?
++ Un tripulante entendido que le facilite la información en un idioma que entienda
+- Un inspector externo que certifique la familiarización ante la Administración
+- Un centro de formación en tierra que imparta un curso de una semana de duración
+- Un práctico del puerto que acompañe al marino durante su primera guardia
+E: Sección A-I/14.2.2; la compañía da además instrucciones escritas al capitán.
+
+P: De acuerdo con la sección A-II/1 del Código de Formación STCW, ¿qué título de radiocomunicaciones debe tener como mínimo el aspirante a oficial de guardia de navegación?
++ El título idóneo para radiocomunicaciones en ondas métricas
+- El título de radioelectrónico de primera clase del SMSSM
+- El título de operador de radioteléfono de alta frecuencia
+- Ninguno, porque las radiocomunicaciones son del capitán
+E: Sección A-II/1.1.2; si es el principal responsable en socorro, el título idóneo del Reglamento de Radiocomunicaciones.
+
+P: De acuerdo con la sección A-II/1 del Código de Formación STCW, ¿cómo debe constar la formación a bordo del aspirante a oficial de guardia de navegación que siga un programa aprobado?
++ En un registro de formación, bajo supervisión de oficiales cualificados
+- En el diario de navegación, con la firma del práctico de cada puerto
+- En el rol de despacho, con el visado de la Capitanía Marítima
+- En un certificado del armador, sin necesidad de supervisión a bordo
+E: Sección A-II/1.6.
+
+P: Conforme al Código de Formación STCW, ¿cuál de las siguientes competencias NO es de aplicación al marinero de la sección A-II/4?
++ Contribuir al atraque, fondeo y otras operaciones de amarre
+- Gobernar el buque y cumplir las órdenes dadas en inglés al timonel
+- Utilizar el equipo de emergencia y aplicar procedimientos de emergencia
+- Contribuir a la vigilancia y el control de una guardia segura
+E: Cuadro A-II/4 (pregunta de 2021). El amarre es del marinero de primera de puente (cuadro A-II/5).
+
+P: De acuerdo con el cuadro A-II/4 del Código de Formación STCW, ¿en qué idioma deben cumplirse las órdenes dadas al timonel?
++ En inglés
+- En el idioma del pabellón
+- En francés
+- En el idioma del capitán
+E: Cuadro A-II/4: gobernar el buque y cumplir las órdenes dadas en inglés al timonel.
+
+P: De acuerdo con la sección A-II/4 del Código de Formación STCW, ¿a qué nivel de responsabilidad desempeña la función de navegación el marinero que forma parte de la guardia?
++ Nivel de apoyo
+- Nivel operacional
+- Nivel de gestión
+- Nivel auxiliar
+E: Sección A-II/4.1.
+
+P: De acuerdo con la sección A-II/4 del Código de Formación STCW, si no hay cuadros de competencia del nivel de apoyo para determinadas funciones, ¿quién establece los requisitos aplicables?
++ La Administración
+- La compañía naviera
+- El capitán del buque
+- La Organización Marítima Internacional
+E: Sección A-II/4.4.
+
+P: De acuerdo con el cuadro A-II/5 del Código de Formación STCW, ¿cuál de estas competencias corresponde al marinero de primera de puente?
++ Contribuir al atraque, fondeo y otras operaciones de amarre
+- Planificar el viaje y dirigir la navegación del buque
+- Establecer las disposiciones de guardia y los procedimientos
+- Dirigir las operaciones de lucha contra incendios del buque
+E: Cuadro A-II/5. Planificar el viaje y fijar las guardias son competencias de gestión (A-II/2).
+
+P: De acuerdo con la sección A-III/1 del Código de Formación STCW, ¿qué ocurre si un oficial de máquinas obtiene su título sin los requisitos relativos a las calderas de vapor?
++ El título no vale en buques con calderas de vapor y la limitación consta en él
+- El título vale en todos los buques, porque las calderas son conocimientos opcionales
+- La Administración debe denegar el título hasta que supere esos requisitos
+- El título vale en buques con calderas si el jefe de máquinas lo autoriza
+E: Sección A-III/1.7.
+
+P: De acuerdo con el Código de Formación STCW, con las enmiendas de Manila de 2010, ¿puede modificarse el nivel de conocimientos, comprensión y suficiencia prescrito?
++ Sí, para oficiales de máquinas en viajes próximos a la costa con potencia inferior a 3.000 kW
+- Sí, solo para la guardia de navegación en buques de menos de 500 GT en la zona marítima A2
+- No, el nivel de conocimientos no puede modificarse bajo ninguna condición
+- Sí, previa aprobación de la OMI y de la OIT y limitado a una distancia de 12 millas
+E: Sección A-III/1.10 (preguntas de 2020 y 2026): según se estime necesario y consignando la limitación en el título y el refrendo.
+
+P: Conforme al Código de Formación STCW, con las enmiendas de Manila de 2010, ¿en qué sección se establecen los requisitos mínimos aplicables a la titulación de oficial electrotécnico?
++ En la sección A-III/6
+- En la sección A-II/5 del Código
+- En la sección A-III/7
+- En la sección A-IV/2
+E: Pregunta de 2017. A-III/7: marinero electrotécnico; A-II/5: marinero de primera de puente; A-IV/2: radiooperadores.
+
+P: De acuerdo con el cuadro A-III/6 del Código de Formación STCW, ¿cuál es la función principal en la que se exige competencia al oficial electrotécnico?
++ Instalaciones eléctricas, electrónicas y de control
+- Navegación y manipulación y estiba de la carga
+- Radiocomunicaciones del SMSSM en todas las zonas marítimas
+- Gestión de la protección del buque y del puerto
+E: Cuadro A-III/6: además, mantenimiento y reparaciones y control del funcionamiento del buque.
+
+P: De acuerdo con la sección A-III/6 del Código de Formación STCW, la instrucción del oficial electrotécnico incluirá formación práctica en:
++ Los talleres electrónico y eléctrico
+- Los talleres de soldadura naval
+- El puente de navegación integrado
+- Las operaciones de carga en petroleros
+E: Sección A-III/6.1; además, formación a bordo anotada en un registro de formación.
+
+P: De acuerdo con la sección A-III/2 del Código de Formación STCW, ¿a qué nivel de responsabilidad desempeñan sus funciones el jefe y el primer oficial de máquinas de buques de 3.000 kW o más?
++ Nivel de gestión
+- Nivel operacional
+- Nivel de apoyo
+- Nivel de dirección
+E: Sección A-III/2; lo mismo para los de 750 a 3.000 kW (A-III/3).
+
+P: De acuerdo con la sección A-V/2 del Código de Formación STCW, ¿qué formación deben completar antes de asignárseles cometidos todos los que presten servicio en buques de pasaje en viajes internacionales?
++ La familiarización para emergencias en buques de pasaje
+- La formación avanzada en control de multitudes y gestión de crisis
+- La formación en seguridad de la carga e integridad del casco
+- El curso de oficial de protección del buque del Código PBIP
+E: Sección A-V/2.1 (texto de 2016); las demás formaciones dependen del cargo.
+
+P: De acuerdo con la sección A-V/3 del Código de Formación STCW, ¿a qué buques puede eximir la Administración de algunos requisitos de formación para buques regidos por el Código IGF?
++ A los buques que no sean de pasaje de arqueo bruto inferior a 500
+- A todos los buques de pasaje que realicen viajes nacionales
+- A los buques tanque para el transporte de gas licuado
+- A los buques de pasaje de más de 3.000 GT en viajes cortos
+E: Sección A-V/3.3 (enmiendas de 2015), si las dimensiones y el viaje hacen irrazonable aplicarlos.
+
+P: De acuerdo con la sección A-VI/1 del Código de Formación STCW, ¿qué debe saber hacer toda persona empleada a bordo tras la familiarización en seguridad, antes de asignársele cometidos?
++ Actuar si una persona cae al mar, se detecta fuego o suena la alarma
+- Dirigir las operaciones de lucha contra incendios en la cámara de máquinas
+- Manejar los botes de rescate rápidos en condiciones meteorológicas adversas
+- Prestar cuidados médicos completos a los heridos graves de a bordo
+E: Sección A-VI/1.1; también localizar y ponerse el chaleco salvavidas, identificar los puestos de reunión, etc.
+
+P: De acuerdo con la sección A-VI/1 del Código de Formación STCW, ¿cuál de estos elementos forma parte de la formación básica?
++ Seguridad personal y responsabilidades sociales
+- Manejo de botes de rescate rápidos
+- Técnicas avanzadas de lucha contra incendios a bordo
+- Cuidados médicos a bordo del buque
+E: Sección A-VI/1.2: supervivencia personal, prevención y lucha contra incendios, primeros auxilios básicos y seguridad personal y responsabilidades sociales.
+
+P: De acuerdo con la sección A-VI/1 del Código de Formación STCW, ¿con qué periodicidad debe acreditar la gente de mar que mantiene la competencia en supervivencia personal y lucha contra incendios?
++ Cada cinco años
+- Cada dos años
+- Cada año
+- Cada dieciocho meses
+E: Sección A-VI/1.3 (cuadros A-VI/1-1 y A-VI/1-2).
+
+P: De acuerdo con el cuadro A-VI/1-4 del Código de Formación STCW, sustituido por las enmiendas de 2024, ¿qué nueva competencia incluye la formación en seguridad personal y responsabilidades sociales?
++ Contribuir a la prevención y respuesta ante la violencia y el acoso
+- Dirigir la evacuación de pasajeros en buques de transbordo rodado
+- Gestionar la protección del buque frente a actos de piratería
+- Planificar las operaciones de carga de mercancías peligrosas
+E: Cuadro A-VI/1-4 (en vigor el 1 de enero de 2026): incluye la intimidación, el acoso y las agresiones sexuales, y el control de la fatiga.
+
+P: De acuerdo con la sección A-VIII/1 del Código de Formación STCW, ¿cuál es el periodo mínimo de descanso del personal de guardia en todo periodo de 24 horas?
++ 10 horas
+- 8 horas
+- 12 horas
+- 6 horas seguidas
+E: Sección A-VIII/1.2.1.
+
+P: De acuerdo con la sección A-VIII/1 del Código de Formación STCW, ¿cuál es el descanso mínimo del personal de guardia en todo periodo de siete días?
++ 77 horas
+- 70 horas
+- 84 horas
+- 56 horas semanales
+E: Sección A-VIII/1.2.2; con exenciones, no inferior a 70 horas (párrafo 9).
+
+P: De acuerdo con la sección A-VIII/1 del Código de Formación STCW, ¿en cuántos periodos pueden agruparse, como regla general, las horas de descanso?
++ En dos como máximo, uno de ellos de al menos seis horas
+- En tres como máximo, uno de ellos de al menos cuatro horas
+- En cuatro como máximo, sin duración mínima de ninguno
+- En uno solo, que no podrá ser inferior a diez horas seguidas
+E: Sección A-VIII/1.3; el intervalo entre descansos consecutivos no excederá de 14 horas.
+
+P: De acuerdo con la sección A-VIII/1 del Código de Formación STCW, ¿cuál es el intervalo máximo entre dos periodos de descanso consecutivos?
++ 14 horas
+- 12 horas
+- 16 horas consecutivas
+- 10 horas
+E: Sección A-VIII/1.3 y 1.9.
+
+P: De acuerdo con la sección A-VIII/1 del Código de Formación STCW, las exenciones al descanso semanal no se concederán por más de:
++ Dos semanas consecutivas
+- Cuatro semanas consecutivas
+- Un mes natural completo
+- Tres días consecutivos
+E: Sección A-VIII/1.9: los intervalos entre exenciones no serán inferiores al doble de su duración.
+
+P: De acuerdo con la sección A-VIII/1 del Código de Formación STCW, ¿en qué idiomas deben llevarse los registros de las horas diarias de descanso?
++ En el idioma o idiomas de trabajo del buque y en inglés
+- Solo en el idioma oficial del Estado de abanderamiento del buque
+- En inglés y en francés, idiomas de trabajo de la OMI
+- En el idioma materno de cada uno de los tripulantes
+E: Sección A-VIII/1.7: cada marino recibe una copia de sus registros, refrendada.
+
+P: De acuerdo con la sección A-VIII/1 del Código de Formación STCW, ¿qué puede hacer el capitán cuando sea necesario para la seguridad inmediata del buque o para auxiliar a otros buques?
++ Suspender el programa de descanso y conceder después un descanso adecuado
+- Nada, porque las horas de descanso no pueden alterarse en ningún caso
+- Suspender el descanso solo con autorización previa de la Capitanía Marítima
+- Prolongar la jornada solo a los oficiales, nunca a los marineros
+E: Sección A-VIII/1.8.
+
+P: De acuerdo con la sección A-VIII/1 del Código de Formación STCW, ¿qué límite máximo de alcohol deben establecer las Administraciones para el personal con cometidos de seguridad?
++ 0,05 % en sangre o 0,25 mg/l en el aliento
+- 0,08 % en sangre o 0,40 mg/l en el aliento
+- 0,03 % en sangre o 0,15 mg/l en el aliento
+- 0,10 % en sangre o 0,50 mg/l en el aire espirado
+E: Sección A-VIII/1.10.
+
+P: De acuerdo con la sección A-VIII/1 del Código de Formación STCW, el marino que deba estar localizable, como en máquinas sin dotación permanente, y sea requerido durante su descanso:
++ Disfrutará de un periodo de descanso compensatorio
+- No tendrá derecho a ninguna compensación por ello en ningún caso
+- Cobrará solo una gratificación económica fija
+- Quedará exento de la guardia del día siguiente
+E: Sección A-VIII/1.6.
+
+P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, ¿quién determina las necesidades de combustible, agua, lubricantes y piezas de respeto del viaje proyectado?
++ El jefe de máquinas, consultando con el capitán
+- El primer oficial de puente, con el consignatario
+- El capitán, sin necesidad de consultar a nadie
+- La compañía, con el proveedor de combustible
+E: Sección A-VIII/2, parte 2, párrafo 4.
+
+P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, antes de cada viaje el capitán se asegurará de que se ha planeado la derrota prevista:
++ Desde el puerto de salida hasta el primer puerto de escala
+- Desde el puerto de salida hasta el puerto final de destino
+- Solo para las primeras doce horas de navegación del viaje
+- Solo para los tramos costeros con dispositivos de separación
+E: Sección A-VIII/2, párrafo 5: con cartas y publicaciones adecuadas, correctas y actualizadas.
+
+P: De acuerdo con el Código de Formación STCW, en relación con la planificación del viaje, cuando es necesario desviarse de la derrota prevista durante el viaje en curso:
++ Se planificará una nueva derrota modificada antes de desviarse significativamente
+- Se anulará la derrota planificada y se trazará otra al llegar al siguiente puerto
+- El capitán comunicará el cambio al Estado de abanderamiento con 72 horas de antelación
+- Cualquier variación, por mínima que sea, obliga a planificar una nueva derrota completa
+E: Sección A-VIII/2, párrafo 7 (pregunta de 2025).
+
+P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, el oficial encargado de la guardia de navegación es:
++ El representante del capitán y el principal responsable de la navegación segura
+- Un auxiliar del práctico, que es el principal responsable de la navegación
+- El responsable de la carga, mientras el capitán responde de la navegación
+- Un observador sin responsabilidad mientras el capitán esté a bordo
+E: Sección A-VIII/2, parte 4-1, párrafo 13, incluido el cumplimiento del Reglamento de abordajes.
+
+P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, ¿cuándo puede el oficial encargado de la guardia de navegación actuar como único vigía?
++ Durante el día, tras evaluar la situación y con asistencia inmediata disponible
+- Durante la noche, siempre que el radar esté funcionando correctamente
+- En cualquier momento, si el buque navega con el piloto automático
+- Nunca, porque el vigía debe ser siempre un marinero distinto del oficial
+E: Parte 4-1, párrafo 16: teniendo en cuenta el tiempo, la visibilidad, el tráfico y los peligros para la navegación.
+
+P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, ¿puede considerarse que el timonel cumple funciones de vigía mientras gobierna el buque?
++ Solo en buques pequeños con visibilidad todo horizonte sin obstáculos
+- Sí, en todos los buques y en cualquier condición de visibilidad
+- Sí, siempre que el buque navegue en aguas costeras de día
+- No, en ningún caso, ni siquiera en los buques pequeños
+E: Parte 4-1, párrafo 16: los cometidos del vigía y del timonel son distintos.
+
+P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, si en el momento del relevo hay iniciada una maniobra para evitar un peligro:
++ El relevo se demorará hasta que se haya dado fin a la operación
+- El oficial saliente entregará la guardia y abandonará el puente de inmediato
+- El oficial entrante asumirá la maniobra sin más explicaciones
+- El capitán deberá asumir siempre la guardia de navegación
+E: Parte 4-1, párrafo 23.
+
+P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, si el capitán está presente en el puente, el oficial de guardia sigue siendo responsable de la navegación segura:
++ Mientras no se le informe de que el capitán ha asumido esa responsabilidad
+- Nunca, porque la presencia del capitán le releva automáticamente
+- Solo si el capitán se encuentra en el cuarto de derrota
+- Solo cuando el buque navega con práctico a bordo
+E: Parte 4-1, párrafo 24.3: y ello haya quedado bien entendido por ambos.
+
+P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, ¿en cuál de estas situaciones debe el oficial de guardia notificar en el acto al capitán?
++ Si no se avista tierra o una marca de navegación en el momento esperado
+- Si el buque mantiene el rumbo y la velocidad previstos en la derrota
+- Si se produce el relevo ordinario de la guardia de máquinas
+- Si un buque lejano navega en un rumbo que no implica riesgo
+E: Parte 4-1, párrafo 40; aun así, no vacilará en tomar en el acto las medidas necesarias (párrafo 41).
+
+P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, cuando haya o se prevea visibilidad reducida, el oficial de guardia, además de cumplir el Reglamento de abordajes:
++ Informará al capitán, apostará vigías, exhibirá las luces y usará el radar
+- Parará las máquinas y fondeará el buque hasta que mejore la visibilidad
+- Solo reducirá la velocidad, sin necesidad de avisar al capitán
+- Apagará el radar para evitar interferencias con otros buques
+E: Parte 4-1, párrafo 45.
+
+P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, la presencia de un práctico a bordo:
++ No exime al capitán ni al oficial de guardia de sus obligaciones de seguridad
+- Traslada toda la responsabilidad de la navegación al práctico del puerto
+- Exime al oficial de guardia pero no al capitán del buque
+- Permite al oficial de guardia abandonar el puente durante la maniobra
+E: Parte 4-1, párrafos 49 y 50: si hay dudas sobre el práctico, se pide aclaración y se avisa al capitán.
+
+P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, en un buque en puerto con potencia propulsora igual o superior a 3.000 kW:
++ Habrá siempre un oficial encargado de la guardia de máquinas
+- Podrá prescindirse del oficial de máquinas a criterio del capitán
+- La guardia de máquinas la hará un marinero de máquinas sin oficial
+- No será necesaria guardia de máquinas mientras esté atracado
+E: Parte 5, párrafo 95: por debajo de 3.000 kW el capitán puede prescindir de él, tras consultar al jefe de máquinas.

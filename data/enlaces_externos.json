@@ -26,5 +26,14 @@
   {"titulo": "Enmiendas de 2015 al Convenio STCW (regla V/3, Código IGF)", "boe": "BOE-A-2018-10122", "alcance": "Regla V/3", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-10122"},
   {"titulo": "Enmiendas de 2016 al Convenio STCW (reglas V/2 y V/4)", "boe": "BOE-A-2018-14112", "alcance": "Buques de pasaje y aguas polares", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-14112"},
   {"titulo": "Enmiendas de 2023 al Convenio STCW (títulos electrónicos)", "boe": "BOE-A-2026-8418", "alcance": "Reglas I/1 y I/2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8418"}
+ ],
+ "E014": [
+  {"titulo": "Código de Formación STCW (enmiendas de Manila de 2010)", "boe": "BOE-A-2012-7389", "alcance": "Parte A completa (suplemento escaneado)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-7389"},
+  {"titulo": "Enmiendas de 2014 al Código de Formación (A-I/16)", "boe": "BOE-A-2016-2916", "alcance": "Sección A-I/16", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-2916"},
+  {"titulo": "Enmiendas de 2015 al Código de Formación (Código IGF)", "boe": "BOE-A-2018-14178", "alcance": "Sección A-V/3", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-14178"},
+  {"titulo": "Enmiendas de 2016 al Código de Formación", "boe": "BOE-A-2018-14217", "alcance": "Secciones A-I/11, A-I/14, A-V/2 y A-V/4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-14217"},
+  {"titulo": "Enmiendas de 2021 al Código de Formación (alta tensión)", "boe": "BOE-A-2023-1600", "alcance": "A-I/1, A-III/1, A-III/6", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-1600"},
+  {"titulo": "Enmiendas de 2023 al Código de Formación (títulos electrónicos)", "boe": "BOE-A-2026-8417", "alcance": "Sección A-I/2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8417"},
+  {"titulo": "Enmiendas de 2024 al Código de Formación (violencia y acoso)", "boe": "BOE-A-2026-8419", "alcance": "Cuadro A-VI/1-4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8419"}
  ]
 }
