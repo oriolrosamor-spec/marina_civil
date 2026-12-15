@@ -484,3 +484,17 @@ P: De acuerdo con el artículo 327 de la Ley 14/2014, de Navegación Marítima, 
 - El asesoramiento del práctico puede manifestarse mediante instrucciones directas de maniobra
 - El práctico puede ejecutar la maniobra por sí mismo con consentimiento expreso o tácito del capitán
 E: Art. 327 LNM: la presencia de práctico no exime al oficial de guardia ni sustituye la autoridad del capitán, pero el asesoramiento puede darse con instrucciones directas de maniobra o incluso ejecutando el práctico la maniobra con consentimiento expreso o tácito del capitán. Es falso que deba ejecutarla siempre el capitán (examen 2025).
+
+P: De acuerdo con el artículo 246.1 de la Ley 14/2014, de Navegación Marítima, una vez que las mercancías estén a bordo, ¿a quién deben entregar el conocimiento de embarque el porteador, el capitán o el agente del porteador?
++ Al cargador, para documentar su derecho a la restitución en destino
+- Al destinatario, para documentar su derecho a la restitución en destino
+- Al consignatario del buque, que lo custodiará hasta la llegada a destino
+- A la Capitanía Marítima del puerto de carga, antes del despacho del buque
+E: Art. 246.1 LNM: una vez a bordo las mercancías, el porteador, el capitán o el agente del porteador deberán entregar al cargador un conocimiento de embarque que documente el derecho a la restitución de las mercancías en el puerto de destino (examen 2020).
+
+P: Según el artículo 30 del Convenio Internacional sobre Salvamento Marítimo, 1989, al que remite el artículo 357 de la Ley 14/2014, ¿en qué caso puede un Estado reservarse el derecho a no aplicar el Convenio?
++ Cuando todas las partes interesadas sean nacionales de ese Estado
+- Siempre que la operación de salvamento se desarrolle en aguas interiores
+- Siempre que se trate de un bien marítimo de carácter cultural, en cualquier caso
+- Cuando el salvamento se produzca en aguas territoriales sin buque afectado
+E: Art. 30.1 del Convenio de Londres de 1989: un Estado puede reservarse no aplicarlo, entre otros casos, cuando todas las partes interesadas sean nacionales de ese Estado (letra c). La reserva por aguas interiores exige además que los buques sean de navegación interior o que no haya ningún buque implicado, y la de bienes culturales se limita a los de interés prehistórico, arqueológico o histórico situados en el fondo del mar (examen 2020).
