@@ -19,5 +19,12 @@
  "E012": [
   {"titulo": "Reglamento (UE) 2025/2434, de 26 de noviembre de 2025, relativo a la Agencia Europea de Seguridad Marítima", "boe": "DOUE-L-2025-82042", "alcance": "Texto íntegro (deroga el Reglamento 1406/2002)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2025-82042"},
   {"titulo": "Reglamento (CE) n.º 2099/2002, de 5 de noviembre de 2002, por el que se crea el Comité COSS", "boe": "DOUE-L-2002-82128", "alcance": "Texto original", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2002-82128"}
+ ],
+ "E013": [
+  {"titulo": "Instrumento de adhesión de España al Convenio STCW 1978", "boe": "BOE-A-1984-24729", "alcance": "Articulado y anexo original", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1984-24729"},
+  {"titulo": "Enmiendas de Manila de 2010 al anexo del Convenio STCW", "boe": "BOE-A-2012-3857", "alcance": "Texto vigente del anexo (corrección BOE-A-2012-13342)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-3857"},
+  {"titulo": "Enmiendas de 2015 al Convenio STCW (regla V/3, Código IGF)", "boe": "BOE-A-2018-10122", "alcance": "Regla V/3", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-10122"},
+  {"titulo": "Enmiendas de 2016 al Convenio STCW (reglas V/2 y V/4)", "boe": "BOE-A-2018-14112", "alcance": "Buques de pasaje y aguas polares", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-14112"},
+  {"titulo": "Enmiendas de 2023 al Convenio STCW (títulos electrónicos)", "boe": "BOE-A-2026-8418", "alcance": "Reglas I/1 y I/2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8418"}
  ]
 }

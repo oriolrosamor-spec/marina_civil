@@ -1,0 +1,417 @@
+# E013 · Convenio STCW 1978. Articulado y anexo
+# Fuentes: instrumento de adhesión de España (BOE-A-1984-24729); enmiendas de Manila de 2010 al anexo (BOE-A-2012-3857 y corrección BOE-A-2012-13342); enmiendas de 2014 (BOE-A-2016-5121), 2015 (BOE-A-2018-10122), 2016 (BOE-A-2018-14112), 2021 (BOE-A-2023-1601) y 2023 (BOE-A-2026-8418).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: idioma de los títulos (2017 y 2025), edad mínima de 16 años (2018), regla V/2 (2020 y 2026), regla III/5 (2021), regla III/2 (2022) y expedición por la Administración (2024).
+
+P: De acuerdo con el artículo I del Convenio STCW 1978, ¿qué relación tiene el anexo con el Convenio?
++ Es parte integrante, y toda referencia al Convenio lo es también al anexo
+- Es un texto de recomendaciones que cada Parte puede aplicar o no
+- Solo obliga a las Partes que lo acepten de forma expresa y separada del articulado
+- Es un protocolo independiente que requiere su propia ratificación
+E: Art. I.1 STCW. La parte A del Código es obligatoria y la parte B, de recomendación.
+
+P: De acuerdo con el artículo II del Convenio STCW 1978, ¿qué se entiende por «Administración»?
++ El Gobierno de la Parte cuyo pabellón tenga derecho a enarbolar el buque
+- El Gobierno del Estado en cuyo puerto se encuentre el buque en cada momento
+- La sociedad de clasificación que expide los certificados del buque
+- La Secretaría de la OMI encargada de custodiar el registro de títulos
+E: Art. II.b) STCW.
+
+P: De acuerdo con el artículo III del Convenio STCW 1978, ¿a cuál de estos buques NO se aplica el Convenio?
++ Buques pesqueros
+- Buques de pasaje de transbordo rodado
+- Petroleros de arqueo bruto inferior a 500
+- Buques de carga en viajes próximos a la costa
+E: Art. III: tampoco a buques de guerra y de Estado no comerciales, yates de recreo no comerciales y buques de madera de construcción primitiva.
+
+P: De acuerdo con el artículo III del Convenio STCW 1978, ¿se aplica el Convenio a la gente de mar de los yates de recreo no dedicados al comercio?
++ No, están expresamente excluidos de su ámbito
+- Sí, siempre que superen los 24 metros de eslora
+- Sí, cuando realicen viajes internacionales
+- No, salvo que transporten más de 12 pasajeros
+E: Art. III.c) STCW.
+
+P: Según se establece en el Convenio STCW 1978, en su forma enmendada, ¿cuál de las siguientes afirmaciones es FALSA?
++ Todos los aspirantes a un título deberán haber cumplido 18 años
+- Está estructurado en articulado, anexo y Código de Formación
+- No se aplica a la gente de mar de los buques de pesca de las Partes
+- Su Código consta de una parte A obligatoria y una parte B de orientación
+E: Regla I/9.4: la edad mínima general es de 16 años; algunos títulos exigen 18 (pregunta de 2018).
+
+P: De acuerdo con el artículo VI del Convenio STCW 1978, ¿qué debe incluir el refrendo de un título de capitán u oficial si el idioma utilizado no es el inglés?
++ Una traducción al inglés
+- Una traducción al francés
+- Un resumen en las seis lenguas de la ONU
+- La firma del cónsul del Estado del puerto
+E: Art. VI.2 STCW; la regla I/2.3 lo exige también para el título.
+
+P: De acuerdo con el artículo VIII del Convenio STCW 1978, ¿por cuánto tiempo como máximo puede concederse una dispensa?
++ Seis meses
+- Tres meses
+- Un año natural
+- Dos años
+E: Art. VIII.1: a un marino determinado, en un buque determinado y en circunstancias muy excepcionales.
+
+P: De acuerdo con el artículo VIII del Convenio STCW 1978, ¿pueden concederse dispensas a un capitán o a un jefe de máquinas?
++ Solo en casos de fuerza mayor y por el periodo más breve posible
+- Sí, en las mismas condiciones que al resto de los oficiales
+- No, en ningún caso, ni siquiera por causa de fuerza mayor
+- Sí, por un máximo de un año si lo autoriza el Estado rector del puerto
+E: Art. VIII.1 STCW.
+
+P: De acuerdo con el artículo VIII del Convenio STCW 1978, ¿a quién puede otorgarse la dispensa correspondiente a un puesto determinado?
++ A personas tituladas para ocupar el puesto inmediatamente inferior
+- A cualquier tripulante con más de cinco años de servicio a bordo del buque
+- A personas tituladas en cualquier sección del buque
+- A quien designe libremente el capitán del buque
+E: Art. VIII.2 STCW.
+
+P: De acuerdo con el artículo IX del Convenio STCW 1978, ¿puede una Administración adoptar planes de formación distintos de los previstos en el Convenio?
++ Sí, si garantizan un grado de seguridad al menos equivalente
+- No, los planes de formación del Convenio son de aplicación estricta
+- Sí, con la autorización previa de la Organización Internacional del Trabajo
+- Solo para buques de arqueo bruto inferior a 500 en viajes nacionales
+E: Art. IX: equivalencias; sus pormenores se comunican al Secretario General.
+
+P: De acuerdo con el artículo X del Convenio STCW 1978, durante la inspección de un buque en puerto, ¿cuándo puede no aceptarse un título?
++ Cuando haya claros motivos para sospechar que se obtuvo de modo fraudulento
+- Cuando el título esté redactado en un idioma distinto del inglés
+- Cuando haya sido expedido por un Estado distinto del Estado del puerto
+- Cuando su titular no hable el idioma oficial del Estado que inspecciona
+E: Art. X.1: o cuando quien figura como titular no sea la persona a la que se expidió.
+
+P: De acuerdo con el artículo X del Convenio STCW 1978, ¿qué trato se da a los buques de Estados que no son Parte en el Convenio?
++ No se les da un trato más favorable que a los buques de las Partes
+- Quedan exentos de inspección porque el Convenio no les obliga
+- Solo se les inspecciona si lo solicita su Estado de pabellón
+- Se les aplica un régimen más benévolo durante cinco años
+E: Art. X.5 STCW.
+
+P: De acuerdo con el artículo XII del Convenio STCW 1978, ¿qué órgano examina las enmiendas propuestas por el procedimiento de examen en el seno de la Organización?
++ El Comité de Seguridad Marítima ampliado
+- El Comité de Protección del Medio Marino (MEPC)
+- La Asamblea de la OMI en sesión plenaria
+- El Consejo de Administración de la OIT
+E: Art. XII.1.a): con participación de todas las Partes; aprobación por dos tercios de las presentes y votantes, con quórum de un tercio.
+
+P: De acuerdo con el artículo XII del Convenio STCW 1978, ¿cuándo se considera aceptada, en principio, una enmienda al anexo?
++ Al término de los dos años siguientes a su envío a las Partes
+- Cuando la ratifiquen expresamente dos tercios de las Partes contratantes
+- A los seis meses de su aprobación por el Comité competente
+- Cuando la acepten todas las Partes sin excepción alguna
+E: Art. XII.1.a) vii): o en el plazo que se fije, que no será inferior a un año (aceptación tácita).
+
+P: De acuerdo con el artículo XII del Convenio STCW 1978, una enmienda al anexo no se considera aceptada si, dentro del plazo, la rechazan:
++ Más de un tercio de las Partes o Partes con el 50 % del tonelaje mundial
+- Al menos dos Partes con flotas superiores al 10 % del tonelaje bruto mundial
+- La mitad más una de las Partes, sea cual sea su tonelaje
+- Cualquier Parte que pertenezca al Comité de Seguridad Marítima
+E: Art. XII.1.a) vii) STCW.
+
+P: De acuerdo con el artículo XII del Convenio STCW 1978, una vez aceptada, ¿cuándo entra en vigor una enmienda al anexo?
++ Seis meses después de la fecha en que se considere aceptada
+- Doce meses después de la fecha de su aprobación
+- Al día siguiente de su publicación por el Secretario General
+- Tres meses después de su aceptación por dos tercios
+E: Art. XII.1.a) ix), salvo para las Partes que la hayan rechazado.
+
+P: De acuerdo con el artículo XII del Convenio STCW 1978, ¿quién convoca una Conferencia de las Partes para examinar enmiendas?
++ La OMI, a solicitud de una Parte apoyada por un tercio de las Partes
+- El Secretario General de la ONU, a petición de cualquier Estado
+- La OIT, cuando lo pidan al menos cinco Estados con flota relevante
+- El país anfitrión, por acuerdo de su Gobierno con la Asamblea de la OMI
+E: Art. XII.1.b), en consulta con el Director General de la OIT. Así se adoptaron las enmiendas de Manila de 2010.
+
+P: De acuerdo con el artículo XIV del Convenio STCW 1978, ¿cuándo entró en vigor el Convenio?
++ Doce meses después de ser aceptado por 25 Estados con el 50 % del tonelaje
+- Seis meses después de ser aceptado por 15 Estados con el 25 % del tonelaje
+- Tres meses después de ser firmado por todos los miembros de la OMI
+- Al ser ratificado por la mitad de los miembros del Comité de Seguridad Marítima
+E: Art. XIV.1: el tonelaje es el de buques mercantes de arqueo bruto igual o superior a 100.
+
+P: De acuerdo con el artículo XV del Convenio STCW 1978, ¿cuándo puede una Parte denunciar el Convenio?
++ Transcurridos cinco años desde su entrada en vigor para esa Parte
+- En cualquier momento, con efectos inmediatos desde la notificación
+- Solo tras diez años y con el acuerdo del Comité de Seguridad Marítima
+- Transcurrido un año, siempre que lo apruebe la Asamblea de la OMI
+E: Art. XV: surte efecto doce meses después de la recepción de la notificación por el Secretario General.
+
+P: De acuerdo con el artículo XVII del Convenio STCW 1978, ¿en qué idiomas son igualmente auténticos los textos del Convenio?
++ Chino, español, francés, inglés y ruso
+- Inglés y francés exclusivamente
+- Inglés, francés, español y alemán
+- Todas las lenguas oficiales de la Unión Europea
+E: Art. XVII: se hacen traducciones oficiales al alemán y al árabe.
+
+P: De acuerdo con la regla I/1 del anexo del Convenio STCW, ¿quién define los «viajes próximos a la costa»?
++ Cada Parte, para los viajes realizados en su cercanía
+- La OMI, con un límite común de 20 millas para todas las Partes
+- El Estado ribereño frente a cuyas costas navegue el buque
+- El capitán, en función del despacho de cada viaje
+E: Regla I/1.1.14; la regla I/3 fija los principios aplicables.
+
+P: De acuerdo con la regla I/1 del anexo del Convenio STCW, en su forma enmendada, ¿qué se entiende por «alta tensión»?
++ Una tensión superior a 1.000 voltios de corriente alterna o continua
+- Una tensión superior a 440 voltios de corriente alterna trifásica
+- Una tensión superior a 230 voltios en cualquier circuito eléctrico del buque
+- Una tensión superior a 6.600 voltios en los cuadros principales
+E: Regla I/1.1.44, añadida por las enmiendas de 2021 (en vigor el 1 de enero de 2023).
+
+P: De acuerdo con la regla I/1 del anexo del Convenio STCW, ¿qué es un «certificado de suficiencia»?
++ Un título distinto del de competencia que acredita formación, competencias o embarco
+- El título que faculta a capitanes y oficiales para el cargo del nivel de responsabilidad
+- El documento médico que acredita la aptitud física del marino para el servicio a bordo
+- El refrendo que expide un Estado para reconocer un título expedido por otra Parte
+E: Regla I/1.1.31. El título de competencia es el de capitanes, oficiales y radiooperadores del SMSSM (I/1.1.30).
+
+P: De acuerdo con la regla I/2 del anexo del Convenio STCW, tras verificarse la autenticidad y validez de las pruebas documentales, los títulos de competencia serán expedidos por:
++ La Administración
+- Una organización reconocida
+- Un centro de formación homologado
+- Cualquier Parte del Convenio
+E: Regla I/2.1 (pregunta de 2024).
+
+P: De acuerdo con la regla I/2 del anexo del Convenio STCW, ¿en qué idioma estarán redactados los títulos?
++ En el idioma oficial del país que los expida, con traducción al inglés si no es este
+- En inglés exclusivamente y siguiendo el formato establecido por la OMI
+- En el idioma oficial del país, con traducción al francés si no es este
+- En el idioma oficial del país, con traducción al inglés, francés o español
+E: Regla I/2.3 (preguntas de 2017 y 2025).
+
+P: De acuerdo con la regla I/2 del anexo del Convenio STCW, ¿cuándo caducan los refrendos de los títulos?
++ Con el título refrendado y, en todo caso, a los cinco años de su expedición
+- A los diez años de su expedición, con independencia del título
+- Nunca, porque el refrendo no está sujeto a plazo de validez
+- Al año de su expedición, salvo renovación por la compañía naviera
+E: Regla I/2.8.4: también cuando el título se retire, suspenda o anule.
+
+P: De acuerdo con la regla I/2 del anexo del Convenio STCW, enmendada en 2023, ¿cómo debe estar disponible a bordo un título exigido por el Convenio?
++ En su forma original, que puede ser un formulario electrónico verificable
+- En fotocopia compulsada por el capitán y archivada en el puente
+- En una copia en poder de la compañía, que la remitirá cuando se pida
+- Solo en el registro de la Administración, sin necesidad de llevarlo a bordo
+E: Regla I/2.11 (enmiendas de 2023, en vigor el 1 de enero de 2025) y regla I/1.1.45.
+
+P: De acuerdo con la regla I/4 del anexo del Convenio STCW, ¿cuál de estas circunstancias permite evaluar la capacidad de la gente de mar para observar las normas de guardia?
++ Que el buque se haya visto envuelto en un abordaje o haya varado
+- Que el buque lleve más de seis meses sin entrar en dique seco
+- Que la tripulación sea de nacionalidad distinta a la del pabellón
+- Que el buque haya cambiado de compañía en el último año
+E: Regla I/4.1.3: también descarga ilegal, maniobra irregular o peligrosa y funcionamiento peligroso.
+
+P: De acuerdo con la regla I/4 del anexo del Convenio STCW, ¿cuál de estas deficiencias puede considerarse un peligro que justifique la detención del buque?
++ Carecer de personal descansado y apto para la primera guardia del viaje
+- No disponer de traducción al inglés del rol de despacho del buque
+- Llevar a bordo marinos de más de cinco nacionalidades distintas
+- No haber superado la tripulación un curso de idiomas en el último año natural
+E: Regla I/4.2.5; el art. X y la regla I/4.3 limitan la detención a deficiencias no subsanadas que constituyan un peligro.
+
+P: De acuerdo con la regla I/5 del anexo del Convenio STCW, ¿en qué caso deben establecerse sanciones o medidas disciplinarias?
++ Cuando una compañía o el capitán contrate a una persona sin el título exigido
+- Cuando un marino solicite el refrendo de su título a otra Parte
+- Cuando el título esté redactado en un idioma distinto del inglés
+- Cuando un oficial se niegue a hacer horas extraordinarias de guardia
+E: Regla I/5.4: también cuando el capitán permite funciones sin título o se obtiene un contrato con documentos falsos.
+
+P: De acuerdo con la regla I/9 del anexo del Convenio STCW, ¿qué edad mínima deben haber cumplido todos los aspirantes a un título?
++ 16 años
+- 17 años
+- 18 años, o 21 para oficiales
+- 20 años
+E: Regla I/9.4.1. Algunas reglas exigen más (18 para oficiales; 20 para capitán de buques < 500 GT en viajes próximos a la costa).
+
+P: De acuerdo con la regla I/9 del anexo del Convenio STCW, ¿cuál es el periodo máximo de validez de los certificados médicos?
++ Dos años, o un año si el marino es menor de 18 años
+- Cinco años, o dos años si el marino es mayor de 50 años
+- Un año para todos los marinos, sin excepción por la edad
+- Tres años, o dieciocho meses si es menor de 18 años
+E: Regla I/9.5 STCW.
+
+P: De acuerdo con la regla I/9 del anexo del Convenio STCW, si el certificado médico caduca durante una travesía:
++ Sigue siendo válido hasta el siguiente puerto con facultativo, con un máximo de tres meses
+- El marino debe cesar inmediatamente en sus funciones hasta el regreso a puerto
+- El capitán puede prorrogarlo por un año anotándolo en el diario de navegación
+- Sigue siendo válido hasta el final del contrato del marino, sin límite de tiempo
+E: Regla I/9.6 STCW.
+
+P: De acuerdo con la regla I/10 del anexo del Convenio STCW, ¿se pueden reconocer títulos expedidos por un Estado que no sea Parte?
++ No
+- Sí, previa evaluación del Estado
+- Sí, si el título está en inglés
+- Solo para viajes próximos a la costa
+E: Regla I/10.4 STCW.
+
+P: De acuerdo con la regla I/10 del anexo del Convenio STCW, ¿durante cuánto tiempo puede un marino prestar servicio con un título de otra Parte mientras se tramita su refrendo de reconocimiento?
++ Hasta tres meses, con prueba documental de la solicitud
+- Hasta seis meses, sin necesidad de prueba alguna
+- Hasta un año, con autorización de la compañía
+- Hasta dos meses, solo en viajes nacionales
+E: Regla I/10.5 STCW.
+
+P: De acuerdo con la regla I/11 del anexo del Convenio STCW, ¿con qué periodicidad máxima deben capitanes y oficiales acreditar su aptitud física y la continuidad de su competencia profesional?
++ Cinco años
+- Tres años
+- Dos años
+- Diez años naturales
+E: Regla I/11.1: requisitos adicionales para buques tanque y aguas polares.
+
+P: De acuerdo con la regla I/14 del anexo del Convenio STCW, ¿sobre quién recae la responsabilidad de asignar gente de mar al servicio a bordo conforme al Convenio?
++ Sobre las compañías
+- Sobre los sindicatos
+- Sobre los Estados del puerto
+- Sobre los centros de formación
+E: Regla I/14.1: título idóneo, dotación de seguridad, documentación, familiarización y comunicación eficaz.
+
+P: De acuerdo con la regla I/16 del anexo del Convenio STCW, ¿a qué están sujetas las Partes para verificar el cumplimiento del Convenio?
++ A auditorías periódicas de la OMI conforme al Código III
+- A inspecciones anuales de la OIT en sus centros de formación
+- A controles del Estado rector del puerto sobre sus administraciones
+- A un informe de la Comisión Europea sobre sus títulos expedidos
+E: Regla I/16 (enmiendas de 2014, en vigor el 1 de enero de 2016).
+
+P: De acuerdo con la regla II/1 del anexo del Convenio STCW, ¿a partir de qué arqueo bruto se aplica el título de oficial encargado de la guardia de navegación?
++ 500
+- 3.000
+- 300
+- 1.600
+E: Regla II/1.1: edad mínima de 18 años y periodo de embarco de 12 o 36 meses según el programa.
+
+P: De acuerdo con la regla II/1 del anexo del Convenio STCW, durante el periodo de embarco requerido el aspirante a oficial de guardia de navegación habrá desempeñado cometidos de guardia de puente durante al menos:
++ Seis meses, bajo la supervisión del capitán o de un oficial cualificado
+- Doce meses, bajo la supervisión del práctico del puerto de matrícula
+- Tres meses, de forma autónoma y sin supervisión de ningún oficial
+- Treinta y seis meses, en cualquier sección del buque sin distinción
+E: Regla II/1.2.3 STCW.
+
+P: De acuerdo con la regla II/2 del anexo del Convenio STCW, ¿qué periodo de embarco como oficial de guardia se exige para el título de capitán de buques de arqueo bruto igual o superior a 3.000?
++ 36 meses, reducibles a 24 si se han servido 12 como primer oficial
+- 12 meses en cualquier caso, sin posibilidad de reducción alguna
+- 24 meses, reducibles a 12 si se ha hecho un curso de simulador
+- 48 meses, de los cuales al menos 24 como primer oficial de puente titulado
+E: Regla II/2.2.1.2; para primer oficial se exigen 12 meses (II/2.2.1.1).
+
+P: De acuerdo con la regla II/3 del anexo del Convenio STCW, ¿qué edad mínima debe tener el aspirante al título de capitán de buques de arqueo bruto inferior a 500 dedicados a viajes próximos a la costa?
++ 20 años
+- 18 años
+- 21 años cumplidos
+- 25 años
+E: Regla II/3.6.1: además de 12 meses de embarco como oficial de guardia.
+
+P: De acuerdo con la regla II/4 del anexo del Convenio STCW, ¿qué edad mínima se exige al marinero que forme parte de la guardia de navegación?
++ 16 años
+- 18 años cumplidos
+- 17 años
+- 20 años
+E: Regla II/4.2.1: seis meses de embarco, o formación especial con dos meses de embarco.
+
+P: De acuerdo con la regla II/5 del anexo del Convenio STCW, ¿qué periodo de embarco como marinero de puente se exige al marinero de primera de puente, además de estar cualificado para la guardia?
++ 18 meses, o 12 meses si ha concluido la formación aprobada
+- 6 meses, o 2 meses si ha concluido la formación especial aprobada
+- 36 meses, sin posibilidad de reducción por formación
+- 24 meses, de los cuales 12 en buques de pasaje
+E: Regla II/5.2.3; edad mínima de 18 años.
+
+P: De acuerdo con la regla III/1 del anexo del Convenio STCW, ¿a partir de qué potencia propulsora se exige título de competencia al oficial encargado de la guardia de máquinas?
++ 750 kW
+- 350 kW
+- 3.000 kW
+- 1.500 kW
+E: Regla III/1.1: también al designado para servir en una cámara de máquinas sin dotación permanente.
+
+P: La regla III/2 del Convenio STCW define los requisitos de titulación de los jefes y primeros oficiales de máquinas de buques cuya máquina propulsora principal tenga una potencia igual o superior a:
++ 3.000 kW
+- 750 kW
+- 10.000 kW
+- 300 kW
+E: Regla III/2 (pregunta de 2022); la regla III/3 cubre de 750 a 3.000 kW.
+
+P: De acuerdo con la regla III/3 del anexo del Convenio STCW, ¿puede quien esté cualificado como primer oficial de máquinas de buques de 3.000 kW o más servir como jefe de máquinas en buques de menos de 3.000 kW?
++ Sí, a condición de que se haya refrendado debidamente el título
+- No, necesita obtener un título de jefe de máquinas completamente nuevo
+- Sí, sin requisitos adicionales y en cualquier tipo de buque mercante
+- Solo si el buque realiza viajes próximos a la costa y con un práctico
+E: Regla III/3.3 STCW.
+
+P: Conforme al Convenio STCW 1978, ¿qué regla establece los requisitos mínimos de titulación del marinero de primera de máquinas en una cámara de máquinas con dotación permanente o sin ella?
++ Regla III/5
+- Regla III/4
+- Regla II/5
+- Regla II/4
+E: Pregunta de 2021. III/4: marinero de guardia de máquinas; II/4 y II/5: marineros de puente.
+
+P: De acuerdo con la regla III/6 del anexo del Convenio STCW, ¿a partir de qué potencia propulsora necesita título de competencia el oficial electrotécnico?
++ 750 kW
+- 3.000 kW
+- 1.000 kW
+- 500 kW
+E: Regla III/6.1: edad mínima de 18 años; las normas de competencia están en la sección A-III/6.
+
+P: De acuerdo con la regla IV/2 del anexo del Convenio STCW, ¿qué título debe poseer quien tenga a su cargo cometidos radioeléctricos en un buque que deba participar en el SMSSM?
++ El título del SMSSM conforme al Reglamento de Radiocomunicaciones
+- El título de oficial electrotécnico conforme a la regla III/6
+- El certificado de suficiencia de oficial de protección del buque
+- Ninguno, basta con la autorización verbal del capitán del buque
+E: Regla IV/2.1: el aspirante al título de competencia tendrá 18 años (IV/2.2).
+
+P: De acuerdo con la regla V/1-1 del anexo del Convenio STCW, ¿qué formación a bordo permite sustituir los tres meses de embarco para el título de formación avanzada en petroleros?
++ Un mes de formación con al menos tres operaciones de carga y tres de descarga
+- Una semana de formación con una operación completa de carga y descarga
+- Seis meses de formación sin necesidad de participar en operaciones
+- Dos meses de formación en cualquier tipo de buque de carga seca
+E: Regla V/1-1.4.2.2; el mismo esquema rige para quimiqueros (V/1-1.6) y gaseros (V/1-2.4).
+
+P: Conforme al Convenio STCW 1978, la regla V/2 sobre formación y cualificación del personal de los buques de pasaje se aplicará a:
++ Capitanes, oficiales, marineros y demás personal de buques de pasaje en viajes internacionales
+- Capitanes y oficiales de puente, con exclusión de los marineros y del resto del personal
+- Únicamente a los marineros que asisten al pasaje, siendo potestativa para capitanes y oficiales
+- Exclusivamente a los auxiliares de pasaje de los buques que realizan viajes nacionales
+E: Regla V/2.1 (preguntas de 2020 y 2026). La Administración decide su aplicación en viajes nacionales.
+
+P: De acuerdo con la regla V/2 del anexo del Convenio STCW, ¿quién debe superar la formación aprobada sobre gestión de emergencias y comportamiento humano en buques de pasaje?
++ Capitán, jefe de máquinas, primeros oficiales y responsables de la seguridad del pasaje
+- Todo el personal que preste servicio directo a los pasajeros en los espacios de pasaje
+- Solo los marineros asignados a las embarcaciones de supervivencia del buque
+- Únicamente el oficial de protección del buque designado por la compañía
+E: Regla V/2.8; se exige formación de repaso cada cinco años (V/2.4).
+
+P: De acuerdo con la regla V/3 del anexo del Convenio STCW, ¿a qué buques se refieren sus requisitos especiales de formación?
++ A los buques regidos por el Código IGF, de gas u otros combustibles de bajo punto de inflamación
+- A los buques que transportan mercancías peligrosas en bultos conforme al Código IMDG
+- A los buques de pasaje de transbordo rodado que realizan viajes internacionales
+- A los buques que operan en aguas polares conforme al Código polar
+E: Regla V/3 (enmiendas de 2015, en vigor el 1 de enero de 2017). Aguas polares: regla V/4.
+
+P: De acuerdo con la regla V/4 del anexo del Convenio STCW, ¿qué periodo de embarco se exige para el título de formación avanzada en buques que operen en aguas polares?
++ Dos meses en la sección de puente en aguas polares, u otro equivalente
+- Seis meses en cualquier sección del buque en aguas polares
+- Doce meses como capitán en buques rompehielos
+- No se exige embarco, basta con el curso aprobado
+E: Regla V/4.4.2 (enmiendas de 2016, en vigor el 1 de julio de 2018).
+
+P: De acuerdo con la regla VI/2 del anexo del Convenio STCW, ¿qué se exige al aspirante al certificado de suficiencia en el manejo de botes de rescate rápidos?
++ Poseer el certificado de embarcaciones de supervivencia y botes de rescate y un curso aprobado
+- Haber cumplido 21 años y tener un título de capitán de cualquier categoría
+- Haber completado 36 meses de embarco en buques de pasaje de transbordo rodado
+- Ninguna formación, porque basta con la familiarización a bordo del buque
+E: Regla VI/2.2; para embarcaciones de supervivencia: 18 años y 12 meses de embarco o curso con 6 meses (VI/2.1).
+
+P: De acuerdo con la regla VII/3 del anexo del Convenio STCW, la expedición de títulos alternativos NO podrá utilizarse para:
++ Reducir el número de miembros de la tripulación a bordo
+- Consignar funciones tomadas de las secciones del Código de Formación
+- Facilitar el carácter intercambiable de los títulos
+- Adaptar la formación a nuevas formas de organización
+E: Regla VII/3.3.1: tampoco para rebajar el nivel profesional ni asignar a un solo titulado las guardias de puente y máquinas.
+
+P: De acuerdo con la regla VIII/1 del anexo del Convenio STCW, ¿con qué finalidad establece cada Administración periodos de descanso para el personal de guardia?
++ Prevenir la fatiga
+- Reducir los costes
+- Fomentar la formación
+- Facilitar los relevos
+E: Regla VIII/1.1: también se adoptan medidas contra el uso indebido de drogas y alcohol (VIII/1.2).
+
+P: De acuerdo con la regla VIII/2 del anexo del Convenio STCW, ¿dónde deben encontrarse los oficiales encargados de la guardia de navegación durante sus periodos de servicio?
++ Físicamente presentes en el puente o en lugares directamente relacionados con él
+- En cualquier lugar del buque, siempre que estén localizables por teléfono
+- En su camarote, disponibles para acudir al puente si se activa una alarma
+- En la cámara de máquinas, para coordinar la propulsión con el puente
+E: Regla VIII/2.2.1: por ejemplo el cuarto de derrota o el puesto de control del puente. Los de máquinas deben estar localizables y disponibles de inmediato.
