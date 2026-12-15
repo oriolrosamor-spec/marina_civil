@@ -1,359 +1,360 @@
 # C017 · Políticas de igualdad, contra la violencia de género, discapacidad y dependencia
 # Fuentes: CE, LO 3/2007 (BOE-A-2007-6115), LO 1/2004 (BOE-A-2004-21760), Ley 15/2022 (BOE-A-2022-11589), RDLeg. 1/2013 (BOE-A-2013-12632) y Ley 39/2006 (BOE-A-2006-21990) consolidados, y resumen C017.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 
-P: ¿Qué artículo de la Constitución consagra la igualdad ante la ley y prohíbe la discriminación?
+P: ¿Qué artículo de la Constitución Española consagra la igualdad ante la ley y prohíbe la discriminación?
 + El artículo 14
 - El artículo 9.2
 - El artículo 1.1
 - El artículo 49
-E: Art. 14 CE: los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna (igualdad formal).
+E: Art. 14 CE: igualdad formal.
 
-P: ¿Qué artículo de la Constitución obliga a los poderes públicos a promover la igualdad real y efectiva?
+P: ¿Qué artículo de la Constitución Española obliga a los poderes públicos a promover la igualdad real y efectiva?
 + El artículo 9.2
 - El artículo 14
 - El artículo 103.1
 - El artículo 23.2
-E: Art. 9.2 CE: corresponde a los poderes públicos promover las condiciones para que la libertad y la igualdad sean reales y efectivas (igualdad material).
+E: Art. 9.2 CE: igualdad material.
 
-P: ¿Qué artículo de la Constitución, reformado en 2024, se refiere a las personas con discapacidad?
+P: ¿Qué artículo de la Constitución Española, reformado en 2024, se refiere a las personas con discapacidad?
 + El artículo 49
 - El artículo 43
 - El artículo 50
 - El artículo 41
-E: Art. 49 CE, reformado en febrero de 2024: las personas con discapacidad ejercen los derechos del Título I en condiciones de libertad e igualdad reales y efectivas.
+E: Art. 49 CE, reformado el 15 de febrero de 2024: ejercen los derechos del Título I en condiciones de libertad e igualdad reales y efectivas.
 
 P: ¿Qué ley orgánica regula la igualdad efectiva de mujeres y hombres?
-+ La Ley Orgánica 3/2007, de 22 de marzo
-- La Ley Orgánica 1/2004, de 28 de diciembre
++ La Ley Orgánica 3/2007
+- La Ley Orgánica 1/2004
 - La Ley Orgánica 10/2022
 - La Ley 15/2022
-E: La LO 3/2007, para la igualdad efectiva de mujeres y hombres (LOIEMH).
+E: LO 3/2007, de 22 de marzo (LOIEMH).
 
-P: Según la LO 3/2007, ¿qué es la discriminación directa por razón de sexo?
-+ La situación de una persona tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable
+P: De acuerdo con el artículo 6.1 de la Ley Orgánica 3/2007, ¿qué es la discriminación directa por razón de sexo?
++ Un trato menos favorable por razón de sexo en situación comparable
 - Una práctica aparentemente neutra que perjudica a un sexo
-- Cualquier diferencia de salario
-- La adopción de acciones positivas
-E: Art. 6.1 LOIEMH: trato menos favorable en atención al sexo respecto de otra persona en situación comparable.
+- Cualquier diferencia salarial entre trabajadores de una empresa
+- La adopción de medidas de acción positiva en favor de las mujeres
+E: Art. 6.1 LOIEMH.
 
-P: ¿Qué es la discriminación indirecta por razón de sexo?
-+ Una disposición, criterio o práctica aparentemente neutros que pone a personas de un sexo en desventaja particular, sin justificación objetiva
-- El trato desfavorable expreso por razón de sexo
-- El acoso sexual
-- Una medida de acción positiva
-E: Art. 6.2 LOIEMH: criterio aparentemente neutro que sitúa en desventaja a un sexo, salvo justificación objetiva, legítima, necesaria y adecuada.
+P: De acuerdo con el artículo 6.2 de la Ley Orgánica 3/2007, ¿qué es la discriminación indirecta por razón de sexo?
++ Un criterio aparentemente neutro que pone en desventaja a un sexo
+- Un trato desfavorable expreso y directo por razón de sexo
+- Un comportamiento de naturaleza sexual que atenta contra la dignidad
+- Una medida específica para corregir desigualdades de hecho
+E: Art. 6.2 LOIEMH: salvo justificación objetiva, legítima, necesaria y adecuada.
 
-P: ¿Cómo califica la LO 3/2007 el trato desfavorable a las mujeres relacionado con el embarazo o la maternidad?
-+ Discriminación directa por razón de sexo
+P: De acuerdo con el artículo 8 de la Ley Orgánica 3/2007, ¿cómo se califica el trato desfavorable relacionado con el embarazo o la maternidad?
++ Discriminación directa
 - Discriminación indirecta
 - Acción positiva
 - Conducta lícita
-E: Art. 8 LOIEMH: constituye discriminación directa por razón de sexo todo trato desfavorable relacionado con el embarazo o la maternidad.
+E: Art. 8 LOIEMH.
 
-P: ¿Qué es el acoso sexual según la LO 3/2007?
-+ Cualquier comportamiento verbal o físico de naturaleza sexual que atente contra la dignidad, creando un entorno intimidatorio, degradante u ofensivo
-- Cualquier comportamiento realizado en función del sexo de una persona
-- La discriminación salarial
-- La negativa a conceder un permiso
-E: Art. 7.1 LOIEMH: comportamiento de naturaleza sexual que atente contra la dignidad; el acoso por razón de sexo es el realizado en función del sexo (art. 7.2).
+P: De acuerdo con el artículo 7.1 de la Ley Orgánica 3/2007, ¿qué es el acoso sexual?
++ Un comportamiento sexual que atenta contra la dignidad
+- Un comportamiento realizado en función del sexo
+- Una diferencia salarial por razón de sexo
+- La denegación injustificada de un permiso
+E: Art. 7.1 LOIEMH: verbal o físico, creando un entorno intimidatorio, degradante u ofensivo. El acoso por razón de sexo es el realizado en función del sexo (art. 7.2).
 
-P: ¿Qué son las acciones positivas?
-+ Medidas específicas en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho
-- Sanciones a quienes discriminan
-- Campañas publicitarias
-- Ayudas exclusivas para hombres
-E: Art. 11.1 LOIEMH: medidas específicas para corregir desigualdades de hecho, razonables y proporcionadas, mientras subsistan.
+P: De acuerdo con el artículo 11.1 de la Ley Orgánica 3/2007, ¿qué son las acciones positivas?
++ Medidas para corregir desigualdades de hecho
+- Sanciones a quienes discriminan por sexo
+- Campañas publicitarias institucionales
+- Ayudas reservadas exclusivamente a hombres
+E: Art. 11.1 LOIEMH: razonables y proporcionadas, mientras subsistan las situaciones de desigualdad.
 
-P: ¿Pueden las personas privadas adoptar acciones positivas?
+P: De acuerdo con el artículo 11.2 de la Ley Orgánica 3/2007, ¿pueden las personas privadas adoptar acciones positivas?
 + Sí, en los términos de la ley
 - No, solo los poderes públicos
 - Solo las empresas públicas
 - Solo con autorización judicial
-E: Art. 11.2 LOIEMH: también las personas físicas y jurídicas privadas podrán adoptar este tipo de medidas.
+E: Art. 11.2 LOIEMH: personas físicas y jurídicas privadas.
 
-P: ¿Qué principio implica que la igualdad informe toda la actuación de los poderes públicos?
+P: De acuerdo con el artículo 15 de la Ley Orgánica 3/2007, ¿qué principio hace que la igualdad informe toda la actuación de los poderes públicos?
 + La transversalidad
 - La subsidiariedad
 - La jerarquía
 - La desconcentración
-E: Art. 15 LOIEMH: el principio de igualdad informará, con carácter transversal, la actuación de todos los Poderes Públicos.
+E: Art. 15 LOIEMH.
 
-P: ¿Qué deben incorporar los proyectos de disposiciones generales que se someten al Consejo de Ministros?
-+ Un informe sobre su impacto por razón de género
+P: De acuerdo con el artículo 19 de la Ley Orgánica 3/2007, ¿qué deben incorporar los proyectos de disposiciones generales sometidos al Consejo de Ministros?
++ Un informe de impacto de género
 - Un informe del Tribunal de Cuentas
 - Una evaluación de impacto ambiental
 - El dictamen del Defensor del Pueblo
-E: Art. 19 LOIEMH: deberán incorporar un informe sobre su impacto por razón de género.
+E: Art. 19 LOIEMH.
 
-P: ¿Qué se entiende por composición equilibrada de mujeres y hombres?
-+ Que las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento
-- Que haya exactamente el mismo número de cada sexo
-- Que haya al menos un 20 por ciento de cada sexo
-- Que la mayoría sean mujeres
-E: DA 1.ª LOIEMH: presencia de mujeres y hombres de forma que cada sexo no supere el 60% ni sea inferior al 40%.
+P: De acuerdo con la disposición adicional primera de la Ley Orgánica 3/2007, ¿qué se entiende por composición equilibrada?
++ Ningún sexo por encima del 60 % ni por debajo del 40 %
+- Exactamente el mismo número de personas de cada sexo
+- Al menos un 20 % de personas de cada uno de los sexos
+- Una mayoría de mujeres en todos los órganos colegiados
+E: DA 1.ª LOIEMH.
 
-P: ¿Qué principio debe atender el Gobierno en el nombramiento de los titulares de órganos directivos de la AGE?
-+ El principio de presencia equilibrada de mujeres y hombres
-- El principio de antigüedad
-- El principio de afinidad política
-- El principio de territorialidad
-E: Art. 52 LOIEMH: el Gobierno atenderá al principio de presencia equilibrada en el nombramiento de titulares de órganos directivos.
+P: De acuerdo con el artículo 52 de la Ley Orgánica 3/2007, ¿qué principio atiende el Gobierno al nombrar a los titulares de órganos directivos de la AGE?
++ La presencia equilibrada de mujeres y hombres
+- La antigüedad de los candidatos en el servicio
+- La afinidad política con el Gobierno de turno
+- La procedencia territorial de los candidatos
+E: Art. 52 LOIEMH.
 
-P: ¿Qué empresas están obligadas a elaborar y aplicar un plan de igualdad?
+P: De acuerdo con el artículo 45.2 de la Ley Orgánica 3/2007, ¿qué empresas están obligadas a elaborar un plan de igualdad?
 + Las de cincuenta o más trabajadores
 - Las de más de doscientos cincuenta trabajadores
-- Todas las empresas sin excepción
-- Solo las empresas públicas
-E: Art. 45.2 LOIEMH: las empresas de cincuenta o más trabajadores deberán elaborar y aplicar un plan de igualdad.
+- Todas las empresas, sin excepción
+- Solo las empresas del sector público
+E: Art. 45.2 LOIEMH.
 
-P: ¿Qué ley orgánica de 2024 refuerza la representación paritaria de mujeres y hombres?
+P: ¿Qué ley orgánica de 2024 regula la representación paritaria y la presencia equilibrada de mujeres y hombres?
 + La Ley Orgánica 2/2024
 - La Ley Orgánica 1/2024
 - La Ley Orgánica 3/2024
 - La Ley 4/2023
-E: La LO 2/2024, de 1 de agosto, de representación paritaria y presencia equilibrada de mujeres y hombres.
+E: LO 2/2024, de 1 de agosto.
 
 P: ¿Qué ley orgánica regula las medidas de protección integral contra la violencia de género?
-+ La Ley Orgánica 1/2004, de 28 de diciembre
++ La Ley Orgánica 1/2004
 - La Ley Orgánica 3/2007
 - La Ley Orgánica 10/2022
 - La Ley Orgánica 8/2021
-E: La LO 1/2004 regula las medidas de protección integral contra la violencia de género.
+E: LO 1/2004, de 28 de diciembre.
 
-P: ¿Qué violencia es objeto de la LO 1/2004?
-+ La ejercida sobre las mujeres por quienes sean o hayan sido sus cónyuges o estén o hayan estado ligados a ellas por relación de afectividad, aun sin convivencia
-- Toda violencia en el ámbito doméstico
-- La violencia ejercida por desconocidos en la vía pública
-- La violencia laboral
-E: Art. 1.1 LO 1/2004: violencia como manifestación de la discriminación y relaciones de poder de los hombres sobre las mujeres, en el ámbito de la pareja o expareja.
+P: De acuerdo con el artículo 1.1 de la Ley Orgánica 1/2004, ¿qué violencia es objeto de la ley?
++ La ejercida sobre la mujer por su pareja o expareja
+- Toda violencia producida en el ámbito doméstico
+- La ejercida por desconocidos en la vía pública
+- La violencia producida en el ámbito laboral
+E: Art. 1.1 LO 1/2004: por quienes sean o hayan sido sus cónyuges o estén o hayan estado ligados a ellas por relación de afectividad, aun sin convivencia.
 
-P: ¿Qué actos comprende la violencia de género de la LO 1/2004?
-+ Todo acto de violencia física y psicológica, incluidas agresiones sexuales, amenazas, coacciones o privación arbitraria de libertad
-- Solo la violencia física con lesiones
-- Solo las amenazas
-- Solo la violencia económica
-E: Art. 1.3 LO 1/2004: comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, amenazas, coacciones o privación arbitraria de libertad.
+P: De acuerdo con el artículo 1.3 de la Ley Orgánica 1/2004, ¿qué actos comprende la violencia de género?
++ Todo acto de violencia física y psicológica
+- Solo la violencia física con resultado de lesiones
+- Solo las amenazas y coacciones graves
+- Solo la violencia de carácter económico
+E: Art. 1.3 LO 1/2004: incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad.
 
-P: ¿Qué derecho reconoce la LO 1/2004 a la funcionaria víctima de violencia de género?
-+ La reducción o reordenación del tiempo de trabajo, la movilidad geográfica y la excedencia
-- La jubilación anticipada inmediata
-- El ascenso automático
+P: De acuerdo con el artículo 24 de la Ley Orgánica 1/2004, ¿qué derecho tiene la funcionaria víctima de violencia de género?
++ Reordenar su jornada, movilidad y excedencia
+- La jubilación anticipada de forma inmediata
+- El ascenso automático al grupo superior
 - La exención de toda obligación de servicio
 E: Art. 24 LO 1/2004: reducción o reordenación del tiempo de trabajo, movilidad geográfica y excedencia.
 
-P: ¿Qué derechos laborales reconoce la LO 1/2004 a la trabajadora víctima de violencia de género?
-+ Reducción o reordenación del tiempo de trabajo, movilidad geográfica, cambio de centro y suspensión o extinción del contrato
+P: De acuerdo con el artículo 21.1 de la Ley Orgánica 1/2004, ¿qué derechos laborales tiene la trabajadora víctima de violencia de género?
++ Reordenación del tiempo, movilidad o suspensión
 - Indemnización a cargo de la empresa en todo caso
-- Doble salario durante un año
-- Despido disciplinario del agresor
-E: Art. 21.1 LO 1/2004: reducción o reordenación del tiempo de trabajo, movilidad geográfica, cambio de centro, suspensión y extinción del contrato.
+- Doble salario durante un año a cargo del Estado
+- Despido disciplinario automático del agresor
+E: Art. 21.1 LO 1/2004: también cambio de centro de trabajo.
 
-P: ¿Qué órganos judiciales especializados creó la LO 1/2004?
+P: De acuerdo con el artículo 43 de la Ley Orgánica 1/2004, ¿qué órganos judiciales especializados se crearon?
 + Los Juzgados de Violencia sobre la Mujer
 - Los Juzgados de Familia
 - Los Tribunales de Igualdad
-- Las Salas de lo Social especializadas
-E: Art. 43 LO 1/2004: crea los Juzgados de Violencia sobre la Mujer, añadiendo el art. 87 bis a la LOPJ.
+- Las Salas de lo Social especiales
+E: Art. 43 LO 1/2004: añadió el art. 87 bis a la LOPJ.
 
 P: ¿Qué ley orgánica de 2022 sitúa el consentimiento en el centro de la protección de la libertad sexual?
-+ La Ley Orgánica 10/2022, de garantía integral de la libertad sexual
++ La Ley Orgánica 10/2022
 - La Ley Orgánica 1/2004
 - La Ley 15/2022
 - La Ley Orgánica 8/2021
-E: La LO 10/2022, de garantía integral de la libertad sexual, conocida por centrar la regulación en el consentimiento.
+E: LO 10/2022, de garantía integral de la libertad sexual.
 
 P: ¿Qué ley regula con carácter general la igualdad de trato y la no discriminación?
 + La Ley 15/2022, de 12 de julio
-- La Ley 62/2003
-- La Ley 4/2023
+- La Ley 62/2003, de 30 de diciembre
+- La Ley 4/2023, de 28 de febrero
 - La Ley Orgánica 3/2007
-E: La Ley 15/2022, integral para la igualdad de trato y la no discriminación.
+E: Ley 15/2022, integral para la igualdad de trato y la no discriminación.
 
-P: ¿Se reconoce el derecho a la igualdad de trato de la Ley 15/2022 con independencia de la residencia legal?
-+ Sí, con independencia de nacionalidad, edad o residencia legal
-- No, solo a residentes legales
-- Solo a nacionales españoles
-- Solo a mayores de edad
-E: Art. 2.1 Ley 15/2022: derecho de toda persona con independencia de su nacionalidad, edad o de si disfruta o no de residencia legal.
+P: De acuerdo con el artículo 2.1 de la Ley 15/2022, ¿se reconoce el derecho a la igualdad de trato con independencia de la residencia legal?
++ Sí, con independencia de ella
+- No, solo a los residentes legales
+- Solo a los nacionales españoles
+- Solo a las personas mayores de edad
+E: Art. 2.1 Ley 15/2022: con independencia de nacionalidad, edad o residencia legal.
 
-P: ¿Qué es la discriminación múltiple según la Ley 15/2022?
-+ Cuando una persona es discriminada simultánea o consecutivamente por dos o más causas
-- Cuando se discrimina a varias personas a la vez
-- Cuando la discriminación se repite en el tiempo
-- Cuando discriminan varias Administraciones
-E: Art. 6.3.a) Ley 15/2022: discriminación simultánea o consecutiva por dos o más causas.
+P: De acuerdo con el artículo 6.3.a) de la Ley 15/2022, ¿qué es la discriminación múltiple?
++ La sufrida por dos o más causas
+- La sufrida por varias personas a la vez
+- La que se repite en el tiempo
+- La causada por varias Administraciones
+E: Art. 6.3.a) Ley 15/2022: simultánea o consecutivamente.
 
-P: ¿Qué es la discriminación interseccional?
-+ La que se produce cuando concurren o interactúan diversas causas, generando una forma específica de discriminación
-- La discriminación entre Estados
-- La discriminación en cruces de caminos
-- La discriminación por error
-E: Art. 6.3.b) Ley 15/2022: concurrencia o interacción de diversas causas que generan una forma específica de discriminación.
+P: De acuerdo con el artículo 6.3.b) de la Ley 15/2022, ¿qué es la discriminación interseccional?
++ La que surge de la interacción de varias causas
+- La producida entre distintos Estados miembros
+- La que se produce de manera involuntaria
+- La causada por la actuación de un grupo organizado
+E: Art. 6.3.b) Ley 15/2022: genera una forma específica de discriminación.
 
-P: ¿Qué es la discriminación por asociación?
-+ La que sufre una persona por su relación con otra en quien concurre una causa de discriminación
-- La que sufren las asociaciones
-- La causada por un grupo organizado
-- La discriminación en el ámbito sindical
-E: Art. 6.2.a) Ley 15/2022: trato discriminatorio debido a su relación con otra persona sobre la que concurre una causa de discriminación.
+P: De acuerdo con el artículo 6.2.a) de la Ley 15/2022, ¿qué es la discriminación por asociación?
++ La sufrida por la relación con otra persona
+- La que sufren las asociaciones sin ánimo de lucro
+- La causada por un grupo organizado de personas
+- La que se produce en el ámbito sindical o laboral
+E: Art. 6.2.a) Ley 15/2022: relación con otra persona en quien concurre una causa de discriminación.
 
-P: ¿Cómo califica la Ley 15/2022 la denegación de ajustes razonables a personas con discapacidad?
-+ Como discriminación directa
-- Como discriminación indirecta
-- Como conducta lícita
-- Como infracción leve sin más
-E: Art. 6.1.a) Ley 15/2022: se considerará discriminación directa la denegación de ajustes razonables.
+P: De acuerdo con el artículo 6.1.a) de la Ley 15/2022, ¿cómo se califica la denegación de ajustes razonables a personas con discapacidad?
++ Discriminación directa
+- Discriminación indirecta
+- Conducta lícita
+- Infracción leve
+E: Art. 6.1.a) Ley 15/2022.
 
-P: ¿Qué regla rige la carga de la prueba cuando se alegan indicios fundados de discriminación?
-+ Corresponde a la parte demandada aportar una justificación objetiva y razonable
-- Corresponde siempre al demandante probar la discriminación
-- La prueba corresponde al juez de oficio
-- No se admite prueba
-E: Art. 30.1 Ley 15/2022: aportados indicios fundados, corresponde a quien se imputa la discriminación la justificación objetiva y razonable (inversión de la carga).
+P: De acuerdo con el artículo 30.1 de la Ley 15/2022, si se aportan indicios fundados de discriminación, ¿a quién corresponde la prueba?
++ A la parte demandada, que debe justificar su conducta
+- Siempre al demandante, que debe probar la discriminación
+- Al juez, que debe investigar de oficio los hechos
+- A nadie; en estos casos no se admite prueba
+E: Art. 30.1 Ley 15/2022: inversión de la carga de la prueba; justificación objetiva y razonable.
 
-P: ¿Qué autoridad independiente crea la Ley 15/2022?
-+ La Autoridad Independiente para la Igualdad de Trato y la No Discriminación
-- La Agencia Española de Protección de Datos
-- El Consejo de Transparencia y Buen Gobierno
-- El Instituto de las Mujeres
-E: Art. 40 Ley 15/2022: crea la Autoridad Independiente para la Igualdad de Trato y la No Discriminación.
+P: De acuerdo con el artículo 40 de la Ley 15/2022, ¿qué autoridad independiente se crea?
++ La Autoridad Independiente para la Igualdad de Trato
+- La Agencia Española de Protección de Datos Personales
+- El Consejo de Transparencia y Buen Gobierno del Estado
+- El Instituto de las Mujeres y para la Igualdad
+E: Art. 40 Ley 15/2022: Autoridad Independiente para la Igualdad de Trato y la No Discriminación.
 
-P: ¿Qué ley de 2023 regula la igualdad real y efectiva de las personas trans y los derechos LGTBI?
+P: ¿Qué ley de 2023 regula la igualdad real y efectiva de las personas trans y los derechos de las personas LGTBI?
 + La Ley 4/2023
 - La Ley 15/2022
 - La Ley Orgánica 2/2024
 - La Ley 8/2021
-E: La Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y la garantía de los derechos de las personas LGTBI.
+E: Ley 4/2023, de 28 de febrero.
 
-P: ¿Qué tratado internacional inspira el modelo social de la discapacidad?
-+ La Convención de Naciones Unidas sobre los Derechos de las Personas con Discapacidad de 2006
+P: ¿Qué tratado internacional inspira el modelo social de la discapacidad, ratificado por España en 2007?
++ La Convención de la ONU de 2006
 - La Carta Social Europea de 1961
 - El Convenio Europeo de Derechos Humanos
-- La Declaración de Filadelfia
-E: La Convención de la ONU de 2006, ratificada por España en 2007, consagra el modelo social y de derechos humanos.
+- La Declaración de Filadelfia de 1944
+E: Convención de Naciones Unidas sobre los Derechos de las Personas con Discapacidad: modelo social y de derechos humanos.
 
-P: ¿Qué norma aprueba el Texto Refundido de la Ley General de Derechos de las Personas con Discapacidad?
+P: ¿Qué norma aprueba el Texto Refundido de la Ley General de Derechos de las Personas con Discapacidad y de su inclusión social?
 + El Real Decreto Legislativo 1/2013
 - El Real Decreto Legislativo 5/2015
-- La Ley 39/2006
-- La Ley 51/2003 como texto vigente
-E: El RDLeg. 1/2013, de 29 de noviembre, aprueba el texto refundido (refundió la LISMI, la LIONDAU y la Ley 49/2007).
+- La Ley 39/2006, de 14 de diciembre
+- La Ley 51/2003, de 2 de diciembre
+E: RDLeg. 1/2013, de 29 de noviembre: refundió la LISMI, la LIONDAU (Ley 51/2003) y la Ley 49/2007.
 
-P: Según el RDLeg. 1/2013, ¿qué es la discapacidad?
-+ La situación que resulta de la interacción entre personas con deficiencias previsiblemente permanentes y las barreras que limitan su participación
-- Una enfermedad incurable
-- Una situación exclusivamente médica
-- La incapacidad para trabajar
-E: Art. 2.a) RDLeg. 1/2013: interacción entre deficiencias previsiblemente permanentes y barreras (modelo social).
+P: De acuerdo con el artículo 2.a) del Real Decreto Legislativo 1/2013, ¿qué es la discapacidad?
++ La interacción entre deficiencias permanentes y barreras
+- Una enfermedad incurable diagnosticada médicamente
+- Una situación de naturaleza exclusivamente médica
+- La incapacidad permanente para trabajar
+E: Art. 2.a) RDLeg. 1/2013: deficiencias previsiblemente permanentes y barreras que limitan la participación (modelo social).
 
-P: ¿Qué grado de discapacidad reconocido otorga la condición de persona con discapacidad a efectos de la ley?
-+ Igual o superior al 33 por ciento
-- Igual o superior al 50 por ciento
-- Igual o superior al 65 por ciento
-- Cualquier grado
-E: Art. 4.2 RDLeg. 1/2013: grado de discapacidad igual o superior al 33 por ciento.
+P: De acuerdo con el artículo 4.2 del Real Decreto Legislativo 1/2013, ¿qué grado de discapacidad otorga la condición de persona con discapacidad?
++ Igual o superior al 33 %
+- Igual o superior al 50 %
+- Igual o superior al 65 %
+- Cualquier grado reconocido
+E: Art. 4.2 RDLeg. 1/2013.
 
-P: ¿Qué es la accesibilidad universal?
-+ La condición que deben cumplir entornos, bienes y servicios para ser comprensibles, utilizables y practicables por todas las personas
-- La gratuidad de los servicios públicos
-- La apertura 24 horas de las oficinas
-- El acceso libre a internet
-E: Art. 2.k) RDLeg. 1/2013: condición de entornos, procesos, bienes, productos y servicios utilizables por todas las personas en condiciones de seguridad y comodidad.
+P: De acuerdo con el artículo 2.k) del Real Decreto Legislativo 1/2013, ¿qué es la accesibilidad universal?
++ Que entornos y servicios sean utilizables por todas las personas
+- Que todos los servicios públicos sean gratuitos para todos
+- Que las oficinas públicas abran las veinticuatro horas
+- Que todo ciudadano tenga acceso libre a internet
+E: Art. 2.k) RDLeg. 1/2013: comprensibles, utilizables y practicables en condiciones de seguridad y comodidad.
 
-P: ¿Qué es el diseño universal o diseño para todas las personas?
-+ Concebir desde el origen entornos, productos y servicios utilizables por todos sin necesidad de adaptación
-- Adaptar los edificios después de construidos
+P: De acuerdo con el artículo 2.l) del Real Decreto Legislativo 1/2013, ¿qué es el diseño universal o para todas las personas?
++ Concebir desde el origen entornos utilizables por todos
+- Adaptar los edificios una vez construidos
 - Diseñar productos solo para personas con discapacidad
-- Un estilo arquitectónico
-E: Art. 2.l) RDLeg. 1/2013: actividad por la que se conciben o proyectan desde el origen entornos y productos utilizables por todas las personas.
+- Un estilo arquitectónico propio de edificios públicos
+E: Art. 2.l) RDLeg. 1/2013: sin necesidad de adaptación ni diseño especializado.
 
-P: ¿Qué cuota de reserva de empleo deben cumplir las empresas de 50 o más trabajadores?
-+ Al menos el 2 por 100 de trabajadores con discapacidad
-- Al menos el 7 por 100
-- Al menos el 5 por 100
-- Al menos el 10 por 100
-E: Art. 42.1 RDLeg. 1/2013: al menos el 2 por 100 de la plantilla deben ser trabajadores con discapacidad.
+P: De acuerdo con el artículo 42.1 del Real Decreto Legislativo 1/2013, ¿qué cuota de reserva deben cumplir las empresas de 50 o más trabajadores?
++ Al menos el 2 %
+- Al menos el 7 %
+- Al menos el 5 %
+- Al menos el 10 %
+E: Art. 42.1 RDLeg. 1/2013: trabajadores con discapacidad.
 
-P: ¿Qué reserva mínima de vacantes para personas con discapacidad rige en las ofertas de empleo público?
-+ El siete por ciento
-- El dos por ciento
-- El cinco por ciento
-- El tres por ciento
-E: Art. 59.1 TREBEP: cupo no inferior al siete por ciento de las vacantes.
+P: De acuerdo con el artículo 59.1 del TREBEP, ¿qué reserva mínima de vacantes para personas con discapacidad rige en las ofertas de empleo público?
++ El 7 %
+- El 2 %
+- El 5 %
+- El 3 %
+E: Art. 59.1 TREBEP: cupo no inferior al siete por ciento.
 
-P: ¿Qué ley de 2021 sustituyó la incapacitación judicial por un sistema de apoyos?
+P: ¿Qué ley de 2021 sustituyó la incapacitación judicial por un sistema de apoyos a las personas con discapacidad?
 + La Ley 8/2021
 - La Ley 15/2022
 - La Ley 39/2006
 - La Ley 4/2023
-E: La Ley 8/2021, de 2 de junio, reforma la legislación civil y procesal para el apoyo a las personas con discapacidad en el ejercicio de su capacidad jurídica.
+E: Ley 8/2021, de 2 de junio: apoyo en el ejercicio de su capacidad jurídica.
 
 P: ¿Qué ley regula la promoción de la autonomía personal y la atención a las personas en situación de dependencia?
 + La Ley 39/2006, de 14 de diciembre
-- La Ley 8/2021
+- La Ley 8/2021, de 2 de junio
 - El Real Decreto Legislativo 1/2013
-- La Ley 15/2022
-E: La Ley 39/2006 regula el derecho subjetivo de ciudadanía a la promoción de la autonomía y atención a la dependencia.
+- La Ley 15/2022, de 12 de julio
+E: Ley 39/2006: derecho subjetivo de ciudadanía.
 
-P: ¿Qué sistema crea la Ley 39/2006?
-+ El Sistema para la Autonomía y Atención a la Dependencia (SAAD)
-- El Sistema Nacional de Salud
-- El Sistema de Garantía Juvenil
-- El Ingreso Mínimo Vital
-E: Art. 6 Ley 39/2006: el SAAD garantiza las condiciones básicas y sirve de cauce para la colaboración de las Administraciones.
+P: De acuerdo con el artículo 6 de la Ley 39/2006, ¿qué sistema crea la ley?
++ El Sistema para la Autonomía y Atención a la Dependencia
+- El Sistema Nacional de Salud y Atención Sociosanitaria
+- El Sistema Nacional de Garantía Juvenil
+- El Sistema del Ingreso Mínimo Vital
+E: Art. 6 Ley 39/2006 (SAAD).
 
-P: ¿Qué es la autonomía según la Ley 39/2006?
-+ La capacidad de controlar, afrontar y tomar decisiones personales sobre cómo vivir y desarrollar las actividades de la vida diaria
-- La independencia económica
-- La capacidad de trabajar
+P: De acuerdo con el artículo 2.1 de la Ley 39/2006, ¿qué es la autonomía?
++ La capacidad de decidir cómo vivir el día a día
+- La independencia económica de la persona
+- La capacidad para desempeñar un trabajo
 - La competencia autonómica en servicios sociales
-E: Art. 2.1 Ley 39/2006: capacidad de controlar, afrontar y tomar, por propia iniciativa, decisiones personales.
+E: Art. 2.1 Ley 39/2006: controlar, afrontar y tomar, por propia iniciativa, decisiones personales sobre las actividades de la vida diaria.
 
-P: ¿Cómo define la Ley 39/2006 la situación de dependencia?
-+ Estado de carácter permanente en que la persona precisa la atención de otras o ayudas importantes para las actividades básicas de la vida diaria
-- Cualquier enfermedad temporal
-- La situación de desempleo
-- La minoría de edad
-E: Art. 2.2 Ley 39/2006: estado permanente en que, por edad, enfermedad o discapacidad, se precisa ayuda para actividades básicas de la vida diaria.
+P: De acuerdo con el artículo 2.2 de la Ley 39/2006, ¿qué es la situación de dependencia?
++ Un estado permanente que exige ayuda para actividades básicas
+- Cualquier enfermedad de carácter temporal o transitorio
+- La situación legal de desempleo de larga duración
+- La situación jurídica de minoría de edad
+E: Art. 2.2 Ley 39/2006: por edad, enfermedad o discapacidad.
 
-P: ¿Qué grado de dependencia corresponde a la dependencia moderada?
+P: De acuerdo con el artículo 26.1.a) de la Ley 39/2006, ¿qué grado corresponde a la dependencia moderada?
 + Grado I
 - Grado II
 - Grado III
 - Grado 0
-E: Art. 26.1.a) Ley 39/2006: Grado I, dependencia moderada: ayuda para varias actividades al menos una vez al día.
+E: Art. 26.1.a) Ley 39/2006: ayuda para varias actividades al menos una vez al día.
 
-P: ¿Qué grado corresponde a la dependencia severa?
+P: De acuerdo con el artículo 26.1.b) de la Ley 39/2006, ¿qué grado corresponde a la dependencia severa?
 + Grado II
 - Grado I
 - Grado III
 - Grado IV
-E: Art. 26.1.b) Ley 39/2006: Grado II, dependencia severa: ayuda dos o tres veces al día, sin apoyo permanente de cuidador.
+E: Art. 26.1.b) Ley 39/2006: ayuda dos o tres veces al día, sin apoyo permanente de cuidador.
 
-P: ¿Qué grado corresponde a la gran dependencia?
+P: De acuerdo con el artículo 26.1.c) de la Ley 39/2006, ¿qué grado corresponde a la gran dependencia?
 + Grado III
 - Grado II
 - Grado I
 - Grado IV
-E: Art. 26.1.c) Ley 39/2006: Grado III, gran dependencia: ayuda varias veces al día y apoyo indispensable y continuo de otra persona.
+E: Art. 26.1.c) Ley 39/2006: apoyo indispensable y continuo de otra persona.
 
-P: ¿Qué naturaleza pueden tener las prestaciones del sistema de dependencia?
+P: De acuerdo con el artículo 14.1 de la Ley 39/2006, ¿qué naturaleza pueden tener las prestaciones de dependencia?
 + Servicios y prestaciones económicas
 - Solo prestaciones económicas
 - Solo servicios residenciales
 - Solo beneficios fiscales
-E: Art. 14.1 Ley 39/2006: las prestaciones podrán tener naturaleza de servicios y de prestaciones económicas.
+E: Art. 14.1 Ley 39/2006.
 
-P: ¿Quién determina los órganos de valoración de la situación de dependencia?
+P: De acuerdo con el artículo 27.1 de la Ley 39/2006, ¿quién determina los órganos de valoración de la dependencia?
 + Las comunidades autónomas
 - El Ministerio de Hacienda
-- Los Ayuntamientos en exclusiva
-- El Tribunal Supremo
-E: Art. 27.1 Ley 39/2006: las comunidades autónomas determinarán los órganos de valoración, que emiten dictamen sobre el grado.
+- Los Ayuntamientos, en exclusiva
+- El Instituto de Mayores estatal
+E: Art. 27.1 Ley 39/2006: emiten dictamen sobre el grado.
 
-P: ¿Qué enfoque deben tener las prestaciones de dependencia tras su reforma?
-+ De base comunitaria y centrado en las personas, acorde a su voluntad y preferencias
+P: De acuerdo con el artículo 14.2 de la Ley 39/2006, ¿qué enfoque deben tener las prestaciones de dependencia?
++ Comunitario y centrado en la persona
 - Exclusivamente institucional y residencial
-- Centrado en el coste mínimo
-- Decidido sin participación de la persona
-E: Art. 14.2 Ley 39/2006: prestaciones de base comunitaria, con enfoque de derechos y centrado en las personas.
+- Centrado en el menor coste posible
+- Decidido sin participación del afectado
+E: Art. 14.2 Ley 39/2006: con enfoque de derechos, acorde a la voluntad y preferencias de la persona.
