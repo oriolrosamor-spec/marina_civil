@@ -1,0 +1,331 @@
+# E005 · TRLPEMM (2): Marina Mercante y Administración Marítima
+# Fuente: RDLeg 2/2011 (BOE-A-2011-16467) consolidado: arts. 6-8, 251-266, 278, DA 16.ª; Ley 2/2024.
+
+P: ¿Qué naturaleza tiene el Registro de Buques y Empresas Navieras?
++ Registro público de carácter administrativo
+- Registro jurídico de bienes de carácter civil
+- Registro mercantil
+- Registro privado de la Asociación de Navieros
+E: Art. 251.1 TRLPEMM.
+
+P: ¿Qué se inscribe en el Registro de Buques y Empresas Navieras?
++ Los buques abanderados en España y las empresas navieras españolas
+- Solo los buques mercantes de más de 24 metros
+- Los buques extranjeros que hacen escala en España
+- Los contratos de fletamento
+E: Art. 251.1 TRLPEMM.
+
+P: ¿Exime la inscripción en el Registro de Buques y Empresas Navieras de inscribirse en otros registros públicos?
++ No
+- Sí, de todos
+- Sí, del Registro de Bienes Muebles
+- Solo en buques de recreo
+E: Art. 251.4 TRLPEMM.
+
+P: ¿Dónde está situado el Registro Especial de Buques y Empresas Navieras?
++ En la Comunidad Autónoma de Canarias
+- En Madrid
+- En Baleares
+- En Ceuta
+E: DA 16.ª.1.b) TRLPEMM.
+
+P: ¿A través de qué oficinas se gestiona el Registro Especial?
++ Dos oficinas, en Las Palmas de Gran Canaria y en Santa Cruz de Tenerife, integradas en las Capitanías Marítimas
+- Una oficina central en Madrid
+- Las Autoridades Portuarias canarias
+- El Gobierno de Canarias
+E: DA 16.ª.2.a) TRLPEMM.
+
+P: ¿Qué efecto tiene la inscripción de un buque en el Registro Especial?
++ Su baja simultánea, en su caso, en el Registro de Buques y Empresas Navieras
+- Su doble inscripción en ambos registros
+- La pérdida del pabellón español
+- Su inscripción automática en un registro extranjero
+E: DA 16.ª.3.a) TRLPEMM.
+
+P: ¿Qué nacionalidad tienen los buques debidamente registrados y abanderados en España?
++ La española, a todos los efectos
+- La del propietario
+- La comunitaria
+- La del Estado de construcción
+E: Art. 252.1 TRLPEMM.
+
+P: ¿Quién puede registrar y abanderar buques civiles en España?
++ Las personas residentes o domiciliadas en España u otro Estado del EEE, que en este caso deben designar un representante en España
+- Solo los españoles
+- Cualquier persona del mundo sin requisitos
+- Solo las sociedades con sede en España
+E: Art. 252.2 TRLPEMM.
+
+P: Para la navegación de recreo, ¿qué número máximo de personas, sin contar la tripulación, puede utilizar el buque?
++ 12
+- 6
+- 24
+- 50
+E: Art. 252.2 TRLPEMM.
+
+P: ¿Con cuántas detenciones en firme en 36 meses puede darse de baja un buque de menos de 18 años sujeto a control del Estado rector del puerto?
++ Tres
+- Dos
+- Cuatro
+- Una
+E: Art. 252.4 TRLPEMM: tres detenciones en 36 meses, o dos si el buque tiene 18 o más años.
+
+P: ¿Con cuántas detenciones en firme en 36 meses puede darse de baja un buque de 18 o más años?
++ Dos
+- Tres
+- Una
+- Cinco
+E: Art. 252.4 TRLPEMM.
+
+P: ¿Qué nacionalidad deben tener, con carácter general, el capitán y el primer oficial de cubierta de los buques nacionales?
++ La de un Estado del Espacio Económico Europeo
+- Necesariamente la española
+- Cualquiera
+- La del Estado del naviero
+E: Art. 253.2 TRLPEMM.
+
+P: ¿Qué porcentaje mínimo del resto de la dotación de un buque mercante debe ser español o del EEE?
++ El 50 %
+- El 25 %
+- El 75 %
+- El 100 %
+E: Art. 253.2 TRLPEMM.
+
+P: ¿Qué obligación de seguro impone el art. 254 a las navieras españolas?
++ Asegurar la responsabilidad civil derivada de la explotación de sus buques
+- Asegurar el casco a todo riesgo
+- Asegurar la carga de los cargadores
+- Ninguna
+E: Art. 254 TRLPEMM.
+
+P: ¿Pueden las navieras españolas exportar libremente sus buques mercantes?
++ Sí, aunque los acreedores con cargas inscritas pueden exigir garantía previa
+- No, necesitan autorización del Consejo de Ministros
+- No, nunca
+- Solo a Estados de la UE
+E: Art. 255.2 TRLPEMM.
+
+P: ¿Qué ocurre si la Dirección General de la Marina Mercante no resuelve la baja registral en plazo?
++ Se entiende concedida a los cuarenta y cinco días
+- Se entiende denegada al mes
+- Se entiende concedida a los tres meses
+- Se archiva el expediente
+E: Art. 255.3 TRLPEMM.
+
+P: ¿A qué buques queda reservada la navegación interior con finalidad mercantil?
++ A los buques mercantes españoles, salvo lo previsto en la normativa comunitaria
+- A cualquier buque con licencia de la Autoridad Portuaria
+- A los buques de la Unión Europea en exclusiva
+- No hay reserva alguna
+E: Art. 256.1 TRLPEMM.
+
+P: ¿Cuándo puede autorizarse a una naviera española a emplear buques extranjeros en el cabotaje?
++ Excepcionalmente, cuando no existan buques mercantes españoles aptos y disponibles
+- Siempre que lo solicite
+- Nunca
+- Solo en verano
+E: Art. 257.1 TRLPEMM.
+
+P: ¿Qué servicios de cabotaje se consideran de línea regular aunque no se denominen así?
++ Los ofertados al público con regularidad, publicidad y contratación asimilables a los servicios regulares
+- Todos los que superen tres viajes al año
+- Solo los de pasaje
+- Los que reciben subvención
+E: Art. 257.3 TRLPEMM.
+
+P: ¿Qué puede hacer el Gobierno en la navegación exterior si fuera necesario para la economía o la defensa nacionales?
++ Reservar total o parcialmente ciertos tráficos a buques españoles o comunitarios
+- Prohibir toda navegación exterior
+- Nacionalizar las navieras
+- Fijar los fletes internacionales
+E: Art. 258.2 TRLPEMM.
+
+P: ¿En nombre de quién actúa el agente consignatario de un buque según el TRLPEMM?
++ Del naviero o del propietario del buque
+- De los cargadores
+- De la Autoridad Portuaria
+- De la Capitanía Marítima
+E: Art. 259.1 TRLPEMM.
+
+P: Si el buque no está consignado, ¿quién debe pagar las tasas por su estancia en puerto?
++ El capitán, y solidariamente el naviero o propietario
+- Nadie
+- La Autoridad Portuaria
+- El práctico
+E: Art. 259.2 TRLPEMM.
+
+P: ¿Ante quién debe depositar garantías el consignatario de buques?
++ Ante la Autoridad Portuaria
+- Ante la Capitanía Marítima
+- Ante el Registro Mercantil
+- Ante Puertos del Estado
+E: Art. 259.3 TRLPEMM.
+
+P: ¿En qué navegaciones puede el Gobierno establecer obligaciones generales de servicio público según el art. 260?
++ En los servicios regulares de navegación interior y de cabotaje
+- Solo en la navegación extranacional
+- En la navegación de recreo
+- En la pesca
+E: Art. 260.1 TRLPEMM.
+
+P: ¿Cómo se define la compensación por obligaciones de servicio público?
++ Mediante procedimientos de licitación pública transparentes y no discriminatorios
+- Por adjudicación directa del Ministro
+- Mediante convenio con la comunidad autónoma
+- Por subvención nominativa en los presupuestos
+E: Art. 260.1 TRLPEMM.
+
+P: ¿Qué territorios menciona el art. 8.4 TRLPEMM para garantizar la suficiencia del transporte regular?
++ Baleares, Canarias, Ceuta y Melilla
+- Galicia y Asturias
+- Solo Canarias
+- Las islas Chafarinas
+E: Art. 8.4 TRLPEMM.
+
+P: ¿Qué ocurrió con los artículos del TRLPEMM sobre conferencias marítimas y consejos de usuarios?
++ Fueron derogados por la Ley 14/2014, de Navegación Marítima
+- Siguen plenamente vigentes
+- Se trasladaron al Reglamento de Explotación
+- Fueron anulados por el Tribunal Constitucional
+E: Arts. 261 y 262 TRLPEMM, derogados por la disposición derogatoria única.h) de la Ley 14/2014.
+
+P: ¿Qué competencia del Ministerio en materia de flota civil se excepciona en el art. 263?
++ La relativa a la actividad de la flota pesquera y la ordenación del sector pesquero
+- La relativa a los buques de recreo
+- La relativa a los buques de pasaje
+- La relativa a las plataformas fijas
+E: Art. 263 TRLPEMM.
+
+P: ¿A través de quién pueden realizarse las inspecciones y controles técnicos de buques?
++ Directamente por el Ministerio o a través de entidades colaboradoras
+- Solo por las sociedades de clasificación
+- Solo por las Autoridades Portuarias
+- Solo por la Armada
+E: Art. 263.e) TRLPEMM.
+
+P: ¿En qué principio se basa el servicio público de salvamento y lucha contra la contaminación?
++ En el principio de coordinación entre administraciones
+- En el principio de subsidiariedad privada
+- En el principio de exclusividad estatal
+- En el principio de autofinanciación
+E: Art. 264.1 TRLPEMM.
+
+P: ¿Quién aprueba el Plan Nacional de Servicios Especiales de Salvamento?
++ El Gobierno, a propuesta del Ministro
+- La Comisión Nacional de Salvamento Marítimo
+- SASEMAR
+- Las comunidades autónomas
+E: Art. 264.2 TRLPEMM.
+
+P: ¿Cuál es uno de los objetivos básicos del Plan Nacional de Salvamento?
++ Implantar un sistema de control de tráfico marítimo en todas las costas mediante centros coordinadores
+- Privatizar los medios de salvamento
+- Sustituir a las Capitanías Marítimas
+- Gestionar las tasas portuarias
+E: Art. 264.2.b) TRLPEMM.
+
+P: ¿Qué órgano coordina a las administraciones en la planificación del salvamento marítimo?
++ La Comisión Nacional de Salvamento Marítimo
+- El Consejo de Navegación y Puerto
+- Puertos del Estado
+- La Delegación del Gobierno
+E: Art. 264.4 TRLPEMM.
+
+P: ¿Qué norma suprimió la CIAIM regulada en el art. 265 TRLPEMM?
++ La Ley 2/2024, de 1 de agosto, que creó una Autoridad Administrativa Independiente de investigación de accidentes
+- La Ley 14/2014
+- El Real Decreto 800/2011
+- La Ley 40/2015
+E: Art. 265 TRLPEMM derogado por la Ley 2/2024 (BOE-A-2024-15937).
+
+P: ¿Qué accidentes investiga la Autoridad creada por la Ley 2/2024?
++ Ferroviarios, marítimos y de aviación civil
+- Solo marítimos
+- Marítimos y de carretera
+- Solo de aviación civil
+E: Título de la Ley 2/2024, de 1 de agosto.
+
+P: ¿Dónde existirá una Capitanía Marítima?
++ En los puertos o grupos de puertos cuyo nivel de actividad o condiciones de tráfico, seguridad o protección lo requieran
+- En todos los puertos de interés general
+- En cada provincia costera
+- En cada comunidad autónoma
+E: Art. 266.1 TRLPEMM.
+
+P: ¿Quién preside los Consejos de Navegación donde no existe Consejo de Navegación y Puerto?
++ El Capitán Marítimo
+- El Presidente de la Autoridad Portuaria
+- El alcalde
+- El Director General de la Marina Mercante
+E: Art. 266.3 TRLPEMM.
+
+P: ¿Cuál de estas funciones corresponde al Capitán Marítimo?
++ Autorizar o prohibir la entrada y salida de buques y su despacho
+- Otorgar concesiones demaniales
+- Aprobar las tasas portuarias
+- Nombrar al Director de la Autoridad Portuaria
+E: Art. 266.4.a) TRLPEMM.
+
+P: ¿A quién corresponde la asignación de puestos de fondeo dentro de la zona de servicio del puerto?
++ A la Administración portuaria competente
+- Al Capitán Marítimo
+- Al práctico
+- Al consignatario
+E: Art. 266.4.b) TRLPEMM: el Capitán Marítimo fija las zonas de fondeo por seguridad; la Administración portuaria autoriza y asigna puestos en la zona de servicio.
+
+P: ¿Qué carácter tiene el informe del Capitán Marítimo sobre los canales de entrada y salida en lo que afecte a la seguridad marítima?
++ Vinculante
+- Facultativo
+- No vinculante
+- No se emite
+E: Art. 266.4.c) TRLPEMM.
+
+P: ¿Quién fija los criterios de maniobra de los buques que portan mercancías peligrosas?
++ El Capitán Marítimo, por razones de seguridad marítima
+- La Autoridad Portuaria
+- El consignatario
+- La empresa estibadora
+E: Art. 266.4.d) TRLPEMM.
+
+P: ¿Puede el Capitán Marítimo designar zonas prohibidas a la navegación?
++ Sí, por motivos de seguridad, protección, prevención de la contaminación u otras causas justificadas
+- No, solo el Ministro
+- Solo en caso de guerra
+- Solo dentro de la zona de servicio del puerto
+E: Art. 266.4.b) TRLPEMM.
+
+P: ¿A quién corresponde la lucha contra la contaminación producida en la zona de servicio de los puertos?
++ A las Autoridades Portuarias, con deber de especial colaboración con la Capitanía
+- A la Capitanía Marítima en exclusiva
+- A la comunidad autónoma
+- A SASEMAR en exclusiva
+E: Art. 266.4.g) TRLPEMM, en la redacción de la Ley 14/2014.
+
+P: ¿En qué grupo de clasificación profesional se encuadra el Cuerpo Especial Facultativo de Marina Civil?
++ Subgrupo A1
+- Subgrupo A2
+- Grupo B
+- Subgrupo C1
+E: Art. 278 TRLPEMM.
+
+P: ¿Cuál de estas titulaciones NO da acceso al Cuerpo Especial Facultativo de Marina Civil según el art. 278?
++ Patrón de Altura
+- Capitán de la Marina Mercante
+- Jefe de Máquinas de la Marina Mercante
+- Licenciado en Radioelectrónica Naval
+E: Art. 278 TRLPEMM.
+
+P: ¿A qué ministerio se adscribe el Cuerpo Especial Facultativo de Marina Civil según el TRLPEMM?
++ Al Ministerio de Fomento, hoy de Transportes
+- Al Ministerio de Defensa
+- Al Ministerio de Agricultura, Pesca y Alimentación
+- Al Ministerio del Interior
+E: Art. 278 TRLPEMM.
+
+P: Según el art. 8, ¿cómo se clasifica la navegación en función de sus condiciones de prestación?
++ En regular y no regular
+- En interior y exterior
+- En mercante y pesquera
+- En nacional e internacional
+E: Art. 8.3 TRLPEMM.
