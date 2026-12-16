@@ -393,7 +393,7 @@ P: De acuerdo con el artículo 3.2 del Reglamento (CE) 336/2006, relativo a la a
 - Un transbordador de pasaje de carga rodada de la clase D en tráfico exclusivamente nacional.
 - Un buque de carga rodada de 501 GT que realiza viajes exclusivamente nacionales en el Estado.
 - Un buque de pasaje de 100 GT que realiza viajes internacionales con pabellón de un Estado miembro.
-E: Artículo 3.2.e): no se aplica a los buques de pasaje de las clases C y D, excepto a los transbordadores de pasaje de carga rodada. Preguntado en 2017 (en el examen, una nave de gran velocidad en esas zonas).
+E: Artículo 3.2.e): no se aplica a los buques de pasaje de las clases C y D, excepto a los transbordadores de pasaje de carga rodada. Como el artículo 2 incluye las naves de pasaje de gran velocidad en la definición de «buque de pasaje», una nave de pasaje de gran velocidad de la clase C o D también está exenta (respuesta oficial de 2017).
 
 P: Según el artículo 3.2 del Reglamento (CE) 336/2006, el Reglamento no se aplica a los buques de carga y a las unidades móviles de perforación mar adentro de arqueo bruto inferior a:
 + 500.
