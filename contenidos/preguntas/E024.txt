@@ -1,0 +1,389 @@
+# E024 · Convenio internacional sobre arqueo de buques, 1969, y número IMO de identificación del buque
+# Fuentes: Convenio internacional sobre arqueo de buques, Londres 23-6-1969 (BOE-A-1982-23300); Resolución A.1117(30) de la OMI y regla XI-1/3 del SOLAS. La Resolución A.1215(34), de 3-12-2025, no estaba accesible en fuentes oficiales y debe contrastarse.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: validez del certificado al cambiar de bandera (2017), buques que deben tener número IMO (2018), excepciones al sistema (2020), formato del número IMO (2022 y 2024) y ámbito de aplicación del Convenio de arqueo (2025 y 2026).
+
+P: En relación con el artículo 10 del Convenio internacional sobre arqueo de buques, 1969, cuando un buque se abandere en otro Estado cuyo Gobierno sea un Gobierno contratante, el Certificado internacional de arqueo (1969):
++ Seguirá en vigor durante un periodo no superior a tres meses o hasta que se expida otro que lo sustituya.
+- Perderá su validez de inmediato y el buque no podrá navegar hasta que se expida un nuevo certificado.
+- Seguirá en vigor durante un periodo no superior a seis meses o hasta su fecha de vencimiento.
+- Seguirá en vigor de forma indefinida, porque el Convenio no prevé la caducidad del certificado.
+E: Art. 10.3 (preguntado en 2017). El Estado de la bandera anterior envía copia del certificado y de los cálculos de arqueo.
+
+P: De acuerdo con lo establecido en los artículos 3 y 4 del Convenio internacional sobre arqueo de buques, hecho en Londres el 23 de junio de 1969, ¿a cuál de los siguientes buques que efectúan viajes internacionales sería de aplicación el Convenio?
++ Buques no matriculados que enarbolen la bandera de un Estado contratante.
+- Buques de guerra de un Estado contratante en viajes internacionales.
+- Buques de eslora inferior a 24 metros matriculados en un Estado contratante.
+- Buques que naveguen exclusivamente por el mar Caspio con bandera contratante.
+E: Art. 3.1.c) (preguntado en 2025). Los buques de guerra, los de menos de 24 m y los del Caspio están exceptuados por el art. 4.
+
+P: De acuerdo con los artículos 3 y 4 del Convenio internacional sobre arqueo de buques, 1969, ¿sería de aplicación este Convenio a un buque pesquero español que efectúe viajes internacionales?
++ Sí, si su eslora es igual o superior a 24 metros.
+- No, porque los pesqueros están excluidos del Convenio.
+- Sí, cualquiera que sea su eslora o su arqueo bruto.
+- Sí, si su arqueo bruto es igual o superior a 400 GT.
+E: Arts. 3 y 4 (preguntado en 2026). El Convenio no excluye a los pesqueros; solo a los buques de guerra y a los de menos de 24 m.
+
+P: Conforme al artículo 4 del Convenio internacional sobre arqueo de buques, 1969, el Convenio NO se aplica:
++ A los buques de guerra y a los buques de eslora inferior a 24 metros.
+- A los buques de pasaje y a los buques de eslora inferior a 12 metros.
+- A los buques de pesca y a los buques de eslora inferior a 24 metros.
+- A los buques de guerra y a los buques de arqueo bruto inferior a 100.
+E: Art. 4.1.
+
+P: Según el artículo 2 del Convenio internacional sobre arqueo de buques, 1969, el «arqueo bruto» es:
++ La expresión del tamaño total de un buque, determinada conforme al Convenio.
+- La expresión de la capacidad utilizable de un buque, determinada conforme al Convenio.
+- El peso total del buque en rosca más el peso muerto máximo en la línea de carga de verano.
+- El volumen de los espacios de carga del buque, expresado en toneladas de 2,83 metros cúbicos.
+E: Art. 2.4. El arqueo neto expresa la capacidad utilizable (art. 2.5).
+
+P: De acuerdo con el artículo 2 del Convenio internacional sobre arqueo de buques, 1969, el «arqueo neto» es:
++ La expresión de la capacidad utilizable de un buque.
+- La expresión del tamaño total de un buque.
+- La diferencia entre el desplazamiento y el peso en rosca.
+- El volumen de todos los espacios cerrados del buque.
+E: Art. 2.5.
+
+P: Conforme al artículo 2 del Convenio internacional sobre arqueo de buques, 1969, el término «eslora» significa:
++ El 96 % de la eslora total en una flotación al 85 % del puntal mínimo de trazado, o la de roda a mecha del timón, si es mayor.
+- El 85 % de la eslora total en una flotación al 96 % del puntal mínimo de trazado, o la de roda a mecha del timón, si es menor.
+- La eslora total del buque medida entre los puntos extremos de proa y popa, incluidos los apéndices y los salientes.
+- La eslora entre perpendiculares medida en la flotación correspondiente a la línea de carga de verano asignada.
+E: Art. 2.8.
+
+P: Según el artículo 2 del Convenio internacional sobre arqueo de buques, 1969, el término «Administración» significa:
++ El Gobierno del Estado en el que está abanderado el buque.
+- El Gobierno del Estado en cuyo puerto se encuentra el buque.
+- El Gobierno del Estado donde tiene su sede el propietario.
+- La Organización Marítima Internacional y su Secretario General.
+E: Art. 2.2.
+
+P: De acuerdo con el artículo 2 del Convenio internacional sobre arqueo de buques, 1969, se considera «buque nuevo»:
++ El buque cuya quilla se pone, o en estado equivalente, en la fecha de entrada en vigor del Convenio o después.
+- El buque que se entrega al armador dentro de los cinco años anteriores a la fecha de expedición del certificado.
+- El buque cuya quilla se pone en la fecha de adopción del Convenio, el 23 de junio de 1969, o con posterioridad.
+- El buque que no ha cambiado de bandera desde que se le expidió el primer Certificado internacional de arqueo.
+E: Art. 2.6.
+
+P: Conforme al artículo 3.2 del Convenio internacional sobre arqueo de buques, 1969, el Convenio se aplica a todos los buques existentes después de transcurridos, desde la fecha de su entrada en vigor:
++ Doce años.
+- Cinco años.
+- Diez años.
+- Veinte años.
+E: Art. 3.2.d). Estos buques conservan sus arqueos anteriores a efectos de otros convenios internacionales existentes.
+
+P: Según el artículo 3.2 del Convenio internacional sobre arqueo de buques, 1969, el Convenio se aplica a un buque existente:
++ Cuando sufra transformaciones que, a juicio de la Administración, varíen de forma importante su arqueo bruto.
+- Cuando cambie de propietario dentro del mismo Estado, aunque no se modifique su arqueo bruto ni su arqueo neto.
+- Cuando entre en un puerto de un Estado contratante distinto del de su bandera por primera vez tras la entrada en vigor.
+- Únicamente cuando lo solicite el Estado rector del puerto en el que se encuentre el buque en ese momento.
+E: Art. 3.2.b). También a petición del propietario (art. 3.2.c).
+
+P: De acuerdo con el artículo 5 del Convenio internacional sobre arqueo de buques, 1969, un buque que no esté sujeto al Convenio al salir para un viaje y que se vea obligado a cambiar de ruta por mal tiempo:
++ No quedará sometido a las disposiciones del Convenio por ese motivo.
+- Quedará sometido al Convenio desde que entre en aguas de un Estado contratante.
+- Quedará sometido al Convenio si la desviación dura más de cuarenta y ocho horas.
+- Deberá obtener un certificado provisional de arqueo en el primer puerto de escala.
+E: Art. 5.1 (fuerza mayor).
+
+P: Conforme al artículo 6 del Convenio internacional sobre arqueo de buques, 1969, la determinación de los arqueos bruto y neto:
++ La efectúa la Administración, que puede confiarla a personas u organismos autorizados, pero asume la plena responsabilidad.
+- La efectúa siempre una sociedad de clasificación reconocida, que asume la plena responsabilidad frente a terceros.
+- La efectúa el astillero constructor, y la Administración se limita a refrendar los cálculos sin asumir responsabilidad.
+- La efectúa la Organización Marítima Internacional, que comunica el resultado a la Administración del Estado de bandera.
+E: Art. 6.
+
+P: Según el artículo 8 del Convenio internacional sobre arqueo de buques, 1969, un Gobierno contratante puede expedir un Certificado internacional de arqueo para un buque de otro Estado:
++ A petición del Gobierno contratante cuya bandera enarbola o enarbolará el buque.
+- A petición del propietario del buque, sin necesidad de intervención del Estado de bandera.
+- Solo si el buque se encuentra en reparación en un astillero situado en su territorio.
+- En ningún caso, porque solo la Administración del Estado de bandera puede expedirlo.
+E: Art. 8.1 y 3. El certificado tiene la misma fuerza que el expedido por la Administración.
+
+P: Conforme al artículo 8.4 del Convenio internacional sobre arqueo de buques, 1969, no debe expedirse ningún Certificado internacional de arqueo (1969):
++ A un buque que enarbole el pabellón de un Estado cuyo Gobierno no sea contratante.
+- A un buque que haya cambiado de propietario en los doce meses anteriores a la solicitud.
+- A un buque de pasaje autorizado a transportar menos de trece pasajeros en sus viajes.
+- A un buque existente cuyos arqueos se hayan determinado con arreglo a la normativa anterior.
+E: Art. 8.4.
+
+P: De acuerdo con el artículo 9 del Convenio internacional sobre arqueo de buques, 1969, cuando el certificado se redacte en un idioma que no sea inglés o francés:
++ El texto incluirá una traducción a uno de estos idiomas.
+- El texto incluirá una traducción al español y al ruso.
+- El certificado no será válido en los puertos extranjeros.
+- El texto deberá traducirse al idioma del puerto de escala.
+E: Art. 9.1. La forma del certificado es idéntica al modelo del anexo II.
+
+P: Según el artículo 10 del Convenio internacional sobre arqueo de buques, 1969, el Certificado internacional de arqueo pierde su validez y es anulado por la Administración cuando:
++ Se efectúen modificaciones en el buque que requieran un aumento de los arqueos bruto o neto.
+- Transcurran cinco años desde su expedición sin que se haya efectuado un reconocimiento de renovación.
+- Se efectúen modificaciones en el buque que supongan cualquier disminución del arqueo bruto o neto.
+- El buque cambie de propietario o de nombre, aunque permanezca bajo la bandera del mismo Estado.
+E: Art. 10.1. También al abanderarse en otro Estado (art. 10.2), con la regla de los tres meses del art. 10.3.
+
+P: Conforme al artículo 11 del Convenio internacional sobre arqueo de buques, 1969, los certificados expedidos bajo la responsabilidad de un Gobierno contratante:
++ Serán aceptados por los demás Gobiernos contratantes con idéntica validez que los suyos.
+- Deberán ser refrendados por el Estado rector del puerto en cada primera escala del buque.
+- Serán aceptados por los demás Gobiernos solo si los ha expedido una sociedad de clasificación.
+- Solo serán válidos en los puertos del Estado que los expidió y en los de la Unión Europea.
+E: Art. 11.
+
+P: De acuerdo con el artículo 12 del Convenio internacional sobre arqueo de buques, 1969, la inspección de un buque extranjero en puerto de un Gobierno contratante tendrá por único objeto comprobar:
++ Que tiene un certificado válido y que sus características principales corresponden a las consignadas.
+- Que tiene un certificado válido y que sus espacios de carga están rotulados con las letras CC.
+- Que la tripulación conoce el método de cálculo del arqueo y que el buque no excede su calado.
+- Que los cálculos de arqueo son correctos, para lo cual se volverán a medir todos los espacios.
+E: Art. 12.1.
+
+P: Conforme al artículo 12 del Convenio internacional sobre arqueo de buques, 1969, la inspección de los buques en puertos de otros Gobiernos contratantes:
++ En ningún caso debe causar el menor retraso al buque.
+- Puede retrasar al buque un máximo de veinticuatro horas.
+- Debe realizarse siempre con el buque en dique seco.
+- Debe anunciarse con diez días de antelación al capitán.
+E: Art. 12.2. Si las características difieren e implican un aumento del arqueo, se informa sin demora al Estado de bandera (art. 12.3).
+
+P: Según el artículo 13 del Convenio internacional sobre arqueo de buques, 1969, un buque podrá acogerse a los privilegios del Convenio:
++ Solo si posee un certificado válido con arreglo al Convenio.
+- Siempre que enarbole la bandera de un Estado contratante.
+- Solo si ha sido construido después de la entrada en vigor.
+- Siempre que su eslora sea igual o superior a 24 metros.
+E: Art. 13.
+
+P: De acuerdo con el artículo 17 del Convenio internacional sobre arqueo de buques, 1969, el Convenio entraría en vigor veinticuatro meses después de que lo aceptasen:
++ Al menos veinticinco Gobiernos con flotas de un mínimo del 65 % del tonelaje bruto mundial.
+- Al menos quince Gobiernos con flotas de un mínimo del 50 % del tonelaje bruto mundial.
+- Al menos veinticinco Gobiernos, cualquiera que fuera el tonelaje de sus flotas mercantes.
+- Al menos treinta y cinco Gobiernos con flotas de un mínimo del 75 % del tonelaje bruto mundial.
+E: Art. 17.1. Entró en vigor el 18 de julio de 1982.
+
+P: Conforme al artículo 19 del Convenio internacional sobre arqueo de buques, 1969, la denuncia del Convenio por un Gobierno contratante:
++ Puede hacerse tras cinco años desde su entrada en vigor para él y surte efecto un año después.
+- Puede hacerse en cualquier momento y surte efecto tres meses después de su recepción.
+- Puede hacerse tras doce años desde su entrada en vigor para él y surte efecto de inmediato.
+- No está prevista, porque el Convenio solo puede modificarse mediante enmiendas.
+E: Art. 19.
+
+P: Según el artículo 22 del Convenio internacional sobre arqueo de buques, 1969, el Convenio queda redactado en un solo ejemplar en los idiomas:
++ Francés e inglés, con traducciones oficiales en español y ruso.
+- Inglés, francés y español, con traducción oficial en ruso.
+- Inglés únicamente, con traducciones oficiales en francés y español.
+- Inglés, francés, español y ruso, todos con igual fuerza legal.
+E: Art. 22.
+
+P: De acuerdo con el artículo 18 del Convenio internacional sobre arqueo de buques, 1969, una enmienda adoptada previo examen en el seno de la Organización entrará en vigor:
++ Doce meses después de su aceptación por dos tercios de los Gobiernos contratantes.
+- Seis meses después de su aceptación por la mitad de los Gobiernos contratantes.
+- Veinticuatro meses después de su aprobación por el Comité de Seguridad Marítima.
+- Inmediatamente después de su aprobación por la Asamblea de la Organización.
+E: Art. 18.3.c), para todos excepto los que declaren no aceptarla.
+
+P: Conforme a la regla 3 del anexo I del Convenio internacional sobre arqueo de buques, 1969, el arqueo bruto (GT) se calcula con la fórmula GT = K1·V, donde V es:
++ El volumen total de todos los espacios cerrados del buque, en metros cúbicos.
+- El volumen total de los espacios de carga del buque, en metros cúbicos.
+- El volumen de carena correspondiente a la línea de carga de verano.
+- El volumen de los espacios cerrados situados bajo la cubierta superior.
+E: Regla 3. K1 = 0,2 + 0,02 log10 V.
+
+P: Según la regla 3 del anexo I del Convenio internacional sobre arqueo de buques, 1969, el coeficiente K1 es igual a:
++ 0,2 + 0,02 log10 V.
+- 0,3 + 0,03 log10 V.
+- 0,2 + 0,02 log10 Vc.
+- 1,25 (V + 10.000)/10.000.
+E: Regla 3 (o el valor tabulado en el apéndice 2).
+
+P: De acuerdo con la regla 4 del anexo I del Convenio internacional sobre arqueo de buques, 1969, el arqueo neto (NT) de un buque no se tomará inferior a:
++ 0,30 GT.
+- 0,25 GT.
+- 0,50 GT.
+- 0,20 GT.
+E: Regla 4.1.iii). Además, el término K2·Vc·(4d/3D)² no se toma inferior a 0,25 GT.
+
+P: Conforme a la regla 4 del anexo I del Convenio internacional sobre arqueo de buques, 1969, en el cálculo del arqueo neto el término K2·Vc·(4d/3D)²:
++ No se tomará inferior a 0,25 GT, y el factor (4d/3D)² no se tomará superior a la unidad.
+- No se tomará inferior a 0,30 GT, y el factor (4d/3D)² no se tomará inferior a la unidad.
+- No se tomará superior a 0,25 GT, y el factor (4d/3D)² no se tomará superior a la unidad.
+- No se tomará inferior a 0,50 GT, y el factor (4d/3D)² no se tomará superior a dos.
+E: Regla 4.1.
+
+P: Según la regla 4 del anexo I del Convenio internacional sobre arqueo de buques, 1969, cuando el número total de pasajeros N1 + N2 que el buque está autorizado a llevar sea inferior a 13:
++ Las magnitudes N1 y N2 se considerarán iguales a cero.
+- Las magnitudes N1 y N2 se multiplicarán por el coeficiente K3.
+- El buque no podrá obtener un Certificado internacional de arqueo.
+- Se tomará N1 igual a 12 y N2 igual a cero a efectos del cálculo.
+E: Regla 4.1.
+
+P: De acuerdo con la regla 4 del anexo I del Convenio internacional sobre arqueo de buques, 1969, N1 es:
++ El número de pasajeros en camarotes que no tengan más de ocho literas.
+- El número de pasajeros en camarotes que tengan más de ocho literas.
+- El número de tripulantes alojados en camarotes de una o dos literas.
+- El número de pasajeros sin litera autorizados en viajes especiales.
+E: Regla 4.1. N2 es el número de los demás pasajeros.
+
+P: Conforme a la regla 4 del anexo I del Convenio internacional sobre arqueo de buques, 1969, el coeficiente K3 que multiplica al término de pasajeros es igual a:
++ 1,25 (GT + 10.000)/10.000.
+- 0,2 + 0,02 log10 GT.
+- 1,25 (NT + 10.000)/10.000.
+- 0,30 (GT + 1.000)/1.000.
+E: Regla 4.1.
+
+P: Según la regla 4.2 del anexo I del Convenio internacional sobre arqueo de buques, 1969, para los buques sujetos al Convenio de Líneas de Carga, el calado de trazado (d) usado en el cálculo del arqueo neto es:
++ El calado correspondiente a la línea de carga de verano que no sea la de madera.
+- El calado correspondiente a la línea de carga tropical de agua dulce asignada.
+- El 75 por ciento del puntal de trazado en el centro del buque en todos los casos.
+- El calado máximo alcanzado por el buque en el último viaje antes del reconocimiento.
+E: Regla 4.2.i). Para los demás buques sin línea de carga ni calado limitado, el 75 % del puntal de trazado (regla 4.2.v).
+
+P: De acuerdo con la regla 4.2 del anexo I del Convenio internacional sobre arqueo de buques, 1969, para los buques de pasaje el calado de trazado (d) es:
++ El calado correspondiente a la línea de carga de compartimentado más elevada asignada conforme al SOLAS.
+- El calado correspondiente a la línea de carga de invierno en el Atlántico Norte asignada al buque.
+- El 85 por ciento del puntal mínimo de trazado medido en el centro del buque.
+- El calado medio entre las marcas de proa y de popa con el buque en rosca.
+E: Regla 4.2.ii).
+
+P: Conforme a la regla 5 del anexo I del Convenio internacional sobre arqueo de buques, 1969, cuando una modificación de las características del buque produzca un aumento de su arqueo neto:
++ Debe calcularse y aplicarse sin demora el nuevo arqueo neto.
+- No se aplicará hasta que transcurran doce meses desde el último certificado.
+- Se aplicará en el siguiente reconocimiento de renovación del buque.
+- Solo se aplicará si el aumento supera el 10 por ciento del arqueo anterior.
+E: Regla 5.1.
+
+P: Según la regla 5 del anexo I del Convenio internacional sobre arqueo de buques, 1969, cuando una modificación produzca una disminución del arqueo neto, no se expedirá un nuevo certificado con el nuevo arqueo neto hasta que expire un plazo de:
++ Doce meses desde la fecha en que fue expedido el certificado anterior.
+- Seis meses desde la fecha en que se realizó la modificación del buque.
+- Tres meses desde la fecha en que el buque cambió de tipo de explotación.
+- Veinticuatro meses desde la fecha en que fue expedido el certificado anterior.
+E: Regla 5.3, salvo cambio de bandera, transformación importante o buques de pasaje en viajes especiales como las peregrinaciones.
+
+P: De acuerdo con la regla 5.3 del anexo I del Convenio internacional sobre arqueo de buques, 1969, la espera de doce meses para certificar una disminución del arqueo neto NO se aplica:
++ Si el buque cambia de bandera.
+- Si el buque cambia de propietario.
+- Si el buque cambia de nombre.
+- Si el buque cambia de capitán.
+E: Regla 5.3.i). Tampoco ante transformaciones importantes ni a ciertos buques de pasaje en viajes especiales.
+
+P: Conforme a la regla 2 del anexo I del Convenio internacional sobre arqueo de buques, 1969, un espacio exento se tratará como espacio cerrado cuando:
++ Esté dotado de serretas u otros medios para estibar la carga o las provisiones.
+- Esté situado por encima de la cubierta superior y abierto por uno de sus costados.
+- Tenga una abertura en el techo sin cierre que dé a una cubierta a la intemperie.
+- Su anchura interior sea igual o inferior a la mitad de la manga de la cubierta.
+E: Regla 2.5. También si sus aberturas tienen o pueden tener medios de cierre.
+
+P: Según la regla 2 del anexo I del Convenio internacional sobre arqueo de buques, 1969, a efectos del arqueo NO se considera pasajero:
++ Un niño menor de un año.
+- Un niño menor de doce años.
+- Un pasajero sin litera.
+- Un pasajero de cubierta.
+E: Regla 2.6. Tampoco el capitán, los tripulantes y el personal empleado a bordo.
+
+P: De acuerdo con la regla 2 del anexo I del Convenio internacional sobre arqueo de buques, 1969, los espacios de carga incluidos en el cálculo del arqueo neto se rotularán:
++ Con las letras CC, de al menos 100 milímetros de altura, en lugar fácilmente visible.
+- Con las letras CB, de al menos 50 milímetros de altura, en el interior de cada espacio.
+- Con las letras NT, de al menos 200 milímetros de altura, en la brazola de la escotilla.
+- Con el número IMO del buque, de al menos 100 milímetros de altura, en cada mamparo.
+E: Regla 2.7.
+
+P: Conforme a la regla 2 del anexo I del Convenio internacional sobre arqueo de buques, 1969, «estanco a la intemperie» significa que:
++ El agua no penetrará en el buque cualquiera que sea el estado de la mar.
+- El agua no penetrará en el buque con una presión de hasta un metro de columna.
+- El agua podrá penetrar solo por los imbornales en condiciones de mar gruesa.
+- El agua no penetrará en el buque en condiciones normales de navegación.
+E: Regla 2.8.
+
+P: Según la regla 6 del anexo I del Convenio internacional sobre arqueo de buques, 1969, en el cálculo de los volúmenes:
++ Los volúmenes de los apéndices deben incluirse y los espacios abiertos a la mar pueden excluirse.
+- Los volúmenes de los apéndices deben excluirse y los espacios abiertos a la mar deben incluirse.
+- Los volúmenes de los apéndices y de los espacios abiertos a la mar deben incluirse siempre.
+- Los volúmenes de los apéndices solo se incluyen si superan el 1 % del volumen total del buque.
+E: Regla 6.2 y 6.3. En buques metálicos se mide hasta la cara inferior del forro (regla 6.1).
+
+P: De acuerdo con la regla 7 del anexo I del Convenio internacional sobre arqueo de buques, 1969, las medidas usadas en el cálculo de volúmenes deben redondearse:
++ Al centímetro más próximo.
+- Al milímetro más próximo.
+- Al decímetro más próximo.
+- Al metro más próximo.
+E: Regla 7.1 (1/20 de pie).
+
+P: Conforme a la regla 1 del anexo I del Convenio internacional sobre arqueo de buques, 1969, cuando las características estructurales de un tipo nuevo de embarcación hagan ilógica o imposible la aplicación del Reglamento:
++ La Administración determinará los arqueos y comunicará el método seguido a la Organización.
+- La Organización determinará los arqueos y comunicará el resultado a la Administración.
+- El buque quedará exento de arqueo y no se le expedirá Certificado internacional de arqueo.
+- Se aplicará el sistema de toneladas de registro anterior al Convenio de 1969 sin excepción.
+E: Regla 1.3.
+
+P: De acuerdo con la regla 2 del anexo I del Convenio internacional sobre arqueo de buques, 1969, el puntal de trazado es la distancia vertical medida:
++ Desde el canto alto de la quilla hasta la cara inferior de la cubierta superior en el costado.
+- Desde el canto bajo de la quilla hasta la cara superior de la cubierta superior en crujía.
+- Desde la línea de carga de verano hasta la cara inferior de la cubierta superior en el costado.
+- Desde el canto alto de la quilla hasta la cubierta más alta de la superestructura en crujía.
+E: Regla 2.2.a). En buques de madera, desde el canto inferior del alefriz.
+
+P: De acuerdo con la resolución A.1117(30) de la OMI, sobre el sistema de asignación de un número de la OMI a los buques para su identificación, ¿cuál de los siguientes buques que realizan viajes internacionales debe tener asignado un número OMI?
++ Un pesquero con motor intraborda de arqueo bruto inferior a 100 y eslora total superior a 12 metros.
+- Un yate de recreo de arqueo bruto superior a 100 que efectúa viajes internacionales regulares.
+- Un gánguil de arqueo bruto superior a 500 que opera en un puerto de un Estado contratante.
+- Un buque de guerra o de transporte de tropas de arqueo bruto superior a 100 y eslora de 50 metros.
+E: Resolución A.1117(30) (preguntado en 2018): incluye a los pesqueros con motor intraborda de menos de 100 GT y eslora total de 12 m o más autorizados a faenar fuera de aguas nacionales. Contrastar con la A.1215(34).
+
+P: ¿Cuál de los siguientes tipos de buques está exceptuado de la aplicación del sistema de asignación de un número de la OMI a los buques para su identificación, adoptado mediante la Resolución A.1117(30) de la OMI?
++ Los gánguiles.
+- Los petroleros.
+- Los ferris.
+- Los pesqueros.
+E: Preguntado en 2020. También están exceptuados los buques sin propulsión mecánica, los yates de recreo, los de servicios especiales, los diques flotantes, los buques de guerra y los de madera en general.
+
+P: De acuerdo con el sistema de asignación de un número de la OMI a los buques para su identificación, adoptado mediante la Resolución A.1117(30) de la OMI, el número IMO:
++ Se compone de las letras «IMO» seguidas de siete dígitos, por ejemplo IMO 8712345.
+- Se compone de las letras «IMO» seguidas de cinco dígitos, por ejemplo IMO 87123.
+- Se compone de las letras «IMO» seguidas de nueve dígitos, que coinciden con el MMSI.
+- Se compone de dos letras del Estado de bandera seguidas de siete dígitos, por ejemplo ES 8712345.
+E: Preguntado en 2022 y 2024.
+
+P: Conforme al sistema de asignación de un número IMO a los buques, ¿qué ocurre con el número IMO cuando el buque cambia de bandera, de nombre o de propietario?
++ El número no cambia, porque es permanente para el buque durante toda su vida.
+- El número cambia y se asigna uno nuevo por el nuevo Estado de bandera.
+- El número cambia solo si el buque cambia de bandera, no si cambia de nombre.
+- El número se cancela y el buque recibe uno nuevo en el siguiente reconocimiento.
+E: Es un número permanente y no se reasigna a otro buque.
+
+P: De acuerdo con el sistema de asignación de un número IMO, ¿cuál de los siguientes buques está exceptuado?
++ Un yate de recreo de 200 GT.
+- Un buque de carga.
+- Un petrolero de 400 GT.
+- Un buque de pasaje.
+E: Los yates de recreo están exceptuados.
+
+P: Según el sistema de asignación de un número IMO, ¿cuál de los siguientes buques NO está exceptuado del sistema?
++ Un buque mercante propulsado de 150 GT.
+- Un buque sin propulsión mecánica.
+- Un aerodeslizador de pasaje.
+- Un dique flotante del puerto.
+E: El sistema se aplica a los buques mercantes propulsados de navegación marítima de 100 GT o más.
+
+P: Conforme a la regla XI-1/3 del Convenio SOLAS, el número de identificación del buque debe marcarse de forma permanente en los buques de pasaje de arqueo bruto igual o superior a 100 y en los buques de carga de arqueo bruto igual o superior a:
++ 300.
+- 500.
+- 100.
+- 150.
+E: Regla XI-1/3.
+
+P: De acuerdo con la regla XI-1/3 del Convenio SOLAS, la altura de los caracteres del número de identificación marcado en el exterior del buque será de al menos:
++ 200 milímetros.
+- 100 milímetros.
+- 300 milímetros.
+- 150 milímetros.
+E: Regla XI-1/3. En el interior, al menos 100 mm, en color que contraste con el fondo.
+
+P: Según la regla XI-1/3 del Convenio SOLAS, el número de identificación del buque se marcará en el exterior de forma permanente:
++ En la popa o en el costado, en el centro del buque, por encima de la flotación de máxima carga.
+- En la proa, en ambas amuras y por debajo de la flotación de máxima carga, en relieve.
+- En el puente de navegación, en la cara de proa del alerón de estribor del buque.
+- En la chimenea, en ambas caras, con caracteres luminosos visibles de noche.
+E: Regla XI-1/3. Además, en el interior, en un lugar accesible.
+
+P: Conforme a la regla XI-1/3 del Convenio SOLAS, en el caso de los petroleros, el marcado interior del número de identificación se hará:
++ En la cámara de bombas.
+- En la cámara de máquinas.
+- En el puente de navegación.
+- En el castillo de proa.
+E: Regla XI-1/3. En los buques de carga rodada, en un mamparo de los espacios de carga rodada.
