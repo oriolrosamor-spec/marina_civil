@@ -234,5 +234,11 @@
   {"titulo": "Resolución A.714(17) de la OMI: Código de prácticas de seguridad para la estiba y sujeción de la carga (en inglés)", "boe": "OMI A 17/Res.714", "alcance": "Resolución, capítulos 1 a 7 y anexos 1 a 12", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.714%2817%29.pdf"},
   {"titulo": "Enmiendas de 1994 al SOLAS (Resolución MSC.42(64)): remisión a la sección 1.9 del Código ESC", "boe": "BOE-A-1996-21020", "alcance": "Reglas VI/2.1 y VI/5.6", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-21020"},
   {"titulo": "Enmiendas de 2002 al SOLAS (Resolución MSC.123(75)): Manual de sujeción de la carga", "boe": "BOE-A-2004-16358", "alcance": "Reglas VI/5.6 y VII/5", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-16358"}
+ ],
+ "E039": [
+  {"titulo": "Resolución MSC.268(85): Código marítimo internacional de cargas sólidas a granel (Código IMSBC)", "boe": "BOE-A-2011-7325", "alcance": "Texto original del Código, adoptado el 4-12-2008, en vigor el 1-1-2011", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-7325"},
+  {"titulo": "Resolución MSC.462(101): Enmienda 05-19, versión refundida del Código IMSBC", "boe": "BOE-A-2022-9981", "alcance": "Texto completo refundido, en vigor el 1-1-2021", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-9981"},
+  {"titulo": "Resolución MSC.500(105): Enmienda 06-21 al Código IMSBC", "boe": "BOE-A-2024-3733", "alcance": "Versión refundida, en vigor el 1-12-2023", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-3733"},
+  {"titulo": "Resolución MSC.539(107): Enmienda 07-23 al Código IMSBC", "boe": "BOE-A-2025-24368", "alcance": "Última versión refundida publicada en el BOE, en vigor el 1-1-2025", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-24368"}
  ]
 }
