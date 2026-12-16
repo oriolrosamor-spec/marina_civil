@@ -1,7 +1,7 @@
 # E038 · Código de prácticas de seguridad para la estiba y sujeción de la carga (Código ESC), Resolución A.714(17)
 # Fuentes: Resolución A.714(17) de la OMI (texto oficial en inglés del índice abierto de resoluciones de la OMI); reglas VI/2.1, VI/5 y VII/5 del SOLAS (BOE-A-1996-21020 y BOE-A-2004-16358).
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
-# Incluye las cuestiones preguntadas por el Tribunal: fuerzas y fricción (2020), ámbito de aplicación (2022), corrimiento de la carga (2025) y RIFG (2026). No se incluyen los anexos añadidos después por circulares del Comité de Seguridad Marítima (cálculos de equilibrio, preguntado en 2017; plan de acceso seguro a la carga, preguntado en 2021), cuyo texto oficial no se ha podido contrastar.
+# Incluye las cuestiones preguntadas por el Tribunal: fuerzas y fricción (2020), ámbito de aplicación (2022), corrimiento de la carga (2025) y RIFG (2026). También los anexos 13 (MSC.1/Circ.1623: cálculos de equilibrio, preguntado en 2017) y 14 (MSC.1/Circ.1352/Rev.1: plan de acceso seguro a la carga, preguntado en 2021).
 
 P: El Código de prácticas de seguridad para la estiba y sujeción de la carga (Código ESC) fue aprobado por:
 + La Asamblea de la OMI, mediante la Resolución A.714(17), de 6 de noviembre de 1991.
@@ -422,3 +422,90 @@ P: Según el anexo 12 del Código ESC (Resolución A.714(17)), en relación con 
 - El certificado de arrumazón firmado por la terminal, el número ONU de la mercancía y su grupo de embalaje o envase.
 - El ángulo de reposo de la carga, su factor de estiba y su contenido de humedad en el momento de la carga.
 E: Anexo 12, apartado 2.
+
+# Anexos 13 y 14 (circulares MSC.1/Circ.1623 y MSC.1/Circ.1352/Rev.1).
+
+P: De acuerdo con el párrafo 7.2.1 del anexo 13 del Código ESC (MSC.1/Circ.1623), ¿cuál de los siguientes casos NO figura entre los cálculos de equilibrio que deben efectuarse preferentemente?
++ El vuelco longitudinal hacia proa y hacia popa.
+- El deslizamiento transversal hacia babor y estribor.
+- El vuelco transversal hacia babor y hacia estribor.
+- El deslizamiento longitudinal con fricción reducida.
+E: Párrafo 7.2.1 del anexo 13: deslizamiento transversal, vuelco transversal y deslizamiento longitudinal con fricción reducida. Preguntado en 2017.
+
+P: Según el párrafo 5 del anexo 13 del Código ESC (MSC.1/Circ.1623), conforme a la regla práctica, la suma de las cargas máximas de sujeción (MSL) de los dispositivos de cada costado de un bulto debe ser igual:
++ Al peso del bulto, expresado en kN.
+- Al doble del peso del bulto, expresado en kN.
+- A la mitad del peso del bulto, expresado en kN.
+- Al peso del bulto multiplicado por el coeficiente de fricción.
+E: Párrafo 5.1. El método supone una aceleración transversal de 1 g (9,81 m/s²).
+
+P: De acuerdo con la tabla 1 del anexo 13 del Código ESC (MSC.1/Circ.1623), la carga máxima de sujeción (MSL) de un cable de acero reutilizable es:
++ El 30 % de su resistencia a la rotura.
+- El 50 % de su resistencia a la rotura.
+- El 80 % de su resistencia a la rotura.
+- El 70 % de su resistencia a la rotura.
+E: Tabla 1. El cable de un solo uso, 80 %; el cabo de fibra, 33 %; las cadenas, grilletes y cinchas, 50 %; el fleje de un solo uso, 70 %.
+
+P: Conforme a la tabla 1 del anexo 13 del Código ESC (MSC.1/Circ.1623), la carga máxima de sujeción (MSL) de un cabo de fibra es:
++ El 33 % de su resistencia a la rotura.
+- El 50 % de su resistencia a la rotura.
+- El 25 % de su resistencia a la rotura.
+- El 80 % de su resistencia a la rotura.
+E: Tabla 1 del anexo 13.
+
+P: Según el anexo 13 del Código ESC (MSC.1/Circ.1623), en los cálculos de equilibrio de deslizamiento transversal la resistencia calculada (CS) de un dispositivo de sujeción se obtiene:
++ Dividiendo su carga máxima de sujeción (MSL) entre 1,5.
+- Multiplicando su carga máxima de sujeción (MSL) por 1,5.
+- Dividiendo su resistencia a la rotura entre 2.
+- Restando un 10 % a su carga máxima de sujeción.
+E: Párrafos 6.1 y 7.2.4.1: CS = MSL / 1,5.
+
+P: De acuerdo con la tabla 5 del anexo 13 del Código ESC (MSC.1/Circ.1623), el coeficiente de fricción entre acero y madera es:
++ 0,3.
+- 0,4.
+- 0,1.
+- 0,0.
+E: Tabla 5: madera-madera 0,4; acero-madera o acero-caucho 0,3; acero-acero seco 0,1; acero-acero húmedo 0,0.
+
+P: Según el párrafo 5.3 del anexo 13 del Código ESC (MSC.1/Circ.1623), en la regla práctica, las trincas transversales que formen con la cubierta un ángulo superior a 60°:
++ Pueden colocarse contra el vuelco, pero no cuentan.
+- Cuentan el doble, por su mejor efecto contra el vuelco.
+- Están prohibidas en todos los casos y deben retirarse.
+- Cuentan como la mitad de una trinca a 45° o menos.
+E: Párrafo 5.3 del anexo 13.
+
+P: De acuerdo con el párrafo 1.1 del anexo 13 del Código ESC (MSC.1/Circ.1623), los métodos para evaluar la eficacia de los medios de sujeción NO se aplican a:
++ Los contenedores en buques portacontenedores.
+- La carga no normalizada muy pesada.
+- La carga semi-normalizada en general.
+- Los bultos muy grandes no normalizados.
+E: Párrafo 1.1: se excluyen los sistemas normalizados de estiba y sujeción, en particular los contenedores en portacontenedores.
+
+P: Según el anexo 14 del Código ESC (MSC.1/Circ.1352/Rev.1), ¿qué buques deben llevar a bordo un Plan de acceso seguro a la carga (CSAP) aprobado?
++ Los proyectados y equipados específicamente para transportar contenedores.
+- Los proyectados específicamente para transportar bobinas de acero.
+- Los proyectados específicamente para transportar cargas pesadas.
+- Los proyectados específicamente para transportar vehículos rodados.
+E: Párrafo 4.3.1 del anexo 14, para todas las zonas donde se sujetan contenedores. Preguntado en 2021.
+
+P: Conforme a la circular MSC.1/Circ.1352/Rev.1, que añade el anexo 14 al Código ESC, sus disposiciones se aplican íntegramente a los portacontenedores cuya quilla se haya colocado:
++ El 1 de enero de 2015 o después.
+- El 1 de enero de 2010 o después.
+- El 1 de julio de 2012 o después.
+- El 1 de enero de 2020 o después.
+E: Párrafo 2.1 de la circular. A los existentes se aplican las secciones 4.4, 7.1, 7.3 y 8, y los principios de las secciones 6 y 7.2 en lo posible.
+
+P: De acuerdo con el párrafo 4.3.3 del anexo 14 del Código ESC (MSC.1/Circ.1352/Rev.1), el Plan de acceso seguro a la carga (CSAP) debe elaborarse:
++ En la fase de proyecto del buque.
+- Antes del primer viaje con carga.
+- En la primera inspección anual.
+- Por el capitán, antes de cada carga.
+E: Párrafo 4.3.3: se elabora en la fase de proyecto, conforme al capítulo 5 del anexo de la MSC.1/Circ.1353.
+
+P: Según el párrafo 5.2 del anexo 14 del Código ESC (MSC.1/Circ.1352/Rev.1), los armadores y operadores deben asegurarse de que los dispositivos portátiles de sujeción de la carga:
++ Estén certificados y tengan asignada su carga máxima de sujeción (MSL).
+- Se sustituyan todos cada cinco años, aunque estén en buen estado.
+- Sean del mismo fabricante que los contenedores que se transportan.
+- Se inspeccionen solo por la sociedad de clasificación del buque.
+E: Párrafo 5.2.1. La MSL se documenta en el Manual de sujeción de la carga.
+
