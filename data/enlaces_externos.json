@@ -177,5 +177,23 @@
   {"titulo": "Enmiendas MSC.404(96)", "boe": "BOE-A-2020-16965", "alcance": "Regla 20.11: mantenimiento y pruebas de botes y aparejos de suelta (MSC.402(96))", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-16965"},
   {"titulo": "Enmiendas MSC.496(105)", "boe": "BOE-A-2024-5063", "alcance": "Nuevo capítulo IV; la regla III/6.1 y 6.2 pasa a la regla IV/7", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5063"},
   {"titulo": "Enmiendas MSC.482(103)", "boe": "BOE-A-2025-23414", "alcance": "Regla 33.2: puesta a flote a 5 nudos en buques de carga de 20 000 GT o más", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-23414"}
+ ],
+ "E034": [
+  {"titulo": "Código IDS, Resolución MSC.48(66)", "boe": "BOE-A-1998-26347", "alcance": "Texto base del Código IDS, capítulos I a VII", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1998-26347"},
+  {"titulo": "Corrección de erratas del Código IDS", "boe": "BOE-A-1999-5464", "alcance": "Golpe lateral a 3,5 m/s y condiciones desfavorables en 6.1.1.1 y 6.2.2.1.4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-5464"},
+  {"titulo": "Enmiendas MSC.218(82) al Código IDS", "boe": "BOE-A-2009-12590", "alcance": "Botes de rescate rápidos, mecanismos de suelta, embarco en 10 minutos en pasaje", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-12590"},
+  {"titulo": "Enmiendas MSC.207(81) al Código IDS", "boe": "BOE-A-2009-13499", "alcance": "Nueva sección 2.2 de chalecos salvavidas y trajes de inmersión", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-13499"},
+  {"titulo": "Enmiendas MSC.293(87) al Código IDS", "boe": "BOE-A-2011-20019", "alcance": "Masa media de 82,5 kg en balsas salvavidas", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-20019"},
+  {"titulo": "Enmiendas MSC.272(85) al Código IDS", "boe": "BOE-A-2012-528", "alcance": "Masa media de 82,5 kg en botes de carga, de caída libre y de rescate", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-528"},
+  {"titulo": "Enmiendas MSC.320(89) al Código IDS", "boe": "BOE-A-2013-450", "alcance": "Nuevos requisitos de los mecanismos de suelta con carga (4.4.7.6)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-450"},
+  {"titulo": "Enmiendas MSC.368(93) al Código IDS", "boe": "BOE-A-2017-2777", "alcance": "Criterios de prueba de los chalecos salvavidas", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2777"},
+  {"titulo": "Enmiendas MSC.425(98) al Código IDS", "boe": "BOE-A-2020-16902", "alcance": "Factores de seguridad de los dispositivos de puesta a flote", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-16902"},
+  {"titulo": "Enmiendas MSC.485(103) al Código IDS", "boe": "BOE-A-2023-21573", "alcance": "Remolque de los botes salvavidas a hasta 5 nudos", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-21573"},
+  {"titulo": "Enmiendas MSC.459(101) al Código IDS", "boe": "BOE-A-2025-14205", "alcance": "Remos y dispositivos de puesta a flote de botes de rescate de hasta 700 kg", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-14205"},
+  {"titulo": "Resolución MSC.402(96)", "boe": "BOE-A-2021-5778", "alcance": "Prescripciones sobre mantenimiento, examen minucioso, prueba, revisión y reparación", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-5778"},
+  {"titulo": "Enmiendas MSC.559(108) a la MSC.402(96)", "boe": "BOE-A-2026-25833", "alcance": "Examen anual del sistema de ventilación de los botes", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25833"},
+  {"titulo": "Real Decreto 38/2009", "boe": "BOE-A-2009-2550", "alcance": "Pruebas de los botes salvavidas y autorización de empresas especializadas", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-2550"},
+  {"titulo": "Resolución A.761(18) de la OMI: estaciones de servicio de balsas salvavidas inflables (en inglés)", "boe": "OMI A 18/Res.761", "alcance": "Recomendación completa y apéndices 1 y 2", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.761%2818%29.pdf"},
+  {"titulo": "Resolución MSC.55(66) de la OMI: enmiendas a la Resolución A.761(18) (en inglés)", "boe": "OMI MSC.55(66)", "alcance": "Enmiendas a los párrafos 5.4, 5.9, 5.12 y 6.2 y nuevo apéndice 3", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.55%2866%29.pdf"}
  ]
 }
