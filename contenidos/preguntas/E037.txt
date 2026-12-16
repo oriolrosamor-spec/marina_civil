@@ -1,0 +1,480 @@
+# E037 · Convenio SOLAS 1974. Capítulos VI (transporte de cargas y combustible líquido), VII (mercancías peligrosas) y VIII (buques nucleares)
+# Fuentes: capítulo VI (BOE-A-1994-15124, 1996-21020, 1998-26305, 2004-16358, 2009-15440, 2011-4883, 2011-10532, 2014-5774 y 2016-6018); capítulo VII (BOE-A-1986-15212, 2001-17419, 2004-16358, 2007-2657, 2011-4883 y 2014-5774); capítulo VIII (BOE-A-1980-12179); Resolución DGMM de 15-6-2016 (BOE-A-2016-6308).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: masa bruta verificada (2017 y 2018), contenido del capítulo VII (2018), capítulos VI y VII (2020), Manual de instrucciones del buque nuclear (2021), Código IMDG (2022), ámbito del capítulo VI (2024) y notificación de sucesos (2025).
+
+P: Según la regla VI/1 del Convenio SOLAS, salvo disposición expresa en otro sentido, el capítulo VI se aplica al transporte de cargas en todos los buques regidos por las reglas y, además, en:
++ Los buques de carga de arqueo bruto inferior a 500.
+- Los buques de pasaje de arqueo bruto inferior a 500.
+- Los buques de pesca de eslora igual o superior a 24 m.
+- Los buques de carga de arqueo bruto inferior a 300.
+E: Regla VI/1.1. Por eso el capítulo alcanza a todo buque de carga en viaje internacional, sea cual sea su arqueo (preguntado en 2024).
+
+P: De acuerdo con la regla VI/1 del Convenio SOLAS, el capítulo VI NO rige el transporte de:
++ Los líquidos y gases a granel.
+- Las cargas sólidas a granel en bodegas.
+- El grano a granel.
+- Las cargas en contenedores.
+E: Regla VI/1.1: rige el transporte de cargas «excepto líquidos y gases a granel y los aspectos del transporte ya tratados en otros capítulos».
+
+P: Conforme a la regla VI/1 del Convenio SOLAS, si la Administración considera que el viaje se efectúa en aguas abrigadas y en condiciones que hacen irrazonable la aplicación de las Partes A o B, podrá adoptar otras medidas eficaces respecto de:
++ Los buques de carga de arqueo bruto inferior a 500.
+- Los buques de pasaje que no realicen viajes internacionales.
+- Cualquier buque, con independencia de su tipo y arqueo.
+- Los buques de carga de arqueo bruto inferior a 1 600.
+E: Regla VI/1.1.
+
+P: Según la regla VI/1-1 del Convenio SOLAS, introducida por la Resolución MSC.269(85), se entiende por «carga sólida a granel»:
++ Cualquier carga no líquida ni gaseosa, de partículas, gránulos o trozos más grandes, que se embarca directamente en los espacios de carga sin ningún elemento intermedio de contención.
+- Cualquier carga seca transportada en bultos, sacos o recipientes intermedios para graneles que se estiba directamente en las bodegas del buque.
+- Cualquier carga sólida, líquida o gaseosa que se transporta en los espacios de carga del buque sin estar contenida en unidades de transporte.
+- Cualquier carga sólida que figure en el Código IMDG y se transporte en contenedores, cisternas portátiles o vehículos de carretera.
+E: Regla VI/1-1.2.
+
+P: De acuerdo con la regla VI/1-2 del Convenio SOLAS, el transporte de cargas sólidas a granel que no sean grano se ajustará a las disposiciones pertinentes del:
++ Código IMSBC.
+- Código IMDG.
+- Código de grano.
+- Código ESC.
+E: Regla VI/1-2. El Código IMSBC fue adoptado por la Resolución MSC.268(85).
+
+P: Conforme a la regla VI/2 del Convenio SOLAS, la información apropiada sobre la carga, con tiempo suficiente antes del embarque, debe facilitarla:
++ El expedidor al capitán o a su representante.
+- El consignatario a la autoridad portuaria del puerto.
+- El capitán al representante de la terminal.
+- El transitario a la Administración marítima.
+E: Regla VI/2.1. Se confirmará por escrito y mediante los oportunos documentos de expedición antes de embarcar la carga.
+
+P: Según la regla VI/2.1 del Convenio SOLAS, en la redacción de la Resolución MSC.42(64), a los efectos de esa regla se proporcionará la información sobre la carga exigida en:
++ La sección 1.9 del Código de prácticas de seguridad para la estiba y sujeción de la carga.
+- El capítulo 5 del Código marítimo internacional de mercancías peligrosas (Código IMDG).
+- La parte A del Código internacional para el transporte sin riesgos de grano a granel.
+- El anexo 14 del Código de prácticas de seguridad para la estiba y sujeción de la carga.
+E: Regla VI/2.1, frase añadida por la MSC.42(64). El Código ESC se aprobó mediante la Resolución A.714(17).
+
+P: De acuerdo con la regla VI/2.2 del Convenio SOLAS, en el caso de las cargas sólidas a granel, la información sobre la carga deberá incluir:
++ La información prescrita en la sección 4 del Código IMSBC.
+- La información prescrita en la parte 5 del Código IMDG.
+- Solo el factor de estiba y el ángulo de reposo de la carga.
+- Solo la masa bruta de la carga y su temperatura de embarque.
+E: Regla VI/2.2.2, en la redacción de la MSC.269(85).
+
+P: Conforme a la regla VI/2 del Convenio SOLAS, en el caso de la carga general y de la transportada en unidades de carga, la información deberá incluir:
++ Una descripción general de la carga, la masa bruta de la carga o de las unidades de carga y sus propiedades especiales pertinentes.
+- El certificado del contenido de humedad, el límite de humedad admisible para el transporte y el ángulo de reposo de la carga.
+- El nombre técnico de la carga, el número ONU, el grupo de embalaje y la certificación firmada de arrumazón del contenedor.
+- El valor comercial de la carga, su origen, su destino final y el nombre del consignatario que la recibirá en destino.
+E: Regla VI/2.2.1.
+
+P: Según la regla VI/2 del Convenio SOLAS, en la redacción de la Resolución MSC.380(94), ¿quién debe verificar la masa bruta de un contenedor lleno?
++ El expedidor.
+- El capitán del buque.
+- El representante de la terminal.
+- La Administración del Estado de bandera.
+E: Regla VI/2.4. Coincide con la Resolución de la DGMM de 15 de junio de 2016 (preguntado en 2018).
+
+P: De acuerdo con la regla VI/2.4 del Convenio SOLAS, ¿cuáles son los métodos para verificar la masa bruta de un contenedor lleno?
++ Pesar el contenedor lleno con equipo calibrado y certificado, o pesar bultos y elementos de carga y sumar la tara del contenedor por un método certificado.
+- Estimar la masa a partir de la declaración del cargador, o calcularla multiplicando el volumen del contenedor por la densidad media de la mercancía.
+- Pesar el contenedor vacío antes de la arrumazón, o calcular la masa a partir del calado del buque antes y después de embarcar el contenedor.
+- Pesar el contenedor lleno en la báscula del buque, o tomar la masa bruta máxima que figura en la placa de aprobación CSC del contenedor.
+E: Regla VI/2.4: método 1 (pesar el contenedor lleno) y método 2 (pesar todos los bultos y elementos y añadir la tara), este último aprobado por la autoridad competente del Estado donde se hizo la arrumazón.
+
+P: Según la regla VI/2 del Convenio SOLAS, NO están sujetos a la verificación de la masa bruta los contenedores:
++ Transportados sobre un chasis o un remolque y conducidos a o desde un buque de transbordo rodado en viajes internacionales cortos.
+- Cargados con mercancías peligrosas de la clase 9 que vayan a ser transportados en un buque portacontenedores en viaje internacional.
+- Que vayan a estibarse en cubierta, siempre que su masa bruta declarada no exceda de 10 toneladas en el documento de expedición.
+- Cuyo expedidor esté acreditado como operador económico autorizado, aunque se embarquen en cualquier buque de carga.
+E: Regla VI/2.4 (definición de viaje internacional corto en la regla III/3).
+
+P: De acuerdo con la regla VI/2.6 del Convenio SOLAS, si en el documento de expedición del contenedor lleno no se indica la masa bruta verificada y el capitán o su representante y el representante de la terminal no la han obtenido:
++ El contenedor no se embarcará en el buque.
+- El contenedor se embarcará con la masa declarada.
+- El capitán decidirá si se embarca o no.
+- El contenedor se estibará solo en la bodega.
+E: Regla VI/2.6.
+
+P: Según la regla VI/2.5 del Convenio SOLAS, el documento de expedición con la masa bruta verificada del contenedor:
++ Irá firmado por una persona autorizada por el expedidor y se presentará al capitán o su representante y al representante de la terminal con antelación suficiente.
+- Irá firmado por el capitán y se presentará a la Capitanía Marítima del puerto de carga al menos 24 horas antes de la llegada del buque.
+- Irá firmado por el representante de la terminal y se enviará al expedidor una vez embarcado el contenedor, para su archivo durante un año.
+- Irá firmado por la sociedad de clasificación y se adjuntará al Manual de sujeción de la carga aprobado por la Administración.
+E: Regla VI/2.5: debe llegar a tiempo para que pueda utilizarse al elaborar el plano de estiba del buque.
+
+P: Conforme a la regla VI/3 del Convenio SOLAS, cuando se transporte a granel una carga sólida que pueda emitir un gas tóxico o inflamable, o agotar el oxígeno del espacio de carga:
++ Se dispondrá de un instrumento apropiado para medir la concentración de gas o de oxígeno, con instrucciones detalladas de uso.
+- Se instalará un sistema fijo de extinción por anhídrido carbónico en cada espacio de carga afectado.
+- Se prohibirá la entrada de la tripulación en la bodega durante el viaje y hasta la descarga completa.
+- Se ventilará mecánicamente el espacio de carga con un mínimo de seis renovaciones de aire por hora.
+E: Regla VI/3.1. Además, la Administración tomará medidas para que las tripulaciones reciban formación sobre su uso (regla VI/3.2).
+
+P: Según la regla VI/4 del Convenio SOLAS, se tomarán precauciones apropiadas de seguridad cuando se utilicen plaguicidas en los buques, especialmente:
++ Si se trata de fumigar.
+- En buques de pasaje.
+- En los espacios de alojamiento.
+- Durante la estancia en puerto.
+E: Regla VI/4.
+
+P: De acuerdo con la regla VI/5 del Convenio SOLAS, una vez cargados, los contenedores de carga no deberán exceder:
++ La masa bruta máxima indicada en la placa de aprobación relativa a la seguridad prescrita en el Convenio CSC.
+- La masa bruta declarada por el expedidor en el conocimiento de embarque o en la carta de porte marítimo.
+- La carga máxima por unidad de superficie de la cubierta que figure en el cuadernillo de estabilidad del buque.
+- El 90 % de la carga de rotura de las trincas previstas en el Manual de sujeción de la carga del buque.
+E: Regla VI/5.5 (Convenio CSC, enmendado).
+
+P: Conforme a la regla VI/5.6 del Convenio SOLAS, en los buques de carga rodada la sujeción de las cargas, unidades de carga y unidades de transporte, de conformidad con el Manual de sujeción de la carga, se efectuará:
++ Antes de que el buque salga del muelle.
+- Antes de abandonar las aguas del puerto.
+- En las dos horas siguientes a la salida.
+- Antes de cerrar las puertas de proa y popa.
+E: Regla VI/5.6, en la redacción de la MSC.123(75).
+
+P: Según la regla VI/5.6 del Convenio SOLAS, las cargas que no sean sólidas o líquidas a granel, las unidades de carga y las unidades de transporte se cargarán, estibarán y sujetarán durante el viaje con arreglo:
++ Al Manual de sujeción de la carga aprobado por la Administración.
+- Al plan de carga convenido con el representante de la terminal.
+- Al cuadernillo de estabilidad aprobado por la sociedad de clasificación.
+- A las instrucciones del expedidor que figuren en el documento de expedición.
+E: Regla VI/5.6. Las normas del Manual serán como mínimo equivalentes a las directrices de la Organización.
+
+P: De acuerdo con la regla VI/5 del Convenio SOLAS, durante el embarque y el transporte de cargas pesadas y de cargas de dimensiones anormales se tomarán precauciones apropiadas para:
++ Garantizar que el buque no sufra daños estructurales y mantener una estabilidad adecuada durante todo el viaje.
+- Obtener la autorización previa del Estado rector del puerto y comunicar la carga a la Administración de bandera.
+- Estibarlas siempre bajo cubierta y lo más cerca posible del plano de crujía y de la cuaderna maestra.
+- Asegurar que su masa no exceda del 10 % del peso muerto del buque ni del 5 % de su desplazamiento.
+E: Regla VI/5.3.
+
+P: Según la regla VI/5-1 del Convenio SOLAS, en la redacción de la Resolución MSC.282(86), los buques que transporten hidrocarburos o combustible líquido, según los define el Anexo I del MARPOL:
++ Dispondrán de hojas informativas sobre la seguridad de los materiales antes del embarque de dichos hidrocarburos como carga a granel o de la toma del combustible.
+- Llevarán un certificado de análisis del combustible expedido por un laboratorio acreditado por la Administración del Estado rector del puerto.
+- Notificarán al Estado ribereño más próximo la cantidad y tipo de hidrocarburos embarcados antes de iniciar cualquier viaje internacional.
+- Tendrán un Manual de sujeción de la carga específico para los tanques de carga, aprobado por la sociedad de clasificación del buque.
+E: Regla VI/5-1.
+
+P: Conforme a la regla VI/5-2 del Convenio SOLAS, introducida por la Resolución MSC.325(90), durante la travesía en el mar está prohibida:
++ La mezcla física de cargas líquidas a granel.
+- La transferencia de combustible entre tanques.
+- La limpieza con agua de los tanques de carga.
+- La toma de muestras de las cargas líquidas.
+E: Regla VI/5-2.1: hacer circular dos o más cargas distintas con las bombas y tuberías del buque para obtener una carga con otra designación de producto.
+
+P: Según la regla VI/5-2 del Convenio SOLAS, la prohibición de mezclar cargas líquidas a granel durante la travesía:
++ No impide que el capitán trasiegue carga si así lo requiere la seguridad del buque o la protección del medio marino.
+- Admite excepciones si el fletador lo solicita por escrito y lo autoriza expresamente la Administración del Estado de bandera.
+- Solo se aplica a los petroleros de arqueo bruto igual o superior a 500 que realicen viajes internacionales.
+- Solo se aplica dentro de las aguas jurisdiccionales del Estado ribereño por el que navegue el buque.
+E: Regla VI/5-2.1, segundo párrafo. La prohibición tampoco se aplica a los productos usados en la búsqueda y explotación de los recursos minerales de los fondos marinos (regla VI/5-2.2).
+
+P: De acuerdo con la regla VI/5-2 del Convenio SOLAS, se entiende por «proceso de producción»:
++ Toda operación voluntaria por la que se produzca una reacción química entre la carga de un buque y cualquier otra sustancia o carga.
+- Toda operación de calentamiento de la carga para mantener su viscosidad durante el viaje y facilitar después su descarga.
+- Toda operación de trasiego de carga entre tanques del mismo buque realizada para corregir su asiento o su escora.
+- Toda operación de limpieza de tanques con crudo realizada durante la descarga para reducir la cantidad de residuos.
+E: Regla VI/5-2.3. Está prohibido todo proceso de producción a bordo durante la travesía.
+
+P: Conforme a la regla VI/6 del Convenio SOLAS, antes de embarcar carga sólida a granel, el capitán deberá disponer de:
++ Información completa sobre la estabilidad del buque y la distribución de la carga en las condiciones de carga normales.
+- Un certificado de la sociedad de clasificación que acredite la resistencia del doble fondo para esa carga concreta.
+- Una autorización de la Administración del Estado rector del puerto para cada uno de los espacios de carga del buque afectados.
+- Un plano de estiba aprobado por el expedidor y firmado por el representante de la terminal de carga del puerto.
+E: Regla VI/6, en la redacción de la MSC.269(85).
+
+P: Según la regla VI/7 del Convenio SOLAS, el cuadernillo que debe llevar a bordo un buque que transporte cargas sólidas a granel, para que el capitán pueda evitar esfuerzos excesivos en la estructura, irá escrito:
++ En un idioma que conozcan los oficiales responsables de las operaciones de carga, con traducción a ese idioma si no es el inglés.
+- Obligatoriamente en inglés y en el idioma oficial del Estado de bandera, con un ejemplar adicional depositado en la terminal.
+- En el idioma del Estado rector del puerto de carga, para que pueda revisarlo la autoridad que recibe el plan de carga.
+- En cualquiera de los idiomas oficiales de la Organización Marítima Internacional, a elección de la compañía del buque.
+E: Regla VI/7.2, en la redacción de la MSC.47(66).
+
+P: De acuerdo con la regla VI/7 del Convenio SOLAS, ¿cuál de los siguientes datos debe incluir, como mínimo, el cuadernillo de carga de un buque que transporte cargas sólidas a granel?
++ La carga máxima admisible por unidad de superficie del techo del doble fondo.
+- El factor de estiba y el ángulo de reposo de cada carga autorizada a bordo.
+- El certificado de humedad de cada carga que pueda licuarse.
+- La lista de terminales autorizadas para operar con el buque.
+E: Regla VI/7.2.3. También: datos de estabilidad, régimen de lastrado y deslastrado, carga máxima por bodega, instrucciones de carga y descarga, restricciones especiales y fuerzas y momentos máximos.
+
+P: Conforme a la regla VI/7 del Convenio SOLAS, antes de embarcar o desembarcar una carga sólida a granel, el plan que garantice que no se sobrepasen las fuerzas y momentos permisibles lo convendrán:
++ El capitán y el representante de la terminal.
+- El expedidor y el consignatario de la carga a granel.
+- El capitán y la sociedad de clasificación.
+- El armador y la Administración de bandera.
+E: Regla VI/7.3. El plan y sus enmiendas se depositan ante la autoridad pertinente del Estado rector del puerto.
+
+P: Según la regla VI/7 del Convenio SOLAS, si durante el embarque o desembarque de carga sólida a granel se sobrepasa, o es probable que se sobrepase, alguna de las restricciones del cuadernillo:
++ El capitán tiene derecho a suspender la operación y obligación de comunicarlo a la autoridad del Estado rector del puerto ante la que se depositó el plan.
+- El representante de la terminal debe detener la operación y comunicarlo a la sociedad de clasificación, que decidirá si puede continuar o no.
+- La operación continuará hasta completar la bodega en curso y después el capitán lo anotará en el Diario de navegación y en el libro de carga.
+- El capitán debe pedir autorización al Estado de bandera antes de suspender la operación, salvo que exista un riesgo inminente para el buque.
+E: Regla VI/7.5 (antiguo párrafo 7, renumerado por la MSC.269(85)).
+
+P: De acuerdo con la regla VI/7 del Convenio SOLAS, durante las operaciones de carga de cargas sólidas a granel, los calados y tonelajes observados se registrarán:
++ En un libro de registro de carga.
+- En el Diario de navegación.
+- En el plan de carga convenido.
+- En el cuadernillo de estabilidad.
+E: Regla VI/7.6. El personal del buque supervisará sin interrupción las operaciones de carga.
+
+P: Según la regla VI/8 del Convenio SOLAS, a efectos de la Parte C del capítulo VI, el término «grano» comprende:
++ Trigo, maíz, avena, centeno, cebada, arroz, legumbres secas, semillas y sus derivados de características análogas.
+- Únicamente los cereales destinados al consumo humano, excluidas las semillas y los piensos para el ganado.
+- Cualquier carga sólida a granel de origen vegetal, incluidas la madera en astillas, la paja y el carbón vegetal.
+- Trigo, maíz y cebada, y cualquier otro cereal cuyo ángulo de reposo sea inferior a 30 grados.
+E: Regla VI/8.2.
+
+P: Un buque de carga que realiza viajes internacionales pretende cargar grano, pero no dispone del documento de autorización que exige el Código internacional para el transporte de grano. Según la regla VI/9 del Convenio SOLAS:
++ No se cargará grano hasta que el capitán demuestre a la Administración, o al Gobierno del puerto de carga en su nombre, que en las condiciones propuestas el buque cumple el Código.
+- Podrá cargarse grano siempre que la carga no supere el 50 % de su capacidad y se estibe solo en las bodegas completas, enrasadas y sujetas con sobreestiba.
+- No podrá cargarse grano en ningún caso hasta que la Administración del Estado de bandera le expida el documento de autorización en la forma prevista en el Código.
+- Podrá cargarse grano si el capitán lo anota en el Diario de navegación y lo comunica al Estado ribereño más próximo antes de hacerse a la mar.
+E: Regla VI/9.2 (preguntado en 2017). A efectos de la regla, las prescripciones del Código son obligatorias (regla VI/9.1).
+
+P: El capítulo VII del Convenio SOLAS trata del transporte de:
++ Mercancías peligrosas en bultos, sólidas a granel, químicos líquidos y gases licuados a granel, y carga de CNI.
+- Mercancías peligrosas en bultos únicamente, pues las transportadas a granel se rigen por el capítulo VI.
+- Combustible nuclear irradiado, plutonio y desechos de alta actividad, exclusivamente cuando van en buques nucleares.
+- Mercancías peligrosas a granel únicamente, pues las transportadas en bultos se rigen por el Código ESC.
+E: Capítulo VII, Partes A, A-1, B, C y D (preguntado en 2018).
+
+P: De acuerdo con la regla VII/1 del Convenio SOLAS, a efectos del capítulo VII, el Código IMDG es el Código marítimo internacional de mercancías peligrosas adoptado mediante la resolución:
++ MSC.122(75).
+- MSC.268(85).
+- MSC.88(71).
+- A.714(17).
+E: Regla VII/1.1, en la redacción de la MSC.123(75). La MSC.268(85) es el IMSBC, la MSC.88(71) el CNI y la A.714(17) el ESC.
+
+P: Según la regla VII/2 del Convenio SOLAS, la Parte A del capítulo VII es aplicable al transporte de mercancías peligrosas en bultos en todos los buques regidos por las reglas y en los buques de carga de arqueo bruto:
++ Inferior a 500.
+- Inferior a 300.
+- Igual o superior a 500.
+- Igual o superior a 1 600.
+E: Regla VII/2.1.
+
+P: Conforme a la regla VII/2 del Convenio SOLAS, las disposiciones de la Parte A del capítulo VII NO son aplicables a:
++ Las provisiones ni el equipo de a bordo.
+- Los buques de pasaje de transbordo rodado.
+- Los contenedores transportados en cubierta.
+- Los buques de carga de menos de 500 GT.
+E: Regla VII/2.2.
+
+P: Según la regla VII/3 del Convenio SOLAS, ¿a qué instrumento se ajustará el transporte de mercancías peligrosas en bultos en todos los buques a los que se aplica la Parte A del capítulo VII?
++ Al Código IMDG.
+- Al Código IMSBC.
+- Al Código IGF.
+- Al Código CIQ.
+E: Regla VII/3 (preguntado en 2022).
+
+P: De acuerdo con la regla VII/4 del Convenio SOLAS, en la redacción de la Resolución MSC.325(90), todo buque que transporte mercancías peligrosas en bultos llevará:
++ Una lista especial, un manifiesto o un plan de estiba que indique las mercancías peligrosas embarcadas y su emplazamiento a bordo.
+- Un certificado de aptitud expedido por la Administración del Estado rector del puerto para cada viaje que realice.
+- Un ejemplar de la ficha de emergencia de cada mercancía, firmada por el expedidor y visada por la autoridad portuaria.
+- Un registro de todas las mercancías peligrosas transportadas en los últimos doce meses, a disposición de las inspecciones del Estado.
+E: Regla VII/4.2. Antes de la partida, se entrega un ejemplar a la persona u organización designada por la autoridad del Estado rector del puerto.
+
+P: Según la regla VII/5 del Convenio SOLAS, la carga, las unidades de carga y las unidades de transporte se cargarán, estibarán y sujetarán durante todo el viaje de conformidad con:
++ El Manual de sujeción de la carga aprobado por la Administración.
+- Las instrucciones del expedidor que figuren en la declaración de mercancías.
+- El plan de estiba elaborado por la terminal y firmado por el consignatario.
+- Las normas de la sociedad de clasificación que haya clasificado el buque.
+E: Regla VII/5. Las normas del Manual serán como mínimo equivalentes a las directrices de la Organización. En 2020 se preguntó qué afirmación era verdadera: que las unidades de carga se transportan con arreglo al Manual de sujeción de la carga.
+
+P: Conforme a la regla VII/6 del Convenio SOLAS, cuando se produzca un suceso que entrañe la pérdida efectiva o probable en el mar de mercancías peligrosas transportadas en bultos, el capitán notificará los pormenores, sin demora:
++ Al Estado ribereño más próximo.
+- Al Estado de bandera del buque.
+- A la Organización Marítima Internacional.
+- A la compañía del buque.
+E: Regla VII/6.1 (preguntado en 2025).
+
+P: Según la regla VII/6 del Convenio SOLAS, si el buque que ha perdido mercancías peligrosas es abandonado, o el informe de ese buque está incompleto o no puede recibirse:
++ La compañía asumirá, en la mayor medida posible, las obligaciones que recaen en el capitán.
+- El Estado ribereño más próximo enviará una unidad de salvamento para inspeccionar el buque.
+- La Administración del Estado de bandera notificará el suceso a la Organización en el plazo de un mes.
+- El expedidor de la mercancía asumirá la notificación y los costes de la recuperación de los bultos.
+E: Regla VII/6.2 (compañía según la regla IX/1.2).
+
+P: De acuerdo con la regla VII/7 del Convenio SOLAS, se entiende por «mercancías peligrosas sólidas a granel»:
++ Cualquier materia no líquida ni gaseosa, contemplada en el Código IMDG, que se embarca directamente en los espacios de carga sin forma intermedia de contención.
+- Cualquier materia sólida peligrosa embalada en sacos, bidones o recipientes intermedios para graneles y estibada en las bodegas del buque sin contenedor.
+- Cualquier materia sólida que pueda licuarse si se embarca con un contenido de humedad superior a su límite de humedad admisible para el transporte.
+- Cualquier materia sólida que figure en la lista del Código de grano y se transporte a granel en bodegas parcialmente llenas o en entrepuentes.
+E: Regla VII/7. Incluye las materias transportadas en gabarras en un buque portagabarras.
+
+P: Según la regla VII/7-3 del Convenio SOLAS, las mercancías peligrosas sólidas a granel que desprendan vapores peligrosos se estibarán:
++ En un espacio de carga bien ventilado.
+- En cubierta, lejos de los alojamientos.
+- En un espacio estanco al gas e inertizado.
+- En la bodega más próxima a la cámara de máquinas.
+E: Regla VII/7-3.3. Las mercancías incompatibles se segregarán y las que puedan experimentar calentamiento o combustión espontáneos solo se transportarán con precauciones para reducir al mínimo el riesgo de incendio.
+
+P: Conforme a la regla VII/7-5 del Convenio SOLAS, introducida por la Resolución MSC.269(85), el transporte de mercancías peligrosas sólidas a granel se ajustará a las disposiciones pertinentes del:
++ Código IMSBC.
+- Código IMDG, Parte 7.
+- Código ESC.
+- Código CIG.
+E: Regla VII/7-5, con el Código IMSBC definido en la regla VI/1-1.1.
+
+P: De acuerdo con la regla VII/8 del Convenio SOLAS, un «buque tanque quimiquero» es un buque de carga construido o adaptado y utilizado para el transporte a granel de cualquiera de los productos líquidos enumerados en:
++ El capítulo 17 del Código Internacional de Quimiqueros.
+- El capítulo 19 del Código Internacional de Gaseros (CIG).
+- La parte 3 del Código IMDG.
+- El apéndice 1 del Código IMSBC.
+E: Regla VII/8.2.
+
+P: Según la regla VII/9 del Convenio SOLAS, la Parte B del capítulo VII es de aplicación a los buques tanque quimiqueros:
++ Construidos el 1 de julio de 1986 o posteriormente, incluidos los de arqueo bruto inferior a 500.
+- Construidos el 1 de julio de 1986 o posteriormente, solo si su arqueo bruto es igual o superior a 500.
+- Construidos el 1 de enero de 2001 o posteriormente, solo si realizan viajes internacionales.
+- De cualquier fecha de construcción, siempre que su arqueo bruto sea igual o superior a 300.
+E: Regla VII/9.1.
+
+P: Conforme a las reglas VII/8 y VII/11 del Convenio SOLAS, la expresión «cuya construcción se halle en una fase equivalente» indica que ha comenzado el montaje del buque con una utilización de, cuando menos:
++ 50 toneladas del total del material estructural estimado o un 1 % de dicho total, si este segundo valor es menor.
+- 100 toneladas del total del material estructural estimado o un 5 % de dicho total, si este segundo valor es menor.
+- 50 toneladas del total del material estructural estimado o un 10 % de dicho total, si este segundo valor es mayor.
+- 25 toneladas del total del material estructural estimado o un 1 % de dicho total, si este segundo valor es mayor.
+E: Reglas VII/8.4 y VII/11.4.
+
+P: Según la regla VII/11 del Convenio SOLAS, un «buque gasero» es un buque de carga construido o adaptado y utilizado para el transporte a granel de cualquiera de los gases licuados u otros productos enumerados en:
++ El capítulo 19 del Código Internacional de Gaseros.
+- El capítulo 17 del Código Internacional de Quimiqueros.
+- La clase 2 de la lista de mercancías peligrosas del Código IMDG.
+- El anexo II del Convenio MARPOL.
+E: Regla VII/11.2.
+
+P: De acuerdo con las reglas VII/10 y VII/13 del Convenio SOLAS, el certificado expedido a un buque tanque quimiquero o a un buque gasero conforme a su código:
++ Estará sujeto a la supervisión establecida en la regla I/19.
+- Sustituye al Certificado de seguridad de construcción del buque.
+- Tiene una validez máxima de doce meses.
+- Solo lo puede expedir la sociedad de clasificación.
+E: Reglas VII/10.2 y VII/13.2. A tal fin, el certificado se considera expedido en virtud de las reglas I/12 o I/13.
+
+P: Según la regla VII/12 del Convenio SOLAS, un buque que, independientemente de su fecha de construcción, sea transformado en buque gasero será considerado:
++ Buque gasero construido en la fecha en que comenzó dicha transformación.
+- Buque gasero construido en la fecha en que se colocó su quilla original.
+- Buque existente, al que solo se aplican las prescripciones de su fecha original.
+- Buque nuevo solo si la transformación afecta a más del 50 % de su estructura.
+E: Regla VII/12.3. La regla VII/9.3 dispone lo mismo para la transformación en quimiquero.
+
+P: Conforme a la regla VII/14 del Convenio SOLAS, se entiende por «carga de CNI»:
++ Combustible nuclear irradiado, plutonio y desechos de alta actividad en bultos, transportados como carga con arreglo a la Clase 7 del Código IMDG.
+- Cualquier material radiactivo de la Clase 7 del Código IMDG transportado a granel en buques especialmente proyectados y construidos.
+- Combustible nuclear nuevo, uranio natural y desechos de baja y media actividad transportados en contenedores en cubierta.
+- El combustible del reactor de un buque nuclear y los desechos de su funcionamiento que deban desembarcarse en puerto.
+E: Regla VII/14.2, en la redacción de la MSC.123(75).
+
+P: Según la regla VII/15 del Convenio SOLAS, la Parte D del capítulo VII será aplicable a todos los buques que transporten carga de CNI:
++ Independientemente de su fecha de construcción y tamaño, incluidos los de carga de arqueo bruto inferior a 500.
+- Construidos el 1 de enero de 2001 o posteriormente, solo si su arqueo bruto es igual o superior a 500.
+- Que realicen viajes internacionales, salvo los buques de carga de arqueo bruto inferior a 500.
+- Construidos el 1 de julio de 1986 o posteriormente, incluidos los buques de guerra y las unidades navales auxiliares.
+E: Regla VII/15.1. No se aplica a los buques de guerra, unidades navales auxiliares ni otros buques del Estado en servicio público no comercial (regla VII/15.2).
+
+P: De acuerdo con la regla VII/16 del Convenio SOLAS, el certificado expedido a un buque que transporte carga de CNI estará sujeto a la supervisión establecida en:
++ Las reglas I/19 y XI/4.
+- La regla I/19 únicamente.
+- Las reglas IX/6 y XI-2/9.
+- La regla VII/6 únicamente.
+E: Regla VII/16.2.
+
+P: Según la regla VIII/1 del Convenio SOLAS, el capítulo VIII es aplicable a:
++ Todos los buques nucleares, excepción hecha de los buques de guerra.
+- Los buques nucleares de pasaje que realicen viajes internacionales.
+- Todos los buques que transporten carga de CNI y los buques nucleares.
+- Los buques nucleares de arqueo bruto igual o superior a 500.
+E: Regla VIII/1.
+
+P: Conforme a la regla VIII/3 del Convenio SOLAS, en cuanto a las exenciones de los buques nucleares:
++ En ningún caso quedará un buque nuclear eximido del cumplimiento de ninguna de las reglas del Convenio.
+- La Administración podrá eximirlos de las reglas del capítulo III si el Expediente de seguridad lo justifica.
+- Podrán quedar exentos de las reglas de los demás capítulos cuando realicen un único viaje internacional.
+- Solo podrán ser eximidos por acuerdo de todos los Gobiernos de los puertos que el buque vaya a visitar.
+E: Regla VIII/3.
+
+P: Según la regla VIII/7 del Convenio SOLAS, el Expediente de seguridad de un buque nuclear:
++ Lo aprueba la Administración, se mantiene siempre actualizado y se facilita con antelación suficiente a los Gobiernos de los países que el buque se proponga visitar.
+- Lo elabora el Estado rector del puerto en la primera escala, se renueva cada cinco años y se archiva en la Organización Marítima Internacional.
+- Lo expide la sociedad de clasificación, sustituye al Certificado de seguridad para buque nuclear y tiene una validez máxima de doce meses.
+- Lo prepara el capitán antes de cada viaje y se entrega solo a las autoridades del puerto de destino a su llegada al fondeadero.
+E: Regla VIII/7.
+
+P: De acuerdo con la regla VIII/8 del Convenio SOLAS, el Manual de instrucciones de un buque nuclear:
++ Lo aprueba la Administración, habrá un ejemplar a bordo y se mantendrá siempre actualizado.
+- Lo aprueba el Estado rector del puerto y se entrega a la autoridad portuaria a la llegada.
+- Lo aprueba la sociedad de clasificación y se renueva cada cinco años en el reconocimiento de renovación.
+- Lo aprueba el capitán, y se archiva en tierra en las oficinas de la compañía del buque.
+E: Regla VIII/8: perfectamente detallado, proporciona al personal de la instalación nuclear información y guía para su cometido, con especial importancia a la seguridad (preguntado en 2021).
+
+P: Según la regla VIII/9 del Convenio SOLAS, no obstante lo dispuesto en el capítulo I, los reconocimientos de los buques nucleares se realizarán:
++ Una vez al año, cuando menos.
+- Cada dos años y medio.
+- Cada cinco años, como máximo.
+- Antes de cada viaje internacional.
+E: Regla VIII/9. Además se satisfará toda prescripción especial que figure en el Expediente de seguridad.
+
+P: Conforme a la regla VIII/10 del Convenio SOLAS, los Certificados de seguridad para buques nucleares de pasaje y de carga tendrán un periodo de validez:
++ No superior a 12 meses.
+- No superior a 24 meses.
+- No superior a 5 años.
+- No superior a 6 meses.
+E: Regla VIII/10.e). Los expide la Administración o persona u organización autorizada; en todos los casos la Administración asume la plena responsabilidad del certificado.
+
+P: Según la regla VIII/11 del Convenio SOLAS, además del control de la regla I/19, los buques nucleares serán objeto de un control especial:
++ Antes de entrar en los puertos de los Gobiernos Contratantes y ya en el interior de dichos puertos.
+- Solo cuando hayan sufrido un siniestro que pueda originar un riesgo para el medio ambiente.
+- Cada vez que crucen el mar territorial de un Estado ribereño, aunque no vayan a entrar en ninguno de sus puertos.
+- Solo en el primer puerto de escala de cada viaje, por la Administración del Estado de bandera.
+E: Regla VIII/11: se comprueba que llevan un Certificado de seguridad para buque nuclear válido y que no presentan riesgos inaceptables.
+
+P: De acuerdo con la regla VIII/12 del Convenio SOLAS, si se produce un siniestro que pueda originar un riesgo para el medio ambiente, el capitán de un buque nuclear deberá informar inmediatamente:
++ A la Administración y a la autoridad competente del país en cuyas aguas esté o a cuyas aguas se aproxime averiado.
+- A la Organización Marítima Internacional y al Organismo Internacional de Energía Atómica, por este orden.
+- A la compañía del buque, que informará después a la Administración en el plazo de 24 horas desde el siniestro.
+- Solo al Estado ribereño más próximo, que informará después a la Administración del Estado de bandera.
+E: Regla VIII/12.
+
+P: De acuerdo con la Resolución de 15 de junio de 2016, de la Dirección General de la Marina Mercante, relativa a la verificación de la masa bruta de los contenedores, ¿a quién corresponde la responsabilidad de obtener, documentar y transmitir la masa bruta verificada de un contenedor lleno?
++ Al expedidor.
+- Al transportista.
+- Al consignatario.
+- Al operador de la terminal.
+E: Apartado quinto.1 (preguntado en 2018).
+
+P: Según la Resolución de 15 de junio de 2016, de la Dirección General de la Marina Mercante, relativa a la verificación de la masa bruta de los contenedores, se considerará que existe discrepancia cuando la diferencia de la masa bruta obtenida en dos procesos de pesaje distintos sea:
++ De 500 kg, en más o en menos, para contenedores cargados con hasta 10 toneladas, o un 5 % para los que superen las 10 toneladas.
+- De 1 000 kg, en más o en menos, para contenedores cargados con hasta 20 toneladas, o un 5 % para los que superen las 20 toneladas.
+- De 500 kg, en más o en menos, para contenedores cargados con hasta 10 toneladas, o un 15 % para los que superen las 10 toneladas.
+- De 250 kg, en más o en menos, para contenedores cargados con hasta 5 toneladas, o un 8 % para los que superen las 5 toneladas.
+E: Apartado duodécimo.3 (preguntado en 2017).
+
+P: Conforme a la Resolución de 15 de junio de 2016, de la Dirección General de la Marina Mercante, cuando haya discrepancia entre la masa bruta verificada obtenida antes de entregar el contenedor a la terminal y la obtenida al pesarlo en la terminal:
++ Prevalecerá la masa bruta verificada obtenida por la terminal.
+- Prevalecerá la masa bruta verificada por el expedidor.
+- Se tomará como válida la media aritmética de las dos masas verificadas.
+- Decidirá la Capitanía Marítima tras un tercer pesaje.
+E: Apartado duodécimo.2. Entre la masa declarada y la verificada, prevalece la verificada (apartado duodécimo.1).
+
+P: Según la Resolución de 15 de junio de 2016, de la Dirección General de la Marina Mercante, las prescripciones sobre la verificación de la masa bruta de los contenedores NO se aplicarán a los contenedores que hayan de estibarse a bordo para efectuar:
++ Un viaje que discurra enteramente entre puertos nacionales.
+- Un viaje internacional entre puertos de la Unión Europea.
+- Un viaje internacional en un buque de carga de menos de 500 GT.
+- Un viaje de duración inferior a 24 horas, sea nacional o internacional.
+E: Apartado segundo.
+
+P: De acuerdo con la Resolución de 15 de junio de 2016, de la Dirección General de la Marina Mercante, si un contenedor lleno llega a la terminal sin que el expedidor haya proporcionado la masa bruta verificada:
++ Podrá ser admitido en la terminal, pero no se embarcará hasta que se obtenga su masa bruta verificada.
+- Será devuelto al expedidor a su costa y no podrá volver a presentarse en esa terminal durante el mismo mes.
+- Podrá embarcarse con la masa declarada si el capitán lo autoriza por escrito en el plano de estiba del buque.
+- Quedará retenido por la autoridad portuaria, que impondrá una sanción al expedidor por infracción grave.
+E: Apartado sexto.2. El capitán o su representante y el representante de la terminal pueden obtenerla en nombre del expedidor (apartado sexto.3).
+
+P: Según el anexo de la Resolución de 15 de junio de 2016, de la Dirección General de la Marina Mercante, en el documento de la masa bruta verificada del contenedor lleno, esta se expresará:
++ En kilogramos, precedida por las siglas VGM.
+- En toneladas, precedida por las siglas MBV.
+- En kilogramos, seguida de la tara del contenedor.
+- En toneladas, junto a la masa bruta máxima CSC.
+E: Anexo, punto 2. La mera omisión del método o de la fecha y lugar no impedirá por sí misma el embarque (nota 1).
+
+P: Conforme a la Resolución de 15 de junio de 2016, de la Dirección General de la Marina Mercante, si la masa bruta verificada de un contenedor lleno se obtiene pesándolo sobre un vehículo de carretera:
++ Deben restarse la tara del vehículo y, en su caso, la del tractor, así como la masa del combustible de su depósito.
+- Debe añadirse un 2 % a la masa obtenida para compensar la posible imprecisión de las básculas puente de carretera.
+- Solo será válida si el pesaje se hace en una báscula de la terminal marítima de mercancías del puerto de embarque.
+- No será válida, porque el método 1 exige pesar el contenedor lleno una vez descargado del vehículo de carretera.
+E: Apartado noveno.4.

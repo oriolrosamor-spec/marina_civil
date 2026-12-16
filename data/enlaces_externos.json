@@ -213,5 +213,21 @@
   {"titulo": "Enmiendas al SOLAS (Resolución MSC.325(90)): dotación mínima de seguridad", "boe": "BOE-A-2014-5774", "alcance": "Regla V/14.2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-5774"},
   {"titulo": "Enmiendas al SOLAS (Resolución MSC.350(92)): BNWAS en buques anteriores a 2002", "boe": "BOE-A-2015-7394", "alcance": "Regla V/19.1.2.4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-7394"},
   {"titulo": "Orden FOM/2472/2006: cartografía electrónica y SIVCE a bordo", "boe": "BOE-A-2006-13843", "alcance": "Texto completo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-13843"}
+ ],
+ "E037": [
+  {"titulo": "Enmiendas de 1991 al SOLAS: nuevo capítulo VI (Transporte de cargas) y capítulo VII", "boe": "BOE-A-1994-15124", "alcance": "Texto base del capítulo VI (Partes A, B y C)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1994-15124"},
+  {"titulo": "Enmiendas de 1994 al SOLAS (Resolución MSC.42(64)): Código ESC y Manual de sujeción de la carga", "boe": "BOE-A-1996-21020", "alcance": "Reglas VI/2.1 y VI/5", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-21020"},
+  {"titulo": "Enmiendas de 1996 al SOLAS (Resolución MSC.47(66)): carga y descarga de graneles", "boe": "BOE-A-1998-26305", "alcance": "Reglas VI/2 y VI/7", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1998-26305"},
+  {"titulo": "Enmiendas de 2002 al SOLAS (Resolución MSC.123(75)): nuevas Partes A y A-1 del capítulo VII", "boe": "BOE-A-2004-16358", "alcance": "Reglas VI/2, VI/5, VII/1 a VII/7-4 y VII/14", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-16358"},
+  {"titulo": "Enmiendas de 2007 al SOLAS (Resolución MSC.239(83)): hojas informativas de seguridad", "boe": "BOE-A-2009-15440", "alcance": "Regla VI/5-1", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-15440"},
+  {"titulo": "Enmiendas de 2008 al SOLAS (Resolución MSC.269(85)): Código IMSBC obligatorio", "boe": "BOE-A-2011-4883", "alcance": "Reglas VI/1-1, VI/1-2, VI/2, VI/3, VI/6, VI/7, VII/7-1 y VII/7-5", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-4883"},
+  {"titulo": "Enmiendas de 2009 al SOLAS (Resolución MSC.282(86)): transporte de combustible líquido", "boe": "BOE-A-2011-10532", "alcance": "Título del capítulo VI, reglas VI/1 y VI/5-1", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-10532"},
+  {"titulo": "Enmiendas de 2012 al SOLAS (Resolución MSC.325(90)): mezcla de cargas y documentos", "boe": "BOE-A-2014-5774", "alcance": "Reglas VI/5-2 y VII/4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-5774"},
+  {"titulo": "Enmiendas de 2014 al SOLAS (Resolución MSC.380(94)): masa bruta verificada de los contenedores", "boe": "BOE-A-2016-6018", "alcance": "Regla VI/2.4 a 2.6", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-6018"},
+  {"titulo": "Enmiendas de 1983 al SOLAS: Partes B y C del capítulo VII (quimiqueros y gaseros)", "boe": "BOE-A-1986-15212", "alcance": "Reglas VII/8 a VII/13", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1986-15212"},
+  {"titulo": "Enmiendas de 1999 al SOLAS (Resolución MSC.87(71)) y Código CNI", "boe": "BOE-A-2001-17419", "alcance": "Parte D del capítulo VII (reglas 14 a 16)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2001-17419"},
+  {"titulo": "Enmiendas de 2004 al SOLAS (Resolución MSC.170(79))", "boe": "BOE-A-2007-2657", "alcance": "Regla VII/10", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-2657"},
+  {"titulo": "Convenio SOLAS 1974 (texto original)", "boe": "BOE-A-1980-12179", "alcance": "Capítulo VIII. Buques nucleares", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1980-12179"},
+  {"titulo": "Resolución de 15 de junio de 2016, de la DGMM, sobre la masa bruta verificada de los contenedores", "boe": "BOE-A-2016-6308", "alcance": "Texto completo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-6308"}
  ]
 }
