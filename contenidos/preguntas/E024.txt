@@ -1,5 +1,5 @@
 # E024 · Convenio internacional sobre arqueo de buques, 1969, y número IMO de identificación del buque
-# Fuentes: Convenio internacional sobre arqueo de buques, Londres 23-6-1969 (BOE-A-1982-23300); Resolución A.1117(30) de la OMI y regla XI-1/3 del SOLAS. La Resolución A.1215(34), de 3-12-2025, no estaba accesible en fuentes oficiales y debe contrastarse.
+# Fuentes: Convenio internacional sobre arqueo de buques, Londres 23-6-1969 (BOE-A-1982-23300); Resolución A.1215(34) de la OMI, de 3-12-2025 (texto oficial de la OMI); regla XI-1/3 del SOLAS, en la redacción de las enmiendas de diciembre de 2002 (BOE-A-2004-7267).
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # Incluye las cuestiones preguntadas por el Tribunal: validez del certificado al cambiar de bandera (2017), buques que deben tener número IMO (2018), excepciones al sistema (2020), formato del número IMO (2022 y 2024) y ámbito de aplicación del Convenio de arqueo (2025 y 2026).
 
@@ -443,30 +443,45 @@ P: Según el párrafo 19 del anexo de la Resolución A.1215(34) de la OMI, en lo
 - En una casilla nueva, al pie del certificado, junto a la firma y el sello.
 - En la casilla «Nombre del buque», entre paréntesis y tras el nombre.
 E: Párrafo 19 del anexo. Debe figurar en el certificado de registro y en los certificados expedidos en virtud de los convenios de la OMI.
-P: Conforme a la regla XI-1/3 del Convenio SOLAS, el número de identificación del buque debe marcarse de forma permanente en los buques de pasaje de arqueo bruto igual o superior a 100 y en los buques de carga de arqueo bruto igual o superior a:
-+ 300.
-- 500.
-- 100.
-- 150.
-E: Regla XI-1/3.
 
-P: De acuerdo con la regla XI-1/3 del Convenio SOLAS, la altura de los caracteres del número de identificación marcado en el exterior del buque será de al menos:
-+ 200 milímetros.
-- 100 milímetros.
-- 300 milímetros.
-- 150 milímetros.
-E: Regla XI-1/3. En el interior, al menos 100 mm, en color que contraste con el fondo.
+P: Conforme a la regla XI-1/3 del Convenio SOLAS, en su redacción dada por las enmiendas de diciembre de 2002, en el caso de los buques de pasaje el número de identificación podrá marcarse en el exterior:
++ En una superficie horizontal visible desde el aire.
+- En el costado, por debajo de la línea de máxima carga.
+- En la chimenea, con caracteres luminosos de noche.
+- En la cara de proa del alerón del puente de estribor.
+E: Regla XI-1/3.4.1 (BOE-A-2004-7267). Es una alternativa a la popa, a los costados o a la superestructura.
 
-P: Según la regla XI-1/3 del Convenio SOLAS, el número de identificación del buque se marcará en el exterior de forma permanente:
-+ En la popa o en el costado, en el centro del buque, por encima de la flotación de máxima carga.
-- En la proa, en ambas amuras y por debajo de la flotación de máxima carga, en relieve.
-- En el puente de navegación, en la cara de proa del alerón de estribor del buque.
-- En la chimenea, en ambas caras, con caracteres luminosos visibles de noche.
-E: Regla XI-1/3. Además, en el interior, en un lugar accesible.
+P: De acuerdo con la regla XI-1/3.5.2 del Convenio SOLAS, el marcado permanente exterior del número de identificación del buque tendrá una altura no inferior a:
++ 200 mm.
+- 100 mm.
+- 300 mm.
+- 150 mm.
+E: Regla XI-1/3.5.2. El marcado interior (párrafo 4.2) tendrá una altura no inferior a 100 mm, y la anchura de las marcas será proporcional a su altura.
 
-P: Conforme a la regla XI-1/3 del Convenio SOLAS, en el caso de los petroleros, el marcado interior del número de identificación se hará:
+P: Según la regla XI-1/3.4.1 del Convenio SOLAS, el número de identificación del buque estará marcado permanentemente en un lugar visible:
++ En la popa, en los costados en la sección central por encima de la línea de máxima carga, o en la superestructura.
+- En la proa, en ambas amuras y siempre por debajo de la línea de máxima carga asignada, en relieve.
+- En el puente de navegación, en la cara de proa del alerón de estribor, con pintura reflectante.
+- En la chimenea, en ambas caras, con caracteres luminosos visibles de noche desde ambas bandas.
+E: Regla XI-1/3.4.1: en la popa, en ambos costados del casco en la sección central, por encima de la línea de máxima carga asignada, a ambos lados de la superestructura o en su parte frontal.
+
+P: Conforme a la regla XI-1/3.4.2 del Convenio SOLAS, en el caso de los buques tanque, el marcado interior del número de identificación del buque se hará:
 + En la cámara de bombas.
-- En la cámara de máquinas.
 - En el puente de navegación.
 - En el castillo de proa.
-E: Regla XI-1/3. En los buques de carga rodada, en un mamparo de los espacios de carga rodada.
+- En la cámara de control de carga.
+E: Regla XI-1/3.4.2. Con carácter general, en uno de los mamparos transversales de extremo de los espacios de máquinas o en una de las escotillas; en los buques con espacios de carga rodada, en uno de los mamparos transversales de extremo de esos espacios.
+
+P: De acuerdo con la regla XI-1/3.5.4 del Convenio SOLAS, en los buques construidos con materiales que no sean acero o metal, el método de marcado del número de identificación:
++ Lo aprobará la Administración.
+- Lo fijará la sociedad de clasificación.
+- Lo elegirá libremente el propietario.
+- Lo determinará la OMI mediante circular.
+E: Regla XI-1/3.5.4. Según el párrafo 5.3, el marcado podrá hacerse con grabación en hueco o en relieve, con punzón o con otro método equivalente que impida borrarlo con facilidad.
+
+P: Conforme a la regla XI-1/3 del Convenio SOLAS, en el caso de los buques construidos antes del 1 de julio de 2004, las prescripciones de marcado de los párrafos 4 y 5 debían cumplirse:
++ A más tardar en la primera entrada programada en dique seco después del 1 de julio de 2004.
+- A más tardar en el primer reconocimiento anual realizado después del 1 de enero de 2005.
+- A más tardar en la renovación del certificado de seguridad que se produzca después de 2006.
+- A más tardar dentro de los doce meses siguientes al 1 de julio de 2004, en cualquier puerto.
+E: Regla XI-1/3, nota introductoria añadida por las enmiendas de diciembre de 2002 (BOE-A-2004-7267).
