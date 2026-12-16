@@ -318,48 +318,131 @@ P: De acuerdo con la regla 2 del anexo I del Convenio internacional sobre arqueo
 - Desde el canto alto de la quilla hasta la cubierta más alta de la superestructura en crujía.
 E: Regla 2.2.a). En buques de madera, desde el canto inferior del alefriz.
 
-P: De acuerdo con la resolución A.1117(30) de la OMI, sobre el sistema de asignación de un número de la OMI a los buques para su identificación, ¿cuál de los siguientes buques que realizan viajes internacionales debe tener asignado un número OMI?
-+ Un pesquero con motor intraborda de arqueo bruto inferior a 100 y eslora total superior a 12 metros.
-- Un yate de recreo de arqueo bruto superior a 100 que efectúa viajes internacionales regulares.
-- Un gánguil de arqueo bruto superior a 500 que opera en un puerto de un Estado contratante.
-- Un buque de guerra o de transporte de tropas de arqueo bruto superior a 100 y eslora de 50 metros.
-E: Resolución A.1117(30) (preguntado en 2018): incluye a los pesqueros con motor intraborda de menos de 100 GT y eslora total de 12 m o más autorizados a faenar fuera de aguas nacionales. Contrastar con la A.1215(34).
+P: De acuerdo con el párrafo 4 del anexo de la Resolución A.1215(34) de la OMI (Sistema integrado de asignación de números de identificación de la OMI), ¿a cuál de los siguientes buques se aplica, con carácter voluntario, el sistema de número OMI de identificación del buque?
++ A un pesquero con motor intraborda de menos de 100 GT y 12 m de eslora total, autorizado a faenar fuera de aguas nacionales.
+- A un yate de recreo de más de 100 GT que efectúa viajes internacionales de forma regular durante la temporada.
+- A un gánguil de más de 500 GT que opera habitualmente en los puertos de un Estado miembro de la OMI.
+- A un buque de guerra o de transporte de tropas de más de 100 GT y 50 m de eslora que hace viajes internacionales.
+E: Párrafo 4 del anexo. Incluye los pesqueros con motor intraborda de menos de 100 GT hasta 12 m de eslora total autorizados a operar fuera de las aguas de jurisdicción nacional. Yates, gánguiles y buques de guerra están exceptuados (párrafos 4.2, 4.4 y 4.6). Antes, Resolución A.1117(30), preguntado en 2018.
 
-P: ¿Cuál de los siguientes tipos de buques está exceptuado de la aplicación del sistema de asignación de un número de la OMI a los buques para su identificación, adoptado mediante la Resolución A.1117(30) de la OMI?
+P: Según el párrafo 4 del anexo de la Resolución A.1215(34) de la OMI, ¿cuál de los siguientes tipos de buques está exceptuado del sistema de número OMI de identificación del buque?
 + Los gánguiles.
 - Los petroleros.
 - Los ferris.
 - Los pesqueros.
-E: Preguntado en 2020. También están exceptuados los buques sin propulsión mecánica, los yates de recreo, los de servicios especiales, los diques flotantes, los buques de guerra y los de madera en general.
+E: Párrafo 4.4 del anexo. Preguntado en 2020, cuando estaba vigente la A.1117(30).
 
-P: De acuerdo con el sistema de asignación de un número de la OMI a los buques para su identificación, adoptado mediante la Resolución A.1117(30) de la OMI, el número IMO:
+P: De acuerdo con el párrafo 5 del anexo de la Resolución A.1215(34) de la OMI, el número OMI de identificación del buque:
 + Se compone de las letras «IMO» seguidas de siete dígitos, por ejemplo IMO 8712345.
 - Se compone de las letras «IMO» seguidas de cinco dígitos, por ejemplo IMO 87123.
 - Se compone de las letras «IMO» seguidas de nueve dígitos, que coinciden con el MMSI.
 - Se compone de dos letras del Estado de bandera seguidas de siete dígitos, por ejemplo ES 8712345.
-E: Preguntado en 2022 y 2024.
+E: Párrafo 5 del anexo. Se asigna en la construcción o cuando el buque se inscribe por primera vez en un registro. Preguntado en 2022 y 2024.
 
-P: Conforme al sistema de asignación de un número IMO a los buques, ¿qué ocurre con el número IMO cuando el buque cambia de bandera, de nombre o de propietario?
-+ El número no cambia, porque es permanente para el buque durante toda su vida.
-- El número cambia y se asigna uno nuevo por el nuevo Estado de bandera.
-- El número cambia solo si el buque cambia de bandera, no si cambia de nombre.
-- El número se cancela y el buque recibe uno nuevo en el siguiente reconocimiento.
-E: Es un número permanente y no se reasigna a otro buque.
+P: Conforme a la Resolución A.1215(34) de la OMI, ¿qué ocurre con el número OMI de identificación del buque cuando este se transfiere a otra bandera?
++ No cambia, porque es un número de identificación permanente del buque.
+- Cambia, y el nuevo Estado de bandera asigna un número distinto.
+- Se suspende hasta que el nuevo Estado de bandera lo confirme.
+- Se cancela, y el buque recibe uno nuevo en el próximo reconocimiento.
+E: Preámbulo de la resolución: el número permanente permanece inalterado al transferirse el buque a otro pabellón y se anota en sus certificados.
 
-P: De acuerdo con el sistema de asignación de un número IMO, ¿cuál de los siguientes buques está exceptuado?
+P: De acuerdo con el párrafo 4 del anexo de la Resolución A.1215(34) de la OMI, ¿cuál de los siguientes buques está exceptuado del sistema de número OMI de identificación del buque?
 + Un yate de recreo de 200 GT.
-- Un buque de carga.
+- Un buque de carga de 300 GT.
 - Un petrolero de 400 GT.
-- Un buque de pasaje.
-E: Los yates de recreo están exceptuados.
+- Un buque de pasaje de 150 GT.
+E: Párrafo 4.2 del anexo: los yates de recreo están exceptuados.
 
-P: Según el sistema de asignación de un número IMO, ¿cuál de los siguientes buques NO está exceptuado del sistema?
-+ Un buque mercante propulsado de 150 GT.
-- Un buque sin propulsión mecánica.
-- Un aerodeslizador de pasaje.
-- Un dique flotante del puerto.
-E: El sistema se aplica a los buques mercantes propulsados de navegación marítima de 100 GT o más.
+P: Según el párrafo 4 del anexo de la Resolución A.1215(34) de la OMI, ¿cuál de los siguientes buques NO está exceptuado del sistema de número OMI de identificación del buque?
++ Un pesquero de casco no metálico de 150 GT.
+- Un buque sin medios mecánicos de propulsión.
+- Un dique flotante o estructura asimilada.
+- Un buque de madera que no es pesquero.
+E: Párrafo 4: el sistema alcanza a los pesqueros de 100 GT o más de casco de acero o no metálico. Los buques sin propulsión mecánica, los diques flotantes y los de madera distintos de los pesqueros están exceptuados (párrafos 4.1, 4.5 y 4.7).
 
+P: Conforme al párrafo 4.7 del anexo de la Resolución A.1215(34) de la OMI, en cuanto a los buques de madera, quedan exceptuados del sistema de número OMI de identificación del buque:
++ Los buques de madera, salvo los pesqueros.
+- Todos los buques de madera, pesqueros incluidos.
+- Solo los buques de madera de menos de 24 m.
+- Solo los buques de madera de menos de 100 GT.
+E: Párrafo 4.7 del anexo: «buques de madera, salvo los pesqueros».
+
+P: Según la nota del párrafo 4.3 del anexo de la Resolución A.1215(34) de la OMI, son ejemplos de buques dedicados a servicios especiales, exceptuados del sistema de número OMI:
++ Los buques faro, las estaciones de radio flotantes y los buques de búsqueda y salvamento.
+- Los remolcadores de altura, los buques de suministro y los cableros que operan en alta mar.
+- Los buques escuela, los buques de investigación y los buques hidrográficos del Estado.
+- Los buques de pasaje de gran velocidad y las unidades móviles de perforación mar adentro.
+E: Nota del párrafo 4.3. Las naves de pasaje de gran velocidad y las unidades móviles de perforación en viajes internacionales sí están en el ámbito voluntario (párrafo 4).
+
+P: De acuerdo con el párrafo 2 del anexo de la Resolución A.1215(34) de la OMI, el sistema de número OMI de identificación del buque se aplica con carácter obligatorio a los buques de pasaje de 100 GT o más y a los buques de carga de:
++ 300 GT o más (regla XI-1/3 del SOLAS).
+- 500 GT o más (regla XI-1/3 del SOLAS).
+- 100 GT o más (regla XI-1/3 del SOLAS).
+- 150 GT o más (regla XI-1/3 del SOLAS).
+E: Párrafo 2 del anexo, que remite a la regla XI-1/3 del SOLAS.
+
+P: Conforme al párrafo 18 del anexo de la Resolución A.1215(34) de la OMI, la asignación del número OMI de identificación del buque:
++ Es gratuita.
+- Devenga una tasa que fija la OMI.
+- Devenga una tasa del Estado de bandera.
+- La paga la sociedad de clasificación.
+E: Párrafo 18 del anexo. También es gratuita la del número de compañía y propietario registrado (párrafo 35).
+
+P: De acuerdo con el párrafo 10 del anexo de la Resolución A.1215(34) de la OMI, la entidad que solicita la asignación de un número OMI de identificación del buque debe informar a la Administración correspondiente en el plazo de:
++ Un mes desde la solicitud.
+- Diez días desde la solicitud.
+- Tres meses desde la solicitud.
+- Seis meses desde la solicitud.
+E: Párrafo 10 del anexo. El mismo plazo rige para compañías y propietarios registrados (párrafo 29).
+
+P: Según el párrafo 16 del anexo de la Resolución A.1215(34) de la OMI, se considera que un buque con número OMI está «en servicio» cuando:
++ Tiene los certificados exigidos para realizar viajes.
+- Ha realizado al menos un viaje en los últimos doce meses.
+- Está inscrito en un registro y tiene tripulación a bordo.
+- No está amarrado ni en reparación en un astillero.
+E: Párrafo 16 del anexo. Cada buque tiene la situación «en servicio» o «fuera de servicio».
+
+P: De acuerdo con la parte dispositiva de la Resolución A.1215(34) de la OMI, adoptada el 3 de diciembre de 2025, la Asamblea:
++ Integra el sistema de número de buque con el de número de compañía y propietario registrado.
+- Sustituye el número OMI de siete dígitos por un número alfanumérico de diez caracteres.
+- Encarga a las sociedades de clasificación la asignación del número OMI de los buques.
+- Extiende con carácter obligatorio el número OMI a todos los yates de recreo de 24 m.
+E: Párrafos 1 y 2 de la resolución. Además revoca la A.1117(30) (párrafo 4) e invita al Comité de Seguridad Marítima a revocar la MSC.160(78) (párrafo 5).
+
+P: Conforme al párrafo 4 de la parte dispositiva de la Resolución A.1215(34) de la OMI, la Asamblea revoca la resolución:
++ A.1117(30).
+- A.600(15).
+- A.1078(28).
+- MSC.160(78).
+E: Párrafo 4. La MSC.160(78) no la revoca la Asamblea: invita al Comité de Seguridad Marítima a hacerlo (párrafo 5).
+
+P: De acuerdo con el párrafo 24 del anexo de la Resolución A.1215(34) de la OMI, el número OMI de identificación de compañía y propietario registrado se compone de:
++ «IMO», seguido de «Company» o «Registered Owner», y siete dígitos.
+- «IMO», seguido del código ISO del Estado de bandera, y siete dígitos.
+- «IMO», seguido de las letras «DOC», y el número del Documento de cumplimiento.
+- «IMO», seguido de nueve dígitos, que coinciden con el número del buque.
+E: Párrafo 24 del anexo, por ejemplo IMO Company/Registered Owner 8712345.
+
+P: Según el párrafo 29 del anexo de la Resolución A.1215(34) de la OMI, a efectos del número de compañía y propietario registrado, la «Administración correspondiente» es:
++ La que expide el Documento de cumplimiento según el capítulo IX del SOLAS y el Código IGS.
+- La del Estado en el que la compañía tiene su domicilio social o su sede principal de negocios.
+- La del Estado de bandera del buque de mayor arqueo bruto que gestiona la compañía.
+- La del Estado rector del puerto en el que el buque hace escala con mayor frecuencia.
+E: Párrafo 29 del anexo.
+
+P: De acuerdo con el párrafo 13 del anexo de la Resolución A.1215(34) de la OMI, los números OMI de buque asignados y sus datos asociados pueden consultarse en:
++ El Sistema mundial integrado de información marítima (GISIS) de la OMI.
+- El registro del Estado de bandera y en el Lloyd's List de cada año.
+- La base de datos del Memorando de París sobre control del Estado rector.
+- El sistema de identificación y seguimiento de largo alcance (LRIT).
+E: Párrafo 13 del anexo. En GISIS se publican también los buques declarados registrados fraudulentamente o sujetos a sanciones de la ONU (párrafo 17).
+
+P: Según el párrafo 19 del anexo de la Resolución A.1215(34) de la OMI, en los certificados el número OMI de identificación del buque debería figurar preferentemente:
++ En la casilla «Número o letras distintivos», además del distintivo de llamada.
+- En la casilla «Puerto de matrícula», junto al nombre del Estado de bandera.
+- En una casilla nueva, al pie del certificado, junto a la firma y el sello.
+- En la casilla «Nombre del buque», entre paréntesis y tras el nombre.
+E: Párrafo 19 del anexo. Debe figurar en el certificado de registro y en los certificados expedidos en virtud de los convenios de la OMI.
 P: Conforme a la regla XI-1/3 del Convenio SOLAS, el número de identificación del buque debe marcarse de forma permanente en los buques de pasaje de arqueo bruto igual o superior a 100 y en los buques de carga de arqueo bruto igual o superior a:
 + 300.
 - 500.
