@@ -1,0 +1,494 @@
+# E028 · Convenio SOLAS 1974, capítulo II-1, Partes C, D, E, F y G
+# Fuentes: enmiendas de 1981, Resolución MSC.1(XLV) (BOE-A-1985-1455), y enmiendas MSC.11(55), MSC.27(61), Conferencia 1995, MSC.57(67), MSC.99(73), MSC.134(76), MSC.170(79), MSC.216(82), MSC.338(91), MSC.365(93), MSC.392(95) y MSC.474(102), según los textos publicados en el BOE.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: aparato de gobierno (2022 y 2024), fuente transitoria y generador de emergencia (2020 y 2025), Parte E (2021) y exenciones de la regla 1.4 (2025).
+
+P: De acuerdo con la regla II-1/1.4 del Convenio SOLAS, la Administración puede eximir de prescripciones concretas del capítulo II-1, si la ausencia de riesgos y las condiciones del viaje lo justifican, a los buques:
++ Con derecho a enarbolar su pabellón que no se alejen más de 20 millas de la tierra más próxima.
+- De cualquier Gobierno Contratante que no se alejen más de 20 millas de la tierra más próxima.
+- Con derecho a enarbolar su pabellón que no se alejen más de 50 millas de la tierra más próxima.
+- Con derecho a enarbolar su pabellón, cualquiera que sea la zona en que realicen sus viajes.
+E: Regla 1.4 del capítulo II-1, en la redacción de la Resolución MSC.216(82).
+
+P: Según la regla II-1/3 del Convenio SOLAS, a efectos de las Partes C, D y E, un espacio que contenga motores de combustión interna no destinados a la propulsión principal es de categoría A para máquinas si su potencia conjunta es:
++ No inferior a 375 kW.
+- No inferior a 750 kW.
+- Superior a 1 000 kW.
+- No inferior a 225 kW.
+E: Regla 3.17.2. También son de categoría A los que tienen motores para la propulsión principal o calderas de fueloil e instalaciones de combustible líquido.
+
+P: De acuerdo con las definiciones de la regla II-1/3 del Convenio SOLAS, se entiende por «buque apagado» la condición en que:
++ La planta propulsora, las calderas y la maquinaria auxiliar han dejado de funcionar por falta de energía.
+- El buque está fondeado o atracado con la planta propulsora principal parada por decisión del capitán.
+- Ha fallado la fuente de energía principal y el generador de emergencia alimenta los servicios esenciales.
+- El buque permanece en dique seco sin energía y con todas las máquinas desconectadas para su revisión.
+E: Regla 3.8. La «situación de emergencia» es aquella en que no pueden prestarse los servicios normales porque ha fallado la fuente de energía eléctrica principal (3.6).
+
+P: Según la regla II-1/3 del Convenio SOLAS, el aparato de gobierno auxiliar es el equipo necesario para gobernar el buque en caso de avería del aparato principal, que:
++ No incluye la caña, el sector ni componentes que desempeñen la misma función.
+- Incluye la caña y el sector, pero no los servomotores del aparato de gobierno.
+- Incluye siempre la mecha del timón y su sistema de mando desde el puente.
+- Se alimenta en todo caso desde el cuadro de distribución de emergencia.
+E: Regla 3.4.
+
+P: De acuerdo con la regla II-1/26.6 del Convenio SOLAS, las máquinas propulsoras principales y las auxiliares esenciales podrán funcionar con el buque escorado a cualquier banda hasta:
++ 15° en estado estático y 22,5° en estado dinámico, con cabeceo de 7,5°.
+- 22,5° en estado estático y 30° en estado dinámico, con cabeceo de 10°.
+- 10° en estado estático y 15° en estado dinámico, con cabeceo de 5°.
+- 15° en estado estático y 25° en estado dinámico, con cabeceo de 7,5°.
+E: Regla 26.6. La Administración puede permitir otros ángulos según el tipo, las dimensiones y las condiciones de servicio del buque.
+
+P: Según la regla II-1/26.4 del Convenio SOLAS, se proveerán medios que aseguren que las máquinas se pueden poner en funcionamiento partiendo de la condición de buque apagado:
++ Sin ayuda exterior.
+- Con ayuda de otro buque o de tierra.
+- En un plazo máximo de 45 segundos.
+- Solo con energía de la fuente de emergencia.
+E: Regla 26.4.
+
+P: De acuerdo con la regla II-1/26.11 del Convenio SOLAS, en los buques construidos desde el 1 de julio de 1998 habrá dos tanques de combustible líquido de servicio por cada tipo de combustible, o medios equivalentes, con una capacidad mínima de suministro de:
++ Ocho horas a la potencia continua máxima de la planta propulsora.
+- Seis horas a plena potencia de la planta propulsora.
+- Veinticuatro horas a la potencia normal de servicio de la planta propulsora.
+- Cuatro horas a la potencia continua máxima de la planta propulsora.
+E: Regla 26.11, añadida por la Resolución MSC.57(67), con carga normal de la planta electrógena.
+
+P: Según la regla II-1/26.10 del Convenio SOLAS, las instrucciones de uso y mantenimiento y los planos de las máquinas y del equipo esencial estarán redactados:
++ En un idioma comprensible para los oficiales y tripulantes que deban entenderlos.
+- En el idioma oficial del Estado de abanderamiento y, además, en inglés en todo caso.
+- En inglés, francés o español, a elección de la compañía y del fabricante de la máquina.
+- En el idioma de trabajo del buque que figure anotado en el diario de navegación.
+E: Regla 26.10, añadida por la Resolución MSC.57(67).
+
+P: De acuerdo con la regla II-1/27.4 del Convenio SOLAS, llevarán válvulas de seguridad contra explosiones del cárter los motores de combustión interna con un diámetro de cilindro de 200 mm o un volumen del cárter igual o superior a:
++ 0,6 m³.
+- 0,2 m³.
+- 1,0 m³.
+- 1,6 m³.
+E: Regla 27.4. Su descarga se orientará de modo que se reduzca al mínimo el riesgo de lesiones al personal.
+
+P: Según la regla II-1/28 del Convenio SOLAS, para uso del capitán o del personal designado, habrá a bordo información registrada en pruebas sobre:
++ Los tiempos de parada, las caídas de proa y las distancias recorridas.
+- La velocidad máxima alcanzada en marcha atrás y el consumo de combustible.
+- Las revoluciones del motor para cada velocidad.
+- Los ángulos de escora máximos alcanzados durante las pruebas de evolución.
+E: Regla 28.3. Si el buque tiene varias hélices, también los resultados con una o más hélices inactivas.
+
+P: De acuerdo con la regla II-1/29.1 del Convenio SOLAS, salvo disposición expresa en otro sentido, todo buque:
++ Irá provisto de un aparato de gobierno principal y otro auxiliar, de modo que el fallo de uno no inutilice al otro.
+- Irá provisto de un aparato de gobierno principal con dos servomotores idénticos, sin aparato de gobierno auxiliar.
+- Llevará un único aparato de gobierno de accionamiento a motor, alimentado desde el cuadro de distribución de emergencia.
+- Irá provisto de un aparato de gobierno auxiliar solo si la mecha del timón supera los 230 mm de diámetro en la caña.
+E: Regla 29.1.
+
+P: Según la regla II-1/29.3.2 del Convenio SOLAS, navegando a la velocidad máxima de servicio en marcha avante y con su calado máximo en agua salada, el aparato de gobierno principal permitirá el cambio del timón desde 35° a cualquiera de ambas bandas hasta 30° a la banda opuesta en no más de:
++ 28 segundos.
+- 60 segundos.
+- 30 segundos.
+- 45 segundos.
+E: Regla 29.3.2. También debe poder llevar el timón de 35° a una banda a 35° a la otra.
+
+P: De acuerdo con la regla II-1/29.4.2 del Convenio SOLAS, el aparato de gobierno auxiliar permitirá el cambio del timón desde 15° a una banda hasta 15° a la banda opuesta sin que ello lleve más de:
++ 60 segundos, a la mitad de la velocidad máxima de servicio o a 7 nudos si es mayor.
+- 28 segundos, a la velocidad máxima de servicio en marcha avante y a calado máximo.
+- 30 segundos, a la mitad de la velocidad máxima de servicio o a 10 nudos si es mayor.
+- 90 segundos, a la velocidad normal de navegación y con el buque en lastre.
+E: Regla 29.4.2, con el buque a su calado máximo en agua salada.
+
+P: Según la regla II-1/29.3.3 del Convenio SOLAS, el aparato de gobierno principal será de accionamiento a motor, en todo caso, cuando la Administración exija que la mecha del timón tenga, a la altura de la caña, un diámetro superior a:
++ 120 mm.
+- 230 mm.
+- 100 mm.
+- 150 mm.
+E: Regla 29.3.3, excluido el refuerzo necesario para navegar en hielo. Para el aparato auxiliar, el límite es de 230 mm (29.4.3).
+
+P: De acuerdo con la regla II-1/29.4.3 del Convenio SOLAS, el aparato de gobierno auxiliar será de accionamiento a motor, en todo caso, cuando la mecha del timón tenga, a la altura de la caña, un diámetro superior a:
++ 230 mm.
+- 120 mm.
+- 200 mm.
+- 350 mm.
+E: Regla 29.4.3, excluido el refuerzo para navegar en hielo.
+
+P: Según la regla II-1/29.2.2 del Convenio SOLAS, la presión de proyecto utilizada para determinar los escantillones de las tuberías y componentes del aparato de gobierno sometidos a presión hidráulica será, por lo menos:
++ 1,25 veces la presión máxima de trabajo previsible.
+- 1,5 veces la presión máxima de trabajo previsible.
+- Igual a la presión de tarado de las válvulas de desahogo.
+- 2 veces la presión nominal de las bombas del sistema.
+E: Regla 29.2.2. El tarado de las válvulas de desahogo no excederá la presión de proyecto (29.2.3).
+
+P: De acuerdo con la regla II-1/29.6 del Convenio SOLAS, cuando el aparato de gobierno principal de un buque de pasaje tenga dos o más servomotores idénticos, no será necesario el aparato auxiliar si el principal puede mover el timón como prescribe el párrafo 3.2:
++ Estando sin funcionar uno cualquiera de los servomotores.
+- Estando en funcionamiento todos sus servomotores a la vez.
+- Desde el compartimiento del aparato de gobierno únicamente.
+- Con alimentación exclusiva del cuadro de emergencia.
+E: Regla 29.6.1.1. En los buques de carga basta con que lo haga con todos los servomotores en funcionamiento (29.6.1.2).
+
+P: Según la regla II-1/29.7 del Convenio SOLAS, el aparato de gobierno principal se podrá accionar:
++ Desde el puente de navegación y desde el compartimiento del aparato de gobierno.
+- Solo desde el puente, para evitar órdenes contradictorias entre distintos puestos.
+- Desde el puente y desde la cámara de mando de las máquinas principales.
+- Desde el compartimiento del aparato de gobierno y desde el puesto de control de emergencia.
+E: Regla 29.7.1. El auxiliar se accionará desde su compartimiento y, si es a motor, también desde el puente con medios independientes (29.7.3).
+
+P: De acuerdo con la regla II-1/29.8.5 del Convenio SOLAS, los circuitos de suministro de energía para el mando del aparato de gobierno estarán protegidos:
++ Solamente contra cortocircuitos.
+- Contra cortocircuitos y sobrecargas.
+- Solamente contra sobrecargas.
+- Contra derivaciones a masa.
+E: Regla 29.8.5. La regla 45.6.1 exceptúa de la protección general contra sobrecargas los casos permitidos en las reglas 29 y 30.
+
+P: Según la regla II-1/29.12 del Convenio SOLAS, todo aparato de gobierno de accionamiento hidráulico irá provisto, entre otros elementos, de:
++ Un dispositivo de alarma de bajo nivel en cada depósito de fluido hidráulico.
+- Un sistema de inertización del compartimiento del aparato de gobierno.
+- Una bomba manual de reserva en el puente para mover el timón a mano.
+- Un segundo depósito de fluido hidráulico situado en la cámara de máquinas.
+E: Regla 29.12.2. La alarma será acústica y óptica, en el puente y en el espacio de máquinas. También habrá un tanque fijo de almacenamiento (29.12.3).
+
+P: De acuerdo con la regla II-1/29.14 del Convenio SOLAS, cuando la mecha del timón deba tener más de 230 mm de diámetro, el suministro secundario de energía del aparato de gobierno se proveerá automáticamente en no más de:
++ 45 segundos.
+- 28 segundos.
+- 60 segundos.
+- 2 minutos.
+E: Regla 29.14. Procederá de la fuente de emergencia o de una fuente independiente situada en el compartimiento del aparato de gobierno.
+
+P: Según la regla II-1/29.14 del Convenio SOLAS, el suministro secundario de energía del aparato de gobierno de un buque de arqueo bruto igual o superior a 10 000 podrá durar ininterrumpidamente como mínimo:
++ 30 minutos.
+- 10 minutos.
+- 60 minutos.
+- 3 horas.
+E: Regla 29.14. En todo otro buque, 10 minutos como mínimo.
+
+P: De acuerdo con la regla II-1/29.15 del Convenio SOLAS, el aparato de gobierno principal irá provisto de dos o más servomotores idénticos en todo buque tanque, quimiquero o gasero de arqueo bruto igual o superior a 10 000 y en todo otro buque de arqueo bruto igual o superior a:
++ 70 000.
+- 50 000.
+- 40 000.
+- 100 000.
+E: Regla 29.15.
+
+P: Según la regla II-1/29.16 del Convenio SOLAS, en un buque tanque de arqueo bruto igual o superior a 10 000, tras la pérdida de la capacidad de gobierno por un solo fallo en un sistema accionador a motor, será posible recuperarla en no más de:
++ 45 segundos.
+- 28 segundos.
+- 60 segundos.
+- 30 segundos.
+E: Regla 29.16.1.
+
+P: De acuerdo con la regla II-1/29 del Convenio SOLAS, enmendada por la Resolución MSC.365(93), cuando no pueda demostrarse en las pruebas de mar a calado máximo la capacidad del aparato de gobierno principal, el buque podrá demostrarla:
++ Con quilla a nivel y timón totalmente sumergido, por cálculo o por extrapolación fiable.
+- Mediante una prueba en dique seco del accionador del timón a la presión de proyecto.
+- Con un certificado del fabricante y la aprobación posterior de la sociedad de clasificación.
+- Repitiendo la prueba en lastre con el doble de tiempo admisible para el cambio del timón.
+E: Regla 29.3.2 enmendada (en vigor el 1-1-2016): tres métodos alternativos.
+
+P: Según la regla II-1/30.3 del Convenio SOLAS, la protección contra sobrecorrientes de los circuitos y motores de un aparato de gobierno eléctrico o electrohidráulico estará calculada para un valor de, al menos:
++ El doble de la corriente a plena carga del motor o circuito protegido.
+- 1,25 veces la corriente a plena carga del motor o circuito protegido.
+- El triple de la corriente nominal del cuadro de distribución principal.
+- La corriente de arranque del motor incrementada en un 10 %.
+E: Regla 30.3. Los circuitos y motores tendrán protección contra cortocircuitos y alarma de sobrecarga; con corriente trifásica, alarma de fallo de fase.
+
+P: De acuerdo con la regla II-1/30.2 del Convenio SOLAS, todo aparato de gobierno eléctrico o electrohidráulico con dos o más servomotores estará servido por:
++ Al menos dos circuitos exclusivos alimentados desde el cuadro principal.
+- Un único circuito alimentado desde el cuadro de distribución de emergencia.
+- Dos circuitos alimentados desde baterías independientes.
+- Tres circuitos, uno de ellos procedente de la fuente transitoria de energía.
+E: Regla 30.2. Uno de los circuitos podrá alimentarse a través del cuadro de distribución de emergencia.
+
+P: Según la regla II-1/31.2 del Convenio SOLAS, cuando las máquinas propulsoras se telemanden desde el puente, el dispositivo de parada de emergencia de las máquinas propulsoras principales:
++ Estará en el puente y será independiente del sistema de mando del puente.
+- Estará en la cámara de mando de máquinas y dependerá del telemando del puente.
+- Estará en el compartimiento del aparato de gobierno, junto al mando local.
+- Estará en el puente y formará parte del propio sistema de telemando.
+E: Regla 31.2.3. La Parte E repite esta prescripción para los espacios sin dotación permanente (regla 49.1.2).
+
+P: De acuerdo con la regla II-1/31.2.5 del Convenio SOLAS, el traslado de la función de mando de las máquinas propulsoras entre el puente de navegación y los espacios de máquinas:
++ Solo se podrá efectuar desde el espacio o la cámara de mando de las máquinas principales.
+- Solo se podrá efectuar desde el puente de navegación, por orden del oficial de guardia.
+- Se podrá efectuar indistintamente desde cualquiera de los puestos interconectados.
+- Se efectuará automáticamente al detectarse un fallo en el sistema de telemando.
+E: Regla 31.2.5. El sistema evitará que el empuje propulsor cambie considerablemente al trasladar el mando.
+
+P: Según la regla II-1/31.2.10 del Convenio SOLAS, añadida por la Resolución MSC.134(76), los sistemas automáticos de las máquinas se proyectarán de modo que el oficial a cargo de la guardia de navegación reciba:
++ Un aviso previo de la desaceleración o el cierre de la propulsión, para poder intervenir.
+- La orden de reducir velocidad antes de entrar en zonas de tráfico o en aguas restringidas.
+- Una copia de las alarmas de la cámara de máquinas solo cuando no haya maquinista de guardia.
+- La confirmación de cada maniobra realizada desde el mando local de la cámara de máquinas.
+E: Regla 31.2.10. Se exceptúan los casos en que la intervención manual ocasionaría un fallo total a corto plazo, como la sobrevelocidad.
+
+P: De acuerdo con la regla II-1/31.2.7 del Convenio SOLAS, si falla el sistema de telemando de las máquinas propulsoras, a menos que la Administración lo estime imposible:
++ Se dará la alarma y se mantendrán la velocidad y el sentido de empuje preestablecidos.
+- Se detendrá automáticamente la máquina propulsora principal hasta que se restablezca.
+- Se trasladará automáticamente el mando a la cámara de mando de máquinas principales.
+- Se reducirá la velocidad al mínimo de gobierno hasta que entre en acción el mando local.
+E: Regla 31.2.7. Se mantienen hasta que entre en acción el mando local.
+
+P: Según la regla II-1/32 del Convenio SOLAS, toda caldera de vapor y todo generador de vapor no expuesto al fuego irán provistos, como mínimo, de:
++ Dos válvulas de seguridad de la capacidad necesaria.
+- Una válvula de seguridad y un manómetro de lectura directa.
+- Tres válvulas de seguridad, una de ellas telemandada.
+- Dos válvulas reductoras de presión.
+E: Regla 32.1. La Administración puede permitir una sola válvula si da protección adecuada contra sobrepresiones.
+
+P: De acuerdo con la regla II-1/32.6 del Convenio SOLAS, toda caldera esencial para la seguridad del buque proyectada para contener agua hasta un determinado nivel irá provista, como mínimo, de:
++ Dos indicadores de nivel, uno al menos de tubo de vidrio de lectura directa.
+- Un indicador de nivel de tubo de vidrio y una alarma de nivel alto de agua.
+- Tres indicadores de nivel, uno de ellos con lectura a distancia en el puente.
+- Dos indicadores de nivel con lectura remota en la cámara de mando de máquinas.
+E: Regla 32.6.
+
+P: Según la regla II-1/33.3 del Convenio SOLAS, la tubería de vapor que pueda recibir vapor a una presión mayor que la de proyecto irá provista de:
++ Una válvula reductora, una válvula de seguridad y un manómetro.
+- Una válvula de cierre rápido telemandada desde el puente de navegación.
+- Un purgador automático y una alarma de presión alta en la cámara de mando.
+- Un disco de ruptura y un indicador de temperatura de lectura directa.
+E: Regla 33.3. Las tuberías en que pueda haber golpes de ariete tendrán medios de purga (33.2).
+
+P: De acuerdo con la regla II-1/34 del Convenio SOLAS, las tuberías de descarga de los compresores del aire de arranque:
++ Conducirán directamente a los depósitos de aire de arranque.
+- Podrán alimentar directamente los motores principales.
+- Pasarán siempre por el depósito de aire de emergencia.
+- Se conectarán al sistema de aire de servicio general.
+E: Regla 34.3. Las tuberías del aire que va de los depósitos a los motores serán totalmente independientes del sistema de descarga de los compresores.
+
+P: Según el Convenio SOLAS, tras la Resolución MSC.338(91), la regla II-1/36, «Protección contra el ruido», en los espacios de máquinas:
++ Se suprime y queda en blanco; la materia pasa a la regla II-1/3-12.
+- Se mantiene, con límites de ruido de 110 dB(A) en los espacios de máquinas.
+- Se traslada a la Parte E como prescripción para espacios sin dotación.
+- Se sustituye por la obligación de usar protectores en toda la cámara de máquinas.
+E: MSC.338(91) suprime la regla 36 y añade la regla 3-12, que remite al Código sobre niveles de ruido a bordo de los buques.
+
+P: De acuerdo con la regla II-1/37 del Convenio SOLAS, para la transmisión de órdenes desde el puente de navegación hasta el puesto desde el que se controlan normalmente las máquinas habrá:
++ Al menos dos medios independientes, uno de ellos un telégrafo de máquinas.
+- Un telégrafo de máquinas y un teléfono autogenerador conectado al cuadro de emergencia.
+- Un único telégrafo de máquinas con repetidor en el puente.
+- Al menos tres medios independientes, uno de ellos un sistema de comunicación oral.
+E: Regla 37. El telégrafo indicará visualmente las órdenes y respuestas en la cámara de máquinas y en el puente.
+
+P: Según la regla II-1/38 del Convenio SOLAS, el dispositivo de alarma para maquinistas se podrá accionar en la cámara de mando de máquinas o en la plataforma de maniobra, y su señal se oirá claramente en:
++ Los alojamientos de los maquinistas.
+- El puente de navegación únicamente.
+- El camarote del capitán y en el puente.
+- Todos los espacios de alojamiento.
+E: Regla 38. La Parte E exige que el sistema de alarma active este dispositivo si un fallo no se atiende en un breve lapso (regla 51.1.5).
+
+P: De acuerdo con la regla II-1/39 del Convenio SOLAS, en los buques de pasaje no se montarán a proa del mamparo de colisión las instalaciones de emergencia esenciales para la seguridad del buque, salvo:
++ Los molinetes de ancla.
+- Los generadores de emergencia.
+- Las bombas contraincendios.
+- Los sistemas fijos de CO₂.
+E: Regla 39. Tampoco las bombas de achique de emergencia, salvo las que den servicio a espacios situados a proa del mamparo de colisión.
+
+P: Según la regla II-1/41.1 del Convenio SOLAS, la fuente de energía eléctrica principal estará constituida por:
++ Dos grupos electrógenos cuando menos.
+- Un grupo electrógeno y una batería.
+- Tres grupos electrógenos como mínimo.
+- Un generador de cola y otro auxiliar.
+E: Regla 41.1.1. Aunque se pare uno, se alimentarán los servicios de propulsión y seguridad y unas condiciones mínimas de habitabilidad (41.1.2).
+
+P: De acuerdo con la regla II-1/41.6 del Convenio SOLAS, añadida por la Resolución MSC.216(82), en los buques de pasaje todos los camarotes tendrán alumbrado suplementario que indique la salida y que se mantendrá encendido como mínimo:
++ 30 minutos.
+- 3 horas.
+- 18 horas.
+- 10 minutos.
+E: Regla 41.6. Se iluminará automáticamente cuando el alumbrado normal del camarote pierda potencia.
+
+P: Según la regla II-1/41.4 del Convenio SOLAS, en los buques no regidos por el párrafo 5, las barras colectoras principales estarán subdivididas al menos en dos partes cuando la potencia total de los grupos electrógenos principales exceda de:
++ 3 MW.
+- 1 MW.
+- 5 MW.
+- 10 MW.
+E: Regla 41.4. En los buques construidos desde el 1-7-1998, la subdivisión se exige cuando la fuente principal sea necesaria para la propulsión (41.5).
+
+P: De acuerdo con la regla II-1/42 del Convenio SOLAS, la fuente de energía eléctrica de emergencia de un buque de pasaje estará situada:
++ Por encima de la cubierta corrida más alta, con acceso fácil desde la cubierta expuesta.
+- Por debajo de la cubierta de cierre, en un espacio protegido contra incendios de clase A-60.
+- En el espacio de máquinas de categoría A, separada del cuadro principal por un mamparo.
+- A proa del mamparo de colisión, para alejarla de la fuente de energía eléctrica principal.
+E: Regla 42.1.2. No estará a proa del mamparo de colisión.
+
+P: Según la regla II-1/42.2 del Convenio SOLAS, en un buque de pasaje la fuente de energía eléctrica de emergencia alimentará el alumbrado de emergencia y las luces de navegación durante un periodo de:
++ 36 horas.
+- 18 horas.
+- 12 horas.
+- 24 horas.
+E: Regla 42.2.1 y 42.2.2. En viajes de corta duración, la Administración puede aceptar un periodo menor, no inferior a 12 horas (42.2.7).
+
+P: De acuerdo con la regla II-1/42.3.1 del Convenio SOLAS, si la fuente de energía eléctrica de emergencia de un buque de pasaje es un generador, este arrancará automáticamente y funcionará a su plena carga tan rápidamente como sea posible sin riesgos y a lo sumo en:
++ 45 segundos.
+- 60 segundos.
+- 90 segundos.
+- 30 segundos.
+E: Regla 42.3.1.2. Tendrá además una fuente transitoria de energía eléctrica de emergencia (42.3.1.3).
+
+P: Según las reglas II-1/42 y 43 del Convenio SOLAS, el motor primario del generador de emergencia tendrá alimentación independiente de combustible cuyo punto de inflamación en vaso cerrado no sea inferior a:
++ 43 °C.
+- 60 °C.
+- 35 °C.
+- 55 °C.
+E: Reglas 42.3.1.1 y 43.3.1.1.
+
+P: De acuerdo con las reglas II-1/42 y 43 del Convenio SOLAS, cuando la fuente de energía eléctrica de emergencia sea un generador:
++ En carga tendrá fuente transitoria, salvo que arranque y dé la carga en 45 segundos.
+- En pasaje tendrá fuente transitoria, salvo que arranque y dé la carga en 45 segundos.
+- Tendrá fuente transitoria tanto en pasaje como en carga, sin ninguna excepción.
+- Su cuadro de distribución estará siempre situado en un espacio distinto del suyo.
+E: Regla 43.3.1.3. En los buques de pasaje la fuente transitoria es obligatoria en todo caso (42.3.1.3).
+
+P: Según la regla II-1/42.4 del Convenio SOLAS, la fuente transitoria de energía eléctrica de emergencia de un buque de pasaje alimentará el alumbrado y los servicios básicos durante:
++ Media hora.
+- Una hora.
+- Tres horas.
+- Diez minutos.
+E: Regla 42.4.1. También alimentará el cierre de las puertas estancas, aunque no forzosamente todas a la vez (42.4.2).
+
+P: De acuerdo con la regla II-1/43.2 del Convenio SOLAS, en un buque de carga la fuente de energía eléctrica de emergencia alimentará el alumbrado de emergencia de todos los puestos de embarco durante un periodo de:
++ 3 horas.
+- 18 horas.
+- 36 horas.
+- 30 minutos.
+E: Regla 43.2.1. El resto del alumbrado de emergencia y las luces de navegación, durante 18 horas (43.2.2 y 43.2.3).
+
+P: Según la regla II-1/43.1.2 del Convenio SOLAS, en un buque de carga la fuente de energía eléctrica de emergencia:
++ No estará a proa del mamparo de colisión, salvo autorización excepcional de la Administración.
+- Podrá situarse en cualquier lugar del buque si está protegida por divisiones de clase A-60.
+- Estará siempre en el espacio de máquinas, junto al cuadro de distribución principal.
+- Se situará bajo la cubierta de francobordo, a popa del espacio de máquinas de categoría A.
+E: Regla 43.1.2. Estará por encima de la cubierta corrida más alta, con acceso fácil desde la cubierta expuesta.
+
+P: De acuerdo con las reglas II-1/42.6 y 43.6 del Convenio SOLAS, el generador de emergencia y su motor primario funcionarán a su plena potencia de régimen con el buque adrizado o con:
++ Una escora de hasta 22,5° o un asiento de hasta 10°.
+- Una escora de hasta 15° o un asiento de hasta 5°.
+- Una escora de hasta 30° o un asiento de hasta 10°.
+- Una escora de hasta 22,5° o un asiento de hasta 7,5°.
+E: Reglas 42.6 y 43.6, o con una combinación de ángulos que no rebase esos límites.
+
+P: Según las reglas II-1/42.3.4 y 43.3.4 del Convenio SOLAS, en los buques construidos desde el 1 de julio de 1998, cuando sea necesaria la energía eléctrica para restablecer la propulsión, la capacidad de suministro bastará para restablecerla tras el apagón en:
++ 30 minutos.
+- 45 segundos.
+- 2 horas.
+- 10 minutos.
+E: Reglas 42.3.4 y 43.3.4, añadidas por la Resolución MSC.57(67).
+
+P: De acuerdo con la regla II-1/42-1 del Convenio SOLAS, en los buques de pasaje de transbordo rodado los espacios y pasillos públicos tendrán un alumbrado eléctrico suplementario capaz de funcionar, cuando hayan fallado las demás fuentes, durante como mínimo:
++ Tres horas.
+- Una hora.
+- Seis horas.
+- Media hora.
+E: Regla 42-1.1.1, añadida por la Resolución MSC.11(55). Su energía procede de baterías situadas en el interior de las unidades de alumbrado.
+
+P: Según la regla II-1/44 del Convenio SOLAS, los grupos electrógenos de emergencia deberán poder arrancar fácilmente en frío a una temperatura de:
++ 0 °C.
+- –5 °C.
+- –10 °C.
+- 5 °C.
+E: Regla 44.1. Si no es posible, habrá dispositivos calefactores.
+
+P: De acuerdo con la regla II-1/44.2 del Convenio SOLAS, todo grupo electrógeno de emergencia de arranque automático tendrá dispositivos de arranque que puedan acumular energía suficiente para, por lo menos:
++ Tres arranques consecutivos.
+- Seis arranques consecutivos.
+- Dos arranques consecutivos.
+- Cinco arranques en una hora.
+E: Regla 44.2. En los buques desde el 1-10-1994, habrá además una segunda fuente que permita otros tres arranques en 30 minutos (44.2.1).
+
+P: Según la regla II-1/45.1 del Convenio SOLAS, no es necesario poner a masa las partes metálicas descubiertas de un equipo alimentado a una tensión que no exceda de 250 V si la alimentación se hace:
++ Por un transformador aislador de seguridad que alimente un solo aparato.
+- Mediante un autotransformador conectado al cuadro de distribución principal.
+- Desde el cuadro de emergencia por un circuito protegido contra cortocircuitos.
+- Con corriente continua procedente de una batería de acumuladores de emergencia.
+E: Regla 45.1.1.2. Tampoco si la tensión no excede de 55 V (sin autotransformadores) o si el equipo tiene doble aislamiento.
+
+P: De acuerdo con la regla II-1/45.3 del Convenio SOLAS, el sistema de distribución con retorno por el casco:
++ No se usará en buques tanque, ni para fuerza o alumbrado en los de 1 600 o más.
+- Se permite en buques tanque si la corriente de retorno no supera los 30 mA.
+- Solo se prohíbe en los buques de pasaje que transporten más de 36 pasajeros.
+- Se exige en buques de arqueo bruto igual o superior a 1 600 para el alumbrado.
+E: Regla 45.3.1. Se admiten la protección catódica, los sistemas limitados y puestos a masa localmente y los monitores de aislamiento de hasta 30 mA (45.3.2).
+
+P: Según la regla II-1/45.10 del Convenio SOLAS, en los pañoles de pinturas, de acetileno y en los compartimientos de baterías no se instalará equipo eléctrico, salvo que a juicio de la Administración:
++ Sea esencial, no pueda inflamar la mezcla, sea apropiado y esté homologado.
+- Esté alimentado a menos de 55 V y protegido contra cortocircuitos y sobrecargas.
+- Se desconecte desde un interruptor multipolar instalado dentro del propio espacio.
+- Lo autorice el capitán por escrito y conste la autorización en el diario de máquinas.
+E: Regla 45.10, en la redacción de la Resolución MSC.170(79).
+
+P: De acuerdo con la regla II-1/45.8 del Convenio SOLAS, los circuitos de alumbrado y de fuerza que terminen en un depósito de combustible o en un espacio de carga estarán provistos de:
++ Un interruptor multipolar situado fuera del espacio.
+- Un fusible de acción rápida situado dentro del espacio.
+- Un relé de mínima tensión en el cuadro de emergencia.
+- Una lámpara testigo en el puente de navegación.
+E: Regla 45.8.
+
+P: Según el Convenio SOLAS, la Parte E del capítulo II-1, relativa a los espacios de máquinas sin dotación permanente, es aplicable:
++ A los buques de carga, salvo la regla 54, destinada a los de pasaje.
+- A los buques de pasaje, salvo la regla 54, destinada a los de carga.
+- Solo a los buques de carga de arqueo bruto igual o superior a 1 600.
+- A todos los buques, con independencia de su tipo y de su arqueo.
+E: Encabezamiento de la Parte E. La regla 54 exige un examen especial de los buques de pasaje por la Administración.
+
+P: De acuerdo con la regla II-1/47.2 del Convenio SOLAS, en los espacios de máquinas sin dotación permanente llevarán detectores de neblina de aceite del cárter, monitores de temperatura de los cojinetes o dispositivos equivalentes los motores de combustión interna de potencia igual o superior a:
++ 2 250 kW o cuyos cilindros tengan más de 300 mm de diámetro.
+- 1 500 kW o cuyos cilindros tengan más de 200 mm de diámetro.
+- 3 000 kW o cuyos cilindros tengan más de 350 mm de diámetro.
+- 750 kW o cuyo cárter tenga un volumen superior a 0,6 m³.
+E: Regla 47.2. También se detectarán incendios en los conductos y chimeneas de las calderas y en los colectores del aire de barrido (47.1).
+
+P: Según la Parte E del capítulo II-1 del Convenio SOLAS, relativa a los espacios de máquinas sin dotación permanente, ¿cuál de las siguientes afirmaciones es FALSA?
++ El traslado de la función de mando entre puente y máquinas solo podrá hacerse desde el puente.
+- La parada de emergencia de las máquinas propulsoras estará en el puente y será independiente.
+- El sistema de alarma estará conectado con las salas de reunión y los camarotes de los maquinistas.
+- El sistema de alarma podrá indicar más de un fallo a la vez, sin que aceptar uno anule otro.
+E: El traslado solo puede hacerse desde el espacio de máquinas o desde la cámara de mando de máquinas (regla 49.3). Las demás afirmaciones recogen las reglas 49.1.2, 51.1.2 y 51.3.1.
+
+P: De acuerdo con la regla II-1/51 del Convenio SOLAS, si una alarma de un espacio de máquinas sin dotación permanente no se atiende en el lugar afectado pasado un breve lapso, el sistema de alarma:
++ Hará funcionar el dispositivo de alarma para maquinistas de la regla 38.
+- Parará automáticamente la máquina propulsora principal del buque.
+- Transferirá el mando de la propulsión al puente de navegación.
+- Activará la alarma general de emergencia en todo el buque.
+E: Regla 51.1.5.
+
+P: Según la regla II-1/51.2 del Convenio SOLAS, el sistema de alarma de los espacios de máquinas sin dotación permanente:
++ Estará alimentado de modo continuo, con cambio automático a una fuente de reserva.
+- Se alimentará exclusivamente desde la fuente transitoria de energía de emergencia.
+- Podrá desconectarse por la noche si el puente dispone de vigilancia por televisión.
+- Estará alimentado desde el cuadro principal sin necesidad de fuente de reserva.
+E: Regla 51.2.1. Todo fallo del suministro normal provocará una alarma (51.2.2).
+
+P: De acuerdo con la regla II-1/52 del Convenio SOLAS, el sistema de seguridad de los espacios de máquinas sin dotación permanente solo producirá automáticamente la parada del sistema propulsor:
++ Cuando pudieran sobrevenir daños graves, avería total o explosión.
+- Cuando no se atienda una alarma en dos minutos.
+- Cuando se detecte cualquier anomalía en la temperatura de los gases.
+- Cuando falle el suministro de la fuente de energía eléctrica principal.
+E: Regla 52. Los dispositivos neutralizadores no podrán accionarse inadvertidamente y su accionamiento tendrá indicación óptica.
+
+P: Según la regla II-1/53.2.1 del Convenio SOLAS, cuando la energía eléctrica la suministre normalmente un generador, en previsión de su fallo arrancará y se conectará automáticamente al cuadro principal un generador de reserva. La Administración podrá dispensar de esta prescripción a los buques de arqueo bruto inferior a:
++ 1 600.
+- 500.
+- 3 000.
+- 10 000.
+E: Regla 53.2.1, si estima que no cabe darle cumplimiento.
+
+P: De acuerdo con la regla II-1/55 del Convenio SOLAS, los proyectos y disposiciones alternativos de las instalaciones de máquinas y eléctricas podrán diferir de las prescripciones de las Partes C, D, E o G siempre que:
++ Se ajusten a su propósito y ofrezcan un nivel de seguridad equivalente.
+- Los certifique una sociedad de clasificación reconocida por la OMI.
+- Se apliquen solo a buques de arqueo bruto inferior a 500.
+- Lo autorice el capitán tras una evaluación de riesgos a bordo.
+E: Regla 55.2.1, en la redacción de la Resolución MSC.392(95).
+
+P: Según la regla II-1/55 del Convenio SOLAS, una vez aprobados por la Administración los proyectos y disposiciones alternativos:
++ Se llevará a bordo una copia de la documentación aprobada y se informará a la OMI.
+- Se anotarán en el certificado de seguridad y se comunicarán al Estado rector del puerto.
+- Se remitirán a la sociedad de clasificación, que expedirá un certificado de exención.
+- Serán válidos por cinco años y se volverán a aprobar en cada reconocimiento de renovación.
+E: Regla 55.4.2 y 55.5. Si cambian los supuestos o las restricciones de explotación, el análisis técnico se repetirá y aprobará de nuevo.
+
+P: De acuerdo con la regla II-1/2.30 del Convenio SOLAS, añadida por la Resolución MSC.392(95), se entiende por «combustible de bajo punto de inflamación»:
++ El líquido o gaseoso con un punto de inflamación inferior al permitido en la regla II-2/4.2.1.1.
+- El combustible líquido con un punto de inflamación inferior a 43 °C en prueba de vaso cerrado.
+- El gas natural licuado almacenado a presión atmosférica a una temperatura inferior a –160 °C.
+- Todo combustible gaseoso cuya presión de vapor supere 0,28 MPa a una temperatura de 37,8 °C.
+E: Regla 2.30. El Código IGF es el definido en la regla 2.29.
+
+P: Según la regla II-1/56.4 del Convenio SOLAS, la Parte G no se aplicará a los buques gaseros que:
++ Utilicen su propia carga como combustible y cumplan el Código CIG.
+- Tengan un arqueo bruto inferior a 500 y naveguen solo en aguas nacionales.
+- Utilicen gas natural solo para los generadores y no para la propulsión.
+- Se hayan construido antes del 1 de enero de 2017, cualquiera que sea su combustible.
+E: Regla 56.4.1. Tampoco a los buques de Gobiernos utilizados en servicios no comerciales (56.5).

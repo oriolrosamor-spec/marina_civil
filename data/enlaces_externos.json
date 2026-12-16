@@ -117,5 +117,15 @@
   {"titulo": "Enmiendas al Código IGF (Resolución MSC.422(98))", "boe": "BOE-A-2021-2314", "alcance": "Regla 11.3.2, en vigor desde el 1-1-2020", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-2314"},
   {"titulo": "Enmiendas al Código IGF (Resolución MSC.458(101))", "boe": "BOE-A-2025-14691", "alcance": "Partes A y A-1 (6.8.3, 9.5, 11.3.3…), en vigor desde el 1-1-2024", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-14691"},
   {"titulo": "Enmiendas al Código IGF (Resolución MSC.475(102))", "boe": "BOE-A-2025-21378", "alcance": "Partes A-1 y B-1 (6.7.1.1, 11.8…), en vigor desde el 1-1-2024", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-21378"}
+ ],
+ "E028": [
+  {"titulo": "Enmiendas de 1981 al SOLAS (Resolución MSC.1(XLV)): nuevo capítulo II-1", "boe": "BOE-A-1985-1455", "alcance": "Texto básico de las Partes C (reglas 26-39), D (40-45) y E (46-54)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1985-1455"},
+  {"titulo": "Enmiendas de 1992 al SOLAS (Resolución MSC.27(61))", "boe": "BOE-A-1994-25578", "alcance": "Reglas 37, 42, 43, 44 y 45 para buques construidos desde el 1-10-1994", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1994-25578"},
+  {"titulo": "Enmiendas de 1996 al SOLAS (Resolución MSC.57(67))", "boe": "BOE-A-1998-26921", "alcance": "Reglas 26, 31, 41, 42 y 43 para buques construidos desde el 1-7-1998", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1998-26921"},
+  {"titulo": "Enmiendas de 2002 al SOLAS (Resolución MSC.134(76))", "boe": "BOE-A-2005-1536", "alcance": "Regla 31.2.10: aviso previo de desaceleración o parada de la propulsión", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2005-1536"},
+  {"titulo": "Enmiendas de 2004 al SOLAS (Resolución MSC.170(79))", "boe": "BOE-A-2007-2657", "alcance": "Regla 45.10 y 45.11 (buques desde el 1-1-2007)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-2657"},
+  {"titulo": "Enmiendas de 2006 al SOLAS (Resolución MSC.216(82))", "boe": "BOE-A-2009-12852", "alcance": "Regla 3 (definiciones de las Partes C, D y E), regla 41.6 y nueva Parte F (texto escaneado en PDF)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-12852"},
+  {"titulo": "Enmiendas de 2014 al SOLAS (Resolución MSC.365(93))", "boe": "BOE-A-2016-2404", "alcance": "Regla 29: métodos para demostrar la capacidad del aparato de gobierno en las pruebas de mar", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-2404"},
+  {"titulo": "Enmiendas de 2015 al SOLAS (Resolución MSC.392(95))", "boe": "BOE-A-2017-4631", "alcance": "Regla 2.29-2.30, nueva regla 55 y Parte G (reglas 56 y 57)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-4631"}
  ]
 }
