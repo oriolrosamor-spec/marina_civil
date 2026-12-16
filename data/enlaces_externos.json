@@ -1,500 +1,120 @@
 {
  "C002": [
-  {
-   "titulo": "Tratado de la Unión Europea (versión consolidada)",
-   "boe": "CELEX 12016M",
-   "alcance": "Valores, instituciones (art. 13), atribución, subsidiariedad y proporcionalidad (art. 5)",
-   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M/TXT"
-  },
-  {
-   "titulo": "Tratado de Funcionamiento de la Unión Europea (versión consolidada)",
-   "boe": "CELEX 12016E",
-   "alcance": "Competencias (arts. 2-6), transportes (arts. 90-100), redes transeuropeas (arts. 170-172)",
-   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E/TXT"
-  },
-  {
-   "titulo": "Carta de los Derechos Fundamentales de la Unión Europea",
-   "boe": "CELEX 12016P",
-   "alcance": "Mismo valor jurídico que los Tratados",
-   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016P/TXT"
-  },
-  {
-   "titulo": "Breve guía de la UE (Comisión Europea, 2026)",
-   "boe": "op.europa.eu",
-   "alcance": "Divulgativa: datos, hitos, instituciones y políticas",
-   "url": "https://op.europa.eu/webpub/com/short-guide-eu/es/index.html"
-  }
+  {"titulo": "Tratado de la Unión Europea (versión consolidada)", "boe": "CELEX 12016M", "alcance": "Valores, instituciones (art. 13), atribución, subsidiariedad y proporcionalidad (art. 5)", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M/TXT"},
+  {"titulo": "Tratado de Funcionamiento de la Unión Europea (versión consolidada)", "boe": "CELEX 12016E", "alcance": "Competencias (arts. 2-6), transportes (arts. 90-100), redes transeuropeas (arts. 170-172)", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E/TXT"},
+  {"titulo": "Carta de los Derechos Fundamentales de la Unión Europea", "boe": "CELEX 12016P", "alcance": "Mismo valor jurídico que los Tratados", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016P/TXT"},
+  {"titulo": "Breve guía de la UE (Comisión Europea, 2026)", "boe": "op.europa.eu", "alcance": "Divulgativa: datos, hitos, instituciones y políticas", "url": "https://op.europa.eu/webpub/com/short-guide-eu/es/index.html"}
  ],
  "E007": [
-  {
-   "titulo": "Instrumento de ratificación de la Convención de las Naciones Unidas sobre el Derecho del Mar, hecha en Montego Bay el 10 de diciembre de 1982",
-   "boe": "BOE-A-1997-3296",
-   "alcance": "Partes I, II, III, V, VI, VII, VIII y XII",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1997-3296"
-  }
+  {"titulo": "Instrumento de ratificación de la Convención de las Naciones Unidas sobre el Derecho del Mar, hecha en Montego Bay el 10 de diciembre de 1982", "boe": "BOE-A-1997-3296", "alcance": "Partes I, II, III, V, VI, VII, VIII y XII", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1997-3296"}
  ],
  "E010": [
-  {
-   "titulo": "Real Decreto 175/2026, de 4 de marzo, de traspaso de funciones y servicios a la Comunidad Autónoma del País Vasco en materia de ejecución de la legislación del Estado sobre salvamento marítimo",
-   "boe": "BOE-A-2026-5309",
-   "alcance": "Texto íntegro",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-5309"
-  }
+  {"titulo": "Real Decreto 175/2026, de 4 de marzo, de traspaso de funciones y servicios a la Comunidad Autónoma del País Vasco en materia de ejecución de la legislación del Estado sobre salvamento marítimo", "boe": "BOE-A-2026-5309", "alcance": "Texto íntegro", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-5309"}
  ],
  "E011": [
-  {
-   "titulo": "Convenio Constitutivo de la Organización Marítima Internacional, hecho en Ginebra el 6 de marzo de 1948. Corrección al texto español (texto revisado)",
-   "boe": "BOE-A-1989-5520",
-   "alcance": "Texto completo revisado (numeración anterior a 2008)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-5520"
-  },
-  {
-   "titulo": "Enmiendas al Convenio Constitutivo de la OMI: institucionalización del Comité de Facilitación y nueva numeración (Resolución A.724(17))",
-   "boe": "BOE-A-2008-2589",
-   "alcance": "Arts. 11, 15, 21, 25, 47-51, 61 y 62; en vigor desde el 7-12-2008",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-2589"
-  },
-  {
-   "titulo": "Enmiendas al Convenio Constitutivo de la OMI: composición del Consejo (Resolución A.735(18))",
-   "boe": "BOE-A-2002-2638",
-   "alcance": "Arts. 16, 17 y 19.b); en vigor desde el 7-11-2002",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-2638"
-  }
+  {"titulo": "Convenio Constitutivo de la Organización Marítima Internacional, hecho en Ginebra el 6 de marzo de 1948. Corrección al texto español (texto revisado)", "boe": "BOE-A-1989-5520", "alcance": "Texto completo revisado (numeración anterior a 2008)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-5520"},
+  {"titulo": "Enmiendas al Convenio Constitutivo de la OMI: institucionalización del Comité de Facilitación y nueva numeración (Resolución A.724(17))", "boe": "BOE-A-2008-2589", "alcance": "Arts. 11, 15, 21, 25, 47-51, 61 y 62; en vigor desde el 7-12-2008", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-2589"},
+  {"titulo": "Enmiendas al Convenio Constitutivo de la OMI: composición del Consejo (Resolución A.735(18))", "boe": "BOE-A-2002-2638", "alcance": "Arts. 16, 17 y 19.b); en vigor desde el 7-11-2002", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-2638"}
  ],
  "E012": [
-  {
-   "titulo": "Reglamento (UE) 2025/2434, de 26 de noviembre de 2025, relativo a la Agencia Europea de Seguridad Marítima",
-   "boe": "DOUE-L-2025-82042",
-   "alcance": "Texto íntegro (deroga el Reglamento 1406/2002)",
-   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2025-82042"
-  },
-  {
-   "titulo": "Reglamento (CE) n.º 2099/2002, de 5 de noviembre de 2002, por el que se crea el Comité COSS",
-   "boe": "DOUE-L-2002-82128",
-   "alcance": "Texto original",
-   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2002-82128"
-  }
+  {"titulo": "Reglamento (UE) 2025/2434, de 26 de noviembre de 2025, relativo a la Agencia Europea de Seguridad Marítima", "boe": "DOUE-L-2025-82042", "alcance": "Texto íntegro (deroga el Reglamento 1406/2002)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2025-82042"},
+  {"titulo": "Reglamento (CE) n.º 2099/2002, de 5 de noviembre de 2002, por el que se crea el Comité COSS", "boe": "DOUE-L-2002-82128", "alcance": "Texto original", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2002-82128"}
  ],
  "E013": [
-  {
-   "titulo": "Instrumento de adhesión de España al Convenio STCW 1978",
-   "boe": "BOE-A-1984-24729",
-   "alcance": "Articulado y anexo original",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1984-24729"
-  },
-  {
-   "titulo": "Enmiendas de Manila de 2010 al anexo del Convenio STCW",
-   "boe": "BOE-A-2012-3857",
-   "alcance": "Texto vigente del anexo (corrección BOE-A-2012-13342)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-3857"
-  },
-  {
-   "titulo": "Enmiendas de 2015 al Convenio STCW (regla V/3, Código IGF)",
-   "boe": "BOE-A-2018-10122",
-   "alcance": "Regla V/3",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-10122"
-  },
-  {
-   "titulo": "Enmiendas de 2016 al Convenio STCW (reglas V/2 y V/4)",
-   "boe": "BOE-A-2018-14112",
-   "alcance": "Buques de pasaje y aguas polares",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-14112"
-  },
-  {
-   "titulo": "Enmiendas de 2023 al Convenio STCW (títulos electrónicos)",
-   "boe": "BOE-A-2026-8418",
-   "alcance": "Reglas I/1 y I/2",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8418"
-  }
+  {"titulo": "Instrumento de adhesión de España al Convenio STCW 1978", "boe": "BOE-A-1984-24729", "alcance": "Articulado y anexo original", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1984-24729"},
+  {"titulo": "Enmiendas de Manila de 2010 al anexo del Convenio STCW", "boe": "BOE-A-2012-3857", "alcance": "Texto vigente del anexo (corrección BOE-A-2012-13342)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-3857"},
+  {"titulo": "Enmiendas de 2015 al Convenio STCW (regla V/3, Código IGF)", "boe": "BOE-A-2018-10122", "alcance": "Regla V/3", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-10122"},
+  {"titulo": "Enmiendas de 2016 al Convenio STCW (reglas V/2 y V/4)", "boe": "BOE-A-2018-14112", "alcance": "Buques de pasaje y aguas polares", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-14112"},
+  {"titulo": "Enmiendas de 2023 al Convenio STCW (títulos electrónicos)", "boe": "BOE-A-2026-8418", "alcance": "Reglas I/1 y I/2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8418"}
  ],
  "E014": [
-  {
-   "titulo": "Código de Formación STCW (enmiendas de Manila de 2010)",
-   "boe": "BOE-A-2012-7389",
-   "alcance": "Parte A completa (suplemento escaneado)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-7389"
-  },
-  {
-   "titulo": "Enmiendas de 2014 al Código de Formación (A-I/16)",
-   "boe": "BOE-A-2016-2916",
-   "alcance": "Sección A-I/16",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-2916"
-  },
-  {
-   "titulo": "Enmiendas de 2015 al Código de Formación (Código IGF)",
-   "boe": "BOE-A-2018-14178",
-   "alcance": "Sección A-V/3",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-14178"
-  },
-  {
-   "titulo": "Enmiendas de 2016 al Código de Formación",
-   "boe": "BOE-A-2018-14217",
-   "alcance": "Secciones A-I/11, A-I/14, A-V/2 y A-V/4",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-14217"
-  },
-  {
-   "titulo": "Enmiendas de 2021 al Código de Formación (alta tensión)",
-   "boe": "BOE-A-2023-1600",
-   "alcance": "A-I/1, A-III/1, A-III/6",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-1600"
-  },
-  {
-   "titulo": "Enmiendas de 2023 al Código de Formación (títulos electrónicos)",
-   "boe": "BOE-A-2026-8417",
-   "alcance": "Sección A-I/2",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8417"
-  },
-  {
-   "titulo": "Enmiendas de 2024 al Código de Formación (violencia y acoso)",
-   "boe": "BOE-A-2026-8419",
-   "alcance": "Cuadro A-VI/1-4",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8419"
-  }
+  {"titulo": "Código de Formación STCW (enmiendas de Manila de 2010)", "boe": "BOE-A-2012-7389", "alcance": "Parte A completa (suplemento escaneado)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-7389"},
+  {"titulo": "Enmiendas de 2014 al Código de Formación (A-I/16)", "boe": "BOE-A-2016-2916", "alcance": "Sección A-I/16", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-2916"},
+  {"titulo": "Enmiendas de 2015 al Código de Formación (Código IGF)", "boe": "BOE-A-2018-14178", "alcance": "Sección A-V/3", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-14178"},
+  {"titulo": "Enmiendas de 2016 al Código de Formación", "boe": "BOE-A-2018-14217", "alcance": "Secciones A-I/11, A-I/14, A-V/2 y A-V/4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-14217"},
+  {"titulo": "Enmiendas de 2021 al Código de Formación (alta tensión)", "boe": "BOE-A-2023-1600", "alcance": "A-I/1, A-III/1, A-III/6", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-1600"},
+  {"titulo": "Enmiendas de 2023 al Código de Formación (títulos electrónicos)", "boe": "BOE-A-2026-8417", "alcance": "Sección A-I/2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8417"},
+  {"titulo": "Enmiendas de 2024 al Código de Formación (violencia y acoso)", "boe": "BOE-A-2026-8419", "alcance": "Cuadro A-VI/1-4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-8419"}
  ],
  "E015": [
-  {
-   "titulo": "Real Decreto 269/2022, de 12 de abril, por el que se regulan los títulos profesionales y de competencia de la Marina Mercante",
-   "boe": "BOE-A-2022-6047",
-   "alcance": "Texto consolidado completo",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-6047"
-  }
+  {"titulo": "Real Decreto 269/2022, de 12 de abril, por el que se regulan los títulos profesionales y de competencia de la Marina Mercante", "boe": "BOE-A-2022-6047", "alcance": "Texto consolidado completo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-6047"}
  ],
  "E016": [
-  {
-   "titulo": "Orden de 21 de junio de 2001 sobre tarjetas profesionales de la Marina Mercante",
-   "boe": "BOE-A-2001-13271",
-   "alcance": "Texto consolidado",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13271"
-  },
-  {
-   "titulo": "Orden FOM/1839/2005, de 10 de junio, que modifica la Orden de 21 de junio de 2001",
-   "boe": "BOE-A-2005-10249",
-   "alcance": "Disposición adicional segunda y anexo I",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2005-10249"
-  },
-  {
-   "titulo": "Instrumento de Ratificación del Convenio n.º 185 de la OIT sobre los documentos de identidad de la gente de mar (revisado), 2003",
-   "boe": "BOE-A-2011-17771",
-   "alcance": "Texto completo",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-17771"
-  },
-  {
-   "titulo": "Enmiendas de 2016 a los anexos I, II y III del Convenio n.º 185 de la OIT",
-   "boe": "BOE-A-2018-15297",
-   "alcance": "Anexos I a III",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-15297"
-  }
+  {"titulo": "Orden de 21 de junio de 2001 sobre tarjetas profesionales de la Marina Mercante", "boe": "BOE-A-2001-13271", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13271"},
+  {"titulo": "Orden FOM/1839/2005, de 10 de junio, que modifica la Orden de 21 de junio de 2001", "boe": "BOE-A-2005-10249", "alcance": "Disposición adicional segunda y anexo I", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2005-10249"},
+  {"titulo": "Instrumento de Ratificación del Convenio n.º 185 de la OIT sobre los documentos de identidad de la gente de mar (revisado), 2003", "boe": "BOE-A-2011-17771", "alcance": "Texto completo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-17771"},
+  {"titulo": "Enmiendas de 2016 a los anexos I, II y III del Convenio n.º 185 de la OIT", "boe": "BOE-A-2018-15297", "alcance": "Anexos I a III", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-15297"}
  ],
  "E017": [
-  {
-   "titulo": "Orden FOM/2296/2002, de 4 de septiembre, programas de formación de marineros y patrón portuario y certificados de especialidad",
-   "boe": "BOE-A-2002-18310",
-   "alcance": "Texto consolidado",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18310"
-  },
-  {
-   "titulo": "Real Decreto 269/2022, de 12 de abril, títulos profesionales y de competencia de la Marina Mercante",
-   "boe": "BOE-A-2022-6047",
-   "alcance": "Disposición transitoria cuarta y disposición adicional primera",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-6047"
-  },
-  {
-   "titulo": "Resolución de 14 de noviembre de 2016, de la DGMM, certificados de suficiencia de los marineros de la Marina Mercante",
-   "boe": "BOE-A-2016-11462",
-   "alcance": "Apartados primero a séptimo",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-11462"
-  }
+  {"titulo": "Orden FOM/2296/2002, de 4 de septiembre, programas de formación de marineros y patrón portuario y certificados de especialidad", "boe": "BOE-A-2002-18310", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18310"},
+  {"titulo": "Real Decreto 269/2022, de 12 de abril, títulos profesionales y de competencia de la Marina Mercante", "boe": "BOE-A-2022-6047", "alcance": "Disposición transitoria cuarta y disposición adicional primera", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-6047"},
+  {"titulo": "Resolución de 14 de noviembre de 2016, de la DGMM, certificados de suficiencia de los marineros de la Marina Mercante", "boe": "BOE-A-2016-11462", "alcance": "Apartados primero a séptimo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-11462"}
  ],
  "E018": [
-  {
-   "titulo": "Real Decreto 36/2014, de 24 de enero, por el que se regulan los títulos profesionales del sector pesquero",
-   "boe": "BOE-A-2014-1687",
-   "alcance": "Texto consolidado",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1687"
-  },
-  {
-   "titulo": "Orden APM/243/2018, de 7 de marzo, por la que se desarrolla el Real Decreto 36/2014",
-   "boe": "BOE-A-2018-3436",
-   "alcance": "Cursos de desarrollo (art. 4: mecánico naval)",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-3436"
-  },
-  {
-   "titulo": "Orden APA/1413/2021, de 26 de noviembre, curso del patrón costero polivalente (art. 8.2.f del RD 36/2014)",
-   "boe": "BOE-A-2021-20881",
-   "alcance": "Texto íntegro",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-20881"
-  }
+  {"titulo": "Real Decreto 36/2014, de 24 de enero, por el que se regulan los títulos profesionales del sector pesquero", "boe": "BOE-A-2014-1687", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-1687"},
+  {"titulo": "Orden APM/243/2018, de 7 de marzo, por la que se desarrolla el Real Decreto 36/2014", "boe": "BOE-A-2018-3436", "alcance": "Cursos de desarrollo (art. 4: mecánico naval)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-3436"},
+  {"titulo": "Orden APA/1413/2021, de 26 de noviembre, curso del patrón costero polivalente (art. 8.2.f del RD 36/2014)", "boe": "BOE-A-2021-20881", "alcance": "Texto íntegro", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-20881"}
  ],
  "E019": [
-  {
-   "titulo": "Instrumento de Ratificación del Convenio sobre el trabajo marítimo, 2006, hecho en Ginebra el 23 de febrero de 2006",
-   "boe": "BOE-A-2013-577",
-   "alcance": "Articulado, Reglamento y Código (parte A)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-577"
-  },
-  {
-   "titulo": "Enmiendas de 2014 del Convenio sobre el trabajo marítimo, 2006 (garantías financieras)",
-   "boe": "BOE-A-2017-3411",
-   "alcance": "Normas A2.5.2, A4.2.1 y A4.2.2",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-3411"
-  },
-  {
-   "titulo": "Enmiendas de 2016 del Convenio sobre el trabajo marítimo, 2006",
-   "boe": "BOE-A-2018-15794",
-   "alcance": "Norma A5.1.3 (prórroga del certificado)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-15794"
-  },
-  {
-   "titulo": "Enmiendas de 2018 al Código del Convenio sobre el trabajo marítimo, 2006",
-   "boe": "BOE-A-2024-15098",
-   "alcance": "Normas A2.1 y A2.2 (piratería)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-15098"
-  },
-  {
-   "titulo": "Enmiendas de 2022 al Código del Convenio sobre el trabajo marítimo, 2006",
-   "boe": "BOE-A-2024-26923",
-   "alcance": "Normas A1.4, A2.5.1, A3.1, A3.2, A4.1 y A4.3",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-26923"
-  },
-  {
-   "titulo": "Real Decreto 357/2015, de 8 de mayo, sobre cumplimiento y control de la aplicación del Convenio sobre el Trabajo Marítimo, 2006, en buques españoles",
-   "boe": "BOE-A-2015-5163",
-   "alcance": "Texto consolidado",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5163"
-  }
+  {"titulo": "Instrumento de Ratificación del Convenio sobre el trabajo marítimo, 2006, hecho en Ginebra el 23 de febrero de 2006", "boe": "BOE-A-2013-577", "alcance": "Articulado, Reglamento y Código (parte A)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-577"},
+  {"titulo": "Enmiendas de 2014 del Convenio sobre el trabajo marítimo, 2006 (garantías financieras)", "boe": "BOE-A-2017-3411", "alcance": "Normas A2.5.2, A4.2.1 y A4.2.2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-3411"},
+  {"titulo": "Enmiendas de 2016 del Convenio sobre el trabajo marítimo, 2006", "boe": "BOE-A-2018-15794", "alcance": "Norma A5.1.3 (prórroga del certificado)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-15794"},
+  {"titulo": "Enmiendas de 2018 al Código del Convenio sobre el trabajo marítimo, 2006", "boe": "BOE-A-2024-15098", "alcance": "Normas A2.1 y A2.2 (piratería)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-15098"},
+  {"titulo": "Enmiendas de 2022 al Código del Convenio sobre el trabajo marítimo, 2006", "boe": "BOE-A-2024-26923", "alcance": "Normas A1.4, A2.5.1, A3.1, A3.2, A4.1 y A4.3", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-26923"},
+  {"titulo": "Real Decreto 357/2015, de 8 de mayo, sobre cumplimiento y control de la aplicación del Convenio sobre el Trabajo Marítimo, 2006, en buques españoles", "boe": "BOE-A-2015-5163", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5163"}
  ],
  "E020": [
-  {
-   "titulo": "Real Decreto 618/2020, de 30 de junio, por el que se establecen mejoras en las condiciones de trabajo en el sector pesquero",
-   "boe": "BOE-A-2020-7044",
-   "alcance": "Texto completo con anexos I y II (alojamiento)",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-7044"
-  },
-  {
-   "titulo": "Real Decreto 723/2026, de 9 de septiembre, por el que se transpone la Directiva (UE) 2019/1152",
-   "boe": "BOE-A-2026-19200",
-   "alcance": "Capítulo III (arts. 9 a 11): contrato de trabajo de los pescadores",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-19200"
-  }
+  {"titulo": "Real Decreto 618/2020, de 30 de junio, por el que se establecen mejoras en las condiciones de trabajo en el sector pesquero", "boe": "BOE-A-2020-7044", "alcance": "Texto completo con anexos I y II (alojamiento)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-7044"},
+  {"titulo": "Real Decreto 723/2026, de 9 de septiembre, por el que se transpone la Directiva (UE) 2019/1152", "boe": "BOE-A-2026-19200", "alcance": "Capítulo III (arts. 9 a 11): contrato de trabajo de los pescadores", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-19200"}
  ],
  "E021": [
-  {
-   "titulo": "Real Decreto 1561/1995, de 21 de septiembre, sobre jornadas especiales de trabajo",
-   "boe": "BOE-A-1995-21346",
-   "alcance": "Arts. 8, 9 y 15 a 18 bis (trabajo en el mar), DA 4.ª y DA 5.ª",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-21346"
-  },
-  {
-   "titulo": "Real Decreto 525/2002, de 14 de junio, sobre el control de cumplimiento del Acuerdo comunitario relativo a la ordenación del tiempo de trabajo de la gente de mar",
-   "boe": "BOE-A-2002-12505",
-   "alcance": "Texto completo y Acuerdo europeo anexo",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-12505"
-  },
-  {
-   "titulo": "Real Decreto 258/1999, de 12 de febrero, condiciones mínimas sobre la protección de la salud y la asistencia médica de los trabajadores del mar",
-   "boe": "BOE-A-1999-4527",
-   "alcance": "Botiquines, local sanitario, formación sanitaria y Centro Radio-Médico",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-4527"
-  },
-  {
-   "titulo": "Real Decreto 505/2024, de 28 de mayo, reconocimientos médicos de aptitud y protección de la salud de las personas trabajadoras del sector marítimo-pesquero embarcadas",
-   "boe": "BOE-A-2024-12121",
-   "alcance": "Texto completo (deroga el RD 1696/2007)",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-12121"
-  }
+  {"titulo": "Real Decreto 1561/1995, de 21 de septiembre, sobre jornadas especiales de trabajo", "boe": "BOE-A-1995-21346", "alcance": "Arts. 8, 9 y 15 a 18 bis (trabajo en el mar), DA 4.ª y DA 5.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-21346"},
+  {"titulo": "Real Decreto 525/2002, de 14 de junio, sobre el control de cumplimiento del Acuerdo comunitario relativo a la ordenación del tiempo de trabajo de la gente de mar", "boe": "BOE-A-2002-12505", "alcance": "Texto completo y Acuerdo europeo anexo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-12505"},
+  {"titulo": "Real Decreto 258/1999, de 12 de febrero, condiciones mínimas sobre la protección de la salud y la asistencia médica de los trabajadores del mar", "boe": "BOE-A-1999-4527", "alcance": "Botiquines, local sanitario, formación sanitaria y Centro Radio-Médico", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-4527"},
+  {"titulo": "Real Decreto 505/2024, de 28 de mayo, reconocimientos médicos de aptitud y protección de la salud de las personas trabajadoras del sector marítimo-pesquero embarcadas", "boe": "BOE-A-2024-12121", "alcance": "Texto completo (deroga el RD 1696/2007)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-12121"}
  ],
  "E022": [
-  {
-   "titulo": "Real Decreto 1027/1989, de 28 de julio, sobre abanderamiento, matriculación de buques y registro marítimo",
-   "boe": "BOE-A-1989-19704",
-   "alcance": "Texto consolidado: listas, registros, patente de navegación y procedimiento",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-19704"
-  },
-  {
-   "titulo": "Reglamento (CE) n.º 789/2004, de 21 de abril de 2004, sobre la transferencia de buques de carga y de pasaje entre registros de la Comunidad",
-   "boe": "DOUE-L-2004-80956",
-   "alcance": "Texto completo (arts. 1 a 11); arts. 7 y 9 modificados por el Reglamento (UE) 2019/1243",
-   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2004-80956"
-  },
-  {
-   "titulo": "Real Decreto 2335/1980, de 10 de octubre, uso de la Bandera de España y otras banderas y enseñas a bordo de los buques nacionales",
-   "boe": "BOE-A-1980-23701",
-   "alcance": "Texto completo (5 artículos)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1980-23701"
-  }
+  {"titulo": "Real Decreto 1027/1989, de 28 de julio, sobre abanderamiento, matriculación de buques y registro marítimo", "boe": "BOE-A-1989-19704", "alcance": "Texto consolidado: listas, registros, patente de navegación y procedimiento", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-19704"},
+  {"titulo": "Reglamento (CE) n.º 789/2004, de 21 de abril de 2004, sobre la transferencia de buques de carga y de pasaje entre registros de la Comunidad", "boe": "DOUE-L-2004-80956", "alcance": "Texto completo (arts. 1 a 11); arts. 7 y 9 modificados por el Reglamento (UE) 2019/1243", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2004-80956"},
+  {"titulo": "Real Decreto 2335/1980, de 10 de octubre, uso de la Bandera de España y otras banderas y enseñas a bordo de los buques nacionales", "boe": "BOE-A-1980-23701", "alcance": "Texto completo (5 artículos)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1980-23701"}
  ],
  "E023": [
-  {
-   "titulo": "Real Decreto Legislativo 2/2011, de 5 de septiembre, texto refundido de la Ley de Puertos del Estado y de la Marina Mercante",
-   "boe": "BOE-A-2011-16467",
-   "alcance": "Disposición adicional decimosexta (Registro Especial de Buques y Empresas Navieras)",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467"
-  },
-  {
-   "titulo": "Ley 19/1994, de 6 de julio, de modificación del Régimen Económico y Fiscal de Canarias",
-   "boe": "BOE-A-1994-15794",
-   "alcance": "Título VII, arts. 73 a 79 (incentivos fiscales y de Seguridad Social del REBECA)",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-15794"
-  }
+  {"titulo": "Real Decreto Legislativo 2/2011, de 5 de septiembre, texto refundido de la Ley de Puertos del Estado y de la Marina Mercante", "boe": "BOE-A-2011-16467", "alcance": "Disposición adicional decimosexta (Registro Especial de Buques y Empresas Navieras)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467"},
+  {"titulo": "Ley 19/1994, de 6 de julio, de modificación del Régimen Económico y Fiscal de Canarias", "boe": "BOE-A-1994-15794", "alcance": "Título VII, arts. 73 a 79 (incentivos fiscales y de Seguridad Social del REBECA)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-15794"}
  ],
  "E024": [
-  {
-   "titulo": "Convenio internacional de 23 de junio de 1969, sobre Arqueo de Buques, hecho en Londres",
-   "boe": "BOE-A-1982-23300",
-   "alcance": "Articulado y anexo I (reglas 1 a 7); texto en PDF",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1982-23300"
-  },
-  {
-   "titulo": "Corrección de errores del Convenio internacional de 1969 sobre arqueo de buques",
-   "boe": "BOE-A-1982-30582",
-   "alcance": "Corrección de errores",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1982-30582"
-  }
+  {"titulo": "Convenio internacional de 23 de junio de 1969, sobre Arqueo de Buques, hecho en Londres", "boe": "BOE-A-1982-23300", "alcance": "Articulado y anexo I (reglas 1 a 7); texto en PDF", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1982-23300"},
+  {"titulo": "Corrección de errores del Convenio internacional de 1969 sobre arqueo de buques", "boe": "BOE-A-1982-30582", "alcance": "Corrección de errores", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1982-30582"}
  ],
  "E025": [
-  {
-   "titulo": "Convenio internacional para la seguridad de la vida humana en el mar, 1974 (SOLAS)",
-   "boe": "BOE-A-1980-12179",
-   "alcance": "Texto original: artículos y capítulo I (Partes A, B y C)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1980-12179"
-  },
-  {
-   "titulo": "Instrumento de Adhesión de España al Protocolo de 1988 relativo al Convenio SOLAS 1974",
-   "boe": "BOE-A-1999-19513",
-   "alcance": "Artículos del Protocolo, reglas I/2 y I/6 a I/19 (sistema armonizado) y modelos de certificados",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-19513"
-  }
+  {"titulo": "Convenio internacional para la seguridad de la vida humana en el mar, 1974 (SOLAS)", "boe": "BOE-A-1980-12179", "alcance": "Texto original: artículos y capítulo I (Partes A, B y C)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1980-12179"},
+  {"titulo": "Instrumento de Adhesión de España al Protocolo de 1988 relativo al Convenio SOLAS 1974", "boe": "BOE-A-1999-19513", "alcance": "Artículos del Protocolo, reglas I/2 y I/6 a I/19 (sistema armonizado) y modelos de certificados", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-19513"}
  ],
  "E026": [
-  {
-   "titulo": "Enmiendas de 2006 al SOLAS: nuevo capítulo II-1, Partes A a B-4 (Resolución MSC.216(82))",
-   "boe": "BOE-A-2009-12852",
-   "alcance": "Texto en español de las Partes A, B, B-1 a B-4 y de la regla 3-2 de la Parte A-1",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-12852"
-  },
-  {
-   "titulo": "Enmiendas de 2005 al SOLAS (Resolución MSC.194(80)): nueva Parte A-1 del capítulo II-1",
-   "boe": "BOE-A-2007-7015",
-   "alcance": "Reglas 3-1 a 3-8 (texto escaneado en PDF)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-7015"
-  },
-  {
-   "titulo": "Enmiendas de 2008 al SOLAS (Resolución MSC.256(84))",
-   "boe": "BOE-A-2009-20815",
-   "alcance": "Reglas II-1/3-4 (remolque de emergencia) y 3-9 (medios de embarco)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-20815"
-  },
-  {
-   "titulo": "Enmiendas de 2010 al SOLAS (Resolución MSC.290(87))",
-   "boe": "BOE-A-2011-20021",
-   "alcance": "Regla II-1/3-10, normas de construcción basadas en objetivos",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-20021"
-  },
-  {
-   "titulo": "Enmiendas de 2010 al SOLAS (Resolución MSC.291(87))",
-   "boe": "BOE-A-2011-20022",
-   "alcance": "Regla II-1/3-11, corrosión de tanques de carga de petroleros para crudos",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-20022"
-  },
-  {
-   "titulo": "Enmiendas de 2012 al SOLAS (Resolución MSC.338(91))",
-   "boe": "BOE-A-2015-3651",
-   "alcance": "Regla II-1/3-12, protección contra el ruido",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3651"
-  },
-  {
-   "titulo": "Enmiendas de 2020 al SOLAS (Resolución MSC.474(102))",
-   "boe": "BOE-A-2025-13558",
-   "alcance": "Nueva regla II-1/3-8, equipo de remolque y amarre",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-13558"
-  },
-  {
-   "titulo": "Enmiendas de 2009 al SOLAS (Resolución MSC.282(86)), regla II-1/3-5 sobre el asbesto",
-   "boe": "BOE-A-2011-10532",
-   "alcance": "Prohibición de nuevas instalaciones con asbesto desde el 1-1-2011",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-10532"
-  },
-  {
-   "titulo": "Enmiendas de 2017 a las Partes B a B-4 del capítulo II-1 del SOLAS (Resolución MSC.421(98))",
-   "boe": "BOE-A-2021-975",
-   "alcance": "Índice R, reglas 5, 8, 19-1 (ejercicios de averías), 20, 21 y 23; en vigor desde el 1-1-2020",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-975"
-  }
+  {"titulo": "Enmiendas de 2006 al SOLAS: nuevo capítulo II-1, Partes A a B-4 (Resolución MSC.216(82))", "boe": "BOE-A-2009-12852", "alcance": "Texto en español de las Partes A, B, B-1 a B-4 y de la regla 3-2 de la Parte A-1", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-12852"},
+  {"titulo": "Enmiendas de 2005 al SOLAS (Resolución MSC.194(80)): nueva Parte A-1 del capítulo II-1", "boe": "BOE-A-2007-7015", "alcance": "Reglas 3-1 a 3-8 (texto escaneado en PDF)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-7015"},
+  {"titulo": "Enmiendas de 2008 al SOLAS (Resolución MSC.256(84))", "boe": "BOE-A-2009-20815", "alcance": "Reglas II-1/3-4 (remolque de emergencia) y 3-9 (medios de embarco)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-20815"},
+  {"titulo": "Enmiendas de 2010 al SOLAS (Resolución MSC.290(87))", "boe": "BOE-A-2011-20021", "alcance": "Regla II-1/3-10, normas de construcción basadas en objetivos", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-20021"},
+  {"titulo": "Enmiendas de 2010 al SOLAS (Resolución MSC.291(87))", "boe": "BOE-A-2011-20022", "alcance": "Regla II-1/3-11, corrosión de tanques de carga de petroleros para crudos", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-20022"},
+  {"titulo": "Enmiendas de 2012 al SOLAS (Resolución MSC.338(91))", "boe": "BOE-A-2015-3651", "alcance": "Regla II-1/3-12, protección contra el ruido", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3651"},
+  {"titulo": "Enmiendas de 2020 al SOLAS (Resolución MSC.474(102))", "boe": "BOE-A-2025-13558", "alcance": "Nueva regla II-1/3-8, equipo de remolque y amarre", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-13558"},
+  {"titulo": "Enmiendas de 2009 al SOLAS (Resolución MSC.282(86)), regla II-1/3-5 sobre el asbesto", "boe": "BOE-A-2011-10532", "alcance": "Prohibición de nuevas instalaciones con asbesto desde el 1-1-2011", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-10532"},
+  {"titulo": "Enmiendas de 2017 a las Partes B a B-4 del capítulo II-1 del SOLAS (Resolución MSC.421(98))", "boe": "BOE-A-2021-975", "alcance": "Índice R, reglas 5, 8, 19-1 (ejercicios de averías), 20, 21 y 23; en vigor desde el 1-1-2020", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-975"}
  ],
  "E027": [
-  {
-   "titulo": "Instrumento de ratificación del Convenio Internacional sobre Líneas de Carga, Londres, 5 de abril de 1966",
-   "boe": "BOE-A-1968-975",
-   "alcance": "Artículos y anexos originales (texto escaneado en PDF)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1968-975"
-  },
-  {
-   "titulo": "Protocolo de 1988 relativo al Convenio internacional sobre líneas de carga, 1966",
-   "boe": "BOE-A-1999-19444",
-   "alcance": "Artículos del Protocolo y modificaciones de los artículos 14, 18 y 19 (reconocimientos y certificados)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-19444"
-  },
-  {
-   "titulo": "Enmiendas de 2003 al Protocolo de 1988 (Resolución MSC.143(77)): nuevo anexo I",
-   "boe": "BOE-A-2006-7084",
-   "alcance": "Reglas 1 a 45 del anexo I, en vigor desde el 1-1-2005 (texto escaneado en PDF)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-7084"
-  },
-  {
-   "titulo": "Enmiendas de 2008 al Protocolo de 1988 (Resolución MSC.270(85))",
-   "boe": "BOE-A-2010-17574",
-   "alcance": "Regla 1.3: obligatoriedad de la parte A del Código IS 2008",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-17574"
-  },
-  {
-   "titulo": "Enmiendas de 2021 al Protocolo de 1988 (Resolución MSC.491(104))",
-   "boe": "BOE-A-2023-22804",
-   "alcance": "Reglas 22 y 27, en vigor desde el 1-1-2024",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-22804"
-  },
-  {
-   "titulo": "Código Internacional de Estabilidad sin avería, 2008 (Código IS 2008), Resolución MSC.267(85)",
-   "boe": "BOE-A-2011-5295",
-   "alcance": "Introducción y partes A y B",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-5295"
-  },
-  {
-   "titulo": "Enmiendas al Código IS 2008 (Resolución MSC.443(99))",
-   "boe": "BOE-A-2021-1771",
-   "alcance": "Introducción: buques de anclaje, remolque, escolta e izada",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-1771"
-  }
+  {"titulo": "Instrumento de ratificación del Convenio Internacional sobre Líneas de Carga, Londres, 5 de abril de 1966", "boe": "BOE-A-1968-975", "alcance": "Artículos y anexos originales (texto escaneado en PDF)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1968-975"},
+  {"titulo": "Protocolo de 1988 relativo al Convenio internacional sobre líneas de carga, 1966", "boe": "BOE-A-1999-19444", "alcance": "Artículos del Protocolo y modificaciones de los artículos 14, 18 y 19 (reconocimientos y certificados)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-19444"},
+  {"titulo": "Enmiendas de 2003 al Protocolo de 1988 (Resolución MSC.143(77)): nuevo anexo I", "boe": "BOE-A-2006-7084", "alcance": "Reglas 1 a 45 del anexo I, en vigor desde el 1-1-2005 (texto escaneado en PDF)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-7084"},
+  {"titulo": "Enmiendas de 2008 al Protocolo de 1988 (Resolución MSC.270(85))", "boe": "BOE-A-2010-17574", "alcance": "Regla 1.3: obligatoriedad de la parte A del Código IS 2008", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-17574"},
+  {"titulo": "Enmiendas de 2021 al Protocolo de 1988 (Resolución MSC.491(104))", "boe": "BOE-A-2023-22804", "alcance": "Reglas 22 y 27, en vigor desde el 1-1-2024", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-22804"},
+  {"titulo": "Código Internacional de Estabilidad sin avería, 2008 (Código IS 2008), Resolución MSC.267(85)", "boe": "BOE-A-2011-5295", "alcance": "Introducción y partes A y B", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-5295"},
+  {"titulo": "Enmiendas al Código IS 2008 (Resolución MSC.443(99))", "boe": "BOE-A-2021-1771", "alcance": "Introducción: buques de anclaje, remolque, escolta e izada", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-1771"}
  ],
  "E029": [
-  {
-   "titulo": "Código IGF, Resolución MSC.391(95)",
-   "boe": "BOE-A-2017-4763",
-   "alcance": "Texto completo del Código (partes A a D), en vigor desde el 1-1-2017",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-4763"
-  },
-  {
-   "titulo": "Enmiendas de 2015 al SOLAS (Resolución MSC.392(95)): parte G del capítulo II-1",
-   "boe": "BOE-A-2017-4631",
-   "alcance": "Reglas 56 y 57: ámbito y obligatoriedad del Código IGF",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-4631"
-  },
-  {
-   "titulo": "Enmiendas al Código IGF (Resolución MSC.422(98))",
-   "boe": "BOE-A-2021-2314",
-   "alcance": "Regla 11.3.2, en vigor desde el 1-1-2020",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-2314"
-  },
-  {
-   "titulo": "Enmiendas al Código IGF (Resolución MSC.458(101))",
-   "boe": "BOE-A-2025-14691",
-   "alcance": "Partes A y A-1 (6.8.3, 9.5, 11.3.3…), en vigor desde el 1-1-2024",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-14691"
-  },
-  {
-   "titulo": "Enmiendas al Código IGF (Resolución MSC.475(102))",
-   "boe": "BOE-A-2025-21378",
-   "alcance": "Partes A-1 y B-1 (6.7.1.1, 11.8…), en vigor desde el 1-1-2024",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-21378"
-  }
+  {"titulo": "Código IGF, Resolución MSC.391(95)", "boe": "BOE-A-2017-4763", "alcance": "Texto completo del Código (partes A a D), en vigor desde el 1-1-2017", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-4763"},
+  {"titulo": "Enmiendas de 2015 al SOLAS (Resolución MSC.392(95)): parte G del capítulo II-1", "boe": "BOE-A-2017-4631", "alcance": "Reglas 56 y 57: ámbito y obligatoriedad del Código IGF", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-4631"},
+  {"titulo": "Enmiendas al Código IGF (Resolución MSC.422(98))", "boe": "BOE-A-2021-2314", "alcance": "Regla 11.3.2, en vigor desde el 1-1-2020", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-2314"},
+  {"titulo": "Enmiendas al Código IGF (Resolución MSC.458(101))", "boe": "BOE-A-2025-14691", "alcance": "Partes A y A-1 (6.8.3, 9.5, 11.3.3…), en vigor desde el 1-1-2024", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-14691"},
+  {"titulo": "Enmiendas al Código IGF (Resolución MSC.475(102))", "boe": "BOE-A-2025-21378", "alcance": "Partes A-1 y B-1 (6.7.1.1, 11.8…), en vigor desde el 1-1-2024", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-21378"}
  ]
 }
