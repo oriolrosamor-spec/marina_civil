@@ -127,5 +127,15 @@
   {"titulo": "Enmiendas de 2006 al SOLAS (Resolución MSC.216(82))", "boe": "BOE-A-2009-12852", "alcance": "Regla 3 (definiciones de las Partes C, D y E), regla 41.6 y nueva Parte F (texto escaneado en PDF)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-12852"},
   {"titulo": "Enmiendas de 2014 al SOLAS (Resolución MSC.365(93))", "boe": "BOE-A-2016-2404", "alcance": "Regla 29: métodos para demostrar la capacidad del aparato de gobierno en las pruebas de mar", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-2404"},
   {"titulo": "Enmiendas de 2015 al SOLAS (Resolución MSC.392(95))", "boe": "BOE-A-2017-4631", "alcance": "Regla 2.29-2.30, nueva regla 55 y Parte G (reglas 56 y 57)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-4631"}
+ ],
+ "E030": [
+  {"titulo": "Enmiendas de 2000 al SOLAS (Resolución MSC.99(73)): nuevo capítulo II-2", "boe": "BOE-A-2002-24637", "alcance": "Texto revisado del capítulo II-2, en vigor el 1-7-2002: Partes A, B y C (reglas 1 a 11)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-24637"},
+  {"titulo": "Enmiendas de 2006 al SOLAS (Resolución MSC.201(81))", "boe": "BOE-A-2009-15776", "alcance": "Regla II-2/9.4.1.3.3: boquillas de nebulización de agua", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-15776"},
+  {"titulo": "Enmiendas de 2008 al SOLAS (Resolución MSC.256(84))", "boe": "BOE-A-2009-20815", "alcance": "Regla II-2/10.4.1.5: sistemas de CO2 de buques anteriores a 2002", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-20815"},
+  {"titulo": "Enmiendas de 2010 al SOLAS (Resolución MSC.291(87))", "boe": "BOE-A-2011-20022", "alcance": "Regla II-2/4.5.7: instrumentos portátiles y detección fija de gases en buques tanque", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-20022"},
+  {"titulo": "Enmiendas de 2010 al SOLAS (Resolución MSC.308(88))", "boe": "BOE-A-2012-5404", "alcance": "Regla II-2/1 y definiciones: aplicación a buques construidos desde el 1-7-2012 y Código PEF 2010", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-5404"},
+  {"titulo": "Enmiendas de 2012 al SOLAS (Resolución MSC.338(91))", "boe": "BOE-A-2015-3651", "alcance": "Tablas 9.3 a 9.6, equipos de bombero y radioteléfonos para las cuadrillas (regla 10.10.4)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3651"},
+  {"titulo": "Enmiendas de 2014 al SOLAS (Resolución MSC.365(93))", "boe": "BOE-A-2016-2404", "alcance": "Gas inerte (regla 4.5.5), ventilación (regla 9.7) y portacontenedores (regla 10.7.3)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-2404"},
+  {"titulo": "Enmiendas de 2016 al SOLAS (Resolución MSC.409(97))", "boe": "BOE-A-2021-974", "alcance": "Regla II-2/10.5.1.2.2: extintor de 135 l en cámaras de calderas", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-974"}
  ]
 }

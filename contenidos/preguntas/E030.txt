@@ -1,0 +1,592 @@
+# E030 · Convenio SOLAS 1974, capítulo II-2, Partes A, B y C
+# Fuentes: capítulo II-2 en la redacción de la Resolución MSC.99(73) (BOE-A-2002-24637) y enmiendas MSC.201(81), MSC.216(82), MSC.256(84), MSC.291(87), MSC.308(88), MSC.338(91), MSC.365(93), MSC.380(94), MSC.392(95), MSC.404(96) y MSC.409(97), según los textos publicados en el BOE.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: válvulas del tanque del generador de emergencia (2017), integridad A-60 en buques tanque (2018), válvulas de aislamiento del colector (2020), número de bombas contraincendios (2021 y 2024), instrumentos portátiles de medición de gases (2025) y definición de división A-60 (2026).
+
+P: De acuerdo con la regla II-2/2 del Convenio SOLAS, ¿cuál de los siguientes NO figura entre los objetivos de la seguridad contra incendios?
++ Garantizar la extinción del incendio por medios exteriores al buque.
+- Reducir el riesgo que los incendios representan para la vida humana.
+- Contener, controlar y extinguir el incendio en el compartimiento de origen.
+- Facilitar medios de evacuación adecuados y fácilmente accesibles.
+E: Regla 2.1: los cinco objetivos son prevenir incendios y explosiones, reducir el riesgo para la vida humana, reducir el riesgo de daños al buque, la carga y el medio ambiente, contener, controlar y extinguir el incendio en el compartimiento de origen y facilitar medios de evacuación adecuados.
+
+P: Según la regla II-2/2 del Convenio SOLAS, entre las prescripciones funcionales de la seguridad contra incendios figura:
++ La detección de cualquier incendio en la zona en que se origine.
+- La detección de cualquier incendio desde el puente de navegación.
+- La instalación de rociadores automáticos en todos los espacios.
+- La prohibición absoluta de materiales combustibles a bordo.
+E: Regla 2.2: entre las ocho prescripciones funcionales están la detección del incendio en la zona de origen y el uso restringido (no la prohibición) de materiales combustibles.
+
+P: De acuerdo con la regla II-2/2 del Convenio SOLAS, cuando un buque no se ajusta a las prescripciones preceptivas de las Partes B a G, se considera que cumple los objetivos si:
++ Su proyecto alternativo ha sido aprobado conforme a la Parte F.
+- Su proyecto ha sido aprobado por una sociedad de clasificación.
+- La Administración expide un certificado de exención por un año.
+- Lleva una dotación adicional de bomberos durante la travesía.
+E: Regla 2.3: los objetivos se cumplen con las prescripciones preceptivas o con un proyecto y disposiciones alternativos aprobados con arreglo a la Parte F (regla 17).
+
+P: De acuerdo con la regla II-2/1.4 del Convenio SOLAS, la Administración puede eximir de prescripciones concretas del capítulo II-2 a los buques con derecho a enarbolar su pabellón que:
++ No se alejen más de 20 millas de la tierra más próxima en sus viajes.
+- No se alejen más de 50 millas de la tierra más próxima en sus viajes.
+- Realicen exclusivamente viajes internacionales cortos entre puertos.
+- Tengan un arqueo bruto inferior a 500 y naveguen solo de día.
+E: Regla 1.4: exención para buques de su pabellón que no se alejan más de 20 millas de la tierra más próxima, si las condiciones del viaje hacen irrazonables o innecesarias esas prescripciones.
+
+P: Según la regla II-2/1.6 del Convenio SOLAS, las prescripciones para buques tanque se aplican a los que transportan crudos y productos del petróleo cuyo punto de inflamación (vaso cerrado):
++ No exceda de 60 °C, con presión de vapor Reid inferior a la atmosférica.
+- No exceda de 43 °C, con presión de vapor Reid inferior a la atmosférica.
+- Sea superior a 60 °C, con presión de vapor Reid superior a la atmosférica.
+- No exceda de 100 °C, cualquiera que sea su presión de vapor Reid.
+E: Regla 1.6.1 del capítulo II-2.
+
+P: De acuerdo con la regla II-2/1 del Convenio SOLAS, en la redacción de la Resolución MSC.308(88), el texto actual del capítulo se aplica a los buques construidos:
++ El 1 de julio de 2012 o posteriormente.
+- El 1 de julio de 2002 o posteriormente.
+- El 1 de enero de 2016 o posteriormente.
+- El 1 de mayo de 2010 o posteriormente.
+E: MSC.308(88) actualizó la regla 1 para los buques construidos el 1 de julio de 2012 o después; los anteriores cumplen las prescripciones que les eran aplicables, con las excepciones de la propia regla.
+
+P: Según la regla II-2/3 del Convenio SOLAS, en una división de clase "A-60" el aislamiento debe impedir que la temperatura de la cara no expuesta supere los límites establecidos durante:
++ 60 minutos.
+- 30 minutos.
+- 120 minutos.
+- 0 minutos.
+E: Regla 3.2: las divisiones de clase "A" se clasifican A-60, A-30, A-15 y A-0 según los minutos (60, 30, 15 y 0) durante los cuales el aislamiento limita la subida de temperatura.
+
+P: De acuerdo con la regla II-2/3 del Convenio SOLAS, en una división de clase "A" la temperatura media de la cara no expuesta no debe subir, respecto de la inicial, más de:
++ 140 °C, ni la de ningún punto más de 180 °C.
+- 180 °C, ni la de ningún punto más de 225 °C.
+- 140 °C, ni la de ningún punto más de 225 °C.
+- 120 °C, ni la de ningún punto más de 160 °C.
+E: Regla 3.2: 140 °C de media y 180 °C en cualquier punto. Para las divisiones de clase "B" los límites son 140 °C y 225 °C.
+
+P: Según la regla II-2/3 del Convenio SOLAS, las divisiones de clase "A" deben impedir el paso del humo y de las llamas:
++ Hasta el final del ensayo normalizado de exposición al fuego de una hora.
+- Hasta el final de la primera media hora del ensayo normalizado de fuego.
+- Durante el tiempo que indique su clase, sin necesidad de llegar a una hora.
+- Hasta el final de un ensayo normalizado de dos horas de exposición al fuego.
+E: Regla 3.2: la integridad al humo y a las llamas de las divisiones "A" se exige hasta el final del ensayo de una hora; la de las divisiones "B", hasta el final de la primera media hora.
+
+P: De acuerdo con la regla II-2/3 del Convenio SOLAS, las divisiones de clase "B" deben impedir el paso de las llamas:
++ Hasta el final de la primera media hora del ensayo normalizado.
+- Hasta el final del ensayo normalizado de exposición de una hora.
+- Durante quince minutos del ensayo normalizado de exposición.
+- Durante el tiempo que tarde la cara no expuesta en llegar a 225 °C.
+E: Regla 3.4: divisiones "B" (B-15 y B-0), con límites de 140 °C de media y 225 °C en cualquier punto.
+
+P: Según la regla II-2/3 del Convenio SOLAS, las divisiones de clase "C" son las construidas con:
++ Materiales incombustibles aprobados, sin requisitos de humo, llama ni temperatura.
+- Acero u otro material equivalente, con integridad al humo durante media hora.
+- Materiales combustibles de débil propagación de la llama, con aislamiento B-0.
+- Acero sin aislamiento, con integridad a las llamas durante quince minutos.
+E: Regla 3.10: no se les exige impedir el paso del humo y las llamas ni limitar la subida de temperatura.
+
+P: De acuerdo con la regla II-2/3 del Convenio SOLAS, un material es incombustible si no arde ni desprende vapores inflamables suficientes para autoinflamarse al calentarse a unos:
++ 750 °C.
+- 550 °C.
+- 950 °C.
+- 1 000 °C.
+E: Regla 3.33, determinado según el Código de Procedimientos de Ensayo de Exposición al Fuego.
+
+P: Según la regla II-2/3 del Convenio SOLAS, un espacio que contenga motores de combustión interna no destinados a la propulsión principal es de categoría A para máquinas si su potencia conjunta es:
++ No inferior a 375 kW.
+- No inferior a 750 kW.
+- No inferior a 175 kW.
+- No inferior a 1 000 kW.
+E: Regla 3.31: también son de categoría A los que contienen motores de propulsión principal, calderas o instalaciones de combustible líquido, o equipo de combustión como generadores de gas inerte o incineradores.
+
+P: De acuerdo con la regla II-2/3 del Convenio SOLAS, ¿cuál de los siguientes espacios es de categoría A para máquinas?
++ El que contiene un incinerador o un generador de gas inerte.
+- El que contiene solo el servomotor del aparato de gobierno.
+- El que contiene solo los compresores del aire acondicionado.
+- El que contiene solo la planta de tratamiento de aguas sucias.
+E: Regla 3.31.4: el equipo de combustión distinto de las calderas (generadores de gas inerte, incineradores, etc.) convierte el espacio en categoría A.
+
+P: Según la regla II-2/3 del Convenio SOLAS, un atrio es un espacio público dentro de una misma zona vertical principal que abarca:
++ Tres o más cubiertas.
+- Dos o más cubiertas.
+- Cuatro o más cubiertas.
+- Cinco o más cubiertas.
+E: Regla 3.3 del capítulo II-2.
+
+P: De acuerdo con la regla II-2/3 del Convenio SOLAS, la longitud y anchura media de las zonas verticales principales no excede, por regla general, en ninguna cubierta de:
++ 40 m.
+- 48 m.
+- 30 m.
+- 60 m.
+E: Regla 3.32. La regla 9.2.2.1.2 permite extenderla hasta 48 m en ciertos casos.
+
+P: Según la regla II-2/9.2.2.1 del Convenio SOLAS, la longitud y anchura de una zona vertical principal puede extenderse hasta 48 m siempre que el área total de la zona no supere en ninguna cubierta:
++ 1 600 m².
+- 2 000 m².
+- 1 200 m².
+- 2 400 m².
+E: Regla 9.2.2.1.2: la ampliación sirve para hacer coincidir los extremos con mamparos estancos o dar cabida a un gran espacio público.
+
+P: De acuerdo con la regla II-2/9.2.2.1 del Convenio SOLAS, en los buques que transportan más de 36 pasajeros las zonas verticales principales se separan mediante divisiones de clase:
++ "A-60".
+- "A-30".
+- "A-0".
+- "B-15".
+E: Regla 9.2.2.1.1: las bayonetas y nichos necesarios también serán de clase "A-60".
+
+P: Según la regla II-2/3 del Convenio SOLAS, la instalación de combustible líquido incluye las bombas, filtros y calentadores que trabajan a una presión superior a:
++ 0,18 N/mm².
+- 0,25 N/mm².
+- 0,40 N/mm².
+- 0,10 N/mm².
+E: Regla 3.34 del capítulo II-2.
+
+P: De acuerdo con la regla II-2/3 del Convenio SOLAS, un espacio de carga rodada se considera abierto si sus aberturas permanentes suman, como mínimo, este porcentaje de la superficie total de sus costados:
++ 10 %.
+- 5 %.
+- 20 %.
+- 25 %.
+E: Regla 3.35: espacios de carga rodada abiertos, abiertos por ambos extremos o por uno, con ventilación natural eficaz.
+
+P: Según la regla II-2/3 del Convenio SOLAS, un espacio de categoría especial puede ocupar más de una cubierta si la altura libre total para vehículos no excede de:
++ 10 m.
+- 6 m.
+- 8 m.
+- 12 m.
+E: Regla 3.46: espacios cerrados para vehículos a los que los pasajeros tienen acceso.
+
+P: De acuerdo con la regla II-2/3 del Convenio SOLAS, a efectos del capítulo, una sauna es un espacio caliente cuya temperatura suele variar entre:
++ 80 °C y 120 °C.
+- 60 °C y 100 °C.
+- 90 °C y 140 °C.
+- 70 °C y 110 °C.
+E: Regla 3.44: el calor lo suministra una superficie caliente, por ejemplo un horno eléctrico.
+
+P: Según la regla II-2/4.2.1 del Convenio SOLAS, salvo en los casos autorizados, no se usará combustible líquido cuyo punto de inflamación sea inferior a:
++ 60 °C.
+- 43 °C.
+- 55 °C.
+- 65 °C.
+E: Regla 4.2.1.1. En los generadores de emergencia se admite combustible con punto de inflamación no inferior a 43 °C.
+
+P: De acuerdo con la regla II-2/4.2.1 del Convenio SOLAS, en los generadores de emergencia puede utilizarse combustible líquido cuyo punto de inflamación no sea inferior a:
++ 43 °C.
+- 60 °C.
+- 35 °C.
+- 50 °C.
+E: Regla 4.2.1.2 del capítulo II-2.
+
+P: Según la regla II-2/4.2.1 del Convenio SOLAS, en los buques de carga puede permitirse como combustible el petróleo crudo, con punto de inflamación inferior al general, a condición de que:
++ No se almacene en ningún espacio de máquinas y se apruebe la instalación.
+- Se almacene solo en tanques del doble fondo de los espacios de máquinas.
+- Se mezcle previamente con gasóleo hasta alcanzar un punto de 43 °C.
+- El buque disponga de gas inerte en todos sus tanques de combustible.
+E: Regla 4.2.1.4: la Administración aprueba la instalación en su totalidad.
+
+P: De acuerdo con la regla II-2/4.2.2.3.4 del Convenio SOLAS, ¿dónde estarán los mandos a distancia de la válvula del tanque de combustible del generador de emergencia?
++ En un lugar diferente al de los mandos de las otras válvulas de tanques de máquinas.
+- Junto a los mandos a distancia de las demás válvulas de los tanques de máquinas.
+- En el propio local del generador de emergencia, al lado del cuadro de emergencia.
+- En la cámara de control de máquinas, agrupados con los mandos de las bombas.
+E: Regla 4.2.2.3.4, última frase. Cuestión preguntada por el Tribunal en 2017.
+
+P: Según la regla II-2/4.2.2.3.4 del Convenio SOLAS, las tuberías de combustible de los tanques situados por encima del doble fondo llevarán en el propio tanque una válvula cerrable desde un lugar seguro fuera del espacio cuando el tanque tenga una capacidad:
++ Igual o superior a 500 l.
+- Igual o superior a 1 000 l.
+- Igual o superior a 250 l.
+- Igual o superior a 2 000 l.
+E: Regla 4.2.2.3.4: tanques de almacenamiento, sedimentación o servicio diario de 500 l o más.
+
+P: De acuerdo con la regla II-2/4.2.2.3.5 del Convenio SOLAS, los tubos de sonda de los tanques de combustible:
++ No terminarán en ningún caso en espacios destinados a pasajeros o tripulación.
+- Podrán terminar en los espacios de la tripulación si llevan cierre automático.
+- Terminarán siempre en el espacio de máquinas, junto al indicador de nivel.
+- Podrán terminar en espacios de pasajeros con un tapón roscado y precintado.
+E: Regla 4.2.2.3.5.1: como regla general tampoco terminarán en espacios de máquinas, salvo autorización con condiciones.
+
+P: Según la regla II-2/4.2.2.6 del Convenio SOLAS, estarán debidamente aisladas las superficies con las que pueda entrar en contacto el combustible por un fallo del sistema cuando su temperatura supere:
++ 220 °C.
+- 180 °C.
+- 250 °C.
+- 300 °C.
+E: Regla 4.2.2.6.1 del capítulo II-2.
+
+P: De acuerdo con la regla II-2/4.5.1 del Convenio SOLAS, en los buques tanque las cámaras de bombas de carga, los tanques de carga, los tanques de decantación y los coferdanes se situarán:
++ A proa de los espacios de máquinas.
+- A popa de la cámara de máquinas.
+- Por debajo de los espacios de máquinas.
+- A ambos lados de los espacios de máquinas.
+E: Regla 4.5.1.1. No es preciso que los tanques de combustible se sitúen a proa de los espacios de máquinas.
+
+P: Según la regla II-2/4.5.5 del Convenio SOLAS, en la redacción de la Resolución MSC.365(93), los buques tanque construidos el 1 de enero de 2016 o posteriormente llevarán un sistema fijo de gas inerte cuando su peso muerto sea:
++ Igual o superior a 8 000 toneladas.
+- Igual o superior a 20 000 toneladas.
+- Igual o superior a 5 000 toneladas.
+- Igual o superior a 15 000 toneladas.
+E: Regla 4.5.5.1.2. Para los construidos entre el 1-7-2002 y el 1-1-2016, el umbral era de 20 000 toneladas de peso muerto.
+
+P: De acuerdo con la regla II-2/4.5.5.1.1 del Convenio SOLAS, los buques tanque construidos entre el 1 de julio de 2002 y el 1 de enero de 2016 llevan sistema fijo de gas inerte si su peso muerto es:
++ Igual o superior a 20 000 toneladas.
+- Igual o superior a 8 000 toneladas.
+- Igual o superior a 40 000 toneladas.
+- Igual o superior a 10 000 toneladas.
+E: Regla 4.5.5.1.1, en la redacción de MSC.365(93).
+
+P: Según la regla II-2/4.5.5.1.3 del Convenio SOLAS, los buques tanque que limpien los tanques de carga mediante lavado con crudos estarán provistos de:
++ Un sistema de gas inerte y máquinas de lavado de tanques fijas.
+- Un sistema de gas inerte solo si su peso muerto es de 20 000 t o más.
+- Máquinas portátiles de lavado y detección fija de gases.
+- Un sistema de espuma en cubierta y máquinas de lavado portátiles.
+E: Regla 4.5.5.1.3, en la redacción de MSC.365(93), sin umbral de peso muerto.
+
+P: De acuerdo con la regla II-2/4.5.7.1 del Convenio SOLAS, los buques tanque dispondrán como mínimo de:
++ Un instrumento portátil para el oxígeno y otro para los vapores inflamables.
+- Un instrumento fijo para el oxígeno y otro portátil para el sulfuro de hidrógeno.
+- Un único instrumento portátil para el oxígeno y el monóxido de carbono.
+- Dos instrumentos fijos para los vapores inflamables, sin piezas de respeto.
+E: Regla 4.5.7.1, en la redacción de MSC.291(87): con suficientes piezas de respeto y medios para calibrarlos. Cuestión preguntada por el Tribunal en 2025.
+
+P: Según la regla II-2/4.5.7.3 del Convenio SOLAS, llevarán un sistema fijo de detección de gases de hidrocarburos en los espacios del doble casco y del doble fondo los petroleros construidos el 1 de enero de 2012 o después con un peso muerto:
++ Igual o superior a 20 000 toneladas.
+- Igual o superior a 5 000 toneladas.
+- Igual o superior a 8 000 toneladas.
+- Igual o superior a 50 000 toneladas.
+E: Regla 4.5.7.3.1 (MSC.291(87)). No lo necesitan los petroleros con inertización constante de esos espacios.
+
+P: De acuerdo con la regla II-2/4.5.10 del Convenio SOLAS, en las cámaras de bombas de carga de los buques tanque el alumbrado (salvo el de emergencia) y la ventilación estarán acoplados de modo que:
++ La ventilación empiece a funcionar cuando se conecte el alumbrado.
+- El alumbrado se apague automáticamente si falla la ventilación.
+- La ventilación solo funcione cuando el alumbrado esté apagado.
+- El alumbrado se encienda cuando se detenga la ventilación forzada.
+E: Regla 4.5.10.1: el fallo del sistema de ventilación no hará que las luces se apaguen.
+
+P: Según la regla II-2/5.2.2 del Convenio SOLAS, los mandos de la ventilación mecánica de los espacios de máquinas estarán agrupados de manera que se puedan utilizar:
++ Desde dos lugares, uno de los cuales estará fuera de dichos espacios.
+- Desde un único lugar situado dentro de la cámara de control de máquinas.
+- Desde el puente de navegación exclusivamente, con un mando de reserva.
+- Desde dos lugares, ambos dentro del espacio de máquinas.
+E: Regla 5.2.2.2: además, estarán separados de los medios para detener la ventilación de otros espacios.
+
+P: De acuerdo con la regla II-2/7.4 del Convenio SOLAS, en el sistema fijo de detección de incendios de los espacios de máquinas:
++ No se permiten sistemas que solo usen termodetectores, salvo excepciones.
+- Solo se permiten termodetectores, por ser los más fiables en máquinas.
+- Basta con detectores de llama situados sobre los motores principales.
+- La alarma solo es necesaria en la cámara de control de las máquinas.
+E: Regla 7.4.2: se admiten termodetectores solos en espacios de altura restringida y donde sean especialmente apropiados; la alarma se oye y ve en el puente y por un oficial de máquinas responsable.
+
+P: Según la regla II-2/7.5.1 del Convenio SOLAS, se instalarán detectores de humo en:
++ Todas las escaleras, pasillos y vías de evacuación de los alojamientos.
+- Todos los camarotes y baños privados de los espacios de alojamiento.
+- Las cocinas y oficios de todos los buques de pasaje y de carga.
+- Los espacios de máquinas de categoría A con dotación permanente.
+E: Regla 7.5.1 del capítulo II-2.
+
+P: De acuerdo con la regla II-2/7.5.2 del Convenio SOLAS, en los buques que transportan más de 36 pasajeros, ¿en qué espacios NO es necesario instalar detectores de humo?
++ En los baños privados y en las cocinas.
+- En los pasillos y escaleras de los alojamientos.
+- En los puestos de control y espacios de servicio.
+- En los camarotes y espacios públicos.
+E: Regla 7.5.2 del capítulo II-2.
+
+P: Según la regla II-2/7.5.5 del Convenio SOLAS, en un buque de carga que adopte el método IIC de protección de los alojamientos se instalará:
++ Rociadores automáticos y detección de humo en pasillos y escaleras.
+- Solo detección de humo en pasillos, escaleras y vías de evacuación.
+- Detección fija en todos los alojamientos, sin sistema de rociadores.
+- Un sistema de CO₂ en los alojamientos y avisadores manuales.
+E: Regla 7.5.5.2. El método IC exige detección de humo en pasillos y el IIIC detección fija en alojamientos y servicios más humo en pasillos.
+
+P: De acuerdo con la regla II-2/7.7 del Convenio SOLAS, los avisadores de accionamiento manual de los pasillos estarán dispuestos de modo que ninguna parte del pasillo diste de uno de ellos más de:
++ 20 m.
+- 10 m.
+- 30 m.
+- 40 m.
+E: Regla 7.7: además, habrá un avisador manual en cada salida.
+
+P: Según la regla II-2/7.8 del Convenio SOLAS, en los buques que transportan más de 36 pasajeros cada miembro de la patrulla de incendios irá provisto de:
++ Un aparato radiotelefónico portátil bidireccional.
+- Un aparato respiratorio autónomo de aire comprimido.
+- Un extintor portátil de polvo seco de 6 kg.
+- Un equipo de bombero completo con línea de seguridad.
+E: Regla 7.8.3 del capítulo II-2.
+
+P: De acuerdo con la regla II-2/8.2 del Convenio SOLAS, los puestos de control situados fuera de los espacios de máquinas dispondrán de:
++ Dos medios de suministro de aire distintos e independientes.
+- Un medio de suministro de aire con un ventilador de reserva.
+- Una ventilación natural sin ventiladores de ningún tipo.
+- Un sistema de extracción de humo que actúe en 10 minutos.
+E: Regla 8.2: las tomas se dispondrán para que el humo no pueda entrar por ambas a la vez.
+
+P: Según la regla II-2/8.4 del Convenio SOLAS, las pantallas supresoras de corrientes de aire en las cámaras de aire detrás de cielos rasos y revestimientos estarán separadas por distancias no superiores a:
++ 14 m.
+- 20 m.
+- 10 m.
+- 40 m.
+E: Regla 8.4: en sentido vertical, las cámaras de aire estarán cerradas en cada cubierta.
+
+P: De acuerdo con la regla II-2/8.5 del Convenio SOLAS, el sistema de extracción de humo de los atrios debe poder extraer todo el humo acumulado en el espacio en un tiempo máximo de:
++ 10 minutos.
+- 5 minutos.
+- 15 minutos.
+- 30 minutos.
+E: Regla 8.5: el sistema se activa con la detección de humo y también puede controlarse manualmente.
+
+P: Según la regla II-2/9.2.3 del Convenio SOLAS, en los buques de carga el método IC de protección de los alojamientos consiste en:
++ Mamparos interiores incombustibles de clase "B" o "C", en general sin rociadores.
+- Un sistema automático de rociadores, sin restricciones en el tipo de mamparos.
+- Un sistema fijo de detección en todos los espacios, sin restricciones de mamparos.
+- Mamparos interiores de clase "A-0" y un sistema de rociadores en los pasillos.
+E: Regla 9.2.3.1.1.1. En los buques tanque se utiliza siempre el método IC (regla 9.2.4.1).
+
+P: De acuerdo con la tabla 9.7 de la regla II-2/9 del Convenio SOLAS, en un buque tanque el mamparo entre un espacio de categoría A para máquinas y los espacios de alojamiento será como mínimo de clase:
++ "A-60".
+- "A-0".
+- "A-15".
+- "B-15".
+E: Tabla 9.7 (regla 9.2.4): también A-60 entre los alojamientos y las cámaras de bombas de carga. Cuestión preguntada por el Tribunal en 2018.
+
+P: Según la regla II-2/9.2.4.2.5 del Convenio SOLAS, en los buques tanque los contornos exteriores de las superestructuras con alojamientos que den a la zona de carga se aislarán a la norma "A-60", y en las partes laterales hasta una distancia del mamparo límite de:
++ 3 m.
+- 5 m.
+- 2 m.
+- 10 m.
+E: Regla 9.2.4.2.5: en los laterales, el aislamiento llega hasta la cara inferior de la cubierta del puente de navegación.
+
+P: De acuerdo con la regla II-2/9.2.4.2.6 del Convenio SOLAS, las lumbreras de las cámaras de bombas de carga de los buques tanque:
++ Serán de acero, sin cristal y cerrables desde el exterior de la cámara.
+- Serán de cristal armado y cerrables desde el interior de la cámara.
+- Serán de aleación de aluminio, con cristal y cierre automático.
+- Serán de acero con cristal, cerrables desde la cámara de control.
+E: Regla 9.2.4.2.6 del capítulo II-2.
+
+P: Según la regla II-2/9.7 del Convenio SOLAS, en la redacción de la Resolución MSC.365(93), los conductos de ventilación serán de acero u otro material equivalente, salvo los fuelles flexibles cortos de los ventiladores que no excedan de:
++ 600 mm.
+- 900 mm.
+- 300 mm.
+- 2 m.
+E: Regla 9.7.1.1. Los conductos cortos de no más de 2 m y 0,02 m² de sección pueden ser de otro material incombustible con condiciones.
+
+P: De acuerdo con la regla II-2/9.7.3 del Convenio SOLAS, en la redacción de MSC.365(93), se instalarán válvulas de mariposa contraincendios automáticas en los conductos que atraviesen divisiones de clase "A" cuando su sección libre sea superior a:
++ 0,075 m².
+- 0,02 m².
+- 0,45 m².
+- 0,15 m².
+E: Regla 9.7.3.1.3: la válvula también podrá cerrarse a mano desde ambos lados de la división.
+
+P: Según la regla II-2/9.7.2.4 del Convenio SOLAS, en la redacción de MSC.365(93), los conductos de una cocina que atraviesen alojamientos, si su sección libre es superior a 0,45 m², serán de acero de un espesor mínimo de:
++ 5 mm.
+- 3 mm.
+- 4 mm.
+- 6 mm.
+E: Regla 9.7.2.4.1.1: 3 mm por debajo de 0,075 m², 4 mm entre 0,075 y 0,45 m² y 5 mm por encima de 0,45 m².
+
+P: De acuerdo con la regla II-2/10.2.1.4 del Convenio SOLAS, ¿dónde se instalan las válvulas de aislamiento que separan la sección del colector contraincendios del espacio de máquinas de la bomba principal?
++ En un lugar fácilmente accesible fuera de los espacios de máquinas.
+- Dentro del espacio de máquinas, junto a las bombas principales.
+- En el local de la bomba contraincendios de emergencia, junto a ella.
+- En el puente de navegación, como parte del panel de control de incendios.
+E: Regla 10.2.1.4.1: con ellas cerradas, las demás bocas pueden alimentarse desde otra bomba o la de emergencia. Cuestión preguntada por el Tribunal en 2020.
+
+P: Según la regla II-2/10.2.1.4 del Convenio SOLAS, en los buques tanque se instalarán válvulas de aislamiento en el colector contraincendios, en la cubierta de tanques, a intervalos de:
++ No más de 40 m.
+- No más de 30 m.
+- No más de 60 m.
+- No más de 20 m.
+E: Regla 10.2.1.4.4: también en el frente de la toldilla, en lugar protegido.
+
+P: De acuerdo con la regla II-2/10.2.1.6 del Convenio SOLAS, en un buque de pasaje de arqueo bruto igual o superior a 4 000, la presión mínima en todas las bocas contraincendios será de:
++ 0,40 N/mm².
+- 0,30 N/mm².
+- 0,27 N/mm².
+- 0,25 N/mm².
+E: Regla 10.2.1.6: pasaje 0,40 (≥ 4 000) y 0,30 (< 4 000); carga 0,27 (≥ 6 000) y 0,25 (< 6 000) N/mm².
+
+P: Según la regla II-2/10.2.1.6 del Convenio SOLAS, en un buque de carga de arqueo bruto inferior a 6 000, la presión mínima en todas las bocas contraincendios será de:
++ 0,25 N/mm².
+- 0,27 N/mm².
+- 0,30 N/mm².
+- 0,20 N/mm².
+E: Regla 10.2.1.6 del capítulo II-2.
+
+P: De acuerdo con la regla II-2/10.2.1.7 del Convenio SOLAS, llevarán al menos una conexión internacional a tierra los buques de arqueo bruto igual o superior a:
++ 500, con medios para usarla a ambos costados.
+- 1 000, con medios para usarla a ambos costados.
+- 500, con medios para usarla en una sola banda.
+- 300, con medios para usarla a cada costado.
+E: Regla 10.2.1.7 del capítulo II-2.
+
+P: Según la regla II-2/10.2.2.2 del Convenio SOLAS, un buque de pasaje de arqueo bruto igual o superior a 4 000 llevará bombas contraincendios de accionamiento independiente en número de:
++ Al menos tres.
+- Al menos dos.
+- Al menos cuatro.
+- Al menos una.
+E: Regla 10.2.2.2.1: tres si el arqueo es de 4 000 o más y dos si es inferior. Cuestión preguntada por el Tribunal en 2024.
+
+P: De acuerdo con la regla II-2/10.2.2.2 del Convenio SOLAS, un buque de carga de arqueo bruto igual o superior a 1 000 llevará bombas contraincendios de accionamiento independiente en número de:
++ Al menos dos.
+- Al menos tres.
+- Al menos una.
+- Al menos cuatro.
+E: Regla 10.2.2.2.2. Por debajo de 1 000: dos bombas motorizadas, una de ellas de accionamiento independiente. Cuestión preguntada por el Tribunal en 2021.
+
+P: Según la regla II-2/10.2.2.4 del Convenio SOLAS, en un buque de carga el caudal total de las bombas contraincendios principales no tiene que exceder de:
++ 180 m³/h.
+- 140 m³/h.
+- 250 m³/h.
+- 120 m³/h.
+E: Regla 10.2.2.4.1.2: al menos 4/3 del caudal de cada bomba de sentina independiente de un buque de pasaje de las mismas dimensiones, sin que haga falta superar 180 m³/h.
+
+P: De acuerdo con la regla II-2/10.2.2.4 del Convenio SOLAS, cada una de las bombas contraincendios principales tendrá una capacidad no inferior a:
++ 25 m³/h.
+- 15 m³/h.
+- 40 m³/h.
+- 10 m³/h.
+E: Regla 10.2.2.4.2: y no menos del 80 % del caudal total dividido por el número mínimo de bombas; podrá mantener al menos dos chorros.
+
+P: Según la regla II-2/10.2.3.1 del Convenio SOLAS, la longitud de las mangueras contraincendios en los espacios de máquinas estará entre:
++ 10 m y 15 m.
+- 10 m y 20 m.
+- 15 m y 25 m.
+- 5 m y 15 m.
+E: Regla 10.2.3.1.1: máximo de 20 m en otros espacios y cubiertas expuestas y de 25 m en cubiertas expuestas de buques de más de 30 m de manga.
+
+P: De acuerdo con la regla II-2/10.2.3.2 del Convenio SOLAS, un buque de carga de arqueo bruto igual o superior a 1 000 llevará mangueras contraincendios a razón de una por cada 30 m de eslora más una de respeto, y nunca menos de:
++ Cinco.
+- Tres.
+- Cuatro.
+- Seis.
+E: Regla 10.2.3.2.3.1: sin contar las de cámaras de máquinas o calderas; con mercancías peligrosas, tres más. En buques de menos de 1 000, nunca menos de tres.
+
+P: Según la regla II-2/10.2.3.3 del Convenio SOLAS, los diámetros normales de las lanzas contraincendios son:
++ 12 mm, 16 mm y 19 mm.
+- 10 mm, 15 mm y 20 mm.
+- 12 mm, 19 mm y 25 mm.
+- 16 mm, 19 mm y 22 mm.
+E: Regla 10.2.3.3.1. En alojamientos y espacios de servicio no hace falta superar 12 mm.
+
+P: De acuerdo con la regla II-2/10.3.2 del Convenio SOLAS, en los buques de arqueo bruto igual o superior a 1 000, el número de extintores portátiles de los alojamientos, servicios y puestos de control no será inferior a:
++ Cinco.
+- Tres.
+- Diez.
+- Ocho.
+E: Regla 10.3.2.1: uno de los extintores de cada espacio estará cerca de su entrada.
+
+P: Según la regla II-2/10.3.2.3 del Convenio SOLAS, en los espacios de alojamiento:
++ No habrá extintores a base de anhídrido carbónico.
+- Solo habrá extintores a base de anhídrido carbónico.
+- Habrá un extintor de espuma de 45 l por pasillo.
+- No habrá extintores de agua ni de espuma de ningún tipo.
+E: Regla 10.3.2.3 del capítulo II-2.
+
+P: De acuerdo con la regla II-2/10.3.3 del Convenio SOLAS, se proveerán cargas de respeto para los extintores recargables a bordo en esta proporción:
++ 100 % de los 10 primeros y 50 % del resto, hasta 60 en total.
+- 50 % de los 10 primeros y 100 % del resto, hasta 60 en total.
+- 100 % de todos los extintores, sin límite máximo de cargas.
+- 100 % de los 5 primeros y 50 % del resto, hasta 30 en total.
+E: Regla 10.3.3.1: si no se pueden recargar a bordo, se llevan extintores adicionales en la misma proporción.
+
+P: Según la regla II-2/10.4.1.3 del Convenio SOLAS, se prohíben los sistemas de extinción de incendios que utilicen:
++ Halones 1211, 1301 y 2402 y perfluorocarbonos.
+- Anhídrido carbónico en los espacios de máquinas.
+- Espuma de alta expansión en las cámaras de bombas.
+- Agua nebulizada en los alojamientos.
+E: Regla 10.4.1.3 del capítulo II-2.
+
+P: De acuerdo con la regla II-2/10.4.3 del Convenio SOLAS, el espacio de almacenamiento del agente extintor situado bajo cubierta dispondrá de ventilación mecánica que aspire de su parte inferior, dimensionada para:
++ 6 renovaciones de aire por hora.
+- 10 renovaciones de aire por hora.
+- 3 renovaciones de aire por hora.
+- 20 renovaciones de aire por hora.
+E: Regla 10.4.3: estará a popa del mamparo de colisión, sus puertas abrirán hacia fuera y se considera puesto de control a efectos de las tablas.
+
+P: Según la regla II-2/10.5.2 del Convenio SOLAS, en los espacios de máquinas con motores de combustión interna habrá extintores portátiles de espuma situados de modo que no haya que recorrer para llegar a ellos más de:
++ 10 m, con al menos dos en cada espacio.
+- 20 m, con al menos uno en cada espacio.
+- 10 m, con al menos uno en cada espacio.
+- 15 m, con al menos dos por espacio.
+E: Regla 10.5.2.2.2: además, extintores de espuma de 45 l y un dispositivo portátil lanzaespuma.
+
+P: De acuerdo con la regla II-2/10.5.6 del Convenio SOLAS, los sistemas fijos de extinción de aplicación local a base de agua se exigen en los espacios de categoría A para máquinas cuyo volumen sea superior a:
++ 500 m³.
+- 1 000 m³.
+- 300 m³.
+- 2 000 m³.
+E: Regla 10.5.6.2: en buques de pasaje de arqueo bruto igual o superior a 500 y de carga de 2 000 o más.
+
+P: Según la regla II-2/10.6.3 del Convenio SOLAS, un pañol de pinturas protegido por un sistema de anhídrido carbónico debe recibir un volumen mínimo de gas libre igual al siguiente porcentaje del volumen bruto del espacio:
++ 40 %.
+- 30 %.
+- 35 %.
+- 50 %.
+E: Regla 10.6.3.1.1: otras opciones son polvo seco de 0,5 kg/m³ o agua de 5 l/m²·min.
+
+P: De acuerdo con la regla II-2/10.7.1 del Convenio SOLAS, los espacios de carga de los buques de carga de arqueo bruto igual o superior a 2 000 (salvo los de carga rodada y para vehículos) estarán protegidos por:
++ Un sistema fijo de gas inerte o de CO₂, o uno equivalente.
+- Un sistema fijo de rociadores automáticos de agua dulce.
+- Un sistema de espuma de baja expansión en la cubierta.
+- Extintores portátiles de polvo seco en cada escotilla.
+E: Regla 10.7.1.3. Puede eximirse a los buques dedicados exclusivamente a minerales, carbón, grano, madera verde o cargas incombustibles (regla 10.7.1.4).
+
+P: Según la regla II-2/10.7.3 del Convenio SOLAS, en la redacción de MSC.365(93), un portacontenedores de 30 m de manga o más que apile cinco o más niveles en cubierta llevará como mínimo:
++ Cuatro cañones de agua portátiles y una lanza de agua nebulizada.
+- Dos cañones de agua portátiles y una lanza de agua nebulizada.
+- Cuatro cañones de agua fijos y dos lanzas de agua nebulizada.
+- Seis cañones de agua portátiles y ninguna lanza nebulizada.
+E: Reglas 10.7.3.1 y 10.7.3.2 (buques construidos desde el 1-1-2016): dos cañones si la manga es menor de 30 m y cuatro si es de 30 m o más.
+
+P: De acuerdo con la regla II-2/10.8 del Convenio SOLAS, los buques tanque de peso muerto igual o superior a 20 000 toneladas irán provistos de:
++ Un sistema fijo de extinción a base de espuma en cubierta.
+- Un sistema fijo de rociadores en todos los tanques de carga.
+- Un sistema de CO₂ para la inertización de los tanques.
+- Un sistema de polvo seco para toda la zona de la carga.
+E: Regla 10.8.1.1: la Administración puede aceptar otras instalaciones fijas equivalentes.
+
+P: Según la regla II-2/10.9 del Convenio SOLAS, si una cámara de bombas de carga se protege con anhídrido carbónico, en los mandos se colocará un aviso que indique que:
++ El sistema se usa solo para extinguir, no para inertizar.
+- El sistema se usa también para inertizar los tanques.
+- La descarga solo puede hacerse con la cámara ocupada.
+- El sistema debe probarse descargándolo cada mes.
+E: Regla 10.9.1.1.2: por el riesgo de ignición debido a la electricidad estática.
+
+P: De acuerdo con la regla II-2/10.10.2 del Convenio SOLAS, todo buque llevará como mínimo:
++ Dos equipos de bombero.
+- Un equipo de bombero.
+- Tres equipos de bombero.
+- Cuatro equipos de bombero.
+E: Regla 10.10.2.1. Los buques tanque llevan además otros dos (regla 10.10.2.3).
+
+P: Según la regla II-2/10.10.2 del Convenio SOLAS, en los buques de pasaje que transportan más de 36 pasajeros habrá, por cada zona vertical principal:
++ Dos equipos de bombero adicionales.
+- Un equipo de bombero adicional.
+- Tres equipos de bombero adicionales.
+- Cuatro equipos de bombero adicionales.
+E: Regla 10.10.2.2.1, con las excepciones de troncos de escalera y zonas de proa y popa sin ciertos espacios.
+
+P: De acuerdo con la regla II-2/10.10.4 del Convenio SOLAS, en la redacción de la Resolución MSC.338(91), los buques construidos el 1 de julio de 2014 o posteriormente llevarán para cada cuadrilla de lucha contra incendios:
++ Al menos dos radioteléfonos portátiles bidireccionales antideflagrantes.
+- Al menos un radioteléfono portátil bidireccional de cualquier tipo.
+- Al menos cuatro radioteléfonos portátiles con llamada selectiva.
+- Al menos dos radioteléfonos fijos instalados en el puesto de control.
+E: Regla 10.10.4: antideflagrantes o intrínsecamente seguros; los buques anteriores debían cumplir en el primer reconocimiento posterior al 1-7-2018.
+
+P: Según la regla II-2/10.10.2.5 del Convenio SOLAS, el número de cargas de repuesto de cada aparato respiratorio prescrito será, con carácter general, de:
++ Dos cargas de repuesto.
+- Una carga de repuesto.
+- Tres cargas de repuesto.
+- Cuatro cargas de repuesto.
+E: Regla 10.10.2.5: basta una si el buque (pasaje de no más de 36 pasajeros o carga) puede recargar las botellas a bordo con aire no contaminado.
+
+P: De acuerdo con la regla II-2/11.3 del Convenio SOLAS, el aislamiento de los componentes estructurales de aleación de aluminio debe impedir que la temperatura del alma supere la ambiente en más de:
++ 200 °C.
+- 140 °C.
+- 180 °C.
+- 250 °C.
+E: Regla 11.3.1: en los elementos que soportan zonas de botes y balsas y divisiones "A", el límite se mantiene durante una hora; en los de divisiones "B", media hora.
+
+P: Según la regla II-2/11.6.2 del Convenio SOLAS, las aberturas de los buques tanque para los pequeños escapes por variaciones térmicas estarán por encima de la cubierta de tanques de carga a una altura no inferior a:
++ 2 m, y a no menos de 5 m de las tomas de aire más próximas.
+- 6 m, y a no menos de 10 m de las tomas de aire más próximas.
+- 2 m, y a no menos de 10 m de las tomas de aire más próximas.
+- 1 m, y a no menos de 5 m de las tomas de aire cercanas.
+E: Regla 11.6.2: se busca la máxima dispersión de los vapores inflamables.
+
+P: De acuerdo con la regla II-2/11.4 del Convenio SOLAS, en los espacios de categoría A para máquinas, los techos y paredes de los guardacalores:
++ Serán de acero y estarán aislados según las tablas 9.5 y 9.7.
+- Podrán ser de aleación de aluminio sin aislamiento.
+- Serán de materiales incombustibles de clase "C" sin aislamiento.
+- Serán de acero sin aislamiento, por estar en contacto con el exterior.
+E: Regla 11.4.1. Las chapas del piso de los pasillos corrientes también serán de acero (regla 11.4.2).
