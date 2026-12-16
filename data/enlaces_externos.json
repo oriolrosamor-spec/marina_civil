@@ -151,5 +151,16 @@
   {"titulo": "Enmiendas de 2016 al Código SSCI (Resolución MSC.410(97))", "boe": "BOE-A-2021-3357", "alcance": "Capítulo 13: caso 2 del cálculo de las vías de evacuación", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-3357"},
   {"titulo": "Enmiendas de 2019 al Código SSCI (Resolución MSC.457(101))", "boe": "BOE-A-2023-21572", "alcance": "Capítulo 15: tuberías, conexión exterior e indicadores del gas inerte", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-21572"},
   {"titulo": "Enmiendas de 2021 al Código SSCI (Resolución MSC.484(103))", "boe": "BOE-A-2023-21574", "alcance": "Capítulo 9: módulos aisladores en sistemas identificables individualmente", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-21574"}
+ ],
+ "E032": [
+  {"titulo": "Enmiendas de 2000 al Convenio SOLAS (Resolución MSC.99(73)): nuevo capítulo II-2", "boe": "BOE-A-2002-24637", "alcance": "Texto del capítulo II-2, Partes D a G (reglas 12 a 20)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-24637"},
+  {"titulo": "Enmiendas de 2006 al Convenio SOLAS (Resolución MSC.216(82))", "boe": "BOE-A-2009-12852", "alcance": "Regla 13 (troncos y orientación) y nuevas reglas 21, 22 y 23", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-12852"},
+  {"titulo": "Enmiendas de 2008 al Convenio SOLAS (Resolución MSC.256(84))", "boe": "BOE-A-2009-20815", "alcance": "Reglas 19.4 y 20.6.1.4 y 20.6.1.5", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-20815"},
+  {"titulo": "Enmiendas de 2008 al Convenio SOLAS (Resolución MSC.269(85))", "boe": "BOE-A-2011-4883", "alcance": "Reglas 16 (Código IMSBC) y 19 (tabla 19.3, cantidades exceptuadas)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-4883"},
+  {"titulo": "Enmiendas de 2012 al Convenio SOLAS (Resolución MSC.338(91))", "boe": "BOE-A-2015-3651", "alcance": "Reglas 15.2.2.6 y 20.6.1", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3651"},
+  {"titulo": "Enmiendas de 2014 al Convenio SOLAS (Resolución MSC.365(93))", "boe": "BOE-A-2016-2404", "alcance": "Reglas 13.4, 16.3.3 y nueva regla 20-1", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-2404"},
+  {"titulo": "Enmiendas de 2015 al Convenio SOLAS (Resolución MSC.392(95))", "boe": "BOE-A-2017-4631", "alcance": "Regla 20.3.1.2 (ventilación)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-4631"},
+  {"titulo": "Enmiendas de 2016 a los capítulos II-2 y III del Convenio SOLAS (Resolución MSC.404(96))", "boe": "BOE-A-2020-16965", "alcance": "Reglas 3.57-3.58, 13.3.2.7 y 18", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-16965"},
+  {"titulo": "Enmiendas de 2017 al Convenio SOLAS (Resolución MSC.421(98))", "boe": "BOE-A-2021-975", "alcance": "Reglas 3.56, 20.2.1.2 y 20-1", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-975"}
  ]
 }
