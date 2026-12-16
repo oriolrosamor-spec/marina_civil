@@ -1,0 +1,389 @@
+# E023 · Registro Especial de Buques y Empresas Navieras (REBECA): TRLPEMM DA 16.ª y Ley 19/1994, Título VII
+# Fuentes: Real Decreto Legislativo 2/2011, disposición adicional decimosexta (BOE-A-2011-16467); Ley 19/1994, de 6 de julio, texto consolidado, arts. 73 a 79 (BOE-A-1994-15794).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: incompatibilidad con el Registro de Buques y Empresas Navieras (2020 y 2022), competencia de la Administración central (2021) y exclusión de los buques pesqueros (2025).
+
+P: Conforme al Texto Refundido de la Ley de Puertos del Estado y de la Marina Mercante, aprobado por Real Decreto Legislativo 2/2011, de 5 de septiembre, la inscripción de un buque en el Registro Especial de Buques y Empresas Navieras:
++ Es incompatible con su alta en el Registro de Buques y Empresas Navieras.
+- Es compatible con su alta en el Registro de Buques y Empresas Navieras.
+- Exige mantener su alta en el registro de la Comunidad Autónoma de Canarias.
+- Es compatible con su inscripción en un registro de otro Estado no comunitario.
+E: DA 16.ª.3.a): la inscripción en el Registro Especial supone la baja simultánea, en su caso, en el Registro de Buques y Empresas Navieras (preguntado en 2020 y 2022).
+
+P: Conforme al TRLPEMM (RDL 2/2011), el Registro Especial de Buques y Empresas Navieras es competencia:
++ De la Administración central.
+- De la Comunidad Autónoma de Canarias.
+- De los Cabildos Insulares de Canarias.
+- De las Autoridades Portuarias canarias.
+E: DA 16.ª.2: oficinas adscritas al Ministerio, que concede la inscripción y la baja (preguntado en 2021).
+
+P: Conforme al TRLPEMM (RDL 2/2011), en el Registro Especial de Buques y Empresas Navieras NO pueden inscribirse:
++ Buques pesqueros.
+- Buques de pasaje.
+- Buques en construcción.
+- Buques de titularidad pública.
+E: DA 16.ª.4.b).1.º: todo buque civil con propósito mercantil, excluidos los dedicados a la pesca (preguntado en 2025).
+
+P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, el Registro Especial de Buques y Empresas Navieras estará situado:
++ En el territorio de la Comunidad Autónoma de Canarias.
+- En la sede de la Dirección General de la Marina Mercante.
+- En el territorio de la Comunidad Autónoma de Illes Balears.
+- En cada una de las Capitanías Marítimas de primera categoría.
+E: DA 16.ª.1.b).
+
+P: Según la disposición adicional decimosexta del TRLPEMM, el Registro Especial de Buques y Empresas Navieras es un registro:
++ Público y de carácter administrativo.
+- Reservado y de carácter administrativo.
+- Público y de carácter mercantil.
+- Privado y gestionado por las navieras.
+E: DA 16.ª.1.c).
+
+P: Conforme a la disposición adicional decimosexta del TRLPEMM, la gestión y administración del Registro Especial se realiza a través de:
++ Dos oficinas, en Las Palmas de Gran Canaria y en Santa Cruz de Tenerife, incardinadas en las Capitanías Marítimas.
+- Una única oficina en Madrid, adscrita a la Dirección General de la Marina Mercante y con delegación permanente en Canarias.
+- Siete oficinas, una por cada isla, adscritas a los Cabildos Insulares y coordinadas por el Gobierno canario.
+- Dos oficinas, en Las Palmas de Gran Canaria y en Santa Cruz de Tenerife, adscritas a las Autoridades Portuarias.
+E: DA 16.ª.2.a).
+
+P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, el Ministerio competente en materia de marina mercante tendrá en todo caso la competencia para:
++ Conceder la inscripción y la baja, determinar las características de la dotación y realizar las inspecciones.
+- Conceder la inscripción, aunque la baja y las inspecciones de los buques corresponden a la Comunidad Autónoma de Canarias.
+- Fijar los incentivos fiscales del Registro, aunque la inscripción corresponde a la Comunidad Autónoma.
+- Aprobar los convenios colectivos de las tripulaciones, aunque la inscripción la conceden los Cabildos.
+E: DA 16.ª.2.b).
+
+P: Según la disposición adicional decimosexta del TRLPEMM, la patente de navegación de los buques inscritos en el Registro Especial:
++ Es otorgada por el Ministro y expedida por el Director General de la Marina Mercante.
+- Es otorgada por el Gobierno de Canarias y expedida por el Capitán Marítimo de Las Palmas.
+- Es otorgada y expedida por la oficina de gestión del Registro Especial en la que se inscriba el buque.
+- Es otorgada por el Director General y expedida por el Capitán Marítimo de Santa Cruz de Tenerife.
+E: DA 16.ª.3.b).
+
+P: Conforme a la disposición adicional decimosexta del TRLPEMM, la patente de navegación de los buques inscritos en el Registro Especial:
++ Habilita a los buques para navegar bajo pabellón español y legitima a sus capitanes.
+- Habilita a los buques para navegar bajo un pabellón especial de la Comunidad Autónoma.
+- Habilita a los buques para navegar solo entre las islas y entre estas y la península.
+- Habilita a los buques para navegar bajo pabellón español, pero no legitima a sus capitanes.
+E: DA 16.ª.3.c).
+
+P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, para el abanderamiento provisional en España de buques de pabellón extranjero de empresas navieras inscritas en el Registro Especial:
++ No se les exigirá la presentación del certificado de baja en el registro de bandera de procedencia.
+- Se les exigirá siempre el certificado de baja en el registro de procedencia, visado por el Cónsul español.
+- Se les exigirá la baja en el registro de procedencia, salvo que se trate de un Estado de la Unión Europea.
+- No se permite el abanderamiento provisional de buques extranjeros en el Registro Especial de Canarias.
+E: DA 16.ª.3.d).
+
+P: Según la disposición adicional decimosexta del TRLPEMM, podrán solicitar su inscripción en el Registro Especial las empresas navieras que:
++ Tengan en Canarias su centro efectivo de control o un establecimiento o representación permanente allí.
+- Tengan su domicilio social en Canarias y la mayoría de su capital en manos de residentes en Canarias.
+- Tengan su domicilio social en cualquier Estado miembro de la Unión, sin necesidad de presencia en Canarias.
+- Tengan en Canarias al menos la mitad de su plantilla y su centro de mantenimiento de buques.
+E: DA 16.ª.4.a).
+
+P: Conforme a la disposición adicional decimosexta del TRLPEMM, para la inscripción de las empresas navieras en el Registro Especial será necesaria únicamente:
++ La aportación del certificado del Registro Mercantil en el que el objeto social incluya la explotación de buques mercantes.
+- La aportación de un aval bancario equivalente al valor de los buques que la empresa pretenda inscribir en el registro.
+- La autorización previa del Gobierno de Canarias y el certificado de estar al corriente de todas sus obligaciones tributarias.
+- La aportación de las cuentas anuales de los tres últimos ejercicios auditadas por un auditor inscrito en Canarias.
+E: DA 16.ª.4.a), segundo párrafo.
+
+P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, ¿pueden solicitar la inscripción en el Registro Especial los organismos públicos o la Administración pública?
++ Sí, si son titulares o poseedores de buques civiles y lo acreditan con certificación del órgano competente.
+- No, porque el Registro Especial está reservado a las empresas navieras privadas con ánimo de lucro.
+- Sí, pero solo los organismos dependientes de la Comunidad Autónoma de Canarias o de sus Cabildos.
+- No, porque los buques de titularidad pública deben inscribirse siempre en la lista octava del registro ordinario.
+E: DA 16.ª.4.a), tercer párrafo.
+
+P: Según la disposición adicional decimosexta del TRLPEMM, el tamaño mínimo de los buques que pueden inscribirse en el Registro Especial es:
++ 100 GT.
+- 500 GT.
+- 20 GT.
+- 300 GT.
+E: DA 16.ª.4.b).2.º.
+
+P: Conforme a la disposición adicional decimosexta del TRLPEMM, en cuanto al tipo de buque, pueden inscribirse en el Registro Especial:
++ Todo buque civil apto para la navegación con propósito mercantil, construido o en construcción, excepto los pesqueros.
+- Únicamente los buques de pasaje y de carga ya construidos que realicen viajes internacionales de forma habitual y regular.
+- Todo buque civil apto para la navegación, incluidos los pesqueros, siempre que realicen viajes internacionales.
+- Únicamente los buques de carga de construcción nacional y que presten servicios regulares con Canarias.
+E: DA 16.ª.4.b).1.º.
+
+P: Según la disposición adicional decimosexta del TRLPEMM, ¿pueden inscribirse en el Registro Especial los buques civiles de titularidad o posesión pública?
++ Sí, si desempeñan funciones que podrían tener propósito mercantil si pertenecieran al sector privado.
+- No, en ningún caso, porque el Registro Especial solo admite buques de titularidad privada.
+- Sí, pero únicamente si están destinados a la lucha contra la contaminación marina.
+- No, salvo que hayan sido construidos en astilleros situados en Canarias.
+E: DA 16.ª.4.b).1.º.
+
+P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, en cuanto al título de posesión, las empresas navieras habrán de:
++ Ser propietarias o arrendatarias financieras de los buques, o poseerlos a casco desnudo u otro título con control de la gestión náutica y comercial.
+- Ser propietarias de los buques en pleno dominio y libres de cargas, sin que se admita ninguna forma de arrendamiento.
+- Tener los buques fletados por tiempo o por viaje, con independencia de quien ostente la gestión náutica del buque.
+- Ser propietarias de al menos la mitad de los buques que inscriban, pudiendo fletar por tiempo los restantes.
+E: DA 16.ª.4.b).3.º.
+
+P: Conforme a la disposición adicional decimosexta del TRLPEMM, los buques procedentes de otros registros que se pretendan inscribir en el Registro Especial:
++ Deben justificar el cumplimiento de las normas de seguridad y pueden ser inspeccionados antes de su inscripción.
+- Quedan exentos de toda inspección si sus certificados han sido expedidos por una sociedad de clasificación reconocida.
+- Deben someterse siempre a una prueba de estabilidad y a una varada antes de inscribirse en el Registro.
+- Solo pueden inscribirse si tienen una antigüedad inferior a quince años desde la puesta de la quilla.
+E: DA 16.ª.4.b).4.º.
+
+P: Según la disposición adicional decimosexta del TRLPEMM, con carácter previo a la matriculación en el Registro Especial de un buque importado sujeto a esta formalidad, el titular deberá aportar:
++ El justificante que acredite el pago de los tributos de aduanas.
+- El certificado de clasificación expedido por una organización reconocida.
+- El acta de las pruebas oficiales realizadas en un puerto canario.
+- La conformidad de la Comunidad Autónoma de Canarias.
+E: DA 16.ª.4.c).
+
+P: De acuerdo con el apartado 5 de la disposición adicional decimosexta del TRLPEMM, se podrán inscribir en el Registro Especial los buques de las empresas navieras que cumplan los requisitos de inscripción y:
++ La normativa comunitaria en materia de ayudas de Estado al transporte marítimo.
+- La normativa comunitaria sobre cabotaje marítimo en los tráficos con las islas.
+- La normativa autonómica canaria sobre transporte marítimo interinsular.
+- La normativa comunitaria sobre la libre prestación de servicios portuarios.
+E: DA 16.ª.5.
+
+P: Conforme a la disposición adicional decimosexta del TRLPEMM, el capitán y el primer oficial de los buques inscritos en el Registro Especial deberán tener:
++ La nacionalidad de un Estado de la UE o del EEE, salvo que la Administración exija la española.
+- En todo caso la nacionalidad española, por ejercer a bordo prerrogativas de poder público.
+- La nacionalidad de cualquier Estado que sea parte en el Convenio STCW, sin ninguna otra limitación.
+- La residencia legal en Canarias, cualquiera que sea su nacionalidad de origen.
+E: DA 16.ª.6.a).
+
+P: Según la disposición adicional decimosexta del TRLPEMM, la Administración marítima puede exigir que el capitán y el primer oficial de un buque del Registro Especial sean de nacionalidad española cuando:
++ Sus empleos impliquen el ejercicio efectivo y habitual de prerrogativas de poder público no muy reducidas.
+- El buque realice servicios regulares entre las Islas Canarias y el resto del territorio nacional.
+- El buque transporte mercancías peligrosas o más de doce pasajeros en viajes internacionales.
+- La empresa naviera tenga su centro efectivo de control fuera de la Unión Europea o del EEE.
+E: DA 16.ª.6.a), primer párrafo.
+
+P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, el resto de la dotación de los buques inscritos en el Registro Especial deberá ser de nacionalidad española o de otro Estado de la UE o del EEE al menos en:
++ Su 50 por ciento.
+- Su 25 por ciento.
+- Su 75 por ciento.
+- Su 100 por ciento.
+E: DA 16.ª.6.a), segundo párrafo.
+
+P: Conforme a la disposición adicional decimosexta del TRLPEMM, el Ministerio puede autorizar el empleo de tripulantes no nacionales de la UE o del EEE en proporción superior a la general cuando:
++ No haya disponibilidad de tripulantes de la UE o del EEE, o medien razones de viabilidad económica del servicio.
+- Lo solicite la empresa naviera, sin necesidad de justificación, por tratarse de un registro especial.
+- El buque navegue exclusivamente fuera de las aguas de la Unión Europea durante todo el año natural.
+- Los tripulantes acrediten residencia en Canarias durante al menos los dos años anteriores al embarque.
+E: DA 16.ª.6.a), tercer párrafo, siempre que quede garantizada la seguridad del buque y de la navegación.
+
+P: Según la disposición adicional decimosexta del TRLPEMM, la tripulación mínima de los buques inscritos en el Registro Especial la fija el Ministerio:
++ A instancia de la naviera y antes de formalizar la matrícula, según el tipo de buque, su automatización y su tráfico.
+- De oficio y después de formalizar la matrícula, según el número de pasajeros y el arqueo bruto del buque.
+- A propuesta de los sindicatos del sector y después de la primera inspección del buque en puerto canario.
+- A instancia del capitán y en cada despacho del buque, según la duración del viaje previsto en cada caso.
+E: DA 16.ª.6.b).
+
+P: Conforme a la disposición adicional decimosexta del TRLPEMM, al fijar la tripulación mínima de los buques del Registro Especial se tendrá en cuenta:
++ La posible polivalencia funcional de las tripulaciones derivada de su adecuada cualificación.
+- El número de tripulantes españoles disponibles en las listas de la Capitanía Marítima.
+- El convenio colectivo vigente en la empresa naviera en la fecha de la solicitud.
+- La tripulación que el buque llevaba en el registro de procedencia, sin modificarla.
+E: DA 16.ª.6.b), segundo párrafo, junto con las homologaciones profesionales necesarias.
+
+P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, las condiciones laborales y de Seguridad Social de los trabajadores no nacionales españoles a bordo de buques del Registro Especial se regularán por:
++ La legislación a la que libremente se sometan las partes, siempre que respete la normativa de la OIT.
+- La legislación española en todo caso, por tratarse de buques de pabellón español.
+- La legislación del Estado de residencia del trabajador, sin que quepa pacto en contrario.
+- La legislación del Estado en el que la empresa naviera tenga su centro efectivo de control.
+E: DA 16.ª.7. En defecto de sometimiento expreso, se aplica la normativa laboral y de Seguridad Social española.
+
+P: Según la disposición adicional decimosexta del TRLPEMM, en materia de jornada laboral y descansos los buques inscritos en el Registro Especial se rigen por el Estatuto de los Trabajadores y el RD 1561/1995, con excepción de:
++ El apartado 2 del artículo 35 del Estatuto de los Trabajadores, que no será de aplicación.
+- El artículo 34 del Estatuto de los Trabajadores, sobre la duración de la jornada ordinaria.
+- El artículo 17 del RD 1561/1995, sobre los turnos de guardia en la marina mercante.
+- El artículo 38 del Estatuto de los Trabajadores, sobre las vacaciones anuales retribuidas.
+E: DA 16.ª.8. El art. 35.2 del ET limita el número de horas extraordinarias.
+
+P: Conforme al artículo 73 de la Ley 19/1994, de 6 de julio, de modificación del Régimen Económico y Fiscal de Canarias, los tripulantes y las empresas de buques adscritos a servicios regulares entre las Islas Canarias, mientras no puedan inscribirse en el Registro Especial:
++ Pueden disfrutar de determinadas exenciones fiscales y de la bonificación en las cotizaciones sociales.
+- No pueden disfrutar de ningún beneficio fiscal hasta que se inscriban en el Registro Especial.
+- Pueden disfrutar de los beneficios fiscales, pero nunca de la bonificación en las cotizaciones sociales.
+- Quedan obligados a inscribirse en un registro de otro Estado de la Unión para obtener los beneficios.
+E: Art. 73.2: exenciones en ITP-AJD e IRPF/IRNR, bonificación en el Impuesto sobre Sociedades y en las cotizaciones a la Seguridad Social.
+
+P: Según el artículo 73.3 de la Ley 19/1994, los buques de empresas navieras inscritas en el Registro Especial que estén registrados en otro Estado miembro de la UE o del EEE:
++ Se consideran inscritos en el Registro Especial a efectos de los incentivos, si cumplen los mismos requisitos.
+- No pueden beneficiarse de ningún incentivo, porque solo se aplican a buques de pabellón español.
+- Se consideran inscritos en el Registro Especial solo a efectos de la bonificación en las cotizaciones sociales.
+- Deben inscribirse también en el Registro Especial, manteniendo simultáneamente su registro extranjero.
+E: Art. 73.3.
+
+P: De acuerdo con el artículo 73 bis de la Ley 19/1994, para aplicar los incentivos del Registro Especial a buques destinados a la actividad de remolque será necesario que:
++ Más del 50 por ciento de la actividad realizada en el periodo impositivo sea de transporte marítimo.
+- Más del 75 por ciento de la actividad realizada en el periodo impositivo se preste en puertos canarios.
+- La totalidad de la actividad del periodo impositivo sea de remolque de altura fuera de aguas portuarias.
+- Más del 25 por ciento de la actividad realizada en el periodo impositivo sea de salvamento marítimo.
+E: Art. 73 bis.1.c). Para el dragado, más del 50 % de transporte y depósito en el fondo del mar de materiales extraídos.
+
+P: Según el artículo 73 bis de la Ley 19/1994, el régimen de incentivos del Registro Especial podrá aplicarse a los buques tomados en fletamento siempre que la suma de su tonelaje neto no supere:
++ El 75 por ciento del total de la flota de la entidad o, en su caso, del grupo de sociedades.
+- El 50 por ciento del total de la flota de la entidad o, en su caso, del grupo de sociedades al que pertenezca.
+- El 25 por ciento del total de la flota de la entidad o, en su caso, del grupo de sociedades.
+- El 90 por ciento del total de la flota de la entidad o, en su caso, del grupo de sociedades.
+E: Art. 73 bis.3.
+
+P: Conforme al artículo 73 bis de la Ley 19/1994, el importe de los incentivos fiscales del Registro Especial, junto con las demás ayudas al transporte marítimo de la entidad:
++ No podrá superar el límite previsto en las Directrices comunitarias sobre ayudas de Estado al transporte marítimo.
+- No podrá superar el 50 por ciento de la cuota del Impuesto sobre Sociedades del ejercicio correspondiente.
+- No tiene límite alguno, por tratarse de un régimen derivado del Estatuto de Autonomía de Canarias.
+- No podrá superar el importe de las cotizaciones sociales satisfechas por la entidad en el ejercicio.
+E: Art. 73 bis.2.
+
+P: De acuerdo con el artículo 73 bis de la Ley 19/1994, los buques acogidos a los incentivos deberán estar destinados a actividades de:
++ Transporte de mercancías, pasajeros, salvamento y otros servicios prestados necesariamente en el mar.
+- Pesca de altura, acuicultura en mar abierto y transporte de productos pesqueros congelados.
+- Recreo con fines lucrativos, transporte de mercancías y servicios portuarios de practicaje.
+- Investigación oceanográfica, transporte de pasajeros y extracción de hidrocarburos del subsuelo.
+E: Art. 73 bis.1.b).
+
+P: Según el artículo 74 de la Ley 19/1994, los actos y contratos realizados sobre los buques inscritos en el Registro Especial sujetos al Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados:
++ Quedarán exentos de tributación por dicho impuesto.
+- Tributarán al 50 por ciento del tipo general del impuesto.
+- Tendrán una bonificación del 90 por ciento de la cuota.
+- Tributarán al tipo reducido del Impuesto General Indirecto Canario.
+E: Art. 74.
+
+P: Conforme al artículo 75 de la Ley 19/1994, para los tripulantes de buques inscritos en el Registro Especial contribuyentes del IRPF tendrá la consideración de renta exenta:
++ El 50 por 100 de los rendimientos del trabajo devengados navegando en buques inscritos.
+- El 90 por 100 de los rendimientos del trabajo devengados navegando en buques inscritos.
+- La totalidad de los rendimientos del trabajo devengados en buques inscritos en el Registro.
+- El 25 por 100 de los rendimientos del trabajo devengados en cualquier buque de pabellón español.
+E: Art. 75.1. Lo mismo para los contribuyentes del IRNR (art. 75.2).
+
+P: De acuerdo con el artículo 75.3 de la Ley 19/1994, cuando se trate de buques adscritos a servicios regulares de pasajeros entre puertos de la Unión Europea, la exención en el IRPF y en el IRNR:
++ Solo se aplica a los tripulantes nacionales de un Estado miembro de la UE o del EEE.
+- Se aplica a todos los tripulantes, cualquiera que sea su nacionalidad o su residencia fiscal.
+- No se aplica en ningún caso, porque solo beneficia a los buques de carga.
+- Solo se aplica a los tripulantes que tengan su residencia fiscal en Canarias.
+E: Art. 75.3.
+
+P: Según el artículo 76 de la Ley 19/1994, se bonificará la porción de la cuota del Impuesto sobre Sociedades que corresponda a la base imponible procedente de la explotación de buques inscritos en el Registro Especial en un:
++ 90 por 100.
+- 50 por 100.
+- 75 por 100.
+- 100 por 100.
+E: Art. 76.2. También para los buques de otro registro de la UE o del EEE.
+
+P: Conforme al artículo 76.4 de la Ley 19/1994, las bases imponibles negativas derivadas de las actividades que dan derecho al régimen del Registro Especial:
++ No podrán compensarse con bases positivas del resto de actividades de la entidad, ni del ejercicio ni posteriores.
+- Podrán compensarse con bases positivas del resto de actividades de la entidad en los cuatro ejercicios siguientes a su generación.
+- Podrán compensarse con bases positivas del resto de actividades de la entidad solo en el mismo ejercicio.
+- Darán derecho a una deducción en la cuota equivalente al 90 por ciento de su importe en el ejercicio siguiente.
+E: Art. 76.4.
+
+P: De acuerdo con el artículo 76.3 de la Ley 19/1994, cuando la base imponible procedente de actividades estrechamente relacionadas con el transporte marítimo supere la de las actividades que dan derecho al régimen especial:
++ La cuota correspondiente a dicho exceso no podrá ser objeto de bonificación.
+- La totalidad de la cuota del ejercicio pierde el derecho a la bonificación.
+- El exceso se bonificará en un 50 por ciento en lugar del 90 por ciento.
+- El exceso podrá bonificarse en los ejercicios siguientes sin límite temporal.
+E: Art. 76.3. La limitación se aplica buque a buque.
+
+P: Según el artículo 77 de la Ley 19/1994, la bonificación del Impuesto sobre Sociedades del artículo 76 NO se aplica a:
++ Las empresas navieras constituidas como entidades ZEC, que tienen su propio régimen.
+- Las empresas navieras con centro efectivo de control fuera de la Unión Europea.
+- Las empresas navieras que exploten buques de pasaje en servicios regulares.
+- Las empresas navieras que tengan buques tomados en fletamento por tiempo.
+E: Art. 77: gozan del régimen de la Zona Especial Canaria.
+
+P: Conforme al artículo 77 bis de la Ley 19/1994, la primera matriculación definitiva de embarcaciones en el Registro Especial de Buques y Empresas Navieras:
++ No estará sujeta al Impuesto Especial sobre Determinados Medios de Transporte.
+- Estará exenta del Impuesto General Indirecto Canario, pero no del Impuesto Especial.
+- Tendrá una bonificación del 50 por ciento en el Impuesto Especial sobre Determinados Medios de Transporte.
+- Estará sujeta al Impuesto Especial al tipo reducido aplicable a las embarcaciones de recreo.
+E: Art. 77 bis.
+
+P: De acuerdo con el artículo 78 de la Ley 19/1994, para los tripulantes de los buques inscritos en el Registro Especial se establece una bonificación en la cuota empresarial a la Seguridad Social del:
++ 90 por ciento.
+- 50 por ciento.
+- 75 por ciento.
+- 100 por ciento.
+E: Art. 78.1.
+
+P: Según el artículo 78 de la Ley 19/1994, la bonificación en las cotizaciones a la Seguridad Social de los tripulantes de buques inscritos en el Registro Especial:
++ Afecta a todos los conceptos de la cotización y se financia mediante aportación del Estado.
+- Afecta solo a la contingencia de desempleo y se financia con cargo al Gobierno de Canarias.
+- Afecta solo a las contingencias comunes y se financia con cargo a las propias empresas navieras.
+- Afecta a la cuota del trabajador y se financia con cargo al Instituto Social de la Marina.
+E: Art. 78.2 y 3.
+
+P: Conforme al artículo 78 de la Ley 19/1994, cuando se trate de buques adscritos a servicios regulares de pasajeros entre puertos de la Unión Europea, la bonificación en las cotizaciones a la Seguridad Social:
++ Solo se aplica a los tripulantes nacionales de un Estado miembro de la UE o del EEE.
+- Se aplica a todos los tripulantes, cualquiera que sea su nacionalidad de origen o residencia.
+- Se reduce al 50 por ciento para los tripulantes nacionales de terceros Estados.
+- No se aplica en ningún caso, porque solo beneficia a los buques de carga.
+E: Art. 78.1, segundo párrafo.
+
+P: Según el artículo 79 de la Ley 19/1994, los porcentajes de bonificación recogidos en los artículos 75.2 y 76.2 podrán modificarse:
++ Anualmente, en las correspondientes leyes de Presupuestos Generales del Estado.
+- Por orden del Ministerio de Hacienda, previo informe del Gobierno de Canarias.
+- Por real decreto del Consejo de Ministros, a propuesta del Ministerio de Transportes.
+- Por acuerdo del Parlamento de Canarias, conforme al Estatuto de Autonomía.
+E: Art. 79.
+
+P: Conforme al Título VII de la Ley 19/1994, ¿cuál de los siguientes incentivos NO corresponde al Registro Especial de Buques y Empresas Navieras?
++ La exención total del IRPF de los rendimientos del trabajo de los tripulantes.
+- La exención del ITP-AJD de los actos y contratos sobre buques inscritos.
+- La bonificación del 90 % de la cuota empresarial a la Seguridad Social.
+- La bonificación del 90 % de la cuota del Impuesto sobre Sociedades.
+E: La exención en el IRPF es del 50 % de los rendimientos (art. 75.1), no total.
+
+P: De acuerdo con el artículo 73 bis de la Ley 19/1994, la condición de mantener el porcentaje medio de tonelaje neto registrado en España o en otro Estado de la UE o del EEE no se aplicará cuando dicho porcentaje sea al menos del:
++ 60 por ciento.
+- 50 por ciento.
+- 75 por ciento.
+- 90 por ciento.
+E: Art. 73 bis.4, segundo párrafo. En otro caso, el porcentaje medio debe mantenerse durante los 3 años posteriores.
+
+P: Según el Título VII de la Ley 19/1994, de modificación del Régimen Económico y Fiscal de Canarias, ¿cuál es el contenido de dicho título?
++ El Registro Especial de Buques y Empresas Navieras y sus incentivos fiscales y de Seguridad Social.
+- La Zona Especial Canaria y el régimen de las entidades ZEC dedicadas a actividades marítimas.
+- El Impuesto General Indirecto Canario aplicable a las entregas de buques y embarcaciones.
+- Las ayudas al transporte marítimo de mercancías entre las islas y la península ibérica.
+E: Título VII: arts. 73 a 79.
+
+P: Conforme a la disposición adicional decimosexta del TRLPEMM, ¿qué efecto tiene la inscripción de un buque en el Registro Especial respecto del Registro de Buques y Empresas Navieras?
++ Supone la baja simultánea, en su caso, en el Registro de Buques y Empresas Navieras.
+- Supone la inscripción simultánea en ambos registros mientras el buque navegue por Canarias.
+- Exige la previa baja del buque en el Registro Mercantil de la provincia de matrícula.
+- Supone su anotación provisional en la lista novena del Registro de Matrícula de Buques.
+E: DA 16.ª.3.a).
+
+P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, ¿qué órgano otorga la patente de navegación a los buques inscritos en el Registro Especial?
++ El Ministro competente en materia de marina mercante.
+- El Presidente del Gobierno de Canarias.
+- El Capitán Marítimo de Las Palmas o de Santa Cruz de Tenerife.
+- El Director de la oficina de gestión del Registro.
+E: DA 16.ª.3.b). La expide el Director General de la Marina Mercante.
+
+P: Según la disposición adicional decimosexta del TRLPEMM, un buque civil de pasaje de 80 GT con propósito mercantil:
++ No puede inscribirse en el Registro Especial, porque no alcanza el tamaño mínimo de 100 GT.
+- Puede inscribirse en el Registro Especial, porque los buques de pasaje no tienen tamaño mínimo.
+- Puede inscribirse si realiza servicios regulares entre islas, aunque no alcance el tamaño mínimo.
+- No puede inscribirse, porque solo se admiten buques de carga de más de 500 GT en el Registro.
+E: DA 16.ª.4.b).2.º.
+
+P: Conforme a la disposición adicional decimosexta del TRLPEMM, ¿puede inscribirse en el Registro Especial un buque en construcción?
++ Sí, porque pueden inscribirse los buques ya construidos o en construcción.
+- No, porque solo se admiten los buques que hayan superado las pruebas oficiales.
+- Sí, pero solo si se construye en un astillero situado en Canarias.
+- No, porque primero debe inscribirse en la lista novena del registro ordinario.
+E: DA 16.ª.4.b).1.º.
+
+P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, una naviera con centro efectivo de control en Bilbao puede inscribirse en el Registro Especial si:
++ Cuenta con un establecimiento o representación permanente en Canarias para ejercer sus derechos y obligaciones.
+- Traslada su domicilio social a Canarias y nombra un consejero residente en alguna de las islas Canarias.
+- Inscribe al menos la mitad de su flota en el Registro Especial y mantiene el resto en el registro ordinario español.
+- Obtiene la autorización del Gobierno de Canarias y del Gobierno Vasco para operar desde ambos territorios.
+E: DA 16.ª.4.a).
+
+P: Según el artículo 73 bis de la Ley 19/1994, para aplicar los incentivos del Registro Especial la entidad deberá:
++ Disponer de los registros contables necesarios para determinar los ingresos y gastos de las actividades acogidas.
+- Tener su domicilio fiscal en Canarias y presentar las declaraciones tributarias ante la Agencia Tributaria Canaria.
+- Mantener una plantilla de tierra en Canarias de al menos cinco trabajadores durante todo el ejercicio.
+- Destinar un porcentaje de los beneficios obtenidos a la Reserva para Inversiones en Canarias.
+E: Art. 73 bis.1.a), junto con los activos afectos.

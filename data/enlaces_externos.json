@@ -76,5 +76,9 @@
  "E022": [
   {"titulo": "Real Decreto 1027/1989, de 28 de julio, sobre abanderamiento, matriculación de buques y registro marítimo", "boe": "BOE-A-1989-19704", "alcance": "Texto consolidado: listas, registros, patente de navegación y procedimiento", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-19704"},
   {"titulo": "Real Decreto 2335/1980, de 10 de octubre, uso de la Bandera de España y otras banderas y enseñas a bordo de los buques nacionales", "boe": "BOE-A-1980-23701", "alcance": "Texto completo (5 artículos)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1980-23701"}
+ ],
+ "E023": [
+  {"titulo": "Real Decreto Legislativo 2/2011, de 5 de septiembre, texto refundido de la Ley de Puertos del Estado y de la Marina Mercante", "boe": "BOE-A-2011-16467", "alcance": "Disposición adicional decimosexta (Registro Especial de Buques y Empresas Navieras)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467#dadecimosexta"},
+  {"titulo": "Ley 19/1994, de 6 de julio, de modificación del Régimen Económico y Fiscal de Canarias", "boe": "BOE-A-1994-15794", "alcance": "Título VII, arts. 73 a 79 (incentivos fiscales y de Seguridad Social del REBECA)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-15794#tvii"}
  ]
 }
