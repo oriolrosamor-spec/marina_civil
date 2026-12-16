@@ -198,5 +198,20 @@
  ],
  "E035": [
   {"titulo": "Enmiendas al SOLAS (Resolución MSC.496(105)): nuevo capítulo IV, Radiocomunicaciones", "boe": "BOE-A-2024-5063", "alcance": "Texto vigente del capítulo IV desde el 1-1-2024", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5063"}
+ ],
+ "E036": [
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.99(73)): nuevo capítulo V, Seguridad de la navegación", "boe": "BOE-A-2002-24637", "alcance": "Texto base del capítulo V vigente desde el 1-7-2002", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-24637"},
+  {"titulo": "Enmiendas al SOLAS (Conferencia de 2002): SIA en todo momento (regla V/19)", "boe": "BOE-A-2004-7267", "alcance": "Regla V/19.2.4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-7267"},
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.123(75)): Manual IAMSAR (regla V/21)", "boe": "BOE-A-2004-16358", "alcance": "Regla V/21", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-16358"},
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.142(77)): eslora, visibilidad e informe diario", "boe": "BOE-A-2007-2478", "alcance": "Reglas V/2, V/22 y V/28", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-2478"},
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.153(78)): situaciones de socorro y facultades del capitán", "boe": "BOE-A-2007-2588", "alcance": "Reglas V/2, V/33 y V/34-1", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-2588"},
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.170(79)): RDT-S en buques de carga existentes", "boe": "BOE-A-2007-2657", "alcance": "Reglas V/19 y V/20", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-2657"},
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.202(81)): LRIT (regla V/19-1)", "boe": "BOE-A-2008-9041", "alcance": "Regla V/19-1", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-9041"},
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.201(81)): cambio de agua de lastre y visibilidad", "boe": "BOE-A-2009-15776", "alcance": "Regla V/22.4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-15776"},
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.282(86)): SIVCE y alarma de guardia (BNWAS)", "boe": "BOE-A-2011-10532", "alcance": "Regla V/19.2.2.3 y 19.2.10", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-10532"},
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.308(88)): transbordo de prácticos (regla V/23)", "boe": "BOE-A-2012-5404", "alcance": "Regla V/23", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-5404"},
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.325(90)): dotación mínima de seguridad", "boe": "BOE-A-2014-5774", "alcance": "Regla V/14.2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-5774"},
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.350(92)): BNWAS en buques anteriores a 2002", "boe": "BOE-A-2015-7394", "alcance": "Regla V/19.1.2.4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-7394"},
+  {"titulo": "Orden FOM/2472/2006: cartografía electrónica y SIVCE a bordo", "boe": "BOE-A-2006-13843", "alcance": "Texto completo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-13843"}
  ]
 }
