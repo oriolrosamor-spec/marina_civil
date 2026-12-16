@@ -1,0 +1,424 @@
+# E019 · Convenio sobre el Trabajo Marítimo, 2006 (articulado, Reglamento y parte A del Código) y Real Decreto 357/2015
+# Fuentes: Instrumento de ratificación del CTM 2006 (BOE-A-2013-577); enmiendas de 2014 (BOE-A-2017-3411), 2016 (BOE-A-2018-15794), 2018 (BOE-A-2024-15098) y 2022 (BOE-A-2024-26923); Real Decreto 357/2015 (BOE-A-2015-5163).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: garantías financieras de repatriación (2018), autoridades del RD 357/2015 (2018), órganos de la OIT (2020, 2022 y 2024), descanso (2020), certificado médico (2021), repatriación a cargo del pabellón (2022), dotación (2025) y ámbito del art. II (2026).
+
+P: Conforme a su artículo II, ¿a qué buques se aplica el Convenio sobre el Trabajo Marítimo, 2006?
++ A los buques públicos o privados dedicados habitualmente a actividades comerciales, salvo los de pesca y los de construcción tradicional
+- A todo buque que realice navegaciones internacionales, cualquiera que sea su arqueo, salvo los buques de guerra y de Estado
+- A todo buque dedicado a la pesca o a actividades similares, cualquiera que sea su eslora y su zona de navegación
+- A todo buque de eslora superior a 24 metros y de arqueo bruto igual o superior a 500 GT, sea cual sea su actividad
+E: Art. II.4. Tampoco se aplica a los buques de guerra ni a las unidades navales auxiliares. Pregunta del Tribunal (2026).
+
+P: Conforme al artículo II del Convenio sobre el Trabajo Marítimo, 2006, ¿quién es gente de mar?
++ Toda persona empleada, contratada o que trabaje en cualquier puesto a bordo de un buque al que se aplique el Convenio
+- Solo los capitanes, oficiales y marineros que forman parte de la dotación mínima de seguridad del buque
+- Solo las personas que tienen un título profesional expedido conforme al Convenio STCW de la OMI
+- Toda persona embarcada en un buque mercante, incluidos los pasajeros y los acompañantes
+E: Art. II.1.f).
+
+P: Conforme al artículo II del Convenio sobre el Trabajo Marítimo, 2006, ¿qué abarca la expresión «acuerdo de empleo de la gente de mar»?
++ Tanto el contrato de trabajo como el contrato de enrolamiento
+- Únicamente el convenio colectivo aplicable al buque
+- Únicamente el contrato de enrolamiento firmado ante la autoridad
+- El contrato de fletamento y el conocimiento de embarque
+E: Art. II.1.g).
+
+P: Conforme al artículo III del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál de estos es un derecho fundamental que deben respetar los Miembros?
++ La abolición efectiva del trabajo infantil
+- La jornada de 35 horas semanales para la gente de mar
+- La libre elección del puerto de repatriación
+- La gratuidad de los estudios náuticos
+E: Art. III: libertad sindical, eliminación del trabajo forzoso, abolición del trabajo infantil y eliminación de la discriminación.
+
+P: Conforme al artículo V del Convenio sobre el Trabajo Marítimo, 2006, ¿qué documentos deben llevar los buques según lo dispuesto en el Convenio?
++ El certificado de trabajo marítimo y la declaración de conformidad laboral marítima
+- El certificado de dotación mínima y el rol de despacho y dotación del buque
+- El certificado de gestión de la seguridad y el documento de cumplimiento
+- El certificado de arqueo y el certificado internacional de francobordo
+E: Art. V.3, desarrollado en la regla 5.1.3.
+
+P: Conforme al artículo V del Convenio sobre el Trabajo Marítimo, 2006, ¿cómo deben tratarse los buques de Estados que no lo han ratificado?
++ No deben recibir un trato más favorable que los buques de Estados que sí lo han ratificado
+- Quedan exentos de cualquier inspección en los puertos de los Estados que lo han ratificado
+- Solo pueden ser inspeccionados si lo autoriza el Director General de la OIT
+- Deben ser inmovilizados en el primer puerto de un Miembro que haya ratificado el Convenio
+E: Art. V.7: cláusula de «trato no más favorable».
+
+P: Conforme al artículo VI del Convenio sobre el Trabajo Marítimo, 2006, ¿qué partes del Convenio son obligatorias?
++ El Reglamento y la parte A del Código
+- Únicamente los artículos del Convenio
+- El Reglamento y la parte B del Código
+- Todo el Código, partes A y B incluidas
+E: Art. VI.1: la parte B del Código no es obligatoria.
+
+P: Conforme al artículo VIII del Convenio sobre el Trabajo Marítimo, 2006, ¿qué condición se exigía para su entrada en vigor?
++ 30 ratificaciones de Miembros con al menos el 33 % del arqueo bruto mundial
+- 25 ratificaciones de Miembros con al menos el 50 % del arqueo bruto mundial
+- 15 ratificaciones de Miembros con al menos el 50 % del arqueo bruto mundial
+- 40 ratificaciones de Miembros con al menos el 25 % del arqueo bruto mundial
+E: Art. VIII.3: entró en vigor doce meses después, el 20 de agosto de 2013.
+
+P: Conforme al artículo XVI del Convenio sobre el Trabajo Marítimo, 2006, ¿qué versiones del texto son igualmente auténticas?
++ La inglesa y la francesa
+- La inglesa y la española
+- Todas las lenguas oficiales de las Naciones Unidas
+- Solo la versión inglesa
+E: Art. XVI.
+
+P: ¿Cuál es el órgano ejecutivo de la Organización Internacional del Trabajo?
++ El Consejo de Administración
+- La Oficina Internacional del Trabajo
+- La Conferencia Internacional del Trabajo
+- La Asamblea Internacional del Trabajo
+E: El Consejo de Administración fija el orden del día de la Conferencia y dirige la Oficina. Pregunta del Tribunal (2020).
+
+P: ¿Quién ejerce la secretaría permanente de la Organización Internacional del Trabajo?
++ La Oficina Internacional del Trabajo
+- La Asamblea de la OMI
+- El Comité de cooperación técnica
+- La Secretaría de la OMI
+E: La Oficina, dirigida por el Director General, que es depositario del CTM. Pregunta del Tribunal (2022).
+
+P: ¿Qué órgano de la Organización Internacional del Trabajo establece las normas internacionales del trabajo y define sus políticas generales?
++ La Conferencia Internacional del Trabajo
+- La Oficina del Trabajo
+- El Comité Mundial de Administración
+- La Secretaría General de los Trabajadores
+E: La Conferencia adoptó el CTM el 23 de febrero de 2006. Pregunta del Tribunal (2024).
+
+P: Conforme a la norma A1.1 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál es la edad mínima para trabajar a bordo?
++ 16 años
+- 15 años
+- 18 años
+- 14 años
+E: Norma A1.1.1. Los menores de 18 no pueden hacer trabajo nocturno ni trabajos peligrosos.
+
+P: Conforme a la norma A1.1 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué duración mínima tiene la «noche» en la que no pueden trabajar los menores de 18 años?
++ Nueve horas, contadas a más tardar desde la medianoche y que no terminen antes de las cinco
+- Ocho horas, contadas a más tardar desde las 22:00 y que no terminen antes de las seis
+- Diez horas, contadas desde las 21:00 y que no terminen antes de las siete de la mañana
+- Seis horas, contadas desde la medianoche y que no terminen antes de las cinco
+E: Norma A1.1.2.
+
+P: Conforme a la norma A1.2 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál es la validez máxima del certificado médico?
++ Dos años, o un año si el marino es menor de 18 años
+- Cinco años, o dos años si el marino es menor de 18 años
+- Tres años, o un año si el marino es menor de 18 años
+- Un año, o seis meses si el marino es menor de 18 años
+E: Norma A1.2.7.a). Pregunta del Tribunal (2021).
+
+P: Conforme a la norma A1.2 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál es la validez máxima del certificado de percepción de los colores?
++ Seis años
+- Dos años
+- Cinco años
+- Diez años
+E: Norma A1.2.7.b).
+
+P: Conforme a la norma A1.2 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué ocurre si el certificado médico expira durante una travesía?
++ Sigue siendo válido hasta el próximo puerto de escala con médico, con un máximo de tres meses
+- Caduca de inmediato y el marino debe cesar en sus funciones hasta llegar a puerto
+- Se prorroga automáticamente por un año más si el capitán no aprecia ninguna dolencia
+- Se prorroga hasta el final del contrato del marino, sin límite de tiempo
+E: Norma A1.2.9.
+
+P: Conforme a la norma A1.4 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué costes pueden facturarse a la gente de mar por su contratación?
++ Solo los del certificado médico nacional, la libreta de servicio y el pasaporte
+- Un porcentaje del primer salario, como máximo del diez por ciento
+- Los honorarios del servicio de colocación, si así lo pacta el marino
+- Los gastos del viaje hasta el puerto de embarque y el seguro de viaje
+E: Norma A1.4.5.b).
+
+P: Conforme a la norma A2.1 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué plazo mínimo de preaviso debe fijar la legislación para terminar anticipadamente el acuerdo de empleo?
++ Siete días
+- Quince días
+- Un mes
+- Tres días
+E: Norma A2.1.5. El preaviso no puede ser más corto para el armador que para el marino.
+
+P: Conforme a la norma A2.1 del Convenio sobre el Trabajo Marítimo, 2006, en la redacción de las enmiendas de 2018, ¿qué ocurre con el acuerdo de empleo de un marino cautivo por actos de piratería?
++ Sigue teniendo efectos aunque haya vencido la fecha fijada para su expiración
+- Queda suspendido hasta que el marino sea liberado y repatriado por el Estado
+- Se extingue automáticamente y el armador debe pagar una indemnización
+- Se transfiere al Estado del pabellón, que asume el pago de los salarios
+E: Norma A2.1.7. Además, se siguen pagando los salarios y las remesas (norma A2.2.7).
+
+P: Conforme a la norma A2.2 del Convenio sobre el Trabajo Marítimo, 2006, ¿con qué periodicidad máxima deben pagarse los salarios?
++ A intervalos no superiores a un mes
+- A intervalos no superiores a dos meses
+- Al finalizar cada travesía del buque
+- Al término del acuerdo de empleo
+E: Norma A2.2.1, con un estado de cuenta mensual (A2.2.2).
+
+P: Conforme a la norma A2.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál es el número mínimo de horas de descanso?
++ 10 horas por cada 24 horas y 77 horas por cada 7 días
+- 8 horas por cada 24 horas y 70 horas por cada 7 días
+- 12 horas por cada 24 horas y 84 horas por cada 7 días
+- 10 horas por cada 24 horas y 72 horas por cada 7 días
+E: Norma A2.3.5.b).
+
+P: Conforme a la norma A2.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál es el número máximo de horas de trabajo?
++ 14 horas por cada 24 horas y 72 horas por cada 7 días
+- 12 horas por cada 24 horas y 60 horas por cada 7 días
+- 16 horas por cada 24 horas y 77 horas por cada 7 días
+- 10 horas por cada 24 horas y 56 horas por cada 7 días
+E: Norma A2.3.5.a).
+
+P: Conforme a la norma A2.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿cómo pueden agruparse las horas de descanso?
++ En dos periodos como máximo, uno de al menos seis horas, con un intervalo no superior a 14 horas
+- En dos periodos como máximo, uno de al menos cuatro horas, con un intervalo no superior a 14 horas
+- En tres periodos como máximo, uno de al menos ocho horas, con un intervalo no superior a 12 horas
+- En dos periodos como máximo, uno de al menos ocho horas, con un intervalo no superior a 10 horas
+E: Norma A2.3.6. Pregunta del Tribunal (2020).
+
+P: Conforme a la norma A2.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿en qué idiomas debe estar el cuadro de organización del trabajo a bordo?
++ En el idioma o idiomas de trabajo del buque y en inglés
+- Solo en el idioma oficial del Estado del pabellón
+- En inglés, francés y español, lenguas oficiales de la OIT
+- En el idioma que elija el capitán del buque
+E: Norma A2.3.11.
+
+P: Conforme a la norma A2.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿puede el capitán exigir trabajo por encima de los límites de horas?
++ Sí, por la seguridad inmediata del buque, las personas o la carga, o para socorrer a otros
+- No, en ningún caso, porque los límites de horas de trabajo son siempre absolutos
+- Sí, cuando lo autorice previamente por escrito el armador para una travesía
+- Solo en puerto, para completar las operaciones de carga y descarga del buque
+E: Norma A2.3.14: después debe conceder un periodo de descanso adecuado.
+
+P: Conforme a la norma A2.4 del Convenio sobre el Trabajo Marítimo, 2006, ¿cómo se calculan como mínimo las vacaciones anuales pagadas?
++ 2,5 días civiles por mes de empleo
+- 2 días laborables por mes de empleo
+- 30 días naturales por año de empleo
+- 1,5 días civiles por mes de empleo
+E: Norma A2.4.2. Se prohíbe renunciar a ellas salvo en los casos previstos por la autoridad competente.
+
+P: Conforme a la regla 2.5 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué deben exigir los Miembros a los buques de su pabellón para asegurar la repatriación de la gente de mar?
++ Que aporten garantías financieras para asegurar que sea debidamente repatriada
+- Que tengan suscrito un seguro de responsabilidad civil frente a terceros
+- Ninguna medida, porque la repatriación corresponde al Estado rector del puerto
+- Ninguna medida, porque los Miembros no tienen competencias en la repatriación
+E: Regla 2.5.2. Pregunta del Tribunal (2018).
+
+P: Conforme a la norma A2.5.1 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál debe ser la duración máxima del servicio a bordo tras la cual el marino tiene derecho a la repatriación?
++ Inferior a 12 meses
+- Inferior a 6 meses
+- Inferior a 18 meses
+- Inferior a 24 meses
+E: Norma A2.5.1.2.b).
+
+P: Conforme a la norma A2.5.1 del Convenio sobre el Trabajo Marítimo, 2006, si un armador no repatría ni sufraga el coste, ¿qué puede hacer el Estado del pabellón?
++ Recuperar del armador los gastos ocasionados por la repatriación de la gente de mar
+- Exigir a la gente de mar que asuma el 50 % de los gastos de su repatriación
+- Exigir al Estado del que sea nacional el marino que organice la repatriación
+- Desentenderse, porque la repatriación corresponde siempre al Estado del puerto
+E: Norma A2.5.1.5: el pabellón organiza la repatriación y puede recuperar los gastos del armador. Pregunta del Tribunal (2022).
+
+P: Conforme a la norma A2.5.1 del Convenio sobre el Trabajo Marítimo, 2006, ¿puede el armador exigir al marino un anticipo para su repatriación?
++ No, salvo que el marino haya cometido una infracción grave de sus obligaciones
+- Sí, siempre que no supere el importe de un mes de salario del marino
+- Sí, si el acuerdo de empleo se celebró por una duración inferior a un año
+- No, salvo que el marino sea nacional de un Estado que no ha ratificado el Convenio
+E: Norma A2.5.1.3.
+
+P: Conforme a la norma A2.5.2 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuándo se considera abandonado un marino por impago de salarios?
++ Cuando el armador no le haya pagado los salarios contractuales durante al menos dos meses
+- Cuando el armador se retrase más de quince días en el pago de un salario mensual
+- Cuando el armador no le haya pagado los salarios durante al menos seis meses
+- Cuando el armador no le pague las horas extraordinarias de una travesía
+E: Norma A2.5.2.2.c), introducida por las enmiendas de 2014.
+
+P: Conforme a la norma A2.5.2 del Convenio sobre el Trabajo Marítimo, 2006, ¿con qué antelación debe notificarse a la autoridad del pabellón la finalización de la garantía financiera?
++ 30 días
+- 15 días
+- 60 días
+- 7 días
+E: Norma A2.5.2.11. Igual plazo para la garantía de la norma A4.2.1.
+
+P: Conforme a la regla 2.7 del Convenio sobre el Trabajo Marítimo, 2006, ¿quién exigirá que los buques cuenten con una dotación adecuada para garantizar la seguridad?
++ Los Estados parte del Convenio, a los buques que enarbolen su pabellón
+- La Comisión Europea, a los buques de bandera de un Estado miembro
+- La Organización Marítima Internacional, a todos los buques mercantes
+- La Agencia Europea de Seguridad Marítima, a los buques que hagan escala en la UE
+E: Regla 2.7 y norma A2.7. Pregunta del Tribunal (2025).
+
+P: Conforme a la norma A2.6 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué debe pagar el armador en caso de pérdida o naufragio del buque?
++ Una indemnización a cada marino por el desempleo resultante
+- Únicamente los gastos de repatriación de la tripulación
+- El salario de un año a cada miembro de la tripulación
+- Nada, porque la indemnización corresponde al Estado del pabellón
+E: Norma A2.6.1.
+
+P: Conforme a la norma A3.1 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué dimensiones interiores mínimas debe tener una litera?
++ 198 por 80 centímetros
+- 190 por 70 centímetros
+- 200 por 90 centímetros
+- 185 por 75 centímetros
+E: Norma A3.1.9.e).
+
+P: Conforme a la norma A3.1 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué buques deben disponer de una enfermería independiente?
++ Los que lleven 15 o más marinos y efectúen viajes de más de tres días
+- Los que lleven 100 o más personas y efectúen viajes internacionales
+- Todos los buques de arqueo bruto igual o superior a 500 GT
+- Los que lleven 10 o más marinos y efectúen viajes de más de un día
+E: Norma A3.1.12.
+
+P: Conforme a la norma A3.2 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué edad mínima debe tener el cocinero del buque?
++ 18 años
+- 16 años
+- 21 años
+- 20 años
+E: Norma A3.2.8.
+
+P: Conforme a la regla 3.2 del Convenio sobre el Trabajo Marítimo, 2006, con las enmiendas de 2022, ¿quién paga la comida y el agua potable de la gente de mar?
++ Son gratuitas para la gente de mar durante su periodo de contratación
+- Las paga la gente de mar, con un descuento mensual en su salario
+- Las paga a medias la gente de mar y el armador del buque
+- Las paga la gente de mar salvo que el convenio colectivo diga otra cosa
+E: Regla 3.2.2 y norma A3.2.2.a).
+
+P: Conforme a la norma A4.1 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué buques deben llevar un médico calificado?
++ Los que lleven 100 o más personas en travesías internacionales de más de tres días
+- Los que lleven 50 o más personas en travesías internacionales de más de un día
+- Todos los buques de pasaje, sea cual sea el número de personas a bordo
+- Los que lleven 15 o más marinos en travesías de más de tres días
+E: Norma A4.1.4.b).
+
+P: Conforme a la norma A4.1 del Convenio sobre el Trabajo Marítimo, con las enmiendas de 2022, ¿a cargo de quién es la repatriación del cuerpo o las cenizas de un marino fallecido en la travesía?
++ Del armador, según los deseos del marino o de sus parientes más próximos
+- Del Estado del que sea nacional el marino, que lo recupera del pabellón
+- De la familia del marino, salvo que el convenio colectivo disponga otra cosa
+- Del Estado rector del puerto en el que el buque haga la siguiente escala
+E: Norma A4.1.6: lo facilita el Estado en cuyo territorio se produzca el fallecimiento o en cuyas aguas entre el buque.
+
+P: Conforme a la norma A4.2 del Convenio sobre el Trabajo Marítimo, 2006, ¿a qué periodo mínimo puede limitar la ley la responsabilidad del armador por gastos médicos?
++ 16 semanas desde la lesión o el comienzo de la enfermedad
+- 8 semanas desde la lesión o el comienzo de la enfermedad
+- 26 semanas desde la lesión o el comienzo de la enfermedad
+- 12 meses desde la lesión o el comienzo de la enfermedad
+E: Norma A4.2.1.2. El mismo mínimo se aplica al pago del salario del desembarcado (A4.2.1.4).
+
+P: Conforme a la norma A4.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿en qué buques deben crearse comités de seguridad?
++ En todo buque a bordo del cual haya por lo menos cinco marinos
+- En todo buque a bordo del cual haya por lo menos quince marinos
+- Solo en los buques de pasaje de arqueo superior a 500 GT
+- En todo buque que realice viajes internacionales de más de tres días
+E: Norma A4.3.2.d).
+
+P: Conforme a la norma A4.5 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuántas ramas de la seguridad social debe cubrir como mínimo un Miembro al ratificar?
++ Tres de las nueve ramas
+- Cinco de las nueve ramas
+- Todas las nueve ramas
+- Dos de las nueve ramas
+E: Norma A4.5.2.
+
+P: Conforme a la regla 5.1.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué buques deben llevar el certificado de trabajo marítimo?
++ Los de 500 GT o más en viajes internacionales u operando desde puertos de otro país
+- Todos los buques comerciales, cualquiera que sea su arqueo y su zona de navegación
+- Los de 3.000 GT o más que transporten pasajeros en viajes internacionales
+- Los de 200 GT o más que naveguen fuera de las aguas interiores de su Estado
+E: Regla 5.1.3.1.
+
+P: Conforme a la norma A5.1.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál es la validez máxima del certificado de trabajo marítimo?
++ Cinco años
+- Tres años
+- Dos años
+- Diez años
+E: Norma A5.1.3.1, sujeta a una inspección intermedia entre la segunda y la tercera fecha de vencimiento anual.
+
+P: Conforme a la norma A5.1.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál es la validez máxima del certificado provisional de trabajo marítimo?
++ Seis meses
+- Tres meses
+- Un año
+- Cinco meses
+E: Norma A5.1.3.6: no puede expedirse otro provisional después de los seis meses iniciales.
+
+P: Conforme a la norma A5.1.3 del Convenio sobre el Trabajo Marítimo, con las enmiendas de 2016, ¿por cuánto tiempo puede prorrogarse el certificado si el nuevo no puede estar a bordo tras la renovación?
++ Hasta cinco meses desde la fecha de expiración
+- Hasta tres meses desde la fecha de expiración
+- Hasta seis meses desde la fecha de expiración
+- Hasta un año desde la fecha de expiración
+E: Norma A5.1.3.4, en vigor para España desde el 8 de enero de 2019.
+
+P: Conforme a la norma A5.1.4 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál es el intervalo máximo entre inspecciones del Estado del pabellón?
++ Tres años
+- Cinco años
+- Dos años
+- Un año
+E: Norma A5.1.4.4.
+
+P: Según el artículo 3 del Real Decreto 357/2015, ¿quiénes garantizan los mecanismos de control del CTM 2006 en los buques españoles?
++ La Inspección de Trabajo y Seguridad Social, el Instituto Social de la Marina y la DGMM
+- Exclusivamente el Ministerio de Transportes, a través de la Dirección General de la Marina Mercante
+- El Instituto Nacional de Seguridad y Salud en el Trabajo y las Capitanías Marítimas
+- Las organizaciones reconocidas y las sociedades de clasificación autorizadas
+E: Art. 3.1. Pregunta del Tribunal (2018).
+
+P: Según el artículo 3 del Real Decreto 357/2015, ¿quién hace la coordinación general de las inspecciones del CTM 2006?
++ La DGMM, a través del coordinador nacional del CTM 2006
+- La Inspección de Trabajo, a través de sus jefaturas provinciales
+- El Instituto Social de la Marina, a través de sus direcciones provinciales
+- La Comisión Europea, a través de la Agencia Europea de Seguridad Marítima
+E: Art. 3.2: reparte las inspecciones entre las Capitanías Marítimas.
+
+P: Según el artículo 4 del Real Decreto 357/2015, ¿quién expide y renueva el certificado de trabajo marítimo?
++ La Dirección General de la Marina Mercante
+- La Inspección de Trabajo y Seguridad Social
+- El Instituto Social de la Marina
+- La sociedad de clasificación del buque
+E: Art. 4.1, previa inspección de los tres organismos, cuyos informes son vinculantes.
+
+P: Según el artículo 4 del Real Decreto 357/2015, ¿a quién corresponde comprobar las horas de trabajo y descanso?
++ A la Inspección de Trabajo y Seguridad Social
+- A la Dirección General de la Marina Mercante
+- Al Instituto Social de la Marina
+- A la Capitanía Marítima del puerto de matrícula
+E: Art. 4.2.a): también edad mínima, acuerdos de empleo, colocación, alojamiento, seguridad y salud, y salarios.
+
+P: Según el artículo 4 del Real Decreto 357/2015, ¿a quién corresponde comprobar los niveles de dotación del buque?
++ A la Dirección General de la Marina Mercante
+- A la Inspección de Trabajo y Seguridad Social
+- Al Instituto Social de la Marina
+- A la Agencia Estatal de Seguridad Aérea y Marítima
+E: Art. 4.2.b): también cualificaciones y quejas a bordo.
+
+P: Según el artículo 4 del Real Decreto 357/2015, ¿a quién corresponde comprobar la alimentación y el servicio de fonda?
++ Al Instituto Social de la Marina
+- A la Dirección General de la Marina Mercante
+- A la Inspección de Trabajo y Seguridad Social
+- A la Agencia Española de Seguridad Alimentaria
+E: Art. 4.2.c): también certificado médico, aspectos sanitarios del alojamiento y atención médica a bordo.
+
+P: Según el artículo 4 del Real Decreto 357/2015, ¿cuál es el plazo máximo para resolver y notificar la solicitud de certificación de un buque?
++ Seis meses
+- Tres meses
+- Un mes
+- Un año
+E: Art. 4.3. Contra la desestimación cabe recurso de alzada ante la Secretaría General de Transporte.
+
+P: Según el artículo 8 del Real Decreto 357/2015, ¿ante quién se presenta en primer lugar una queja a bordo?
++ Ante el jefe de servicio u oficial superior del reclamante
+- Ante el armador, por escrito y con copia al capitán
+- Ante la Capitanía Marítima del siguiente puerto de escala
+- Ante el delegado sindical de la tripulación
+E: Art. 8.1.a): el marino también puede acudir directamente al capitán o a la Capitanía Marítima.
+
+P: Según el artículo 8 del Real Decreto 357/2015, ¿quién es competente para recibir las quejas en tierra relativas a buques de bandera española?
++ Las Capitanías Marítimas
+- Las Inspecciones Provinciales de Trabajo
+- Las Direcciones Provinciales del ISM
+- Las Delegaciones del Gobierno
+E: Art. 8.2, con el formulario del anexo II.
+
+P: Según la disposición adicional segunda del Real Decreto 357/2015, ¿quién paga los gastos de desplazamiento de los inspectores a puertos extranjeros?
++ La empresa naviera
+- La Dirección General de la Marina Mercante
+- El Estado rector del puerto
+- La Oficina Internacional del Trabajo
+E: DA 2.ª: inspecciones a buques que no retornan a puerto español en el plazo establecido.
+
+P: Según la disposición final segunda del Real Decreto 357/2015, ¿qué directiva incorpora al ordenamiento español?
++ La Directiva 2013/54/UE, sobre responsabilidades del Estado del pabellón
+- La Directiva 2009/16/CE, sobre el control de los buques por el Estado del puerto
+- La Directiva 2008/106/CE, sobre el nivel mínimo de formación marítima
+- La Directiva 2017/159, sobre el trabajo en el sector pesquero
+E: DF 2.ª.
