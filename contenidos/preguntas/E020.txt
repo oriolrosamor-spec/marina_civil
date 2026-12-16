@@ -1,0 +1,417 @@
+# E020 · Convenio sobre el trabajo en la pesca, 2007 (n.º 188 de la OIT) y Real Decreto 618/2020, mejoras en las condiciones de trabajo en el sector pesquero
+# Fuentes: Real Decreto 618/2020, de 30 de junio (BOE-A-2020-7044); Real Decreto 723/2026, de 9 de septiembre, capítulo III (BOE-A-2026-19200). Los datos del Convenio n.º 188 proceden del preámbulo del RD 618/2020.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: suministro de alimentos a bordo a cargo del armador (2024 y 2026).
+
+P: Conforme al artículo 5 del Real Decreto 618/2020, de 30 de junio, por el que se establecen mejoras en las condiciones de trabajo en el sector pesquero, ¿quién deberá garantizar el suministro de alimentos a bordo?
++ El armador.
+- El patrón.
+- El consignatario.
+- La tripulación en su conjunto.
+E: Art. 5.1: el armador garantiza alimentos de valor nutritivo, calidad y cantidad suficientes, y agua potable suficiente (preguntado en 2024 y 2026).
+
+P: Según el artículo 5.2 del Real Decreto 618/2020, los alimentos y el agua potable proporcionados a bordo:
++ No suponen coste para el pescador, aunque el armador puede recuperarlo como coste de explotación si lo prevé el convenio de remuneración a la parte o el contrato.
+- Se descuentan siempre del salario del pescador en la liquidación de cada marea, salvo que el convenio colectivo establezca otra cosa distinta.
+- Se pagan a partes iguales entre armador y pescadores, salvo en los buques que permanezcan en la mar menos de veinticuatro horas.
+- Corren a cargo del pescador cuando la remuneración sea a la parte, y a cargo del armador cuando se trate de un salario fijo mensual o semanal.
+E: Art. 5.2: sin coste para el pescador; recuperable como costes de explotación si lo estipula un convenio con remuneración a la parte o el contrato.
+
+P: De acuerdo con el artículo 1 del Real Decreto 618/2020, el objeto de la norma es la mejora de las condiciones de trabajo en el sector pesquero por medio de disposiciones en materia de:
++ Contratación, tiempo de trabajo, repatriación, alimentación, alojamiento y protección de la salud y atención médica.
+- Titulaciones, dotaciones mínimas, despacho de buques, cuotas de pesca y protección de la salud y atención médica.
+- Seguridad de los buques, equipos de salvamento, radiocomunicaciones, estabilidad y prevención de la contaminación.
+- Retribuciones mínimas, pensiones, prestaciones de desempleo, cotizaciones a la Seguridad Social y jubilación.
+E: Art. 1.1.
+
+P: Según el artículo 1.2 del Real Decreto 618/2020, las disposiciones mínimas de seguridad y salud en el alojamiento de los anexos I y II:
++ Solo son de obligatoria aplicación en los supuestos determinados en el artículo 7.
+- Se aplican a todos los buques pesqueros españoles, cualquiera que sea su fecha de construcción.
+- Solo se aplican a los buques pesqueros de eslora igual o superior a cuarenta y cinco metros.
+- Tienen carácter meramente orientativo y no resultan exigibles por la Administración Marítima.
+E: Art. 1.2.
+
+P: A efectos del artículo 2 del Real Decreto 618/2020, se entiende por «pesca comercial»:
++ Todas las operaciones de pesca, con excepción de la pesca de subsistencia y de la pesca deportiva.
+- Las operaciones de pesca cuyo producto se venda en lonja autorizada por la comunidad autónoma.
+- Las operaciones de pesca realizadas por buques de más de veinticuatro metros fuera de aguas interiores.
+- Solo las operaciones de pesca realizadas en caladeros internacionales o en aguas de terceros países.
+E: Art. 2.b).
+
+P: Conforme al artículo 2 del Real Decreto 618/2020, se entiende por «buque pesquero» o «buque de pesca»:
++ Toda embarcación o buque de pesca profesional incluido en la lista tercera del Registro de Buques y Empresas Navieras.
+- Toda embarcación que realice operaciones de pesca, cualquiera que sea la lista del Registro en que esté inscrita.
+- Todo buque de pesca de eslora igual o superior a doce metros inscrito en la lista segunda del Registro de Buques y Empresas Navieras.
+- Todo buque dedicado a la captura y transformación de pescado, con independencia de su pabellón o de su registro.
+E: Art. 2.c), con remisión al art. 4.1.c) del RD 1027/1989.
+
+P: Según el artículo 2 del Real Decreto 618/2020, NO tienen la consideración de «pescador»:
++ Los prácticos, los observadores científicos y el personal de tierra que realice trabajos a bordo en puerto.
+- Los marineros, los mecánicos y los cocineros que estén enrolados a bordo de un buque pesquero en la mar.
+- Los patrones, los capitanes y los oficiales de puente que ejerzan el mando o las guardias en buques de pesca.
+- Los pescadores menores de dieciocho años que se encuentren a bordo en virtud de un contrato para la formación.
+E: Art. 2.f).
+
+P: A efectos del Real Decreto 618/2020, se entiende por «operación de pesca»:
++ La captura, o la captura y la transformación, de pescado u otros recursos pesqueros.
+- La captura, transformación, transporte y primera venta en lonja del pescado capturado.
+- La navegación desde el puerto base hasta el caladero y el regreso a puerto con la pesca.
+- Cualquier actividad realizada a bordo de un buque inscrito en la lista tercera del Registro.
+E: Art. 2.a).
+
+P: Conforme al artículo 3.1 del Real Decreto 618/2020, la norma se aplica a:
++ Los pescadores con relación laboral en buques pesqueros abanderados en España dedicados a la pesca comercial, y a sus armadores.
+- Todos los pescadores, por cuenta propia o ajena, de buques pesqueros de cualquier pabellón que descarguen en puertos españoles.
+- Los pescadores de nacionalidad española o comunitaria, cualquiera que sea el pabellón del buque en el que presten sus servicios.
+- Solo los pescadores de buques de eslora igual o superior a veinticuatro metros que faenen habitualmente fuera de las aguas comunitarias.
+E: Art. 3.1: también a buques registrados bajo la plena jurisdicción española.
+
+P: De acuerdo con el artículo 3.2 del Real Decreto 618/2020, respecto de los pescadores trabajadores autónomos presentes en el mismo buque que los trabajadores por cuenta ajena:
++ Se les aplican también las disposiciones cuyo objetivo sea garantizar la protección de la seguridad y la salud en general.
+- Quedan totalmente excluidos del real decreto, al no existir relación laboral con el armador del buque pesquero.
+- Se les aplica íntegramente el real decreto, incluido el derecho de repatriación a cargo del armador del buque.
+- Solo se les aplican las disposiciones sobre alimentación y agua potable, pero no las de alojamiento a bordo.
+E: Art. 3.2.
+
+P: Conforme al artículo 3.2.a) del Real Decreto 618/2020, en todo caso se garantizará la aplicación de las disposiciones mínimas de ordenación del tiempo de trabajo en la pesca previstas en:
++ El Real Decreto 1561/1995, sobre jornadas especiales de trabajo.
+- El Real Decreto 525/2002, sobre tiempo de trabajo de la gente de mar.
+- El Real Decreto 1216/1997, sobre seguridad y salud en buques de pesca.
+- El Real Decreto 36/2014, sobre títulos profesionales del sector pesquero.
+E: Art. 3.2.a).
+
+P: Según el artículo 4 del Real Decreto 618/2020, los pescadores de buques de pabellón español tienen derecho a ser repatriados:
++ A su país de residencia, cuando el buque se encuentre en un puerto extranjero, en los supuestos tasados del artículo.
+- Al puerto español de matrícula del buque, cualquiera que sea el lugar en que se encuentre el buque en ese momento.
+- Al puerto en el que fueron enrolados, solo cuando hayan cumplido un período mínimo de doce meses de embarque continuo.
+- Al país de su nacionalidad, solo cuando el buque se encuentre en aguas de un Estado que no sea miembro de la Unión Europea.
+E: Art. 4.1.
+
+P: ¿Cuál de los siguientes NO es un supuesto de repatriación del artículo 4.1 del Real Decreto 618/2020?
++ Que el pescador lo solicite por motivos personales tras seis meses de embarque continuado.
+- Que el contrato de trabajo se haya extinguido estando el buque en un puerto extranjero.
+- Que el trabajo esté suspendido por causas no imputables a la voluntad del pescador.
+- Que el pescador esté incapacitado para realizar las tareas requeridas por su contrato.
+E: Art. 4.1: extinción, denuncia justificada, suspensión no imputable e incapacidad.
+
+P: De acuerdo con el artículo 4.1 del Real Decreto 618/2020, el derecho de repatriación se aplica también a los pescadores que:
++ Sean transferidos del buque al puerto extranjero por los mismos motivos.
+- Hayan embarcado en el buque en un puerto español en la última marea.
+- Presten servicios como autónomos sin relación laboral con el armador.
+- Sean observadores científicos embarcados por la Administración pesquera.
+E: Art. 4.1, último párrafo.
+
+P: Conforme al artículo 4.2 del Real Decreto 618/2020, el coste de la repatriación recae sobre:
++ El armador, salvo en caso de extinción del contrato por despido disciplinario declarado procedente.
+- El pescador, salvo que la extinción del contrato se deba a causas objetivas o a la expiración del plazo.
+- El Instituto Social de la Marina, que podrá repercutirlo después al armador mediante el procedimiento de reintegro.
+- El Estado del puerto en el que se encuentre el buque, conforme a los convenios internacionales aplicables.
+E: Art. 4.2.
+
+P: Según el artículo 4.2 del Real Decreto 618/2020, el cumplimiento de la obligación de repatriación del armador se garantizará mediante:
++ Un seguro o garantía financiera equivalente en los términos de la disposición final cuarta del Real Decreto-ley 24/2020.
+- Un depósito en metálico en la Capitanía Marítima del puerto de matrícula equivalente al coste de un billete de avión.
+- Un aval bancario a favor del Instituto Social de la Marina por importe de tres mensualidades de salario del pescador.
+- La retención de un porcentaje de la remuneración a la parte del pescador, que se le devolverá al término del contrato.
+E: Art. 4.2, segundo párrafo.
+
+P: Según el artículo 6 del Real Decreto 618/2020, ¿cuál de los siguientes aspectos NO figura entre los que deben abarcar los alojamientos a bordo de los buques pesqueros?
++ La asignación de camarotes individuales a todos los tripulantes, cualquiera que sea la eslora.
+- Los procedimientos para responder a las quejas relativas a las condiciones de alojamiento.
+- La mitigación de ruidos y vibraciones excesivas en los espacios destinados al alojamiento.
+- La aprobación de los planos de construcción o transformación en lo relativo al alojamiento.
+E: Art. 6, letras a) a g).
+
+P: De acuerdo con el artículo 7.1 del Real Decreto 618/2020, el anexo I se aplica a todo buque pesquero con cubierta cuyo contrato de construcción o de transformación importante:
++ Se haya adjudicado después de la entrada en vigor del real decreto, o antes si la entrega se produce tres o más años después.
+- Se haya adjudicado en cualquier fecha, siempre que el buque tenga una eslora igual o superior a veinticuatro metros.
+- Se haya adjudicado después del 16 de noviembre de 2017, fecha de entrada en vigor internacional del Convenio n.º 188 de la OIT.
+- Se haya adjudicado antes de la entrada en vigor del real decreto, si la entrega se produce dentro del año siguiente.
+E: Art. 7.1.a) y b).
+
+P: Conforme al artículo 7.1.c) del Real Decreto 618/2020, a falta de contrato de construcción, el anexo I se aplica cuando, tras la entrada en vigor del real decreto, haya comenzado una fase de montaje que suponga la utilización de:
++ No menos de 50 toneladas del material estructural estimado o un 1 % de dicho total, si este segundo valor es inferior.
+- No menos de 100 toneladas del material estructural estimado o un 5 % de dicho total, si este segundo valor es inferior.
+- No menos de 50 toneladas del material estructural estimado o un 3 % de dicho total, si este segundo valor es superior.
+- No menos de 25 toneladas del material estructural estimado o un 10 % de dicho total, si este segundo valor es inferior.
+E: Art. 7.1.c).iii; también cuando se haya instalado la quilla o se haya iniciado una construcción identificable.
+
+P: Según el artículo 7.2 del Real Decreto 618/2020, pueden acogerse a las excepciones del anexo II los buques de pesca que:
++ Permanezcan habitualmente en el mar menos de 24 horas, siempre que los pescadores no vivan a bordo con el buque amarrado.
+- Tengan una eslora inferior a doce metros, siempre que realicen la pesca exclusivamente en aguas interiores marítimas.
+- Faenen exclusivamente en zonas tropicales, siempre que dispongan de un sistema de aire acondicionado en el alojamiento.
+- Lleven a bordo menos de cinco pescadores, siempre que la Capitanía Marítima lo autorice expresamente para cada marea.
+E: Art. 7.2 y anexo II.
+
+P: De acuerdo con el artículo 8.1 del Real Decreto 618/2020, el trabajador a bordo de un buque de pesca que sufra lesiones o enfermedades graves:
++ Tendrá derecho a recibir un tratamiento médico en tierra y a ser desembarcado cuanto antes.
+- Será atendido a bordo hasta el regreso del buque a su puerto base al término de la marea.
+- Deberá ser trasladado por medios aéreos al hospital español más cercano a cargo del Estado.
+- Tendrá derecho a desembarcar solo si lo autoriza el Centro Radio-Médico del Instituto Social de la Marina.
+E: Art. 8.1.a).
+
+P: Conforme al artículo 8.3 del Real Decreto 618/2020, ¿quién se hace cargo de los gastos de asistencia médica del pescador hasta que haya sido repatriado?
++ El armador, sin perjuicio del reintegro de gastos que le corresponda conforme al artículo 21 de la Ley 47/2015.
+- El Instituto Social de la Marina, que los adelantará y después los repercutirá al armador del buque pesquero.
+- El propio pescador, que podrá solicitar su reintegro a la Seguridad Social una vez que regrese a España.
+- El Estado del puerto en el que haya sido desembarcado, conforme al Convenio n.º 188 de la OIT.
+E: Art. 8.3.
+
+P: Según el artículo 8.4 del Real Decreto 618/2020, cuando el pescador esté cubierto por un sistema de seguridad social que no incluya la protección por contingencias relacionadas con el trabajo:
++ La responsabilidad recaerá en el armador.
+- La responsabilidad recaerá en el propio pescador.
+- La responsabilidad recaerá en el Estado del pabellón.
+- La responsabilidad recaerá en el Estado de residencia.
+E: Art. 8.4.
+
+P: De acuerdo con el artículo 8.5 del Real Decreto 618/2020, la responsabilidad financiera del armador por la protección de la salud y la atención médica se garantizará mediante:
++ Un seguro obligatorio, cuyo certificado u otras pruebas documentales deberán incluir un contenido mínimo.
+- Un aval bancario depositado en la Dirección General de la Marina Mercante antes del despacho del buque.
+- Una declaración responsable del armador presentada ante la Inspección de Trabajo y Seguridad Social.
+- La inscripción del buque en el Instituto Social de la Marina, que asume directamente los gastos causados.
+E: Art. 8.5.
+
+P: ¿Cuál de los siguientes datos NO figura entre el contenido mínimo del certificado de seguro del artículo 8.5 del Real Decreto 618/2020?
++ La relación nominal de los pescadores enrolados y su número de afiliación.
+- El nombre y la dirección del proveedor o proveedores del seguro.
+- El periodo de validez del seguro y los datos del buque y del armador.
+- Una atestación del proveedor de que la garantía cumple esos derechos.
+E: Art. 8.5.a) a d).
+
+P: Según la disposición adicional única del Real Decreto 618/2020, ¿cuál de las siguientes normas NO figura entre las expresamente mantenidas en vigor?
++ El Real Decreto 1696/2007, sobre reconocimientos médicos de embarque marítimo.
+- El Real Decreto 1216/1997, sobre seguridad y salud a bordo de buques de pesca.
+- El Real Decreto 258/1999, sobre salud y asistencia médica de los trabajadores del mar.
+- El Real Decreto 286/2006, sobre protección frente a los riesgos derivados del ruido.
+E: DA única.1: RD 1216/1997, RD 258/1999, RD 286/2006 y RD 1311/2005 (vibraciones).
+
+P: Conforme a la disposición adicional única.2 del Real Decreto 618/2020, en los ámbitos no cubiertos por el real decreto mantiene su vigencia el Reglamento para el reconocimiento de los alojamientos a bordo de buques pesqueros, en la parte que afecta a la construcción naval, aprobado por:
++ La Orden de 17 de agosto de 1970.
+- La Orden de 10 de junio de 1983.
+- El Real Decreto 1032/1999.
+- El Real Decreto 543/2007.
+E: DA única.2.
+
+P: Según la disposición final primera del Real Decreto 618/2020, que modifica el Real Decreto 1561/1995, a efectos de la prohibición del trabajo nocturno de los menores de 18 años a bordo de buques de la marina mercante y de la pesca, se considera trabajo nocturno el realizado:
++ Entre las diez de la noche y las siete de la mañana.
+- Entre las once de la noche y las seis de la mañana.
+- Entre las diez de la noche y las seis de la mañana.
+- Entre las doce de la noche y las cinco de la mañana.
+E: DF 1.ª, nueva DA 4.ª del RD 1561/1995.
+
+P: Conforme a la disposición final tercera del Real Decreto 618/2020, ¿qué norma se modifica?
++ El apartado 6 del anexo III del Real Decreto 36/2014, sobre títulos profesionales del sector pesquero.
+- El anexo I del Real Decreto 1216/1997, sobre seguridad y salud a bordo de los buques de pesca.
+- El artículo 17 del Real Decreto 1561/1995, sobre turnos de guardia en la marina mercante.
+- El anexo II del Real Decreto 258/1999, sobre botiquines a bordo de los buques de pesca.
+E: DF 3.ª: contenido «Seguridad y Salud en las faenas de pesca».
+
+P: Según la disposición final cuarta del Real Decreto 618/2020, los artículos 6 y 7 y los anexos I y II se dictan al amparo del:
++ Artículo 149.1.20.ª de la Constitución, competencia exclusiva sobre marina mercante.
+- Artículo 149.1.7.ª de la Constitución, competencia exclusiva en legislación laboral.
+- Artículo 149.1.19.ª de la Constitución, bases de ordenación del sector pesquero.
+- Artículo 149.1.16.ª de la Constitución, bases y coordinación general de la sanidad.
+E: DF 4.ª. El resto se dicta al amparo del 149.1.7.ª y la DF 3.ª del 149.1.19.ª.
+
+P: De acuerdo con la disposición final séptima del Real Decreto 618/2020, los incumplimientos de sus disposiciones quedan sometidos al régimen de responsabilidades previsto en:
++ La LISOS, el título IV del libro tercero del TRLPEMM y el título V de la Ley 3/2001, de Pesca Marítima del Estado.
+- Exclusivamente la Ley sobre Infracciones y Sanciones en el Orden Social, aprobada por Real Decreto Legislativo 5/2000.
+- El Código Penal y la Ley 14/2014, de Navegación Marítima, en lo relativo a la responsabilidad del armador.
+- La Ley 31/1995, de Prevención de Riesgos Laborales, y el reglamento de los servicios de prevención.
+E: DF 7.ª.
+
+P: Según la disposición final octava del Real Decreto 618/2020, mediante este real decreto se incorpora al Derecho español:
++ La Directiva (UE) 2017/159 del Consejo, de 19 de diciembre de 2016.
+- La Directiva 2009/13/CE del Consejo, de 16 de febrero de 2009.
+- La Directiva 1999/63/CE del Consejo, de 21 de junio de 1999.
+- La Directiva 93/103/CE del Consejo, de 23 de noviembre de 1993.
+E: DF 8.ª. La 2009/13/CE aplica el acuerdo sobre el CTM 2006; la 1999/63/CE, el tiempo de trabajo de la gente de mar; la 93/103/CE, la seguridad y salud en buques de pesca.
+
+P: Conforme a la disposición final octava del Real Decreto 618/2020, la Directiva (UE) 2017/159 aplica el Acuerdo relativo a la aplicación del Convenio sobre el trabajo en la pesca de 2007, celebrado el 21 de mayo de 2012 entre:
++ Cogeca, la Federación Europea de Trabajadores del Transporte (ETF) y Europêche.
+- La Comisión Europea, la Organización Internacional del Trabajo y la Organización Marítima Internacional.
+- La Comisión Europea, la Agencia Europea de Control de la Pesca y la Agencia Europea de Seguridad Marítima.
+- ECSA, la Federación Europea de Trabajadores del Transporte (ETF) y la Organización Marítima Internacional.
+E: DF 8.ª.
+
+P: Según la disposición final novena del Real Decreto 618/2020, de 30 de junio, el real decreto entró en vigor:
++ El día siguiente al de su publicación en el BOE.
+- A los veinte días de su publicación en el BOE.
+- A los tres meses de su publicación en el BOE.
+- El 1 de enero del año siguiente a su publicación.
+E: DF 9.ª. Se publicó el 2-7-2020 y entró en vigor el 3-7-2020.
+
+P: Conforme a la disposición final sexta del Real Decreto 618/2020, ¿qué organismo queda autorizado para incluir en la Guía Técnica de buques de pesca los criterios necesarios para facilitar la aplicación del real decreto?
++ El Instituto Nacional de Seguridad y Salud en el Trabajo.
+- El Instituto Social de la Marina, a través de su Centro Radio-Médico.
+- La Dirección General de la Marina Mercante del Ministerio de Transportes.
+- La Secretaría General de Pesca del Ministerio de Agricultura, Pesca y Alimentación.
+E: DF 6.ª, en relación con la Guía Técnica del RD 1216/1997.
+
+P: Según el preámbulo del Real Decreto 618/2020, el Convenio n.º 188 de la OIT sobre el trabajo en la pesca entró en vigor el 16 de noviembre de 2017, doce meses después de alcanzar:
++ Diez ratificaciones, ocho de ellas de Estados ribereños.
+- Treinta ratificaciones que representaban el 33 % del arqueo.
+- Quince ratificaciones, diez de ellas de Estados miembros de la UE.
+- Veinticinco ratificaciones que sumaban el 25 % de la flota pesquera.
+E: Preámbulo del RD 618/2020. La opción de 30 ratificaciones y 33 % del arqueo corresponde al CTM 2006.
+
+P: Conforme al preámbulo del Real Decreto 618/2020, con este real decreto la normativa española se ajusta al Convenio n.º 188 de la OIT:
++ En su parte material, excluida la parte relativa al control de los buques pesqueros.
+- En su totalidad, incluido el procedimiento de inspección por el Estado del puerto.
+- Solo en lo relativo a la edad mínima, los reconocimientos médicos y las titulaciones.
+- Solo en la parte relativa al control de los buques pesqueros por el Estado del pabellón.
+E: Preámbulo.
+
+P: Según el preámbulo del Real Decreto 618/2020, ¿cuál de los siguientes NO es uno de los convenios anteriores de la OIT sobre el trabajo en la pesca que se citan como antecedentes del Convenio n.º 188?
++ El Convenio n.º 147, sobre la marina mercante (normas mínimas), de 1976.
+- El Convenio n.º 112, sobre la edad mínima de los pescadores, de 1959.
+- El Convenio n.º 114, sobre el contrato de enrolamiento de los pescadores, de 1959.
+- El Convenio n.º 126, sobre el alojamiento de la tripulación (pescadores), de 1966.
+E: Preámbulo: convenios 112, 113 y 114 (1959) y 126 (1966). El 147 es de marina mercante.
+
+P: De acuerdo con el apartado 2 del anexo I del Real Decreto 618/2020, en los buques de eslora igual o superior a 24 metros, los planos detallados del alojamiento:
++ Se someterán a la aprobación de la Administración Marítima o de una entidad autorizada por esta.
+- Se depositarán en el Instituto Social de la Marina antes de la primera salida del buque a la mar.
+- Solo deberán presentarse a la Capitanía Marítima si el buque realiza mareas de más de tres días.
+- Se someterán a la aprobación de la Inspección de Trabajo y Seguridad Social de la provincia.
+E: Anexo I, apartado 2.
+
+P: Según el apartado 6 del anexo I del Real Decreto 618/2020, en los buques de eslora igual o superior a 24 metros, la altura libre mínima en todos los alojamientos en los que se deba poder circular libremente no deberá ser inferior a:
++ 200 centímetros.
+- 190 centímetros.
+- 210 centímetros.
+- 180 centímetros.
+E: Anexo I, apartado 6.
+
+P: Conforme al apartado 7 del anexo I del Real Decreto 618/2020, ¿están permitidas las aberturas que comuniquen directamente los dormitorios con las bodegas de pescado y las salas de máquinas?
++ No, salvo cuando se trate de salidas de emergencia.
+- Sí, siempre que dispongan de puertas estancas al gas.
+- Sí, en los buques de eslora inferior a veinticuatro metros.
+- No, salvo autorización expresa de la Capitanía Marítima.
+E: Anexo I, apartado 7.
+
+P: Según los apartados 25 y 39 del anexo I del Real Decreto 618/2020, los dormitorios y los comedores:
++ No podrán estar situados en ningún caso delante del mamparo de colisión.
+- Deberán estar situados siempre a proa del mamparo de colisión, lejos de las máquinas.
+- Podrán estar delante del mamparo de colisión solo en los buques de menos de 24 metros.
+- Deberán situarse por encima de la cubierta de francobordo en todos los buques pesqueros.
+E: Anexo I, apartados 25 y 39.
+
+P: De acuerdo con el apartado 27 del anexo I del Real Decreto 618/2020, en los buques de eslora igual o superior a 24 metros pero inferior a 45 metros, la superficie por persona en los dormitorios, sin contar literas y armarios, no deberá ser inferior a:
++ 1,5 metros cuadrados.
+- 1 metro cuadrado.
+- 2 metros cuadrados.
+- 2,5 metros cuadrados.
+E: Anexo I, apartado 27. En buques de 45 m o más, 2 m² (apartado 28).
+
+P: Conforme al apartado 28 del anexo I del Real Decreto 618/2020, en los buques de eslora igual o superior a 45 metros, la superficie por persona en los dormitorios, con exclusión del espacio ocupado por las literas y armarios, no deberá ser inferior a:
++ 2 metros cuadrados.
+- 1,5 metros cuadrados.
+- 3 metros cuadrados.
+- 2,5 metros cuadrados.
+E: Anexo I, apartado 28.
+
+P: Según los apartados 29 y 30 del anexo I del Real Decreto 618/2020, el número máximo de personas por dormitorio es, con carácter general y en los buques de eslora igual o superior a 24 metros, respectivamente:
++ Seis y cuatro personas.
+- Ocho y seis personas.
+- Cuatro y dos personas.
+- Seis y dos personas.
+E: Anexo I, apartados 29 y 30; en buques de 24 m o más caben excepciones autorizadas por la Administración Marítima.
+
+P: Conforme al apartado 32 del anexo I del Real Decreto 618/2020, en los buques de eslora igual o superior a 24 metros, los dormitorios de los oficiales:
++ Se destinarán, cuando sea posible, a una sola persona, y en ningún caso tendrán más de dos literas.
+- Se destinarán siempre a una sola persona y deberán disponer de aseo privado con ducha y retrete.
+- Podrán alojar hasta cuatro oficiales, siempre que dispongan de un escritorio para cada uno de ellos.
+- Se destinarán a dos personas como máximo, salvo el del capitán o patrón, que será individual.
+E: Anexo I, apartado 32.
+
+P: Según el apartado 35 del anexo I del Real Decreto 618/2020, en los buques de eslora igual o superior a 24 metros, las dimensiones interiores de las literas no deberán ser inferiores a:
++ 198 por 80 centímetros.
+- 190 por 68 centímetros.
+- 200 por 90 centímetros.
+- 180 por 70 centímetros.
+E: Anexo I, apartado 35.
+
+P: De acuerdo con el apartado 43 del anexo I del Real Decreto 618/2020, ¿en qué buques los pescadores deberán tener acceso en todo momento a un refrigerador de volumen adecuado y a la posibilidad de preparar bebidas calientes o frías?
++ En los buques con una eslora total de quince metros o más.
+- En los buques con una eslora de veinticuatro metros o más.
+- En los buques con una eslora de cuarenta y cinco metros o más.
+- Solo en los buques que permanezcan más de tres días en el mar.
+E: Anexo I, apartado 43.
+
+P: Conforme al apartado 49 del anexo I del Real Decreto 618/2020, en los buques de eslora igual o superior a 24 metros, los pescadores que no ocupen habitaciones con instalaciones sanitarias privadas deberán disponer de, al menos, una bañera o ducha, un retrete y un lavabo por cada:
++ Cuatro personas o menos.
+- Seis personas o menos.
+- Ocho personas o menos.
+- Diez personas o menos.
+E: Anexo I, apartado 49.
+
+P: Según el apartado 54 del anexo I del Real Decreto 618/2020, deberá disponerse de un local separado que permita dispensar cuidados médicos en:
++ Los buques de más de 500 TRB con quince o más pescadores durante más de tres días, y en los de 45 metros de eslora o más.
+- Los buques de más de 300 TRB con diez o más pescadores durante más de dos días, y en los de 24 metros de eslora o más.
+- Todos los buques pesqueros de eslora igual o superior a 24 metros, cualquiera que sea el número de pescadores a bordo.
+- Solo los buques que faenen a más de 150 millas del puerto más próximo con medios adecuados de asistencia médica.
+E: Anexo I, apartado 54.
+
+P: De acuerdo con el apartado 56 del anexo I del Real Decreto 618/2020, el coste de la ropa blanca proporcionada a los pescadores:
++ Podrá recuperarse como gastos de explotación si así lo estipula un convenio colectivo o el contrato de trabajo.
+- Corre siempre a cargo del pescador, que deberá aportar su propia ropa de cama y su ropa blanca al embarcar.
+- No podrá recuperarse en ningún caso, al ser una obligación del armador sin posibilidad de repercusión.
+- Se repartirá a partes iguales entre el armador y los pescadores, salvo pacto en contrario del convenio.
+E: Anexo I, apartado 56.
+
+P: Según el apartado 58 del anexo I del Real Decreto 618/2020, el acceso de los pescadores a los equipos de comunicación será, en la medida en que sea factible:
++ Razonable y a un costo razonable que no excederá del costo total de las comunicaciones para el armador.
+- Gratuito e ilimitado, con cargo al armador, durante toda la duración de la marea y de las escalas.
+- Limitado a las comunicaciones de urgencia médica con el Centro Radio-Médico del Instituto Social de la Marina.
+- Sujeto a la autorización previa del capitán o patrón y al pago de la tarifa fijada por el armador.
+E: Anexo I, apartado 58.
+
+P: Conforme al apartado 62 del anexo I del Real Decreto 618/2020, los recipientes de gas butano o propano utilizados para cocinar deberán mantenerse:
++ En la cubierta exterior, dentro de un refugio que los resguarde de las fuentes de calor y los choques.
+- En la propia cocina, sujetos con trincas y alejados al menos un metro de los fogones y de la despensa.
+- En la sala de máquinas, en un pañol estanco dotado de detección de gases y de ventilación forzada.
+- En la bodega de pescado, por ser el espacio con temperatura más baja y estable de todo el buque.
+E: Anexo I, apartado 62.
+
+P: De acuerdo con el apartado 69 del anexo I del Real Decreto 618/2020, en los buques pesqueros de eslora igual o superior a 24 metros, las inspecciones frecuentes del alojamiento, del suministro de alimentos y agua y de la higiene de la cocina:
++ Las realiza el capitán o patrón, u otra persona bajo sus órdenes, y sus resultados se consignan.
+- Las realiza la Inspección de Trabajo y Seguridad Social en cada escala del buque en puerto español.
+- Las realiza el armador una vez al año mediante una entidad colaboradora acreditada por la Administración.
+- Las realiza el Instituto Social de la Marina con motivo de la revisión anual del botiquín del buque.
+E: Anexo I, apartado 69.
+
+P: Conforme al artículo 10.1 del Real Decreto 723/2026, de 9 de septiembre, que regula el contrato de trabajo de los pescadores en buques pesqueros abanderados en España, dicho contrato:
++ Se formalizará siempre por escrito, de acuerdo con el artículo 8.2 del Estatuto de los Trabajadores.
+- Podrá ser verbal en los buques de menos de 24 metros que no salgan de las aguas jurisdiccionales.
+- Se formalizará por escrito solo cuando su duración sea superior a cuatro semanas consecutivas.
+- Podrá sustituirse por la anotación del enrolamiento en el rol de despacho y dotación del buque.
+E: Art. 10.1 del RD 723/2026, que sustituye desde el 5-10-2026 al RD 1659/1998 (en el que la DF 2.ª del RD 618/2020 había introducido esta regla).
+
+P: Según el artículo 10.4 del Real Decreto 723/2026, el contrato de trabajo de los pescadores deberá llevarse a bordo, quedando exceptuados de esa obligación:
++ Los buques pesqueros de hasta 24 metros de eslora, salvo si han de entrar en puerto extranjero.
+- Los buques pesqueros de hasta 15 metros de eslora, en cualquier caso y con independencia del destino.
+- Los buques pesqueros que realicen mareas de duración inferior a 24 horas en el caladero nacional.
+- Los buques pesqueros cuyos tripulantes sean todos ellos de nacionalidad española o comunitaria.
+E: Art. 10.4 del RD 723/2026.
+
+P: Conforme al artículo 11.1.l) del Real Decreto 723/2026, si el contrato del pescador se ha celebrado por un período indeterminado, el plazo de preaviso requerido para extinguirlo:
++ No podrá ser más corto para el armador que para el pescador.
+- Será de quince días para ambas partes, salvo pacto individual.
+- No podrá ser más largo para el armador que para el pescador.
+- Será de un mes para el armador y de quince días para el pescador.
+E: Art. 11.1.l).3.º del RD 723/2026.
+
+P: De acuerdo con el artículo 10.3 del Real Decreto 723/2026, en relación con la firma del contrato de trabajo del pescador:
++ El pescador puede pedir asesoramiento legal, y el contrato hace constar si lo ha usado o no.
+- El contrato debe visarlo la Capitanía Marítima antes del enrolamiento del pescador a bordo.
+- El contrato debe firmarse ante notario cuando el pescador sea extranjero de un tercer Estado.
+- El asesoramiento legal es obligatorio y su coste corre siempre a cargo del armador del buque.
+E: Art. 10.3 del RD 723/2026.
+
+P: Según la disposición adicional segunda del Real Decreto 723/2026, el Servicio Público de Empleo Estatal pondrá a disposición de armadores y pescadores un modelo de contrato de trabajo redactado en:
++ Español e inglés.
+- Español y francés.
+- Todas las lenguas oficiales de la UE.
+- Español y las lenguas cooficiales.
+E: DA 2.ª.1.a) del RD 723/2026, igual que preveía antes el RD 1659/1998 en la redacción dada por el RD 618/2020.
