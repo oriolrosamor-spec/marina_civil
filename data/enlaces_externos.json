@@ -195,5 +195,8 @@
   {"titulo": "Real Decreto 38/2009", "boe": "BOE-A-2009-2550", "alcance": "Pruebas de los botes salvavidas y autorización de empresas especializadas", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-2550"},
   {"titulo": "Resolución A.761(18) de la OMI: estaciones de servicio de balsas salvavidas inflables (en inglés)", "boe": "OMI A 18/Res.761", "alcance": "Recomendación completa y apéndices 1 y 2", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.761%2818%29.pdf"},
   {"titulo": "Resolución MSC.55(66) de la OMI: enmiendas a la Resolución A.761(18) (en inglés)", "boe": "OMI MSC.55(66)", "alcance": "Enmiendas a los párrafos 5.4, 5.9, 5.12 y 6.2 y nuevo apéndice 3", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.55%2866%29.pdf"}
+ ],
+ "E035": [
+  {"titulo": "Enmiendas al SOLAS (Resolución MSC.496(105)): nuevo capítulo IV, Radiocomunicaciones", "boe": "BOE-A-2024-5063", "alcance": "Texto vigente del capítulo IV desde el 1-1-2024", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5063"}
  ]
 }
