@@ -291,5 +291,12 @@
   {"titulo": "Enmiendas al Código CIQ (Resolución MSC.440(99))", "boe": "BOE-A-2021-6662", "alcance": "Modelo de certificado de aptitud", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-6662"},
   {"titulo": "Enmiendas al Código CIQ (Resolución MSC.460(101))", "boe": "BOE-A-2022-9840", "alcance": "Definiciones, H2S y capítulos 17 a 19", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-9840"},
   {"titulo": "Enmiendas al Código CIQ (Resolución MSC.526(106))", "boe": "BOE-A-2024-27018", "alcance": "Puertas estancas (2.9.2.1)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-27018"}
+ ],
+ "E045": [
+  {"titulo": "Código NGV 2000 (Resolución MSC.97(73))", "boe": "BOE-A-2002-24527", "alcance": "Texto del Código NGV 2000", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-24527"},
+  {"titulo": "SOLAS capítulo X (enmiendas de 1994)", "boe": "BOE-A-1997-26430", "alcance": "Capítulo X original: definiciones, ámbito y prescripciones", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1997-26430"},
+  {"titulo": "Enmiendas de 2000 al SOLAS (Resolución MSC.99(73))", "boe": "BOE-A-2002-24637", "alcance": "Nueva redacción de las reglas X/1, X/2 y X/3", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-24637"},
+  {"titulo": "Enmiendas al Código NGV 2000 (Resolución MSC.222(82))", "boe": "BOE-A-2009-13628", "alcance": "Capítulos 1, 2, 4 y 7: ámbito, viajes de tránsito, averías", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-13628"},
+  {"titulo": "Enmiendas al Código NGV 2000 (Resolución MSC.175(79))", "boe": "BOE-A-2007-16256", "alcance": "Capítulo 2 y anexo 1", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-16256"}
  ]
 }

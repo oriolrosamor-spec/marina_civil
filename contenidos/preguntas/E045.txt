@@ -1,0 +1,459 @@
+# E045 · SOLAS capítulo X y Código NGV 2000
+# Fuentes: SOLAS capítulo X (BOE-A-1997-26430) y enmiendas de la Resolución MSC.99(73) (BOE-A-2002-24637); Código NGV 2000, Resolución MSC.97(73) (BOE-A-2002-24527); enmiendas MSC.222(82) (BOE-A-2009-13628).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: capítulo X y Código NGV (2017), avería por desgarradura en naves de categoría B (2018), viajes de tránsito sin Permiso de explotación (2022) y nave de categoría A (2026).
+
+P: El Código internacional de seguridad para naves de gran velocidad, 2000 (Código NGV 2000) fue adoptado mediante:
++ La Resolución MSC.97(73), de 5 de diciembre de 2000.
+- La Resolución MSC.36(63), de 20 de mayo de 1994.
+- La Resolución MSC.99(73), de 5 de diciembre de 2000.
+- La Resolución A.373(X), de 14 de noviembre de 1977.
+E: Resolución MSC.97(73). La MSC.99(73) enmendó el capítulo X del SOLAS para hacerlo obligatorio y la MSC.36(63) adoptó el Código NGV 1994.
+
+P: Según la regla X/1 del Convenio SOLAS, en la redacción de la Resolución MSC.99(73), el Código NGV 1994 es el adoptado mediante:
++ La Resolución MSC.36(63).
+- La Resolución MSC.97(73).
+- La Resolución MSC.99(73).
+- La Resolución A.373(X).
+E: Regla X/1.1.
+
+P: De acuerdo con la regla X/1 del Convenio SOLAS, se entiende por nave de gran velocidad la capaz de desarrollar una velocidad máxima en m/s igual o superior a:
++ 3,7 ∇^0,1667, siendo ∇ el desplazamiento correspondiente a la flotación de proyecto (m³).
+- 3,7 ∇^0,5, siendo ∇ el desplazamiento correspondiente a la flotación de verano (m³).
+- 7,19 ∇^0,1667, siendo ∇ el volumen de la obra viva a plena carga en metros cúbicos.
+- 20 nudos, con independencia del desplazamiento de proyecto y del tipo de casco.
+E: Regla X/1.3 (redacción de la MSC.99(73)) y párrafo 1.4.30 del Código NGV 2000.
+
+P: Según la regla X/1 del Convenio SOLAS, quedan exceptuadas de la definición de nave de gran velocidad:
++ Las naves cuyo casco está sustentado por encima del agua por fuerzas aerodinámicas de efecto de superficie.
+- Las naves hidroala cuyo casco queda por encima del agua sustentado por las aletas de soporte.
+- Los aerodeslizadores cuyo peso se sustenta por un colchón de aire generado de modo continuo.
+- Las naves multicasco de eslora inferior a 24 m que transporten menos de 12 pasajeros.
+E: Regla X/1.3 y 1.4.30 del Código: naves sustentadas en modalidad sin desplazamiento por efecto de superficie.
+
+P: Conforme a la regla X/3 del Convenio SOLAS, se considera que toda nave de gran velocidad construida el 1 de julio de 2002 o posteriormente que cumpla en su totalidad el Código NGV 2000, haya sido reconocida y tenga un certificado conforme al Código, ha cumplido lo prescrito en:
++ Los capítulos I a IV y las reglas V/18, 19 y 20.
+- Los capítulos I a XII del Convenio en su totalidad.
+- Únicamente los capítulos II-1 y II-2 del Convenio.
+- Los capítulos III, IV y V, salvo la regla V/19.
+E: Regla X/3.1.2, en la redacción de la MSC.99(73).
+
+P: En relación a las prescripciones del Capítulo X del SOLAS 74/78 y del Código internacional de seguridad para naves de gran velocidad, 2000 (Código NGV), ¿cuál de estas afirmaciones NO es correcta?
++ El Código no es aplicable a naves de pasaje que estén a menos de cuatro horas de un lugar de refugio al 90 % de la velocidad máxima.
+- Una nave que cumpla el Código, reconocida y certificada, no necesita cumplir los capítulos I, II-1, II-2, III y IV del SOLAS.
+- En una nave de pasaje es obligatorio un asiento para cada tripulante y pasajero, situados en un espacio cerrado.
+- Los reconocimientos periódicos dentro de los tres meses de cada fecha de vencimiento anual comprenden obligatoriamente una inspección de la obra viva.
+E: Párrafo 1.3.4.1: el Código se aplica precisamente a las naves de pasaje que no estén a más de 4 horas. Regla X/3, 4.5.1 y 1.5.2.2. Preguntado en 2017.
+
+P: Según el párrafo 1.3.4 del Código NGV 2000, en la redacción de la Resolución MSC.222(82), el Código es aplicable a las naves de pasaje que en el curso de su viaje no estén a más de:
++ 4 horas de un lugar de refugio al 90 % de la velocidad máxima.
+- 8 horas de un lugar de refugio al 90 % de la velocidad máxima.
+- 4 horas de un lugar de refugio a la velocidad mínima de gobierno.
+- 2 horas de un puerto base a la velocidad normal de servicio.
+E: Párrafo 1.3.4.1.
+
+P: De acuerdo con el párrafo 1.3.4 del Código NGV 2000, el Código es aplicable a las naves de carga:
++ De arqueo bruto igual o superior a 500 que a plena carga no estén a más de 8 horas de un lugar de refugio.
+- De cualquier arqueo bruto que a plena carga no estén a más de 4 horas de un lugar de refugio.
+- De arqueo bruto igual o superior a 300 que no estén a más de 8 horas de su puerto base.
+- De arqueo bruto igual o superior a 500 que no estén a más de 12 horas de un lugar de refugio.
+E: Párrafo 1.3.4.2, al 90 % de la velocidad máxima.
+
+P: Según el párrafo 1.3.1 del Código NGV 2000, el Código es aplicable a las naves de gran velocidad que realicen viajes internacionales y cuya quilla haya sido colocada:
++ El 1 de julio de 2002 o posteriormente.
+- El 1 de enero de 1996 o posteriormente.
+- El 1 de julio de 2008 o posteriormente.
+- El 1 de enero de 2002 o posteriormente.
+E: Párrafo 1.3.1.
+
+P: Conforme al párrafo 1.3.2 del Código NGV 2000, se considera fase equivalente a la colocación de la quilla el montaje que suponga la utilización de no menos de:
++ 50 toneladas del material de la estructura del casco o un 3 % de dicho total, si es menor.
+- 50 toneladas del material de la estructura del casco o un 1 % de dicho total, si es menor.
+- 100 toneladas del material de la estructura del casco o un 5 % de dicho total, si es menor.
+- 10 toneladas del material de la estructura del casco o un 3 % de dicho total, si es mayor.
+E: Párrafo 1.3.2.2. Incluye la superestructura y la caseta.
+
+P: De acuerdo con el párrafo 1.3.3 del Código NGV 2000, toda nave de carga que sea transformada en nave de pasaje:
++ Se considerará nave de pasaje construida en la fecha en que comience la transformación.
+- Se considerará nave de pasaje construida en la fecha en que termine la transformación.
+- Conservará la fecha de construcción original a todos los efectos del Código.
+- Quedará exenta del Código si su quilla se colocó antes del 1 de julio de 2002.
+E: Párrafo 1.3.3.2.
+
+P: Según el párrafo 1.3.5 del Código NGV 2000, a menos que se indique expresamente lo contrario, el Código no es aplicable a:
++ Las naves de pesca y las naves de recreo no dedicadas al tráfico comercial.
+- Las naves de carga de arqueo bruto igual o superior a 500 en viajes internacionales.
+- Las naves de pasaje de categoría B que transporten más de 450 pasajeros.
+- Las naves hidroala y los aerodeslizadores que transporten más de 12 pasajeros.
+E: Párrafo 1.3.5: naves de guerra o de tropas, no propulsadas mecánicamente, de madera de construcción primitiva, de recreo no comerciales y de pesca.
+
+P: Conforme al párrafo 1.1 del Código NGV 2000, el objetivo esencial del Código es establecer niveles de seguridad:
++ Equivalentes a los prescritos para los buques tradicionales en el SOLAS y en el Convenio de Líneas de Carga.
+- Superiores a los del SOLAS, dado el mayor riesgo que suponen las altas velocidades de las naves.
+- Inferiores a los del SOLAS, compensados con un régimen de inspecciones del Estado rector del puerto.
+- Idénticos a los del Código IGS, aplicables a todas las compañías que exploten naves de pasaje.
+E: Párrafo 1.1. Se logra con normas de construcción y equipo y estrictos controles operacionales.
+
+P: Según las prescripciones generales del párrafo 1.2.1 del Código NGV 2000, ¿cuál de las siguientes es correcta?
++ No se proveerán literas cerradas para pasajeros.
+- Se proveerán literas cerradas para la mitad del pasaje.
+- Solo los tripulantes dispondrán de un asiento.
+- La nave podrá alejarse sin límite de un lugar de refugio.
+E: Párrafo 1.2.1: todos los pasajeros y tripulantes dispondrán de un asiento y no se proveerán literas cerradas para pasajeros.
+
+P: De acuerdo con el párrafo 1.2.1 del Código NGV 2000, la dirección de la compañía explotadora mantendrá un estricto control sobre la utilización y el mantenimiento de la nave mediante:
++ Un sistema de gestión de calidad.
+- Un plan de protección del buque.
+- Un registro sinóptico continuo.
+- Un plan de emergencia de a bordo.
+E: Párrafo 1.2.1.2.
+
+P: Conforme al párrafo 1.2.2 del Código NGV 2000, introducido por la Resolución MSC.222(82), respecto de los materiales que contengan asbesto:
++ Se prohíbe su nueva instalación, salvo excepciones limitadas como las paletas de ciertos compresores.
+- Se permite su instalación en la estructura siempre que esté encapsulado y señalizado a bordo.
+- Se exige retirar todo el asbesto existente en el primer reconocimiento de renovación.
+- Solo se prohíben en los espacios públicos y en los alojamientos de la tripulación.
+E: Párrafo 1.2.2.
+
+P: Conforme al Código NGV 2000, respecto a una nave de categoría A, ¿cuál de las siguientes afirmaciones es CORRECTA?
++ Opera en rutas en las que se puede rescatar de forma segura a todos los pasajeros y a la tripulación en el tiempo establecido por el Código.
+- Puede transportar más de 450 pasajeros siempre que la ruta cumpla los tiempos de rescate establecidos por el Código.
+- Realiza exclusivamente viajes internacionales entre puertos de Estados Partes en el Convenio SOLAS, sin escalas intermedias en otros puertos.
+- Está construida íntegramente en materiales no combustibles, conforme a lo dispuesto en el capítulo 7 del Código NGV 2000.
+E: Definición de nave de categoría A de la sección 1.4 (1.4.12). Preguntado en 2026.
+
+P: Según la definición de nave de categoría A del Código NGV 2000, el número máximo de pasajeros que puede transportar es:
++ 450.
+- 400.
+- 500.
+- 250.
+E: Párrafo 1.4.12.2.
+
+P: De acuerdo con la definición de nave de categoría A del Código NGV 2000, el tiempo de rescate de todas las personas será el menor del necesario para evitar la hipotermia, el adecuado a la ruta y:
++ 4 horas.
+- 8 horas.
+- 2 horas.
+- 6 horas.
+E: Párrafo 1.4.12.1.
+
+P: Según el Código NGV 2000, la nave de categoría B es la nave de pasaje que no es de categoría A y que:
++ Conserva la capacidad de navegar de forma segura aunque queden fuera de servicio la maquinaria esencial y los sistemas de seguridad de un compartimiento.
+- Transporta como máximo 450 pasajeros en una ruta en la que se puede rescatar de forma segura a todas las personas a bordo en 4 horas.
+- Navega siempre a menos de 8 horas de un lugar de refugio al 90 % de la velocidad máxima con todos los pasajeros sentados.
+- Dispone de dos cámaras de máquinas independientes y de un puesto de gobierno de respeto en la popa de la nave, con dotación permanente durante toda la travesía.
+E: Párrafo 1.4.13.
+
+P: Conforme a las definiciones del Código NGV 2000, se entiende por nave de pasaje la que transporta:
++ Más de 12 pasajeros.
+- Más de 6 pasajeros.
+- Más de 36 pasajeros.
+- Más de 100 pasajeros.
+E: Definición de nave de pasaje de la sección 1.4.
+
+P: Según las definiciones del Código NGV 2000, no se considera pasajero:
++ Un niño de menos de un año.
+- Un niño de menos de dos años.
+- Un niño de menos de cinco años.
+- Un menor de doce años de edad.
+E: Definición de pasajero de la sección 1.4: tampoco el capitán, los tripulantes ni las personas empleadas a bordo.
+
+P: De acuerdo con las definiciones del Código NGV 2000, el lugar de refugio es:
++ Toda zona abrigada natural o artificialmente que pueda utilizarse como abrigo cuando peligre la seguridad de la nave.
+- El puerto indicado en el manual de travesía que cuenta con radiocomunicaciones continuas y con servicios de mantenimiento de la nave.
+- La zona de la nave en la que los pasajeros se reúnen en caso de emergencia para recibir instrucciones.
+- El puerto en que se expidió el Permiso de explotación para naves de gran velocidad a la nave.
+E: Definición de lugar de refugio. El puerto con esos servicios es el puerto base; la zona de reunión, el puesto de reunión.
+
+P: Según el párrafo 1.4.7 del Código NGV 2000, el puerto base es un puerto determinado que se indica en:
++ El manual de travesía.
+- El Permiso de explotación.
+- El plan de evacuación.
+- El certificado de arqueo.
+E: Párrafo 1.4.7.
+
+P: De acuerdo con el párrafo 1.4.2 del Código NGV 2000, el aerodeslizador es la nave en la que la totalidad de su peso, o una parte importante, puede ser soportada por:
++ Un colchón de aire generado de modo continuo.
+- Aletas de soporte con sustentación hidrodinámica.
+- Fuerzas aerodinámicas de efecto de superficie.
+- Dos o más cascos unidos por una cubierta común.
+E: Párrafo 1.4.2.
+
+P: Según el párrafo 1.5.1 del Código NGV 2000, el reconocimiento periódico de la nave se realizará:
++ Dentro de los tres meses anteriores o posteriores a cada fecha de vencimiento anual del certificado.
+- Dentro de los tres meses anteriores o posteriores a la segunda o tercera fecha de vencimiento anual.
+- Cada seis meses, coincidiendo con la renovación del Permiso de explotación de la nave.
+- Solo cuando lo solicite el Estado rector del puerto base en el que opere la nave.
+E: Párrafo 1.5.1.3.
+
+P: Conforme al párrafo 1.5.2 del Código NGV 2000, la inspección de la obra viva en los reconocimientos de renovación y periódico se llevará a cabo:
++ Estando la nave fuera del agua, en condiciones que permitan examinar de cerca cualquier zona con avería.
+- Mediante buzos homologados con la nave a flote, salvo que la Administración disponga otra cosa.
+- Solo en el reconocimiento inicial, porque los periódicos no comprenden la obra viva de la nave.
+- Mediante un vehículo submarino teledirigido, sin necesidad de sacar la nave del agua.
+E: Párrafo 1.5.2.2.
+
+P: Según el párrafo 1.5.2 del Código NGV 2000, el reconocimiento inicial comprenderá, entre otros elementos:
++ Un análisis de los tipos de fallo y de sus efectos, según se estipula en el Código.
+- Una demostración de la evacuación en la mar con todos los pasajeros a bordo.
+- Una prueba de navegación a la velocidad máxima durante al menos ocho horas.
+- Una auditoría del sistema de gestión de la seguridad de la compañía.
+E: Párrafo 1.5.2.1.3.
+
+P: Conforme al párrafo 1.8.4 del Código NGV 2000, el Certificado de seguridad para naves de gran velocidad se expedirá para un periodo que no excederá de:
++ Cinco años.
+- Cuatro años.
+- Dos años.
+- Un año.
+E: Párrafo 1.8.4.
+
+P: Según el párrafo 1.8.10 del Código NGV 2000, la prórroga del certificado para que la nave pueda proseguir su viaje hasta el lugar del reconocimiento no podrá ser superior a:
++ Un mes.
+- Tres meses.
+- Cinco meses.
+- Quince días.
+E: Párrafo 1.8.10.
+
+P: De acuerdo con el párrafo 1.8.9 del Código NGV 2000, si se ha efectuado el reconocimiento de renovación y no se ha podido facilitar el nuevo certificado, el existente podrá refrendarse por un periodo adicional que no exceda de:
++ Cinco meses.
+- Tres meses.
+- Dieciocho meses.
+- Un mes.
+E: Párrafo 1.8.9.
+
+P: Según el párrafo 1.8.13 del Código NGV 2000, el Certificado de seguridad para naves de gran velocidad perderá su validez:
++ Cuando la nave cambie su pabellón por el de otro Estado.
+- Cuando la nave cambie de ruta dentro del mismo Estado.
+- Cuando la nave cambie de capitán o de jefe de máquinas.
+- Cuando la nave opere fuera de su puerto base más de un día.
+E: Párrafo 1.8.13.3. También si no se efectúan los reconocimientos o no se refrenda el certificado.
+
+P: Conforme al párrafo 1.8.14 del Código NGV 2000, los privilegios del Código:
++ No se podrán reclamar para ninguna nave que no tenga un certificado válido.
+- Se podrán reclamar aunque el certificado haya caducado hace menos de un mes.
+- Solo podrán reclamarse ante el Estado rector del puerto base de la nave.
+- Se reclamarán presentando el Permiso de explotación, sin necesidad de certificado.
+E: Párrafo 1.8.14.
+
+P: Según el párrafo 1.9.1 del Código NGV 2000, para que una nave preste servicio comercial necesita:
++ Un Permiso de explotación válido, además del Certificado de seguridad para naves de gran velocidad.
+- Únicamente el Certificado de seguridad para naves de gran velocidad expedido por la Administración.
+- Únicamente el Permiso de explotación expedido por el Estado rector del puerto base de la nave.
+- Un Certificado de seguridad para buques de pasaje y un documento de cumplimiento del Código IGS.
+E: Párrafo 1.9.1.
+
+P: ¿Cuál de las siguientes condiciones exige el Código Internacional de seguridad para naves de gran velocidad, 2000 (Código NGV 2000) para que una nave de carga de gran velocidad pueda realizar un viaje en tránsito sin disponer de Permiso de explotación?
++ El viaje ha de ser un viaje no comercial sin pasajeros ni carga.
+- La duración del viaje ha de ser inferior a ocho horas.
+- El viaje no puede ser un viaje de entrega al puerto base.
+- El viaje no puede deberse a un cambio de ruta de la nave.
+E: Párrafo 1.9.1.1 (MSC.222(82)): los viajes de tránsito incluyen los de entrega y los de cambio de situación. Preguntado en 2022.
+
+P: De acuerdo con el párrafo 1.9.1.1 del Código NGV 2000, los viajes de tránsito que tengan una duración superior al tiempo estipulado en el Código se realizarán, entre otras condiciones, si:
++ El armador ha preparado un plan de seguridad para el viaje, incluido el alojamiento temporal.
+- La nave lleva a bordo un número de pasajeros inferior a la mitad de su capacidad autorizada.
+- El Estado rector del puerto de destino ha expedido un Permiso de explotación provisional.
+- La nave navega siempre a la velocidad máxima para reducir el tiempo de exposición.
+E: Párrafo 1.9.1.1.2. Además, certificado válido, información al capitán y conformidad de la Administración.
+
+P: Según el párrafo 1.9.2 del Código NGV 2000, el Permiso de explotación para naves de gran velocidad lo expedirá:
++ La Administración, tomando como base la información del manual de travesía.
+- El Estado rector del puerto base, previa inspección de la nave en dicho puerto.
+- La organización reconocida que haya realizado el reconocimiento inicial.
+- La compañía, una vez aprobado su sistema de gestión de calidad.
+E: Párrafo 1.9.2. Antes, la Administración consulta con cada Estado rector del puerto (1.9.3).
+
+P: Conforme al párrafo 1.9.4 del Código NGV 2000, si el Estado rector del puerto observa deficiencias al inspeccionar la nave:
++ El Permiso de explotación dejará de ser válido hasta que se corrijan.
+- El Certificado de seguridad quedará anulado por un periodo de un año.
+- La nave deberá someterse a un reconocimiento de renovación completo.
+- El capitán deberá notificarlo a la OMI en el plazo de un mes.
+E: Párrafo 1.9.4.
+
+P: Según el párrafo 1.9.6 del Código NGV 2000, el Permiso de explotación para naves de gran velocidad se ajustará al modelo que figura en:
++ El anexo 2 del Código.
+- El anexo 1 del Código.
+- El anexo 12 del Código.
+- El apéndice del SOLAS.
+E: Párrafo 1.9.6. El anexo 1 contiene el modelo del Certificado de seguridad.
+
+P: De acuerdo con el párrafo 1.9.7 del Código NGV 2000, para determinar las peores condiciones previstas y las limitaciones operacionales que se incluyen en el Permiso de explotación, la Administración tendrá en cuenta los parámetros indicados en:
++ El anexo 12.
+- El anexo 2.
+- El capítulo 4.
+- El anexo 7.
+E: Párrafo 1.9.7, añadido por la MSC.222(82).
+
+P: Según el párrafo 1.12 del Código NGV 2000, cuando el idioma de los manuales no sea el inglés, se facilitará una traducción al inglés como mínimo de:
++ El manual de travesía y el manual de operaciones de la nave.
+- El manual de mantenimiento y el programa de revisiones.
+- Todos los manuales sin excepción, incluido el de formación.
+- El manual de travesía únicamente, si la ruta es nacional.
+E: Párrafo 1.12.2.
+
+P: Conforme al párrafo 1.15.1 del Código NGV 2000, en la redacción de la Resolución MSC.222(82), la Organización volverá a examinar el Código a intervalos que, a ser posible, no excedan de:
++ Seis años.
+- Cuatro años.
+- Cinco años.
+- Diez años.
+E: Párrafo 1.15.1: la MSC.222(82) sustituyó «cuatro años» por «seis años».
+
+P: Según el párrafo 2.6.7 del Código NGV 2000, la extensión longitudinal de la avería en el costado será el menor de los valores siguientes:
++ 0,75 ∇^(1/3), (3 m + 0,225 ∇^(1/3)) u 11 m.
+- 0,2 ∇^(1/3), (3 m + 0,1 ∇^(1/3)) o 14,5 m.
+- 1/3 L^(2/3), 14,5 m o el 10 % de la eslora.
+- 0,04 ∇^(1/3), 0,5 m o el 55 % de la eslora.
+E: Párrafo 2.6.7.1.
+
+P: De acuerdo con el párrafo 2.6.7 del Código NGV 2000, la extensión transversal de la penetración de la avería en el costado será de:
++ 0,2 ∇^(1/3).
+- 0,04 ∇^(1/3).
+- 0,75 ∇^(1/3).
+- B/5 o 11,5 m.
+E: Párrafo 2.6.7.2. La extensión vertical abarca toda la nave.
+
+P: Según el Código NGV 2000, en la avería por desgarradura en el fondo se considerarán por separado dos extensiones longitudinales, una de ellas igual al:
++ 55 % de la eslora L, medida desde el punto más a proa del volumen flotante sumergido.
+- 35 % de la eslora L, medida desde el punto más a popa del volumen flotante sumergido.
+- 100 % de la eslora L en todas las naves, cualquiera que sea su categoría.
+- 25 % de la eslora L, medida desde la perpendicular de proa de la nave.
+E: Párrafo 2.6.9.2.1 (antes 2.6.8.2.1). La otra es el 35 % de L en cualquier lugar si L ≥ 50 m.
+
+P: Conforme al Código NGV 2000, la segunda extensión longitudinal de la avería por desgarradura, en cualquier lugar de la eslora de una nave con L igual o superior a 50 m, es:
++ El 35 % de la eslora L.
+- El 55 % de la eslora L.
+- El 50 % de la eslora L.
+- El 25 % de la eslora L.
+E: Párrafo 2.6.9.2.1.2 (antes 2.6.8.2.1.2). Si L < 50 m, (L/2 + 10) %.
+
+P: Según el Código NGV 2000, la penetración perpendicular al forro de la avería por desgarradura será de:
++ 0,04 ∇^(1/3) o 0,5 m, si este último valor es menor.
+- 0,02 ∇^(1/3) o 0,5 m, si este último valor es mayor.
+- 0,2 ∇^(1/3) o 1 m, si este último valor es menor.
+- 0,1 ∇^(1/3) o 2 m, si este último valor es menor.
+E: Párrafo 2.6.9.2.2 (antes 2.6.8.2.2). La extensión transversal es 0,1 ∇^(1/3).
+
+P: De acuerdo con el Código internacional de seguridad para naves de gran velocidad, 2000, la extensión longitudinal de la avería por desgarradura en el fondo de una nave de categoría B será:
++ Igual al 100 % de la eslora L.
+- El 55 % de la eslora L, desde proa.
+- El 35 % de la eslora L.
+- El 50 % de la eslora L.
+E: Párrafo 2.13.2. Preguntado en 2018.
+
+P: Según el párrafo 2.13.2 del Código NGV 2000, tras la avería por desgarradura del 100 % de la eslora, en las naves de categoría B el ángulo de inclinación en la posición de equilibrio no excederá de:
++ 20°.
+- 10°.
+- 15°.
+- 30°.
+E: Párrafo 2.13.2.1. La gama de brazos positivos será de al menos 15° y el área de 0,015 m·rad.
+
+P: Conforme al párrafo 2.13.1 del Código NGV 2000, después de cualquiera de las averías supuestas, el ángulo de inclinación de la nave de pasaje no excederá normalmente de:
++ 10°, admitiéndose 15° inmediatamente después si se reducen a 10° en 15 minutos.
+- 15°, admitiéndose 20° inmediatamente después si se reducen a 15° en 30 minutos.
+- 20°, admitiéndose 25° si no se produce la inmersión de la cubierta de intemperie.
+- 7°, sin posibilidad de admitir ángulos mayores en ninguna fase de la inundación.
+E: Párrafo 2.13.1.1. Con superficies antideslizantes y asideros apropiados.
+
+P: Según el Código NGV 2000, después de cesar la inundación, la línea de flotación definitiva de una nave que no sea anfibia aerosustentada quedará por debajo de cualquier abertura de inundación a una distancia de al menos:
++ El 50 % de la altura significativa de las olas en las peores condiciones previstas.
+- El 25 % de la altura significativa de las olas en las peores condiciones previstas.
+- 76 mm en todo caso, con independencia de las condiciones de la mar previstas.
+- El 100 % de la altura significativa de las olas en las condiciones críticas de proyecto.
+E: Párrafo 2.6.11.1 (actual 2.6.12.1). En las anfibias aerosustentadas, el 25 %.
+
+P: Conforme al párrafo 2.6.2 del Código NGV 2000, la permeabilidad que se adopta en general para los espacios ocupados por máquinas es:
++ 85 %.
+- 95 %.
+- 60 %.
+- 90 %.
+E: Párrafo 2.6.2: carga o provisiones 60 %, alojamientos 95 %, máquinas 85 %, vehículos 90 %.
+
+P: Según el párrafo 2.10 del Código NGV 2000, añadido por la Resolución MSC.222(82), para calcular el momento escorante de los pasajeros, cuando haya asientos se considerará cada asiento ocupado y los demás pasajeros distribuidos por las zonas libres a razón de:
++ Cuatro pasajeros por metro cuadrado.
+- Dos pasajeros por metro cuadrado.
+- Seis pasajeros por cada metro cuadrado.
+- Un pasajero por metro cuadrado.
+E: Párrafo 2.10.10.
+
+P: De acuerdo con el párrafo 4.5.1 del Código NGV 2000, los asientos de la nave:
++ Se instalarán uno por cada pasajero y tripulante autorizado y estarán situados en espacios cerrados.
+- Se instalarán para el 50 % de los pasajeros y podrán situarse en las cubiertas expuestas.
+- Solo son obligatorios para la tripulación de guardia en el compartimiento de gobierno.
+- Se instalarán uno por cada pasajero, pudiendo sustituirse por literas en viajes nocturnos.
+E: Párrafo 4.5.1.
+
+P: Según el párrafo 4.2.4 del Código NGV 2000, el capitán podrá pedir a los pasajeros, mediante el sistema megafónico y el de información visual:
++ «Siéntense, por favor», siempre que se sobrepase el grado de seguridad 1.
+- Que se pongan los chalecos salvavidas antes de cada salida de puerto.
+- Que se dirijan a la cubierta expuesta cuando empeore el estado de la mar.
+- Que se concentren en la popa para mejorar el asiento de la nave.
+E: Párrafo 4.2.4 (tabla 1 del anexo 3).
+
+P: Conforme al párrafo 4.2.1 del Código NGV 2000, el nivel de presión acústica de la alarma general de emergencia será como mínimo de:
++ 10 dB(A) por encima del ruido ambiental.
+- 20 dB(A) por encima del ruido ambiental.
+- 80 dB(A) en todos los espacios públicos.
+- 5 dB(A) por encima del ruido ambiental.
+E: Párrafo 4.2.1, navegando a la velocidad normal de crucero.
+
+P: Según la tabla 4.4.2 del Código NGV 2000, en el grado de proyecto 1 (aceleración de abordaje inferior a 3 g):
++ Se permiten sofás y no se prescriben cinturones de seguridad.
+- No se permiten sofás y los asientos irán hacia proa o hacia popa.
+- Se exigen cinturones abdominales en todos los asientos de pasajeros.
+- Las mesas están prohibidas en todos los espacios públicos de la nave.
+E: Tabla 4.4.2. En el grado de proyecto 2 no se permiten sofás y los asientos van hacia proa o popa.
+
+P: De acuerdo con el párrafo 4.4.5 del Código NGV 2000, en la redacción de la Resolución MSC.222(82):
++ Los apoyabrazos y los respaldos de los asientos de los espacios públicos pueden servir de asideros.
+- Los pasillos de los espacios públicos no necesitan asideros si la nave es de categoría A.
+- Los asideros solo son obligatorios en las escaleras que comunican distintas cubiertas.
+- Los asideros se instalarán únicamente en el compartimiento de gobierno de la nave.
+E: Párrafo 4.4.5: a ambos lados de cualquier pasillo habrá asideros adecuados.
+
+P: Según el párrafo 4.6.1 del Código NGV 2000, se instalarán cinturones de seguridad de anclaje en tres puntos o con correaje para los hombros:
++ En los asientos desde los que se pueda gobernar la nave y en las naves con aceleración de abordaje superior a 3.
+- En todos los asientos de todas las naves, con independencia de su aceleración de abordaje de proyecto.
+- Solo en los asientos de los niños menores de un año y de las personas con movilidad reducida.
+- Solo en las naves de categoría B que naveguen a más de 4 horas de un lugar de refugio.
+E: Párrafo 4.6.1 (la MSC.222(82) sustituyó «3g» por «3»).
+
+P: Conforme al párrafo 4.7.4 del Código NGV 2000, cada uno de los espacios públicos destinados a los pasajeros dispondrá como mínimo de:
++ Dos salidas tan separadas entre sí como sea factible.
+- Una salida de anchura no inferior a 1200 mm.
+- Tres salidas, una de ellas a la cubierta expuesta de la nave.
+- Dos salidas, ambas en el mismo extremo del espacio.
+E: Párrafo 4.7.4.
+
+P: Según el párrafo 4.7.13 del Código NGV 2000, la anchura de los pasillos, puertas y escaleras que formen parte de las vías de evacuación no será inferior a:
++ 900 mm en las naves de pasaje y 700 mm en las naves de carga.
+- 700 mm en las naves de pasaje y 600 mm en las naves de carga.
+- 1200 mm en las naves de pasaje y 900 mm en las naves de carga.
+- 800 mm en todas las naves, cualquiera que sea su tipo o categoría.
+E: Párrafo 4.7.13. Puede reducirse a 600 mm en espacios donde normalmente no hay nadie.
+
+P: De acuerdo con el párrafo 4.7.14 del Código NGV 2000, añadido por la Resolución MSC.222(82), los espacios de categoría especial utilizados para la estiba de vehículos estarán provistos de pasarelas de una anchura de al menos:
++ 600 mm.
+- 900 mm.
+- 700 mm.
+- 450 mm.
+E: Párrafo 4.7.14.
+
+P: Según el párrafo 4.8.1 del Código NGV 2000, los medios para la evacuación estarán proyectados de modo que la nave se pueda evacuar en un tiempo igual a:
++ (PEC − 7)/3 minutos, siendo PEC el tiempo de protección estructural contra incendios.
+- PEC/2 minutos, siendo PEC el tiempo de protección estructural contra incendios.
+- 30 minutos en las naves de pasaje y 60 minutos en las naves de carga.
+- (PEC − 10)/4 minutos, siendo PEC el tiempo de protección contra incendios.
+E: Párrafo 4.8.1: un tercio del PEC de las zonas de elevado riesgo de incendio menos 7 minutos de detección y extinción.
+
+P: Conforme al párrafo 4.8.4 del Código NGV 2000, en las naves de categoría A el tiempo de evacuación de la demostración incluirá:
++ El tiempo que necesitan los pasajeros y la tripulación para ponerse los chalecos salvavidas.
+- Solo el tiempo de embarque, porque los pasajeros llevarán ya puestos los chalecos salvavidas.
+- El tiempo de navegación de las embarcaciones de supervivencia hasta el lugar de refugio.
+- El tiempo de rescate de todas las personas por los medios de salvamento de la zona.
+E: Párrafo 4.8.4.1. En la categoría B y en las naves de carga, los pasajeros pueden llevar ya el chaleco y estar en los puestos de reunión.
+
+P: Según el párrafo 4.8.3 del Código NGV 2000, el tiempo de evacuación prescrito se comprobará mediante:
++ Una demostración práctica en condiciones controladas en presencia de la Administración.
+- Un cálculo teórico remitido a la OMI sin necesidad de ninguna demostración.
+- Un simulacro con la nave en navegación a la velocidad máxima y mar gruesa.
+- Una auditoría documental del Estado rector del puerto base de la nave.
+E: Párrafo 4.8.3. La demostración comienza con la nave a flote en puerto, en condiciones de calma (4.8.7).
