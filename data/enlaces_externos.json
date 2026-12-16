@@ -261,5 +261,18 @@
   {"titulo": "Resolución MSC.273(85): enmiendas de 2008 al Código IGS", "boe": "BOE-A-2010-17573", "alcance": "Evaluación de riesgos, operaciones de a bordo, auditorías internas y párrafos 13.12 a 13.14; en vigor el 1-7-2010", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-17573"},
   {"titulo": "Resolución MSC.353(92): enmiendas al Código IGS", "boe": "BOE-A-2015-5852", "alcance": "Nuevos párrafos 6.2 (dotación) y 12.2 (tareas delegadas); en vigor el 1-1-2015", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-5852"},
   {"titulo": "Reglamento (CE) 336/2006, aplicación del Código IGS en la Comunidad", "boe": "DOUE-L-2006-80412", "alcance": "Ámbito, excepciones y certificación; anexo I con el Código IGS y anexo II con la parte B", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2006-80412"}
+ ],
+ "E046": [
+  {"titulo": "Enmiendas de 1994 al SOLAS: nuevos capítulos X y XI", "boe": "BOE-A-1997-26430", "alcance": "Texto original del capítulo XI (reglas 1 a 4) y del capítulo X", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1997-26430"},
+  {"titulo": "Conferencia SOLAS de 2002: capítulos XI-1 y XI-2", "boe": "BOE-A-2004-7267", "alcance": "Marcado del número IMO, registro sinóptico continuo (regla XI-1/5) y capítulo XI-2 completo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-7267"},
+  {"titulo": "Código internacional para la protección de los buques y de las instalaciones portuarias (PBIP)", "boe": "BOE-A-2004-15290", "alcance": "Partes A y B del Código PBIP; en vigor el 1-7-2004", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-15290"},
+  {"titulo": "Resolución MSC.194(80): enmiendas de 2005 al SOLAS", "boe": "BOE-A-2007-7015", "alcance": "Nueva regla XI-1/3-1 (número de la compañía y del propietario inscrito) y datos nuevos del RSC", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-7015"},
+  {"titulo": "Resolución MSC.196(80): enmiendas al Código PBIP", "boe": "BOE-A-2008-18987", "alcance": "Número de identificación de la compañía en los modelos de certificado", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-18987"},
+  {"titulo": "Resolución MSC.257(84): regla XI-1/6", "boe": "BOE-A-2009-17883", "alcance": "Investigación de siniestros y sucesos marítimos; en vigor el 1-1-2010", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-17883"},
+  {"titulo": "Resolución MSC.325(90): enmiendas de 2012 al SOLAS", "boe": "BOE-A-2014-5774", "alcance": "Regla XI-1/2: remisión al Código ESP 2011", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-5774"},
+  {"titulo": "Resolución MSC.350(92): enmiendas de 2013 al SOLAS", "boe": "BOE-A-2015-7394", "alcance": "Regla XI-1/1: autorización de organizaciones reconocidas conforme al Código OR", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-7394"},
+  {"titulo": "Resolución MSC.380(94): enmiendas de 2014 al SOLAS", "boe": "BOE-A-2016-6018", "alcance": "Regla XI-1/7: instrumentos de ensayo de la atmósfera en espacios cerrados; en vigor el 1-7-2016", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-6018"},
+  {"titulo": "Reglamento (CE) 725/2004, mejora de la protección de los buques y las instalaciones portuarias", "boe": "DOUE-L-2004-80940", "alcance": "Ámbito y calendario, parte B obligatoria, información previa a la entrada en puerto", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2004-80940"},
+  {"titulo": "Real Decreto 1617/2007, mejora de la protección de los puertos y del transporte marítimo", "boe": "BOE-A-2007-21917", "alcance": "Órganos competentes, planes y declaración de cumplimiento de los puertos (texto consolidado)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-21917"}
  ]
 }
