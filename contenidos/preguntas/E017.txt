@@ -1,0 +1,417 @@
+# E017 · Orden FOM/2296/2002, programas de formación de marineros y patrón portuario y certificados de especialidad
+# Fuentes: Orden FOM/2296/2002 (BOE-A-2002-18310), texto consolidado; Real Decreto 269/2022 (BOE-A-2022-6047), DT 4.ª, DA 1.ª y DF 2.ª; Resolución de la DGMM de 14 de noviembre de 2016 (BOE-A-2016-11462).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: certificados de marinero sin caducidad (2017), certificados extranjeros del art. 20.1 (2024 y 2026) y certificados que no son de especialidad (2025).
+
+P: Conforme a la disposición transitoria cuarta del Real Decreto 269/2022, ¿cuál es la situación de la Orden FOM/2296/2002?
++ Sigue en vigor, en lo que no se oponga al real decreto, hasta su regulación por el Ministerio
+- Quedó derogada por completo con la entrada en vigor del Real Decreto 269/2022
+- Sigue en vigor solo para los buques pesqueros, hasta que se dicte una nueva orden
+- Prevalece sobre el real decreto en todo lo relativo a los certificados de suficiencia
+E: DT 4.ª b) del RD 269/2022. La nueva regulación será la orden ministerial prevista en su artículo 63.
+
+P: De acuerdo con el artículo 1 de la Orden FOM/2296/2002, ¿cuál de estas materias forma parte de su objeto?
++ Las condiciones exigibles a los centros que impartan los cursos
+- El régimen de jornada y descanso de los tripulantes de buques civiles
+- La expedición del Documento de Identidad del Marino a la gente de mar
+- Los reconocimientos médicos de aptitud para el embarque marítimo
+E: Artículo 1: certificados de especialidad, programas de marineros y patrón portuario, y condiciones de los centros.
+
+P: De acuerdo con la disposición final de la Orden FOM/2296/2002, ¿cuándo entró en vigor?
++ A los dos meses de su publicación en el BOE
+- Al día siguiente de su publicación en el BOE
+- A los veinte días de su publicación en el BOE
+- A los seis meses de su publicación en el BOE
+E: Disposición final.
+
+P: De acuerdo con el artículo 4 de la Orden FOM/2296/2002, ¿cuál de los siguientes NO es un certificado de especialidad?
++ Marinero de puente
+- Formación básica
+- Avanzado en lucha contra incendios
+- Buques petroleros
+E: El art. 4 enumera 13 certificados. Marinero de puente es un título (hoy certificado de suficiencia) cuyo programa regula el art. 2. Pregunta del Tribunal (2025).
+
+P: De acuerdo con el artículo 4 de la Orden FOM/2296/2002, ¿cuál de los siguientes es un certificado de especialidad?
++ Radar de punteo automático (ARPA)
+- Patrón portuario de la Marina Mercante
+- Marinero de máquinas de la Marina Mercante
+- Observador de radar de la Marina Mercante
+E: Art. 4 m). El Observador de Radar se suprimió (DT 3.ª) y patrón portuario y marinero no son certificados de especialidad.
+
+P: De acuerdo con el artículo 4 de la Orden FOM/2296/2002, ¿cuántos certificados de especialidad se crean?
++ Trece
+- Diez
+- Nueve
+- Quince
+E: Art. 4, letras a) a m).
+
+P: De acuerdo con el artículo 4 de la Orden FOM/2296/2002, ¿quién expide los certificados de especialidad?
++ La DGMM, a través de las Capitanías Marítimas, a instancia del interesado
+- El centro de formación homologado, al finalizar cada curso con aprovechamiento
+- El Instituto Social de la Marina, a través de sus direcciones provinciales
+- La Sociedad de Salvamento y Seguridad Marítima, a solicitud de la naviera
+E: Art. 4, último párrafo.
+
+P: De acuerdo con el artículo 5 de la Orden FOM/2296/2002, ¿a quién se exige el certificado de formación básica?
++ A todo el personal que ejerza funciones profesionales marítimas en buques civiles
+- Solo a los capitanes y oficiales de buques de pasaje de más de 500 GT
+- Solo a los tripulantes de buques mercantes de arqueo superior a 75 GT
+- Solo a los marineros que formen parte de la guardia de navegación
+E: Art. 5.1: también a quien tenga tareas de seguridad o de prevención de la contaminación.
+
+P: De acuerdo con el artículo 5 de la Orden FOM/2296/2002, ¿qué sección del Código de Formación debe cumplir el curso de formación básica?
++ La sección A-VI/1
+- La sección A-VI/3
+- La sección A-II/4
+- La sección A-V/2
+E: Art. 5.2.
+
+P: De acuerdo con el artículo 5 de la Orden FOM/2296/2002, ¿cuál es la duración mínima del curso de formación básica?
++ Setenta horas, 45 de teoría y 25 de prácticas
+- Sesenta horas, 45 de teoría y 15 de prácticas
+- Cuarenta horas, 25 de teoría y 15 de prácticas
+- Ochenta horas, 50 de teoría y 30 de prácticas
+E: Art. 5.3.
+
+P: De acuerdo con el artículo 5.4 de la Orden FOM/2296/2002, ¿cuándo debe recibir la formación de familiarización el personal embarcado en un puerto?
++ En las 24 horas siguientes a la salida del buque de puerto
+- Antes de que el buque salga del puerto en que embarcó
+- En las 48 horas siguientes a la salida del buque de puerto
+- En la primera semana de navegación tras el embarque
+E: Art. 5.4: se anota en el Diario de Navegación.
+
+P: De acuerdo con el artículo 5.4 de la Orden FOM/2296/2002, ¿dónde se deja constancia de la formación de familiarización impartida a bordo?
++ En el Diario de Navegación
+- En la libreta marítima de cada tripulante
+- En el rol de despacho y dotación del buque
+- En el registro de la Capitanía Marítima
+E: Art. 5.4, último párrafo.
+
+P: De acuerdo con el artículo 6 de la Orden FOM/2296/2002, ¿a quién se exige el certificado avanzado en lucha contra incendios en buques pesqueros?
++ A capitanes y oficiales de pesqueros de más de 50 metros de eslora
+- A capitanes y oficiales de pesqueros de más de 20 metros de eslora
+- A todos los tripulantes de pesqueros de más de 24 metros de eslora
+- A capitanes y oficiales de pesqueros de más de 12 metros de eslora
+E: Art. 6.1.c).
+
+P: De acuerdo con el artículo 6 de la Orden FOM/2296/2002, ¿a partir de qué arqueo se exige el certificado avanzado en lucha contra incendios a capitanes y oficiales de buques mercantes?
++ Más de 75 GT
+- Más de 500 GT
+- Más de 100 GT
+- Más de 3.000 GT
+E: Art. 6.1.b).
+
+P: De acuerdo con el artículo 6 de la Orden FOM/2296/2002, ¿qué sección del Código de Formación debe cumplir el curso avanzado en lucha contra incendios?
++ La sección A-VI/3
+- La sección A-VI/1
+- La sección A-VI/2
+- La sección A-V/1
+E: Art. 6.2. Duración mínima: 24 horas (12 + 12).
+
+P: De acuerdo con el artículo 7 de la Orden FOM/2296/2002, ¿a quién se exige en buques pesqueros el certificado de embarcaciones de supervivencia y botes de rescate no rápidos?
++ A capitanes y oficiales de pesqueros de más de 20 metros de eslora
+- A capitanes y oficiales de pesqueros de más de 50 metros de eslora
+- A todos los tripulantes de pesqueros de más de 12 metros de eslora
+- A capitanes y oficiales de pesqueros de más de 45 metros de eslora
+E: Art. 7.1.c).
+
+P: De acuerdo con el artículo 7 de la Orden FOM/2296/2002, ¿qué párrafos de la sección A-VI/2 debe cumplir el curso de embarcaciones de supervivencia y botes no rápidos?
++ Los párrafos 1 a 4
+- Los párrafos 5 a 8
+- Los párrafos 1 a 8
+- Los párrafos 9 a 14
+E: Art. 7.2. Los párrafos 5 a 8 corresponden a botes rápidos (art. 8).
+
+P: De acuerdo con el artículo 8 de la Orden FOM/2296/2002, ¿qué se requiere para la expedición del certificado de botes de rescate rápidos?
++ Haber realizado el curso de embarcaciones de supervivencia y botes no rápidos
+- Haber realizado previamente el curso avanzado de lucha contra incendios
+- Tener en vigor el certificado de Operador restringido del SMSSM
+- Haber embarcado seis meses en un buque de pasaje de más de 500 GT
+E: Art. 8.4: ambos cursos pueden integrarse en un mismo módulo.
+
+P: De acuerdo con el artículo 8 de la Orden FOM/2296/2002, ¿cuál es la duración mínima del curso de botes de rescate rápidos?
++ Dieciséis horas, 9 de teoría y 7 de prácticas
+- Veinticuatro horas, 12 de teoría y 12 de prácticas
+- Treinta horas, 15 de teoría y 15 de prácticas
+- Doce horas, 6 de teoría y 6 de prácticas
+E: Art. 8.3.
+
+P: De acuerdo con el artículo 9 de la Orden FOM/2296/2002, ¿a quién se exige el certificado de Operador general del SMSSM?
++ A capitanes y oficiales de guardia de buques SMSSM que naveguen fuera de la zona A1
+- A todos los oficiales de puente de buques que naveguen solo en la zona A1
+- A los marineros de puente que formen parte de la guardia de navegación
+- Solo a los oficiales radioelectrónicos de buques de pasaje de más de 500 GT
+E: Art. 9.1: a los buques que solo navegan en la zona A1 se les exige el de Operador restringido (art. 10).
+
+P: De acuerdo con el artículo 9 de la Orden FOM/2296/2002, ¿cuál es la duración mínima del curso de Operador general del SMSSM?
++ 120 horas, 50 de teoría y 70 de prácticas
+- 80 horas, 30 de teoría y 50 de prácticas
+- 40 horas, 15 de teoría y 25 de prácticas
+- 100 horas, 60 de teoría y 40 de prácticas
+E: Art. 9.3.
+
+P: De acuerdo con el artículo 9.4 de la Orden FOM/2296/2002, ¿qué curso pueden hacer los poseedores del certificado de Operador restringido para obtener el de Operador general?
++ Un curso de adaptación de 80 horas
+- Un curso de adaptación de 24 horas
+- Un curso de adaptación de 40 horas
+- Un curso de adaptación de 16 horas
+E: Art. 9.4: 30 horas de teoría y 50 de prácticas y evaluación.
+
+P: De acuerdo con el artículo 10 de la Orden FOM/2296/2002, ¿a quién se exige el certificado de Operador restringido del SMSSM?
++ A capitanes y oficiales de guardia de buques SMSSM que naveguen en la zona A1
+- A capitanes y oficiales de guardia de buques SMSSM que naveguen en la zona A3
+- A todos los marineros de buques de pasaje que naveguen en la zona A2
+- A los patrones de embarcaciones de recreo que naveguen en la zona A1
+E: Art. 10.1.
+
+P: De acuerdo con el artículo 10.4 de la Orden FOM/2296/2002, ¿qué curso de adaptación pueden hacer los titulares del certificado de Radiotelefonista Naval para obtener el de Operador restringido?
++ Un curso de 24 horas, 10 de teoría y 14 de prácticas
+- Un curso de 80 horas, 30 de teoría y 50 de prácticas
+- Un curso de 16 horas, 6 de teoría y 10 de prácticas
+- Un curso de 40 horas, 15 de teoría y 25 de prácticas
+E: Art. 10.4: Radiotelefonista Naval de la Orden de 16-10-1990.
+
+P: De acuerdo con el artículo 11 de la Orden FOM/2296/2002, ¿qué certificado es previo a los de buques petroleros, gaseros y quimiqueros?
++ Familiarización en buques tanque
+- Avanzado en lucha contra incendios
+- Básico de buques de pasaje
+- Botes de rescate rápidos
+E: Art. 11.2: puede integrarse con ellos en un mismo módulo.
+
+P: De acuerdo con el artículo 11 de la Orden FOM/2296/2002, ¿qué párrafos de la sección A-V/1 debe cumplir el curso de familiarización en buques tanque?
++ Los párrafos 1 a 7
+- Los párrafos 9 a 14
+- Los párrafos 16 a 21
+- Los párrafos 23 a 34
+E: Art. 11.3. Petroleros: 9 a 14; quimiqueros: 16 a 21; gaseros: 23 a 34.
+
+P: De acuerdo con el artículo 12 de la Orden FOM/2296/2002, ¿cuál es la duración mínima del curso de buques petroleros?
++ 40 horas, 30 de teoría y 10 de prácticas
+- 30 horas, 15 de teoría y 15 de prácticas
+- 24 horas, 12 de teoría y 12 de prácticas
+- 60 horas, 40 de teoría y 20 de prácticas
+E: Art. 12.3. Igual duración tienen los de gaseros (art. 13) y quimiqueros (art. 14).
+
+P: De acuerdo con el artículo 15 de la Orden FOM/2296/2002, ¿en qué buques se exige el certificado básico de buques de pasaje?
++ En los de 100 a 500 GT o autorizados a llevar más de 50 y menos de 300 pasajeros
+- En los de más de 500 GT o autorizados a transportar 300 pasajeros o más
+- En todos los buques de pasaje que realicen viajes internacionales
+- En los de menos de 100 GT o autorizados a llevar hasta 50 pasajeros
+E: Art. 15.1. Curso de 16 horas (12 + 4).
+
+P: De acuerdo con el artículo 16 de la Orden FOM/2296/2002, ¿en qué buques se exige el certificado de buques ro-ro de pasaje y de pasaje distintos a ro-ro?
++ En los de 500 GT o más, o autorizados a llevar 300 pasajeros o más
+- En los de 100 a 500 GT, o autorizados a llevar de 50 a 300 pasajeros
+- Solo en los buques ro-ro de pasaje de más de 3.000 GT de arqueo
+- Solo en los buques de pasaje que naveguen en aguas interiores
+E: Art. 16.1, primer párrafo.
+
+P: De acuerdo con el artículo 16 de la Orden FOM/2296/2002, modificado por la Orden FOM/2947/2005, ¿en qué otros buques se exige ese mismo certificado?
++ En los de pasaje no ro-ro en viajes internacionales, sea cual sea su arqueo
+- En todos los buques de carga rodada, aunque no transporten pasajeros
+- En los de pasaje ro-ro que naveguen solo dentro de las aguas de un puerto
+- En las embarcaciones de recreo autorizadas a llevar más de 12 personas
+E: Art. 16.1, segundo párrafo, añadido por la Orden FOM/2947/2005.
+
+P: De acuerdo con el artículo 16 de la Orden FOM/2296/2002, ¿cuál es la duración mínima del curso de buques ro-ro de pasaje y de pasaje distintos a ro-ro?
++ 32 horas, 24 de teoría y 8 de prácticas
+- 16 horas, 12 de teoría y 4 de prácticas
+- 24 horas, 12 de teoría y 12 de prácticas
+- 40 horas, 30 de teoría y 10 de prácticas
+E: Art. 16.3.
+
+P: De acuerdo con el artículo 17 de la Orden FOM/2296/2002, ¿qué habilitación adicional confiere el certificado de radar de punteo automático (ARPA)?
++ Operar radares no dotados de sistemas de punteo automático
+- Ejercer como operador restringido del SMSSM en la zona A1
+- Formar parte de la guardia de navegación como marinero
+- Ejercer como instructor en los cursos de radar homologados
+E: Art. 17.4. Curso de 30 horas (12 + 18).
+
+P: De acuerdo con el artículo 18 de la Orden FOM/2296/2002, ¿qué necesitan los capitanes y oficiales de naves de gran velocidad o de sustentación dinámica?
++ Una autorización de la Administración marítima
+- Un certificado de especialidad del anexo II
+- Un refrendo de la Organización Marítima Internacional
+- Un certificado del astillero constructor de la nave
+E: Art. 18.1.
+
+P: De acuerdo con el artículo 18 de la Orden FOM/2296/2002, ¿quién emite la certificación de haber recibido la formación para naves de gran velocidad?
++ La compañía naviera, indicando tipo y modelo de nave y ruta
+- La Capitanía Marítima, tras un examen teórico en sus oficinas
+- El centro de formación homologado por la DGMM para el curso
+- La sociedad de clasificación que certifica la nave de que se trate
+E: Art. 18.3. La Capitanía Marítima hace las pruebas y da el visto bueno (art. 18.4).
+
+P: De acuerdo con el artículo 19 de la Orden FOM/2296/2002, ¿qué documento acredita haber superado el curso al solicitar un certificado de especialidad?
++ El certificado del centro homologado conforme al anexo IV
+- Una declaración jurada del interesado sobre su formación
+- El certificado de embarco expedido por la naviera
+- El acta de la inspección de la Capitanía Marítima
+E: Art. 19.1.a). También DNI o pasaporte, tasa y fotografía para los modelos del anexo III.
+
+P: De acuerdo con el artículo 19.2 de la Orden FOM/2296/2002, ¿qué validez tienen los certificados de Operador general y restringido del SMSSM?
++ Cinco años, revalidables por iguales periodos
+- Dos años, revalidables por iguales periodos
+- Diez años, sin posibilidad de revalidación
+- Tienen validez indefinida, sin revalidación
+E: Art. 19.2, conforme a la regla I/11 del STCW. Igual para los de buques tanque y de pasaje.
+
+P: De acuerdo con el artículo 19.2 de la Orden FOM/2296/2002, ¿qué embarco permite revalidar un certificado de especialidad?
++ Un año en los últimos cinco o tres meses en el último año
+- Seis meses en los últimos dos años o un mes en el último año
+- Dos años en los últimos cinco o seis meses en el último año
+- Tres meses en los últimos cinco años, con cualquier función
+E: Art. 19.2.a): con funciones equivalentes a las del certificado.
+
+P: De acuerdo con el artículo 19.2 de la Orden FOM/2296/2002, ¿cuál es la duración mínima del curso de actualización para revalidar el certificado de Operador general del SMSSM?
++ Dieciséis horas
+- Seis horas
+- Ocho horas
+- Veinticuatro horas
+E: Art. 19.2.b): con carácter general, 6 horas; el de Operador general, 16.
+
+P: De acuerdo con el artículo 19 de la Orden FOM/2296/2002, ¿qué plazo se da al interesado para subsanar la falta de documentación en una solicitud?
++ Diez días
+- Quince días
+- Un mes
+- Tres días
+E: Art. 19.4: si no subsana, se archivan las actuaciones previa resolución.
+
+P: De acuerdo con el artículo 20.1 de la Orden FOM/2296/2002, ¿puede embarcar en un buque español un tripulante con un certificado de especialidad extranjero?
++ Sí, si el Estado cumple el STCW y así lo ha reconocido el Comité de Seguridad Marítima de la OMI
+- Sí, en cualquier caso, siempre que el certificado esté redactado en castellano o en inglés
+- No, los certificados de especialidad deben ser expedidos siempre por la DGMM
+- Sí, solo si el Estado tiene un convenio bilateral con España y lo autoriza la DGMM
+E: Art. 20.1: el certificado debe citar la regla aplicable y conferir facultades iguales o superiores. Pregunta del Tribunal (2024 y 2026).
+
+P: De acuerdo con el artículo 20.1 de la Orden FOM/2296/2002, ¿qué facultades debe conferir un certificado extranjero para ser aceptado?
++ Las mismas facultades o superiores a las definidas en la Orden
+- Únicamente las facultades mínimas del Código de Formación
+- Las que determine en cada caso el capitán del buque español
+- Cualesquiera, si lo expide un Estado miembro de la OMI
+E: Art. 20.1.
+
+P: De acuerdo con el artículo 20.2 de la Orden FOM/2296/2002, ¿qué ocurre con un certificado expedido por un Estado que no es parte del Convenio STCW?
++ La DGMM comprueba que la formación es similar a la establecida en la Orden
+- Se acepta directamente si el tripulante acredita un año de embarco
+- No puede reconocerse en ningún caso para embarcar en buques españoles
+- Lo convalida el capitán del buque tras una prueba práctica a bordo
+E: Art. 20.2: se presentan el certificado, los programas y su duración, legalizados y traducidos.
+
+P: De acuerdo con el artículo 20.2 de la Orden FOM/2296/2002, ¿qué ocurre mientras la DGMM comprueba un certificado extranjero de un Estado no parte?
++ No se autoriza el enrole del tripulante
+- El tripulante puede enrolarse con carácter provisional
+- El tripulante puede embarcar durante un máximo de tres meses
+- El capitán decide si el tripulante puede embarcar o no
+E: Art. 20.2, último inciso.
+
+P: De acuerdo con el artículo 20.2 de la Orden FOM/2296/2002, ¿cómo debe legalizarse la documentación de un certificado de un Estado no parte?
++ Por vía diplomática o mediante la apostilla del Convenio de La Haya
+- Mediante una declaración responsable firmada ante el capitán del buque
+- Por el consignatario del buque ante la Capitanía Marítima del puerto
+- Mediante su inscripción previa en el registro de la Comisión Europea
+E: Art. 20.2: si no está en castellano, con traducción de intérprete jurado.
+
+P: De acuerdo con el artículo 21 de la Orden FOM/2296/2002, ¿quién puede impartir los cursos conducentes a los certificados de especialidad?
++ Entidades públicas o privadas previamente homologadas por la DGMM
+- Solo las Escuelas Técnicas Superiores de Náutica de las Universidades
+- Solo el Instituto Social de la Marina y los centros de Salvamento Marítimo
+- Cualquier naviera que tenga buques abanderados en España
+E: Art. 21.1.
+
+P: De acuerdo con el artículo 21 de la Orden FOM/2296/2002, ¿qué normas deben cumplir los simuladores utilizados en las pruebas prácticas?
++ Las normas de rendimiento de la sección A-I/12 del Código de Formación
+- Las normas de calidad de la sección A-I/8 del Código de Formación
+- Las normas de la sección A-VI/1 del Código de Formación
+- Las normas técnicas que apruebe cada centro de formación
+E: Art. 21.3 y art. 22.1.f).
+
+P: De acuerdo con el artículo 22 de la Orden FOM/2296/2002, ¿con qué frecuencia deben realizar los centros de formación la auditoría independiente?
++ Cada cinco años
+- Cada dos años
+- Cada año
+- Cada diez años
+E: Art. 22.1.c), conforme a la regla I/8 y la sección A-I/8.
+
+P: De acuerdo con el artículo 22 de la Orden FOM/2296/2002, ¿en qué plazo debe un centro facilitar a la DGMM el resultado de la auditoría independiente cuando se le requiera?
++ En un plazo no superior a tres meses
+- En un plazo no superior a diez días
+- En un plazo no superior a un mes
+- En un plazo no superior a un año
+E: Art. 22.1.d).
+
+P: De acuerdo con el artículo 23 de la Orden FOM/2296/2002, ¿qué validez tiene la homologación de un centro para impartir cursos de certificados de especialidad?
++ Dos años, prorrogables por iguales periodos
+- Cinco años, prorrogables por iguales periodos
+- Un año, sin posibilidad de prórroga
+- Diez años, prorrogables por iguales periodos
+E: Art. 23.2. La de los centros públicos para títulos es de cinco años (art. 23.1).
+
+P: De acuerdo con el artículo 24 de la Orden FOM/2296/2002, ¿en qué plazo debe el centro remitir a la DGMM el acta del curso?
++ En una semana como máximo desde su finalización
+- En diez días hábiles desde su finalización
+- En un mes como máximo desde su finalización
+- En 24 horas desde su finalización
+E: Art. 24.2: además, los datos de los aprobados por medios telemáticos en 72 horas.
+
+P: De acuerdo con el artículo 24 de la Orden FOM/2296/2002, ¿en qué plazo deben remitirse telemáticamente a la DGMM los datos de los alumnos aprobados?
++ En las 72 horas posteriores a la finalización del curso
+- En las 24 horas posteriores a la finalización del curso
+- En los diez días posteriores a la finalización del curso
+- En el mes posterior a la finalización del curso
+E: Art. 24.2.
+
+P: De acuerdo con el artículo 25 de la Orden FOM/2296/2002, ¿qué debe preceder a la suspensión temporal de la homologación de un centro?
++ Un apercibimiento con un plazo de tres meses para subsanar
+- Una inspección conjunta de la DGMM y de la Comisión Europea
+- Un expediente sancionador por infracción muy grave
+- Un apercibimiento con un plazo de diez días para subsanar
+E: Art. 25.2: si no se corrige, se retira la homologación.
+
+P: De acuerdo con el artículo 25 de la Orden FOM/2296/2002, ¿cuál de estos es un motivo de retirada de la homologación?
++ Que el centro privado no presente el informe de auditoría externa
+- Que el centro tenga menos de veinte alumnos por curso
+- Que el centro imparta cursos en lengua cooficial
+- Que el centro no disponga de un buque propio
+E: Art. 25.3.c). También incumplir las condiciones o impartir con calidad inadecuada.
+
+P: De acuerdo con la disposición adicional segunda de la Orden FOM/2296/2002, ¿qué se requiere para expedir certificados al personal procedente de la Armada?
++ Que una resolución del Director General de la Marina Mercante reconozca la equivalencia de sus cursos
+- Que el interesado supere de nuevo todos los cursos en un centro civil homologado
+- Que el interesado acredite cinco años de servicio en buques de la Armada
+- Que lo solicite el Ministerio de Defensa ante la Capitanía Marítima
+E: DA 2.ª: formación básica, lucha contra incendios avanzada, supervivencia, botes rápidos y ARPA.
+
+P: De acuerdo con la disposición adicional tercera de la Orden FOM/2296/2002, ¿quién puede aprobar por resolución la modificación de los programas de los cursos?
++ El Director General de la Marina Mercante
+- El Ministro de Transportes y Movilidad Sostenible
+- El Capitán Marítimo de cada provincia marítima
+- El Consejo de Ministros, a propuesta del Ministerio
+E: DA 3.ª: también los cursos de actualización y las condiciones mínimas de los centros.
+
+P: De acuerdo con la disposición transitoria séptima de la Orden FOM/2296/2002, ¿qué certificado dejó de expedirse?
++ El de gas inerte y lavado con crudo
+- El de familiarización en buques tanque
+- El de radar de punteo automático
+- El de botes de rescate rápidos
+E: DT 7.ª: su contenido está en el curso de petroleros (A-V/1).
+
+P: De acuerdo con la disposición transitoria décima de la Orden FOM/2296/2002, añadida por el RD 269/2022, ¿qué embarco permite revalidar los certificados de carga en petroleros, quimiqueros y gaseros?
++ Tres meses en los cinco años anteriores, con declaración del capitán
+- Un año en los últimos cinco, sin necesidad de ninguna declaración
+- Seis meses en el último año, con certificado de la naviera
+- Dos meses en los tres años anteriores, con informe del armador
+E: DT 10.ª.2: la declaración del capitán acredita la experiencia en lucha contra incendios.
+
+P: Según la Resolución de la DGMM de 14 de noviembre de 2016, ¿con qué caducidad se expiden los certificados de suficiencia de los marineros de la Marina Mercante?
++ Sin caducidad
+- Doce meses
+- Veinticuatro meses
+- Cinco años
+E: Apartados segundo a sexto de la Resolución. Pregunta del Tribunal (2017).
+
+P: Conforme a la disposición adicional primera del Real Decreto 269/2022, ¿qué atribución adicional tiene el marinero de primera de puente?
++ Mandar buques de hasta 10 m con no más de 12 pasajeros en aguas interiores
+- Mandar buques de hasta 24 m con no más de 50 pasajeros en el mar territorial
+- Ejercer como oficial de guardia en buques de hasta 500 GT en navegación costera
+- Mandar embarcaciones de pesca local de hasta 12 m dentro de las 3 millas
+E: DA 1.ª.1 del RD 269/2022.
