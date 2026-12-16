@@ -1,0 +1,438 @@
+# E022 · Registro de buques: RD 1027/1989, Reglamento (CE) 789/2004 y RD 2335/1980
+# Fuentes: Real Decreto 1027/1989 consolidado (BOE-A-1989-19704); Reglamento (CE) 789/2004 (DO L 138 de 30-4-2004); Real Decreto 2335/1980 (BOE-A-1980-23701).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: listas de remolcadores de altura, de pasaje, de remolcadores de puerto y de mercancías (2017, 2018, 2024, 2026), patente de navegación (2017), ámbito del Reglamento 789/2004 (2018), caducidad de la autorización de construcción (2020), informe previo para la baja de pesqueros (2021) y secciones del Registro de Empresas Marítimas (2022, 2025).
+
+P: Conforme al artículo 4 del Real Decreto 1027/1989, de 28 de julio, sobre abanderamiento, matriculación de buques y registro marítimo, ¿en qué lista se registran los remolcadores de altura?
++ En la Lista Primera.
+- En la Lista Quinta.
+- En la Lista Segunda.
+- En la Lista Octava.
+E: Art. 4.1.a): plataformas, remolcadores de altura, buques de apoyo y de suministro a plataformas (preguntado en 2017). Los remolcadores de puerto van a la lista quinta.
+
+P: Conforme al artículo 4 del Real Decreto 1027/1989, ¿en qué lista del Registro de Matrícula se registran los buques de pasaje?
++ En la Lista Segunda.
+- En la Lista Primera.
+- En la Lista Sexta.
+- En la Lista Novena.
+E: Art. 4.1.b): buques dedicados al transporte marítimo de pasajeros, de mercancías o de ambos (preguntado en 2018).
+
+P: Conforme al artículo 4 del Real Decreto 1027/1989, un remolcador de puerto se registrará en la lista:
++ Quinta.
+- Primera.
+- Cuarta.
+- Octava.
+E: Art. 4.1.e): remolcadores, embarcaciones y artefactos dedicados a los servicios de puertos comerciales, radas y bahías (preguntado en 2024).
+
+P: Conforme al artículo 4 del Real Decreto 1027/1989, un buque dedicado al transporte de mercancías se registrará en la lista:
++ Segunda.
+- Primera.
+- Tercera.
+- Quinta.
+E: Art. 4.1.b) (preguntado en 2026).
+
+P: De acuerdo con el artículo 4 del Real Decreto 1027/1989, las embarcaciones auxiliares de pesca y los artefactos dedicados al cultivo o estabulación de especies marinas se registran en la lista:
++ Cuarta.
+- Tercera.
+- Quinta.
+- Séptima.
+E: Art. 4.1.d). La lista tercera es la de los buques de pesca.
+
+P: Según el artículo 4 del Real Decreto 1027/1989, en la Lista Octava se registran:
++ Los buques y embarcaciones pertenecientes a organismos de carácter público, nacionales, autonómicos o locales.
+- Los buques y embarcaciones de recreo dedicados en exclusiva a la práctica del deporte sin propósito lucrativo.
+- Los buques y embarcaciones en construcción desde el momento en que la Administración autoriza su construcción.
+- Las plataformas de extracción y los buques de apoyo y suministro que no estén registrados en otra lista.
+E: Art. 4.1.h).
+
+P: De acuerdo con el artículo 4 del Real Decreto 1027/1989, la Lista Novena o de «Registro Provisional» recoge:
++ Los buques, embarcaciones o artefactos en construcción desde que esta se autoriza, salvo embarcaciones deportivas de serie.
+- Los buques importados con abanderamiento provisional mientras dura el arrendamiento a casco desnudo del buque.
+- Los buques que han pasado a la propiedad del Estado por precepto legal mientras se tramita su subasta.
+- Los buques que han causado baja de oficio por no constar fehacientemente su existencia en el Registro.
+E: Art. 4.1.i). Los importados con abanderamiento provisional van a la lista especial complementaria de su lista (art. 4.2).
+
+P: Según el artículo 4 del Real Decreto 1027/1989, en su redacción vigente, las embarcaciones de recreo que se exploten con fines lucrativos para el ocio, el deporte o la pesca no profesional se registran en la lista:
++ Sexta.
+- Séptima.
+- Quinta.
+- Octava.
+E: Art. 4.1.f). La séptima es para las que se usan sin propósito lucrativo.
+
+P: Conforme al artículo 4.1.f) y g) del Real Decreto 1027/1989, a efectos de las listas sexta y séptima se consideran buques de recreo los de eslora de casco (Lh):
++ Superior a 24 metros, de menos de 3.000 GT y con capacidad para transportar hasta 12 pasajeros.
+- Superior a 15 metros, de menos de 500 GT y con capacidad para transportar hasta 12 pasajeros.
+- Superior a 24 metros, de menos de 500 GT y con capacidad para transportar hasta 36 pasajeros.
+- Superior a 12 metros, de menos de 3.000 GT y con capacidad para transportar hasta 24 pasajeros.
+E: Art. 4.1.f) y g), sin contar la tripulación.
+
+P: Según el artículo 4.2 del Real Decreto 1027/1989, los buques importados con abanderamiento provisional se registran:
++ En la lista especial complementaria de la lista que les corresponda.
+- En la Lista Novena hasta que obtengan su abanderamiento definitivo.
+- En la lista que corresponda a su actividad, sin ninguna anotación especial.
+- En el Registro Central de la Dirección General, nunca en los distritos.
+E: Art. 4.2.
+
+P: De acuerdo con el artículo 2 del Real Decreto 1027/1989, para arbolar la bandera española los buques, embarcaciones y artefactos navales:
++ Deben estar matriculados en uno solo de los Registros de Matrícula de Buques.
+- Deben estar inscritos en el Registro Central de la Dirección General de la Marina Mercante.
+- Pueden estar matriculados a la vez en varios Registros de Matrícula si son de distintas provincias.
+- Basta con que estén inscritos en el Registro Mercantil de la provincia del armador del buque.
+E: Art. 2: cada buque solo puede estar matriculado en uno de los registros.
+
+P: Conforme al artículo 3 del Real Decreto 1027/1989, los Registros de Matrícula de Buques:
++ Son públicos y de carácter administrativo, y cada Distrito Marítimo dispone del suyo.
+- Son reservados y de carácter mercantil, y existe uno por cada provincia marítima.
+- Son públicos y de carácter mercantil, y existe un único registro en la Dirección General.
+- Son reservados y de carácter administrativo, y existe uno por cada Comunidad Autónoma.
+E: Art. 3.
+
+P: Según el artículo 6 del Real Decreto 1027/1989, el titular de un buque, embarcación o artefacto naval:
++ Está obligado a solicitar tanto la matriculación como la baja en la lista correspondiente.
+- Solo está obligado a solicitar la matriculación, porque la baja siempre se tramita de oficio.
+- Solo está obligado a solicitar la baja, porque la matrícula la abre el astillero constructor.
+- No tiene obligación alguna, porque ambos actos corresponden a la Capitanía Marítima.
+E: Art. 6.
+
+P: De acuerdo con el artículo 8 del Real Decreto 1027/1989, el Registro Marítimo Central de todos los buques se lleva en:
++ La Dirección General de la Marina Mercante.
+- La Capitanía Marítima de la capital de provincia.
+- El Registro de Bienes Muebles de Madrid.
+- La Sociedad de Salvamento y Seguridad Marítima.
+E: Art. 8.
+
+P: Conforme al artículo 10 del Real Decreto 1027/1989, el Registro de Empresas Marítimas está constituido por:
++ Tres secciones.
+- Dos secciones.
+- Cuatro secciones.
+- Nueve secciones.
+E: Art. 10: secciones primera, segunda y tercera.
+
+P: Conforme al artículo 10 del Real Decreto 1027/1989, un armador que explote un buque pesquero de 15 metros de eslora entre perpendiculares debe inscribirse en:
++ La sección segunda del Registro de Empresas Marítimas.
+- La sección primera del Registro de Empresas Marítimas.
+- La sección tercera del Registro de Empresas Marítimas.
+- Ninguna sección, por tratarse de un buque de pesca.
+E: Art. 10.2: listas tercera y cuarta con eslora entre perpendiculares igual o superior a 9 m (preguntado en 2025).
+
+P: Conforme al artículo 10 del Real Decreto 1027/1989, NO se inscriben en el Registro de Empresas Marítimas:
++ Las personas físicas propietarias de buques de recreo sin ánimo de lucro.
+- Las personas que exploten buques de la lista quinta de 9 metros o más de eslora.
+- Los organismos públicos propietarios de buques o embarcaciones de la lista octava.
+- Las personas jurídicas que exploten buques de pesca de 9 metros o más de eslora.
+E: Art. 10 (preguntado en 2022): la lista séptima no figura en ninguna sección.
+
+P: Según el artículo 10.1 del Real Decreto 1027/1989, en la sección primera del Registro de Empresas Marítimas se inscriben los propietarios o explotadores de buques de eslora entre perpendiculares igual o superior a nueve metros de las listas:
++ Primera, Segunda, Quinta y Sexta.
+- Primera, Segunda, Tercera y Cuarta.
+- Segunda, Quinta, Sexta y Séptima.
+- Primera, Segunda, Sexta y Octava.
+E: Art. 10.1.
+
+P: Según el artículo 10.3 del Real Decreto 1027/1989, en la sección tercera del Registro de Empresas Marítimas se inscriben:
++ Los organismos públicos que sean propietarios o exploten buques o embarcaciones de la lista octava.
+- Las personas que sean propietarias o exploten buques de las listas tercera y cuarta de menos de 9 metros.
+- Las personas físicas propietarias de embarcaciones de recreo de la lista séptima de cualquier eslora.
+- Las empresas extranjeras que exploten buques españoles en régimen de arrendamiento a casco desnudo.
+E: Art. 10.3.
+
+P: De acuerdo con el artículo 11 del Real Decreto 1027/1989, las obligaciones de inscripción en el Registro de Empresas Marítimas deben cumplirse en el plazo de:
++ Tres meses.
+- Un mes.
+- Seis meses.
+- Un año.
+E: Art. 11.
+
+P: Conforme al artículo 13 del Real Decreto 1027/1989, el puerto de matrícula de un buque:
++ Lo elige el titular, y la matrícula definitiva es permanente e invariable mientras arbole el pabellón nacional.
+- Lo asigna la Dirección General según el astillero, y puede cambiarse cada vez que cambia el armador.
+- Lo elige el titular, pero debe cambiarse cada vez que el buque cambia de lista dentro del registro.
+- Es siempre el del lugar de construcción, y solo puede cambiarse por autorización del Ministro.
+E: Art. 13.
+
+P: Según el artículo 14 del Real Decreto 1027/1989, se entiende por abanderamiento de un buque:
++ El acto administrativo por el cual, tras la tramitación prevista, se autoriza al buque a arbolar el pabellón nacional.
+- El acto mercantil por el cual el propietario inscribe el buque en el Registro de Bienes Muebles de su provincia.
+- El acto por el cual el Capitán recibe la patente de navegación y firma el recibí ante la Autoridad marítima.
+- El acto administrativo por el cual se asigna al buque la señal distintiva tras la botadura en el astillero.
+E: Art. 14.
+
+P: De acuerdo con el artículo 16 del Real Decreto 1027/1989, en la solicitud de matrícula provisional:
++ Se proponen tres nombres por orden de preferencia, y su aprobación corresponde a la Dirección General.
+- Se propone un único nombre, cuya aprobación corresponde a la Capitanía Marítima del distrito.
+- Se proponen dos nombres alternativos, y su aprobación corresponde al Ministro competente.
+- Se proponen tres nombres por orden de preferencia, y su aprobación corresponde al Registro Mercantil.
+E: Art. 16.
+
+P: Según el artículo 16 del Real Decreto 1027/1989, en la aprobación de los nombres de los buques:
++ Los nombres compuestos no pueden tener más de tres palabras, y los números figuran en letras.
+- Los nombres compuestos no pueden tener más de dos palabras, y los números figuran en cifras.
+- Los nombres compuestos no pueden tener más de cuatro palabras, y no se admiten anagramas.
+- Se admiten nombres de cualquier longitud siempre que no coincidan con otro buque de la misma lista.
+E: Art. 16.2 y 3.
+
+P: Conforme al artículo 17 del Real Decreto 1027/1989, los nombres de los buques:
++ Pueden cambiarse durante la construcción, pero no una vez fijada su señal distintiva, salvo excepciones.
+- Pueden cambiarse libremente en cualquier momento, comunicándolo a la Dirección General en un mes.
+- No pueden cambiarse en ningún caso una vez aprobados, ni siquiera durante la construcción del buque.
+- Solo pueden cambiarse tras la matrícula definitiva y con autorización expresa del Ministro competente.
+E: Art. 17. Excepciones: listas primera y segunda, arrendamiento a casco desnudo o fletamento por tiempo.
+
+P: Según el artículo 22 del Real Decreto 1027/1989, el pasavante provisional que expide el Cónsul español para que un buque extranjero importado se dirija a puerto nacional no tendrá validez por un plazo superior a:
++ Seis meses.
+- Tres meses.
+- Un año.
+- Un mes.
+E: Art. 22. Dentro de ese plazo se solicita el abanderamiento.
+
+P: Conforme al artículo 22 del Real Decreto 1027/1989, para el abanderamiento de un buque importado NO es necesario aportar:
++ El certificado de valoración del buque expedido por la Dirección General de la Marina Mercante.
+- El certificado de baja en el registro de la bandera de procedencia del buque que se importa.
+- El justificante del pago de los tributos de aduanas que correspondan a la importación del buque.
+- El título de propiedad o el contrato de arrendamiento en caso de abanderamiento provisional.
+E: Art. 22. El certificado de valoración se exige para la matrícula definitiva de los buques de nueva construcción (art. 48).
+
+P: Según el artículo 24 del Real Decreto 1027/1989, los documentos otorgados en el extranjero que hayan de reflejarse en el Registro Marítimo de Buques:
++ Deben estar legalizados por el Cónsul de España y refrendados por el Ministerio de Asuntos Exteriores.
+- Deben estar legalizados por un notario español y refrendados por la Dirección General de la Marina Mercante.
+- Basta con que estén traducidos al español por el armador, sin necesidad de legalización consular.
+- Deben estar legalizados por la autoridad marítima del país de origen y refrendados por la OMI.
+E: Art. 24. Además se traducen al español.
+
+P: De acuerdo con el artículo 25 del Real Decreto 1027/1989, la Patente de Navegación:
++ Es otorgada por el Ministro y expedida por el Director General de la Marina Mercante.
+- Es otorgada por el Director General y expedida por el Capitán Marítimo de la matrícula.
+- Es otorgada y expedida por el Capitán Marítimo del puerto donde se matricula el buque.
+- Es otorgada por el Consejo de Ministros y expedida por el Ministro de Asuntos Exteriores.
+E: Art. 25.
+
+P: Según el artículo 25 del Real Decreto 1027/1989, la Patente de Navegación es el documento que:
++ Autoriza al buque para navegar bajo pabellón español y legitima al Capitán para el ejercicio de sus funciones.
+- Acredita la inscripción de la propiedad del buque y de las cargas que pesan sobre él en el Registro Mercantil.
+- Acredita que el buque cumple las normas de seguridad del Convenio SOLAS y de los reglamentos nacionales.
+- Acredita la dotación mínima de seguridad del buque y la titulación de cada uno de sus tripulantes.
+E: Art. 25.
+
+P: Conforme al artículo 27 del Real Decreto 1027/1989, deberá ir provisto obligatoriamente de su Patente de Navegación todo buque:
++ De TRB igual o superior a 20, una vez matriculado definitivamente en los Registros Mercantil y Marítimo.
+- De TRB igual o superior a 100, una vez inscrito provisionalmente en la lista que le corresponda.
+- De eslora igual o superior a 24 metros, desde el momento de la autorización de su construcción.
+- De TRB igual o superior a 20, desde que el astillero obtiene la autorización de las pruebas oficiales.
+E: Art. 27 (preguntado en 2017). La patente queda bajo la custodia del Capitán o Patrón.
+
+P: Según el artículo 27 del Real Decreto 1027/1989, en los buques de TRB inferior a 20:
++ Pueden solicitar la patente, pero su pabellón y su mando quedan acreditados en el rol de navegación.
+- La patente es igualmente obligatoria, pero la custodia el armador en la sede de la empresa naviera.
+- No puede expedirse patente, y su pabellón queda acreditado en el certificado de navegabilidad.
+- La patente es obligatoria solo si realizan navegaciones fuera de las aguas interiores españolas.
+E: Art. 27, segundo párrafo.
+
+P: Conforme al artículo 29 del Real Decreto 1027/1989, el Director General de la Marina Mercante puede autorizar excepcionalmente que la Patente de Navegación quede depositada en la sede de la empresa armadora cuando:
++ El buque realice navegación de cabotaje de corta duración.
+- El buque se encuentre en reparación en un astillero extranjero.
+- El buque esté arrendado a casco desnudo a una empresa española.
+- El buque tenga un arqueo inferior a 100 TRB y navegue de día.
+E: Art. 29.
+
+P: Según el artículo 30 del Real Decreto 1027/1989, si por amarre temporal cesa el Capitán y el armador no designa sustituto, la Patente de Navegación:
++ Se deposita en la Jefatura (hoy Capitanía) o en la Oficina Consular hasta que se nombre nuevo Capitán.
+- Se remite a la Dirección General para su anulación, y se expide una nueva cuando se nombre Capitán.
+- Queda bajo la custodia del primer oficial de cubierta, que asume las funciones del Capitán a bordo.
+- Se entrega al armador, que la custodia en la sede de la empresa hasta que el buque vuelva a navegar.
+E: Art. 30. Se expide recibo al Capitán cesante.
+
+P: De acuerdo con el artículo 32 del Real Decreto 1027/1989, cuando un buque cause baja, la Patente de Navegación:
++ Le será retirada y remitida a la Dirección General de la Marina Mercante para su anulación.
+- Quedará en poder del último armador como documento acreditativo de la historia del buque.
+- Será entregada al Registro Mercantil, que la conservará junto con la hoja de inscripción.
+- Será destruida a bordo en presencia del inspector de la Capitanía Marítima correspondiente.
+E: Art. 32.
+
+P: Conforme al artículo 34 del Real Decreto 1027/1989, la autorización de construcción de un buque queda sin efecto si la construcción no se ha iniciado transcurrido:
++ Un año desde la fecha de su autorización.
+- Seis meses desde la fecha de su autorización.
+- Dos años desde la fecha de su autorización.
+- Tres meses desde la fecha de su autorización.
+E: Art. 34.5 (preguntado en 2020).
+
+P: De acuerdo con el artículo 34 del Real Decreto 1027/1989, la solicitud de autorización para iniciar la construcción de un buque la presentan:
++ El astillero constructor y el titular contratante.
+- El titular contratante y la sociedad de clasificación.
+- El astillero constructor y el Registro Mercantil.
+- La sociedad de clasificación y la Capitanía Marítima.
+E: Art. 34.2. Con ella se inicia el expediente de abanderamiento.
+
+P: Según el artículo 34 del Real Decreto 1027/1989, para un buque de eslora entre perpendiculares igual o superior a seis metros, la autorización de construcción la concede:
++ La Dirección General de la Marina Mercante.
+- El Jefe provincial, hoy Capitán Marítimo.
+- La Comunidad Autónoma del astillero.
+- El Ministro de Industria y Turismo.
+E: Art. 34.4. Para menos de 6 m puede autorizarla el Jefe provincial (art. 34.3).
+
+P: Conforme al artículo 37 del Real Decreto 1027/1989, el permiso para efectuar la botadura de un buque deberá solicitarlo el astillero constructor con una antelación de al menos:
++ Diez días.
+- Cinco días.
+- Quince días.
+- Un mes.
+E: Art. 37. Se da cuenta a la Dirección General si el buque tiene TRB igual o superior a 100.
+
+P: De acuerdo con el artículo 38 del Real Decreto 1027/1989, efectuada la botadura, el Jefe provincial solicita a la Dirección General de la Marina Mercante:
++ La señal distintiva del buque y la lista en que habrá de inscribirse definitivamente.
+- La patente de navegación del buque y el certificado de valoración para la matrícula.
+- El certificado de arqueo del buque y la asignación del número IMO de identificación.
+- La autorización de las pruebas oficiales y el acta de recepción del buque por el armador.
+E: Art. 38.
+
+P: Según el artículo 40 del Real Decreto 1027/1989, la solicitud de pruebas oficiales se dirige al Jefe provincial, y no a la Dirección General, cuando se trate de:
++ Buques de TRB inferior a 500 o buques de madera de cualquier tonelaje.
+- Buques de TRB inferior a 100 o buques de pesca de cualquier tonelaje.
+- Buques de eslora inferior a 24 metros o buques de recreo de cualquier tipo.
+- Buques de TRB inferior a 1.000 o buques de construcción en serie de cualquier tipo.
+E: Art. 40.
+
+P: Conforme al artículo 42 del Real Decreto 1027/1989, las pruebas oficiales tienen como fines:
++ Comprobar que el buque cumple el proyecto aprobado y que está en condiciones de prestar los servicios de su clase.
+- Comprobar que el buque cumple el proyecto aprobado y determinar el valor del buque a efectos fiscales.
+- Determinar el arqueo bruto del buque y asignarle la señal distintiva y el puerto de matrícula definitivo.
+- Comprobar la titulación de la tripulación y expedir la patente de navegación provisional del buque.
+E: Art. 42. Ambas comprobaciones pueden hacerse conjuntamente si hay acuerdo entre titular y constructor.
+
+P: Según el artículo 45 del Real Decreto 1027/1989, la inscripción provisional de un buque tiene validez por:
++ Tres meses sucesivos, por campaña pesquera o por viaje redondo, según los casos.
+- Seis meses sucesivos, por campaña pesquera o por año natural, según los casos.
+- Un mes, prorrogable una sola vez por otro mes a solicitud del astillero constructor.
+- Un año, o hasta que el buque se inscriba en el Registro Mercantil, si esto ocurre antes.
+E: Art. 45. La Dirección General puede prorrogarla por causa justificada (art. 47).
+
+P: De acuerdo con el artículo 48 del Real Decreto 1027/1989, para la matrícula definitiva de un buque de nueva construcción el titular debe aportar:
++ Copia autorizada de la escritura de entrega otorgada por el constructor y el certificado de valoración del buque.
+- El certificado de baja en el registro de procedencia y el justificante del pago de los tributos de aduanas.
+- El contrato de arrendamiento del buque y el certificado del Registro Mercantil de estar libre de cargas.
+- El acta de botadura firmada por el astillero y el certificado de arqueo expedido por la Capitanía.
+E: Art. 48. El plazo es de tres meses desde la inscripción provisional.
+
+P: Según el artículo 51 del Real Decreto 1027/1989, la Patente de Navegación se extiende:
++ En el Registro Central, una vez recibido el expediente de construcción y matrícula.
+- En la Capitanía Marítima, una vez concluidas las pruebas oficiales del buque.
+- En el Registro Mercantil, una vez inscrita la propiedad del buque a favor del titular.
+- En el astillero, una vez otorgada la escritura de entrega del buque al armador.
+E: Art. 51. Se remite a la Jefatura (Capitanía) para su entrega formal al Capitán o titular.
+
+P: Conforme al artículo 53 del Real Decreto 1027/1989, para que surta efectos administrativos la transferencia de la propiedad de un buque de eslora entre perpendiculares igual o superior a seis metros es necesaria:
++ La notificación a la Dirección General de la Marina Mercante.
+- La autorización previa del Ministro de Transportes.
+- La notificación al Registro de Empresas de la Comunidad Autónoma.
+- La autorización de la Capitanía Marítima del puerto de matrícula.
+E: Art. 53. Con menos de 6 m se notifica a la Jefatura provincial.
+
+P: Según el artículo 54 del Real Decreto 1027/1989, el adquirente de un buque debe comunicar la transferencia aportando copia autorizada de la escritura en el plazo máximo de:
++ Tres meses desde la firma de la escritura.
+- Un mes desde la firma de la escritura.
+- Seis meses desde la entrega del buque.
+- Quince días desde la entrega del buque.
+E: Art. 54.
+
+P: De acuerdo con el artículo 57 del Real Decreto 1027/1989, la enajenación al extranjero de un buque sobre el que pesen cargas o gravámenes:
++ No se autorizará.
+- Se autorizará si el comprador asume las cargas.
+- Se autorizará con la conformidad del acreedor.
+- Se autorizará previa consignación del importe.
+E: Art. 57, segundo párrafo.
+
+P: Conforme al artículo 58 del Real Decreto 1027/1989, las bajas por hundimiento o pérdida total por accidente:
++ Se tramitarán de oficio.
+- Las solicita el armador en un mes.
+- Las solicita la aseguradora del buque.
+- Las acuerda el Registro Mercantil.
+E: Art. 58. Los cambios de lista o nombre, el desguace y la enajenación al extranjero se someten a la aprobación de la Dirección General.
+
+P: Según el artículo 60 del Real Decreto 1027/1989, la autorización para que un buque nacional utilice provisionalmente un pabellón extranjero se condiciona a que el contrato de arrendamiento haga constar que:
++ El buque recobrará el pabellón español si España entrase en guerra o el Gobierno exige el cese.
+- El arrendatario mantendrá una tripulación española de al menos el cincuenta por ciento.
+- El buque no podrá realizar tráficos de cabotaje entre puertos españoles durante el arriendo.
+- El arrendamiento no podrá superar los dos años ni prorrogarse sin nueva autorización.
+E: Art. 60, último párrafo.
+
+P: De acuerdo con el artículo 60 del Real Decreto 1027/1989, con la solicitud de utilización provisional de un pabellón extranjero NO es necesario acompañar:
++ El certificado de baja en el Registro de Matrícula.
+- El contrato de arrendamiento del buque.
+- El certificado de hallarse libre de cargas.
+- La hoja de asiento puesta al día del buque.
+E: Art. 60: contrato de arrendamiento, hoja de asiento, certificado del Registro Mercantil libre de cargas y documentación de la solicitud de exportación temporal. El buque no causa baja.
+
+P: Conforme al artículo 61 del Real Decreto 1027/1989, en el expediente de baja de oficio de un buque irrecuperable debe constar:
++ La notificación al último titular conocido y la publicación en el diario oficial autonómico y en un periódico.
+- La conformidad del último titular conocido y un informe de la sociedad de clasificación del buque.
+- La publicación en el Boletín Oficial del Estado y la autorización expresa del Ministro competente.
+- La comprobación por un inspector de que el buque ha sido desguazado en un astillero autorizado.
+E: Art. 61. Resuelve el Jefe provincial, que lo comunica a la Dirección General.
+
+P: Conforme al artículo 63 del Real Decreto 1027/1989, se requiere informe previo de otro organismo de la Administración en el caso de:
++ Baja de un buque de la lista tercera.
+- Baja de un buque de la lista segunda.
+- Cambio de nombre de un buque de la lista quinta.
+- Inscripción de un buque de la lista séptima.
+E: Art. 63 (preguntado en 2021): informe previo del Ministerio de Agricultura, Pesca y Alimentación para el cambio de lista, la inscripción y la baja de los pesqueros.
+
+P: De acuerdo con el artículo 62 del Real Decreto 1027/1989, la autorización para la construcción de buques de pesca que otorgan las Comunidades Autónomas requiere:
++ Previo informe favorable del Ministerio de Agricultura, Pesca y Alimentación.
+- Previo informe favorable de la Dirección General de la Marina Mercante.
+- Previa autorización de la Comisión Europea por afectar al esfuerzo pesquero.
+- Previo informe de la Cofradía de Pescadores del puerto de matrícula del buque.
+E: Art. 62. También para las modificaciones de proyecto y la renovación y modernización.
+
+P: Según el artículo 3 del Reglamento (CE) n.º 789/2004, sobre la transferencia de buques de carga y de pasaje entre registros de la Comunidad, el Reglamento se aplica a:
++ Buques con certificados válidos construidos desde el 25-5-1980 si son de carga y desde el 1-7-1998 si son de pasaje.
+- Buques con certificados válidos construidos desde el 1-7-1998 si son de carga y desde el 25-5-1980 si son de pasaje.
+- Buques de carga de arqueo bruto igual o superior a 500 y buques de pasaje de cualquier fecha de construcción.
+- Buques de carga y de pasaje de cualquier fecha de construcción, siempre que enarbolen el pabellón de un Estado miembro.
+E: Art. 3 (preguntado en 2018). El 25 de mayo de 1980 es la fecha de entrada en vigor del SOLAS 74.
+
+P: Conforme al Reglamento (CE) n.º 789/2004, el objetivo del Reglamento es:
++ Eliminar los obstáculos técnicos a la transferencia de buques entre registros de los Estados miembros sin rebajar la seguridad.
+- Crear un registro comunitario único de buques en el que se inscriban todos los buques de los Estados miembros.
+- Armonizar las tasas que cobran los Estados miembros por la inscripción de buques procedentes de otros registros.
+- Exigir un reconocimiento de renovación completo de todos los buques que cambian de registro dentro de la Unión.
+E: Art. 1 del Reglamento.
+
+P: De acuerdo con el artículo 4 del Reglamento (CE) n.º 789/2004, el Estado miembro receptor, ante un buque de su ámbito con certificados válidos:
++ No podrá denegar su inscripción por motivos técnicos derivados de los convenios.
+- Podrá denegar su inscripción si el buque tiene más de quince años de antigüedad.
+- Deberá exigir siempre un reconocimiento de renovación antes de la inscripción.
+- Podrá denegar su inscripción si el buque no fue construido en un Estado miembro.
+E: Art. 4. Los convenios de referencia son el SOLAS, el de Líneas de Carga y el MARPOL.
+
+P: Según el artículo 1 del Real Decreto 2335/1980, por el que se regula el uso de la Bandera de España y otras banderas y enseñas a bordo de los buques nacionales, los buques y embarcaciones nacionales:
++ Enarbolarán como único pabellón la Bandera de España, incluidos los de recreo y los artefactos flotantes.
+- Enarbolarán la Bandera de España y la de su Comunidad Autónoma de matrícula en el asta de popa.
+- Enarbolarán la Bandera de España solo cuando naveguen fuera de las aguas interiores españolas.
+- Podrán enarbolar como pabellón la Bandera de España o la de su Comunidad Autónoma, a su elección.
+E: Art. 1.
+
+P: De acuerdo con el artículo 2 del Real Decreto 2335/1980, a bordo de los buques nacionales se reservarán para la Bandera de España:
++ El asta de popa y el pico del palo mayor.
+- El asta de proa y el tope del palo trinquete.
+- El asta de popa y la verga de señales.
+- La driza de babor y el tope del palo mayor.
+E: Art. 2.1.
+
+P: Conforme al artículo 2 del Real Decreto 2335/1980, las demás banderas o enseñas izadas a bordo:
++ No podrán permanecer izadas si no lo está el pabellón nacional, y no superarán un tercio de su área.
+- Podrán izarse sin el pabellón nacional en aguas interiores, pero no superarán la mitad de su área.
+- No podrán permanecer izadas si no lo está el pabellón nacional, y no superarán la mitad de su área.
+- Podrán izarse libremente en puerto, siempre que tengan el mismo tamaño que el pabellón nacional.
+E: Art. 2.2.
+
+P: Según el artículo 3 del Real Decreto 2335/1980, las banderas y enseñas reconocidas en los Estatutos de las Comunidades Autónomas:
++ Pueden izarse en puertos nacionales y aguas interiores, siempre al mismo tiempo que el pabellón nacional.
+- Pueden izarse en cualquier espacio marítimo, siempre en el pico del palo mayor y del mismo tamaño.
+- Solo pueden izarse en los buques de la lista octava pertenecientes a la Administración autonómica.
+- Pueden izarse en sustitución del pabellón nacional cuando el buque navegue en aguas de su Comunidad.
+E: Art. 3, con el tamaño del art. 2.
+
+P: Conforme al artículo 4 del Real Decreto 2335/1980, los buques están obligados a izar el Pabellón nacional:
++ A la vista de buque de guerra o fortaleza, y a las entradas y salidas de puerto.
+- Solo durante la navegación nocturna y con visibilidad reducida en alta mar.
+- Únicamente cuando lo ordene el Capitán Marítimo del puerto en que se encuentren.
+- Solo en alta mar, nunca en puertos nacionales ni en las aguas interiores.
+E: Art. 4. En puerto, además, de sol a sol los días festivos y cuando lo disponga la autoridad.
