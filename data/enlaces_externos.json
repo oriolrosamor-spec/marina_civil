@@ -274,5 +274,13 @@
   {"titulo": "Resolución MSC.380(94): enmiendas de 2014 al SOLAS", "boe": "BOE-A-2016-6018", "alcance": "Regla XI-1/7: instrumentos de ensayo de la atmósfera en espacios cerrados; en vigor el 1-7-2016", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-6018"},
   {"titulo": "Reglamento (CE) 725/2004, mejora de la protección de los buques y las instalaciones portuarias", "boe": "DOUE-L-2004-80940", "alcance": "Ámbito y calendario, parte B obligatoria, información previa a la entrada en puerto", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2004-80940"},
   {"titulo": "Real Decreto 1617/2007, mejora de la protección de los puertos y del transporte marítimo", "boe": "BOE-A-2007-21917", "alcance": "Órganos competentes, planes y declaración de cumplimiento de los puertos (texto consolidado)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-21917"}
+ ],
+ "E043": [
+  {"titulo": "Código CIG revisado (Resolución MSC.370(93))", "boe": "BOE-A-2017-2923", "alcance": "Texto íntegro vigente del Código CIG", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2923"},
+  {"titulo": "Código CIG original (Resolución MSC.5(48))", "boe": "BOE-A-1986-15212", "alcance": "Texto original, aplicable a buques de 1986 a 2016", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1986-15212"},
+  {"titulo": "Enmiendas al Código CIG (Resolución MSC.411(97))", "boe": "BOE-A-2021-3358", "alcance": "Ventanas y portillos A-60 (3.2.5)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-3358"},
+  {"titulo": "Enmiendas al Código CIG (Resolución MSC.441(99))", "boe": "BOE-A-2021-3359", "alcance": "Modelo de certificado de aptitud", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-3359"},
+  {"titulo": "Enmiendas al Código CIG (Resolución MSC.476(102))", "boe": "BOE-A-2025-14206", "alcance": "Soldaduras (6.5.3.5.1)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-14206"},
+  {"titulo": "Enmiendas al Código CIG (Resolución MSC.492(104))", "boe": "BOE-A-2025-21380", "alcance": "Aberturas en el cálculo de supervivencia (2.7.1.1)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-21380"}
  ]
 }
