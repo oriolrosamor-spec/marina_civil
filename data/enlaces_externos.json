@@ -229,5 +229,10 @@
   {"titulo": "Enmiendas de 2004 al SOLAS (Resolución MSC.170(79))", "boe": "BOE-A-2007-2657", "alcance": "Regla VII/10", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-2657"},
   {"titulo": "Convenio SOLAS 1974 (texto original)", "boe": "BOE-A-1980-12179", "alcance": "Capítulo VIII. Buques nucleares", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1980-12179"},
   {"titulo": "Resolución de 15 de junio de 2016, de la DGMM, sobre la masa bruta verificada de los contenedores", "boe": "BOE-A-2016-6308", "alcance": "Texto completo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-6308"}
+ ],
+ "E038": [
+  {"titulo": "Resolución A.714(17) de la OMI: Código de prácticas de seguridad para la estiba y sujeción de la carga (en inglés)", "boe": "OMI A 17/Res.714", "alcance": "Resolución, capítulos 1 a 7 y anexos 1 a 12", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.714%2817%29.pdf"},
+  {"titulo": "Enmiendas de 1994 al SOLAS (Resolución MSC.42(64)): remisión a la sección 1.9 del Código ESC", "boe": "BOE-A-1996-21020", "alcance": "Reglas VI/2.1 y VI/5.6", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-21020"},
+  {"titulo": "Enmiendas de 2002 al SOLAS (Resolución MSC.123(75)): Manual de sujeción de la carga", "boe": "BOE-A-2004-16358", "alcance": "Reglas VI/5.6 y VII/5", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-16358"}
  ]
 }
