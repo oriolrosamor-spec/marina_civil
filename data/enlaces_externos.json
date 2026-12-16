@@ -162,5 +162,20 @@
   {"titulo": "Enmiendas de 2015 al Convenio SOLAS (Resolución MSC.392(95))", "boe": "BOE-A-2017-4631", "alcance": "Regla 20.3.1.2 (ventilación)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-4631"},
   {"titulo": "Enmiendas de 2016 a los capítulos II-2 y III del Convenio SOLAS (Resolución MSC.404(96))", "boe": "BOE-A-2020-16965", "alcance": "Reglas 3.57-3.58, 13.3.2.7 y 18", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-16965"},
   {"titulo": "Enmiendas de 2017 al Convenio SOLAS (Resolución MSC.421(98))", "boe": "BOE-A-2021-975", "alcance": "Reglas 3.56, 20.2.1.2 y 20-1", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-975"}
+ ],
+ "E033": [
+  {"titulo": "Capítulo III del SOLAS, texto de la Resolución MSC.47(66)", "boe": "BOE-A-1998-26305", "alcance": "Texto base del capítulo III (reglas 1 a 37), en vigor el 1-7-1998", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1998-26305"},
+  {"titulo": "Enmiendas MSC.91(72)", "boe": "BOE-A-2002-6785", "alcance": "Regla 28.2: zona de aterrizaje para helicópteros en buques de pasaje de transbordo rodado", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-6785"},
+  {"titulo": "Enmiendas MSC.152(78)", "boe": "BOE-A-2007-4370", "alcance": "Reglas 19 y 20 (ejercicios e inspecciones semanales) y 32.3 (trajes de inmersión)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-4370"},
+  {"titulo": "Enmiendas MSC.170(79)", "boe": "BOE-A-2007-2657", "alcance": "Regla 31.1.8: botes de caída libre en graneleros", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-2657"},
+  {"titulo": "Enmiendas MSC.201(81)", "boe": "BOE-A-2009-15776", "alcance": "Regla 7.2: chalecos para bebés y personas de gran tamaño", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-15776"},
+  {"titulo": "Enmiendas MSC.216(82)", "boe": "BOE-A-2009-12852", "alcance": "Numerosas reglas del capítulo III y nueva Parte C (regla 38)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-12852"},
+  {"titulo": "Enmiendas MSC.256(84)", "boe": "BOE-A-2009-20815", "alcance": "Regla 26.2.5: dispositivos de localización de búsqueda y salvamento", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-20815"},
+  {"titulo": "Enmiendas MSC.317(89)", "boe": "BOE-A-2012-14814", "alcance": "Regla 1.5: sustitución de los mecanismos de suelta con carga", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-14814"},
+  {"titulo": "Enmiendas MSC.338(91)", "boe": "BOE-A-2015-3651", "alcance": "Regla 17-1: rescate de personas del agua", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-3651"},
+  {"titulo": "Enmiendas MSC.350(92)", "boe": "BOE-A-2015-7394", "alcance": "Regla 19: reunión de pasajeros y ejercicios en espacios cerrados", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-7394"},
+  {"titulo": "Enmiendas MSC.404(96)", "boe": "BOE-A-2020-16965", "alcance": "Regla 20.11: mantenimiento y pruebas de botes y aparejos de suelta (MSC.402(96))", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-16965"},
+  {"titulo": "Enmiendas MSC.496(105)", "boe": "BOE-A-2024-5063", "alcance": "Nuevo capítulo IV; la regla III/6.1 y 6.2 pasa a la regla IV/7", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5063"},
+  {"titulo": "Enmiendas MSC.482(103)", "boe": "BOE-A-2025-23414", "alcance": "Regla 33.2: puesta a flote a 5 nudos en buques de carga de 20 000 GT o más", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-23414"}
  ]
 }
