@@ -240,5 +240,13 @@
   {"titulo": "Resolución MSC.462(101): Enmienda 05-19, versión refundida del Código IMSBC", "boe": "BOE-A-2022-9981", "alcance": "Texto completo refundido, en vigor el 1-1-2021", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-9981"},
   {"titulo": "Resolución MSC.500(105): Enmienda 06-21 al Código IMSBC", "boe": "BOE-A-2024-3733", "alcance": "Versión refundida, en vigor el 1-12-2023", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-3733"},
   {"titulo": "Resolución MSC.539(107): Enmienda 07-23 al Código IMSBC", "boe": "BOE-A-2025-24368", "alcance": "Última versión refundida publicada en el BOE, en vigor el 1-1-2025", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-24368"}
+ ],
+ "E040": [
+  {"titulo": "Resolución MSC.23(59): Código internacional para el transporte sin riesgos de grano a granel", "boe": "BOE-A-1994-15123", "alcance": "Texto del Código, partes A y B, en vigor el 1-1-1994", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1994-15123"},
+  {"titulo": "Enmiendas de 1999 al SOLAS (parte D del capítulo VII) y Resolución MSC.88(71): Código CNI", "boe": "BOE-A-2001-17419", "alcance": "Reglas VII/14 a 16 y texto del Código CNI, en vigor el 1-1-2001", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2001-17419"},
+  {"titulo": "Resolución MSC.118(74): enmiendas de 2001 al Código CNI", "boe": "BOE-A-2005-15876", "alcance": "Definición de carga de CNI (fichas de transporte del IMDG)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2005-15876"},
+  {"titulo": "Resolución MSC.135(76): enmiendas de 2002 al Código CNI", "boe": "BOE-A-2005-1297", "alcance": "Carga de CNI de la clase 7 del IMDG y aplicación obligatoria del IMDG", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2005-1297"},
+  {"titulo": "Resolución MSC.178(79): enmiendas de 2004 al Código CNI", "boe": "BOE-A-2007-3029", "alcance": "Modelo de certificado internacional de aptitud", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-3029"},
+  {"titulo": "Resolución MSC.241(83): enmiendas de 2007 al Código CNI", "boe": "BOE-A-2009-15259", "alcance": "Estabilidad con avería (capítulo 2)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-15259"}
  ]
 }
