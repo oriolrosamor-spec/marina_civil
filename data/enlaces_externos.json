@@ -84,5 +84,9 @@
  "E024": [
   {"titulo": "Convenio internacional de 23 de junio de 1969, sobre Arqueo de Buques, hecho en Londres", "boe": "BOE-A-1982-23300", "alcance": "Articulado y anexo I (reglas 1 a 7); texto en PDF", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1982-23300"},
   {"titulo": "Corrección de errores del Convenio internacional de 1969 sobre arqueo de buques", "boe": "BOE-A-1982-30582", "alcance": "Corrección de errores", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1982-30582"}
+ ],
+ "E025": [
+  {"titulo": "Convenio internacional para la seguridad de la vida humana en el mar, 1974 (SOLAS)", "boe": "BOE-A-1980-12179", "alcance": "Texto original: artículos y capítulo I (Partes A, B y C)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1980-12179"},
+  {"titulo": "Instrumento de Adhesión de España al Protocolo de 1988 relativo al Convenio SOLAS 1974", "boe": "BOE-A-1999-19513", "alcance": "Artículos del Protocolo, reglas I/2 y I/6 a I/19 (sistema armonizado) y modelos de certificados", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-19513"}
  ]
 }
