@@ -66,5 +66,11 @@
  "E020": [
   {"titulo": "Real Decreto 618/2020, de 30 de junio, por el que se establecen mejoras en las condiciones de trabajo en el sector pesquero", "boe": "BOE-A-2020-7044", "alcance": "Texto completo con anexos I y II (alojamiento)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-7044"},
   {"titulo": "Real Decreto 723/2026, de 9 de septiembre, por el que se transpone la Directiva (UE) 2019/1152", "boe": "BOE-A-2026-19200", "alcance": "Capítulo III (arts. 9 a 11): contrato de trabajo de los pescadores", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-19200"}
+ ],
+ "E021": [
+  {"titulo": "Real Decreto 1561/1995, de 21 de septiembre, sobre jornadas especiales de trabajo", "boe": "BOE-A-1995-21346", "alcance": "Arts. 8, 9 y 15 a 18 bis (trabajo en el mar), DA 4.ª y DA 5.ª", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-21346"},
+  {"titulo": "Real Decreto 525/2002, de 14 de junio, sobre el control de cumplimiento del Acuerdo comunitario relativo a la ordenación del tiempo de trabajo de la gente de mar", "boe": "BOE-A-2002-12505", "alcance": "Texto completo y Acuerdo europeo anexo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-12505"},
+  {"titulo": "Real Decreto 258/1999, de 12 de febrero, condiciones mínimas sobre la protección de la salud y la asistencia médica de los trabajadores del mar", "boe": "BOE-A-1999-4527", "alcance": "Botiquines, local sanitario, formación sanitaria y Centro Radio-Médico", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-4527"},
+  {"titulo": "Real Decreto 505/2024, de 28 de mayo, reconocimientos médicos de aptitud y protección de la salud de las personas trabajadoras del sector marítimo-pesquero embarcadas", "boe": "BOE-A-2024-12121", "alcance": "Texto completo (deroga el RD 1696/2007)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-12121"}
  ]
 }
