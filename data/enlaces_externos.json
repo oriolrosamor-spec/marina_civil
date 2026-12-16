@@ -248,5 +248,10 @@
   {"titulo": "Resolución MSC.135(76): enmiendas de 2002 al Código CNI", "boe": "BOE-A-2005-1297", "alcance": "Carga de CNI de la clase 7 del IMDG y aplicación obligatoria del IMDG", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2005-1297"},
   {"titulo": "Resolución MSC.178(79): enmiendas de 2004 al Código CNI", "boe": "BOE-A-2007-3029", "alcance": "Modelo de certificado internacional de aptitud", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-3029"},
   {"titulo": "Resolución MSC.241(83): enmiendas de 2007 al Código CNI", "boe": "BOE-A-2009-15259", "alcance": "Estabilidad con avería (capítulo 2)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-15259"}
+ ],
+ "E041": [
+  {"titulo": "Código IMDG, Enmienda 31-02 (Resolución MSC.122(75))", "boe": "BOE-A-2003-22242", "alcance": "Código IMDG obligatorio desde el 1-1-2004", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2003-22242"},
+  {"titulo": "Resolución MSC.477(102): Código IMDG, Enmienda 40-20 (texto completo)", "boe": "BOE-A-2022-10449", "alcance": "Texto completo del Código (partes 1 a 7, Lista de mercancías peligrosas e índice), en vigor el 1-6-2022", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-10449"},
+  {"titulo": "Resolución MSC.501(105): Código IMDG, Enmienda 41-22", "boe": "BOE-A-2024-3734", "alcance": "Última enmienda publicada en el BOE, en vigor el 1-1-2024", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-3734"}
  ]
 }
