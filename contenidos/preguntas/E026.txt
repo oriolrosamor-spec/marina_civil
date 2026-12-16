@@ -71,7 +71,7 @@ P: Según la regla 3-1 de la Parte A-1 del capítulo II-1 del SOLAS, los buques 
 - Conforme a las normas de construcción del astillero, sin necesidad de aprobación por la Administración.
 - Conforme a las recomendaciones de la OMI, que tienen carácter obligatorio para la parte estructural.
 - Conforme a las reglas del Estado rector del puerto en el que se haya entregado el buque al armador.
-E: Regla II-1/3-1.
+E: Regla II-1/3-1. La sociedad de clasificación debe estar reconocida por la Administración conforme a la regla XI-1/1.
 
 P: De acuerdo con la regla 3-5 del capítulo II-1 del SOLAS, relativa a la nueva instalación de materiales que contengan asbesto, indique la afirmación correcta:
 + Se prohíbe en todos los buques a partir del 1 de enero de 2011.
@@ -101,26 +101,54 @@ P: De acuerdo con la regla 3-6 de la Parte A-1 del capítulo II-1 del SOLAS, ¿c
 - Todo buque comprendido en el ámbito de aplicación del capítulo II-1, sea cual fuere su tipo.
 E: Regla II-1/3-6 (preguntado en 2021). En los graneleros el umbral es un arqueo bruto ≥ 20 000.
 
-P: Según la regla 3-4 del capítulo II-1 del SOLAS, los medios de remolque de emergencia en ambos extremos del buque son obligatorios en:
-+ Los petroleros de peso muerto no inferior a 20 000 toneladas.
+P: Según la regla 3-4 del capítulo II-1 del SOLAS, los medios de remolque de emergencia a proa y popa son obligatorios en:
++ Los buques tanque de peso muerto no inferior a 20 000 toneladas.
 - Todos los buques de carga de arqueo bruto no inferior a 500.
 - Los graneleros de eslora igual o superior a 150 metros.
 - Los buques de pasaje que transporten más de 36 personas.
-E: Regla II-1/3-4.1. Además, todos los buques de pasaje y los de carga construidos desde el 1-1-2010 llevan procedimientos de remolque de emergencia.
+E: Regla II-1/3-4.1.1 (MSC.256(84)). A estos efectos, buques tanque son los petroleros, quimiqueros y gaseros. Además, todos los buques deben llevar un procedimiento de remolque de emergencia (regla 3-4.2).
+
+P: Conforme a la regla 3-7 del capítulo II-1 del SOLAS, en los buques construidos el 1 de enero de 2007 o posteriormente, la serie adicional de planos de construcción que no va a bordo:
++ La conservará en tierra la compañía.
+- La conservará la Administración del Estado de abanderamiento.
+- La conservará el astillero que construyó el buque.
+- La conservará la sociedad de clasificación del buque.
+E: Regla II-1/3-7 (MSC.194(80)). A bordo se conserva una serie de planos del buque acabado y de cualquier modificación estructural posterior.
+
+P: Según la regla 3-3 del capítulo II-1 del SOLAS, ¿qué buques irán provistos de medios que permitan a la tripulación el acceso sin riesgos a la proa, aun con mal tiempo?
++ Todos los buques tanque: petroleros, quimiqueros y gaseros.
+- Solo los petroleros de peso muerto igual o superior a 20 000 t.
+- Todos los graneleros de eslora igual o superior a 150 m.
+- Todos los buques de carga de arqueo bruto igual o superior a 500.
+E: Regla II-1/3-3 (MSC.194(80)). La Administración aprueba esos medios de acceso según las directrices de la OMI.
+
+P: De acuerdo con la regla 3-9 del capítulo II-1 del SOLAS, deben estar provistos de medios de embarco y desembarco, como planchas y escalas reales, conformes a las directrices de la OMI:
++ Los buques construidos el 1 de enero de 2010 o posteriormente.
+- Los buques construidos el 1 de julio de 2002 o posteriormente.
+- Los buques de pasaje construidos el 1 de enero de 2007 o posteriormente.
+- Los buques de arqueo bruto igual o superior a 3 000, sea cual sea su fecha.
+E: Regla II-1/3-9.1 (MSC.256(84)). En todos los buques esos medios se inspeccionan y mantienen en buen estado (regla 3-9.3).
+
+P: Según la regla 3-11 del capítulo II-1 del SOLAS, la protección contra la corrosión de los tanques de carga de hidrocarburos se exige a los petroleros para crudos de peso muerto igual o superior a:
++ 5 000 toneladas.
+- 20 000 toneladas.
+- 3 000 toneladas.
+- 30 000 toneladas.
+E: Regla II-1/3-11.1 (MSC.291(87)). No se aplica a los buques de carga combinados ni a los quimiqueros.
 
 P: Según la regla 3-12 del capítulo II-1 del SOLAS, las prescripciones de protección contra el ruido del Código sobre niveles de ruido a bordo se aplican a los buques de arqueo bruto igual o superior a:
 + 1 600.
 - 500.
 - 300.
 - 3 000.
-E: Regla II-1/3-12 (Código adoptado por la Resolución MSC.337(91)).
+E: Regla II-1/3-12.1 (MSC.338(91)), para buques contratados desde el 1-7-2014. El Código sobre niveles de ruido se adoptó por la Resolución MSC.337(91).
 
 P: Según la regla 3-10 del capítulo II-1 del SOLAS, las normas de construcción basadas en objetivos se aplican a:
 + Los graneleros y petroleros de eslora igual o superior a 150 m.
 - Todos los buques de pasaje de arqueo bruto igual o superior a 500.
 - Los buques de carga rodada de eslora igual o superior a 100 m.
 - Los quimiqueros y gaseros de cualquier eslora y arqueo bruto.
-E: Regla II-1/3-10. Se lleva a bordo un expediente de construcción del buque.
+E: Regla II-1/3-10.1 (MSC.290(87)). En los graneleros, se aplica a los de una sola cubierta con tanques altos y tanques laterales tipo tolva. A la entrega se facilita un expediente de construcción.
 
 P: Según la regla 4 del capítulo II-1 del SOLAS, las prescripciones de estabilidad con avería de las reglas 6 a 7-3 se aplican a los buques de carga de eslora igual o superior a:
 + 80 m.
