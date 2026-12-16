@@ -386,21 +386,49 @@ P: Según el artículo 3 del Reglamento (CE) n.º 789/2004, sobre la transferenc
 - Buques con certificados válidos construidos desde el 1-7-1998 si son de carga y desde el 25-5-1980 si son de pasaje.
 - Buques de carga de arqueo bruto igual o superior a 500 y buques de pasaje de cualquier fecha de construcción.
 - Buques de carga y de pasaje de cualquier fecha de construcción, siempre que enarbolen el pabellón de un Estado miembro.
-E: Art. 3 (preguntado en 2018). El 25 de mayo de 1980 es la fecha de entrada en vigor del SOLAS 74.
+E: Art. 3.1 (preguntado en 2018). También se incluyen los construidos antes si tienen un certificado que acredite que cumplen las prescripciones de los buques nuevos.
 
 P: Conforme al Reglamento (CE) n.º 789/2004, el objetivo del Reglamento es:
-+ Eliminar los obstáculos técnicos a la transferencia de buques entre registros de los Estados miembros sin rebajar la seguridad.
++ Suprimir las barreras técnicas a la transferencia de buques entre registros de los Estados miembros con un elevado nivel de seguridad.
 - Crear un registro comunitario único de buques en el que se inscriban todos los buques de los Estados miembros.
 - Armonizar las tasas que cobran los Estados miembros por la inscripción de buques procedentes de otros registros.
 - Exigir un reconocimiento de renovación completo de todos los buques que cambian de registro dentro de la Unión.
-E: Art. 1 del Reglamento.
+E: Art. 1 del Reglamento ("supresión de las barreras técnicas que entorpecen la transferencia", garantizando un elevado nivel de seguridad y de protección del medio ambiente).
 
 P: De acuerdo con el artículo 4 del Reglamento (CE) n.º 789/2004, el Estado miembro receptor, ante un buque de su ámbito con certificados válidos:
 + No podrá denegar su inscripción por motivos técnicos derivados de los convenios.
 - Podrá denegar su inscripción si el buque tiene más de quince años de antigüedad.
 - Deberá exigir siempre un reconocimiento de renovación antes de la inscripción.
 - Podrá denegar su inscripción si el buque no fue construido en un Estado miembro.
-E: Art. 4. Los convenios de referencia son el SOLAS, el de Líneas de Carga y el MARPOL.
+E: Art. 4.1: siempre que cumplan las prescripciones pertinentes y lleven certificados válidos y equipos aprobados conforme a la Directiva 96/98/CE de equipos marinos. Según el art. 2.a, los convenios son el SOLAS 74, el de Líneas de Carga 66, el de Arqueo 69 y el MARPOL 73/78, con sus códigos obligatorios.
+
+P: Según el artículo 3.2 del Reglamento (CE) n.º 789/2004, el Reglamento no se aplica a los buques de carga de arqueo bruto:
++ Inferior a 500.
+- Inferior a 300.
+- Inferior a 1.600.
+- Inferior a 3.000.
+E: Art. 3.2.e. Tampoco se aplica a buques de guerra, buques sin propulsión mecánica, yates de recreo no comerciales ni buques de pesca.
+
+P: Conforme al artículo 3.2.b del Reglamento (CE) n.º 789/2004, queda excluido del Reglamento el buque que, en los tres años previos a la solicitud de matriculación:
++ Haya sido inmovilizado más de una vez tras una inspección en un puerto del Memorando de París.
+- Haya cambiado de propietario más de dos veces dentro de cualquiera de los registros de la Unión.
+- Haya sido sometido a un reconocimiento de renovación de sus certificados internacionales.
+- Haya navegado bajo el pabellón de un Estado que no sea parte del Memorando de París.
+E: Art. 3.2.b. También quedan excluidos los buques a los que se haya denegado el acceso a puertos de los Estados miembros en ese plazo.
+
+P: De acuerdo con el artículo 6.1 del Reglamento (CE) n.º 789/2004, si el Estado de destino rehúsa expedir un certificado por divergencias de interpretación de los convenios, la Comisión adoptará una decisión salvo que los Estados interesados lleguen a un acuerdo en:
++ Un mes.
+- Quince días.
+- Tres meses.
+- Seis meses.
+E: Art. 6.1. La decisión se adopta por el procedimiento de comité del art. 7.2, con la asistencia del Comité COSS.
+
+P: Según el artículo 4.4 del Reglamento (CE) n.º 789/2004, antes de matricular un buque procedente de otro Estado miembro, el Estado del registro de destino:
++ Podrá inspeccionarlo para confirmar que su estado y equipamiento corresponden a sus certificados.
+- Deberá someterlo a un reconocimiento de renovación completo de todos sus certificados.
+- Deberá solicitar autorización previa a la Comisión y a la Agencia Europea de Seguridad Marítima.
+- No podrá inspeccionarlo hasta que hayan transcurrido seis meses desde su inscripción.
+E: Art. 4.4. La inspección se realizará en un plazo razonable. El Estado de origen facilita toda la información pertinente sobre el buque (art. 4.3).
 
 P: Según el artículo 1 del Real Decreto 2335/1980, por el que se regula el uso de la Bandera de España y otras banderas y enseñas a bordo de los buques nacionales, los buques y embarcaciones nacionales:
 + Enarbolarán como único pabellón la Bandera de España, incluidos los de recreo y los artefactos flotantes.
