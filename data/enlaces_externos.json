@@ -283,5 +283,13 @@
   {"titulo": "Enmiendas al Código CIG (Resolución MSC.441(99))", "boe": "BOE-A-2021-3359", "alcance": "Modelo de certificado de aptitud", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-3359"},
   {"titulo": "Enmiendas al Código CIG (Resolución MSC.476(102))", "boe": "BOE-A-2025-14206", "alcance": "Soldaduras (6.5.3.5.1)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-14206"},
   {"titulo": "Enmiendas al Código CIG (Resolución MSC.492(104))", "boe": "BOE-A-2025-21380", "alcance": "Aberturas en el cálculo de supervivencia (2.7.1.1)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-21380"}
+ ],
+ "E042": [
+  {"titulo": "Código CIQ revisado (Resolución MSC.176(79))", "boe": "BOE-A-2007-5826", "alcance": "Texto completo vigente del Código CIQ", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-5826"},
+  {"titulo": "Código CIQ original (Resolución MSC.4(48))", "boe": "BOE-A-1986-15212", "alcance": "Texto original de 1983", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1986-15212"},
+  {"titulo": "Enmiendas al Código CIQ (Resolución MSC.369(93))", "boe": "BOE-A-2017-2863", "alcance": "Instrumento de estabilidad y purga de tanques", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2863"},
+  {"titulo": "Enmiendas al Código CIQ (Resolución MSC.440(99))", "boe": "BOE-A-2021-6662", "alcance": "Modelo de certificado de aptitud", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2021-6662"},
+  {"titulo": "Enmiendas al Código CIQ (Resolución MSC.460(101))", "boe": "BOE-A-2022-9840", "alcance": "Definiciones, H2S y capítulos 17 a 19", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-9840"},
+  {"titulo": "Enmiendas al Código CIQ (Resolución MSC.526(106))", "boe": "BOE-A-2024-27018", "alcance": "Puertas estancas (2.9.2.1)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-27018"}
  ]
 }
