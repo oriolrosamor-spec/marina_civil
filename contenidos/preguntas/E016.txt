@@ -1,0 +1,417 @@
+# E016 · Orden de 21 de junio de 2001 sobre tarjetas profesionales de la Marina Mercante y Convenio n.º 185 de la OIT
+# Fuentes: Orden de 21 de junio de 2001 (BOE-A-2001-13271), texto consolidado con la Orden FOM/1839/2005 (BOE-A-2005-10249) y el RD 269/2022; Convenio n.º 185 de la OIT, instrumento de ratificación (BOE-A-2011-17771) y enmiendas de 2016 a los anexos (BOE-A-2018-15297).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: hoja de servicios (2017), validez máxima del documento de identidad (2021), custodia por el capitán (2022) y propósito del Convenio 185 (2025).
+
+P: De acuerdo con el artículo 1 de la Orden de 21 de junio de 2001, ¿cuál de estas materias forma parte de su objeto?
++ Las condiciones de validez de los periodos de embarco
+- La organización de las Capitanías Marítimas
+- El régimen sancionador de la Marina Mercante
+- Las condiciones de trabajo y descanso a bordo de los buques
+E: Artículo 1: también la expedición, renovación y revalidación de títulos y tarjetas, y la formación práctica.
+
+P: De acuerdo con la Orden de 21 de junio de 2001, ¿cuándo entró en vigor?
++ A los dos meses de su publicación en el BOE
+- Al día siguiente de su publicación en el BOE
+- A los veinte días de su publicación en el BOE
+- Al año de su publicación en el BOE
+E: Disposición final: publicada el 10-7-2001, en vigor el 10-9-2001.
+
+P: Conforme al Real Decreto 269/2022, ¿cuál es la situación actual de la Orden de 21 de junio de 2001 sobre tarjetas profesionales?
++ Sigue en vigor en lo que no se oponga al real decreto, hasta que se dicte la nueva orden
+- Quedó totalmente derogada con la entrada en vigor del Real Decreto 269/2022
+- Prevalece sobre el real decreto en todo lo relativo a la revalidación de tarjetas
+- Solo se aplica a las tarjetas expedidas antes del año 2009 a la gente de mar
+E: Disposición transitoria cuarta del RD 269/2022.
+
+P: De acuerdo con el artículo 2 de la Orden de 21 de junio de 2001, ¿quién expide el título profesional de la Marina Mercante?
++ La Dirección General de la Marina Mercante
+- La Capitanía Marítima del puerto de matrícula
+- El Instituto Social de la Marina
+- El centro docente que impartió la formación
+E: Artículo 2.1, a instancia del interesado, según el modelo del anexo I.
+
+P: De acuerdo con el artículo 2 de la Orden de 21 de junio de 2001, ¿qué documento exigen las autoridades marítimas para ejercer profesionalmente en los buques?
++ La tarjeta profesional de la Marina Mercante
+- El diploma del título profesional
+- El título académico universitario o de FP
+- La libreta marítima con los embarcos
+E: Artículo 2.2.
+
+P: De acuerdo con el artículo 2 de la Orden de 21 de junio de 2001, ¿dónde figura el refrendo exigido por el Convenio STCW?
++ En el reverso de la tarjeta profesional
+- En el anverso del diploma del título
+- En la libreta marítima del titular
+- En un certificado aparte de la Capitanía
+E: Artículo 2.3: acredita la competencia y la aptitud física.
+
+P: De acuerdo con la Orden de 21 de junio de 2001, ¿qué validez tiene el refrendo internacional que figura en la tarjeta profesional?
++ Cinco años
+- Diez años
+- Dos años
+- Indefinida, sin caducidad
+E: Artículos 2.3 y 4.2.a); puede revalidarse transcurrido ese periodo.
+
+P: De acuerdo con el artículo 2 de la Orden de 21 de junio de 2001, en el refrendo internacional se determinarán las limitaciones de las atribuciones en función de:
++ Los periodos de embarco acreditados
+- La edad del titular de la tarjeta
+- La nacionalidad del buque en que embarca
+- Las calificaciones del título académico
+E: Artículo 2.4.
+
+P: De acuerdo con el artículo 3 de la Orden de 21 de junio de 2001, ¿qué certificado médico se aporta con la solicitud del título profesional?
++ El certificado de aptitud física del Instituto Social de la Marina
+- El certificado de un médico privado elegido por el interesado
+- El certificado del servicio de salud de la comunidad autónoma
+- Ninguno, porque el certificado médico solo se pide para embarcar
+E: Artículo 3.1.VII.
+
+P: De acuerdo con el artículo 3 de la Orden de 21 de junio de 2001, ¿cuántas fotografías tamaño pasaporte se aportan con la solicitud del título?
++ Dos fotografías
+- Una fotografía
+- Tres fotografías
+- Cuatro fotografías
+E: Artículo 3.1.II; también en la revalidación o renovación (art. 4.4.b).
+
+P: De acuerdo con la Orden de 21 de junio de 2001, ¿cuál es el plazo máximo para resolver la solicitud de un título profesional y qué efecto tiene el silencio?
++ Tres meses; transcurrido el plazo, se entiende desestimada
+- Tres meses; transcurrido el plazo, se entiende estimada
+- Seis meses; transcurrido el plazo, se entiende desestimada
+- Un mes; transcurrido el plazo, se entiende estimada sin más
+E: Artículo 3.4: la resolución pone fin a la vía administrativa.
+
+P: De acuerdo con el artículo 4 de la Orden de 21 de junio de 2001, ¿en qué consiste la revalidación de la tarjeta profesional?
++ En actualizar los datos del refrendo internacional y de las atribuciones
+- En una copia literal de los datos del registro por pérdida de la tarjeta profesional
+- En la expedición de un nuevo título profesional con un nuevo número
+- En el canje de las tarjetas anteriores por el nuevo modelo de tarjeta
+E: Artículo 4.2: por caducidad del refrendo STCW o por ampliación de atribuciones.
+
+P: De acuerdo con el artículo 4 de la Orden de 21 de junio de 2001, la renovación de la tarjeta procede, entre otros casos, por:
++ Pérdida, deterioro o actualización de la fotografía o de los datos
+- Caducidad del refrendo internacional exigido por el Convenio STCW
+- Ampliación de las atribuciones por nuevos periodos de embarco
+- Cambio del departamento al que pertenece el título del interesado
+E: Artículo 4.3: no se usa para actualizar el refrendo internacional.
+
+P: De acuerdo con el artículo 4 de la Orden de 21 de junio de 2001, la tarjeta renovada recoge:
++ Los mismos datos, fechas de caducidad y atribuciones que figuran en el registro
+- Un nuevo refrendo internacional con una validez de cinco años a partir de la renovación
+- Las atribuciones ampliadas según los últimos embarcos realizados por el titular
+- Una validez de diez años, con independencia de la fecha del refrendo anterior
+E: Artículo 4.3: es una transcripción o copia literal de los datos del Registro.
+
+P: De acuerdo con el artículo 4 de la Orden de 21 de junio de 2001, ¿qué órganos realizan las revalidaciones y renovaciones de las tarjetas profesionales?
++ Las Capitanías Marítimas de primera categoría o la DGMM
+- Cualquier Distrito Marítimo o la Autoridad Portuaria
+- El Instituto Social de la Marina o las comunidades autónomas
+- Las Delegaciones del Gobierno o la Dirección General de Empleo
+E: Artículo 4.5.
+
+P: De acuerdo con el artículo 5 de la Orden de 21 de junio de 2001, ¿quiénes están exentos de acreditar la competencia profesional para revalidar su tarjeta?
++ Los marineros de puente o de máquinas de la Marina Mercante
+- Los capitanes y jefes de máquinas con más de diez años de mando
+- Los prácticos de puerto que ejerzan en un puerto de interés general
+- Los oficiales que presten servicio en la Administración marítima
+E: Artículo 5.3; deben cumplir el resto de requisitos.
+
+P: Conforme a la normativa vigente, ¿qué norma fija hoy las condiciones para demostrar el mantenimiento de la competencia al revalidar una tarjeta profesional?
++ El artículo 61 del Real Decreto 269/2022, que prevalece sobre la Orden de 2001
+- El artículo 5 de la Orden de 2001, que prevalece sobre el Real Decreto 269/2022
+- La disposición adicional segunda de la Orden FOM/1839/2005 de modo exclusivo
+- El Convenio n.º 185 de la OIT sobre documentos de identidad de la gente de mar
+E: La Orden solo sigue vigente en lo que no se oponga al RD 269/2022 (DT 4.ª).
+
+P: Conforme a la Orden de 21 de junio de 2001 sobre tarjetas profesionales de la Marina Mercante, ¿qué documentación NO tiene validez a efectos de acreditar periodos de embarco?
++ Hoja de servicios
+- Libreta marítima
+- Contrato de trabajo
+- Certificado de la empresa naviera
+E: Artículo 6, regla 5.ª (pregunta de 2017).
+
+P: De acuerdo con el artículo 6 de la Orden de 21 de junio de 2001, para computar un periodo de embarco el buque deberá haber estado navegando, al menos:
++ El 50 % del respectivo periodo
+- El 25 % del respectivo periodo
+- El 75 % del respectivo periodo
+- La totalidad del respectivo periodo
+E: Artículo 6, regla 2.ª.
+
+P: De acuerdo con el artículo 6 de la Orden de 21 de junio de 2001, los periodos de embarco en buques de recreo o deporte:
++ Deben hacerse ejerciendo funciones profesionales acreditadas con documentación oficial
+- No son válidos en ningún caso para obtener títulos profesionales de la Marina Mercante española
+- Son válidos siempre, aunque se hagan como propietario o como simple acompañante
+- Solo son válidos si el buque está abanderado en otro Estado de la Unión Europea
+E: Artículo 6, regla 3.ª: por ejemplo, contrato de trabajo y certificados de la Seguridad Social.
+
+P: De acuerdo con el artículo 6 de la Orden de 21 de junio de 2001, ¿cómo se acreditan los embarcos en buques españoles, además de la declaración y el certificado de la naviera?
++ Con los asientos de embarco y desembarco de la libreta marítima
+- Con la hoja de servicios firmada por el capitán del buque
+- Con una declaración jurada del propio interesado
+- Con un certificado de la Autoridad Portuaria de escala
+E: Artículo 6, regla 4.ª, letra c).
+
+P: De acuerdo con el artículo 6 de la Orden de 21 de junio de 2001, para los embarcos en buques extranjeros se aportarán copias de los contratos de trabajo y:
++ La documentación oficial del enrolamiento («discharge book» o «seamen book»)
+- La hoja de servicios expedida por el cónsul español del puerto de escala
+- Un certificado del Estado rector del puerto en que se produjo el desembarco
+- Una declaración del armador traducida por un intérprete jurado al español
+E: Artículo 6, regla 4.ª, letra c).
+
+P: De acuerdo con el artículo 6 de la Orden de 21 de junio de 2001, en caso de buques extranjeros, el certificado de la empresa naviera:
++ Podrá emitirse en idioma inglés según el modelo del anexo IV
+- Deberá emitirse siempre en español, con traducción jurada
+- Deberá estar legalizado por el consulado español del país
+- No es necesario si se aporta la libreta marítima española
+E: Artículo 6, regla 4.ª, letra b): firmado por el capitán o la naviera.
+
+P: De acuerdo con el artículo 7 de la Orden de 21 de junio de 2001, quien tenga una titulación en una sección y aspire a otra de diferente sección podrá computar del embarco previo:
++ El 50 % del periodo realizado en un nivel similar
+- El 25 % del periodo realizado en un nivel similar
+- La totalidad del periodo realizado en cualquier nivel
+- Ningún periodo, porque las secciones son independientes
+E: Artículo 7.12.
+
+P: De acuerdo con el artículo 8 de la Orden de 21 de junio de 2001, ¿quién homologa los libros registro de la formación de los alumnos?
++ La Dirección General de la Marina Mercante
+- El centro docente donde estudia el propio alumno
+- La empresa naviera que embarca al alumno
+- El Instituto Social de la Marina
+E: Artículo 8.2: deben contener al menos la información aprobada por la OMI.
+
+P: De acuerdo con el artículo 8 de la Orden de 21 de junio de 2001, ¿quién firma la certificación de las prácticas en el libro registro de la formación?
++ El capitán y el oficial que las haya supervisado
+- El práctico del puerto y el capitán marítimo
+- El jefe de estudios del centro docente
+- El inspector de la Capitanía Marítima
+E: Artículo 8.3, para cada buque donde se hayan realizado.
+
+P: De acuerdo con el artículo 8 de la Orden de 21 de junio de 2001, ¿qué parte de las prácticas puede computarse en un buque escuela homologado?
++ Hasta el 50 % del periodo exigido
+- Hasta el 25 % del periodo total exigido
+- La totalidad del periodo exigido
+- Hasta el 75 % del periodo exigido
+E: Artículo 8.5.
+
+P: De acuerdo con el artículo 8 de la Orden de 21 de junio de 2001, cuando el alumno ya tenga un título profesional en otra sección, el periodo mínimo de prácticas en la nueva sección será de:
++ Seis meses
+- Tres meses de embarco
+- Doce meses
+- Un mes
+E: Artículo 8.4.
+
+P: De acuerdo con el artículo 9 de la Orden de 21 de junio de 2001, ¿bajo la supervisión de quién se realizan las prácticas de los alumnos de puente?
++ Del capitán o del oficial de puente de mayor experiencia en quien delegue
+- Del práctico del puerto, en todas las entradas y salidas del buque
+- Del primer oficial de máquinas, por ser oficial de gestión a bordo
+- Del profesor del centro docente que embarca con el alumno
+E: Artículo 9.1; en máquinas, el jefe de máquinas o el oficial en quien delegue (art. 10.1).
+
+P: De acuerdo con los artículos 9 y 10 de la Orden de 21 de junio de 2001, los embarcados como marineros que compatibilicen las prácticas con su trabajo deberán realizar tareas de guardia durante al menos:
++ Seis meses
+- Tres meses de guardia
+- Doce meses
+- Un mes
+E: Artículos 9.2 y 10.2.
+
+P: De acuerdo con la Orden de 21 de junio de 2001, ¿qué alumnos de puente pueden solicitar el título de Marinero de puente de la Marina Mercante?
++ Los que hayan finalizado al menos un curso lectivo, conforme a las secciones A-II/4 y A-VI
+- Los que hayan aprobado el primer trimestre del primer curso de cualquier enseñanza
+- Los que hayan realizado seis meses de prácticas en un buque escuela homologado
+- Ninguno, porque el título de marinero solo se obtiene en la formación profesional
+E: Artículo 9.3; para máquinas, secciones A-III/4 y A-VI (art. 10.3).
+
+P: De acuerdo con la disposición adicional primera de la Orden de 21 de junio de 2001, ¿quién determina y realiza los reconocimientos médicos de aptitud física?
++ El Instituto Social de la Marina
+- La Dirección General de la Marina Mercante
+- Las mutuas de accidentes de trabajo
+- Las Capitanías Marítimas
+E: Disposición adicional primera.
+
+P: De acuerdo con la disposición adicional segunda de la Orden de 21 de junio de 2001, el reconocimiento de un título expedido por otro Estado de la Unión Europea se formaliza mediante:
++ Una tarjeta profesional con las mismas atribuciones y validez que el título reconocido
+- Un nuevo título profesional español sin limitaciones de ningún tipo
+- Una autorización provisional de la Capitanía Marítima por seis meses
+- Una anotación en la libreta marítima del marino comunitario
+E: DA 2.ª.1, en la redacción de la Orden FOM/1839/2005 (modelo del anexo VII).
+
+P: De acuerdo con la disposición adicional segunda de la Orden de 21 de junio de 2001, ¿cuál de estos documentos se aporta, en su caso, para reconocer un título de otro Estado de la UE?
++ La certificación de haber superado la prueba de legislación marítima española
+- Un certificado de penales del país de origen legalizado por el consulado
+- Un certificado de nivel de español expedido por el Instituto Cervantes
+- Un contrato de trabajo con una naviera española de al menos un año
+E: DA 2.ª.2.b); también el título con su refrendo STCW, con traducción jurada si es preciso.
+
+P: De acuerdo con la disposición transitoria tercera de la Orden de 21 de junio de 2001, añadida por el RD 269/2022, ¿qué se aporta, junto con 12 meses de embarco, para revalidar una tarjeta obtenida con estudios que no incluían todas las competencias del Código STCW?
++ Una memoria sobre la gestión de recursos y el liderazgo y trabajo en equipo
+- Un examen escrito ante la Capitanía Marítima sobre todo el Código STCW
+- Un certificado del capitán que acredite buena conducta durante el embarco
+- Una nueva prueba de idoneidad profesional completa del título que posee
+E: DT 3.ª.1; puede sustituirse por certificados de formación en esas materias (DT 3.ª.3).
+
+P: De acuerdo con la disposición transitoria tercera de la Orden de 21 de junio de 2001, en el departamento de máquinas el embarco de 12 meses debe hacerse en buques mercantes de potencia igual o superior a:
++ 750 kW
+- 3.000 kW
+- 350 kW
+- 1.400 kW
+E: DT 3.ª.1.b), como jefe de máquinas, oficial de máquinas u oficial electrotécnico.
+
+P: ¿Cuál es el propósito principal del Convenio n.º 185 de la OIT sobre los documentos de identidad de la gente de mar (revisado), 2003?
++ Establecer un sistema de documentos de identidad seguro para la gente de mar
+- Garantizar pasaportes diplomáticos a los marinos para viajar sin restricciones
+- Regular los salarios y condiciones laborales en buques de bandera extranjera
+- Crear un registro mundial de marinos para supervisar su actividad laboral
+E: Preámbulo del Convenio (pregunta de 2025).
+
+P: De acuerdo con el Convenio n.º 185 de la OIT, ¿qué convenio anterior revisa?
++ El Convenio n.º 108, de 1958, sobre los documentos de identidad de la gente de mar
+- El Convenio n.º 147, de 1976, sobre la marina mercante y sus normas mínimas
+- El Convenio sobre el trabajo marítimo, 2006, en lo relativo a la documentación
+- El Convenio FAL de la OMI, de 1965, sobre facilitación del tráfico marítimo
+E: Artículo 10; España denunció el Convenio n.º 108 en 2011.
+
+P: De acuerdo con el Convenio n.º 185 de la OIT, ¿cuándo entró en vigor para España?
++ El 26 de noviembre de 2011
+- El 9 de febrero del año 2005
+- El 19 de junio de 2003
+- El 8 de junio de 2017
+E: Instrumento de ratificación de 3 de mayo de 2011 (BOE de 14-11-2011); en vigor general el 9-2-2005.
+
+P: De acuerdo con el artículo 1 del Convenio n.º 185 de la OIT, a efectos del Convenio, «gente de mar» designa a toda persona que trabaje en cualquier cargo a bordo de un buque:
++ Que no sea de guerra y esté dedicado habitualmente a la navegación marítima
+- Mercante de más de 500 GT dedicado a viajes internacionales de carga
+- De cualquier clase, incluidos los buques de guerra y los de Estado
+- Que enarbole el pabellón de un Estado miembro de la Unión Europea
+E: Artículo 1.1.
+
+P: De acuerdo con el Convenio n.º 185 de la OIT, ¿puede aplicarse a la pesca marítima comercial?
++ Sí, previa consulta con las organizaciones de armadores y trabajadores pesqueros
+- No, la pesca queda excluida del Convenio en todo caso y sin excepción alguna
+- Sí, de forma obligatoria a todos los buques pesqueros de más de 24 metros
+- Solo si la Organización Marítima Internacional lo autoriza para cada Estado
+E: Artículo 1.3.
+
+P: De acuerdo con el artículo 2 del Convenio n.º 185 de la OIT, ¿a quién debe expedir cada Miembro el documento de identidad de la gente de mar?
++ A sus nacionales que ejerzan la profesión de marino y lo soliciten
+- A todos los marinos enrolados en buques de su pabellón, sea cual sea su nacionalidad
+- Solo a los oficiales con título de competencia conforme al Convenio STCW
+- A cualquier marino que se encuentre en uno de sus puertos y lo solicite
+E: Artículo 2.1; también puede expedirlo a residentes permanentes (art. 2.3).
+
+P: De acuerdo con el artículo 2 del Convenio n.º 185 de la OIT, si se deniega la solicitud del documento de identidad, el marino:
++ Tiene derecho a recurso administrativo
+- No puede volver a solicitarlo en cinco años
+- Puede embarcar con el pasaporte sin más trámite
+- Debe acudir directamente a la OIT en Ginebra
+E: Artículo 2.5.
+
+P: De acuerdo con el artículo 3 del Convenio n.º 185 de la OIT, ¿qué mención debe figurar en el documento de identidad de la gente de mar?
++ Que es un documento autónomo y no es un pasaporte
+- Que sustituye al pasaporte en todos los viajes
+- Que es un visado válido para todos los Estados Miembros
+- Que es un título de competencia profesional
+E: Artículo 3.5.b).
+
+P: De acuerdo con el artículo 3 del Convenio n.º 185 de la OIT, ¿qué tamaño máximo puede tener el documento de identidad de la gente de mar?
++ No será más grande que un pasaporte normal
+- El de una tarjeta de crédito, sin excepción alguna
+- El de un folio A5, para incluir todos los datos
+- El que fije cada Estado, sin límite en el Convenio
+E: Artículo 3.4.
+
+P: Conforme al Convenio n.º 185 de la OIT sobre los documentos de identidad de la gente de mar (revisado), 2003, el periodo máximo de validez del documento de identidad no podrá ser, en ningún caso, superior a:
++ 10 años
+- 5 años, renovables
+- 4 años
+- 2 años
+E: Artículo 3.6 (pregunta de 2021): sin perjuicio de su renovación al término de los cinco primeros años.
+
+P: De acuerdo con el artículo 3 del Convenio n.º 185 de la OIT, ¿cuál de estos datos del titular puede constar en el documento de identidad?
++ Las particularidades físicas que faciliten su identificación
+- El estado civil y el número de hijos del marino titular
+- El domicilio habitual y el teléfono de contacto del marino titular
+- La categoría profesional y el nombre del último buque
+E: Artículo 3.7: nombre, sexo, fecha y lugar de nacimiento, nacionalidad, particularidades físicas, fotografía y firma, exclusivamente.
+
+P: De acuerdo con el artículo 3 del Convenio n.º 185 de la OIT, los datos biométricos incorporados al documento deben cumplir, entre otros requisitos, que:
++ Sean visibles y no puedan reconstituirse a partir de la plantilla
+- Se guarden en secreto y no se muestren nunca al propio marino
+- Se obtengan siempre mediante un análisis de sangre del marino
+- Se compartan libremente con cualquier autoridad sin restricción
+E: Artículo 3.8.b).
+
+P: De acuerdo con el artículo 4 del Convenio n.º 185 de la OIT, ¿qué documentos deben constar en la base electrónica de datos nacional?
++ Todos los documentos expedidos, suspendidos o retirados
+- Solo los documentos caducados en los últimos cinco años
+- Solo los documentos de los marinos extranjeros residentes
+- Solo los documentos expedidos a oficiales y capitanes
+E: Artículo 4.1.
+
+P: De acuerdo con el artículo 4 del Convenio n.º 185 de la OIT, el marino puede examinar y comprobar los datos que le conciernen en la base de datos:
++ Gratuitamente, y aportar las rectificaciones necesarias
+- Previo pago de una tasa fijada por el Estado expedidor
+- Solo mediante una solicitud a la Oficina Internacional del Trabajo
+- En ningún caso, porque los datos son confidenciales
+E: Artículo 4.3.
+
+P: De acuerdo con el artículo 4 del Convenio n.º 185 de la OIT, ¿qué designa cada Miembro para responder a las solicitudes de información sobre la autenticidad de los documentos?
++ Un centro permanente de coordinación
+- Un comité tripartito de armadores y marinos
+- Una oficina consular en cada puerto extranjero
+- Un registro privado gestionado por los armadores
+E: Artículo 4.4: la OIT lleva una lista de estos centros.
+
+P: De acuerdo con el artículo 5 del Convenio n.º 185 de la OIT, ¿con qué periodicidad mínima evalúa cada Miembro, de forma independiente, su sistema de expedición de documentos?
++ Como mínimo cada cinco años
+- Como mínimo cada año
+- Como mínimo cada diez años naturales
+- Como mínimo cada dos años
+E: Artículo 5.4: los informes se comunican al Director General de la OIT.
+
+P: De acuerdo con el artículo 5 del Convenio n.º 185 de la OIT, ¿quién aprueba la lista de Miembros que cumplen los requisitos mínimos de expedición?
++ El Consejo de Administración de la OIT
+- La Asamblea de la OMI
+- El Comité de Seguridad Marítima de la OMI
+- La Comisión Europea
+E: Artículo 5.6.
+
+P: De acuerdo con el artículo 6 del Convenio n.º 185 de la OIT, ¿puede exigirse visado al marino titular de un documento válido para disfrutar del permiso para bajar a tierra?
++ No, el permiso no se subordina a que el marino sea titular de un visado
+- Sí, siempre que el buque permanezca en el puerto más de 24 horas seguidas
+- Sí, si el marino no es nacional de un Estado de la Unión Europea
+- Sí, en todo caso, porque el documento no sustituye al visado
+E: Artículo 6.6.
+
+P: De acuerdo con el artículo 6 del Convenio n.º 185 de la OIT, las comprobaciones necesarias para autorizar la entrada del marino:
++ No deberán entrañar gasto alguno para la gente de mar ni para los armadores
+- Correrán a cargo del armador, que las abonará al Estado del puerto
+- Correrán a cargo del propio marino, según las tasas del Estado del puerto
+- Se pagarán a partes iguales por el marino y por el armador del buque
+E: Artículo 6.2.
+
+P: De acuerdo con el artículo 6 del Convenio n.º 185 de la OIT, para el tránsito o el reembarco en otro buque, el marino deberá ser titular del documento de identidad y, además, de:
++ Un pasaporte
+- Un visado de trabajo
+- Un contrato firmado
+- Un certificado médico
+E: Artículo 6.7.
+
+P: De acuerdo con el Convenio n.º 185 de la OIT sobre los documentos de identidad de la gente de mar (revisado), 2003, el documento de identidad de la gente de mar:
++ Podrá ser custodiado por el capitán, con el consentimiento escrito del marino
+- Estará siempre en posesión del armador mientras dure el contrato
+- Podrá ser custodiado por la persona designada en tierra (DPA)
+- Estará siempre anexado al rol del buque mientras el marino esté embarcado a bordo
+E: Artículo 7.1 (pregunta de 2022): en los demás casos estará siempre en posesión del marino.
+
+P: De acuerdo con el artículo 8 del Convenio n.º 185 de la OIT, ¿qué mayoría se necesita en la Conferencia Internacional del Trabajo para modificar los anexos del Convenio?
++ Dos tercios de los delegados presentes
+- Mayoría simple de los delegados presentes
+- Unanimidad de los Miembros que lo hayan ratificado
+- Tres cuartos de todos los Miembros de la OIT
+E: Artículo 8.1: incluida al menos la mitad de los Miembros que lo hayan ratificado.
+
+P: De acuerdo con las enmiendas de 2016 a los anexos del Convenio n.º 185 de la OIT, el documento de identidad de la gente de mar se ajustará a:
++ El documento 9303 de la OACI sobre documentos de viaje de lectura mecánica
+- El Código PBIP de la OMI sobre protección de los buques y de los puertos
+- La norma ISO 9001 sobre sistemas de gestión de la calidad documental
+- El Reglamento europeo sobre el documento nacional de identidad electrónico común
+E: Anexo I enmendado (en vigor para España el 8-6-2017): incluye un circuito integrado sin contacto de al menos 32 kilobytes.
