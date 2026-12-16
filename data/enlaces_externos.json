@@ -253,5 +253,13 @@
   {"titulo": "Código IMDG, Enmienda 31-02 (Resolución MSC.122(75))", "boe": "BOE-A-2003-22242", "alcance": "Código IMDG obligatorio desde el 1-1-2004", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2003-22242"},
   {"titulo": "Resolución MSC.477(102): Código IMDG, Enmienda 40-20 (texto completo)", "boe": "BOE-A-2022-10449", "alcance": "Texto completo del Código (partes 1 a 7, Lista de mercancías peligrosas e índice), en vigor el 1-6-2022", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-10449"},
   {"titulo": "Resolución MSC.501(105): Código IMDG, Enmienda 41-22", "boe": "BOE-A-2024-3734", "alcance": "Última enmienda publicada en el BOE, en vigor el 1-1-2024", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-3734"}
+ ],
+ "E044": [
+  {"titulo": "Enmiendas de 1994 al SOLAS: capítulo IX (gestión de la seguridad)", "boe": "BOE-A-1998-11145", "alcance": "Reglas IX/1 a IX/6: definiciones, ámbito, prescripciones, certificación y supervisión", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1998-11145"},
+  {"titulo": "Resolución A.741(18): Código internacional de gestión de la seguridad (IGS)", "boe": "BOE-A-1998-11898", "alcance": "Texto original del Código IGS (partes A y B)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1998-11898"},
+  {"titulo": "Resolución MSC.104(73): enmiendas al Código IGS", "boe": "BOE-A-2002-24435", "alcance": "Nueva redacción del Código: definiciones, certificación y verificación periódica", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-24435"},
+  {"titulo": "Resolución MSC.273(85): enmiendas de 2008 al Código IGS", "boe": "BOE-A-2010-17573", "alcance": "Evaluación de riesgos, operaciones de a bordo, auditorías internas y párrafos 13.12 a 13.14; en vigor el 1-7-2010", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-17573"},
+  {"titulo": "Resolución MSC.353(92): enmiendas al Código IGS", "boe": "BOE-A-2015-5852", "alcance": "Nuevos párrafos 6.2 (dotación) y 12.2 (tareas delegadas); en vigor el 1-1-2015", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-5852"},
+  {"titulo": "Reglamento (CE) 336/2006, aplicación del Código IGS en la Comunidad", "boe": "DOUE-L-2006-80412", "alcance": "Ámbito, excepciones y certificación; anexo I con el Código IGS y anexo II con la parte B", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2006-80412"}
  ]
 }

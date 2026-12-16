@@ -1,0 +1,438 @@
+# E044 · SOLAS capítulo IX, Código IGS (Resolución A.741(18)) y Reglamento (CE) 336/2006
+# Fuentes: capítulo IX del SOLAS (BOE-A-1998-11145); Resolución A.741(18) (BOE-A-1998-11898); enmiendas MSC.104(73) (BOE-A-2002-24435), MSC.179(79) (BOE-A-2007-3290), MSC.195(80) (BOE-A-2008-18986), MSC.273(85) (BOE-A-2010-17573) y MSC.353(92) (BOE-A-2015-5852); Reglamento (CE) 336/2006 (DOUE-L-2006-80412), cuyo anexo I recoge el Código IGS enmendado.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: exención del Reglamento 336/2006 (2017), validez de los certificados provisionales (2018), retirada del DOC (2021), copia del DOC a bordo (2022), ámbito de aplicación (2024), plazo de 12 meses (2025) y retirada por incumplimiento grave (2026).
+
+P: El Código internacional de gestión de la seguridad operacional del buque y la prevención de la contaminación (Código IGS) fue aprobado por:
++ La Asamblea de la OMI, mediante la Resolución A.741(18), de 4 de noviembre de 1993.
+- El Comité de Seguridad Marítima, mediante la Resolución MSC.104(73), de 5 de diciembre de 2000.
+- La Conferencia SOLAS de 24 de mayo de 1994, mediante su Resolución 1 sobre el capítulo IX.
+- El Comité de Protección del Medio Marino, mediante una resolución relativa al Anexo I de MARPOL.
+E: Resolución A.741(18). La Conferencia de 1994 añadió el capítulo IX del SOLAS, que lo hizo obligatorio; la MSC.104(73) lo enmendó.
+
+P: De acuerdo con la parte dispositiva de la Resolución A.741(18) de la OMI, por la que se aprueba el Código IGS, la Asamblea revoca la resolución:
++ A.680(17).
+- A.443(XI).
+- A.441(XI).
+- A.596(15).
+E: Párrafo 6 de la Resolución A.741(18). La A.680(17) contenía las Directrices de la OMI sobre gestión para la seguridad operacional del buque y la prevención de la contaminación.
+
+P: Según la regla IX/2 del Convenio SOLAS, el capítulo IX se aplica a los buques de pasaje, incluidas las naves de pasaje de gran velocidad:
++ Cualquiera que sea su arqueo y su fecha de construcción.
+- Solo si su arqueo bruto es igual o superior a 500.
+- Solo si fueron construidos después del 1 de julio de 1998.
+- Solo si realizan viajes internacionales de más de 200 millas.
+E: Regla IX/2.1.1: buques de pasaje, a más tardar el 1 de julio de 1998, sin límite de arqueo.
+
+P: Conforme a la regla IX/2 del Convenio SOLAS, ¿desde qué fecha debían cumplir el capítulo IX los petroleros, quimiqueros, gaseros, graneleros y naves de carga de gran velocidad de arqueo bruto igual o superior a 500?
++ A más tardar, desde el 1 de julio de 1998.
+- A más tardar, desde el 1 de julio de 2002.
+- A más tardar, desde el 1 de enero de 1996.
+- A más tardar, desde el 1 de julio de 2004.
+E: Regla IX/2.1.2.
+
+P: De acuerdo con la regla IX/2 del Convenio SOLAS, los buques de carga distintos de petroleros, quimiqueros, gaseros, graneleros y naves de carga de gran velocidad, de 500 GT o más, debían cumplir el capítulo IX:
++ A más tardar el 1 de julio de 2002.
+- A más tardar el 1 de julio de 1998.
+- A más tardar el 1 de enero de 2000.
+- A más tardar el 1 de julio de 2004.
+E: Regla IX/2.1.3, que incluye también las unidades móviles de perforación mar adentro.
+
+P: Según la regla IX/2.2 del Convenio SOLAS, el capítulo IX no es aplicable a:
++ Los buques de Estado destinados a fines no comerciales.
+- Las unidades móviles de perforación mar adentro de 500 GT.
+- Las naves de carga de gran velocidad de 500 GT o más.
+- Los buques de pasaje que realizan viajes internacionales.
+E: Regla IX/2.2. Preguntado en 2024 con el Código IGS.
+
+P: De acuerdo con la regla IX/1 del Convenio SOLAS, se entiende por «compañía»:
++ El propietario del buque o quien, al asumir su explotación, haya aceptado las obligaciones del Código IGS.
+- Únicamente la persona física o jurídica que figure inscrita como propietaria del buque en el registro de matrícula.
+- La sociedad de clasificación que haya auditado y certificado el sistema de gestión de la seguridad.
+- El fletador por viaje o por tiempo del buque, siempre que así lo indique la póliza de fletamento.
+E: Regla IX/1.2 y párrafo 1.1.2 del Código IGS: incluye, por ejemplo, al gestor naval o al fletador a casco desnudo.
+
+P: Conforme a la regla IX/4 del Convenio SOLAS, el documento de cumplimiento se expide:
++ A la compañía que cumple las prescripciones del Código IGS.
+- Al buque, tras la auditoría de su sistema de gestión a bordo.
+- Al capitán, como responsable de la seguridad del buque.
+- A la persona designada en tierra por la compañía naviera.
+E: Regla IX/4.1. Al buque se le expide el Certificado de gestión de la seguridad (regla IX/4.3).
+
+P: Según la regla IX/6 del Convenio SOLAS, todo buque al que se le haya expedido un Certificado de gestión de la seguridad estará sujeto a supervisión, a cuyo fin el certificado se considerará expedido en virtud de:
++ Las reglas I/12 o I/13 del Convenio.
+- Las reglas I/6 o I/7 del Convenio.
+- Las reglas V/14 o V/15 del Convenio.
+- La regla XI-2/9 del Convenio SOLAS.
+E: Regla IX/6.2.
+
+P: De acuerdo con la regla IX/6.3 del Convenio SOLAS, en caso de que cambie el Estado de abanderamiento o la compañía:
++ Se adoptarán medidas transitorias especiales conforme a las directrices de la OMI.
+- Se mantendrán los certificados vigentes hasta su fecha de expiración sin otros trámites.
+- El buque quedará retenido en puerto hasta que se realice una nueva auditoría completa.
+- La nueva compañía deberá obtener un nuevo documento de cumplimiento en un plazo de un mes.
+E: Regla IX/6.3.
+
+P: Según el párrafo 1.1.3 del Código IGS, se entiende por «Administración»:
++ El gobierno del Estado cuyo pabellón esté autorizado a enarbolar el buque.
+- El gobierno del Estado en el que la compañía tenga su sede principal.
+- La organización reconocida que audita el sistema de gestión del buque.
+- La autoridad del Estado rector del puerto en el que se encuentre el buque.
+E: Párrafo 1.1.3.
+
+P: De acuerdo con el párrafo 1.1.4 del Código IGS, el sistema de gestión de la seguridad (SGS) es:
++ Un sistema estructurado y documentado que permite al personal implantar la política de seguridad y protección ambiental.
+- El conjunto de certificados expedidos al buque por la Administración que acreditan el cumplimiento de los convenios internacionales.
+- El manual de procedimientos de emergencia que el capitán debe mantener actualizado en el puente de navegación del buque.
+- El registro de auditorías realizadas por la organización reconocida, que se conserva en la oficina de la compañía.
+E: Párrafo 1.1.4.
+
+P: Según el párrafo 1.1.7 del Código IGS, las «pruebas objetivas» son:
++ Información o registros sobre la seguridad, basados en observaciones, medidas o ensayos, verificables.
+- Las declaraciones del capitán y de los oficiales recogidas por el auditor durante la verificación del buque.
+- Las conclusiones del auditor principal que figuran en el informe final de la auditoría de la compañía.
+- Los certificados reglamentarios del buque presentados al auditor al inicio de la verificación inicial.
+E: Párrafo 1.1.7.
+
+P: De acuerdo con el párrafo 1.1.8 del Código IGS, una «observación» es:
++ Una exposición de hechos formulada durante una auditoría y justificada con pruebas objetivas.
+- Una situación observada en la que hay pruebas objetivas de que no se ha cumplido una prescripción.
+- Una discrepancia que constituye una amenaza grave y exige medidas correctivas inmediatas.
+- Una recomendación de mejora que el auditor dirige a la persona designada por la compañía.
+E: Párrafo 1.1.8. La segunda opción es la definición de incumplimiento (1.1.9) y la tercera, la de incumplimiento grave (1.1.10).
+
+P: Según el párrafo 1.1.9 del Código IGS, se entiende por «incumplimiento»:
++ Una situación observada en la que hay pruebas objetivas de que no se ha cumplido una prescripción.
+- Una exposición de hechos formulada durante una auditoría y justificada con pruebas objetivas.
+- Cualquier accidente o situación peligrosa que el capitán del buque haya notificado a la compañía naviera.
+- La falta de presentación del documento de cumplimiento cuando lo solicita la Administración.
+E: Párrafo 1.1.9.
+
+P: Conforme al párrafo 1.1.10 del Código IGS, enmendado por la Resolución MSC.273(85), un «incumplimiento grave» es una discrepancia identificable que constituye una amenaza grave para el personal o la seguridad del buque o un riesgo grave para el medio ambiente, y que exige:
++ Medidas correctivas inmediatas, o la ausencia de aplicación efectiva y sistemática de una prescripción.
+- Una nueva auditoría inicial de la compañía en el plazo máximo de tres meses desde su detección.
+- La inmovilización del buque hasta que la Administración apruebe un nuevo sistema de gestión.
+- La notificación inmediata a la OMI y a todos los Estados rectores de puertos de escala del buque.
+E: Párrafo 1.1.10. La MSC.273(85) sustituyó «e incluye» por «o».
+
+P: De acuerdo con el párrafo 1.1.11 del Código IGS, la «fecha de vencimiento anual» es:
++ El día y el mes que, cada año, corresponden a la expiración del certificado.
+- La fecha en que se realizó la verificación inicial del buque o de la compañía.
+- El último día del año natural en que debe hacerse la verificación periódica.
+- La fecha en que la compañía terminó su última auditoría interna a bordo.
+E: Párrafo 1.1.11.
+
+P: Según el párrafo 1.2.1 del Código IGS, el objeto del Código es:
++ Garantizar la seguridad marítima y evitar lesiones, pérdidas de vidas y daños al medio ambiente y a los bienes.
+- Establecer normas mínimas de construcción y equipo para los buques que realizan viajes internacionales.
+- Armonizar los reconocimientos y la certificación de los buques por las sociedades de clasificación.
+- Regular las condiciones de trabajo, descanso y vida a bordo de la gente de mar en los buques mercantes.
+E: Párrafo 1.2.1.
+
+P: Conforme al párrafo 1.2.2 del Código IGS, enmendado por la Resolución MSC.273(85), uno de los objetivos de la gestión de la seguridad de la compañía es:
++ Evaluar todos los riesgos señalados para sus buques, su personal y el medio ambiente, y tomar las precauciones oportunas.
+- Obtener la certificación de calidad ISO de la compañía y de todos sus buques antes de la verificación inicial.
+- Reducir los costes de explotación del buque mediante la optimización de las operaciones de carga, estiba y descarga.
+- Sustituir las inspecciones de la Administración por auditorías que realice periódicamente la propia compañía naviera.
+E: Párrafo 1.2.2.2, en la redacción de la MSC.273(85).
+
+P: Según el párrafo 1.3 del Código IGS, las prescripciones del Código:
++ Podrán aplicarse a todos los buques.
+- Solo se aplican a buques de pasaje.
+- Solo se aplican a buques de 500 GT o más.
+- Solo se aplican en viajes internacionales.
+E: Párrafo 1.3. La obligatoriedad y su alcance resultan de la regla IX/2 del SOLAS.
+
+P: De acuerdo con el párrafo 1.4 del Código IGS, ¿cuál de las siguientes NO figura entre las prescripciones de orden funcional del sistema de gestión de la seguridad?
++ Procedimientos para fijar los fletes y las condiciones comerciales de los contratos de transporte.
+- Niveles definidos de autoridad y vías de comunicación entre el personal de tierra y de a bordo.
+- Procedimientos para notificar los accidentes y los casos de incumplimiento de las disposiciones.
+- Procedimientos de preparación para hacer frente a situaciones de emergencia que puedan surgir.
+E: Párrafo 1.4: principios de seguridad y protección ambiental, instrucciones y procedimientos, niveles de autoridad, notificación, emergencias y auditorías internas.
+
+P: Según el párrafo 3.1 del Código IGS, si la entidad responsable de la explotación del buque no es el propietario:
++ El propietario comunicará a la Administración el nombre y demás datos de aquélla.
+- La entidad explotadora deberá inscribirse en el registro de buques del Estado.
+- El capitán comunicará el cambio a la organización reconocida en un plazo de un mes.
+- El documento de cumplimiento se expedirá a nombre del propietario del buque.
+E: Párrafo 3.1.
+
+P: Conforme a la sección 4 del Código IGS, la persona o personas designadas son:
++ Personas en tierra ligadas a la dirección que sirven de enlace entre la compañía y el personal de a bordo.
+- Oficiales del buque nombrados por el capitán para supervisar la seguridad y la prevención de la contaminación.
+- Inspectores de la Administración encargados de verificar anualmente el sistema de gestión de la compañía.
+- Auditores externos contratados por la compañía para realizar las auditorías internas de sus buques.
+E: Sección 4: supervisan los aspectos de seguridad y prevención de la contaminación y garantizan recursos y apoyo en tierra.
+
+P: Según el párrafo 5.2 del Código IGS, la compañía hará constar en el sistema de gestión de la seguridad que compete primordialmente al capitán:
++ Tomar las decisiones precisas sobre seguridad y prevención de la contaminación y pedir ayuda a la compañía.
+- Aprobar los procedimientos del sistema de gestión y comunicar sus modificaciones a la Administración.
+- Realizar las auditorías internas del buque y firmar el informe que se remite a la persona designada.
+- Elegir a la organización reconocida que expedirá el certificado de gestión de la seguridad del buque.
+E: Párrafo 5.2, que exige además una declaración que recalque de manera inequívoca la autoridad del capitán.
+
+P: De acuerdo con el párrafo 5.1 del Código IGS, enmendado por la Resolución MSC.273(85), entre las funciones del capitán que la compañía debe documentar figura:
++ Revisar periódicamente el SGS e informar de sus deficiencias en tierra.
+- Expedir el documento de cumplimiento a la compañía tras la auditoría a bordo.
+- Aprobar el plan de protección del buque y todas sus enmiendas posteriores.
+- Nombrar a la persona designada en tierra y comunicarlo a la Administración.
+E: Párrafo 5.1.5. La MSC.273(85) añadió la palabra «periódicamente».
+
+P: Conforme al párrafo 6.2 del Código IGS, en la redacción de la Resolución MSC.353(92), la compañía debería asegurarse de que todo buque:
++ Tiene gente de mar cualificada, titulada y apta, y una dotación adecuada para operar con seguridad.
+- Lleva a bordo un oficial titulado en gestión de la seguridad, distinto del capitán y del primer oficial.
+- Mantiene la misma tripulación durante todo el período de validez del certificado de gestión.
+- Dispone de un inspector de la organización reconocida durante las operaciones de carga peligrosa.
+E: Párrafo 6.2, sustituido por la MSC.353(92) (en vigor el 1-1-2015).
+
+P: Según el párrafo 6.6 del Código IGS, la información sobre el sistema de gestión de la seguridad se facilitará al personal del buque:
++ En un idioma o idiomas de trabajo que entienda.
+- Siempre en inglés, como idioma marítimo común.
+- En el idioma oficial del Estado de abanderamiento.
+- En el idioma de la sede principal de la compañía.
+E: Párrafo 6.6.
+
+P: De acuerdo con la sección 7 del Código IGS, en la redacción de la Resolución MSC.273(85), la compañía adoptará para las operaciones más importantes de a bordo:
++ Procedimientos, planes, instrucciones y listas de comprobación.
+- Un seguro específico de responsabilidad civil para cada operación.
+- La autorización previa de la Administración para cada viaje.
+- Un inspector independiente que supervise cada operación.
+E: Sección 7, «Operaciones de a bordo».
+
+P: Según la sección 8 del Código IGS, en materia de preparación para emergencias, la compañía:
++ Establecerá programas de ejercicios y prácticas que sirvan de preparación para actuar con urgencia.
+- Delegará en el Estado rector del puerto la organización de los ejercicios de emergencia a bordo.
+- Solo tendrá que actuar cuando el capitán solicite ayuda expresamente a la persona designada.
+- Sustituirá los ejercicios del SOLAS por simulacros anuales realizados en las oficinas en tierra.
+E: Párrafo 8.2. El párrafo 8.3 exige que la compañía pueda actuar eficazmente en cualquier momento.
+
+P: Conforme al párrafo 9.2 del Código IGS, en la redacción de la Resolución MSC.273(85), la compañía adoptará procedimientos para aplicar las correspondientes medidas correctivas:
++ Incluidas las destinadas a evitar que se repitan los problemas.
+- Solo cuando lo ordene expresamente la Administración del buque.
+- Exclusivamente tras accidentes con daños personales o materiales.
+- Una vez al año, coincidiendo con la verificación del documento.
+E: Párrafo 9.2.
+
+P: De acuerdo con el párrafo 10.3 del Código IGS, la compañía averiguará cuáles son los elementos del equipo y los sistemas técnicos:
++ Que, en caso de avería repentina, puedan crear situaciones peligrosas.
+- Que hayan superado la mitad de su vida útil según el fabricante.
+- Que no estén cubiertos por la póliza de seguro de casco del buque.
+- Que hayan sido sustituidos durante la última varada del buque.
+E: Párrafo 10.3, que exige además pruebas periódicas de los dispositivos y sistemas que no estén en uso continuo.
+
+P: Según el párrafo 11.3 del Código IGS, los documentos que se utilicen para describir e implantar el sistema de gestión de la seguridad podrán denominarse:
++ «Manual de gestión de la seguridad».
+- «Plan de protección del buque».
+- «Cuaderno de bitácora de seguridad».
+- «Libro registro de operaciones».
+E: Párrafo 11.3. Cada buque llevará a bordo la documentación que le sea aplicable.
+
+P: Conforme al párrafo 12.1 del Código IGS, en la redacción de la Resolución MSC.273(85), la compañía efectuará auditorías internas a bordo y en tierra a intervalos que no excedan de:
++ 12 meses, salvo circunstancias excepcionales en que podrá excederse en no más de tres meses.
+- 6 meses, salvo circunstancias excepcionales en que podrá excederse en no más de un mes.
+- 24 meses, coincidiendo con la verificación intermedia del certificado de gestión del buque.
+- 5 años, coincidiendo con la renovación del documento de cumplimiento de la compañía.
+E: Párrafo 12.1. Preguntado en 2025 (plazo de 12 meses).
+
+P: De acuerdo con el párrafo 12.2 del Código IGS, introducido por la Resolución MSC.353(92), la compañía debería verificar periódicamente:
++ Si quienes desempeñan tareas delegadas del Código actúan conforme a las responsabilidades de la compañía.
+- Si los Estados rectores de los puertos de escala han inspeccionado el sistema de gestión de sus buques.
+- Si las sociedades de clasificación de sus buques mantienen vigente la autorización de la Administración.
+- Si los tripulantes han superado los reconocimientos médicos exigidos por el Convenio STCW.
+E: Párrafo 12.2 (nuevo), en vigor el 1-1-2015. Los antiguos 12.2 a 12.6 pasaron a ser 12.3 a 12.7.
+
+P: Según el Código IGS, el personal que lleve a cabo las auditorías internas será:
++ Ajeno a la esfera de actividad objeto de examen, salvo que el tamaño de la compañía lo haga inviable.
+- Siempre personal de la Administración o de una organización reconocida, nunca de la propia compañía.
+- El capitán del buque, como máxima autoridad a bordo en materia de seguridad y prevención.
+- La persona designada en tierra, que firmará además el informe dirigido a la Administración.
+E: Sección 12 del Código (párrafo 12.4 en el texto anterior a la MSC.353(92)).
+
+P: Conforme al párrafo 13.2 del Código IGS, el documento de cumplimiento se expedirá por un período determinado por la Administración que no excederá de:
++ Cinco años.
+- Tres años.
+- Doce meses.
+- Seis meses.
+E: Párrafo 13.2. El Reglamento (CE) 336/2006 fija también un máximo de cinco años (art. 8).
+
+P: De acuerdo con el párrafo 13.3 del Código IGS, el documento de cumplimiento:
++ Solo es válido para los tipos de buques que se indiquen expresamente en él.
+- Es válido para todos los buques que la compañía explote en cada momento.
+- Solo es válido para los buques que tengan el pabellón del Estado expedidor.
+- Debe renovarse cada vez que la compañía incorpora un buque nuevo a su flota.
+E: Párrafo 13.3. Los tipos de buques son los de la regla IX/1 del SOLAS.
+
+P: Según el párrafo 13.4 del Código IGS, la validez del documento de cumplimiento está sujeta a una verificación anual que se efectuará:
++ Dentro de los tres meses anteriores o posteriores a su fecha de vencimiento anual.
+- Dentro del mes siguiente a la fecha de vencimiento anual, sin posibilidad de anticiparla.
+- Entre la segunda y la tercera fecha de vencimiento anual del documento de cumplimiento.
+- En cualquier momento del año, a elección de la compañía, sin plazo fijo de realización.
+E: Párrafo 13.4.
+
+P: Conforme al párrafo 13.5 del Código IGS, la Administración retirará el documento de cumplimiento:
++ Cuando no se solicite la verificación anual o existan pruebas de incumplimiento grave del Código.
+- Cuando la compañía cambie de domicilio social o de denominación comercial dentro del mismo Estado.
+- Cuando uno de los buques de la compañía sufra un accidente con daños materiales de cualquier tipo.
+- Cuando la compañía incorpore a su flota un buque de un tipo distinto de los indicados en él.
+E: Párrafo 13.5. Preguntado en 2026, en relación con la retirada por incumplimiento grave.
+
+P: Según el párrafo 13.5.1 del Código IGS, ¿qué consecuencia tiene la retirada del documento de cumplimiento?
++ Se retiran también los certificados de gestión de la seguridad relacionados, incluidos los provisionales.
+- Los certificados de gestión de la seguridad de los buques siguen vigentes hasta su próxima verificación intermedia.
+- Se suspenden los certificados de seguridad de construcción y de equipo de todos los buques de la compañía.
+- La organización reconocida que lo expidió pierde automáticamente su autorización para actuar en nombre del Estado.
+E: Párrafo 13.5.1. Preguntado en 2021.
+
+P: De acuerdo con el párrafo 13.6 del Código IGS, ¿qué versión del documento de cumplimiento se debe llevar a bordo del buque?
++ Una copia, sin que sea necesario que esté autentificada ni certificada.
+- El original, que el capitán debe mostrar a la Administración si se le pide.
+- Una copia, que debe estar autentificada por la Administración de bandera.
+- Ninguna, porque el documento se conserva en la oficina de la compañía.
+E: Párrafo 13.6. Preguntado en 2022.
+
+P: Conforme al párrafo 13.7 del Código IGS, el Certificado de gestión de la seguridad se expide al buque por un período que no excederá de:
++ Cinco años.
+- Tres años.
+- Dos años.
+- Un año.
+E: Párrafo 13.7.
+
+P: Según el párrafo 13.8 del Código IGS, si solo se realiza una verificación intermedia y el Certificado de gestión de la seguridad tiene una validez de cinco años, esta tendrá lugar:
++ Entre la segunda y la tercera fecha de vencimiento anual del certificado.
+- Dentro de los tres meses anteriores o posteriores a cada fecha de vencimiento.
+- En los seis meses siguientes a la expedición del certificado de gestión.
+- En el año anterior a la fecha de expiración del certificado de gestión.
+E: Párrafo 13.8.
+
+P: De acuerdo con el párrafo 13.9 del Código IGS, el Certificado de gestión de la seguridad se retirará:
++ Cuando no se solicite la verificación intermedia o existan pruebas de incumplimiento grave del Código.
+- Cuando el buque cambie de nombre o de puerto de matrícula sin cambiar de pabellón ni de compañía.
+- Cuando el capitán del buque sea sustituido durante el período de validez del certificado de gestión.
+- Cuando la compañía no haya realizado la auditoría interna del buque en los tres meses siguientes.
+E: Párrafo 13.9, además del supuesto del 13.5.1 (retirada del documento de cumplimiento).
+
+P: Conforme al párrafo 13.11 del Código IGS, cuando la verificación de renovación se termine más de tres meses antes de la fecha de expiración del certificado existente, el nuevo certificado será válido por un período que no excederá de cinco años contados a partir de:
++ La fecha en que se termine la verificación de renovación.
+- La fecha de expiración del certificado que se renueva.
+- La fecha de la última verificación intermedia realizada.
+- La fecha de expedición del documento de cumplimiento.
+E: Párrafo 13.11. Si se termina en los tres meses anteriores, se cuenta desde la expiración del existente (13.10).
+
+P: Según el párrafo 13.13 del Código IGS, añadido por la Resolución MSC.273(85), si se ha efectuado la verificación de renovación y no ha sido posible facilitar al buque el nuevo Certificado de gestión de la seguridad antes de que expire el existente, este podrá refrendarse por un período adicional que no excederá de:
++ Cinco meses desde la fecha de expiración.
+- Tres meses desde la fecha de expiración.
+- Seis meses desde la fecha de expiración.
+- Un mes desde la fecha de expiración.
+E: Párrafo 13.13.
+
+P: De acuerdo con el párrafo 13.14 del Código IGS, si en la fecha de expiración del Certificado de gestión de la seguridad el buque no se encuentra en el puerto en que haya de ser verificado, la prórroga que conceda la Administración:
++ No será superior a tres meses y no permite salir de ese puerto sin nuevo certificado.
+- No será superior a seis meses y permite seguir operando hasta la siguiente verificación.
+- No será superior a un mes y solo se concede a buques dedicados a viajes cortos.
+- Será automática hasta que el buque llegue a un puerto del Estado de abanderamiento.
+E: Párrafo 13.14, añadido por la MSC.273(85).
+
+P: Conforme al párrafo 14.1 del Código IGS, podrá expedirse un documento provisional de cumplimiento cuando:
++ Una compañía se establezca por primera vez o se añadan nuevos tipos de buque a un documento existente.
+- Un buque nuevo se entregue a la compañía o un buque existente cambie de pabellón a otro Estado.
+- La compañía no haya solicitado la verificación anual del documento de cumplimiento en el plazo establecido.
+- El buque se encuentre fuera del puerto en el que deba realizarse la verificación de renovación.
+E: Párrafo 14.1. La segunda opción describe los supuestos del certificado provisional de gestión de la seguridad (14.2).
+
+P: Según el párrafo 14.1 del Código IGS, el documento provisional de cumplimiento se expedirá por un período máximo de:
++ Doce meses.
+- Seis meses.
+- Tres meses.
+- Cinco años.
+E: Párrafo 14.1.
+
+P: De acuerdo con el párrafo 14.2 del Código IGS, ¿en cuál de los siguientes casos puede expedirse un Certificado provisional de gestión de la seguridad?
++ Cuando un buque cambia de pabellón.
+- Cuando una compañía se establece por primera vez.
+- Cuando no se solicita la verificación intermedia.
+- Cuando el buque sufre una avería en la máquina.
+E: Párrafo 14.2: buques nuevos en su entrega, compañía que asume la explotación de un buque nuevo para ella y cambio de pabellón.
+
+P: Conforme a los párrafos 14.2 y 14.3 del Código IGS, el Certificado provisional de gestión de la seguridad se expide por un período máximo de seis meses y:
++ En casos especiales, puede ampliarse por un período adicional de seis meses como máximo.
+- No puede prorrogarse en ningún caso, ni siquiera a petición de la Administración del buque.
+- Puede prorrogarse sucesivamente cuantas veces sea necesario hasta la auditoría del buque.
+- En casos especiales, puede ampliarse por un período adicional de doce meses como máximo.
+E: Párrafos 14.2 y 14.3. Preguntado en 2018.
+
+P: Según el párrafo 14.4 del Código IGS, enmendado por la Resolución MSC.273(85), para expedir un Certificado provisional de gestión de la seguridad debe verificarse, entre otras cosas, que la compañía tiene previsto realizar:
++ Una auditoría interna del buque en los tres meses siguientes.
+- Una auditoría externa de la compañía en los seis meses siguientes.
+- Un ejercicio de abandono del buque antes de hacerse a la mar.
+- Una inspección del Estado rector del puerto en el primer puerto.
+E: Párrafo 14.4.3, al que la MSC.273(85) añadió la palabra «interna».
+
+P: De acuerdo con el párrafo 16.1 del Código IGS, si el idioma utilizado en el documento de cumplimiento o en el Certificado de gestión de la seguridad no es el inglés ni el francés:
++ El texto incluirá una traducción a uno de estos idiomas.
+- El certificado deberá expedirse de nuevo en inglés.
+- Se adjuntará una traducción jurada al idioma del puerto.
+- El certificado solo será válido en viajes nacionales.
+E: Párrafo 16.1.
+
+P: Conforme a la Resolución MSC.195(80), que enmienda los modelos del apéndice del Código IGS, en el documento de cumplimiento y en el Certificado de gestión de la seguridad se añade, después del nombre y dirección de la compañía:
++ El número de identificación de la compañía.
+- El número de la póliza de seguro del buque.
+- El nombre de la persona designada en tierra.
+- El número MMSI de la estación del buque.
+E: Resolución MSC.195(80), en vigor el 1-1-2009.
+
+P: Según el artículo 3 del Reglamento (CE) 336/2006, relativo a la aplicación del Código IGS, el Reglamento se aplica a los buques de carga y de pasaje que realicen exclusivamente viajes nacionales:
++ Con independencia de su pabellón.
+- Solo si tienen pabellón de un Estado miembro.
+- Solo si su arqueo bruto es superior a 3000.
+- Solo si transportan mercancías peligrosas.
+E: Artículo 3.1.b) del Reglamento (CE) 336/2006.
+
+P: De acuerdo con el artículo 3.2 del Reglamento (CE) 336/2006, relativo a la aplicación del Código IGS, ¿cuál de los siguientes buques está exento de su cumplimiento?
++ Un buque de pasaje de la clase C, que no es transbordador de carga rodada, en viajes nacionales.
+- Un transbordador de pasaje de carga rodada de la clase D en tráfico exclusivamente nacional.
+- Un buque de carga rodada de 501 GT que realiza viajes exclusivamente nacionales en el Estado.
+- Un buque de pasaje de 100 GT que realiza viajes internacionales con pabellón de un Estado miembro.
+E: Artículo 3.2.e): no se aplica a los buques de pasaje de las clases C y D, excepto a los transbordadores de pasaje de carga rodada. Preguntado en 2017 (en el examen, una nave de gran velocidad en esas zonas).
+
+P: Según el artículo 3.2 del Reglamento (CE) 336/2006, el Reglamento no se aplica a los buques de carga y a las unidades móviles de perforación mar adentro de arqueo bruto inferior a:
++ 500.
+- 300.
+- 3000.
+- 100.
+E: Artículo 3.2.d). Tampoco se aplica a los buques de pesca (art. 3.2.c).
+
+P: Conforme al artículo 2 del Reglamento (CE) 336/2006, a los efectos del Reglamento se considera «buque de pasaje» el que transporta:
++ Más de doce pasajeros, incluidas las naves de gran velocidad.
+- Más de cincuenta pasajeros en viajes internacionales.
+- Cualquier número de pasajeros con fines exclusivamente comerciales.
+- Más de cien pasajeros o más de cincuenta camarotes.
+E: Artículo 2.4). También se incluyen los sumergibles de pasaje.
+
+P: De acuerdo con el artículo 7 del Reglamento (CE) 336/2006, si un Estado miembro considera difícil en la práctica que las compañías cumplan determinados puntos de la parte A del Código IGS para buques que realicen exclusivamente viajes nacionales:
++ Puede hacer excepción total o parcial con medidas equivalentes, notificándolo a la Comisión.
+- Puede eximirlos del Código sin más trámite, siempre que sean buques de menos de 500 GT.
+- Debe pedir autorización previa a la OMI y a todos los demás Estados miembros afectados.
+- Puede aplazar la aplicación del Código hasta la siguiente renovación de los certificados.
+E: Artículo 7: excepción de los puntos 6, 7, 9, 11 y 12 de la parte A, con un procedimiento ante la Comisión que dispone de seis meses.
+
+P: Según el artículo 8 del Reglamento (CE) 336/2006, el documento de cumplimiento y el Certificado de gestión de la seguridad conservarán su validez como máximo durante:
++ Cinco años desde que se expiden.
+- Tres años desde su expedición.
+- Diez años desde su expedición.
+- Dos años desde su expedición.
+E: Artículo 8.1.
+
+P: Conforme al artículo 13 del Reglamento (CE) 336/2006, el Reglamento deroga:
++ El Reglamento (CE) 3051/95.
+- La Directiva 98/18/CE.
+- El Reglamento (CE) 725/2004.
+- La Directiva 95/21/CE.
+E: Artículo 13, con efectos a partir del 24 de marzo de 2006.
+
+P: De acuerdo con el anexo II del Reglamento (CE) 336/2006, el proceso de certificación del Código IGS comprende, por regla general, las siguientes verificaciones:
++ Inicial, anual o intermedia, renovación y adicional.
+- Inicial, semestral, de renovación y extraordinaria.
+- Previa, inicial, final y de seguimiento del buque.
+- Documental, a bordo, en tierra y de cierre anual.
+E: Anexo II, parte B, punto 2.2. Se realizan previa solicitud de la compañía.
