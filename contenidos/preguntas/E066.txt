@@ -1,0 +1,564 @@
+# E066 · Mercancías peligrosas en los puertos (RD 145/1989), Reglamento de Explosivos (RD 130/2017, transporte marítimo) y Reglamento de artículos pirotécnicos y cartuchería (RD 989/2015)
+# Fuentes: textos consolidados del BOE: BOE-A-1989-3496, BOE-A-2017-2313 y BOE-A-2015-12054.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: mando de la emergencia sin buques implicados (2021), señalización de los buques (2022 y 2026) y prohibiciones durante la manipulación de explosivos (2024 y 2025).
+
+P: Según el artículo 2 del Reglamento de Admisión, Manipulación y Almacenamiento de mercancías peligrosas en los puertos (RD 145/1989), el Reglamento no se aplica:
++ A las sustancias peligrosas que sean provisiones o combustible del propio buque.
+- A las mercancías peligrosas que lleguen al puerto por vía terrestre o ferroviaria.
+- A los buques de pasaje que transporten mercancías peligrosas en vehículos de carga.
+- A las mercancías peligrosas a granel cargadas en terminales marítimas especializadas.
+E: Art. 2: no se aplica a buques de guerra y transporte de tropas, a sustancias que constituyan provisiones, equipos, pertrechos o combustible del buque, ni a las mercancías exentas por su cantidad y embalaje en el Código IMDG.
+
+P: Según el artículo 3 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la «cisterna o tanque portátil» es un recipiente de capacidad superior a:
++ 450 litros.
+- 250 litros.
+- 1.000 litros.
+- 3.000 litros.
+E: Art. 3.11: recipiente con capacidad superior a 450 litros, para líquidos cuya tensión de vapor no exceda de 3 bar absolutos a 50 °C, no fijado a bordo de forma permanente.
+
+P: Según el artículo 3 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), el certificado de arrumazón de un contenedor lo emite:
++ El expedidor o cargador del contenedor.
+- El operador del muelle o terminal del puerto.
+- El capitán del buque que va a cargarlo a bordo.
+- La autoridad portuaria del puerto de carga.
+E: Art. 3.9: documento que emite el expedidor o cargador de un contenedor o vehículo con mercancías peligrosas, acreditando limpieza, compatibilidad, buen estado, arrumazón y trincado.
+
+P: Según el artículo 3 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), el «certificado de cumplimiento» lo exige el Código IMDG cuando las mercancías peligrosas:
++ Se transportan en cantidades limitadas.
+- Se transportan a granel en buques tanque.
+- Se almacenan en el muelle más de ocho días.
+- Pertenecen a la clase 7, materiales radiactivos.
+E: Art. 3.10: documento exigido por el Código IMDG para el transporte marítimo de mercancías peligrosas cuando constituyen cantidades limitadas (apéndice II); art. 17.
+
+P: Según el artículo 3 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la lista de comprobación de seguridad buque/terminal se formaliza entre:
++ El oficial responsable del buque y el operador de terminal.
+- El capitán del buque y el capitán marítimo del puerto.
+- El consignatario del buque y el director del puerto.
+- El cargador de la mercancía y el operador de terminal.
+E: Art. 3.22: relación de previsiones y medidas antes y durante las operaciones con líquidos peligrosos y gases licuados, a formalizar entre el oficial responsable en el buque y el operador de terminal (apéndice VI).
+
+P: Según el artículo 3 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la «zona portuaria» comprende:
++ Las aguas del puerto y los terrenos de la zona de servicio.
+- Los muelles y atraques habilitados para mercancías peligrosas.
+- Las aguas interiores y el mar territorial frente al puerto.
+- Los terrenos de la zona de servicio y los fondeaderos exteriores.
+E: Art. 3.40: zona portuaria, comprende las aguas del puerto y los terrenos de la zona de servicio.
+
+P: Según el artículo 4 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la admisión de los buques que transportan mercancías peligrosas compete:
++ Al Capitán del puerto.
+- Al Director del puerto.
+- Al operador del muelle.
+- Al Ministerio de Defensa.
+E: Art. 4: compete al Capitán del puerto la admisión de los buques que transportan mercancías peligrosas y al Director del puerto la admisión de las mercancías en la zona de servicio.
+
+P: Según el artículo 4 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la admisión de las mercancías peligrosas en la zona de servicio del puerto compete:
++ Al Director del puerto.
+- Al Capitán del puerto.
+- A la Guardia Civil.
+- A las aduanas del puerto.
+E: Art. 4: al Director del puerto la admisión de mercancías peligrosas en la zona de servicio; el organismo portuario determina categorías y cantidades.
+
+P: Según el artículo 4 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), las sustancias inestables:
++ No se admiten salvo que se acrediten condiciones para su manipulación segura.
+- Se admiten si viajan acompañadas de la declaración de mercancías peligrosas.
+- Se admiten si se descargan directamente del buque a un vehículo cisterna.
+- No se admiten en ningún caso en las zonas portuarias de interés general.
+E: Art. 4: no se admitirán sustancias inestables a menos que reúnan las condiciones necesarias para su transporte y manipulación con seguridad, debidamente acreditadas en los documentos del transporte.
+
+P: Según el artículo 6 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), cuando una sustancia peligrosa constituya un riesgo inaceptable, su retirada a lugar seguro podrá ordenarla:
++ El Director del puerto, y el Capitán del puerto si hay que mover un buque.
+- El Capitán del puerto, y el Director del puerto si está en la zona de servicio.
+- El operador del muelle, y el Capitán del puerto si está todavía a bordo.
+- El Delegado del Gobierno, oídos el Director y el Capitán del puerto.
+E: Art. 6: el Director del puerto podrá ordenar la retirada o remoción del bulto, contenedor o cisterna; si fuera necesario el movimiento de un buque, deberá ordenarlo el Capitán del puerto.
+
+P: Según el artículo 8 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la autorización del Director del puerto para almacenar mercancías peligrosas en el muelle no se concederá nunca para:
++ Líquidos inflamables con punto de inflamación igual o inferior a 23 °C.
+- Líquidos inflamables con punto de inflamación igual o inferior a 61 °C.
+- Sustancias corrosivas de la clase 8 en envases de más de cinco litros.
+- Mercancías peligrosas que vayan a embarcarse en contenedores cerrados.
+E: Art. 8: en ningún caso para líquidos inflamables con punto de inflamación igual o inferior a 23 °C, gases inflamables o tóxicos, ni para las mercancías del art. 15.
+
+P: Según el artículo 9 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la apertura e inspección de un bulto sospechoso de contener mercancías peligrosas no declaradas podrá exigirla:
++ El Director del puerto si está en tierra y el Capitán del puerto si está a bordo.
+- El Capitán del puerto si está en tierra y el Director del puerto si está a bordo.
+- La autoridad aduanera, previa comunicación al Capitán del puerto.
+- El operador del muelle o terminal, previa autorización del jefe de seguridad.
+E: Art. 9: el Director del puerto o el Capitán del puerto, según se encuentren en tierra o a bordo, respectivamente, previo traslado a lugar seguro.
+
+P: Según el artículo 11 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), el servicio de comunicaciones del Capitán del puerto con los buques que transporten mercancías peligrosas debe estar constituido, como mínimo, por:
++ Una instalación VHF de las mismas características que las de los buques.
+- Una instalación de onda media con llamada selectiva digital y escucha.
+- Un sistema de comunicaciones por satélite con acuse de recibo.
+- Una red telefónica fija con los atraques habilitados del puerto.
+E: Art. 11: el servicio debe estar constituido, al menos, por una instalación VHF con las mismas características que las que llevan los buques (capítulos IV y V del SOLAS).
+
+P: Según el artículo 12 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la organización, el equipamiento y el régimen del centro de control de emergencias del puerto los acuerdan:
++ El Director del puerto y el Capitán del puerto conjuntamente.
+- El Delegado del Gobierno y la autoridad de protección civil.
+- El Capitán del puerto y los operadores de muelle o terminal.
+- El Director del puerto y el centro de salvamento marítimo.
+E: Art. 12: acordados conjuntamente por el Director del puerto y el Capitán del puerto; su funcionamiento se garantiza veinticuatro horas.
+
+P: Según el artículo 13 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la solicitud de admisión de mercancías peligrosas en la zona terrestre portuaria se presenta:
++ Por cuadruplicado y con cuarenta y ocho horas de antelación.
+- Por duplicado y con veinticuatro horas de antelación.
+- Por triplicado y con setenta y dos horas de antelación.
+- Por cuadruplicado y con veinticuatro horas de antelación.
+E: Art. 13.1 y 14: el cargador o consignatario solicita al Director del puerto la admisión en documento en cuadruplicado, con cuarenta y ocho horas de antelación.
+
+P: Según el artículo 15 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), necesitan autorización especial escrita para su admisión en el puerto los explosivos de:
++ Las divisiones 1.1, 1.2 y 1.3.
+- Las divisiones 1.4 y 1.5.
+- Las divisiones 1.1 y 1.5.
+- Todas las divisiones de la clase 1.
+E: Art. 15.7: explosivos, divisiones 1.1, 1.2 y 1.3. También nitrato amónico (≥ 23 % N), ferrosilicio a granel, radiactivos, peróxidos orgánicos, entre otros.
+
+P: Según el artículo 15 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), el nitrato amónico necesita autorización especial escrita para su admisión cuando su concentración de nitrógeno es igual o superior al:
++ 23 %.
+- 18 %.
+- 28 %.
+- 34 %.
+E: Art. 15.1: nitrato amónico con concentración igual o superior al 23 por 100 de nitrógeno.
+
+P: Según el artículo 16 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), se consideran viajes internacionales cortos aquellos en que el buque no se aleja de un refugio seguro más de:
++ 200 millas, sin superar 600 millas entre el último puerto y el de destino.
+- 100 millas, sin superar 400 millas entre el último puerto y el de destino.
+- 200 millas, sin superar 1.200 millas entre el último puerto y el de destino.
+- 60 millas, sin superar 600 millas entre el último puerto y el de destino.
+E: Art. 16.3: no se aleja más de 200 millas de un puerto o lugar de refugio, sin que la distancia entre el último puerto del país de salida y el de destino exceda de 600 millas; los viajes entre puertos nacionales se consideran cortos.
+
+P: Según el artículo 18 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), el atraque destinado con preferencia a los buques que operen con mercancías peligrosas lo habilita:
++ El órgano rector del puerto en el punto más alejado y aislado posible.
+- El Capitán del puerto junto a la bocana para facilitar la salida.
+- El Ministerio de Defensa en una zona militar próxima al puerto.
+- El operador del muelle en el lugar con mejores medios contraincendios.
+E: Art. 18: el órgano rector del puerto habilita, dentro de la zona de servicio y en los puntos más alejados y aislados posible de zonas de trabajo frecuente o núcleos habitados, un atraque preferente.
+
+P: Según el artículo 21 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la presión del agua en las bocas contra incendios de los atraques habilitados no será menor de:
++ Siete atmósferas.
+- Cinco atmósferas.
+- Diez atmósferas.
+- Tres atmósferas.
+E: Art. 21.5: la presión de agua en las bocas contra incendios en todo momento no será menor de siete atmósferas.
+
+P: Según el artículo 22 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), los fondeaderos aislados para buques con mercancías peligrosas en espera de atraque los fija:
++ El Capitán del puerto.
+- El Director del puerto.
+- El órgano rector del puerto.
+- El Ministerio de Defensa.
+E: Art. 22: el Capitán del puerto fijará, en zonas alejadas del tráfico normal, fondeaderos con o sin boyas de amarre.
+
+P: Según el artículo 24 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), cuando en un puerto se carguen o descarguen periódicamente explosivos de la división 1.1 en cantidades superiores a 400 kg por escala, el lugar especialmente apartado lo designa:
++ El Ministerio de Defensa, a propuesta razonada del organismo portuario.
+- El Capitán del puerto, a propuesta razonada del operador del muelle.
+- El Ministerio del Interior, a propuesta de la Intervención de Armas.
+- El Director del puerto, previo informe del Capitán del puerto.
+E: Art. 24: la designación del lugar especialmente apartado será realizada por el Ministerio de Defensa a propuesta razonada del organismo portuario.
+
+P: Según el artículo 25 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), durante el día, el buque que transporte mercancías peligrosas debe tener izada al entrar en puerto y durante su estancia:
++ La bandera «B» del Código Internacional de Señales.
+- La bandera «H» del Código Internacional de Señales.
+- La bandera «Q» del Código Internacional de Señales.
+- La bandera «Y» del Código Internacional de Señales.
+E: Art. 25: de día, la bandera «B» del Código Internacional de Señales; de noche, una luz roja todo horizonte de alcance mínimo de tres millas por encima de las demás luces.
+
+P: Según el artículo 25 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la luz que de noche deben mostrar los buques con mercancías peligrosas en puerto debe tener un alcance mínimo de:
++ Tres millas.
+- Dos millas.
+- Cinco millas.
+- Una milla.
+E: Art. 25: de noche, en lugar visible en todo el horizonte, una luz roja de alcance mínimo de tres millas, situada por encima de las demás luces; de día, la bandera «B» del Código Internacional de Señales.
+
+P: Según el artículo 25 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), además de los buques que transportan mercancías peligrosas, deben mostrar la bandera «B» de día y la luz roja de noche:
++ Los buques tanque vacíos sin certificado de desgasificación.
+- Los buques que esperan en el fondeadero exterior del puerto.
+- Los remolcadores que asisten a buques con mercancías peligrosas.
+- Los buques que cargan combustible en el muelle de suministro.
+E: Art. 25, segundo párrafo: los buques tanque vacíos que no dispongan del certificado de desgasificación legalmente expedido utilizarán igualmente las señales.
+
+P: Según el artículo 25 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la luz roja nocturna del buque con mercancías peligrosas se sitúa por encima de las demás luces de a bordo para:
++ Que no pueda confundirse con las luces de navegación.
+- Que la vea el práctico antes de subir a bordo del buque.
+- Que se distinga desde el centro de control de emergencias.
+- Que la tripulación sepa que no puede fumar en cubierta.
+E: Art. 25: situada por encima de las demás luces de a bordo de modo que no pueda confundirse con las de navegación, siempre que no induzca a confusión o peligro para la navegación aérea o marítima.
+
+P: Según el artículo 26 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), los alambres de remolque de emergencia del buque que opere con mercancías peligrosas deben tenerse preparados:
++ A proa y popa, con las gazas al ras del agua.
+- A proa, con la gaza a la altura de la cubierta.
+- En la banda de mar, adujados junto a la borda.
+- A popa, con la gaza firme a una boya de amarre.
+E: Art. 26.6: a proa y popa, sendos alambres de remolque de forma que sus gazas queden al ras del agua, para que puedan tomarlos los remolcadores.
+
+P: Según el artículo 26 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), durante la estancia en puerto con mercancías peligrosas, el buque podrá hacer reparaciones que impidan o retrasen su salida:
++ Con autorización expresa del Capitán del puerto.
+- Con autorización expresa del Director del puerto.
+- Con la conformidad del operador del muelle.
+- Con la conformidad del armador del buque.
+E: Art. 26.7: las máquinas propulsoras deben estar listas para salir en cualquier momento; no podrán efectuar reparación que impida o retrase la salida salvo autorización expresa del Capitán del puerto, previa consulta del operador si está en terminal especializada.
+
+P: Según el artículo 26 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), los lugares cerrados del buque donde se permite fumar durante las operaciones con mercancías peligrosas los fija:
++ El capitán del buque, por escrito.
+- El Capitán del puerto, por escrito.
+- El operador del muelle, verbalmente.
+- El oficial de guardia, verbalmente.
+E: Art. 26.12: el capitán ordenará la prohibición de fumar a bordo, salvo en los lugares cerrados que específicamente fije por escrito, dando cuenta al operador del muelle.
+
+P: Según el artículo 28 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), para abarloarse a un buque que muestre las señales de mercancías peligrosas se necesita:
++ Autorización escrita del Capitán del puerto y conformidad de ambos capitanes.
+- Autorización escrita del Director del puerto y conformidad del operador.
+- Conformidad de ambos capitanes, comunicada antes al centro de control.
+- Autorización verbal del práctico y conformidad del capitán del buque.
+E: Art. 28: ningún buque podrá abarloarse a otro que ostente esas señales sin autorización previa y escrita del Capitán del puerto y la conformidad de ambos capitanes.
+
+P: Según el artículo 27 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), el buque que a su entrada o salida navegue cerca de otro que muestre las señales de mercancías peligrosas debe:
++ Mantenerse a prudente distancia y navegar a velocidad de seguridad.
+- Dar una pitada larga y pasar por la banda de babor del otro buque.
+- Esperar a que el otro buque termine su maniobra de atraque.
+- Pedir autorización al Capitán del puerto antes de rebasarlo.
+E: Art. 27: se mantendrá a prudente distancia de este y navegará a velocidad de seguridad.
+
+P: Según el artículo 31 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), antes de iniciar la carga o descarga, el operador del muelle debe informar al capitán del buque de que el muelle está listo:
++ Por escrito.
+- Por radio VHF.
+- De forma verbal.
+- Por teléfono.
+E: Art. 31: el operador del muelle debe informar por escrito al capitán del buque, antes de iniciar la carga o descarga, de que el muelle está listo, del procedimiento y de los medios de emergencia.
+
+P: Según el artículo 32 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la gabarra que transporte mercancías peligrosas y no pueda mostrar las señales de los buques llevará marcas o paneles rectangulares de:
++ 700 mm de largo por 400 mm de alto.
+- 500 mm de largo por 300 mm de alto.
+- 1.000 mm de largo por 500 mm de alto.
+- 400 mm de largo por 400 mm de alto.
+E: Art. 32: tres o más paneles rectangulares verticales, rígidos, de 700 milímetros de largo por 400 milímetros de altura.
+
+P: Según el artículo 37 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la clase 5 comprende:
++ Las sustancias comburentes y los peróxidos orgánicos.
+- Las sustancias tóxicas y las sustancias infecciosas.
+- Los sólidos inflamables y las sustancias pirofóricas.
+- Las sustancias corrosivas y las peligrosas varias.
+E: Art. 37: clase 1 explosivos; 2 gases; 3 líquidos inflamables; 4 sólidos inflamables; 5 comburentes y peróxidos orgánicos; 6 tóxicas e infecciosas; 7 radiactivos; 8 corrosivas; 9 peligrosas varias.
+
+P: Según el artículo 38 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), las marcas y etiquetas de los bultos deben poder identificarse tras una inmersión en agua de mar de:
++ Tres meses.
+- Un mes.
+- Seis meses.
+- Un año.
+E: Art. 38.2 y 38.4.5: el marcado y las etiquetas deben poder identificarse tras tres meses de inmersión en agua del mar.
+
+P: Según el artículo 38 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), las etiquetas de los bultos tienen forma de cuadrado apoyado en un vértice y dimensiones de:
++ 100 x 100 mm.
+- 250 x 250 mm.
+- 150 x 150 mm.
+- 120 x 300 mm.
+E: Art. 38.4.1: cuadrado con lados a 45 grados con la horizontal, de 100 x 100 mm; los rótulos de las unidades de transporte no deben ser menores de 250 x 250 mm.
+
+P: Según el artículo 38 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), los contenedores y tanques portátiles con mercancías peligrosas deben llevar:
++ Cuatro rótulos, uno a cada lado y en cada frente.
+- Dos rótulos, uno en cada lado del contenedor.
+- Un rótulo en cada lado y otro en la parte trasera.
+- Un rótulo en la puerta y la placa con el número ONU.
+E: Art. 38.4.6 a): los contenedores y tanques portátiles, cuatro rótulos, uno a cada lado y en cada frente; los vagones de ferrocarril, dos.
+
+P: Según el artículo 42 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), durante la carga y descarga de explosivos de la clase 1 debe estar presente:
++ El operador del muelle o terminal.
+- El Capitán del puerto o su delegado.
+- Un agente de la Guardia Civil del puerto.
+- El consignatario del buque o su agente.
+E: Art. 42: durante la carga y descarga de mercancías de la clase 1, estará presente el operador del muelle o terminal.
+
+P: Según el artículo 43 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), los explosivos del grupo de compatibilidad «L»:
++ No pueden manipularse en ningún caso junto con los de otros grupos.
+- Pueden manipularse con los del grupo «S» sin autorización especial.
+- Están exentos de las normas del Reglamento por su baja peligrosidad.
+- Se manipulan de noche y con alumbrado eléctrico de tipo aprobado.
+E: Art. 43: no se permiten operaciones con el grupo «L» salvo autorización especial y precauciones extraordinarias; en ningún caso podrán ser manipulados con los de los demás grupos.
+
+P: Según el artículo 44 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), quedan exentos de las normas sobre explosivos los de cualquier división, salvo el grupo «L», cuando la cantidad total no exceda de:
++ Nueve kilogramos.
+- Quince kilogramos.
+- Veinticinco kilogramos.
+- Cien kilogramos.
+E: Art. 44.2: cuando la cantidad total no exceda de nueve kilogramos. También están exentos la división 1.4 y menos de una tonelada para uso inmediato en obras del puerto o dispersión de restos de naufragio.
+
+P: Según el artículo 44 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), están exentos de las normas sobre explosivos los de:
++ La división 1.4.
+- La división 1.5.
+- La división 1.3.
+- El grupo L.
+E: Art. 44.1: los explosivos de la división 1.4.
+
+P: Según el artículo 46 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la división 1.2 de los explosivos comprende las sustancias que presentan:
++ Riesgo de proyección, sin riesgo de explosión en masa.
+- Riesgo de explosión en toda la masa.
+- Riesgo de incendio, con pequeños efectos de onda.
+- Riesgo muy pequeño en caso de ignición.
+E: Art. 46: 1.1 explosión en masa; 1.2 proyección sin explosión en masa; 1.3 incendio con pequeños efectos de onda o proyección; 1.4 sin riesgo considerable; 1.5 muy insensibles con riesgo de explosión en masa.
+
+P: Según el artículo 46 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la división 1.5 de los explosivos comprende:
++ Sustancias muy insensibles con riesgo de explosión en masa.
+- Sustancias sin ningún riesgo considerable en el transporte.
+- Sustancias con riesgo de proyección pero no de explosión.
+- Sustancias con riesgo de incendio y onda de choque leve.
+E: Art. 46: división 1.5, sustancias muy insensibles que presentan riesgos de explosión en toda su masa.
+
+P: Según el artículo 48 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la regla de cargar los explosivos directamente de buque a vehículo puede eximirse cuando se trate de:
++ Municiones de seguridad o nitrocelulosa humedecida.
+- Explosivos de la división 1.1 en contenedor cerrado.
+- Detonadores embalados en cajas de madera estancas.
+- Explosivos destinados a una obra fuera del puerto.
+E: Art. 48.1: puede eximirse cuando se trate de municiones de seguridad o de nitrocelulosa humedecida con un mínimo del 23 % de agua u otro líquido, con contenido máximo de nitrógeno del 12,6 %.
+
+P: Según el artículo 48 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), la manipulación simultánea de explosivos de distintas divisiones:
++ Está prohibida, salvo que sean compatibles según el cuadro del Reglamento.
+- Está permitida si el operador del muelle lo autoriza por escrito antes.
+- Está prohibida, salvo autorización del Capitán del puerto para cada caso.
+- Está permitida si todos los explosivos van en contenedores cerrados.
+E: Art. 48.2: está terminantemente prohibida; no obstante se podrán efectuar operaciones con explosivos de distintas divisiones si son compatibles según el cuadro (los de igual compatibilidad se tratan como de la división de número más bajo).
+
+P: Según el artículo 48 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), los explosivos del grupo de compatibilidad «S» pueden manipularse conjuntamente con los demás grupos, excepto con los grupos:
++ A y L.
+- B y L.
+- A y B.
+- K y L.
+E: Art. 48.2, nota: los explosivos del grupo de compatibilidad «S» podrán ser manipulados conjuntamente con los demás grupos a excepción de los de la «A» y la «L».
+
+P: Según el artículo 48 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), durante la manipulación de explosivos no podrá acercarse ninguna fuente de ignición o de calor a menos de:
++ 50 metros del lugar de manipulación.
+- 25 metros del lugar de manipulación.
+- 100 metros del lugar de manipulación.
+- 10 metros del lugar de manipulación.
+E: Art. 48.3.1: prohibición de fumar y de acercar cualquier fuente de ignición o de calor a menos de 50 metros; no se permiten cerillas ni encendedores. El mismo radio rige para trabajos en caliente (48.3.3) y para radio y radar (48.4).
+
+P: Según el artículo 48 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), mientras el buque realiza operaciones con explosivos, la toma de combustible:
++ Está terminantemente prohibida.
+- Requiere autorización del Capitán del puerto.
+- Se permite con gabarra abarloada por la otra banda.
+- Se permite si el operador del muelle está presente.
+E: Art. 48.3.2: estará terminantemente prohibida la toma de combustible por el buque mientras realice operaciones con explosivos.
+
+P: Según el artículo 48 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), los trabajos en caliente en el buque durante la manipulación de explosivos:
++ Solo se admiten en grave emergencia, con autorización del Capitán del puerto.
+- Se admiten si los autoriza el capitán del buque y se anotan en el diario.
+- Se admiten a más de 25 metros, con autorización del operador del muelle.
+- Se admiten de día y con un equipo contra incendios preparado junto al tajo.
+E: Art. 48.3.3: no se efectuarán en el buque ni en un radio menor de 50 metros, salvo casos de grave emergencia, previa autorización del Capitán del puerto (buque) o del Director del puerto (tierra).
+
+P: Según el artículo 48 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), durante las operaciones con explosivos, los transmisores de radio y el radar:
++ No deben funcionar salvo a más de 50 metros del lugar de manipulación.
+- Pueden funcionar si el buque está atracado y con las máquinas paradas.
+- No deben funcionar salvo autorización del operador del muelle o terminal.
+- Pueden funcionar en las frecuencias de socorro y seguridad del SMSSM.
+E: Art. 48.4: no deberá ponerse en función ningún transmisor de radio ni el radar, a menos que se encuentren a más de 50 metros del lugar de la manipulación.
+
+P: Según el artículo 48 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), las operaciones con explosivos, salvo autorización especial de la autoridad competente:
++ Solo se efectuarán con luz diurna.
+- Solo se efectuarán con marea alta.
+- Solo se efectuarán en días laborables.
+- Solo se efectuarán de madrugada.
+E: Art. 48.5: las operaciones con explosivos, salvo autorización especial, sólo se efectuarán con luz diurna.
+
+P: Según el artículo 53 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), en una emergencia con explosivos, el desatraque de los buques en peligro lo ordena:
++ El Capitán del puerto.
+- El Director del puerto.
+- El operador del muelle.
+- El jefe de seguridad.
+E: Art. 53: el Director del puerto dicta las medidas y decide la evacuación de la zona terrestre; el Capitán del puerto dicta las medidas que deben ordenar el desatraque de cualquier buque en peligro o que sea causa de peligro.
+
+P: Según el artículo 60 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), se consideran líquidos inflamables los que desprenden vapores inflamables, en copa cerrada, a una temperatura igual o inferior a:
++ 61 °C.
+- 23 °C.
+- 93 °C.
+- 38 °C.
+E: Art. 60.1: a una temperatura igual o inferior a 61 °C en copa cerrada; 3.1 < –18 °C; 3.2 de –18 °C a menos de 23 °C; 3.3 de 23 °C a 61 °C.
+
+P: Según el artículo 63 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), en el incendio de un líquido inflamable no miscible con el agua:
++ No debe emplearse agua a chorro, sino niebla o agua pulverizada.
+- Debe emplearse agua a chorro para enfriar el líquido derramado.
+- Debe evitarse cualquier agente que no sea el dióxido de carbono.
+- Debe dejarse arder el líquido hasta que se consuma por completo.
+E: Art. 63.2.1: si es inmiscible, no debe emplearse agua a chorro, sino en forma de niebla o pulverizada, o extintores adecuados, con el personal a barlovento.
+
+P: Según el artículo 101 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), las mangueras flexibles para la carga y descarga de graneles líquidos deben tener un coeficiente de seguridad no menor de:
++ Cinco veces la máxima presión de trabajo.
+- Dos veces la máxima presión de trabajo.
+- Tres veces la máxima presión de trabajo.
+- Diez veces la máxima presión de trabajo.
+E: Art. 101.2.1.1: el coeficiente de seguridad no debe ser menor que cinco veces la máxima presión de trabajo; la prueba hidrostática es a 1,5 veces la presión de trabajo y anual.
+
+P: Según el artículo 106 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), el trasvase de mercancías peligrosas líquidas entre buques abarloados necesita:
++ Conformidad de ambos capitanes y autorización escrita del Capitán del puerto.
+- Conformidad del operador de la terminal y autorización del Director del puerto.
+- Autorización verbal del Capitán del puerto y aviso al centro de control.
+- Conformidad de ambos armadores y autorización de la Capitanía del puerto.
+E: Art. 106: además de la previa conformidad de ambos capitanes, necesitará autorización específica y escrita del Capitán del puerto, con la lista de comprobación firmada por ambos capitanes.
+
+P: Según el artículo 110 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), los contenedores o tanques portátiles que hubieran transportado mercancías peligrosas y no se hayan limpiado:
++ Se consideran como si contuvieran mercancías peligrosas.
+- Se consideran vacíos y se manipulan como carga general.
+- Deben desgasificarse antes de entrar en la zona portuaria.
+- Deben almacenarse fuera de la zona de servicio del puerto.
+E: Art. 110.2.6: serán considerados como si contuvieran mercancías peligrosas.
+
+P: Según el artículo 128 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), cuando un buque esté implicado en la emergencia o en riesgo por ella, el mando único de las operaciones en el interior de la zona portuaria corresponde:
++ Al Capitán de puerto.
+- Al Director del puerto.
+- Al capitán del buque afectado.
+- Al centro de control de emergencias.
+E: Art. 128: al Capitán de puerto, cuando el buque se encuentre implicado en la emergencia o en riesgo por la misma; al Director del puerto, en los restantes casos (pregunta de 2021).
+
+P: Según el artículo 124 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), el Plan de Emergencia Interior de cada puerto:
++ Se integra con el Plan de Emergencia Exterior en un plan integral.
+- Sustituye al Plan de Emergencia Exterior de la zona portuaria.
+- Lo aprueba el operador de cada muelle para su propio atraque.
+- Se aplica cuando la emergencia afecta a un buque atracado.
+E: Art. 124: el PEI se integrará en el plan de emergencia exterior en zonas portuarias; ambos constituirán un plan integral, mediante un documento común.
+
+P: Según el artículo 131 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), ¿quién entrega a los capitanes de los buques que llegan al puerto un plan de actuación para la tripulación en caso de emergencia?
++ El Capitán de puerto.
+- El Director del puerto.
+- El operador del muelle.
+- El consignatario del buque.
+E: Art. 131: el Capitán de puerto hará entrega a los capitanes de los buques que lleguen al puerto de un plan de actuación para la tripulación en caso de emergencia.
+
+P: Según el artículo 133 del Reglamento de mercancías peligrosas en los puertos (RD 145/1989), los operadores de muelles o terminales deben estar en posesión de:
++ Un certificado de un curso específico sobre mercancías peligrosas.
+- Un título profesional de la marina mercante de nivel de oficial.
+- Una habilitación expedida por la Capitanía Marítima del puerto.
+- Un certificado de aptitud ADR para el transporte por carretera.
+E: Art. 133: certificado que acredite haber realizado con aprovechamiento un curso específico sobre manipulación y almacenamiento de mercancías peligrosas, con especial referencia a la prevención de riesgos y la intervención en emergencias.
+
+P: Según el artículo 1 del Reglamento de Explosivos (RD 130/2017), quedan excluidos de su ámbito de aplicación:
++ Los artículos pirotécnicos y la cartuchería.
+- Los explosivos transportados por vía marítima.
+- El nitrato amónico destinado a fabricar explosivos.
+- Los explosivos con fines civiles que se importen.
+E: Art. 1.4 c): quedan excluidos los artículos pirotécnicos y cartuchería incluidos en el Reglamento aprobado por el RD 989/2015. El nitrato amónico y sus matrices sí están incluidos (art. 1.2).
+
+P: Según el artículo 163 del Reglamento de Explosivos (RD 130/2017), el transporte marítimo de explosivos se atendrá, entre otras normas, a:
++ El Reglamento de mercancías peligrosas en los puertos (RD 145/1989).
+- El Reglamento General de Costas y la Ley de Navegación Marítima.
+- El Reglamento de Inspección de Buques extranjeros en puertos.
+- El Reglamento de despacho de buques y la Ley de Puertos del Estado.
+E: Art. 163.1: Convenios y Códigos Internacionales en vigor, el Reglamento Nacional de Admisión, Manipulación y Almacenamiento de Mercancías Peligrosas en los Puertos (RD 145/1989), el RD 210/2004 de seguimiento del tráfico marítimo y demás disposiciones; además, las ITC n.º 1 y n.º 20.
+
+P: Según el artículo 164 del Reglamento de Explosivos (RD 130/2017), la vigilancia en las operaciones de carga, descarga y estancia en puerto de los explosivos, en tierra y a bordo, corresponde:
++ Al Ministerio del Interior, a través de la Guardia Civil.
+- Al Ministerio de Fomento, a través de las Capitanías.
+- Al Ministerio de Defensa, a través de la Armada.
+- Al Ministerio de Industria, a través de sus Áreas.
+E: Art. 164.1: al Ministerio del Interior, a través de la Dirección General de la Guardia Civil; al Ministerio de Fomento, la admisión, manipulación y estancia en la zona de servicio de los puertos; a Industria, envases, embalajes, clasificación y compatibilidad.
+
+P: Según el artículo 166 del Reglamento de Explosivos (RD 130/2017), el capitán o patrón queda responsabilizado de los explosivos:
++ Desde el momento en que hayan sido embarcados.
+- Desde que el buque sale de las aguas del puerto.
+- Desde que firma la lista de comprobación del buque.
+- Desde que los recibe en la zona de servicio del puerto.
+E: Art. 166.2: el capitán o patrón quedará responsabilizado de ellas desde el momento en que hubieran sido embarcadas, sin perjuicio de las inspecciones de la autoridad competente.
+
+P: Según el artículo 168 del Reglamento de Explosivos (RD 130/2017), para que una embarcación se abarloe a otra cargada con explosivos se necesita:
++ Autorización escrita del capitán marítimo y conformidad de ambos capitanes.
+- Autorización escrita de la autoridad portuaria y conformidad del armador.
+- Autorización de la Intervención de Armas y conformidad del consignatario.
+- Conformidad de ambos capitanes, sin necesidad de autorización previa.
+E: Art. 168.1: ninguna embarcación se podrá abarloar a otra cargada con materias reglamentadas sin autorización previa y escrita del capitán marítimo y la conformidad de ambos capitanes.
+
+P: Según el artículo 168 del Reglamento de Explosivos (RD 130/2017), si por fuerza mayor un buque con explosivos no puede salir inmediatamente del puerto, las órdenes para reforzar la seguridad ciudadana las dicta:
++ La Intervención de Armas y Explosivos.
+- El capitán marítimo del puerto.
+- La autoridad portuaria del puerto.
+- El Delegado del Gobierno en la zona.
+E: Art. 168.3: la Intervención de Armas y Explosivos que por demarcación le corresponda dictará las órdenes para reforzar la seguridad ciudadana y mantendrá una vigilancia especial.
+
+P: Según el artículo 169 del Reglamento de Explosivos (RD 130/2017), a la entrada en el recinto portuario, el encargado del transporte presenta la guía de circulación y la autorización de embarque ante:
++ La autoridad portuaria.
+- El capitán marítimo.
+- La Guardia Civil.
+- El capitán del buque.
+E: Art. 169: ante la autoridad portuaria correspondiente, que comunicará la llegada a la autoridad competente, la cual confirmará la autorización.
+
+P: Según el artículo 170 del Reglamento de Explosivos (RD 130/2017), durante la carga y descarga de explosivos, los vehículos cargados en espera permanecerán a una distancia del buque no inferior a:
++ 100 metros.
+- 50 metros.
+- 25 metros.
+- 200 metros.
+E: Art. 170.2: a una distancia prudencial del buque, no inferior a cien metros.
+
+P: Según la ITC número 20 del Reglamento de Explosivos (RD 130/2017), la cantidad neta máxima de explosivo que puede haber en una unidad de transporte o almacenamiento en puertos no será superior a:
++ 25.000 kg.
+- 10.000 kg.
+- 50.000 kg.
+- 5.000 kg.
+E: ITC n.º 20, apartado 2: la cantidad neta máxima de explosivo en una unidad de transporte o almacenamiento no será superior a 25.000 kg.
+
+P: Según la ITC número 20 del Reglamento de Explosivos (RD 130/2017), en el cálculo de la cantidad máxima admisible a bordo, el coeficiente A vale 5 cuando el cargamento va:
++ En la bodega, por debajo de la línea de flotación.
+- En la bodega, por encima de la línea de flotación.
+- En la cubierta del buque, en cajas o bultos sueltos.
+- En la cubierta del buque, dentro de un contenedor.
+E: ITC n.º 20, 3.5: QB = K·QP; K = A·B. A = 1 en cubierta; 2 en bodega por encima de la flotación; 5 en bodega por debajo de la flotación. B = 1 cajas; 2 paletas; 4 contenedor.
+
+P: Según la ITC número 20 del Reglamento de Explosivos (RD 130/2017), la excepción de algunas condiciones de seguridad en una operación de carga o descarga de explosivos en un puerto puede concederla:
++ El Presidente de la autoridad portuaria.
+- El capitán marítimo del puerto.
+- El Director General de la Marina Mercante.
+- El jefe de la Intervención de Armas.
+E: ITC n.º 20, apartado 5: el Ministerio de Fomento, a través del Presidente de la autoridad portuaria, con informe de la Comisión para la Coordinación del Transporte de Mercancías Peligrosas e informe vinculante de la Comisión Interministerial Permanente de Armas y Explosivos.
+
+P: Según el artículo 8 del Reglamento de artículos pirotécnicos y cartuchería (RD 989/2015), entre los artículos pirotécnicos de utilización en la marina figuran:
++ Las señales fumígenas, luminosas y sonoras y los lanzacabos.
+- Los cohetes antigranizo y los artificios de la categoría F4.
+- Los cartuchos para armas de los buques de vigilancia aduanera.
+- Los generadores de gas de los dispositivos de arriado libre.
+E: Art. 8.3 d): artículos pirotécnicos de utilización en la marina: señales fumígenas, señales luminosas, señales sonoras, lanzacabos, etc.
+
+P: Según el artículo 8 del Reglamento de artículos pirotécnicos y cartuchería (RD 989/2015), los artificios de pirotecnia de alta peligrosidad de uso exclusivo por expertos son los de la categoría:
++ F4.
+- F3.
+- T2.
+- P1.
+E: Art. 8.3 a): F1 muy baja peligrosidad; F2 baja; F3 media; F4 alta peligrosidad, uso exclusivo por expertos («artificios de pirotecnia para uso profesional»).
+
+P: Según el artículo 121 del Reglamento de artículos pirotécnicos y cartuchería (RD 989/2015), los artificios de pirotecnia de la categoría F2 no se comercializarán a personas menores de:
++ 16 años.
+- 12 años.
+- 14 años.
+- 18 años.
+E: Art. 121: F1, 12 años; F2, 16 años; F3, 18 años; T1 y P1, 18 años.
+
+P: Según el artículo 105 del Reglamento de artículos pirotécnicos y cartuchería (RD 989/2015), los almacenes especiales para artículos pirotécnicos de uso en la marina que pueden autorizar las Delegaciones del Gobierno tienen una capacidad máxima de:
++ 15 kilogramos netos (NEC).
+- 5 kilogramos netos (NEC).
+- 50 kilogramos netos (NEC).
+- 100 kilogramos netos (NEC).
+E: Art. 105.1: almacenes especiales con capacidad máxima de 15 kg netos (NEC) para artículos T1, T2, P1, P2, de manifestaciones festivas y de uso en la marina.
+
+P: Según el artículo 127 del Reglamento de artículos pirotécnicos y cartuchería (RD 989/2015), los artículos pirotécnicos de uso en la marina pueden venderse en locales náuticos:
++ Sin simultanear la venta de otros artículos pirotécnicos.
+- Junto con artificios de las categorías F1 y F2 en temporada.
+- A los titulares de un título profesional de la marina mercante.
+- Con autorización previa del capitán marítimo del puerto.
+E: Art. 127.3: podrán venderse en locales náuticos o establecimientos de artículos náuticos, sin simultanear la venta de otros artículos pirotécnicos, con capacidad máxima de 15 kg netos (NEC).
+
+P: Según la ITC número 17 del Reglamento de artículos pirotécnicos y cartuchería (RD 989/2015), para vender artículos pirotécnicos de uso en la marina el comprador debe presentar, además del documento de identidad:
++ El título o carné de embarcación.
+- El certificado de navegabilidad vigente.
+- La licencia de estación de barco vigente.
+- La matrícula de la embarcación de recreo.
+E: ITC n.º 17: la venta de artículos de uso en la marina requerirá, adicionalmente, la presentación por parte del comprador del correspondiente carné de embarcación.
+
+P: Según el artículo 187 del Reglamento de artículos pirotécnicos y cartuchería (RD 989/2015), la regla de cargar las materias reguladas directamente de buque a vehículo puede eximirse cuando se trate de:
++ Cartuchería no metálica u otras municiones de seguridad.
+- Artificios de pirotecnia de las categorías F1, F2 y F3.
+- Señales pirotécnicas de socorro de uso en la marina.
+- Cualquier materia reglamentada en contenedor cerrado.
+E: Art. 187: deberán ser cargadas o descargadas directamente de buque a vehículo o viceversa; en ningún caso almacenarse sobre muelle o almacenes; puede eximirse cuando se trate de cartuchería no metálica u otras municiones de seguridad.
+
+P: Según la ITC número 12 del Reglamento de artículos pirotécnicos y cartuchería (RD 989/2015), de los artículos pirotécnicos de uso en la marina caducados que el establecimiento recoge del consumidor al venderle los de reposición es responsable:
++ El proveedor del establecimiento de venta al público.
+- El propio consumidor final, propietario del artículo.
+- La autoridad portuaria del puerto base del buque.
+- El capitán marítimo del puerto de matrícula del buque.
+E: ITC n.º 12: para los artículos utilizados en la marina el responsable será el proveedor (fabricante, importador o distribuidor) del establecimiento de venta al público que haya recogido los productos caducados como resultado de la venta de productos de reposición.
