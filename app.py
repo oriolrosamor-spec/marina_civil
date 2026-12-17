@@ -55,10 +55,16 @@ def ir_a_tema(codigo):
 
 # ====================================================================== INICIO
 ICONOS = {
-    "libro": '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/>',
-    "barco": '<path d="M3 17l2 3h14l2-3"/><path d="M12 3v14M12 3l6 11h-6M12 6l-5 8h5"/>',
-    "test": '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
-    "reloj": '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
+    # Iconos propios de trazo (24 px): azul de marca con un detalle en ocre.
+    "balanza": '<path d="M12 4v16M8 20h8M5 7h14"/><circle cx="12" cy="4" r="1.2" class="oro"/>'
+               '<path d="M5 7l-2.8 6.5a2.8 2.8 0 0 0 5.6 0z"/><path d="M19 7l-2.8 6.5a2.8 2.8 0 0 0 5.6 0z"/>',
+    "ancla": '<circle cx="12" cy="5" r="2"/><path d="M12 7v14M8.5 10.5h7"/>'
+             '<path d="M4.5 13.5a7.5 7.5 0 0 0 15 0"/><path d="M3 15l1.5-1.5L6 15M18 15l1.5-1.5L21 15"/>',
+    "test": '<rect x="4" y="3" width="16" height="18" rx="2.5"/><circle cx="8.6" cy="8" r="1.4" class="oro"/>'
+            '<path d="M12 8h4.5"/><circle cx="8.6" cy="12.2" r="1.4"/><path d="M12 12.2h4.5"/>'
+            '<circle cx="8.6" cy="16.4" r="1.4"/><path d="M12 16.4h3"/>',
+    "examen": '<path d="M13.5 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4.5"/><path d="M13.5 3 18 7.5V10"/><path d="M13.5 3v4.5H18"/>'
+              '<path d="M8 10h4.5M8 13.5h3"/><circle cx="17" cy="15.5" r="2.8" class="oro"/><path d="m15.6 18 -.6 3.2 2-1 2 1-.6-3.2"/>',
 }
 
 
@@ -85,19 +91,19 @@ def _miles(n):
 
 def _tarjeta_acceso(icono, titulo, texto, pagina, enlace):
     with st.container(border=True, key=f"acceso_{pagina}"):
-        st.markdown(f'<div class="acceso"><svg viewBox="0 0 24 24">{ICONOS[icono]}</svg>'
+        st.markdown(f'<div class="acceso"><span class="icono"><svg viewBox="0 0 24 24">{ICONOS[icono]}</svg></span>'
                     f'<div class="t">{titulo}</div><p>{texto}</p></div>', unsafe_allow_html=True)
         st.page_link(PAGINAS[pagina], label=enlace, icon=":material/arrow_forward:")
 
 
 def pagina_inicio():
     st.markdown('<div class="aviso-portada"><b>¿Quieres ser inspector en una Capitanía Marítima?</b>'
-                '<span>Prepárate aquí: gratis, con el código a la vista y el material al día.</span></div>', unsafe_allow_html=True)
+                '<span>Prepárate aquí <u>gratis</u>, sin registro obligatorio y con el material al día.</span></div>', unsafe_allow_html=True)
     with st.container(key="hero"):
         c_txt, c_img = st.columns([1.45, 0.75], vertical_alignment="center", gap="large")
         with c_txt:
             st.markdown(
-                '<div class="ante">Oposiciones 2027</div>'
+                '<div class="ante">Oposiciones 2027 <span class="gratis">100 % gratis</span></div>'
                 '<div class="hero-titulo"><span>Cuerpo Especial Facultativo</span><span>de Marina Civil</span></div>'
                 '<div class="hero-sub">Prepara la oposición con método, tema a tema.</div>'
                 '<p class="hero-lead">Resúmenes, audios, esquemas y tests construidos sobre la normativa vigente '
@@ -157,13 +163,13 @@ def pagina_inicio():
                 unsafe_allow_html=True)
     a1, a2, a3, a4 = st.columns(4)
     with a1:
-        _tarjeta_acceso("libro", "Materias comunes", "17 temas de Derecho y Administración, con resumen, audio, test y esquema.", "comunes", "Abrir")
+        _tarjeta_acceso("balanza", "Materias comunes", "17 temas de Derecho y Administración, con resumen, audio, test y esquema.", "comunes", "Abrir")
     with a2:
-        _tarjeta_acceso("barco", "Materias específicas", "101 temas: SOLAS, MARPOL, STCW, COLREG, inspección y normativa nacional.", "especificas", "Abrir")
+        _tarjeta_acceso("ancla", "Materias específicas", "101 temas: SOLAS, MARPOL, STCW, COLREG, inspección y normativa nacional.", "especificas", "Abrir")
     with a3:
         _tarjeta_acceso("test", "Tests y repaso", "Por tema o mezclados, con la corrección del examen y tus fallos guardados.", "tests", "Practicar")
     with a4:
-        _tarjeta_acceso("reloj", "Exámenes oficiales", "Las convocatorias de 2017 a 2026, para hacerlas como el día del examen.", "examenes", "Ver exámenes")
+        _tarjeta_acceso("examen", "Exámenes oficiales", "Las convocatorias de 2017 a 2026, para hacerlas como el día del examen.", "examenes", "Ver exámenes")
 
     st.markdown(
         '<div class="ante">Cómo estudiar cada tema</div><div class="seccion">Cuatro pasos, siempre el mismo orden</div>'
@@ -580,9 +586,8 @@ with st.sidebar:
         _donativo = ""
     renderizar_autor()
     if _donativo:
-        st.link_button("☕ Invítame a un café", _donativo, use_container_width=True)
-        st.caption("Esto es gratis y su código es público en GitHub. Si te ayuda y quieres invitarme a un café, "
-                   "te lo agradezco: el internet no se paga solo.")
+        with st.container(key="cafe"):
+            st.link_button("☕ Invítame a un café", _donativo, use_container_width=True)
     st.caption(f"Actualizado: {formatear_fecha(fecha_ultimo_commit())}  \nPlataforma no oficial de preparación.")
 
 navegacion.run()
