@@ -319,5 +319,9 @@
   {"titulo": "Resoluciones 3 a 9 de la Conferencia SOLAS de 1997", "boe": "BOE-A-2009-13246", "alcance": "Resolución 4: normas del mamparo acanalado y de la carga admisible de la bodega de proa; Resolución 3: prescripciones IACS", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-13246"},
   {"titulo": "Normas para la inspección y el mantenimiento de las tapas de escotilla de los graneleros (Resolución MSC.169(79))", "boe": "BOE-A-2007-16452", "alcance": "Mantenimiento e inspección por el propietario (regla XII/7)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-16452"},
   {"titulo": "Normas y criterios relativos a las estructuras laterales de los graneleros de forro sencillo (Resolución MSC.168(79))", "boe": "BOE-A-2007-16334", "alcance": "Anexo 1, normas; anexo 2, criterios de renovación (regla XII/14)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-16334"}
+ ],
+ "E051": [
+  {"titulo": "Real Decreto 1837/2000, Reglamento de inspección y certificación de buques civiles (texto consolidado)", "boe": "BOE-A-2000-21432", "alcance": "Títulos I a III: ámbito, inspectores, procedimiento, construcción, servicio, equipos y sanciones", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-21432"},
+  {"titulo": "Real Decreto 799/2011, obligaciones del Ministerio como Estado de abanderamiento (Directiva 2009/21/CE)", "boe": "BOE-A-2011-10132", "alcance": "Artículos 1 a 7 y disposiciones adicional y transitoria", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10132"}
  ]
 }
