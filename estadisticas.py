@@ -12,7 +12,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-from comun import BASE_DIR, BLOQUES, tema_desde_codigo, titulo_corto
+from comun import BASE_DIR, cabecera, BLOQUES, tema_desde_codigo, titulo_corto
 
 FUENTE = BASE_DIR / "contenidos" / "examenes"
 UMBRAL_REPETIDA = 0.55  # parecido mínimo (enunciado + respuesta correcta) para contar como repetida
@@ -146,7 +146,7 @@ def _mapa(df_temas, q, anios, bloque):
 
 # ====================================================================== página
 def renderizar_estadisticas(ir_a_tema=None):
-    st.title("Estadísticas de examen")
+    cabecera("Estadísticas de examen", "Practicar")
     st.caption(
         "Qué temas pregunta el Tribunal en el primer ejercicio, cuáles casi nunca salen y qué preguntas repite. "
         "Cada pregunta oficial está asignada al tema equivalente del temario actual."
@@ -170,8 +170,9 @@ def renderizar_estadisticas(ir_a_tema=None):
               help=f"Preguntados en al menos {n_anios - 1} de {n_anios} convocatorias.")
     c4.metric(f"Repetidas en {ultimo}", rep_ultimo, help="Preguntas que ya habían salido en una convocatoria anterior.")
 
-    t1, t2, t3, t4, t5 = st.tabs(["🔥 Más repetidos", "🧊 Casi nunca salen", "🗺️ Mapa por años",
-                                  "🔁 Preguntas repetidas", "📈 Tendencias"])
+    t1, t2, t3, t4, t5 = st.tabs([":material/local_fire_department: Más repetidos", ":material/ac_unit: Casi nunca salen",
+                                  ":material/calendar_month: Mapa por años", ":material/repeat: Preguntas repetidas",
+                                  ":material/trending_up: Tendencias"])
 
     columnas = {
         "Convocatorias": st.column_config.ProgressColumn(

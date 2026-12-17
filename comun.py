@@ -214,13 +214,26 @@ def aplicar_estilos():
         f"""
         <style>
         {_css_fuente()}
-        /* Fuente decorativa solo en títulos; el cuerpo usa la tipografía legible por defecto. */
-        h1, h2, h3, [data-testid="stSidebarNavSeparator"] {{
-            font-family: 'Bourrasque', Georgia, serif !important;
-            color: #0b2e59 !important;
-            font-weight: normal !important;
-            letter-spacing: .01em;
-        }}
+        /* Títulos de estilo editorial: azul de marca, gruesos y apretados (misma línea que la portada). */
+        h1, h2, h3 {{ color: #0b2e59 !important; font-weight: 800 !important; letter-spacing: -.03em; }}
+        h1 {{ font-size: 2.5rem !important; line-height: 1.08 !important; padding-top: .2rem !important; }}
+        h2 {{ font-size: 1.75rem !important; letter-spacing: -.025em; }}
+        h3 {{ font-size: 1.3rem !important; letter-spacing: -.02em; }}
+        /* Botones en píldora, como en la portada. */
+        .stButton button, .stDownloadButton button, .stLinkButton a, .stFormSubmitButton button,
+        [data-testid="stPopover"] button {{ border-radius: 999px !important; font-weight: 600; }}
+        /* Pestañas, desplegables y contenedores. */
+        .stTabs [data-baseweb="tab"] p {{ font-weight: 600; }}
+        .stTabs [aria-selected="true"] p {{ color: #0b2e59; }}
+        [data-testid="stExpander"] details {{ border-radius: 12px !important; }}
+        [data-testid="stVerticalBlockBorderWrapper"] {{ border-radius: 14px !important; }}
+        [data-testid="stMetricValue"] {{ color: #0b2e59; font-weight: 800; letter-spacing: -.02em; }}
+        [data-testid="stMetricLabel"] p {{ font-weight: 600; font-size: .72rem !important; letter-spacing: .1em;
+                                           text-transform: uppercase; color: #b8892d; }}
+        /* Menú lateral: cabeceras de sección como antetítulos en ocre. */
+        [data-testid="stNavSectionHeader"], [data-testid="stNavSectionHeader"] * {{
+            font-weight: 700 !important; font-size: .7rem !important; letter-spacing: .14em; text-transform: uppercase;
+            color: #b8892d !important; }}
         .block-container {{ padding-top: 2rem; padding-bottom: 3rem; max-width: 1150px; }}
         .tarjeta {{
             border: 1px solid #dbe3ec; border-radius: 12px; padding: 1rem 1.1rem;
@@ -355,6 +368,16 @@ def renderizar_autor():
         "<p class=\"gratis-nota\"><b>Todo es gratis.</b> Si quieres invitarme a un café, te lo agradezco: el internet no se paga solo ☕</p></div>",
         unsafe_allow_html=True,
     )
+
+
+def cabecera(titulo, ante="", texto=""):
+    """Cabecera de página de estilo editorial: antetítulo en ocre, título grande en azul y entradilla opcional."""
+    import html as _html
+    if ante:
+        st.markdown(f'<div class="ante">{_html.escape(ante)}</div>', unsafe_allow_html=True)
+    st.title(titulo, anchor=False)
+    if texto:
+        st.markdown(f'<p class="hero-lead" style="margin-top:-.4rem">{texto}</p>', unsafe_allow_html=True)
 
 
 def tarjeta(cifra, etiqueta):

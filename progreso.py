@@ -7,7 +7,7 @@ import pandas as pd
 import streamlit as st
 
 import almacen
-from comun import ZONA, BLOQUES, tema_desde_codigo, titulo_corto
+from comun import ZONA, cabecera, BLOQUES, tema_desde_codigo, titulo_corto
 from usuarios import renderizar_admin_usuarios
 
 
@@ -108,7 +108,7 @@ def _nombre_tema(cod):
 
 
 def renderizar_panel_progreso():
-    st.title("Mi progreso")
+    cabecera("Mi progreso", "Tu cuenta")
     if not usuario_id():
         st.info("Accede con tu usuario desde la barra lateral para guardar y ver tus notas. La clave es gratuita.")
         return

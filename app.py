@@ -7,7 +7,7 @@ import pandas as pd
 import streamlit as st
 
 from comun import (
-    barra_progreso, _color_semaforo,
+    barra_progreso, _color_semaforo, cabecera,
     enlaces_normativa,
     BASE_DIR, BLOQUES, MAT_DIR, aplicar_estilos, archivos_carpeta, codigo_tema, epigrafe,
     es_nuevo, estado_temario, fecha_ultimo_commit, formatear_fecha, inventario, materiales_tema,
@@ -79,7 +79,7 @@ def _cifras_portada():
                 preguntas += max(0, sum(1 for _ in csv.reader(fh)) - 1)
     oficiales = convocatorias = 0
     for f in sorted((BASE_DIR / "contenidos" / "examenes").glob("EX*.json")):
-        oficiales += len(json.loads(f.read_text(encoding="utf-8")).get("preguntas", []))
+        oficiales += sum(1 for q in json.loads(f.read_text(encoding="utf-8")).get("preguntas", []) if not q.get("anulada"))
         convocatorias += 1
     temas = sum(cfg["total"] for cfg in BLOQUES.values())
     return temas, preguntas, oficiales, convocatorias
@@ -236,7 +236,7 @@ def pagina_inicio():
 
 # ====================================================================== CONVOCATORIA
 def pagina_convocatoria():
-    st.title("Convocatoria y expediente")
+    cabecera("Convocatoria y expediente", "Proceso selectivo")
     st.markdown("Resolución de 2 de diciembre de 2026 · **BOE núm. 307**")
     c1, c2, c3 = st.columns([1, 1, 2])
     with c1:
@@ -274,7 +274,7 @@ NOMBRE_PESTANA = {
 
 def pagina_bloque(tipo):
     cfg = BLOQUES[tipo]
-    st.title(cfg["nombre"])
+    cabecera(cfg["nombre"], "Estudiar")
 
     destino = st.session_state.pop("ir_a_tema", None)
     if destino and destino[0] == tipo:
@@ -347,7 +347,7 @@ def pagina_especificas():
 
 # ====================================================================== TESTS
 def pagina_tests():
-    st.title("Tests y repaso")
+    cabecera("Tests y repaso", "Practicar")
     inv = inventario()
     con_test = sorted(cod for (tipo, cod), m in inv.items() if m.get("tests"))
     if not con_test:
@@ -389,7 +389,7 @@ def pagina_sorteo():
 
 
 def pagina_ingles():
-    st.title("Inglés · 2º ejercicio")
+    cabecera("Inglés · 2º ejercicio", "Practicar")
     st.markdown(
         "- **Escrito (90 min):** traducción directa e inversa, sin diccionario, de textos sobre las materias del Anexo I.\n"
         "- **Oral (máx. 10 min):** lectura de las traducciones y diálogo en inglés con el Tribunal.\n"
@@ -410,14 +410,14 @@ def pagina_ingles():
 
 
 def pagina_supuestos():
-    st.title("Supuesto práctico · 4º ejercicio")
+    cabecera("Supuesto práctico · 4º ejercicio", "Practicar")
     st.markdown("Resolución por escrito (3 horas) de un supuesto sobre las materias específicas, a elegir entre tres: **Náutica**, **Máquinas** o **Radioelectrónica**.")
     docs = archivos_carpeta("supuestos_practicos", extensiones={".pdf"})
     mostrar_documento(selector_documento(docs, "Supuesto", key="sup"))
 
 
 def pagina_audios():
-    st.title("Audios")
+    cabecera("Audios", "Estudiar")
     st.caption("Para repasar en el transporte o haciendo deporte.")
     for tipo, cfg in BLOQUES.items():
         audios = archivos_carpeta(tipo, "audios")
@@ -478,7 +478,7 @@ def pagina_estadisticas():
 
 
 def pagina_examenes():
-    st.title("Exámenes oficiales")
+    cabecera("Exámenes oficiales", "Practicar")
     st.caption(
         "Exámenes reales de convocatorias anteriores, publicados por el Tribunal, con la plantilla de respuestas oficial. "
         "Muchas preguntas se repiten de un año a otro: cada una cuenta."

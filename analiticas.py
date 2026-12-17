@@ -12,7 +12,7 @@ import pandas as pd
 import streamlit as st
 
 import almacen
-from comun import ZONA, tema_desde_codigo, titulo_corto
+from comun import ZONA, cabecera, tema_desde_codigo, titulo_corto
 from usuarios import cargar_usuarios, es_admin, solicitudes_pendientes
 
 AZUL = "#0b2e59"
@@ -50,7 +50,7 @@ def _barras(df, x, y, titulo_x, titulo_y, orden="-x", alto=None):
 
 
 def pagina_analiticas():
-    st.title("Analíticas de usuarios")
+    cabecera("Analíticas de usuarios", "Administración")
     if not es_admin():
         st.info("Esta sección es solo para la cuenta de administración.")
         return
@@ -111,7 +111,7 @@ def pagina_analiticas():
         st.info("Todavía no hay opositores registrados.")
         return
 
-    t_users, t_act, t_temas = st.tabs(["👥 Opositores", "📈 Actividad", "📚 Temas"])
+    t_users, t_act, t_temas = st.tabs([":material/group: Opositores", ":material/trending_up: Actividad", ":material/menu_book: Temas"])
 
     with t_users:
         st.dataframe(

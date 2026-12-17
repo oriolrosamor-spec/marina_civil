@@ -15,7 +15,7 @@ import secrets
 import streamlit as st
 import streamlit.components.v1 as components
 
-from comun import codigo_tema, epigrafe, materiales_tema, titulo_corto
+from comun import cabecera, codigo_tema, epigrafe, materiales_tema, titulo_corto
 
 COLORES = {"C": "#2563eb", "A": "#ea580c", "B": "#16a34a"}
 
@@ -262,7 +262,7 @@ def _oral():
 
 
 def renderizar_sorteo_bolas():
-    st.title("Simulacro de sorteo")
+    cabecera("Simulacro de sorteo", "Practicar")
     modo = st.segmented_control("Ejercicio", ["✍️ Escrito · Específicas", "🎤 Oral · Comunes"],
                                 default="✍️ Escrito · Específicas", key="sorteo_modo",
                                 label_visibility="collapsed")

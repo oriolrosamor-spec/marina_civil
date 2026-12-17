@@ -13,7 +13,7 @@ import pandas as pd
 import streamlit as st
 
 import almacen
-from comun import BASE_DIR, barra_progreso, BLOQUES, MAT_DIR, ZONA, inventario, tema_desde_codigo, titulo_corto
+from comun import BASE_DIR, cabecera, barra_progreso, BLOQUES, MAT_DIR, ZONA, inventario, tema_desde_codigo, titulo_corto
 from estadisticas import _firma as firma_examenes
 from estadisticas import _tabla_temas
 from motor_test import id_pregunta, renderizar_test
@@ -425,7 +425,7 @@ def boton_leido(cod, texto="He leído el resumen"):
 
 
 def renderizar_preparador(ir_a_tema=None):
-    st.title("Mi preparador")
+    cabecera("Mi preparador", "Tu plan")
     uid = usuario_id()
     if not uid:
         capitan(["Te preparo un <b>plan día a día hasta el examen</b>, con metas diarias y semanales.",
