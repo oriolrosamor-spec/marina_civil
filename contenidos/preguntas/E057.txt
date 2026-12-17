@@ -1,0 +1,508 @@
+# E057 · Seguridad de los buques de pasaje en viajes entre puertos españoles (RD 1247/1999) y reglas y normas de seguridad de la Directiva 2009/45/CE (anexos I, II y III)
+# Fuentes: Real Decreto 1247/1999, texto consolidado (BOE-A-1999-16941); Directiva 2009/45/CE (DOUE-L-2009-81135); Directiva (UE) 2017/2108 (DOUE-L-2017-82335); Reglamento Delegado (UE) 2020/411, anexos I, II y III (DOUE-L-2020-80420).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: buques nuevos que cumplen íntegramente el SOLAS (2017), naves excluidas del ámbito (2021), exención de altura mínima de proa (2022) y ámbito de aplicación del art. 2 (2025 y 2026).
+
+P: Según el art. 2.1 del Real Decreto 1247/1999, el reglamento se aplica a los buques de pasaje que realicen viajes nacionales desde o entre puertos españoles cuando sean:
++ Nuevos o existentes, de eslora igual o superior a 24 metros.
+- Solo los nuevos, de eslora igual o superior a 24 metros y cualquier pabellón.
+- Nuevos o existentes, de cualquier eslora, siempre que enarbolen pabellón español.
+- Solo los existentes, de eslora inferior a 24 metros, en viajes regulares.
+E: Art. 2.1: buques de pasaje nuevos o existentes de eslora igual o superior a 24 m y naves de pasaje de gran velocidad, cualquiera que sea su pabellón.
+
+P: Según el Real Decreto 1247/1999, un buque de pasaje nuevo de 30 m de eslora que realiza viajes nacionales desde puertos españoles:
++ Está incluido en su ámbito de aplicación.
+- Queda excluido por no superar los 45 m de eslora.
+- Solo está incluido si enarbola pabellón español.
+- Solo está incluido si es de transbordo rodado.
+E: El art. 2.1 incluye a los buques de pasaje nuevos y existentes de eslora igual o superior a 24 m, con independencia de su pabellón.
+
+P: Según el art. 2 del Real Decreto 1247/1999, NO se aplica el reglamento a:
++ Las naves de gran velocidad de servicio para instalaciones en alta mar.
+- Las naves de pasaje de gran velocidad que realicen viajes nacionales regulares.
+- Los buques de pasaje de transbordo rodado de clase B en viajes nacionales.
+- Los buques de pasaje existentes de 40 m de eslora en viajes entre islas.
+E: El art. 2.2 excluye, entre otras, a las naves de gran velocidad que sean naves de servicio para instalaciones en alta mar o que operen exclusivamente en zonas portuarias.
+
+P: Según el art. 2.2 del Real Decreto 1247/1999, queda excluido de su ámbito de aplicación:
++ Un barco de vela.
+- Una nave de pasaje de gran velocidad.
+- Un buque de pasaje existente de clase C.
+- Un buque ro-ro de pasaje de clase A.
+E: Están excluidos los buques de defensa nacional, sin propulsión mecánica, de madera y construcción primitiva, de recreo, de zona portuaria, los barcos de vela, los buques tradicionales, los de servicio para instalaciones en alta mar y las embarcaciones auxiliares.
+
+P: Según el Real Decreto 1247/1999, a efectos de su ámbito de aplicación, los buques tradicionales son los buques de pasaje históricos diseñados:
++ Antes de 1965, y sus réplicas.
+- Antes de 1950, y sus réplicas.
+- Antes de 1974, sin incluir réplicas.
+- Antes de 1998, y sus réplicas.
+E: Art. 3: buques de pasaje históricos diseñados antes de 1965 y sus réplicas, construidos predominantemente con los materiales originales. Están excluidos del reglamento.
+
+P: Según el art. 3 del Real Decreto 1247/1999, se entiende por buque de pasaje el que transporta:
++ Más de doce pasajeros.
+- Doce o más pasajeros.
+- Más de cincuenta pasajeros.
+- Más de seis pasajeros.
+E: Buque de pasaje: el que transporte más de doce pasajeros.
+
+P: Según el Real Decreto 1247/1999, a efectos del cómputo de pasajeros NO se cuentan:
++ Los niños menores de un año.
+- Los niños menores de cinco años.
+- Las personas con movilidad reducida.
+- Los conductores de los vehículos embarcados.
+E: Art. 3.l): pasajeros son las personas a bordo excepto los niños menores de un año, el capitán, la tripulación y las personas empleadas u ocupadas a bordo.
+
+P: Según el Real Decreto 1247/1999, se considera buque nuevo el buque de pasaje cuya quilla esté colocada o en fase equivalente:
++ Con posterioridad al 30 de junio de 1998.
+- Con posterioridad al 1 de enero de 1996.
+- Con posterioridad al 1 de octubre de 2004.
+- Con posterioridad al 19 de septiembre de 2021.
+E: Art. 3.h): buque nuevo es aquel cuya quilla esté colocada o en fase equivalente con posterioridad al 30 de junio de 1998. Buque existente es el que no es nuevo.
+
+P: Según el Real Decreto 1247/1999, la fase de construcción equivalente a la colocación de la quilla se alcanza cuando el montaje utiliza del total estimado del material estructural:
++ No menos de 50 toneladas o un 1 %, si este valor es menor.
+- No menos de 100 toneladas o un 5 %, si este valor es menor.
+- No menos de 50 toneladas o un 3 %, si este valor es mayor.
+- No menos de 10 toneladas o un 1 %, si este valor es mayor.
+E: Art. 3: comienza la construcción identificable con un buque concreto y el montaje supone no menos de 50 t del material estructural o un 1 % de dicho total, si este segundo valor es menor.
+
+P: Según el Real Decreto 1247/1999, NO se considera nave de gran velocidad el buque de pasaje de clase B, C o D cuyo desplazamiento sea inferior a 500 m³ y cuya velocidad máxima no supere:
++ Los 20 nudos.
+- Los 25 nudos.
+- Los 30 nudos.
+- Los 15 nudos.
+E: Art. 3 (y art. 2.g de la Directiva modificada por la 2017/2108): desplazamiento inferior a 500 m³ y velocidad máxima no superior a 20 nudos.
+
+P: Según el Real Decreto 1247/1999, la «altura de proa» se define conforme a:
++ La regla 39 del Convenio de Líneas de Carga de 1966.
+- La regla V/22 del Convenio SOLAS de 1974.
+- El capítulo II-1 del Convenio SOLAS de 1974.
+- El Código de estabilidad sin avería de 2008.
+E: La altura de proa es la definida en la regla 39 del Convenio internacional sobre líneas de carga de 1966.
+
+P: Según el art. 4 del Real Decreto 1247/1999, la zona B es aquella cuyas coordenadas no están en ningún momento a más de:
++ 20 millas de la línea de costa.
+- 15 millas de la línea de costa.
+- 10 millas de la línea de costa.
+- 30 millas de la línea de costa.
+E: Zona B: no más de 20 millas de la línea de costa, contadas a la altura media de la marea, fuera de las zonas C y D.
+
+P: Según el art. 4 del Real Decreto 1247/1999, la zona C es aquella que no está en ningún momento a más de 5 millas de la costa y en la que la probabilidad de superar una altura característica de ola de 2,5 m es inferior al:
++ 10 % en un año o en el período de servicio estacional.
+- 5 % en un año o en el período de servicio estacional.
+- 20 % en un año o en el período de servicio estacional.
+- 10 % en un mes del período de servicio estacional.
+E: Zona C: 5 millas y probabilidad de superar 2,5 m inferior al 10 % en un período de un año o en el período de servicio estacional.
+
+P: Según el art. 4 del Real Decreto 1247/1999, la zona D es aquella que no está en ningún momento a más de:
++ 3 millas de la costa, con olas de 1,5 m menos del 10 % del tiempo.
+- 5 millas de la costa, con olas de 2,5 m menos del 10 % del tiempo.
+- 3 millas de la costa, con olas de 2,5 m menos del 5 % del tiempo.
+- 2 millas de la costa, con olas de 1,5 m menos del 5 % del tiempo.
+E: Zona D: 3 millas de la costa y probabilidad de superar una altura característica de ola de 1,5 m inferior al 10 %.
+
+P: Según el Real Decreto 1247/1999, la distancia de las zonas marítimas a la línea de costa se cuenta:
++ A la altura media de la marea.
+- En la bajamar escorada.
+- En la pleamar viva equinoccial.
+- Desde las líneas de base rectas.
+E: Art. 4: las distancias se cuentan desde la línea de la costa a la altura media de la marea.
+
+P: Según el art. 4 del Real Decreto 1247/1999, un buque de pasaje de clase B puede realizar viajes nacionales por las zonas:
++ B, C y D.
+- A y B.
+- Solo B.
+- A, B y C.
+E: Clase A: zonas A, B, C y D; clase B: zonas B, C y D; clase C: zonas C y D; clase D: zona D.
+
+P: Según el art. 4 del Real Decreto 1247/1999, los buques de pasaje de clase C pueden realizar viajes nacionales por las zonas:
++ C y D.
+- B, C y D.
+- Solo C.
+- A, B y C.
+E: La clase C navega por las zonas C y D.
+
+P: Según el Real Decreto 1247/1999, para las naves de pasaje de gran velocidad, en lugar de las clases A a D se aplican:
++ Las categorías del capítulo 1 del Código NGV de 1994 o de 2000.
+- Las zonas marítimas A1 a A4 del capítulo IV del SOLAS.
+- Las clases que fije la organización reconocida en cada caso.
+- Las categorías de diseño de las embarcaciones de recreo.
+E: Art. 4: categorías de los apartados 1.4.10 y 1.4.11 del Código NGV 1994 o 1.4.12 y 1.4.13 del Código NGV 2000.
+
+P: Según el Real Decreto 1247/1999, la lista de zonas marítimas bajo jurisdicción española la establece y actualiza:
++ La Dirección General de la Marina Mercante.
+- Cada Capitanía Marítima en su distrito.
+- Puertos del Estado.
+- La Sociedad de Salvamento y Seguridad Marítima.
+E: Art. 4: la DGMM establece y actualiza la lista de zonas marítimas y fija el límite interior de la zona más próxima a la costa.
+
+P: Según el Real Decreto 1247/1999, el casco, la maquinaria y las instalaciones eléctricas y automáticas de todos los buques de pasaje se construirán y mantendrán conforme a:
++ Las reglas de clasificación de una organización reconocida.
+- Las normas que dicte la Capitanía Marítima de su puerto base habitual.
+- Las prescripciones del Código NGV 2000, sea cual sea el tipo de buque.
+- El Reglamento de reconocimiento de buques y embarcaciones mercantes.
+E: Art. 6.1.a): normas de clasificación de una organización reconocida u otras equivalentes de la Administración (RD 877/2011).
+
+P: Según el art. 6 del Real Decreto 1247/1999, en materia de SMSSM a todos los buques de pasaje se les aplican los capítulos del SOLAS:
++ IV, V y VI.
+- II-1 y II-2.
+- III y IV.
+- IX y XI-2.
+E: Art. 6.1.b): se aplica lo dispuesto en los capítulos IV, V y VI del SOLAS en lo que respecta al SMSSM.
+
+P: Según el Real Decreto 1247/1999, a los aparatos náuticos de los buques de pasaje se les aplican las reglas del capítulo V del SOLAS:
++ 17 a 21.
+- 12 a 16.
+- 22 a 26.
+- 1 a 5.
+E: Art. 6.1.c): reglas 17, 18, 19, 20 y 21 del capítulo V del SOLAS.
+
+P: Según el art. 6.2 del Real Decreto 1247/1999, las reparaciones y modificaciones de importancia en buques nuevos y existentes cumplirán:
++ Las prescripciones relativas a los buques nuevos.
+- Las prescripciones vigentes cuando se construyó el buque.
+- Solo las normas de la organización reconocida.
+- Las prescripciones que fije el armador.
+E: Art. 6.2: cumplirán las prescripciones de los buques nuevos del art. 7.1.a); los cambios destinados exclusivamente a mejorar la flotabilidad no son modificaciones de importancia.
+
+P: Según el Real Decreto 1247/1999, NO se consideran modificaciones de importancia los cambios destinados exclusivamente a:
++ Mejorar la flotabilidad.
+- Aumentar el número de pasajeros.
+- Prolongar la eslora del buque.
+- Convertir un buque de carga en buque de pasaje.
+E: Art. 6.2. La Directiva 2017/2108 cita como modificaciones de importancia alargar el buque, aumentar considerablemente su capacidad de pasaje o convertirlo en buque de pasaje.
+
+P: Según la Directiva 2009/45/CE, modificada por la Directiva (UE) 2017/2108, es una modificación de importancia:
++ Convertir la cubierta de vehículos en alojamiento de pasaje.
+- Sustituir un aro salvavidas por otro homologado.
+- Mejorar exclusivamente la flotabilidad del buque.
+- Renovar la pintura del casco en dique seco.
+E: Art. 2.z nonies): prolongar con un cuerpo intermedio, alterar considerablemente la capacidad de pasaje (por ejemplo, convertir la cubierta de vehículos en alojamiento), renovar el alojamiento de toda una cubierta o convertir un buque en buque de pasaje.
+
+P: Según el art. 6 bis del Real Decreto 1247/1999, deben cumplir las prescripciones específicas de estabilidad de los buques ro-ro de pasaje:
++ Todos los de clases A y B y los de clase C con quilla desde el 1-10-2004.
+- Solo los de clase A, sea cual sea la fecha de colocación de su quilla.
+- Todos los de clases C y D y los de clase B con quilla desde el 1-10-2004.
+- Solo los construidos el 19 de septiembre de 2021 o en fecha posterior.
+E: Art. 6 bis: ro-ro de pasaje de clase C con quilla a partir del 1-10-2004 y todos los de clases A y B. La norma de estabilidad es hoy el RD 587/2024.
+
+P: Según el art. 6 ter del Real Decreto 1247/1999, las medidas para personas con movilidad reducida se basan en las directrices:
++ Del anexo III.
+- Del anexo I, capítulo III.
+- Del anexo II.
+- Del Código IDS.
+E: La DGMM vela por la aplicación, en la medida de lo factible, de las directrices del anexo III (hoy el del Reglamento Delegado (UE) 2020/411).
+
+P: Según el Real Decreto 1247/1999, las directrices para personas con movilidad reducida se aplican plenamente a los buques de pasaje y naves de transporte público con quilla colocada:
++ A partir del 1 de octubre de 2004.
+- A partir del 1 de julio de 1998.
+- A partir del 1 de enero de 1996.
+- A partir del 20 de diciembre de 2017.
+E: Art. 6 ter.1: quilla a partir del 1-10-2004. A los anteriores se aplican en la medida en que sea razonable y práctico desde el punto de vista económico.
+
+P: Según el Real Decreto 1247/1999, ¿cuál de las siguientes afirmaciones NO es correcta?
++ Todo buque de pasaje nuevo, sea cual sea su clase, cumplirá íntegramente el SOLAS.
+- Los buques de pasaje nuevos de clase A cumplirán íntegramente el Convenio SOLAS.
+- Los buques nuevos de clases B, C y D cumplirán el reglamento y su anexo I.
+- Los buques nuevos de clase D están exentos de la altura mínima de proa.
+E: Art. 7.1: solo los buques nuevos de clase A cumplen íntegramente el SOLAS; los de clases B, C y D cumplen el reglamento y su anexo I.
+
+P: Según el art. 7 del Real Decreto 1247/1999, los buques de pasaje nuevos de clase A cumplirán:
++ Íntegramente el SOLAS y lo que les corresponda del reglamento y su anexo I.
+- Solo el anexo I del reglamento, sin aplicarles el Convenio SOLAS de 1974.
+- El capítulo III del anexo I y las normas del Estado de abanderamiento.
+- El capítulo III del anexo I y las normas propias del Estado de abanderamiento. del SOLAS relativos al SMSSM.
+E: Art. 7.1.a).
+
+P: Según el art. 7.2 del Real Decreto 1247/1999, los buques de pasaje nuevos exentos del requisito de altura mínima de proa del Convenio de Líneas de Carga son los de:
++ Clase D.
+- Clase A.
+- Clase B.
+- Clase C.
+E: Art. 7.2.b): los buques nuevos de clase D quedan exentos de la altura mínima de proa.
+
+P: Según el Real Decreto 1247/1999, cumplirá con el Convenio internacional sobre líneas de carga de 1966 todo buque de pasaje nuevo de eslora:
++ Igual o superior a 24 metros.
+- Igual o superior a 45 metros.
+- Superior a 12 metros.
+- Igual o superior a 15 metros.
+E: Art. 7.2.a). Además, los buques nuevos de clases A, B, C y D dispondrán de una cubierta completa.
+
+P: Según el Real Decreto 1247/1999, los buques de pasaje nuevos de clases A, B, C y D dispondrán de:
++ Una cubierta completa.
+- Doble fondo en toda la eslora.
+- Dos medios de propulsión.
+- Un bote de rescate rápido.
+E: Art. 7.2.b).
+
+P: Según el art. 8 del Real Decreto 1247/1999, los buques de pasaje existentes de clases C y D cumplirán el reglamento y:
++ El capítulo III de su anexo I y las normas del Estado de abanderamiento.
+- Íntegramente el SOLAS para buques de pasaje existentes, sin aplicar el anexo I.
+- El anexo I completo, incluidos los capítulos II-1 y II-2, sin excepción.
+- Únicamente las normas de clasificación de la organización reconocida.
+E: Art. 8.3: capítulo III del anexo I y normas del Estado de abanderamiento con nivel de seguridad equivalente a los capítulos II-1 y II-2 del anexo I.
+
+P: Según el Real Decreto 1247/1999, las normas nacionales aplicables a los buques existentes de clases C y D deben garantizar un nivel de seguridad equivalente al de los capítulos del anexo I:
++ II-1 y II-2: construcción, estabilidad e incendios.
+- III y IV: salvamento y radiocomunicaciones.
+- I y III: disposiciones generales y salvamento.
+- II-1 y III: construcción y dispositivos de salvamento.
+E: Art. 8.3: equivalente a los capítulos II-1 (construcción, compartimentado y estabilidad) y II-2 (incendios) del anexo I.
+
+P: Según el Real Decreto 1247/1999, para que un buque existente de clase C o D haga viajes nacionales desde puertos españoles con las normas de su Estado de abanderamiento se requiere:
++ La aprobación previa de esas normas por la DGMM.
+- Una exención del capitán marítimo del puerto.
+- La conformidad de la Comisión Europea.
+- La autorización de Puertos del Estado.
+E: Art. 8.3: para viajes en otro Estado rector se necesita su acuerdo; desde o entre puertos españoles, la previa aprobación de la DGMM.
+
+P: Según el art. 8 del Real Decreto 1247/1999, los buques de pasaje existentes de clase A cumplirán:
++ Las reglas del SOLAS para buques existentes, el reglamento y su anexo I.
+- Las reglas del SOLAS aplicables a los buques nuevos, sin aplicar el anexo I.
+- El capítulo III del anexo I y las normas del Estado de abanderamiento.
+- Solo el reglamento y su anexo I, sin aplicar el Convenio SOLAS de 1974.
+E: Art. 8.1.
+
+P: Según el art. 9 del Real Decreto 1247/1999, las naves de pasaje de gran velocidad construidas a partir del 1 de enero de 1996 cumplirán, como regla general:
++ Las reglas 2 y 3 del capítulo X del SOLAS.
+- El capítulo III del anexo I del reglamento.
+- Las reglas del Código NSD, resolución A.373(10).
+- Las reglas del capítulo IX del SOLAS.
+E: Art. 9.1, salvo quilla hasta junio de 1998, entrega hasta diciembre de 1998 y cumplimiento íntegro del Código NSD.
+
+P: Según el Real Decreto 1247/1999, las naves de gran velocidad construidas antes del 1 de enero de 1996 que no cumplan el Código NGV:
++ Solo pueden seguir si ya hacían viajes nacionales antes de esa fecha.
+- Quedan exentas de todo requisito por tener la condición de naves existentes.
+- Pueden empezar a operar en España tras superar un reconocimiento inicial.
+- Deben obtener una exención expresa de la Comisión Europea para operar.
+E: Art. 9.2: podrán continuar operando en el litoral español si ya operaban en viajes nacionales antes de esa fecha, cumpliendo el Código DSC enmendado.
+
+P: Según el art. 10 del Real Decreto 1247/1999, la adopción de prescripciones de seguridad suplementarias por circunstancias locales específicas requiere:
++ La notificación previa a la Comisión Europea.
+- La aprobación del Consejo de la Unión.
+- Un informe favorable de la OMI.
+- La conformidad del Estado de abanderamiento.
+E: Art. 10.1: podrán adoptarse previa notificación a la Comisión Europea.
+
+P: Según el art. 10 del Real Decreto 1247/1999, las exenciones de determinadas prescripciones las concede:
++ La DGMM, mediante resolución motivada.
+- El capitán marítimo, mediante acta.
+- La organización reconocida del buque.
+- La Comisión Europea, a petición de España.
+E: Art. 10.3: la Dirección General de la Marina Mercante, mediante resolución motivada.
+
+P: Según el Real Decreto 1247/1999, la Dirección General de la Marina Mercante debe resolver las solicitudes de exención en el plazo de:
++ Un mes desde la recepción de la solicitud.
+- Tres meses desde la recepción de la solicitud.
+- Seis meses desde la presentación en Capitanía.
+- Quince días desde la recepción de la solicitud.
+E: Art. 10.3. La resolución fija el ámbito, la extensión y el alcance temporal; la DGMM lleva un registro de exenciones.
+
+P: Según el art. 10.3 del Real Decreto 1247/1999, la solicitud de exención puede presentarse:
++ Ante las Capitanías Marítimas, que la remiten a la DGMM.
+- Solo ante la Comisión Europea, que la traslada a la DGMM.
+- Ante la organización reconocida que certifica el buque.
+- Ante la Autoridad Portuaria del puerto de salida del buque.
+E: Art. 10.3.
+
+P: Según el Real Decreto 1247/1999, entre las circunstancias que permiten conceder una exención NO figura:
++ Que el buque transporte menos de 12 pasajeros.
+- Navegar en aguas abrigadas del mar abierto.
+- Navegación restringida a las horas de luz.
+- Proximidad de los servicios de salvamento.
+E: Art. 10.3: aguas abrigadas, menor altura de ola, navegación en ciertos períodos o en horas de luz, viaje de duración limitada o proximidad de los servicios de salvamento. Un buque con 12 pasajeros o menos no es buque de pasaje.
+
+P: Según el art. 10.4 del Real Decreto 1247/1999, si un buque que cumple el reglamento entraña un grave riesgo, puede no autorizar su salida a la mar o suspender su actividad:
++ El capitán marítimo.
+- El Director General de la Marina Mercante.
+- La organización reconocida.
+- El práctico del puerto.
+E: Art. 10.4: medidas cautelares del capitán marítimo hasta que el riesgo desaparezca.
+
+P: Según el art. 11 del Real Decreto 1247/1999, los buques de pasaje nuevos y existentes se someterán a un reconocimiento periódico:
++ Cada doce meses.
+- Cada veinticuatro meses.
+- Cada cinco años.
+- Cada seis meses.
+E: Art. 11.1.b): reconocimiento periódico cada doce meses, además del previo a la entrada en servicio y los adicionales.
+
+P: Según el Real Decreto 1247/1999, procede un reconocimiento adicional:
++ Tras una varada o un abordaje.
+- Cada vez que cambie el capitán.
+- Antes de cada viaje nacional.
+- Cuando cambie el armador del buque.
+E: Art. 11.1.c): tras varada, abordaje, serias averías o averías en la maquinaria; tras reparaciones de importancia; o cuando haya defectos que afecten a la seguridad.
+
+P: Según el art. 11 del Real Decreto 1247/1999, para los reconocimientos se utilizan las directrices del sistema armonizado de reconocimientos y certificación de:
++ La Resolución A.997(25).
+- La Resolución A.1049(27).
+- La Resolución A.373(10).
+- La Resolución MSC.36(63).
+E: Art. 11.3: Resolución A.997(25), directrices del sistema armonizado de reconocimientos y certificación, 2007, u otros procedimientos con el mismo objetivo.
+
+P: Según el art. 12 del Real Decreto 1247/1999, el certificado de seguridad para buque de pasaje tiene un período máximo de validez de:
++ Doce meses.
+- Veinticuatro meses.
+- Cinco años.
+- Seis meses.
+E: Art. 12.2: máximo de doce meses, prorrogable por un mes.
+
+P: Según el Real Decreto 1247/1999, la validez del certificado de seguridad para buque de pasaje podrá prorrogarse por un período adicional de:
++ Un mes, contado desde su fecha de caducidad.
+- Tres meses, contados desde su fecha de caducidad.
+- Un mes, contado desde la fecha de la solicitud.
+- Cinco meses, para ir al puerto de reconocimiento.
+E: Art. 12.2: prórroga de un mes, que empieza a contar a partir de la fecha de caducidad del certificado.
+
+P: Según el art. 12 del Real Decreto 1247/1999, el certificado de seguridad para buque de pasaje lo expide:
++ La Administración del Estado de abanderamiento.
+- La Administración del Estado rector del puerto.
+- La Comisión Europea, a propuesta del Estado.
+- La naviera, tras su autoevaluación.
+E: Art. 12.1: lo expide el Estado de abanderamiento tras el reconocimiento inicial satisfactorio, conforme al modelo del anexo II.
+
+P: Según el Real Decreto 1247/1999, las naves de pasaje de gran velocidad que cumplan el Código NGV irán provistas de:
++ Un certificado de seguridad y un permiso de explotación.
+- Un certificado de seguridad para buque de pasaje.
+- Un permiso CSD para operar, sin certificado.
+- Un certificado de navegabilidad provisional.
+E: Art. 12.3: certificado de seguridad y permiso de explotación de NGV; las del Código CSD llevan certificado CSD de construcción y equipo y permiso CSD para operar.
+
+P: Según el art. 12 del Real Decreto 1247/1999, los certificados de buques de pasaje expedidos por Estados no miembros de la Unión Europea:
++ Pueden reconocerse previa aprobación de la DGMM.
+- Se reconocen automáticamente en todo caso.
+- No pueden reconocerse en ningún caso.
+- Los reconoce la Comisión Europea.
+E: Art. 12.5: España reconoce los certificados de otros Estados miembros; los de Estados no miembros pueden reconocerse previa aprobación de su conformidad por la DGMM.
+
+P: Según el Real Decreto 1247/1999, las equivalencias y exenciones concedidas a un buque:
++ Se harán constar en su certificado.
+- Se publican en el BOE.
+- No necesitan documentarse.
+- Solo constan en el diario de navegación.
+E: Art. 12.4: las medidas adicionales, equivalencias y exenciones se hacen constar en el certificado del buque o nave.
+
+P: Según la disposición transitoria del Real Decreto 1247/1999, los buques construidos en material equivalente antes del 20 de diciembre de 2017 deben cumplir sus prescripciones:
++ Antes del 22 de diciembre de 2025.
+- Antes del 19 de septiembre de 2021.
+- Antes del 1 de enero de 2020.
+- Antes del 31 de diciembre de 2030.
+E: Disposición transitoria (RD 596/2019), que recoge el art. 6.6 de la Directiva modificada por la 2017/2108.
+
+P: Según la Directiva 2009/45/CE, modificada por la Directiva (UE) 2017/2108, el «material equivalente» comprende:
++ La aleación de aluminio u otro material incombustible equivalente al acero.
+- La madera tratada con productos ignífugos homologados por la Administración.
+- El plástico reforzado con fibra de vidrio de alta densidad y baja combustión.
+- Cualquier material aprobado por la organización reconocida del buque.
+E: Art. 2.z bis): aleación de aluminio o cualquier otro material incombustible que mantenga propiedades estructurales y de integridad equivalentes a las del acero tras el ensayo estándar de exposición al fuego.
+
+P: Según la disposición adicional única del Real Decreto 1247/1999, las referencias a sus anexos I, II y III se entienden hechas a los anexos:
++ Del Reglamento Delegado (UE) 2020/411.
+- De la Directiva 98/18/CE del Consejo.
+- Del Reglamento (CE) n.º 391/2009.
+- Del Real Decreto 701/2016.
+E: Los anexos del RD están suprimidos; las referencias se entienden hechas a los anexos del Reglamento Delegado (UE) 2020/411, que modifica la Directiva 2009/45/CE.
+
+P: Según el Reglamento Delegado (UE) 2020/411, que sustituye los anexos I, II y III de la Directiva 2009/45/CE, su aplicación comenzó:
++ El 19 de septiembre de 2021.
+- El 20 de diciembre de 2017.
+- El 1 de enero de 2020.
+- El 22 de diciembre de 2025.
+E: Art. 2 del Reglamento Delegado: entró en vigor a los veinte días de su publicación (8-4-2020) y es aplicable desde el 19-9-2021.
+
+P: Según el anexo I de la Directiva 2009/45/CE (Reglamento Delegado (UE) 2020/411), la sección 2 se aplica a los buques cuya quilla se colocó:
++ El 19 de septiembre de 2021 o después.
+- Antes del 19 de septiembre de 2021.
+- Entre 1998 y 2004.
+- Antes del 1 de julio de 1998.
+E: La sección 1 se aplica a los buques con quilla anterior al 19-9-2021 y la sección 2 a los de quilla colocada en esa fecha o después.
+
+P: Según el anexo I de la Directiva 2009/45/CE, los buques de clase D que no salgan de la zona marítima A1:
++ Cumplen el capítulo IV del anexo, no el capítulo IV del SOLAS.
+- Deben llevar el equipo completo del capítulo IV del SOLAS sin excepción.
+- Quedan exentos de llevar cualquier equipo de radiocomunicaciones.
+- Deben llevar una instalación de ondas hectométricas con LSD.
+E: Capítulo I del anexo I: no están sujetos al equipo del capítulo IV del SOLAS, pero deben cumplir como mínimo el capítulo IV del anexo.
+
+P: Según el capítulo IV del anexo I de la Directiva 2009/45/CE, los buques de clase D llevarán como mínimo una instalación de VHF que transmita y reciba LSD en el canal:
++ 70.
+- 16.
+- 13.
+- 6.
+E: Regla IV/1: LSD en 156,525 MHz (canal 70) y radiotelefonía en los canales 6, 13 y 16.
+
+P: Según el anexo I de la Directiva 2009/45/CE, la regla V/22 del SOLAS sobre visibilidad desde el puente se aplica, en la medida de lo posible y razonable, a los buques de eslora:
++ Inferior a 55 metros.
+- Inferior a 24 metros.
+- Inferior a 45 metros.
+- Superior a 100 metros.
+E: Capítulo I del anexo I: se aplica también, en la medida de lo posible y razonable, a los buques de menos de 55 m de eslora.
+
+P: Según el anexo I de la Directiva 2009/45/CE (capítulo III), en un buque de pasaje se realizará un ejercicio de abandono del buque y otro de lucha contra incendios:
++ Una vez por semana.
+- Una vez al mes.
+- Cada quince días.
+- Antes de cada salida.
+E: Regla III/13: una vez por semana; cada tripulante participa en ambos todos los meses.
+
+P: Según el capítulo III del anexo I de la Directiva 2009/45/CE, los ejercicios se harán antes de salir de puerto si no ha participado en ellos durante el último mes:
++ Más del 25 % de la tripulación.
+- Más del 10 % de la tripulación.
+- Más del 50 % de la tripulación.
+- Cualquier oficial de puente.
+E: Regla III/13.
+
+P: Según el anexo I de la Directiva 2009/45/CE, los puestos de reunión dispondrán de un espacio libre en cubierta por persona de al menos:
++ 0,35 m².
+- 0,25 m².
+- 0,50 m².
+- 1,00 m².
+E: Regla III/5.2 de la sección 2.
+
+P: Según el anexo I de la Directiva 2009/45/CE, en los buques de clases B y C se destinará a tareas exclusivas de radiocomunicaciones en caso de emergencia:
++ Al menos una persona cualificada.
+- Al menos dos oficiales radioelectrónicos.
+- El capitán del buque, personalmente.
+- El jefe de máquinas del buque.
+E: Regla III/3 de la sección 2: al menos una persona cualificada únicamente para radiocomunicaciones en emergencia, reflejado en las consignas.
+
+P: Según el anexo I de la Directiva 2009/45/CE, por cada bote salvavidas el buque llevará, salvo excepciones, al menos:
++ Tres trajes de inmersión.
+- Un traje de inmersión.
+- Seis trajes de inmersión.
+- Diez ayudas térmicas.
+E: Regla III/2 de la sección 2: tres trajes de inmersión y ayudas térmicas para el resto de ocupantes, salvo botes totalmente cerrados o clima cálido.
+
+P: Según el anexo II de la Directiva 2009/45/CE, el certificado de seguridad para buques de pasaje lleva como suplemento:
++ Un inventario del equipo.
+- El plan de protección del buque.
+- El cuadro de tripulación mínima.
+- El manual de carga y estiba.
+E: El certificado lleva como suplemento un inventario del equipo; los buques de clase A con certificado SOLAS válido pueden quedar exentos de este suplemento.
+
+P: Según el modelo de certificado del anexo II de la Directiva 2009/45/CE, en él se indican las zonas marítimas en las que puede operar el buque conforme a:
++ La regla IV/2 del SOLAS (A1, A2, A3 o A4).
+- El Convenio de Líneas de Carga (zonas estacionales).
+- El Convenio MARPOL (zonas especiales).
+- El Código NGV (categorías A y B).
+E: Además de la clase (A, B, C o D), el certificado indica las zonas marítimas SMSSM A1/A2/A3/A4 de la regla IV/2 del SOLAS.
+
+P: Según el anexo III de la Directiva 2009/45/CE, las directrices para personas con movilidad reducida se aplican conforme a la circular de la OMI:
++ MSC/Circ.735.
+- MSC/Circ.1206.
+- MSC/Circ.1046.
+- MSC.1/Circ.1352.
+E: Anexo III: los Estados miembros se rigen por la MSC/Circ.735, recomendación sobre diseño y explotación de buques de pasaje para personas de edad avanzada o con discapacidad.
+
+P: Según el anexo III de la Directiva 2009/45/CE, el sistema de alarma y los pulsadores de alarma deberán:
++ Ser accesibles y alertar a todos los pasajeros con movilidad reducida.
+- Instalarse solo en los camarotes de las personas con discapacidad.
+- Activarse exclusivamente desde el puente de navegación.
+- Sustituirse por avisos escritos en los salones del pasaje.
+E: Anexo III.4: accesibles y que alerten a los pasajeros con movilidad reducida, incluidas las personas con minusvalías sensoriales o problemas de aprendizaje.
+
+P: Según la Directiva 2009/45/CE, modificada por la Directiva (UE) 2017/2108, se considera persona con movilidad reducida, entre otras:
++ La que acompaña a niños de corta edad.
+- Todo pasajero mayor de 60 años.
+- Todo menor de edad que viaje solo.
+- La que viaja con equipaje voluminoso.
+E: Art. 2.y): incluye personas de edad avanzada, con discapacidad, con minusvalías sensoriales, en silla de ruedas, mujeres embarazadas y personas que acompañen a niños de corta edad.

@@ -993,6 +993,34 @@
    "fuente": "BOE-A-2024-12861",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-12861",
    "id": 66
+  },
+  {
+   "temas": [
+    "E057"
+   ],
+   "instrumento": "Reglas y normas de seguridad aplicables a los buques de pasaje en travesías nacionales",
+   "ambito": "Anexos I, II y III de la Directiva 2009/45/CE",
+   "resolucion": "Reglamento Delegado (UE) 2020/411",
+   "adopcion": "2019-11-19",
+   "vigor": "2021-09-19",
+   "resumen": "Sustituye los anexos I, II y III de la Directiva 2009/45/CE: el anexo I se divide en sección 1 (quilla antes del 19-9-2021) y sección 2 (quilla desde esa fecha), suprime las prescripciones de los buques de menos de 24 m e incorpora los buques de aluminio; nuevo modelo de certificado (anexo II).",
+   "fuente": "DOUE-L-2020-80420",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2020-80420",
+   "id": 67
+  },
+  {
+   "temas": [
+    "E057"
+   ],
+   "instrumento": "Reglas y normas de seguridad aplicables a los buques de pasaje que realicen travesías entre puertos españoles (RD 1247/1999)",
+   "ambito": "Disposición adicional única y anexos I a III",
+   "resolucion": "Real Decreto 587/2022",
+   "adopcion": "2022-07-19",
+   "vigor": "2022-07-21",
+   "resumen": "Suprime los anexos I a III del RD 1247/1999 y añade una disposición adicional única: las referencias a esos anexos se entienden hechas a los anexos del Reglamento Delegado (UE) 2020/411.",
+   "fuente": "BOE-A-2022-12013",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013",
+   "id": 68
   }
  ]
 }

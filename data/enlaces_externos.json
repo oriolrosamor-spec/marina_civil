@@ -367,5 +367,12 @@
   {"titulo": "Real Decreto 733/2019, sistema de inspecciones de buques de pasaje de transbordo rodado y naves de pasaje de gran velocidad en servicio regular", "boe": "BOE-A-2019-18361", "alcance": "Artículos 1 a 11, anexos I a III y disposición final primera", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-18361"},
   {"titulo": "Real Decreto 587/2024, prescripciones específicas de estabilidad aplicables a los buques de pasaje de transbordo rodado", "boe": "BOE-A-2024-12861", "alcance": "Artículos 1 a 12 y anexo I", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-12861"},
   {"titulo": "Real Decreto 1544/2007, condiciones básicas de accesibilidad en los modos de transporte para personas con discapacidad", "boe": "BOE-A-2007-20785", "alcance": "Artículo 3, anexo II y disposición adicional quinta", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20785"}
+ ],
+ "E057": [
+  {"titulo": "Real Decreto 1247/1999, reglas y normas de seguridad aplicables a los buques de pasaje que realicen travesías entre puertos españoles", "boe": "BOE-A-1999-16941", "alcance": "Artículos 1 a 13, disposición adicional única y disposición transitoria", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-16941"},
+  {"titulo": "Directiva 2009/45/CE, reglas y normas de seguridad aplicables a los buques de pasaje (DOUE)", "boe": "DOUE-L-2009-81135", "alcance": "Artículos (texto original publicado en 2009)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-81135"},
+  {"titulo": "Directiva (UE) 2017/2108, que modifica la Directiva 2009/45/CE (DOUE)", "boe": "DOUE-L-2017-82335", "alcance": "Ámbito, definiciones, zonas marítimas, equivalencias y exenciones", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-82335"},
+  {"titulo": "Reglamento Delegado (UE) 2020/411, nuevos anexos I, II y III de la Directiva 2009/45/CE (DOUE)", "boe": "DOUE-L-2020-80420", "alcance": "Anexo I (secciones 1 y 2), anexo II (certificado) y anexo III (movilidad reducida)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2020-80420"},
+  {"titulo": "Real Decreto 587/2022, que añade la disposición adicional única del RD 1247/1999 y suprime sus anexos", "boe": "BOE-A-2022-12013", "alcance": "Artículo relativo al RD 1247/1999", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013"}
  ]
 }
