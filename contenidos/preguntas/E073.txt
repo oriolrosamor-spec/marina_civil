@@ -1,0 +1,585 @@
+# E073 · Investigación técnica de accidentes marítimos. Ley 2/2024 y Estatuto de la Autoridad (RD 141/2026). Real Decreto 800/2011 y Código de Investigación de Siniestros (MSC.255(84))
+# Fuentes: Ley 2/2024 (BOE-A-2024-15937); RD 141/2026, Estatuto orgánico (BOE-A-2026-4518); RD 800/2011 consolidado (BOE-A-2011-10133); Resolución MSC.255(84) (índice de resoluciones de la OMI).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: finalidad de la investigación (2017), obligación de investigar los muy graves (2018), plazo de inicio (2020), derechos de la gente de mar en el Código (2022) y ámbito del RD 800/2011 (2024 y 2025).
+
+P: Según el artículo 1 de la Ley 2/2024, la Autoridad para la investigación técnica de accidentes e incidentes ferroviarios, marítimos y de aviación civil es:
++ Una autoridad administrativa independiente del art. 109 de la Ley 40/2015.
+- Un organismo autónomo adscrito al Ministerio de Transportes y Movilidad Sostenible.
+- Una entidad pública empresarial adscrita a Puertos del Estado.
+- Un órgano colegiado de la Dirección General de la Marina Mercante.
+E: Art. 1.1 de la Ley 2/2024. Supletoriamente se rige por lo dispuesto en la Ley 40/2015 para los organismos autónomos, pero su naturaleza es la de autoridad administrativa independiente.
+
+P: Según el artículo 1 de la Ley 2/2024, la Autoridad de investigación técnica de accidentes se relaciona con el Gobierno a través del:
++ Ministerio competente en materia de transporte ferroviario, marítimo y aviación civil.
+- Ministerio de la Presidencia, como órgano de adscripción de las autoridades independientes.
+- Ministerio de Hacienda, por su régimen presupuestario propio.
+- Ministerio de Defensa, por la intervención de la Armada en los siniestros.
+E: Art. 1.3 de la Ley 2/2024. La Autoridad actúa con plena independencia del Gobierno, pero se relaciona con él a través del ministerio de transportes.
+
+P: Según el artículo 1 de la Ley 2/2024, el Estatuto orgánico de la Autoridad de investigación de accidentes se aprueba por:
++ Real decreto.
+- Orden ministerial.
+- Ley orgánica.
+- Resolución del propio Consejo de la Autoridad.
+E: Art. 1.6 de la Ley 2/2024: real decreto del Consejo de Ministros a propuesta conjunta de los ministros de transportes y de función pública. Se aprobó por el RD 141/2026.
+
+P: Según el artículo 3 de la Ley 2/2024, la investigación técnica de accidentes e incidentes:
++ No persigue determinar responsabilidades ni atribuir la culpabilidad.
+- Persigue determinar la responsabilidad administrativa de los implicados en el suceso.
+- Persigue fijar la indemnización de los daños entre las partes del siniestro.
+- Persigue proponer la sanción de las infracciones a la Capitanía.
+E: Art. 3.2 de la Ley 2/2024. Su finalidad es establecer las causas y formular recomendaciones de seguridad para prevenir accidentes (art. 3.1).
+
+P: Según el artículo 1 del Real Decreto 800/2011, las investigaciones de seguridad marítima tienen por objeto, entre otros:
++ Analizar correctamente los accidentes e incidentes para determinar sus causas.
+- La determinación de la culpa de los implicados en el accidente o incidente.
+- La liquidación de los daños entre los buques implicados en el siniestro.
+- La propuesta de sanciones administrativas a los responsables del siniestro.
+E: Art. 1.1.a) del RD 800/2011. El art. 1.2 añade que las investigaciones no persiguen la determinación de responsabilidad ni la atribución de culpa.
+
+P: Según el artículo 1 del Real Decreto 800/2011, cuando de los resultados de la investigación pueda inferirse culpa de una persona:
++ Se informa igualmente de las causas.
+- Se suspende la investigación y se remite al juzgado.
+- Se omiten del informe las causas que permitan inferirla.
+- Se archiva la investigación sin publicar informe alguno.
+E: Art. 1.2 del RD 800/2011: la Comisión informará acerca de las causas aunque de sus resultados pueda inferirse culpa o responsabilidad. El Código MSC.255(84) dice lo mismo en su párrafo 1.2.
+
+P: Según el artículo 2 de la Ley 2/2024, en la investigación de los accidentes marítimos se aplica con carácter preferente:
++ El Reglamento (UE) 1286/2011, de metodología común de investigación.
+- El Reglamento (UE) 996/2010, de investigación de accidentes de aviación.
+- El Reglamento (UE) 2020/572, de informes de accidentes ferroviarios.
+- El Reglamento (UE) 2016/679, general de protección de datos.
+E: Art. 2.2.b) de la Ley 2/2024, que también remite a las partes I y II del Código OMI de Investigación de Siniestros (MSC.255(84)). El Reglamento 996/2010 es el de aviación y el 2020/572 el ferroviario.
+
+P: Según el artículo 2 de la Ley 2/2024, en las investigaciones de accidentes marítimos se cumplirá lo dispuesto en el Código OMI de Investigación de Siniestros en sus partes:
++ I y II.
+- I y III.
+- II y III.
+- I, II y III.
+E: Art. 2.2.b) de la Ley 2/2024. La parte II recoge las normas obligatorias y la parte III las prácticas recomendadas.
+
+P: Según el artículo 2 de la Ley 2/2024, supletoriamente, la investigación técnica de accidentes se rige por:
++ La Ley 39/2015, del Procedimiento Administrativo Común.
+- La Ley de Enjuiciamiento Criminal de 1882.
+- La Ley 14/2014, de Navegación Marítima.
+- El texto refundido de la Ley de Puertos del Estado y de la Marina Mercante.
+E: Art. 2.1 de la Ley 2/2024: la ley, sus normas reglamentarias de desarrollo y, supletoriamente, la Ley 39/2015.
+
+P: Según el artículo 5 de la Ley 2/2024, la Autoridad investigará los accidentes marítimos muy graves que afecten a buques de pabellón español:
++ Con independencia del lugar en que ocurra el accidente marítimo.
+- Cuando ocurran en el mar territorial o en las aguas interiores españolas.
+- Cuando ocurran dentro de la zona económica exclusiva española.
+- Cuando haya víctimas de nacionalidad española a bordo.
+E: Art. 5.1.a) de la Ley 2/2024. La misma regla figuraba en el art. 4.1.a) del RD 800/2011.
+
+P: Según el artículo 5 de la Ley 2/2024, los accidentes marítimos que no sean muy graves y los incidentes:
++ Se podrán investigar si de ello pueden derivarse enseñanzas de seguridad.
+- Se investigarán obligatoriamente cuando afecten a un buque de pabellón español.
+- No se investigarán, porque la ley se limita a los accidentes marítimos muy graves.
+- Se investigarán cuando lo pida la Capitanía Marítima.
+E: Art. 5.1, último párrafo, de la Ley 2/2024: por decisión de la Autoridad, cuando de la investigación puedan derivarse enseñanzas para la mejora de la seguridad.
+
+P: Según el artículo 5 de la Ley 2/2024, la Autoridad no investigará los accidentes marítimos que afecten a:
++ Buques de guerra.
+- Buques civiles extranjeros.
+- Buques civiles españoles en alta mar.
+- Buques de pasaje de transbordo rodado.
+E: Art. 5.4.a) de la Ley 2/2024. Si un buque de guerra se ve involucrado en un accidente con buques civiles, la Autoridad actúa conjuntamente con el organismo competente de la Armada.
+
+P: Según el artículo 5 de la Ley 2/2024, si un buque de guerra se ve involucrado en un accidente con buques civiles, la Autoridad:
++ Actúa conjuntamente con la Armada.
+- Se inhibe en favor del Ministerio de Defensa.
+- Investiga sola, sin intervención de la Armada.
+- Remite el caso a la autoridad judicial militar.
+E: Art. 5.4.a), segundo párrafo, de la Ley 2/2024.
+
+P: Según el artículo 5 de la Ley 2/2024, la Autoridad no investigará los accidentes e incidentes ocurridos en:
++ Aguas no marítimas.
+- Aguas interiores marítimas.
+- La zona económica exclusiva.
+- Puertos de interés general.
+E: Art. 5.4.b) de la Ley 2/2024. Los ocurridos en aguas interiores marítimas sí están dentro de su ámbito (art. 5.1.b).
+
+P: Según el artículo 5 de la Ley 2/2024, para los accidentes marítimos podrán excluirse reglamentariamente de la investigación los buques de pesca de eslora inferior a:
++ 15 metros.
+- 12 metros.
+- 24 metros.
+- 10 metros.
+E: Art. 5.4.c) de la Ley 2/2024: buques sin propulsión mecánica, de madera y construcción primitiva, yates y naves de recreo sin uso comercial y buques de pesca de menos de quince metros.
+
+P: Según el artículo 5 de la Ley 2/2024, los yates y naves de recreo que no se utilicen para el comercio pueden quedar excluidos de la investigación, salvo que lleven o vayan a llevar con fines comerciales más de:
++ 12 pasajeros.
+- 6 pasajeros.
+- 24 pasajeros.
+- 50 pasajeros.
+E: Art. 5.4.c) de la Ley 2/2024. La misma cifra de doce pasajeros figura en el art. 2.2.b) del RD 800/2011.
+
+P: Según el artículo 5 de la Ley 2/2024, los conceptos de accidente marítimo, accidente marítimo muy grave e incidente marítimo se entienden como los definidos en:
++ El Código OMI de Investigación de Siniestros.
+- La Ley 14/2014, de Navegación Marítima.
+- El Reglamento (UE) 996/2010, de investigación.
+- El capítulo I del Convenio SOLAS, regla I/21.
+E: Art. 5.5 de la Ley 2/2024: los siniestros marítimos, siniestros marítimos muy graves y sucesos marítimos definidos en el Código OMI de Investigación de Siniestros.
+
+P: Según el artículo 4 de la Ley 2/2024, se considera accidente ferroviario grave la colisión o descarrilamiento de trenes que cause, entre otros supuestos:
++ Al menos una víctima mortal o cinco o más heridos graves.
+- Al menos tres víctimas mortales o diez heridos graves.
+- Al menos una víctima mortal o diez o más heridos leves.
+- Daños estimados en al menos un millón de euros.
+E: Art. 4.3 de la Ley 2/2024: al menos una víctima mortal, cinco o más heridos graves o grandes daños de al menos dos millones de euros.
+
+P: Según el artículo 8 de la Ley 2/2024, las investigaciones técnicas de seguridad las realiza:
++ Investigadores técnicos funcionarios.
+- Personal laboral contratado para cada investigación.
+- Personal de las Capitanías Marítimas designado por la DGMM.
+- Peritos designados por la autoridad judicial competente.
+E: Art. 8.1 de la Ley 2/2024. El investigador encargado y el personal investigador tienen además la condición de autoridad pública (art. 8.4).
+
+P: Según el artículo 8 de la Ley 2/2024, el investigador encargado y el personal investigador:
++ Tienen la condición de autoridad pública.
+- Tienen la condición de agentes de la policía judicial.
+- Dependen funcionalmente de la Capitanía Marítima.
+- Reciben instrucciones del Ministerio de Transportes.
+E: Art. 8.3 y 8.4 de la Ley 2/2024: actúan con plena independencia de criterio, sin recibir instrucciones de nadie, y tienen la condición de autoridad pública.
+
+P: Según el artículo 8 de la Ley 2/2024, en las investigaciones de accidentes marítimos, el personal investigador puede interrogar a los testigos:
++ Sin la presencia de quien pueda obstaculizar la investigación.
+- En presencia del armador del buque o de su representante legal.
+- En presencia de la autoridad judicial que instruya el caso.
+- Con la autorización previa de la Capitanía Marítima.
+E: Art. 8.4.b).7.º de la Ley 2/2024.
+
+P: Según el artículo 8 de la Ley 2/2024, en un accidente marítimo el personal investigador puede gozar de libre acceso a la información de:
++ Los RDT.
+- Los procedimientos judiciales penales.
+- Las declaraciones prestadas ante el juez.
+- Las cuentas bancarias del naviero del buque.
+E: Art. 8.4.b).4.º de la Ley 2/2024: libre acceso a cualquier información pertinente y a cualquier dato disponible, incluidos los de los RDT.
+
+P: Según el artículo 9 de la Ley 2/2024, los accidentes e incidentes marítimos se notifican a la Autoridad:
++ De inmediato, a través de su Secretaría General.
+- En 24 horas, a través de la Capitanía Marítima.
+- En 48 horas, a través de la Dirección General de la Marina Mercante.
+- En el plazo de un mes, a través de la sede electrónica.
+E: Art. 9.1 y 9.1.b) de la Ley 2/2024. Notifican, entre otros, las autoridades marítimas, SASEMAR, las autoridades portuarias y los navieros, propietarios y capitanes.
+
+P: Según el artículo 9 de la Ley 2/2024, ¿cuál de los siguientes NO figura entre los obligados a notificar los accidentes marítimos a la Autoridad?
++ Los consignatarios de la carga.
+- SASEMAR.
+- Las autoridades portuarias.
+- Los capitanes de buques.
+E: Art. 9.1.b) de la Ley 2/2024: autoridades marítimas, SASEMAR, autoridad pesquera, autoridades portuarias, autoridad de seguridad de las operaciones marinas en materia de hidrocarburos, responsables de instalaciones marítimas y navieros, propietarios y capitanes.
+
+P: Según el artículo 9 de la Ley 2/2024, el inicio del procedimiento de investigación técnica no se demorará más de:
++ Dos meses desde la notificación.
+- Un mes desde la notificación del accidente o incidente.
+- Seis meses desde la fecha del accidente o incidente.
+- Quince días desde la fecha del accidente o incidente.
+E: Art. 9.2 de la Ley 2/2024. El procedimiento se inicia de oficio, por acuerdo de la Autoridad.
+
+P: Según el artículo 4 del Real Decreto 800/2011, toda investigación de seguridad marítima deberá iniciarse lo antes posible y, en cualquier caso, en un plazo no superior a:
++ Dos meses a partir del accidente o incidente.
+- Seis meses a partir del accidente o incidente.
+- Un mes a partir de la notificación a SASEMAR.
+- Doce meses a partir de la notificación a SASEMAR.
+E: Art. 4.5 del RD 800/2011. La Ley 2/2024 (art. 9.2) fija también dos meses, contados desde la notificación.
+
+P: Según el artículo 10 de la Ley 2/2024, el proyecto de informe final, antes de su aprobación, se pone a disposición:
++ De los implicados y las víctimas.
+- De la autoridad judicial que instruya el caso.
+- De la Comisión Europea, para su visto bueno.
+- Del Ministerio de Transportes, para su conformidad.
+E: Art. 10.2 de la Ley 2/2024, para que puedan hacer las aportaciones que consideren oportunas.
+
+P: Según el artículo 11 de la Ley 2/2024, el informe final se publicará, en principio, en el plazo máximo de:
++ 12 meses desde la fecha del accidente o incidente.
+- 6 meses desde la fecha del accidente o incidente.
+- 18 meses desde el inicio del procedimiento.
+- 24 meses desde el inicio del procedimiento.
+E: Art. 11.2 de la Ley 2/2024. Es ampliable por acuerdo motivado por periodos máximos de seis meses, publicando un informe provisional.
+
+P: Según el artículo 11 de la Ley 2/2024, el plazo de publicación del informe final podrá ampliarse por acuerdo motivado por periodos máximos de:
++ Seis meses.
+- Tres meses.
+- Doce meses.
+- Un mes.
+E: Art. 11.2 de la Ley 2/2024. Junto con el acuerdo de ampliación se publica un informe provisional con los avances de la investigación.
+
+P: Según el artículo 12 de la Ley 2/2024, las recomendaciones de seguridad de la Autoridad:
++ No son vinculantes.
+- Son vinculantes para la Administración marítima.
+- Son vinculantes una vez publicadas en el BOE.
+- Son vinculantes para el naviero del buque.
+E: Art. 12.1 de la Ley 2/2024. Sus destinatarios deben adoptar medidas o motivar por qué no lo hacen (art. 13.1).
+
+P: Según el artículo 12 de la Ley 2/2024, las recomendaciones de seguridad:
++ No presumen culpa y pueden referirse a deficiencias que no causaron el accidente.
+- Constituyen presunción de culpa del destinatario hasta que acredite su cumplimiento.
+- Deben referirse a deficiencias que hayan sido causa directa del accidente.
+- Deben esperar a la publicación del informe final de la investigación técnica.
+E: Art. 12.2 y 12.3 de la Ley 2/2024. Si se identifica una cuestión crítica de seguridad pueden formularse antes del informe final.
+
+P: Según el artículo 13 de la Ley 2/2024, los destinatarios de las recomendaciones de seguridad deberán:
++ Adoptar medidas o motivar por qué no lo hacen, informando a la Autoridad.
+- Cumplirlas en el plazo de seis meses, bajo apercibimiento de sanción.
+- Recurrirlas en alzada ante el Ministerio si no están de acuerdo con ellas.
+- Publicarlas en su sede electrónica en el plazo de un mes.
+E: Art. 13.1 de la Ley 2/2024. La Autoridad lleva un registro público de las recomendaciones y de las razones alegadas para no cumplirlas (art. 13.3).
+
+P: Según el artículo 14 de la Ley 2/2024, tiene carácter reservado:
++ El testimonio de los testigos.
+- El informe final aprobado por el Consejo de la Autoridad.
+- La información factual facilitada a las víctimas.
+- La memoria anual remitida al Congreso de los Diputados.
+E: Art. 14.2 de la Ley 2/2024: testimonios y declaraciones, documentos que revelen la identidad de los testigos e información especialmente sensible o privada de los implicados.
+
+P: Según el artículo 15 de la Ley 2/2024, la información factual sobre el accidente se facilitará a las víctimas y sus familiares, antes de hacerla pública, dentro de:
++ Las 48 horas siguientes a su producción.
+- Las 24 horas siguientes a su producción.
+- Los 7 días siguientes a su producción.
+- Los 30 días siguientes a su producción.
+E: Art. 15.2.a) de la Ley 2/2024, siempre que la Autoridad considere que no se perjudican los objetivos de la investigación.
+
+P: Según el artículo 16 de la Ley 2/2024, el acceso a la información de carácter no reservado obtenida en una investigación técnica se rige por:
++ La Ley 19/2013, de transparencia.
+- La Ley 39/2015, del procedimiento común.
+- La Ley Orgánica 3/2018, de protección de datos.
+- El Reglamento (UE) 1286/2011.
+E: Art. 16.1 de la Ley 2/2024. Para la información reservada, la ley constituye una regulación especial y la Ley 19/2013 es supletoria (art. 16.2).
+
+P: Según el artículo 17 de la Ley 2/2024, el deber de reserva sobre la información de carácter reservado tiene una vigencia:
++ Indefinida.
+- De cinco años desde que se publica el informe final.
+- De diez años desde la fecha del accidente o incidente.
+- Limitada a la duración de la investigación técnica.
+E: Art. 17.2 de la Ley 2/2024.
+
+P: Según el artículo 17 de la Ley 2/2024, la información de carácter reservado puede comunicarse a terceros cuando la soliciten:
++ Las Comisiones parlamentarias de investigación del artículo 76 de la CE.
+- Las compañías aseguradoras del buque, para tramitar la indemnización.
+- Los medios de comunicación, cuando exista interés público acreditado.
+- Las sociedades de clasificación, para renovar el certificado del buque.
+E: Art. 17.3.b) de la Ley 2/2024. También cuando la requieran los órganos judiciales o el Ministerio Fiscal para la persecución de delitos, entre otros supuestos.
+
+P: Según el artículo 17 de la Ley 2/2024, cuando un órgano judicial vaya a requerir información reservada, la Autoridad puede hacer consideraciones en el plazo máximo de:
++ 24 horas desde la solicitud.
+- 48 horas desde la solicitud.
+- 10 días desde la solicitud.
+- 15 días desde la solicitud.
+E: Art. 17.4 de la Ley 2/2024. Después, corresponde al órgano requirente adoptar una decisión, que será definitiva.
+
+P: Según el artículo 19 de la Ley 2/2024, la persona que ostente la Presidencia de la Autoridad comparecerá ante la Comisión competente del Congreso para dar cuenta de la memoria anual:
++ Al menos una vez al año, dentro del tercer trimestre.
+- Al menos dos veces al año, en cada periodo de sesiones.
+- Al menos una vez al año, dentro del primer semestre.
+- Cuando lo solicite la mayoría absoluta de los miembros de la Comisión.
+E: Art. 19.2 de la Ley 2/2024. La memoria se elabora dentro del primer semestre del año y se remite al Congreso (art. 19.1).
+
+P: Según el artículo 21 de la Ley 2/2024, a la espera de la llegada de los investigadores, el estado del lugar del accidente puede modificarse:
++ Cuando resulte imprescindible por seguridad o para socorrer a los heridos.
+- Cuando el armador lo solicite para reducir los daños económicos del siniestro.
+- Cuando lo autorice el capitán del buque siniestrado bajo su responsabilidad.
+- Cuando hayan transcurrido 24 horas sin que lleguen los investigadores.
+E: Art. 21.1 de la Ley 2/2024. En ese caso se informa a los investigadores tan pronto como se personen en el lugar.
+
+P: Según el artículo 22 de la Ley 2/2024, la incautación y custodia de los restos materiales del accidente corresponde:
++ A la autoridad judicial.
+- A la Autoridad de investigación.
+- A la Capitanía Marítima.
+- Al propietario del buque.
+E: Art. 22.1 de la Ley 2/2024. La autoridad judicial se pronuncia en 15 días sobre el uso de pruebas que requiera su modificación o destrucción (art. 22.5).
+
+P: Según el artículo 22 de la Ley 2/2024, cuando la conservación de los restos ya no sea necesaria, los propietarios deberán hacerse cargo de ellos en el plazo de:
++ Un mes desde el día siguiente al de su puesta a disposición.
+- Quince días desde el día siguiente al de su puesta a disposición.
+- Tres meses desde la publicación del informe final.
+- Seis meses desde la publicación del informe final.
+E: Art. 22.7 de la Ley 2/2024. Si no lo hacen, la Autoridad decide su destino con cargo a los propietarios.
+
+P: Según el artículo 23 de la Ley 2/2024, las personas que presten declaración en el procedimiento de investigación técnica:
++ Tendrán acceso a asesoramiento jurídico.
+- Estarán obligadas a declarar de inmediato, sin la asistencia de abogado.
+- Declararán ante la autoridad judicial que instruya el caso.
+- Deberán ratificar su declaración ante notario para que surta efecto.
+E: Art. 23 de la Ley 2/2024: se les informa también de las garantías para evitar que su declaración se use en su contra.
+
+P: Según el artículo 26 de la Ley 2/2024, los conflictos que surjan durante la investigación de un accidente en el que haya también investigación judicial los resuelve:
++ La autoridad judicial encargada de la investigación judicial.
+- El Consejo de la Autoridad de investigación técnica.
+- El Ministerio de Transportes, previo informe de la Abogacía del Estado.
+- La Comisión de Transportes del Congreso de los Diputados.
+E: Art. 26.1 de la Ley 2/2024. El Ministerio Fiscal vela por la adecuada coordinación entre ambas investigaciones (art. 26.2).
+
+P: Según el artículo 28 de la Ley 2/2024, las investigaciones técnicas marítimas paralelas respecto del mismo accidente:
++ Se limitan a casos excepcionales, notificando las razones a la Comisión.
+- Están prohibidas entre Estados miembros de la Unión Europea.
+- Son la regla general cuando hay varios Estados con intereses de consideración.
+- Requieren la autorización previa de la Organización Marítima Internacional.
+E: Art. 28.4 de la Ley 2/2024. En el mismo sentido, el art. 14.3 del RD 800/2011.
+
+P: Según el artículo 30 de la Ley 2/2024, el Consejo de la Autoridad está integrado por la persona que ostente la Presidencia y:
++ Seis Consejeros o Consejeras.
+- Cuatro Consejeros o Consejeras.
+- Nueve Consejeros o Consejeras.
+- Tres Consejeros o Consejeras.
+E: Art. 30.1 de la Ley 2/2024. Dos son expertos del sector ferroviario, dos del marítimo y dos del aéreo (art. 32.3 a 32.5).
+
+P: Según el artículo 32 de la Ley 2/2024, ¿cuántos Consejeros de la Autoridad serán expertos en el sector marítimo?
++ Dos.
+- Uno.
+- Tres.
+- Cuatro.
+E: Art. 32.4 de la Ley 2/2024: expertos en diseño y construcción de buques, marina mercante, actividades náutico-pesqueras, hidrocarburos en el medio marino, infraestructuras portuarias o seguridad operacional.
+
+P: Según el artículo 30 de la Ley 2/2024, ejerce como secretario del Consejo de la Autoridad, con voz pero sin voto:
++ La persona titular de la Secretaría General.
+- El Consejero de menor edad.
+- Un Abogado del Estado designado por el Ministerio.
+- El Director de investigación técnica marítima.
+E: Art. 30.2 de la Ley 2/2024. Solo en la sesión constitutiva actúa como secretario el Consejero de menor edad, con voz y voto (DA 1.ª.2 del RD 141/2026).
+
+P: Según el artículo 32 de la Ley 2/2024, el mandato de los miembros del Consejo de la Autoridad es de:
++ Seis años sin posibilidad de reelección.
+- Cuatro años renovables una sola vez.
+- Cinco años sin posibilidad de reelección.
+- Seis años renovables una sola vez.
+E: Art. 32.7 de la Ley 2/2024. Los Consejeros se renuevan por mitades cada tres años.
+
+P: Según la disposición adicional cuarta de la Ley 2/2024, para la renovación por mitades del Consejo, en la sesión constitutiva se sortean:
++ Tres Consejeros con un mandato de tres años.
+- Dos Consejeros con un mandato de tres años.
+- Tres Consejeros con un mandato de dos años.
+- Dos Consejeros con un mandato de cuatro años.
+E: DA 4.ª de la Ley 2/2024 y DA 1.ª.2 del RD 141/2026: el sorteo se celebra en la sesión constitutiva del Consejo.
+
+P: Según el artículo 32 de la Ley 2/2024, la persona que ostente la Presidencia de la Autoridad es nombrada por:
++ Real decreto, previa conformidad de la Comisión competente del Congreso.
+- Orden del Ministro de Transportes, previa comparecencia en el Senado.
+- El Pleno del Congreso de los Diputados, por mayoría de tres quintos.
+- El propio Consejo de la Autoridad, de entre sus miembros.
+E: Art. 32.1 de la Ley 2/2024: mayoría absoluta de la Comisión en primera votación y mayoría de votos emitidos en segunda.
+
+P: Según el artículo 18 del Estatuto orgánico aprobado por el Real Decreto 141/2026, la Presidencia y los Consejeros de la Autoridad tienen, respectivamente, categoría de:
++ Subsecretario y Director General.
+- Secretario de Estado y Subsecretario.
+- Director General y Subdirector General.
+- Subsecretario y Subdirector General.
+E: Art. 18.2 del Estatuto (RD 141/2026). El art. 33.1 de la Ley 2/2024 da a la Presidencia rango de Subsecretario.
+
+P: Según el artículo 33 de la Ley 2/2024, tras su cese, los miembros del Consejo no podrán ejercer actividad profesional privada relacionada con el ámbito de la Autoridad durante:
++ Dos años.
+- Dieciocho meses.
+- Seis meses.
+- Cuatro años.
+E: Art. 33.2 de la Ley 2/2024.
+
+P: Según el artículo 35 de la Ley 2/2024, para aprobar un informe técnico el acuerdo del Consejo requiere el voto favorable de:
++ La Presidencia y los dos Consejeros expertos del modo.
+- La mayoría absoluta de los miembros del Consejo.
+- Los seis Consejeros, sin voto de la Presidencia.
+- La Presidencia y la persona titular de la Secretaría General.
+E: Art. 35.3 de la Ley 2/2024. En este caso el voto de la Presidencia no tiene carácter dirimente.
+
+P: Según el artículo 35 de la Ley 2/2024, el Consejo se entiende válidamente constituido con la asistencia de la Presidencia, la Secretaría y:
++ Tres Consejeros o Consejeras.
+- Cuatro Consejeros o Consejeras.
+- Dos Consejeros o Consejeras.
+- Seis Consejeros o Consejeras.
+E: Art. 35.2 de la Ley 2/2024. Los acuerdos se adoptan por mayoría, con voto de calidad de la Presidencia en caso de empate (art. 35.3).
+
+P: Según el artículo 31 de la Ley 2/2024, es una función indelegable del Consejo de la Autoridad:
++ Aprobar los informes técnicos.
+- Designar al investigador encargado de cada accidente o incidente.
+- Realizar la calificación inicial del siniestro según su gravedad.
+- Llevar el Registro de Recomendaciones de Seguridad.
+E: Art. 31.2.a) de la Ley 2/2024. Designar al investigador encargado corresponde a las Direcciones de investigación técnica (art. 37.2.c) y el Registro a la Secretaría General (art. 38.2.m).
+
+P: Según el artículo 23 del Estatuto orgánico de la Autoridad (RD 141/2026), las Direcciones de investigación técnica tienen el nivel orgánico de:
++ Subdirección General.
+- Dirección General.
+- Secretaría General.
+- Servicio.
+E: Art. 23.2 del Estatuto. Sus titulares se seleccionan por convocatoria pública entre funcionarios de carrera del subgrupo A1.
+
+P: Según el artículo 23 del Estatuto orgánico de la Autoridad (RD 141/2026), la calificación inicial del siniestro según su gravedad corresponde a:
++ La Dirección de investigación técnica.
+- La persona titular de la Secretaría General.
+- El Consejo, en su primera reunión tras el accidente.
+- La Capitanía Marítima del puerto más cercano.
+E: Art. 23.3.f) del Estatuto, tras recibir de la Secretaría General los avisos de accidentes o incidentes.
+
+P: Según el artículo 17 del Estatuto orgánico de la Autoridad (RD 141/2026), la Unidad de asistencia familiar depende directamente de:
++ La Presidencia.
+- La Secretaría General.
+- La Dirección de investigación técnica marítima.
+- El Consejo.
+E: Art. 17.3.a) del Estatuto. La Unidad de apoyo técnico depende de la Secretaría General (art. 17.3.b).
+
+P: Según el artículo 4 del Estatuto orgánico de la Autoridad (RD 141/2026), los actos dictados por la persona titular de una Dirección de investigación técnica:
++ No agotan la vía administrativa y admiten recurso de alzada ante la Presidencia.
+- Agotan la vía administrativa y admiten recurso potestativo de reposición.
+- No agotan la vía administrativa y admiten recurso de alzada ante el Ministro.
+- Agotan la vía administrativa y admiten directamente recurso contencioso.
+E: Art. 4.3 del Estatuto. Los actos del Consejo y de la Presidencia sí ponen fin a la vía administrativa.
+
+P: Según la disposición adicional primera de la Ley 2/2024, la constitución de la Autoridad implica la extinción, entre otras, de:
++ La CIAIM.
+- SASEMAR.
+- La AESF.
+- La AESA.
+E: DA 1.ª.1 de la Ley 2/2024 y DA 2.ª del RD 141/2026: se suprimen la CIAF, la CIAIM y la CIAIAC.
+
+P: Según la disposición transitoria única de la Ley 2/2024, hasta la constitución de la Autoridad, la Comisión permanente de investigación de accidentes e incidentes marítimos:
++ Continúa sus funciones con el RD 800/2011 en lo que no se oponga a la ley.
+- Queda extinguida y sus funciones pasan a la Dirección General de la Marina Mercante.
+- Queda extinguida y sus funciones pasan a la Capitanía Marítima del lugar.
+- Continúa sus funciones con el RD 800/2011 sin aplicar la nueva ley.
+E: DT única de la Ley 2/2024 y DT 1.ª del RD 141/2026.
+
+P: Según la disposición derogatoria única del Real Decreto 141/2026, del Real Decreto 800/2011 queda derogado:
++ El capítulo II, relativo a la Comisión permanente.
+- El capítulo I, relativo al ámbito y las definiciones.
+- El capítulo III, relativo al procedimiento.
+- El real decreto en su totalidad.
+E: Disposición derogatoria única, letra c), del RD 141/2026. La Ley 2/2024, por su parte, derogó el art. 265 del TRLPEMM.
+
+P: Según el artículo 2 del Real Decreto 800/2011, NO se aplica a los accidentes marítimos que solo afecten a:
++ Buques de navegación interior en vías navegables.
+- Buques civiles de pabellón español en alta mar.
+- Buques civiles extranjeros en aguas interiores españolas.
+- Plataformas de hidrocarburos en la zona económica exclusiva española.
+E: Art. 2.2.c) del RD 800/2011. Los otros supuestos están dentro de su ámbito (art. 2.1).
+
+P: Según el artículo 2 del Real Decreto 800/2011, el real decreto se aplica a los accidentes que afecten a estructuras utilizadas para la explotación de hidrocarburos en el medio marino desde la modificación introducida por:
++ El Real Decreto 1339/2018.
+- La Ley 2/2024.
+- El Real Decreto 141/2026.
+- El Real Decreto-ley 16/2017.
+E: Art. 2.1.d) del RD 800/2011, añadido por la DF 3.ª del RD 1339/2018, que desarrolla el RDL 16/2017.
+
+P: Según el artículo 3 del Real Decreto 800/2011, se entiende por lesiones graves las que dan como resultado una incapacidad de:
++ Más de 72 horas dentro de los 7 días siguientes.
+- Más de 48 horas dentro de los 5 días siguientes.
+- Más de 24 horas dentro de los 3 días siguientes.
+- Más de 7 días dentro de los 30 días siguientes.
+E: Art. 3.9 del RD 800/2011, que coincide con el párrafo 2.18 del Código MSC.255(84).
+
+P: Según el artículo 3 del Real Decreto 800/2011, es «accidente muy grave» el accidente marítimo que entraña:
++ La pérdida total del buque, pérdida de vidas o daños graves al medio ambiente.
+- La varada o avería importante del buque, aunque no haya víctimas.
+- Daños materiales graves al buque y lesiones graves a un tripulante.
+- La pérdida de un tripulante y daños materiales a la infraestructura portuaria.
+E: Art. 3.2.b) del RD 800/2011. En el Código MSC.255(84), párrafo 2.22, el siniestro muy grave es el que entraña la pérdida total del buque, una muerte o daños graves al medio ambiente.
+
+P: Según el artículo 4 del Real Decreto 800/2011, en el caso de accidentes graves, la Comisión permanente:
++ Hace una evaluación previa.
+- Investiga obligatoriamente, igual que en los accidentes muy graves.
+- No investiga, salvo que lo pida otro Estado miembro.
+- Remite el caso a la Capitanía, que decide si investiga.
+E: Art. 4.2 del RD 800/2011. Si decide no investigar, registra las razones y las notifica a la Comisión Europea.
+
+P: Según el artículo 4 del Real Decreto 800/2011, cuando un transbordador de carga rodada se vea implicado en un incidente en el mar territorial español, la Comisión permanente:
++ Llevará a cabo una investigación de seguridad marítima.
+- Investigará cuando el incidente sea calificado como muy grave.
+- Investigará cuando lo pida el Estado de abanderamiento.
+- Remitirá el caso a la Agencia Europea de Seguridad Marítima.
+E: Art. 4.3 del RD 800/2011: también cuando ocurra en otras aguas siendo España el último Estado visitado por el buque.
+
+P: Según el artículo 13 del Real Decreto 800/2011, los accidentes e incidentes marítimos se notifican a SASEMAR dentro de:
++ Las 24 horas siguientes al momento del accidente o incidente.
+- Las 48 horas siguientes al momento del accidente o incidente.
+- Las 72 horas siguientes a la llegada del buque a puerto.
+- Los 7 días siguientes a la llegada del buque a puerto.
+E: Art. 13.2 del RD 800/2011. SASEMAR o la DGMM lo comunican de inmediato a la Comisión permanente (art. 13.3).
+
+P: Según el artículo 15 del Real Decreto 800/2011, cuando en las investigaciones de seguridad marítima participen dos o más Estados miembros de la Unión Europea, sus actividades respectivas:
++ Serán gratuitas.
+- Las pagará el Estado de abanderamiento.
+- Las pagará la Comisión Europea.
+- Las pagará el Estado investigador principal.
+E: Art. 15.1 del RD 800/2011. Si se pide asistencia a un Estado que no participa, se acuerda el reembolso de los gastos (art. 15.2).
+
+P: Según el artículo 20 del Real Decreto 800/2011, los datos de las investigaciones de seguridad marítima se transmiten a la Comisión Europea con arreglo al esquema de la base de datos:
++ EMCIP.
+- GISIS.
+- THETIS.
+- SafeSeaNet.
+E: Art. 20 del RD 800/2011: European Marine Casualty Information Platform (EMCIP).
+
+P: Según la Resolución MSC.255(84), las partes I y II del Código de Investigación de Siniestros adquirieron carácter obligatorio el 1 de enero de 2010 mediante la regla:
++ XI-1/6 del Convenio SOLAS.
+- I/21 del Convenio SOLAS.
+- V/21 del Convenio SOLAS.
+- I/11 del Convenio SOLAS.
+E: Resolución MSC.255(84), párrafos dispositivos, en relación con la MSC.257(84), que añadió la regla XI-1/6. La regla I/21 trata de los siniestros y se cita en el párrafo 7.5 del Código.
+
+P: Según el párrafo 1.1 del Código de Investigación de Siniestros (MSC.255(84)), las investigaciones de seguridad marítima:
++ No pretenden determinar culpas ni responsabilidades.
+- Pretenden determinar la responsabilidad civil del naviero.
+- Pretenden fijar las sanciones del Estado de abanderamiento.
+- Pretenden sustituir a las investigaciones judiciales.
+E: Párrafo 1.1 del Código. El párrafo 1.2 añade que la investigación es separada e independiente de cualquier otra, sin impedir otras investigaciones civiles, penales o administrativas.
+
+P: Según el párrafo 2.22 del Código de Investigación de Siniestros (MSC.255(84)), un siniestro marítimo muy grave es el que entraña:
++ La pérdida total del buque, una muerte o daños ambientales graves.
+- La varada del buque o su participación en un abordaje con otro buque.
+- Daños materiales graves al buque o a la infraestructura marítima.
+- La pérdida, presunta pérdida o abandono de una persona a bordo.
+E: Párrafo 2.22 del Código. Las demás situaciones están entre las que definen el siniestro marítimo del párrafo 2.9.
+
+P: Según el párrafo 2.9 del Código de Investigación de Siniestros (MSC.255(84)), NO se considera siniestro marítimo:
++ Un acto deliberado con el fin de dañar la seguridad del buque.
+- La pérdida de una persona que se encontraba a bordo del buque.
+- La varada o avería del buque, aunque no haya víctimas.
+- Los daños graves al medio ambiente causados por el buque.
+E: Párrafo 2.9 del Código, último párrafo. La misma exclusión rige para el suceso marítimo (párrafo 2.10).
+
+P: Según el capítulo 5 del Código de Investigación de Siniestros (MSC.255(84)), cuando un siniestro marítimo ocurre en alta mar o en una zona económica exclusiva, debe notificarlo a los demás Estados con intereses de consideración:
++ El Estado de abanderamiento.
+- El Estado ribereño más próximo.
+- El Estado del puerto de destino.
+- La Organización Marítima Internacional.
+E: Párrafo 5.1 del Código. Si ocurre en el mar territorial, el Estado de abanderamiento y el ribereño se notifican mutuamente (párrafo 5.2).
+
+P: Según el capítulo 6 del Código de Investigación de Siniestros (MSC.255(84)), salvo acuerdo con otro Estado, el responsable de que se investigue un siniestro marítimo muy grave es:
++ El Estado de abanderamiento.
+- El Estado ribereño.
+- El Estado rector del puerto.
+- El Estado de nacionalidad de las víctimas.
+E: Párrafos 6.1 y 6.2 del Código: se investiga todo siniestro muy grave y responde de ello el Estado de abanderamiento, sin perjuicio de los acuerdos del capítulo 7.
+
+P: Según el capítulo 12 del Código de Investigación de Siniestros (MSC.255(84)), cuando se pida declaración a un marino en una investigación de seguridad marítima:
++ Se le informará de su derecho a no autoinculparse o a callar.
+- Deberá declarar antes de abandonar el puerto del Estado investigador.
+- Declarará en presencia de un representante del naviero.
+- Declarará ante las autoridades de su Estado de abanderamiento.
+E: Párrafo 12.2 del Código: se le informa, con acceso a asesoramiento jurídico, del riesgo de autoinculparse, del derecho a no autoinculparse o a guardar silencio y de las protecciones de su declaración. El párrafo 12.1 dispone que se le permita volver a su buque o ser repatriado lo antes posible.
+
+P: Según el capítulo 13 del Código de Investigación de Siniestros (MSC.255(84)), los Estados con intereses de consideración pueden presentar sus comentarios al proyecto de informe en el plazo de:
++ 30 días o en otro plazo convenido.
+- 15 días o en otro plazo convenido.
+- 60 días, sin posibilidad de prórroga.
+- 90 días, sin posibilidad de prórroga.
+E: Párrafo 13.4 del Código. Si no recibe comentarios en ese plazo, el Estado investigador puede ultimar el informe.
+
+P: Según el capítulo 14 del Código de Investigación de Siniestros (MSC.255(84)), la versión final del informe de investigación de todo siniestro marítimo muy grave se remitirá a:
++ La Organización Marítima Internacional.
+- La Organización Internacional del Trabajo.
+- La Comisión Europea.
+- El Estado rector del puerto.
+E: Párrafo 14.1 del Código. Los informes de otros siniestros o sucesos se remiten si contienen información que pueda prevenir futuros siniestros (párrafo 14.2).
+
+P: Según el capítulo 7 del Código de Investigación de Siniestros (MSC.255(84)), el Estado de abanderamiento que participa plenamente en la investigación que realiza otro Estado con intereses de consideración:
++ Cumple sus obligaciones del Código, del SOLAS y de la CONVEMAR.
+- Debe realizar además su propia investigación paralela para cumplir el Convenio SOLAS.
+- Pierde el derecho a recibir el proyecto de informe y a formular comentarios sobre él.
+- Asume la condición de Estado investigador principal a todos los efectos del Código.
+E: Párrafo 7.5 del Código.
+
+P: Según el capítulo 15 del Código de Investigación de Siniestros (MSC.255(84)), los investigadores deberían nombrarse según las competencias recogidas en la resolución:
++ A.996(25).
+- A.849(20).
+- A.884(21).
+- LEG.3(91).
+E: Párrafo 15.2 del Código (práctica recomendada). La A.849(20) era el Código de 1997, la A.884(21) lo enmendó y la LEG.3(91) contiene las directrices sobre trato justo de la gente de mar.

@@ -1151,6 +1151,34 @@
    "fuente": "BOE",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-18017",
    "id": 77
+  },
+  {
+   "temas": [
+    "E073"
+   ],
+   "instrumento": "Investigación técnica de accidentes marítimos",
+   "ambito": "Ley completa; deroga el art. 265 del TRLPEMM",
+   "resolucion": "Ley 2/2024, de 1 de agosto",
+   "adopcion": "2024-08-01",
+   "vigor": "2024-08-22",
+   "resumen": "Crea una Autoridad Administrativa Independiente única para investigar los accidentes ferroviarios, marítimos y de aviación civil, que sustituirá a la CIAIM, la CIAF y la CIAIAC al constituirse. Mantiene la investigación obligatoria de los accidentes marítimos muy graves, el inicio en dos meses y el informe en 12 meses (ampliable por periodos de 6), y regula el carácter reservado de la información y las relaciones con jueces y Fiscal.",
+   "fuente": "BOE",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15937",
+   "id": 78
+  },
+  {
+   "temas": [
+    "E073"
+   ],
+   "instrumento": "Estatuto orgánico de la Autoridad de investigación de accidentes",
+   "ambito": "Estatuto completo; deroga el capítulo II del RD 800/2011",
+   "resolucion": "Real Decreto 141/2026, de 25 de febrero",
+   "adopcion": "2026-02-25",
+   "vigor": "2026-02-28",
+   "resumen": "Aprueba el Estatuto de la Autoridad: Presidencia con categoría de Subsecretario y Consejeros de Director General, Direcciones de investigación técnica con nivel de Subdirección General, Unidad de asistencia familiar y Unidad de apoyo técnico. La Autoridad se constituye con la sesión constitutiva de su Consejo; hasta entonces la CIAIM sigue actuando con el RD 800/2011.",
+   "fuente": "BOE",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-4518",
+   "id": 79
   }
  ]
 }

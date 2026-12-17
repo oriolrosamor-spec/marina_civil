@@ -457,5 +457,11 @@
   {"titulo": "Enmiendas de 2004 al Convenio SAR, Resolución MSC.155(78)", "boe": "BOE-A-2007-3430", "alcance": "Párrafos 2.1.1, 3.1.6.4, 3.1.9 y 4.8.5 (lugar seguro)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-3430"},
   {"titulo": "Real Decreto 665/1999, registro de las personas a bordo de buques de pasaje (consolidado)", "boe": "BOE-A-1999-10807", "alcance": "Texto completo con el RD 724/2019", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-10807"},
   {"titulo": "Orden de 23 de junio de 1999, que desarrolla el RD 665/1999", "boe": "BOE-A-1999-14613", "alcance": "Arts. 2 a 6", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-14613"}
+ ],
+ "E073": [
+  {"titulo": "Ley 2/2024, de creación de la Autoridad Administrativa Independiente para la Investigación Técnica de Accidentes", "boe": "BOE-A-2024-15937", "alcance": "Ley completa", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15937"},
+  {"titulo": "Real Decreto 141/2026, Estatuto orgánico de la Autoridad", "boe": "BOE-A-2026-4518", "alcance": "Estatuto completo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-4518"},
+  {"titulo": "Real Decreto 800/2011, investigación de accidentes e incidentes marítimos", "boe": "BOE-A-2011-10133", "alcance": "Capítulos I y III (el II está derogado)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10133"},
+  {"titulo": "Resolución MSC.255(84), Código de Investigación de Siniestros", "boe": "OMI", "alcance": "Partes I, II y III", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.255(84).pdf"}
  ]
 }
