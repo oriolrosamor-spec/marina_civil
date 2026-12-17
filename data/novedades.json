@@ -1194,6 +1194,21 @@
    "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.329%2876%29.pdf",
    "url_omi": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.329%2876%29.pdf",
    "id": 80
+  },
+  {
+   "temas": [
+    "E076"
+   ],
+   "instrumento": "MARPOL, Anexo II",
+   "ambito": "Residuos de carga y aguas de lavado de flotantes persistentes (regla 1.23 y regla 13.7.1.4)",
+   "resolucion": "MEPC.315(74)",
+   "adopcion": "2019-05-17",
+   "vigor": "2021-01-01",
+   "resumen": "Define el flotante persistente y obliga, para las sustancias Y flotantes persistentes de viscosidad igual o superior a 50 mPa·s a 20 °C o punto de fusión igual o superior a 0 °C, a prelavar y descargar la mezcla en la instalación de recepción del puerto de desembarque en las aguas noroccidentales de Europa, el Báltico, las aguas occidentales de Europa (incluida España) y el mar de Noruega.",
+   "fuente": "OMI MEPC.315(74) (texto oficial en inglés)",
+   "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.315%2874%29.pdf",
+   "url_omi": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.315%2874%29.pdf",
+   "id": 81
   }
  ]
 }

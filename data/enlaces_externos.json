@@ -477,5 +477,9 @@
   {"titulo": "Capítulo 8, trasbordo entre petroleros en el mar (MEPC.186(59))", "boe": "BOE-A-2011-2539", "alcance": "Reglas 40 a 42", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-2539"},
   {"titulo": "Regla 12, residuos de hidrocarburos (fangos) (MEPC.187(59))", "boe": "BOE-A-2011-2540", "alcance": "Reglas 1 y 12", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-2540"},
   {"titulo": "Resolución MEPC.329(76), regla 43A (Ártico)", "boe": "OMI", "alcance": "Regla 43A", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.329%2876%29.pdf"}
+ ],
+ "E076": [
+  {"titulo": "Anexo II revisado del MARPOL (MEPC.118(52))", "boe": "", "alcance": "Reglas 1 a 18 y apéndices", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.118%2852%29.pdf"},
+  {"titulo": "Flotantes persistentes (MEPC.315(74))", "boe": "", "alcance": "Reglas 1.23, 13.7.1.4 y 13.9", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.315%2874%29.pdf"}
  ]
 }

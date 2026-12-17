@@ -1,0 +1,494 @@
+# E076 · Convenio MARPOL. Anexo II. Reglas para prevenir la contaminación por sustancias nocivas líquidas transportadas a granel
+# Fuentes: Anexo II revisado, MEPC.118(52), en vigor el 1-1-2007; flotantes persistentes, MEPC.315(74), en vigor el 1-1-2021 (índice de resoluciones de la OMI).
+# Estilo examen: se cita la norma y la regla en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: categorías X, Y y Z (2017, 2020, 2024 y 2026), refrendo del prelavado de la categoría X en el Libro registro de carga (2018) y Manual de procedimientos y medios (2021 y 2022).
+
+P: Según la regla 6.1 del Anexo II del MARPOL, una sustancia nociva líquida de categoría X es aquella cuya descarga en el mar, tras la limpieza o el deslastrado de tanques, justifica:
++ La prohibición de la descarga en el medio marino.
+- Una limitación de la calidad y la cantidad de la descarga.
+- Restricciones menos rigurosas sobre la calidad de la descarga.
+- La exclusión de la descarga de toda prescripción del Anexo.
+E: Regla 6.1.1 del Anexo II revisado: categoría X, riesgo grave para los recursos marinos o la salud humana; se prohíbe la descarga.
+
+P: Según la regla 6.1.2 del Anexo II del MARPOL, la categoría Y justifica, respecto de la descarga en el medio marino:
++ Una limitación de su calidad y cantidad.
+- La prohibición de toda descarga en el mar.
+- Restricciones menos rigurosas que la categoría Z.
+- La exención de todas las prescripciones del Anexo.
+E: Regla 6.1.2: la categoría Y presenta un riesgo o perjuicio a los alicientes u otros usos legítimos del mar y justifica una limitación de la calidad y cantidad de la descarga.
+
+P: Según la regla 6.1.3 del Anexo II del MARPOL, una sustancia de categoría Z, descargada en el mar tras la limpieza o el deslastrado de tanques, supone un riesgo:
++ Leve para los recursos marinos o la salud humana.
+- Grave para los recursos marinos o la salud humana.
+- Moderado para los alicientes y usos legítimos del mar.
+- Nulo para los recursos marinos o para la salud humana.
+E: Regla 6.1.3: categoría Z, riesgo leve, que justifica restricciones menos rigurosas sobre la calidad y cantidad de la descarga.
+
+P: Según la regla 6.1.4 del Anexo II del MARPOL, la descarga de aguas de sentina o de lastre que contengan solo «otros productos» (OS):
++ No está sujeta a ninguna prescripción del Anexo.
+- Exige un prelavado previo en el puerto de desembarque.
+- Se permite a más de 12 millas de la tierra más próxima.
+- Requiere el refrendo del inspector en el Libro registro de carga.
+E: Regla 6.1.4: los OS se consideran actualmente inocuos; la descarga de aguas de sentina, lastre u otras mezclas que solo los contengan no está sujeta al Anexo.
+
+P: Según la regla 6.1.4 del Anexo II del MARPOL, los «otros productos» (OS) son los indicados como tales en:
++ El capítulo 18 del Código CIQ.
+- El capítulo 17 del Código CIQ (lista de productos).
+- El apéndice 1 del propio Anexo II del MARPOL.
+- El capítulo 19 del Código CIQ (índice de productos).
+E: Regla 6.1.4: sustancias indicadas como OS en la columna de categoría de contaminación del capítulo 18 del Código CIQ, evaluadas fuera de X, Y y Z.
+
+P: Según la regla 6.3 del Anexo II del MARPOL, si se propone transportar a granel una sustancia líquida aún no categorizada:
++ No puede transportarse hasta que se acuerde su evaluación provisional.
+- Se transporta como categoría X hasta que la Organización la incluya en el Código CIQ.
+- Se transporta como categoría Y mientras la Administración del buque no decida otra cosa.
+- Puede transportarse si el capitán lo comunica al Estado rector del puerto de carga.
+E: Regla 6.3: los Gobiernos implicados establecen una evaluación provisional; hasta el acuerdo, la sustancia no se transporta.
+
+P: Según la regla 6.3 del Anexo II del MARPOL, una vez acordada la evaluación provisional de una sustancia, el Gobierno del país productor o expedidor lo notificará a la Organización en un plazo no superior a:
++ 30 días desde el acuerdo.
+- 15 días desde el acuerdo.
+- 60 días desde el acuerdo.
+- 90 días desde el acuerdo.
+E: Regla 6.3: lo antes posible y no más tarde de 30 días después del acuerdo; la Organización lleva un registro hasta su inclusión en el Código CIQ.
+
+P: Según la regla 6.2 del Anexo II del MARPOL, las directrices para la categorización de las sustancias nocivas líquidas figuran en:
++ El apéndice 1 del Anexo.
+- El apéndice 2.
+- El apéndice 4 del Anexo II.
+- El apéndice 6 del Anexo II.
+E: Regla 6.2: apéndice 1. El apéndice 2 es el modelo de Libro registro de carga, el 4 el formato del Manual y el 6 los procedimientos de prelavado.
+
+P: Según la regla 1.10 del Anexo II del MARPOL, es sustancia nociva líquida la indicada en la columna de categoría de contaminación de:
++ Los capítulos 17 o 18 del Código CIQ, o la evaluada provisionalmente.
+- El Código IMDG o la evaluada provisionalmente por la Administración como X, Y o Z.
+- El capítulo 19 del Código CIQ o la incluida por el Estado rector del puerto en X, Y o Z.
+- El apéndice 3 del Anexo o la evaluada por la sociedad de clasificación como X, Y o Z.
+E: Regla 1.10 del Anexo II revisado.
+
+P: Según la regla 1.7 del Anexo II del MARPOL, son «sustancias líquidas» las que tienen una presión de vapor que no excede de:
++ 0,28 MPa absolutos a 37,8 °C.
+- 0,28 MPa absolutos a 20 °C de temperatura.
+- 0,10 MPa absolutos a 37,8 °C de temperatura.
+- 0,3 kPa absolutos a 20 °C de temperatura.
+E: Regla 1.7. El valor de 0,3 kPa a 20 °C es uno de los criterios de los flotantes persistentes (regla 1.23).
+
+P: Según la regla 1.11 del Anexo II del MARPOL, «ppm» significa:
++ ml/m³.
+- mg/kg.
+- g/m³.
+- ml/l.
+E: Regla 1.11 del Anexo II: ppm significa ml/m³.
+
+P: Según la regla 1.17 del Anexo II del MARPOL, es «sustancia de alta viscosidad» la de categoría X o Y con una viscosidad, a la temperatura de desembarque, igual o superior a:
++ 50 mPa·s.
+- 25 mPa·s.
+- 10 mPa·s.
+- 100 mPa·s.
+E: Regla 1.17.1: categoría X o Y y viscosidad igual o superior a 50 mPa·s a la temperatura de desembarque.
+
+P: Según la regla 1.15 del Anexo II del MARPOL, una sustancia con punto de fusión inferior a 15 °C es «solidificante» si, en el momento del desembarque, está a una temperatura que supera su punto de fusión en menos de:
++ 5 °C.
+- 10 °C.
+- 15 °C.
+- 2 °C.
+E: Regla 1.15.1: menos de 5 °C por encima si el punto de fusión es inferior a 15 °C; menos de 10 °C si es igual o superior a 15 °C.
+
+P: Según la regla 1.15 del Anexo II del MARPOL, una sustancia con punto de fusión igual o superior a 15 °C es «solidificante» si, al desembarcarla, está a una temperatura que supera su punto de fusión en menos de:
++ 10 °C.
+- 5 °C.
+- 15 °C.
+- 20 °C.
+E: Regla 1.15.1.2 del Anexo II revisado.
+
+P: Según la regla 1.16 del Anexo II del MARPOL, el «buque NLS» incluye:
++ El petrolero del Anexo I certificado para llevarlas.
+- El gasero certificado según el Código de gaseros para gases licuados a granel.
+- El buque de carga general que lleve sustancias perjudiciales en bultos.
+- El buque de suministro mar adentro que lleve agua de lastre separado.
+E: Regla 1.16.2: buque construido o adaptado para transportar sustancias nocivas líquidas a granel, incluido el petrolero del Anexo I certificado para llevarlas como carga total o parcial.
+
+P: Según la regla 1.16 del Anexo II del MARPOL, es «quimiquero» el buque construido o adaptado para transportar a granel cualquier producto líquido enumerado en:
++ El capítulo 17 del Código CIQ.
+- El capítulo 18 del Código CIQ.
+- El Código CIG de gaseros.
+- El apéndice 1 del Anexo II.
+E: Regla 1.16.1 del Anexo II revisado.
+
+P: Según la regla 1.23 del Anexo II del MARPOL, añadida por la Resolución MEPC.315(74), un «flotante persistente» tiene, entre otras propiedades, una densidad:
++ Igual o inferior a la del agua de mar, 1 025 kg/m³ a 20 °C.
+- Superior a la del agua de mar, es decir, 1 025 kg/m³ a 20 °C.
+- Igual o inferior a la del agua dulce, es decir, 1 000 kg/m³ a 15 °C.
+- Superior a la del agua dulce, es decir, 1 000 kg/m³ a 15 °C.
+E: Regla 1.23 (MEPC.315(74)): densidad ≤ 1 025 kg/m³ a 20 °C, presión de vapor ≤ 0,3 kPa, solubilidad ≤ 0,1 % (líquidos) o ≤ 10 % (sólidos) y viscosidad cinemática > 10 cSt a 20 °C.
+
+P: Según la Resolución MEPC.315(74), las enmiendas al Anexo II del MARPOL sobre residuos de carga y aguas de lavado de flotantes persistentes entraron en vigor el:
++ 1 de enero de 2021.
+- 1 de enero de 2020.
+- 1 de julio de 2020.
+- 1 de septiembre de 2021.
+E: MEPC.315(74), adoptada el 17-5-2019: aceptación tácita el 1-7-2020 y entrada en vigor el 1-1-2021.
+
+P: Según la regla 13.9 del Anexo II del MARPOL, introducida por la Resolución MEPC.315(74), el prelavado obligatorio de los flotantes persistentes de categoría Y se aplica, entre otras, en:
++ Las aguas occidentales de Europa, con España.
+- El mar Mediterráneo y sus accesos.
+- La zona del mar Rojo y el golfo de Adén.
+- La zona del Antártico al sur de 60° S.
+E: Regla 13.9: aguas noroccidentales de Europa, zona del mar Báltico, aguas occidentales de Europa (incluidas España y Portugal hasta el cabo de San Vicente) y mar de Noruega.
+
+P: Según la regla 13.7.1.4 del Anexo II del MARPOL, en las zonas de la regla 13.9, el residuo del prelavado de un flotante persistente de categoría Y se descarga:
++ A la instalación de recepción del puerto de desembarque.
+- En el mar, a más de 12 millas y con 25 m de profundidad.
+- A la instalación del siguiente puerto de escala.
+- En el mar, por el orificio sumergido y a 7 nudos.
+E: Regla 13.7.1.4.2 (MEPC.315(74)): la mezcla del prelavado va a la instalación de recepción del puerto de desembarque hasta que el tanque esté vacío.
+
+P: Según la regla 2 del Anexo II del MARPOL, salvo disposición expresa en contrario, el Anexo se aplica a:
++ Todos los buques autorizados a transportar sustancias nocivas líquidas a granel.
+- Todos los buques de arqueo bruto igual o superior a 150 que hagan viajes internacionales.
+- Los quimiqueros construidos a partir del 1 de enero de 2007 únicamente.
+- Todos los buques que transporten mercancías peligrosas en bultos o a granel.
+E: Regla 2.1. Si un buque NLS lleva carga del Anexo I, se aplican también las prescripciones de ese Anexo (regla 2.2).
+
+P: Según la regla 3 del Anexo II del MARPOL, no se aplican las prescripciones sobre descargas a la descarga en el mar de sustancias nocivas líquidas que:
++ Apruebe la Administración para combatir un suceso de contaminación concreto.
+- Autorice el capitán para acortar la limpieza de los tanques de carga en el puerto.
+- Se haga fuera de las zonas especiales y a más de 50 millas de la tierra más próxima.
+- Proceda de buques que naveguen con lastre separado en todos sus tanques de carga.
+E: Regla 3.1.3; también la necesaria para la seguridad del buque o salvar vidas y la debida a averías.
+
+P: Según la regla 3.1.2 del Anexo II del MARPOL, la descarga resultante de una avería no queda exceptuada si:
++ El propietario o el capitán actuaron con intención de causar daños o con temeridad.
+- El buque no había notificado la avería al Estado rector del puerto de destino previsto.
+- La avería se produjo a menos de 12 millas de la tierra más próxima y en aguas someras.
+- El inspector no refrendó la anotación en el Libro registro de carga.
+E: Regla 3.1.2.2 del Anexo II revisado.
+
+P: Según la regla 5.1 del Anexo II del MARPOL, la facultad de la Administración de admitir equivalentes no se extiende a:
++ Sustituir por métodos operacionales el proyecto y la construcción.
+- Admitir accesorios o aparatos tan eficaces como los prescritos por el Anexo.
+- Aprobar materiales distintos de los exigidos si son igual de eficaces.
+- Comunicar a la Organización los pormenores de los equivalentes admitidos.
+E: Regla 5.1: la Administración no puede admitir métodos operacionales como equivalentes a las características de proyecto y construcción prescritas.
+
+P: Según la regla 5.3 del Anexo II del MARPOL, la construcción y el equipo de los gaseros que cumplan las condiciones de esa regla se consideran equivalentes a lo prescrito en:
++ Las reglas 11 y 12.
+- Las reglas 13 y 14.
+- Las reglas 8 y 9.
+- Las reglas 15 y 16.
+E: Regla 5.3: entre otras condiciones, Certificado de aptitud del Código de gaseros, Certificado NLS limitado a sus sustancias, lastre separado y Manual aprobado.
+
+P: Según la regla 7 del Anexo II del MARPOL, los quimiqueros reconocidos y certificados con arreglo al Código CIQ o al Código CGrQ:
++ Se consideran conformes con las reglas 8, 9 y 10 del Anexo.
+- Necesitan además el Certificado NLS expedido por el Estado rector del puerto.
+- Quedan exentos de llevar el Libro registro de carga.
+- Pueden transportar sustancias de categoría Z y no de otras.
+E: Regla 7: el certificado del Código tiene la misma fuerza y reconocimiento que el expedido según la regla 9.
+
+P: Según la regla 8.1 del Anexo II del MARPOL, el reconocimiento intermedio se hace dentro de los tres meses anteriores o posteriores a:
++ La segunda o la tercera fecha de vencimiento anual del certificado.
+- La primera o la segunda fecha de vencimiento anual del certificado.
+- La tercera o la cuarta fecha de vencimiento anual del certificado.
+- Cada fecha de vencimiento anual del certificado.
+E: Regla 8.1.3: sustituye a uno de los reconocimientos anuales y se refrenda en el certificado.
+
+P: Según la regla 8.1 del Anexo II del MARPOL, el reconocimiento de renovación se hace a intervalos que fije la Administración sin exceder de:
++ 5 años, salvo los casos de la regla 10.
+- 4 años, salvo los casos de la regla 10.
+- 3 años, salvo los casos de la regla 10.
+- 2 años y medio, salvo los casos de la regla 10.
+E: Regla 8.1.2, salvo los casos de las reglas 10.2, 10.5, 10.6 y 10.7.
+
+P: Según la regla 8.1 del Anexo II del MARPOL, el reconocimiento que se hace tras una reparación importante o una renovación es el:
++ Adicional.
+- Anual.
+- Intermedio.
+- Inicial.
+E: Regla 8.1.5: reconocimiento adicional, general o parcial según las circunstancias.
+
+P: Según la regla 9 del Anexo II del MARPOL, el Certificado internacional de prevención de la contaminación para el transporte de sustancias nocivas líquidas a granel:
++ No se expedirá a buques con pabellón de un Estado que no sea Parte.
+- Se expedirá a cualquier buque que lo solicite al Estado rector del puerto.
+- Podrá expedirse a buques de Estados no Partes con reserva expresa.
+- Se expide a los quimiqueros construidos según el Código CIQ, no a otros buques.
+E: Regla 9.3.4 del Anexo II revisado.
+
+P: Según la regla 9.4 del Anexo II del MARPOL, el Certificado NLS se extenderá, como mínimo, en:
++ Español, francés o inglés.
+- Inglés únicamente.
+- La lengua del Estado de abanderamiento.
+- Inglés y francés.
+E: Regla 9.4: si se usa también el idioma oficial del Estado de abanderamiento, este prevalece en caso de controversia.
+
+P: Según la regla 10.1 del Anexo II del MARPOL, el período de validez del Certificado NLS lo fija:
++ La Administración, sin exceder de 5 años.
+- La Administración, sin exceder de 4 años.
+- La sociedad de clasificación, sin exceder de 5 años.
+- El Estado rector del puerto, sin exceder de 3 años.
+E: Regla 10.1 del Anexo II revisado.
+
+P: Según la regla 10.4 del Anexo II del MARPOL, si tras el reconocimiento de renovación no puede expedirse el nuevo certificado antes de la expiración, el existente puede refrendarse por un período que no exceda de:
++ 5 meses desde la expiración.
+- 3 meses desde la expiración.
+- 1 mes desde la expiración.
+- 6 meses desde la expiración.
+E: Regla 10.4 del Anexo II revisado.
+
+P: Según la regla 10.5 del Anexo II del MARPOL, la prórroga para que el buque pueda llegar al puerto en que vaya a ser reconocido no podrá exceder de:
++ 3 meses, solo para terminar el viaje.
+- 5 meses, para cualquier finalidad.
+- 1 mes, solo para terminar el viaje.
+- 6 meses, para cualquier finalidad.
+E: Regla 10.5. Para buques en viajes cortos, la prórroga de gracia es de un mes (regla 10.6).
+
+P: Según la regla 10.9 del Anexo II del MARPOL, el Certificado NLS deja de ser válido, entre otros casos:
++ Cuando el buque cambia al pabellón de otro Estado.
+- Cuando el buque cambia de propietario sin cambiar de pabellón.
+- Cuando el buque cambia de sociedad de clasificación.
+- Cuando el buque transporta una sustancia de categoría OS.
+E: Regla 10.9.3; también si no se hacen los reconocimientos en plazo o no se refrendan.
+
+P: Según la regla 11 del Anexo II del MARPOL, los quimiqueros construidos el 1 de julio de 1986 o posteriormente cumplirán:
++ El Código CIQ.
+- El Código CGrQ.
+- El Código CIG.
+- El Código IMDG.
+E: Regla 11.1.1. Los anteriores cumplen el Código CGrQ (regla 11.1.2 y 11.1.3).
+
+P: Según la regla 12.3 del Anexo II del MARPOL, en los buques construidos el 1 de enero de 2007 o posteriormente, cada tanque autorizado para X, Y o Z no retendrá en el tanque y sus tuberías una cantidad de residuos superior a:
++ 75 litros.
+- 100 litros.
+- 300 litros.
+- 900 litros.
+E: Regla 12.3; se comprueba con una prueba de rendimiento según el apéndice 5.
+
+P: Según la regla 12.2 del Anexo II del MARPOL, en los buques construidos entre el 1 de julio de 1986 y el 1 de enero de 2007, el residuo máximo por tanque autorizado para la categoría Z es de:
++ 300 litros.
+- 100 litros.
+- 75 litros.
+- 900 litros.
+E: Regla 12.2: 100 litros para X o Y y 300 litros para Z.
+
+P: Según la regla 12.1 del Anexo II del MARPOL, en los buques construidos antes del 1 de julio de 1986, el residuo máximo por tanque autorizado para las categorías X o Y es de:
++ 300 litros.
+- 900 litros.
+- 100 litros.
+- 75 litros.
+E: Regla 12.1: 300 litros para X o Y y 900 litros para Z.
+
+P: Según la regla 12.5 del Anexo II del MARPOL, las pruebas de rendimiento de las bombas:
++ Las aprueba la Administración y se hacen con agua.
+- Las aprueba el Estado rector del puerto y se hacen con la carga.
+- Las aprueba la sociedad de clasificación y se hacen con aceite.
+- Las aprueba el capitán y se hacen con agua de mar filtrada.
+E: Regla 12.5 del Anexo II revisado.
+
+P: Según la regla 12.7 del Anexo II del MARPOL, el orificio de descarga sumergido no es obligatorio para:
++ La categoría Z en buques construidos antes del 1 de enero de 2007.
+- La categoría Y en buques construidos antes del 1 de julio de 1986.
+- La categoría X en buques construidos antes del 1 de enero de 2007.
+- Todas las categorías en buques de arqueo bruto inferior a 500.
+E: Regla 12.7. La regla 12.6 exige el orificio sumergido a los buques autorizados para X, Y o Z.
+
+P: Según la regla 12.8 del Anexo II del MARPOL, el orificio de descarga sumergido se situará:
++ En la zona de la carga, cerca del pantoque.
+- En la popa, por debajo de la hélice.
+- En la proa, cerca de la perpendicular de proa.
+- En la cámara de máquinas, sobre el doble fondo.
+E: Regla 12.8: dentro de la zona de la carga, en las proximidades del pantoque, para evitar la reaspiración por las tomas de agua de mar.
+
+P: Según la regla 12.11 del Anexo II del MARPOL, en cuanto a los tanques de decantación:
++ No se exigen tanques dedicados y pueden usarse los tanques de carga.
+- Se exige un tanque dedicado por cada categoría de sustancia transportada.
+- Se exigen dos tanques dedicados en los buques construidos desde 2007.
+- Se exige un tanque dedicado con capacidad del 3 % de la carga.
+E: Regla 12.11 del Anexo II revisado.
+
+P: Según la regla 13.2.1 del Anexo II del MARPOL, cuando se permite la descarga en el mar de residuos X, Y o Z, el buque autopropulsado navegará en ruta a una velocidad mínima de:
++ 7 nudos.
+- 4 nudos.
+- 5 nudos.
+- 10 nudos.
+E: Regla 13.2.1.1: 7 nudos si es autopropulsado y 4 nudos si no lo es.
+
+P: Según la regla 13.2.1 del Anexo II del MARPOL, la descarga en el mar de residuos X, Y o Z, cuando está permitida, se hará a una distancia de la tierra más próxima y con una profundidad no inferiores a:
++ 12 millas y 25 metros.
+- 12 millas y 50 metros.
+- 3 millas y 25 metros.
+- 25 millas y 40 metros.
+E: Regla 13.2.1.3; además, por debajo de la flotación a través del orificio sumergido.
+
+P: Según la regla 13.2.3 del Anexo II del MARPOL, la Administración puede dispensar la distancia mínima de 12 millas para la descarga de residuos de:
++ La categoría Z, en viajes por aguas de su soberanía o jurisdicción.
+- La categoría X, en viajes por aguas de su soberanía o jurisdicción.
+- La categoría Y, en cualquier viaje si lo acepta el Estado rector del puerto.
+- Cualquier categoría, si el buque navega a más de 7 nudos.
+E: Regla 13.2.3. También en aguas de un Estado adyacente con acuerdo escrito entre los dos ribereños, comunicado a la Organización en 30 días.
+
+P: Según la regla 13.1.2 del Anexo II del MARPOL, antes de cualquier prelavado o descarga, el tanque:
++ Se vaciará al máximo según el Manual.
+- Se ventilará durante 24 horas con medios aprobados.
+- Lo inspeccionará la clasificadora.
+- Se lastrará con agua de mar.
+E: Regla 13.1.2 del Anexo II revisado.
+
+P: Según la regla 13.1.3 del Anexo II del MARPOL, el transporte de sustancias que no han sido categorizadas, evaluadas provisionalmente ni evaluadas:
++ Está prohibido, así como su consiguiente descarga en el mar.
+- Está permitido como categoría X con prelavado previo.
+- Está permitido con la autorización expresa del capitán.
+- Está permitido si los residuos se descargan en tierra.
+E: Regla 13.1.3 del Anexo II revisado.
+
+P: Según la regla 13.3 del Anexo II del MARPOL, el agua introducida en un tanque tras eliminar los residuos por un procedimiento de ventilación aprobado:
++ Se considera limpia y no está sujeta al Anexo.
+- Debe descargarse a una instalación de recepción.
+- Se trata como residuo de la categoría anterior.
+- Se descarga dentro de las zonas especiales.
+E: Regla 13.3; los procedimientos de ventilación se ajustan al apéndice 7.
+
+P: Según la regla 13.4 del Anexo II del MARPOL, la exención del prelavado la concede, a petición del capitán:
++ El Gobierno de la Parte receptora.
+- La Administración del buque.
+- La sociedad de clasificación.
+- La Organización Marítima Internacional.
+E: Regla 13.4. La regla 16.7 limita la exención a buques en viajes a puertos o terminales de otras Partes.
+
+P: Según la regla 13.4 del Anexo II del MARPOL, puede concederse la exención del prelavado cuando el tanque desembarcado:
++ Se recarga con la misma sustancia u otra compatible sin lavar ni lastrar.
+- Va a navegar en lastre separado hasta el siguiente puerto de la misma Parte.
+- Ha llevado una sustancia de alta viscosidad de la categoría Y.
+- Ha llevado una sustancia de categoría X en concentración inferior al 1 %.
+E: Regla 13.4.1; también si no se lava ni lastra en el mar y se prelava en otro puerto con recepción confirmada por escrito, o si los residuos se eliminan por ventilación.
+
+P: Según la regla 13.5.2 del Anexo II del MARPOL, en los aditivos de limpieza añadidos al agua de lavado no se usarán componentes de la categoría X, salvo los fácilmente biodegradables en concentración total inferior al:
++ 10 % del aditivo.
+- 1 % del aditivo.
+- 5 % del aditivo.
+- 25 % del aditivo.
+E: Regla 13.5.2 del Anexo II revisado.
+
+P: Según la regla 13.6.1 del Anexo II del MARPOL, el tanque del que se ha desembarcado una sustancia de categoría X se prelavará:
++ Antes de que el buque salga del puerto de desembarque.
+- Antes de que el buque llegue al siguiente puerto de carga.
+- En el mar, a más de 12 millas de la tierra más próxima.
+- Dentro de las 24 horas siguientes al desembarque.
+E: Regla 13.6.1.1 del Anexo II revisado.
+
+P: Según la regla 13.6.1 del Anexo II del MARPOL, los residuos del prelavado de una sustancia de categoría X se descargan a la instalación de recepción hasta que su concentración en el efluente sea igual o inferior al:
++ 0,1 % en peso.
+- 1 % en peso.
+- 0,01 % en peso.
+- 0,5 % en peso.
+E: Regla 13.6.1.1: según los análisis de muestras tomadas por el inspector; después se sigue descargando a tierra hasta vaciar el tanque.
+
+P: Según las reglas 13.6.1 y 16.4 del Anexo II del MARPOL, el prelavado del tanque que ha transportado una sustancia de categoría X:
++ Se anota en el Libro registro de carga y lo refrenda el inspector.
+- Se anota en el Diario de navegación y lo firma el primer oficial del buque.
+- Se comunica a la Administración sin necesidad de anotarlo en el Libro.
+- Se anota en la parte II del Libro registro de hidrocarburos del buque.
+E: Reglas 13.6.1.1 y 16.4: las anotaciones de estas operaciones las refrenda el inspector nombrado o autorizado por el Gobierno.
+
+P: Según la regla 13.7.1 del Anexo II del MARPOL, si el desembarque de una sustancia de categoría Y o Z no se hace conforme al Manual:
++ Se prelava antes de salir, salvo medidas alternativas aceptadas por el inspector.
+- El buque no podrá volver a cargar esa sustancia hasta que pase un nuevo reconocimiento.
+- Se descargan los residuos en el mar a más de 25 millas de la tierra más próxima.
+- Se reclasifica la sustancia como de categoría X a efectos de su descarga.
+E: Regla 13.7.1.2; los residuos del prelavado van a la instalación de recepción del puerto de desembarque o de otro puerto confirmado por escrito.
+
+P: Según la regla 13.7.2.2 del Anexo II del MARPOL, el lastre de un tanque lavado de modo que contenga menos de 1 ppm de la sustancia anterior puede descargarse:
++ Sin limitar régimen ni velocidad, a 12 millas y 25 m de fondo.
+- En cualquier lugar, incluido el puerto, sin otra condición.
+- En la instalación de recepción del puerto de desembarque.
+- A 3 millas de la costa, por encima de la flotación y en ruta.
+E: Regla 13.7.2.2 del Anexo II revisado.
+
+P: Según la regla 13.8 del Anexo II del MARPOL, en la zona del Antártico, situada al sur del paralelo 60° S:
++ Se prohíbe toda descarga de esas sustancias o de sus mezclas.
+- Se permite la descarga de la categoría Z a más de 12 millas de los hielos.
+- Se permite la descarga de las categorías Y y Z con prelavado previo.
+- Se prohíbe la descarga de la categoría X y no de las demás.
+E: Regla 13.8 del Anexo II revisado.
+
+P: Según la regla 14.1 del Anexo II del MARPOL, deberá llevar a bordo un Manual de procedimientos y medios aprobado por la Administración:
++ Todo buque autorizado a transportar sustancias de las categorías X, Y o Z.
+- Todo buque de arqueo bruto igual o superior a 150 autorizado a transportar X.
+- Los quimiqueros construidos a partir del 1 de enero de 2007.
+- Todo buque autorizado a transportar sustancias de las categorías X o Y.
+E: Regla 14.1: con el formato normalizado del apéndice 4.
+
+P: Según la regla 14.1 del Anexo II del MARPOL, si el idioma del Manual de un buque en viajes internacionales no es el español, el francés o el inglés:
++ El texto incluirá una traducción a uno de esos idiomas.
+- El Manual se sustituirá por el modelo oficial en inglés.
+- La Administración expedirá una dispensa de traducción.
+- El capitán deberá acreditar el dominio de ese idioma.
+E: Regla 14.1 del Anexo II revisado.
+
+P: Según la regla 14.2 del Anexo II del MARPOL, la finalidad principal del Manual de procedimientos y medios es indicar a los oficiales del buque:
++ Los medios y procedimientos de carga, limpieza, residuos y lastrado.
+- Los procedimientos de notificación de sucesos de contaminación al ribereño.
+- Las autoridades a las que avisar en caso de derrame de carga.
+- Las condiciones de estabilidad del buque en las distintas fases de carga.
+E: Regla 14.2: medios físicos y procedimientos de manipulación de la carga, limpieza de tanques, manipulación de residuos y lastrado y deslastrado de tanques de carga. La notificación es objeto del plan de emergencia (regla 17).
+
+P: Según la regla 15.4 del Anexo II del MARPOL, cada página del Libro registro de carga la firmará:
++ El capitán.
+- El jefe de máquinas.
+- El inspector del puerto.
+- El oficial de guardia.
+E: Regla 15.4: cada anotación la firma el oficial u oficiales a cargo de la operación y cada página el capitán.
+
+P: Según la regla 15.5 del Anexo II del MARPOL, el Libro registro de carga se conservará a bordo durante un período, contado desde la última anotación, de:
++ 3 años desde la última anotación.
+- 2 años desde la última anotación.
+- 5 años desde la última anotación.
+- 1 año desde la última anotación.
+E: Regla 15.5; salvo en los buques sin dotación remolcados, se conserva a bordo.
+
+P: Según la regla 15.3 del Anexo II del MARPOL, en caso de descarga accidental de una sustancia nociva líquida:
++ Se anota en el Libro registro de carga, indicando sus circunstancias y causas.
+- Basta con comunicarla al Estado rector del siguiente puerto de escala.
+- Se anota en el Diario de navegación del buque, con su posición.
+- Se anota en el Libro registro de carga si supera los 100 litros vertidos.
+E: Regla 15.3: también las descargas hechas al amparo de la regla 3.
+
+P: Según la regla 15.6 del Anexo II del MARPOL, la copia de una anotación del Libro registro de carga certificada por el capitán:
++ Es admisible como prueba en cualquier procedimiento judicial.
+- Tiene un valor meramente informativo para la autoridad del puerto.
+- Necesita además el refrendo de la sociedad de clasificación del buque.
+- Vale ante los tribunales del Estado de abanderamiento, no ante otros.
+E: Regla 15.6: la inspección y la copia se harán con la mayor rapidez y sin demoras innecesarias.
+
+P: Según la regla 16.7 del Anexo II del MARPOL, la exención del prelavado solo puede concederla el Gobierno receptor a buques que:
++ Hagan viajes a puertos o terminales bajo jurisdicción de otras Partes.
+- Hagan viajes entre puertos o terminales de su propio Estado de abanderamiento.
+- Naveguen con lastre separado en todos los tanques de carga del buque.
+- Tengan un arqueo bruto inferior a 150 y hagan viajes nacionales.
+E: Regla 16.7; la anotación correspondiente en el Libro registro de carga la refrenda el inspector.
+
+P: Según la regla 17.1 del Anexo II del MARPOL, deberá llevar un plan de emergencia de a bordo contra la contaminación del mar por sustancias nocivas líquidas todo buque autorizado a transportarlas a granel de arqueo bruto:
++ Igual o superior a 150.
+- Igual o superior a 400.
+- Igual o superior a 500.
+- Igual o superior a 300.
+E: Regla 17.1: aprobado por la Administración y basado en las directrices de la Organización.
+
+P: Según la regla 17.3 del Anexo II del MARPOL, si al buque también se le aplica la regla 37 del Anexo I, el plan de emergencia para sustancias nocivas líquidas:
++ Podrá combinarse con el plan de emergencia contra la contaminación por hidrocarburos.
+- Deberá mantenerse separado del plan de emergencia contra la contaminación por hidrocarburos.
+- Sustituirá al plan de emergencia contra la contaminación por hidrocarburos.
+- Quedará dispensado por la Administración del Estado de abanderamiento.
+E: Regla 17.3: en ese caso se titula «Plan de emergencia de a bordo contra la contaminación del mar».
+
+P: Según la regla 17.2 del Anexo II del MARPOL, el plan de emergencia de a bordo para sustancias nocivas líquidas contendrá, como contenido obligatorio:
++ La lista de autoridades o personas a las que avisar en caso de suceso.
+- Las condiciones de estabilidad del buque en cada una de las fases de la carga.
+- El programa de los reconocimientos anuales e intermedios del buque.
+- Los procedimientos de ventilación de los residuos de carga de los tanques.
+E: Regla 17.2: notificación, lista de autoridades, medidas inmediatas a bordo y coordinación con las autoridades nacionales y locales.
+
+P: Según la regla 18.1 del Anexo II del MARPOL, los Gobiernos de las Partes se comprometen a que los puertos y terminales de manipulación de carga tengan instalaciones de recepción adecuadas:
++ Sin causar demoras innecesarias a los buques que las utilicen.
+- Gratuitas para los buques de su propio pabellón.
+- Destinadas a los residuos de la categoría X.
+- Gestionadas directamente por la Autoridad Portuaria.
+E: Regla 18.1.1 del Anexo II revisado.
