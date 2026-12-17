@@ -234,6 +234,59 @@ def aplicar_estilos():
         .barra-relleno {{ height: 100%; border-radius: 6px; }}
         .epigrafe {{ color: #475569; font-size: .95rem; border-left: 3px solid #b8892d; padding-left: .8rem; margin: .3rem 0 1rem; }}
         .nuevo {{ background: #dc2626; color: white; border-radius: 6px; padding: 1px 7px; font-size: .75rem; font-weight: 700; }}
+        /* ---------- portada (estilo editorial, azul y ocre) ---------- */
+        .aviso-portada {{ background: #f6efe0; border: 1px solid #ead9b5; border-radius: 10px; padding: .7rem 1.1rem;
+                          display: flex; gap: .9rem; flex-wrap: wrap; align-items: baseline; margin-bottom: 1.6rem; }}
+        .aviso-portada b {{ color: #0b2e59; font-size: 1.05rem; letter-spacing: -.01em; }}
+        .aviso-portada span {{ color: #8a6a26; font-weight: 600; font-size: .92rem; }}
+        .ante {{ font-weight: 700; font-size: .76rem; letter-spacing: .16em; text-transform: uppercase; color: #b8892d; margin-top: .4rem; }}
+        .hero-titulo {{ font-weight: 800; font-size: clamp(1.9rem, 3.3vw, 3.05rem); line-height: 1.05; letter-spacing: -.035em;
+                        color: #0b2e59; margin: .55rem 0 .7rem; }}
+        .hero-titulo span {{ display: block; white-space: nowrap; }}
+        .hero-sub {{ font-weight: 700; font-size: 1.4rem; color: #b8892d; letter-spacing: -.01em; margin-bottom: .6rem; }}
+        .hero-lead {{ font-size: 1.08rem; line-height: 1.55; color: #5b6474; max-width: 560px; }}
+        .st-key-hero, .st-key-cierre {{ margin-bottom: 1.2rem; }}
+        .st-key-hero button, .st-key-cierre button {{ border-radius: 999px !important; font-weight: 600; }}
+        .st-key-hero img {{ border-radius: 14px; box-shadow: 0 18px 40px -18px rgba(11,46,89,.45); }}
+        .franja-cifras {{ display: grid; grid-template-columns: repeat(4, 1fr); background: rgba(11,46,89,.06);
+                          border: 1px solid rgba(11,46,89,.08); border-radius: 14px; padding: 1.6rem 1.8rem; margin: .6rem 0 2.6rem; }}
+        .franja-cifras div + div {{ border-left: 1px solid rgba(11,46,89,.12); padding-left: 1.6rem; }}
+        .franja-cifras b {{ display: block; font-size: 2.4rem; font-weight: 800; letter-spacing: -.03em; line-height: 1; color: #0b2e59; }}
+        .franja-cifras span {{ display: block; margin-top: .45rem; font-weight: 600; font-size: .74rem; letter-spacing: .12em;
+                               text-transform: uppercase; color: #b8892d; }}
+        .seccion {{ font-weight: 800; font-size: 1.85rem; letter-spacing: -.025em; line-height: 1.15; color: #0b2e59; margin: .35rem 0 1.1rem; }}
+        .acceso svg {{ width: 28px; height: 28px; stroke: #0b2e59; fill: none; stroke-width: 1.5; }}
+        .acceso .t {{ font-weight: 800; font-size: 1.3rem; letter-spacing: -.02em; color: #0b2e59;
+                      line-height: 1.15; margin: .7rem 0 .45rem; }}
+        .acceso p {{ font-size: .9rem; line-height: 1.5; color: #5b6474; min-height: 6em; margin: 0; }}
+        [class*="st-key-acceso_"] {{ border-radius: 14px !important; }}
+        [class*="st-key-acceso_"] a p {{ color: #b8892d !important; font-weight: 600; }}
+        .pasos {{ display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #e3e7ee; margin-bottom: 2.4rem; }}
+        .pasos div {{ padding: 1.1rem 1.2rem 0 0; }}
+        .pasos i {{ font-style: normal; font-weight: 800; font-size: .8rem; letter-spacing: .1em; color: #b8892d; }}
+        .pasos b {{ display: block; color: #0b2e59; font-size: 1.08rem; margin: .35rem 0 .3rem; }}
+        .pasos p {{ font-size: .9rem; color: #5b6474; line-height: 1.5; margin: 0; }}
+        .bloque-estado h4 {{ font-family: inherit !important; font-weight: 700 !important; font-size: 1rem; color: #0b2e59; margin: 0 0 .6rem; padding: 0; }}
+        .fila-estado {{ display: flex; align-items: center; gap: .8rem; font-size: .88rem; margin: .5rem 0; }}
+        .fila-estado .l {{ width: 6.2rem; color: #5b6474; }}
+        .fila-estado .b {{ flex: 1; height: 6px; background: #e3e7ee; border-radius: 3px; overflow: hidden; }}
+        .fila-estado .b i {{ display: block; height: 100%; border-radius: 3px; }}
+        .fila-estado .v {{ width: 4rem; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }}
+        .st-key-cierre {{ background: rgba(11,46,89,.06); border: 1px solid rgba(11,46,89,.08); border-radius: 14px;
+                          padding: 1.6rem 1.8rem; margin-top: 2rem; }}
+        .autor {{ background: #fff; border: 1px solid #e3e7ee; border-radius: 12px; padding: .8rem; margin-top: .6rem; }}
+        .autor .cab {{ display: flex; gap: .7rem; align-items: center; }}
+        .autor img {{ width: 64px; height: 64px; border-radius: 10px; background: #cfe0f2; padding: 3px; image-rendering: pixelated; }}
+        .autor small {{ font-weight: 700; font-size: .62rem; letter-spacing: .12em; text-transform: uppercase; color: #b8892d; display: block; }}
+        .autor b {{ color: #0b2e59; font-size: .92rem; }}
+        .autor p {{ font-size: .78rem; line-height: 1.5; color: #5b6474; margin: .6rem 0 0; }}
+        .autor a {{ color: #b8892d; font-weight: 600; text-decoration: none; }}
+        @media (max-width: 900px) {{
+            .franja-cifras {{ grid-template-columns: repeat(2, 1fr); row-gap: 1.2rem; }}
+            .franja-cifras div:nth-child(3) {{ border-left: none; padding-left: 0; }}
+            .pasos {{ grid-template-columns: repeat(2, 1fr); }}
+            .hero-titulo span {{ white-space: normal; }}
+        }}
         @media (max-width: 640px) {{
             .block-container {{ padding-left: .8rem; padding-right: .8rem; padding-top: 3.5rem; }}
             h1 {{ font-size: 1.6rem !important; }}
@@ -265,6 +318,30 @@ def barra_progreso(valor, texto=""):
         f'<div class="barra-prog"><div class="barra-txt">{_html.escape(texto)}</div>'
         f'<div class="barra-fondo"><div class="barra-relleno" style="width:{v * 100:.1f}%;background:{_color_semaforo(v)}">'
         f'</div></div></div>',
+        unsafe_allow_html=True,
+    )
+
+
+@st.cache_resource
+def _autor_b64():
+    ruta = BASE_DIR / "assets" / "autor.svg"
+    return base64.b64encode(ruta.read_bytes()).decode("ascii") if ruta.exists() else ""
+
+
+def renderizar_autor():
+    """Tarjeta del autor al pie de la barra lateral. El correo vive en los secretos (CONTACTO_EMAIL), nunca en el repo."""
+    import html as _html
+    try:
+        correo = str(st.secrets.get("CONTACTO_EMAIL", "")).strip()
+    except Exception:
+        correo = ""
+    frase = "mándame un e-mail para decirme que me odias"
+    enlace = (f'<a href="mailto:{_html.escape(correo)}?subject=Marina%20Civil%202027">{frase}</a>' if correo else frase)
+    img = f'<img src="data:image/svg+xml;base64,{_autor_b64()}" alt="Avatar del autor">' if _autor_b64() else ""
+    st.markdown(
+        f'<div class="autor"><div class="cab">{img}<div><small>Autor</small><b>Uri Ros</b></div></div>'
+        "<p>Gracias por pasarte. He montado esto tema a tema, comprobando cada norma en el BOE, para que estudiar "
+        f"te cueste un poco menos. Si te sirve, ya ha merecido la pena. Y si un tema se te atraganta, {enlace} 😄</p></div>",
         unsafe_allow_html=True,
     )
 
