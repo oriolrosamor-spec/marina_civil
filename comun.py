@@ -255,7 +255,10 @@ def aplicar_estilos():
         .franja-cifras span {{ display: block; margin-top: .45rem; font-weight: 600; font-size: .74rem; letter-spacing: .12em;
                                text-transform: uppercase; color: #b8892d; }}
         .seccion {{ font-weight: 800; font-size: 1.85rem; letter-spacing: -.025em; line-height: 1.15; color: #0b2e59; margin: .35rem 0 1.1rem; }}
-        .acceso svg {{ width: 28px; height: 28px; stroke: #0b2e59; fill: none; stroke-width: 1.5; }}
+        .acceso .icono {{ display: inline-flex; width: 46px; height: 46px; border-radius: 12px; background: #eef2f7; align-items: center; justify-content: center; }}
+        .acceso svg {{ width: 26px; height: 26px; stroke: #0b2e59; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }}
+        .acceso svg .oro {{ fill: #b8892d; stroke: #b8892d; }}
+        .gratis {{ display: inline-block; margin-left: .6rem; background: #b8892d; color: #fff; border-radius: 999px; padding: .12rem .6rem; letter-spacing: .08em; vertical-align: 1px; }}
         .acceso .t {{ font-weight: 800; font-size: 1.3rem; letter-spacing: -.02em; color: #0b2e59;
                       line-height: 1.15; margin: .7rem 0 .45rem; }}
         .acceso p {{ font-size: .9rem; line-height: 1.5; color: #5b6474; min-height: 6em; margin: 0; }}
@@ -280,6 +283,13 @@ def aplicar_estilos():
         .autor small {{ font-weight: 700; font-size: .62rem; letter-spacing: .12em; text-transform: uppercase; color: #b8892d; display: block; }}
         .autor b {{ color: #0b2e59; font-size: .92rem; }}
         .autor p {{ font-size: .78rem; line-height: 1.5; color: #5b6474; margin: .6rem 0 0; }}
+        .st-key-cafe {{ margin-top: .5rem; }}
+        .st-key-cafe a {{ background: #b8892d !important; border-color: #b8892d !important; color: #fff !important;
+                             border-radius: 999px !important; font-weight: 600; }}
+        .st-key-cafe a:hover {{ background: #a07624 !important; }}
+        .st-key-cafe a p {{ color: #fff !important; }}
+        .autor .gratis-nota {{ border-top: 1px solid #e3e7ee; padding-top: .55rem; }}
+        .autor .gratis-nota b {{ color: #b8892d; font-size: .78rem; }}
         .autor a {{ color: #b8892d; font-weight: 600; text-decoration: none; }}
         @media (max-width: 900px) {{
             .franja-cifras {{ grid-template-columns: repeat(2, 1fr); row-gap: 1.2rem; }}
@@ -341,7 +351,8 @@ def renderizar_autor():
     st.markdown(
         f'<div class="autor"><div class="cab">{img}<div><small>Autor</small><b>Uri Ros</b></div></div>'
         "<p>Gracias por pasarte. He montado esto tema a tema, comprobando cada norma en el BOE, para que estudiar "
-        f"te cueste un poco menos. Si te sirve, ya ha merecido la pena. Y si un tema se te atraganta, {enlace} 😄</p></div>",
+        f"te cueste un poco menos. Si te sirve, ya ha merecido la pena. Y si un tema se te atraganta, {enlace} 😄</p>"
+        "<p class=\"gratis-nota\"><b>Todo es gratis.</b> Si quieres invitarme a un café, te lo agradezco: el internet no se paga solo ☕</p></div>",
         unsafe_allow_html=True,
     )
 
