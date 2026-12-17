@@ -1,0 +1,410 @@
+# E078 · Convenio MARPOL. Anexo V (basuras de los buques). Directrices para la implantación del Anexo V (MEPC.295(71))
+# Fuentes: Anexo V revisado, MEPC.201(62); MEPC.277(70); MEPC.360(79); Directrices de 2017, MEPC.295(71) (índice de resoluciones de la OMI).
+# Estilo examen: se cita la norma y la regla en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: desechos de alimentos desmenuzados (2017 y 2026), Libro registro de basuras (2018), artes de pesca como basura (2020), categoría de los cadáveres de animales (2021 y 2022), pérdida de artes de pesca (2024), zonas especiales (2025) y plan de gestión de basuras (2026).
+
+P: Según la regla 1.9 del Anexo V del MARPOL, no tienen la consideración de basuras:
++ El pescado fresco y sus partes procedentes de la pesca hecha durante el viaje.
+- Los cadáveres de animales transportados como carga y muertos durante el viaje.
+- Las artes de pesca eliminadas por el buque durante sus operaciones.
+- Los residuos de carga que quedan en las bodegas tras la descarga.
+E: Regla 1.9: tampoco el pescado de actividades de acuicultura transportado a la instalación o desde ella a tierra.
+
+P: Según la regla 1.9 del Anexo V del MARPOL, las artes de pesca eliminadas por el buque:
++ Son basuras a efectos del Anexo V del MARPOL.
+- Son residuos de carga, no basuras.
+- Se rigen por el Anexo I del Convenio.
+- Quedan fuera del Convenio MARPOL.
+E: Regla 1.9: las basuras incluyen expresamente las artes de pesca.
+
+P: Según la regla 1.1 del Anexo V del MARPOL, son «cadáveres de animales» los cuerpos de animales:
++ Llevados como carga que mueren o se sacrifican en el viaje.
+- Capturados durante la pesca y no aprovechados por el buque.
+- Encontrados en el mar y subidos a bordo por la tripulación.
+- Destinados a la alimentación de la tripulación y los pasajeros.
+E: Regla 1.1 del Anexo V revisado.
+
+P: Según la regla 1.2 del Anexo V del MARPOL, los «residuos de carga» no incluyen:
++ El polvo que queda en cubierta tras barrer.
+- Los excedentes y derrames producidos durante la carga.
+- Los restos de carga arrastrados en el agua de lavado.
+- Los restos de carga que quedan húmedos en las bodegas.
+E: Regla 1.2: tampoco el polvo de las superficies exteriores del buque.
+
+P: Según la regla 1.4 del Anexo V del MARPOL, los «desechos domésticos» son los generados en los espacios de alojamiento, y no incluyen:
++ Las aguas grises.
+- Los envases de cartón.
+- Los trapos y papeles.
+- Los restos de vidrio.
+E: Regla 1.4 del Anexo V revisado.
+
+P: Según la regla 1.3 del Anexo V del MARPOL, el «aceite de cocina» no incluye:
++ Los alimentos cocinados con él.
+- La grasa animal usada para cocinar.
+- El aceite comestible aún sin usar.
+- El aceite vegetal de las freidoras.
+E: Regla 1.3 del Anexo V revisado.
+
+P: Según la regla 1.14 del Anexo V del MARPOL, es zona especial a efectos de ese Anexo:
++ La región del Gran Caribe.
+- El golfo de Adén.
+- La zona de Omán del mar Arábigo.
+- Las aguas meridionales de Sudáfrica.
+E: Regla 1.14: Mediterráneo, Báltico, mar Negro, mar Rojo, zona de los Golfos, mar del Norte, Antártico y Gran Caribe. Las otras tres son zonas especiales del Anexo I.
+
+P: Según la regla 2 del Anexo V del MARPOL, salvo disposición expresa en contrario, sus disposiciones se aplican a:
++ Todos los buques, sin límite de tamaño.
+- Los buques de 400 de arqueo o más.
+- Los buques de pasaje de más de 12.
+- Los buques de 12 m de eslora o más.
+E: Regla 2 del Anexo V revisado.
+
+P: Según la regla 3.1 del Anexo V del MARPOL, la descarga en el mar de basuras:
++ Está prohibida, salvo lo previsto en las reglas 4, 5, 6 y 7.
+- Está permitida a más de 12 millas de la tierra más próxima.
+- Está permitida si el buque navega en ruta a 4 nudos o más.
+- Está prohibida dentro de las zonas especiales y permitida fuera.
+E: Regla 3.1: prohibición general con excepciones tasadas.
+
+P: Según la regla 3.2 del Anexo V del MARPOL, la descarga en el mar de las cenizas de productos plásticos incinerados:
++ Está prohibida, salvo lo previsto en la regla 7.
+- Está permitida a más de 12 millas de la tierra más próxima.
+- Está permitida fuera de las zonas especiales.
+- Está permitida si se mezclan con desechos de alimentos.
+E: Regla 3.2: prohibición de todos los plásticos, incluidos cabos y redes sintéticos, bolsas de basura de plástico y cenizas de productos plásticos.
+
+P: Según la regla 3.3 del Anexo V del MARPOL, la descarga en el mar del aceite de cocina:
++ Está prohibida, salvo lo previsto en la regla 7.
+- Está permitida a más de 12 millas de tierra.
+- Está permitida mezclada con desechos de alimentos.
+- Está permitida fuera de las zonas especiales.
+E: Regla 3.3 del Anexo V revisado.
+
+P: Según la regla 4.1 del Anexo V del MARPOL, fuera de las zonas especiales, los desechos de alimentos desmenuzados o triturados deben poder pasar por una criba con aberturas no superiores a:
++ 25 mm.
+- 10 mm.
+- 50 mm.
+- 15 mm.
+E: Regla 4.1.1 del Anexo V revisado.
+
+P: Según la regla 4.1 del Anexo V del MARPOL, fuera de las zonas especiales, los desechos de alimentos desmenuzados o triturados pueden descargarse en ruta a una distancia mínima de la tierra más próxima de:
++ 3 millas, lo más lejos posible.
+- 12 millas, lo más lejos posible.
+- 25 millas, lo más lejos posible.
+- 6 millas, lo más lejos posible.
+E: Regla 4.1.1: 3 millas los desmenuzados; 12 millas los no tratados (regla 4.1.2).
+
+P: Según la regla 4.1.2 del Anexo V del MARPOL, fuera de las zonas especiales, los desechos de alimentos no desmenuzados ni triturados pueden descargarse en ruta a una distancia mínima de la tierra más próxima de:
++ 12 millas.
+- 3 millas.
+- 25 millas.
+- 50 millas.
+E: Regla 4.1.2 del Anexo V revisado.
+
+P: Según la regla 4.1.3 del Anexo V del MARPOL, fuera de las zonas especiales, los residuos de carga no recuperables por los métodos corrientes de descarga pueden descargarse a 12 millas o más de la tierra más próxima si:
++ No contienen sustancias perjudiciales.
+- Han sido previamente desmenuzados o triturados.
+- Se anotan en la parte I del Libro registro de basuras.
+- Proceden de cargas sólidas a granel de la categoría K.
+E: Regla 4.1.3: no contendrán sustancias clasificadas como perjudiciales para el medio marino, según las directrices de la OMI.
+
+P: Según la regla 4.1.4 del Anexo V del MARPOL, fuera de las zonas especiales, los cadáveres de animales se descargarán:
++ Lo más lejos posible de la tierra, según las directrices de la OMI.
+- A 12 millas de la tierra más próxima, una vez desmenuzados.
+- A 3 millas de la tierra más próxima, con el buque en ruta.
+- En una instalación de recepción del puerto de destino.
+E: Regla 4.1.4. Las Directrices de 2017 recomiendan más de 100 millas y la mayor profundidad posible (párrafo 2.12.5).
+
+P: Según el párrafo 2.12.5 de las Directrices de 2017 para la implantación del Anexo V (MEPC.295(71)), se recomienda que la descarga en el mar de cadáveres de animales se haga a una distancia de la tierra más próxima superior a:
++ 100 millas.
+- 12 millas.
+- 50 millas.
+- 200 millas.
+E: Párrafo 2.12.5 de la MEPC.295(71): más de 100 millas y con la mayor profundidad posible, en ruta y fuera de zonas especiales y aguas árticas.
+
+P: Según la regla 4.3 del Anexo V del MARPOL, cuando las basuras están mezcladas o contaminadas con otras sustancias de descarga prohibida o con distintos requisitos:
++ Se aplican los requisitos más rigurosos.
+- Se aplican los requisitos de la basura principal.
+- Se aplican los requisitos menos rigurosos.
+- La descarga queda a criterio del capitán.
+E: Regla 4.3; la regla 6.4 dispone lo mismo dentro de las zonas especiales.
+
+P: Según la regla 4.2 del Anexo V del MARPOL, los agentes de limpieza o aditivos del agua de lavado de bodegas, cubiertas y superficies exteriores pueden descargarse en el mar:
++ Si no son perjudiciales para el medio marino.
+- A más de 25 millas de la tierra más próxima.
+- Si se anotan en el Libro registro de carga.
+- Si contienen menos del 10 % de detergente.
+E: Regla 4.2, teniendo en cuenta las directrices de la OMI.
+
+P: Según la regla 5.1 del Anexo V del MARPOL, se prohíbe toda descarga de basuras desde los buques que estén junto a una plataforma fija o flotante o a una distancia de ella inferior a:
++ 500 m.
+- 1 000 m.
+- 250 m.
+- 3 millas.
+E: Regla 5.1 del Anexo V revisado.
+
+P: Según la regla 5.2 del Anexo V del MARPOL, desde las plataformas fijas o flotantes situadas a más de 12 millas de tierra se pueden descargar en el mar:
++ Desechos de alimentos desmenuzados.
+- Desechos domésticos compactados.
+- Cenizas del incinerador sin restos de plástico.
+- Residuos de carga no perjudiciales.
+E: Regla 5.2: deben pasar por una criba de 25 mm.
+
+P: Según la regla 6.1 del Anexo V del MARPOL, dentro de las zonas especiales los desechos de alimentos desmenuzados o triturados pueden descargarse en ruta a una distancia mínima de la tierra o de la plataforma de hielo más próximas de:
++ 12 millas.
+- 3 millas.
+- 25 millas.
+- 6 millas.
+E: Regla 6.1.1: además, no estarán contaminados por otras basuras.
+
+P: Según la regla 6.1.1 del Anexo V del MARPOL, en la zona del Antártico no se permite la descarga de productos avícolas introducidos, incluidas las aves de corral y sus partes:
++ Salvo que se hayan esterilizado.
+- Salvo que se hayan desmenuzado.
+- Salvo que se descarguen a 12 millas.
+- Salvo autorización del Estado de abanderamiento.
+E: Regla 6.1.1 del Anexo V revisado.
+
+P: Según la regla 6.1.2 del Anexo V del MARPOL, dentro de una zona especial puede descargarse el agua de lavado de bodegas con residuos de carga no recuperables cuando, entre otras condiciones:
++ Los puertos de salida y destino están en la zona y el buque no sale de ella.
+- El buque navega a más de 12 millas de la costa y a una velocidad de 7 nudos.
+- El capitán lo autoriza y lo anota en la parte I del Libro registro de basuras.
+- Los residuos están clasificados como perjudiciales y han sido desmenuzados.
+E: Regla 6.1.2: además, no contienen sustancias perjudiciales, no hay instalaciones adecuadas en esos puertos y la descarga se hace a 12 millas o más.
+
+P: Según la regla 6.3 del Anexo V del MARPOL, cada Parte garantizará que los buques de su pabellón, antes de entrar en la zona del Antártico:
++ Pueden retener a bordo todas las basuras mientras operan en ella.
+- Llevan un incinerador aprobado para eliminar todas sus basuras.
+- Han descargado todas sus basuras en el último puerto de escala.
+- Llevan un desmenuzador para tratar los desechos de alimentos.
+E: Regla 6.3.2: además, deben tener acuerdos para descargarlas en una instalación de recepción al salir de la zona.
+
+P: Según la regla 7.1 del Anexo V del MARPOL, las reglas sobre descargas no se aplican a la pérdida accidental de artes de pesca:
++ Si se tomaron precauciones razonables.
+- Si el buque es de eslora inferior a 12 metros.
+- Si se produce fuera de las zonas especiales.
+- Si las artes no son de materiales plásticos.
+E: Regla 7.1.3; tampoco a la descarga de artes de pesca para proteger el medio marino o por la seguridad del buque o su tripulación (regla 7.1.4).
+
+P: Según la regla 7.2 del Anexo V del MARPOL, el requisito de navegar en ruta no se aplica a la descarga de desechos de alimentos cuando:
++ Retenerlos supone un riesgo inminente para la salud.
+- El buque está fondeado fuera de las zonas especiales.
+- El buque carece de desmenuzador o triturador a bordo.
+- Se descargan a más de 12 millas de tierra.
+E: Regla 7.2.1 del Anexo V revisado.
+
+P: Según la regla 7.1.2 del Anexo V del MARPOL, la pérdida accidental de basuras por avería del buque o de su equipo queda exceptuada si se tomaron precauciones razonables:
++ Antes y después de la avería.
+- Después de la avería, para reducir la pérdida.
+- Antes de zarpar, al estibar las basuras.
+- Durante la guardia de navegación.
+E: Regla 7.1.2 del Anexo V revisado.
+
+P: Según la regla 8.2 del Anexo V del MARPOL, hasta que la Organización fije la fecha de efecto de la regla 6 en una zona especial, los buques que naveguen por ella:
++ Cumplirán la regla 4 sobre descargas fuera de zonas especiales.
+- Retendrán a bordo todas las basuras hasta salir de la zona.
+- Aplicarán desde ya la regla 6 con carácter voluntario y vinculante.
+- Descargarán las basuras en el puerto más próximo de la zona.
+E: Regla 8.2.2: la OMI avisa de la fecha con 12 meses de antelación como mínimo.
+
+P: Según la regla 8.3 del Anexo V del MARPOL, en la redacción de la Resolución MEPC.360(79), pueden cumplir sus obligaciones de recepción mediante acuerdos regionales:
++ Los pequeños Estados insulares en desarrollo y los del Ártico.
+- Los Estados sin litoral y los Estados de abanderamiento de flotas.
+- Los Estados ribereños de cualquier zona especial del Anexo V.
+- Los Estados miembros de la Unión Europea.
+E: Regla 8.3 (MEPC.360(79)); los ribereños del Ártico, solo para sus puertos en aguas árticas.
+
+P: Según la regla 9 del Anexo V del MARPOL, si hay motivos claros para pensar que el capitán o la tripulación no conocen los procedimientos esenciales de prevención de la contaminación por basuras, la Parte:
++ Tomará medidas para que el buque no zarpe hasta normalizar la situación.
+- Comunicará la deficiencia al Estado de abanderamiento sin detener el buque.
+- Impondrá una sanción económica al capitán y permitirá la salida.
+- Retirará el certificado de prevención de la contaminación por basuras.
+E: Regla 9.2 del Anexo V revisado.
+
+P: Según la regla 10.1 del Anexo V del MARPOL, deberán exhibir rótulos que informen a la tripulación y a los pasajeros de las prescripciones de descarga:
++ Los buques de eslora total igual o superior a 12 m y las plataformas.
+- Los buques de arqueo bruto igual o superior a 100 y las plataformas.
+- Los buques autorizados a transportar 15 personas o más.
+- Los buques de arqueo bruto igual o superior a 400 en viajes internacionales.
+E: Regla 10.1.1 del Anexo V revisado.
+
+P: Según la regla 10.1.2 del Anexo V del MARPOL, los rótulos se redactarán en el idioma de trabajo de la tripulación y, en viajes a puertos o terminales de otras Partes:
++ También en español, francés o inglés.
+- También en inglés.
+- También en el idioma del puerto.
+- También en los seis idiomas de la OMI.
+E: Regla 10.1.2 del Anexo V revisado.
+
+P: Según la regla 10.2 del Anexo V del MARPOL, deberá llevar un plan de gestión de basuras:
++ Todo buque de 100 o más, el autorizado a 15 personas o más y las plataformas.
+- Todo buque de 400 de arqueo bruto o más y todo buque autorizado a más de 12 pasajeros.
+- Todo buque de eslora igual o superior a 12 m en viajes internacionales.
+- Todo buque de 150 de arqueo bruto o más y las plataformas fijas o flotantes.
+E: Regla 10.2 del Anexo V revisado.
+
+P: Según la regla 10.2 del Anexo V del MARPOL, el plan de gestión de basuras:
++ Designa a la persona o personas encargadas de cumplirlo.
+- Lo aprueba el Estado rector del puerto en cada escala.
+- Se redacta en inglés, por ser idioma de trabajo de la OMI.
+- Sustituye al Libro registro de basuras en buques de menos de 400.
+E: Regla 10.2: procedimientos escritos para reducir, recoger, almacenar, tratar y eliminar basuras; en el idioma de trabajo de la tripulación.
+
+P: Según la regla 10.3 del Anexo V del MARPOL, en la redacción de la Resolución MEPC.360(79), en vigor el 1 de mayo de 2024, deberán llevar Libro registro de basuras en viajes a puertos o terminales de otras Partes los buques de arqueo bruto igual o superior a:
++ 100.
+- 400.
+- 150.
+- 500.
+E: Regla 10.3 (MEPC.360(79)): antes el umbral era 400. También los buques autorizados a 15 personas o más y las plataformas.
+
+P: Según la regla 10.3 del Anexo V del MARPOL, deberá llevar Libro registro de basuras, entre otros:
++ Una plataforma fija o flotante.
+- Un yate de recreo de 65 de arqueo bruto.
+- Un pesquero de 80 de arqueo bruto en aguas nacionales.
+- Un remolcador de puerto de 90 de arqueo bruto.
+E: Regla 10.3: buques de 100 o más, buques autorizados a 15 personas o más en viajes a otras Partes y toda plataforma fija o flotante.
+
+P: Según la regla 10.3 del Anexo V del MARPOL, cada página completa del Libro registro de basuras la firmará:
++ El capitán.
+- El jefe de máquinas.
+- El primer oficial.
+- El inspector del puerto.
+E: Regla 10.3.1: cada anotación la firma el oficial encargado en la fecha de la descarga o incineración.
+
+P: Según la regla 10.3 del Anexo V del MARPOL, el Libro registro de basuras se conservará a bordo durante un período, desde la última anotación, de:
++ Dos años, con los recibos de las instalaciones.
+- Tres años, con los recibos de las instalaciones.
+- Un año, con los recibos de las instalaciones.
+- Cinco años, con los recibos de las instalaciones.
+E: Regla 10.3: dos años desde la última anotación; con la MEPC.277(70), junto con los recibos de las instalaciones de recepción.
+
+P: Según la regla 10.3 del Anexo V del MARPOL, en la redacción de la MEPC.360(79), la descarga o pérdida accidental de la regla 7 en un buque de arqueo bruto inferior a 100 se anotará en:
++ El diario oficial de navegación.
+- El Libro registro de hidrocarburos.
+- El plan de gestión de basuras.
+- El Libro registro de carga.
+E: Regla 10.3.6 (MEPC.360(79)): fecha y hora, posición, motivo, categorías, cantidad estimada y precauciones tomadas.
+
+P: Según la regla 10.4 del Anexo V del MARPOL, la Administración podrá dispensar del Libro registro de basuras a los buques autorizados a transportar 15 personas o más que hagan viajes de duración no superior a:
++ Una hora.
+- Dos horas.
+- Seis horas.
+- Doce horas.
+E: Regla 10.4.1; también puede dispensarse a las plataformas fijas o flotantes (regla 10.4.2).
+
+P: Según la regla 10.6 del Anexo V del MARPOL, la pérdida accidental de artes de pesca que suponga una amenaza importante para el medio marino o la navegación se notificará:
++ Al Estado de abanderamiento y, en su caso, al ribereño.
+- A la Organización Marítima Internacional en el plazo de 24 horas.
+- Al Estado rector del siguiente puerto de escala del buque pesquero.
+- A la organización regional de pesca competente en la zona.
+E: Regla 10.6 del Anexo V revisado.
+
+P: Según el párrafo 2.2.2 de las Directrices de 2017 para la implantación del Anexo V (MEPC.295(71)), para determinar si la pérdida de artes de pesca debe notificarse, los Gobiernos consideran, entre otros factores:
++ La cantidad perdida y las condiciones del medio marino.
+- El valor comercial de las artes y la especie capturada.
+- El pabellón del buque y la duración de la marea.
+- El número de tripulantes y la potencia del buque.
+E: Párrafo 2.2.2.1 de la MEPC.295(71): tipo, tamaño, cantidad, material y flotabilidad del arte, y vulnerabilidad del hábitat.
+
+P: Según el apéndice del Anexo V del MARPOL, en la redacción de la MEPC.277(70), en la parte I del Libro registro de basuras los cadáveres de animales se anotan en la categoría:
++ G.
+- H.
+- J.
+- B.
+E: Parte I: A plásticos, B desechos de alimentos, C desechos domésticos, D aceite de cocina, E cenizas del incinerador, F desechos operacionales, G cadáveres de animales, H artes de pesca e I desechos electrónicos.
+
+P: Según el apéndice del Anexo V del MARPOL, en la redacción de la MEPC.277(70), las artes de pesca se anotan en la parte I del Libro registro de basuras en la categoría:
++ H.
+- G.
+- F.
+- I.
+E: Apéndice del Anexo V (MEPC.277(70)).
+
+P: Según el apéndice del Anexo V del MARPOL, en la redacción de la MEPC.277(70), la categoría I de la parte I del Libro registro de basuras corresponde a:
++ Los desechos electrónicos.
+- Los desechos operacionales.
+- Las cenizas del incinerador.
+- Los residuos de carga.
+E: Apéndice del Anexo V (MEPC.277(70)).
+
+P: Según el apéndice del Anexo V del MARPOL, en la redacción de la MEPC.277(70), la parte II del Libro registro de basuras recoge:
++ Los residuos de carga, perjudiciales o no para el medio marino.
+- Las basuras de los espacios de alojamiento y las cocinas.
+- Las incineraciones de plásticos y de aceite de cocina.
+- Las pérdidas accidentales de artes de pesca y cabos.
+E: Parte II: J residuos de carga no perjudiciales (no HME) y K residuos de carga perjudiciales (HME).
+
+P: Según el apéndice del Anexo V del MARPOL, en la redacción de la MEPC.277(70), los residuos de carga perjudiciales para el medio marino (HME) se anotan en la categoría:
++ K.
+- J.
+- G.
+- E.
+E: Parte II del Libro registro de basuras: J (no HME) y K (HME).
+
+P: Según la Resolución MEPC.201(62), el Anexo V revisado del MARPOL entró en vigor el:
++ 1 de enero de 2013.
+- 1 de julio de 2012.
+- 1 de enero de 2012.
+- 1 de marzo de 2018.
+E: MEPC.201(62), adoptada el 15-7-2011.
+
+P: Según el párrafo 2.11.1 de las Directrices de 2017 para la implantación del Anexo V (MEPC.295(71)), las cenizas y escorias de los incineradores de a bordo:
++ Son desechos operacionales no descargables al mar.
+- Pueden descargarse al mar a más de 12 millas de la costa.
+- Pueden descargarse al mar si no proceden de plásticos.
+- Se anotan en la parte II del Libro registro de basuras.
+E: Párrafo 2.11.1 de la MEPC.295(71).
+
+P: Según el párrafo 2.11.3 de las Directrices de 2017 para la implantación del Anexo V (MEPC.295(71)), la incineración a bordo, en general:
++ No debe hacerse en puerto ni en terminales mar adentro.
+- Debe hacerse en puerto, bajo control de la autoridad.
+- Puede hacerse dentro de las zonas especiales y no fuera.
+- Está prohibida en todos los buques desde 2017.
+E: Párrafo 2.11.3: algunos puertos pueden exigir autorización por restricciones de emisiones.
+
+P: Según la Resolución MEPC.295(71), las Directrices de 2017 para la implantación del Anexo V del MARPOL:
++ Revocan las Directrices de 2012.
+- Modifican la regla 10 del Anexo.
+- Entraron en vigor el 1 de enero de 2019.
+- Son obligatorias para los pesqueros.
+E: MEPC.295(71), adoptada el 7-7-2017: invita a los Gobiernos a tenerlas en cuenta y revoca las Directrices de 2012 (MEPC.219(63)).
+
+P: Según la regla 1.6 del Anexo V del MARPOL, son «artes de pesca» los dispositivos que pueden colocarse en el agua o en el fondo marino con el fin de:
++ Capturar organismos marinos o de agua dulce, o controlarlos para ello.
+- Señalizar zonas de pesca reservadas a la flota artesanal.
+- Delimitar instalaciones de acuicultura y zonas de cultivo.
+- Medir la temperatura y salinidad del agua del caladero.
+E: Regla 1.6: o controlarlos para su posterior captura o recolección.
+
+P: Según la regla 1.8 del Anexo V del MARPOL, los «desechos de alimentos» comprenden las sustancias alimenticias:
++ Estropeadas o no, generadas a bordo del buque.
+- Estropeadas, excluidas las frutas y verduras.
+- Cocinadas, excluidos los productos lácteos.
+- Sin cocinar, excluidos los productos cárnicos.
+E: Regla 1.8: incluye frutas, verduras, productos lácteos, aves, productos cárnicos y restos de comida.
+
+P: Según la regla 1.10 del Anexo V del MARPOL, las «cenizas del incinerador» son las cenizas y escorias resultantes de:
++ Los incineradores de a bordo usados para incinerar basuras.
+- La combustión del fueloil en las calderas principales del buque.
+- Los motores diésel auxiliares y de emergencia del buque.
+- Las instalaciones de recepción de basuras de los puertos.
+E: Regla 1.10 del Anexo V revisado.
+
+P: Según la Resolución MEPC.277(70), las enmiendas al Anexo V del MARPOL sobre residuos de carga perjudiciales y el nuevo modelo de Libro registro de basuras entraron en vigor el:
++ 1 de marzo de 2018.
+- 1 de enero de 2017.
+- 1 de septiembre de 2017.
+- 1 de mayo de 2024.
+E: MEPC.277(70), adoptada el 28-10-2016.
+
+P: Según la regla 10.3.2 del Anexo V del MARPOL, la anotación de cada descarga o incineración en el Libro registro de basuras incluirá, entre otros datos:
++ La categoría de la basura y la cantidad estimada.
+- El nombre del proveedor de la basura y su destino final.
+- La autorización previa del Estado rector del puerto.
+- El peso exacto de cada bolsa descargada al mar.
+E: Regla 10.3.2: fecha y hora, situación del buque, categoría y cantidad estimada (en metros cúbicos según la MEPC.277(70)).
+
+P: Según la regla 10.5 del Anexo V del MARPOL, la copia de una anotación del Libro registro de basuras certificada por el capitán:
++ Es admisible como prueba en cualquier procedimiento judicial.
+- Tiene un valor meramente informativo para la autoridad del puerto.
+- Requiere el refrendo de la sociedad de clasificación del buque.
+- Vale ante los tribunales del Estado de abanderamiento, no ante otros.
+E: Regla 10.5: la inspección y la copia se harán con rapidez y sin demoras innecesarias.
