@@ -1224,6 +1224,51 @@
    "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.360%2879%29.pdf",
    "url_omi": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.360%2879%29.pdf",
    "id": 82
+  },
+  {
+   "temas": [
+    "E079"
+   ],
+   "instrumento": "MARPOL, Anexo VI",
+   "ambito": "Anexo VI revisado y reestructurado: EEXI (reglas 23 y 25), SEEMP reforzado (regla 26) y CII operacional (regla 28)",
+   "resolucion": "MEPC.328(76)",
+   "adopcion": "2021-06-17",
+   "vigor": "2022-11-01",
+   "resumen": "Reestructura el Anexo VI e introduce el índice de eficiencia energética de buques existentes (EEXI) y el indicador de intensidad de carbono (CII) para buques de 5 000 o más, con clasificación A a E desde el año 2023. Los buques con D tres años seguidos o con E elaboran un plan de medidas correctoras en el SEEMP. Las declaraciones de cumplimiento se conservan a bordo cinco años como mínimo.",
+   "fuente": "OMI MEPC.328(76) (texto oficial en inglés)",
+   "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.328%2876%29.pdf",
+   "url_omi": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.328%2876%29.pdf",
+   "id": 83
+  },
+  {
+   "temas": [
+    "E079"
+   ],
+   "instrumento": "MARPOL, Anexo VI",
+   "ambito": "Zona de control de emisiones de SOx y partículas del Mediterráneo (regla 14.3)",
+   "resolucion": "MEPC.361(79)",
+   "adopcion": "2022-12-16",
+   "vigor": "2024-05-01",
+   "resumen": "Designa el Mediterráneo como zona de control de emisiones de óxidos de azufre y partículas. Con la exención de 12 meses de la regla 14.7, el límite de azufre del 0,10 % se aplica desde el 1-5-2025.",
+   "fuente": "OMI MEPC.361(79) (texto oficial en inglés)",
+   "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.361%2879%29.pdf",
+   "url_omi": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.361%2879%29.pdf",
+   "id": 84
+  },
+  {
+   "temas": [
+    "E079"
+   ],
+   "instrumento": "MARPOL, Anexo VI",
+   "ambito": "Zonas de control de emisiones del Ártico canadiense y del mar de Noruega (reglas 13 y 14)",
+   "resolucion": "MEPC.392(82)",
+   "adopcion": "2024-10-04",
+   "vigor": "2026-03-01",
+   "resumen": "Designa el Ártico canadiense y el mar de Noruega como zonas de control de emisiones de NOx, SOx y partículas. El Nivel III de NOx se aplica a los buques construidos desde el 1-1-2025 en el Ártico canadiense y desde el 1-3-2026 en el mar de Noruega. El límite de azufre del 0,10 % rige tras la exención de 12 meses de la regla 14.7.",
+   "fuente": "OMI MEPC.392(82) (texto oficial en inglés)",
+   "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.392%2882%29.pdf",
+   "url_omi": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.392%2882%29.pdf",
+   "id": 85
   }
  ]
 }

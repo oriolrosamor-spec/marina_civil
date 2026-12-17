@@ -1,0 +1,425 @@
+# E079 · Convenio MARPOL. Anexo VI (contaminación atmosférica). Código técnico sobre los NOx
+# Fuentes: Anexo VI revisado, MEPC.328(76); ECA del Mediterráneo, MEPC.361(79); ECA del Ártico canadiense y del mar de Noruega, MEPC.392(82); Código técnico sobre los NOx 2008, MEPC.177(58) (índice de resoluciones de la OMI).
+# Estilo examen: se cita la norma y la regla en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: falta de combustible reglamentario (2017), Nivel III en el Báltico y el mar del Norte (2018), familia de motores (2020), PVC (2021), expediente técnico (2021), objeto de la regla 13 (2022) y CII (2024 y 2025). La de 2020 sobre la conservación de la declaración de cumplimiento se cubre con el texto vigente (cinco años).
+
+P: Según la regla 13.1 del Anexo VI del MARPOL, la regla sobre óxidos de nitrógeno se aplica a los motores diésel marinos instalados en un buque cuya potencia sea superior a:
++ 130 kW de potencia.
+- 100 kW de potencia.
+- 750 kW de potencia.
+- 500 kW de potencia.
+E: Regla 13.1.1 del Anexo VI (MEPC.328(76)).
+
+P: Según la regla 13.1.2 del Anexo VI del MARPOL, la regla sobre óxidos de nitrógeno no se aplica a los motores diésel marinos:
++ De emergencia, incluidos los de botes salvavidas.
+- Instalados en buques de pasaje de arqueo bruto inferior a 400.
+- Que utilicen gas natural licuado como combustible principal.
+- Instalados en buques construidos antes del 1 de enero de 2011.
+E: Regla 13.1.2.1; tampoco a los de buques en aguas nacionales sujetos a una medida alternativa de la Administración (regla 13.1.2.2).
+
+P: Según la regla 13.2.1 del Anexo VI del MARPOL, es «transformación importante» de un motor, entre otras, el aumento de su potencia máxima continua respecto de la certificación original en más del:
++ 10 %.
+- 5 %.
+- 15 %.
+- 20 %.
+E: Regla 13.2.1.3; también la sustitución del motor o la instalación de uno adicional y la modificación sustancial definida en el Código NOx.
+
+P: Según la regla 13.3 del Anexo VI del MARPOL, el Nivel I de emisiones de NOx se aplica a los motores instalados en buques construidos:
++ Entre el 1 de enero de 2000 y el 1 de enero de 2011.
+- Entre el 19 de mayo de 2005 y el 1 de enero de 2016.
+- Desde el 1 de enero de 2011 en adelante.
+- Antes del 1 de enero de 2000.
+E: Regla 13.3 del Anexo VI.
+
+P: Según la regla 13.4 del Anexo VI del MARPOL, para un motor de régimen inferior a 130 rpm instalado en un buque construido desde el 1 de enero de 2011 (Nivel II), el límite de emisión de NOx es de:
++ 14,4 g/kWh.
+- 17,0 g/kWh.
+- 3,4 g/kWh.
+- 9,8 g/kWh.
+E: Regla 13.4.1: Nivel II, 14,4 g/kWh con n < 130 rpm. El Nivel I es 17,0 y el Nivel III 3,4.
+
+P: Según la regla 13.3 del Anexo VI del MARPOL, para un motor de régimen igual o superior a 2 000 rpm del Nivel I, el límite de emisión de NOx es de:
++ 9,8 g/kWh.
+- 7,7 g/kWh.
+- 2,0 g/kWh.
+- 14,4 g/kWh.
+E: Regla 13.3.3. En el Nivel II es 7,7 g/kWh y en el Nivel III 2,0 g/kWh.
+
+P: Según la regla 13.5.1 del Anexo VI del MARPOL, el límite del Nivel III para un motor de régimen inferior a 130 rpm es de:
++ 3,4 g/kWh.
+- 2,0 g/kWh.
+- 7,7 g/kWh.
+- 14,4 g/kWh.
+E: Regla 13.5.1.1.1 del Anexo VI.
+
+P: Según la regla 13.5.1 del Anexo VI del MARPOL, el Nivel III de NOx se aplica en las zonas de control de emisiones del mar Báltico y del mar del Norte a los buques construidos a partir del:
++ 1 de enero de 2021.
+- 1 de enero de 2016.
+- 1 de enero de 2020.
+- 1 de enero de 2025.
+E: Regla 13.5.1.2.2. En Norteamérica y en el Caribe de EE. UU., desde el 1-1-2016.
+
+P: Según la regla 13.5.1 del Anexo VI del MARPOL, el Nivel III de NOx se aplica en la zona de control de emisiones de Norteamérica a los buques construidos a partir del:
++ 1 de enero de 2016.
+- 1 de enero de 2021.
+- 1 de enero de 2011.
+- 1 de enero de 2020.
+E: Regla 13.5.1.2.1 del Anexo VI.
+
+P: Según la regla 13.5.2 del Anexo VI del MARPOL, el Nivel III de NOx no se aplica, entre otros, a los motores instalados en buques de eslora inferior a 24 metros proyectados y utilizados:
++ Para fines recreativos.
+- Para la pesca.
+- Para el servicio de puerto.
+- Para el transporte de pasaje.
+E: Regla 13.5.2.1; también, con condiciones, a buques con potencia propulsora diésel combinada inferior a 750 kW.
+
+P: Según la Resolución MEPC.392(82), que entró en vigor el 1 de marzo de 2026, se designan como nuevas zonas de control de emisiones del Anexo VI del MARPOL:
++ El Ártico canadiense y el mar de Noruega.
++ El Ártico canadiense y el mar de Noruega.
+- El Mediterráneo oriental y el mar Negro.
+- El mar de Barents y el mar Blanco de Rusia.
+- El golfo de Vizcaya y el mar Céltico irlandés.
+E: MEPC.392(82), adoptada el 4-10-2024. Nivel III: Ártico canadiense para buques construidos desde el 1-1-2025; mar de Noruega, desde el 1-3-2026.
+
+P: Según la regla 14.1 del Anexo VI del MARPOL, el contenido de azufre del fueloil utilizado o transportado para su uso a bordo, fuera de las zonas de control de emisiones, no excederá del:
++ 0,50 % masa/masa.
+- 0,10 % masa/masa.
+- 3,50 % masa/masa.
+- 1,00 % masa/masa.
+E: Regla 14.1 del Anexo VI.
+
+P: Según la regla 14.4 del Anexo VI del MARPOL, mientras un buque opere en una zona de control de emisiones, el contenido de azufre del fueloil utilizado a bordo no excederá del:
++ 0,10 % masa/masa.
+- 0,50 % masa/masa.
+- 0,05 % masa/masa.
+- 1,00 % masa/masa.
+E: Regla 14.4 del Anexo VI.
+
+P: Según la regla 14.3 del Anexo VI del MARPOL, es zona de control de emisiones de óxidos de azufre, entre otras:
++ El mar del Norte.
+- El mar Rojo.
+- La zona de los Golfos.
+- La zona del Antártico.
+E: Regla 14.3: Báltico, mar del Norte, Norteamérica y Caribe de EE. UU., a las que se han añadido el Mediterráneo (MEPC.361(79)) y el Ártico canadiense y el mar de Noruega (MEPC.392(82)).
+
+P: Según la Resolución MEPC.361(79), los buques que operan en la zona de control de emisiones de SOx del Mediterráneo quedaron exentos del límite de azufre del 0,10 % hasta el:
++ 1-5-2025, un año después de su entrada en vigor.
+- 1-5-2024, fecha de su entrada en vigor.
+- 1-1-2025, ocho meses después de su entrada en vigor.
+- 1-1-2026, veinte meses después de su entrada en vigor.
+E: MEPC.361(79): en vigor el 1-5-2024, con la exención de 12 meses de la regla 14.7 hasta el 1-5-2025.
+
+P: Según la regla 14.7 del Anexo VI del MARPOL, durante los primeros meses tras la entrada en vigor de la enmienda que designa una zona de control de emisiones, los buques que operan en ella están exentos del límite de azufre de esa zona durante:
++ 12 meses desde esa entrada en vigor.
+- 6 meses desde esa entrada en vigor.
+- 24 meses desde esa entrada en vigor.
+- 18 meses desde esa entrada en vigor.
+E: Regla 14.7 del Anexo VI.
+
+P: Según la regla 14.6 del Anexo VI del MARPOL, los buques que usan fueloils distintos para cumplir en una zona de control de emisiones llevarán:
++ Un procedimiento escrito del cambio de fueloil.
+- Un sistema de limpieza de gases de escape aprobado.
+- Un certificado de cada proveedor de fueloil.
+- Un tanque separado de 0,10 % de cada clase.
+E: Regla 14.6: se anotan el volumen de fueloil de bajo azufre y la fecha, hora y situación al terminar el cambio antes de entrar o al empezarlo tras salir.
+
+P: Según la regla 14.9 del Anexo VI del MARPOL, la muestra de fueloil tomada por la autoridad competente:
++ La precinta la autoridad ante el representante del buque.
+- La precinta el capitán ante el representante del proveedor.
+- Se envía sin precintar al laboratorio de la Administración.
+- La conserva el proveedor durante tres años desde la entrega.
+E: Regla 14.9: el buque puede quedarse con una muestra duplicada.
+
+P: Según la regla 18.2.4 del Anexo VI del MARPOL, el buque que no pueda adquirir fueloil reglamentario lo notificará:
++ A su Administración y al puerto de destino.
+- Al Estado rector del puerto de origen y a la Organización.
+- A la sociedad de clasificación y al proveedor de fueloil.
+- Al Estado ribereño de la zona de control de emisiones.
+E: Regla 18.2.4; la Parte notifica a la OMI cuando un buque ha presentado pruebas de la falta de disponibilidad (regla 18.2.5).
+
+P: Según la regla 18.2.2 del Anexo VI del MARPOL, para conseguir fueloil reglamentario, el buque:
++ No tendrá que desviarse ni retrasar su viaje.
+- Deberá retrasar el viaje hasta conseguirlo en el puerto.
+- Deberá hacer escala en un puerto fuera de la zona.
+- Deberá desviarse al puerto más próximo que lo tenga.
+E: Regla 18.2.2 del Anexo VI.
+
+P: Según la regla 18.2.1 del Anexo VI del MARPOL, la autoridad puede exigir al buque que no cumple las normas sobre fueloil que presente:
++ Pruebas de que intentó adquirirlo.
+- Un certificado de su sociedad de clasificación.
+- Una garantía financiera por la posible sanción.
+- Un nuevo plan de viaje aprobado por la Administración.
+E: Regla 18.2.1: además, un registro de las medidas tomadas para intentar cumplir.
+
+P: Según la regla 18.6 del Anexo VI del MARPOL, la nota de entrega de combustible se conservará a bordo durante:
++ Tres años desde la entrega del fueloil.
+- Dos años desde la entrega del fueloil.
+- Un año desde la entrega del fueloil.
+- Cinco años desde la entrega del fueloil.
+E: Regla 18.6 del Anexo VI.
+
+P: Según la regla 18.3 del Anexo VI del MARPOL, el fueloil para combustión entregado a los buques:
++ Estará exento de ácidos inorgánicos.
+- Contendrá un aditivo de bajo azufre.
+- Procederá de un proveedor de la UE.
+- Llevará un certificado de la OMI.
+E: Regla 18.3.1.2; además, no incluirá sustancias que comprometan la seguridad, perjudiquen al personal o aumenten la contaminación atmosférica.
+
+P: Según la regla 18.4 del Anexo VI del MARPOL, esa regla no se aplica a:
++ El carbón sólido y los combustibles nucleares.
+- El gas natural licuado y el gas licuado del petróleo.
+- Los biocombustibles y los combustibles sintéticos.
+- El gasóleo marino y el fueloil intermedio.
+E: Regla 18.4. A los combustibles gaseosos no se aplican algunos apartados, pero su contenido de azufre lo documenta el proveedor.
+
+P: Según la regla 16.3 del Anexo VI del MARPOL, la incineración a bordo de cloruros de polivinilo (PVC):
++ Está prohibida, salvo en incineradores homologados por la OMI.
+- Está permitida en cualquier incinerador, fuera de los puertos y estuarios.
+- Está permitida en las calderas auxiliares con autorización del capitán.
+- Está prohibida dentro de las zonas de control de emisiones y permitida fuera.
+E: Regla 16.3 del Anexo VI.
+
+P: Según la regla 16.2 del Anexo VI del MARPOL, está prohibida la incineración a bordo de:
++ Los bifenilos policlorados (PCB).
+- Los desechos de alimentos y restos.
+- Los trapos aceitosos de la cámara.
+- El papel y el cartón.
+E: Regla 16.2: también residuos de cargas de los Anexos I, II y III, basuras con más que trazas de metales pesados, productos refinados con halógenos, fangos no generados a bordo y residuos de limpieza de gases de escape.
+
+P: Según la regla 16.4 del Anexo VI del MARPOL, los fangos de aguas sucias y de hidrocarburos generados a bordo pueden incinerarse en la planta de energía principal o auxiliar o en calderas, pero no:
++ En puertos, radas o estuarios.
+- En zonas de control de emisiones.
+- Fuera de las zonas especiales.
+- Durante la navegación nocturna.
+E: Regla 16.4 del Anexo VI.
+
+P: Según la regla 16.6.1 del Anexo VI del MARPOL, los incineradores instalados a bordo a partir del 1 de enero de 2000:
++ Cumplirán el apéndice IV y los aprobará la Administración.
+- Quedan prohibidos en los buques de pasaje de nueva construcción.
+- Pueden quemar desechos de alimentos y papel limpio, no otros.
+- Necesitan una autorización del Estado rector en cada puerto.
+E: Regla 16.6.1, teniendo en cuenta la especificación normalizada de incineradores de la OMI.
+
+P: Según la regla 12.2 del Anexo VI del MARPOL, las emisiones deliberadas de sustancias que agotan la capa de ozono:
++ Están prohibidas, salvo liberaciones mínimas al recuperarlas.
+- Están permitidas durante las operaciones de mantenimiento y reparación.
+- Están permitidas fuera de las zonas de control de emisiones.
+- Están prohibidas en buques de 400 o más y permitidas en los menores.
+E: Regla 12.2: se incluyen las emisiones durante el mantenimiento, la reparación o la eliminación de sistemas o equipos.
+
+P: Según la regla 12.3.2 del Anexo VI del MARPOL, están prohibidas las instalaciones que contengan hidroclorofluorocarbonos (HCFC) en los buques construidos a partir del:
++ 1 de enero de 2020.
+- 19 de mayo de 2005.
+- 1 de enero de 2011.
+- 1 de enero de 2016.
+E: Regla 12.3.2. Las de otras sustancias que agotan el ozono, en buques construidos desde el 19-5-2005 (regla 12.3.1).
+
+P: Según la regla 12.6 del Anexo VI del MARPOL, el buque con sistemas recargables que contengan sustancias que agotan la capa de ozono llevará:
++ Un libro registro de esas sustancias.
+- Un plan de gestión aprobado por la OMI.
+- Un certificado anual de estanqueidad.
+- Un registro en la parte II del Libro de basuras.
+E: Regla 12.6; puede formar parte de un diario o libro registro electrónico aprobado. Además, lista de equipos (regla 12.5).
+
+P: Según la regla 15.2 del Anexo VI del MARPOL, la Parte que vaya a regular las emisiones de compuestos orgánicos volátiles de los petroleros en sus puertos lo notificará a la Organización con una antelación mínima a la fecha efectiva de:
++ Seis meses.
+- Tres meses.
+- Doce meses.
+- Un mes.
+E: Regla 15.2 del Anexo VI.
+
+P: Según la regla 15.6 del Anexo VI del MARPOL, llevará a bordo y aplicará un plan de gestión de compuestos orgánicos volátiles aprobado por la Administración:
++ Todo petrolero que transporte crudo.
+- Todo buque de 5 000 o más.
+- Todo quimiquero de nueva construcción.
+- Todo gasero que transporte GNL.
+E: Regla 15.6 del Anexo VI.
+
+P: Según la regla 6.1 del Anexo VI del MARPOL, se expedirá el Certificado internacional de prevención de la contaminación atmosférica (IAPP) a todo buque de arqueo bruto igual o superior a 400 que:
++ Viaje a puertos o terminales de otras Partes.
+- Tenga motores diésel de más de 130 kW instalados.
+- Navegue por zonas de control de emisiones de NOx.
+- Utilice fueloil de más del 0,50 % de azufre.
+E: Regla 6.1.1; también a las plataformas y equipos de perforación en viajes a aguas de otras Partes.
+
+P: Según la regla 5.1 del Anexo VI del MARPOL, el reconocimiento de renovación del Certificado IAPP se hace a intervalos que no excedan de:
++ Cinco años, salvo los casos de la regla 9.
+- Cuatro años, salvo los casos de la regla 9.
+- Tres años, salvo los casos de la regla 9.
+- Seis años, salvo los casos de la regla 9.
+E: Regla 5.1.2 del Anexo VI.
+
+P: Según la regla 9 del Anexo VI del MARPOL, el Certificado internacional de eficiencia energética (IEE):
++ Es válido durante toda la vida del buque.
+- Es válido cinco años y se renueva con el reconocimiento de renovación del IAPP.
+- Es válido un año natural y los cinco primeros meses del siguiente.
+- Es válido mientras no cambie la clasificación CII del buque.
+E: Regla 9.10; deja de ser válido, entre otros casos, si el buque se retira del servicio, se expide uno nuevo por transformación importante o cambia de pabellón.
+
+P: Según la regla 9.12 del Anexo VI del MARPOL, todas las declaraciones de cumplimiento sobre la notificación del consumo de fueloil y la clasificación de la intensidad de carbono se conservarán a bordo durante:
++ Cinco años como mínimo.
+- Su período de validez.
+- Doce meses desde su expedición.
+- Tres años como mínimo.
+E: Regla 9.12 del Anexo VI revisado (MEPC.328(76)). La redacción anterior se limitaba al período de validez.
+
+P: Según la regla 9.12 del Anexo VI del MARPOL, la declaración de cumplimiento expedida según la regla 6.6 es válida para:
++ Su año y los cinco primeros meses del siguiente.
+- Los doce meses siguientes a la fecha de su expedición.
+- El año en que se expide y los tres primeros meses del siguiente.
+- Los cinco años siguientes a la fecha de su expedición.
+E: Regla 9.12 del Anexo VI.
+
+P: Según la regla 6.6 del Anexo VI del MARPOL, la Administración expide la declaración de cumplimiento sobre la notificación del consumo de fueloil y la clasificación de la intensidad de carbono:
++ En los cinco primeros meses del año.
+- En los tres primeros meses del año natural.
+- En el último trimestre del año anterior.
+- Al terminar cada reconocimiento anual.
+E: Regla 6.6, una vez determinados y verificados los datos.
+
+P: Según la regla 27.1 del Anexo VI del MARPOL, desde el año 2019 recopilarán los datos de consumo de fueloil los buques de arqueo bruto igual o superior a:
++ 5 000.
+- 400.
+- 500.
+- 10 000.
+E: Regla 27.1 del Anexo VI.
+
+P: Según la regla 27.3 del Anexo VI del MARPOL, el buque notificará a su Administración los datos agregados de consumo de fueloil del año natural:
++ En los tres meses siguientes al fin del año.
+- En el mes siguiente al fin del año natural.
+- En los seis meses siguientes al fin del año.
+- Al terminar cada viaje internacional.
+E: Regla 27.3 del Anexo VI.
+
+P: Según la regla 28.1 del Anexo VI del MARPOL, deberán calcular el indicador de intensidad de carbono (CII) operacional anual los buques de las categorías aplicables, como los portacontenedores, de arqueo bruto igual o superior a:
++ 5 000.
+- 10 000.
+- 400.
+- 1 000.
+E: Regla 28.1: desde el final del año 2023, con los datos recopilados según la regla 27.
+
+P: Según la regla 28.6 del Anexo VI del MARPOL, la clasificación de la intensidad de carbono operacional se expresa con los niveles:
++ A, B, C, D o E.
+- I, II o III.
+- 1 a 5.
+- Alto, medio o bajo.
+E: Regla 28.6: A (muy superior), B (ligeramente superior), C (moderado), D (ligeramente inferior) y E (inferior).
+
+P: Según la regla 28.6 del Anexo VI del MARPOL, el punto medio del nivel de clasificación C equivale a:
++ El CII exigido.
+- El EEXI exigido.
+- La media de la flota mundial.
+- El EEDI de referencia.
+E: Regla 28.6 del Anexo VI.
+
+P: Según la regla 28.7 del Anexo VI del MARPOL, un buque clasificado con el nivel E:
++ Debe elaborar un plan de medidas correctoras.
+- No debe hacer nada si es el primer año en que recibe esa clasificación.
+- Debe interrumpir su explotación hasta conseguir el nivel C.
+- Pierde su Certificado internacional de eficiencia energética.
+E: Regla 28.7; también el clasificado como D durante tres años consecutivos.
+
+P: Según la regla 28.7 del Anexo VI del MARPOL, debe elaborar un plan de medidas correctoras el buque clasificado con el nivel D durante:
++ Tres años consecutivos.
+- Dos años consecutivos.
+- Cinco años consecutivos.
+- Un año.
+E: Regla 28.7 del Anexo VI.
+
+P: Según la regla 28.8 del Anexo VI del MARPOL, el SEEMP revisado con el plan de medidas correctoras se presentará para su verificación, como máximo:
++ Un mes después de notificar el CII.
+- Tres meses después de notificar el CII.
+- Seis meses después.
+- Antes del siguiente reconocimiento anual.
+E: Regla 28.8, preferiblemente junto con la notificación del CII.
+
+P: Según la regla 6.8 del Anexo VI del MARPOL, al buque clasificado con D durante tres años consecutivos o con E:
++ No se le expide declaración de cumplimiento sin plan correctivo.
+- Se le retira el Certificado IAPP hasta que mejore su clasificación.
+- Se le prohíbe la entrada en los puertos de las demás Partes.
+- Se le impone una tasa por cada tonelada de CO2 emitida.
+E: Regla 6.8 del Anexo VI.
+
+P: Según la regla 28.10 del Anexo VI del MARPOL, las Administraciones, autoridades portuarias y demás interesados pueden ofrecer incentivos a los buques clasificados con:
++ A o B.
+- C o D.
+- A, B o C.
+- D o E.
+E: Regla 28.10 del Anexo VI.
+
+P: Según la regla 26.1 del Anexo VI del MARPOL, el plan de gestión de la eficiencia energética del buque (SEEMP):
++ Lo lleva todo buque y puede formar parte del SGS.
+- Lo llevan los buques de 5 000 o más y lo aprueba la sociedad de clasificación.
+- Sustituye al Certificado IEE en los buques construidos antes de 2013.
+- Lo elabora la Administración para cada buque de su pabellón.
+E: Regla 26.1. En buques de 5 000 o más, incluye la metodología de recopilación de datos (regla 26.2).
+
+P: Según la regla 26.3.1 del Anexo VI del MARPOL, el SEEMP de los buques de 5 000 o más a los que se aplica el CII incluirá un plan de implantación para alcanzar el CII exigido durante:
++ Los tres años siguientes.
+- Los cinco años siguientes.
+- El año siguiente.
+- La vida del buque.
+E: Regla 26.3.1: también la metodología de cálculo del CII, el CII exigido para los tres años siguientes y un procedimiento de autoevaluación y mejora.
+
+P: Según la regla 23 del Anexo VI del MARPOL, el índice de eficiencia energética de buques existentes (EEXI) alcanzado:
++ Se acompaña de un expediente técnico del EEXI.
+- Lo calcula cada año el Estado rector del puerto.
+- Se aplica a los buques nuevos y no a los existentes.
+- Sustituye al SEEMP del buque.
+E: Regla 23.1: se calcula para cada buque de las categorías aplicables y se acompaña del expediente técnico.
+
+P: Según la regla 22 del Anexo VI del MARPOL, el índice de eficiencia energética de proyecto (EEDI) alcanzado se calcula para:
++ Cada buque nuevo de esas categorías.
+- Cada buque existente de 400 o más.
+- Cada buque con clasificación CII de D o E.
+- Cada buque que use fueloil de más del 0,50 %.
+E: Regla 22.1: también para los buques nuevos o existentes con transformación importante.
+
+P: Según la regla 17.1 del Anexo VI del MARPOL, las Partes garantizarán instalaciones de recepción para:
++ Los residuos de limpieza de gases de escape.
+- Las cenizas de los incineradores de basuras.
+- Los fangos de los separadores de sentinas.
+- El fueloil con más del 0,50 % de azufre.
+E: Regla 17.1: también para las sustancias que agotan el ozono y los equipos que las contienen, en puertos de reparación y en desguaces.
+
+P: Según el párrafo 1.3.15 del Código técnico sobre los NOx 2008, el «expediente técnico» es:
++ El registro de parámetros, componentes y reglajes que influyen en los NOx.
+- El documento del método de verificación de parámetros donde se anotan los cambios del motor.
+- El certificado internacional que acredita que el motor cumple los límites de emisión de NOx.
+- El informe del ensayo del motor de referencia en el banco de pruebas del fabricante.
+E: Párrafo 1.3.15. El documento de los cambios es el libro registro de parámetros del motor (1.3.16) y el certificado es el EIAPP (1.3.6).
+
+P: Según el párrafo 1.3.6 del Código técnico sobre los NOx 2008, el certificado relativo a las emisiones de NOx de un motor es:
++ El Certificado EIAPP.
+- El Certificado IAPP.
+- El Certificado IEE.
+- El Certificado IOPP.
+E: Párrafo 1.3.6: Certificado internacional de prevención de la contaminación atmosférica para motores (EIAPP). El IAPP es el del buque (1.3.7).
+
+P: Según el párrafo 4.1.2 del Código técnico sobre los NOx 2008, el concepto que puede aplicarse a los motores fabricados en serie que, por su proyecto, tienen características de emisión de NOx similares es el de:
++ Familia de motores.
+- Grupo de motores.
+- Motor de referencia.
+- Tipo homologado.
+E: Párrafo 4.1.2. El grupo de motores se aplica a series más pequeñas para aplicaciones similares que requieren pequeños ajustes (4.1.3).
+
+P: Según el párrafo 4.1.3 del Código técnico sobre los NOx 2008, el concepto de «grupo de motores» se aplica a:
++ Series pequeñas que requieren pequeños ajustes al instalarse o en servicio.
+- Motores producidos en grandes series con idénticas características de emisión.
+- Motores existentes certificados antes del 1 de enero de 2000.
+- Motores sometidos a una transformación importante a bordo.
+E: Párrafo 4.1.3 del Código técnico sobre los NOx 2008.
+
+P: Según el capítulo 6 del Código técnico sobre los NOx 2008, es uno de los métodos de verificación a bordo del cumplimiento de los límites de NOx:
++ El método de verificación de parámetros del motor.
+- El método de ensayo en banco del motor de referencia.
+- El método de muestreo del fueloil en uso.
+- El método de cálculo del EEDI alcanzado.
+E: Capítulo 6: verificación de parámetros del motor, medición simplificada y medición y vigilancia directas.
+
+P: Según el párrafo 1.3.1 del Código técnico sobre los NOx 2008, las emisiones de NOx se calculan como:
++ La emisión total ponderada de NO2.
+- La emisión total ponderada de NO.
+- La concentración media de N2O.
+- La emisión máxima instantánea de NOx.
+E: Párrafo 1.3.1, según los ciclos de ensayo y métodos de medición del Código.
