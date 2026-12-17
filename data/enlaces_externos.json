@@ -505,5 +505,10 @@
   {"titulo": "Reglamento (UE) 2015/757 (MRV), texto original", "boe": "DOUE-L-2015-80964", "alcance": "Arts. 1 a 25 y anexos", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2015-80964"},
   {"titulo": "Reglamento (UE) 2023/957, que modifica el MRV", "boe": "DOUE-L-2023-80662", "alcance": "Art. 1 (modificaciones del Reglamento 2015/757)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-80662"},
   {"titulo": "Reglamento (UE) 2023/1805 (FuelEU Maritime)", "boe": "DOUE-L-2023-81311", "alcance": "Arts. 1 a 32 y anexos", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81311"}
+ ],
+ "E081": [
+  {"titulo": "Real Decreto 61/2006, texto consolidado", "boe": "BOE-A-2006-2779", "alcance": "Arts. 1 a 12, disposición adicional 3.ª y anexos X y XI", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-2779"},
+  {"titulo": "Decisión de Ejecución (UE) 2015/253 (muestreo e informes del azufre)", "boe": "DOUE-L-2015-80276", "alcance": "Arts. 1 a 9", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2015-80276"},
+  {"titulo": "Real Decreto 611/2026 (modifica el RD 61/2006)", "boe": "BOE-A-2026-16011", "alcance": "Disposición final cuarta", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-16011"}
  ]
 }
