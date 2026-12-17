@@ -481,5 +481,12 @@
  "E076": [
   {"titulo": "Anexo II revisado del MARPOL (MEPC.118(52))", "boe": "", "alcance": "Reglas 1 a 18 y apéndices", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.118%2852%29.pdf"},
   {"titulo": "Flotantes persistentes (MEPC.315(74))", "boe": "", "alcance": "Reglas 1.23, 13.7.1.4 y 13.9", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.315%2874%29.pdf"}
+ ],
+ "E077": [
+  {"titulo": "Anexo III revisado del MARPOL (MEPC.193(61))", "boe": "", "alcance": "Reglas 1 a 8 y apéndice", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.193%2861%29.pdf"},
+  {"titulo": "Anexo IV revisado del MARPOL (MEPC.115(51))", "boe": "", "alcance": "Reglas 1 a 12 y modelo de certificado", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.115%2851%29.pdf"},
+  {"titulo": "Regla 13 del Anexo IV, supervisión por el Estado rector del puerto (MEPC.143(54))", "boe": "", "alcance": "Regla 13", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.143%2854%29.pdf"},
+  {"titulo": "Zonas especiales y mar Báltico en el Anexo IV (MEPC.200(62))", "boe": "", "alcance": "Reglas 1, 9.2, 11 y 12 bis", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.200%2862%29.pdf"},
+  {"titulo": "Fechas de aplicación de la regla 11.3 en el Báltico (MEPC.275(69))", "boe": "", "alcance": "Regla 11.3", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.275%2869%29.pdf"}
  ]
 }

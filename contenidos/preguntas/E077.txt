@@ -1,0 +1,431 @@
+# E077 · Convenio MARPOL. Anexo III (sustancias perjudiciales en bultos) y Anexo IV (aguas sucias de los buques)
+# Fuentes: Anexo III revisado, MEPC.193(61); Anexo IV revisado, MEPC.115(51); regla 13, MEPC.143(54); zonas especiales, MEPC.200(62); fechas del Báltico, MEPC.275(69) (índice de resoluciones de la OMI).
+# Estilo examen: se cita la norma y la regla en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: ámbito del Anexo III (2017 y 2018), sustancias perjudiciales (2021 y 2025), ámbito del Anexo IV (2017 y 2022), zona especial (2018), reconocimientos (2020), renovación (2026), sistemas de aguas sucias (2025 y 2026) y descargas (2024 y 2026).
+
+P: Según la regla 1 del Anexo III del MARPOL, sus reglas se aplican, salvo disposición expresa en contrario, a:
++ Todos los buques que transporten sustancias perjudiciales en bultos.
+- Los buques de carga de arqueo bruto igual o superior a 500 en viajes internacionales.
+- Los buques autorizados a transportar sustancias nocivas líquidas a granel.
+- Los buques portacontenedores que transporten mercancías peligrosas a granel.
+E: Regla 1.1 del Anexo III revisado (MEPC.193(61)).
+
+P: Según la regla 1.5 del Anexo III del MARPOL, las prescripciones de ese Anexo no se aplican a:
++ Los pertrechos y el equipo del buque.
+- Los envases vacíos que hayan contenido sustancias perjudiciales.
+- Los contaminantes del mar transportados en contenedores.
+- Las sustancias perjudiciales transportadas en cisternas portátiles.
+E: Regla 1.5. Los envases vacíos se tratan como sustancias perjudiciales salvo que se haya comprobado que no contienen residuos perjudiciales (regla 1.4).
+
+P: Según la regla 1.1.1 del Anexo III del MARPOL, son «sustancias perjudiciales»:
++ Las contaminantes del mar del Código IMDG o las que cumplan el apéndice.
+- Las incluidas en los capítulos 17 y 18 del Código CIQ como de categoría X, Y o Z.
+- Las clasificadas como mercancías peligrosas de la clase 9 en el Código IMDG.
+- Las que, por su toxicidad o inflamabilidad, figuran en el Código IMSBC.
+E: Regla 1.1.1 del Anexo III revisado.
+
+P: Según la regla 1.1.2 del Anexo III del MARPOL, la expresión «en bultos» se refiere a:
++ Las formas de contención que especifica el Código IMDG.
+- Cualquier recipiente de capacidad inferior a 1 000 litros transportado sobre cubierta.
+- Las unidades de carga cerradas que el capitán acepte como tales en el conocimiento.
+- Los envases que cumplan las normas de la Organización Internacional de Normalización.
+E: Regla 1.1.2 del Anexo III revisado.
+
+P: Según la regla 1.2 del Anexo III del MARPOL, el transporte de sustancias perjudiciales:
++ Está prohibido salvo que se ajuste a lo dispuesto en el Anexo.
+- Está permitido sin otra condición si van en contenedores.
+- Requiere en cada viaje autorización del Estado rector del puerto.
+- Está prohibido en los buques de pasaje de más de 12 pasajeros.
+E: Regla 1.2 del Anexo III revisado.
+
+P: Según la regla 1.3 del Anexo III del MARPOL, las prescripciones detalladas sobre embalaje, marcado, etiquetado, documentación, estiba y limitaciones de cantidad las dicta o hace dictar:
++ El Gobierno de cada Parte.
+- La Organización Marítima Internacional.
+- El capitán de cada buque.
+- La sociedad de clasificación.
+E: Regla 1.3: para complementar el Anexo, el Gobierno de cada Parte dicta o hace dictar esas prescripciones.
+
+P: Según la regla 1.4 del Anexo III del MARPOL, los envases vacíos que se hayan utilizado para transportar sustancias perjudiciales:
++ Se tratan como sustancias perjudiciales, salvo que no contengan residuos.
+- Quedan fuera del Anexo, por tratarse de pertrechos y equipo del buque.
+- Pueden arrojarse al mar a más de 12 millas de la tierra más próxima.
+- Se tratan como basuras del Anexo V del MARPOL a todos los efectos.
+E: Regla 1.4 del Anexo III revisado.
+
+P: Según la regla 3 del Anexo III del MARPOL, los bultos que contengan una sustancia perjudicial irán marcados o etiquetados de forma duradera conforme a:
++ El Código IMDG.
+- El Código CIQ.
+- El Código IMSBC.
+- El Código CIG.
+E: Regla 3.1; el método de fijar marcas o etiquetas también sigue el Código IMDG (regla 3.2).
+
+P: Según la regla 4.2 del Anexo III del MARPOL, todo buque que transporte sustancias perjudiciales llevará:
++ Una lista especial, un manifiesto o un plano de estiba.
+- Un Libro registro de carga con las operaciones de carga y descarga de las sustancias.
+- Un Manual de procedimientos y medios aprobado por la Administración.
+- Un Certificado internacional de prevención de la contaminación por sustancias perjudiciales.
+E: Regla 4.2 del Anexo III revisado.
+
+P: Según la regla 4.2 del Anexo III del MARPOL, una copia de la lista especial, el manifiesto o el plano de estiba se pondrá a disposición de la persona u organización designada por la autoridad del Estado rector del puerto:
++ Antes de la salida.
+- A la llegada.
+- Al terminar la carga.
+- Dentro de las 24 horas siguientes a la salida.
+E: Regla 4.2 del Anexo III revisado.
+
+P: Según la regla 5 del Anexo III del MARPOL, las sustancias perjudiciales se estibarán y sujetarán:
++ Para reducir al mínimo los riesgos para el medio marino.
+- En la cubierta de intemperie, para poder arrojarlas al mar en caso de emergencia.
+- En las bodegas, separadas de las mercancías peligrosas de otras clases.
+- Según el plan aprobado por la sociedad de clasificación en cada viaje.
+E: Regla 5 del Anexo III revisado.
+
+P: Según la regla 6 del Anexo III del MARPOL, la prohibición o limitación de la cantidad de ciertas sustancias perjudiciales por buque se basa en:
++ Razones científicas y técnicas fundadas.
+- Razones comerciales y de seguro.
+- La decisión del Estado rector del puerto.
+- El valor de la mercancía transportada.
+E: Regla 6: se tienen en cuenta el tamaño, la construcción y el equipo del buque, el embalaje y la naturaleza de la sustancia.
+
+P: Según la regla 7.1 del Anexo III del MARPOL, la echazón de sustancias perjudiciales transportadas en bultos:
++ Está prohibida, salvo por la seguridad del buque o para salvar vidas.
+- Está permitida a más de 12 millas de la tierra más próxima y fuera de zonas especiales.
+- Está permitida si el capitán la anota en el Diario de navegación y la notifica.
+- Está prohibida dentro de las zonas especiales del Anexo I y permitida fuera de ellas.
+E: Regla 7.1 del Anexo III revisado.
+
+P: Según la regla 7.2 del Anexo III del MARPOL, el baldeo al mar de los derrames de sustancias perjudiciales se regulará con medidas basadas en:
++ Sus propiedades físicas, químicas y biológicas.
+- La distancia a la tierra más próxima y la profundidad.
+- La categoría de la sustancia según el Código CIQ.
+- El arqueo bruto y la velocidad del buque.
+E: Regla 7.2, siempre que esas medidas no menoscaben la seguridad del buque y de las personas a bordo.
+
+P: Según la regla 8 del Anexo III del MARPOL, un buque en un puerto o terminal mar adentro de otra Parte está sujeto a inspección sobre las prescripciones operacionales cuando haya motivos claros para pensar que:
++ El capitán o la tripulación desconocen los procedimientos esenciales.
+- La carga supera la cantidad máxima de sustancias perjudiciales declarada.
+- El buque no lleva el Certificado internacional de sustancias perjudiciales.
+- Los bultos no se han marcado de acuerdo con la norma nacional del puerto.
+E: Regla 8.2: la Parte toma medidas, incluida una inspección detallada, para que el buque no zarpe hasta normalizar la situación.
+
+P: Según el apéndice del Anexo III del MARPOL, es sustancia perjudicial por peligro acuático agudo (categoría Aguda 1) la que tiene, entre otros valores, una CL50 a 96 horas para peces:
++ Igual o inferior a 1 mg/l.
+- Igual o inferior a 10 mg/l.
+- Igual o inferior a 100 mg/l.
+- Igual o inferior a 0,01 mg/l.
+E: Apéndice del Anexo III revisado: CL50 a 96 h (peces), CE50 a 48 h (crustáceos) o CEr50 a 72 o 96 h (algas) ≤ 1 mg/l.
+
+P: Según la Resolución MEPC.193(61), el Anexo III revisado del MARPOL entró en vigor el:
++ El 1-1-2014, tras su aceptación tácita el 1-7-2013.
+- El 1-7-2013, tras su aceptación tácita el 1-1-2013.
+- El 1-1-2013, tras su aceptación tácita el 1-7-2012.
+- El 1-7-2014, tras su aceptación tácita el 1-1-2014.
+E: MEPC.193(61): aceptación tácita el 1-7-2013 y entrada en vigor el 1-1-2014.
+
+P: Según la regla 1.3 del Anexo IV del MARPOL, son «aguas sucias», entre otras:
++ Los desagües de espacios que contienen animales vivos.
+- Las aguas de lavado de las cocinas no mezcladas con otras.
+- Las aguas de sentina de los espacios de máquinas.
+- Las aguas grises de duchas y lavanderías sin mezclar.
+E: Regla 1.3: inodoros y urinarios, locales de asistencia médica, espacios con animales vivos y otras aguas residuales mezcladas con las anteriores.
+
+P: Según la regla 1.3 del Anexo IV del MARPOL, los desagües de los locales de asistencia médica son aguas sucias cuando proceden de:
++ Lavabos, lavaderos y conductos de esos locales.
+- Las cocinas y gambuzas próximas a la enfermería.
+- Los tanques de agua dulce del dispensario.
+- Los equipos de aire acondicionado de esos locales.
+E: Regla 1.3.2 del Anexo IV revisado.
+
+P: Según la regla 1.4 del Anexo IV del MARPOL, «tanque de retención» es:
++ El tanque utilizado para recoger y almacenar aguas sucias.
+- El tanque de decantación de las aguas de lavado de los tanques de carga.
+- El tanque destinado a los residuos de hidrocarburos (fangos).
+- El tanque de lastre separado situado a popa del buque.
+E: Regla 1.4 del Anexo IV revisado.
+
+P: Según la regla 1.7 del Anexo IV del MARPOL, a efectos de ese Anexo, «persona» significa:
++ Tripulantes y pasajeros.
+- Pasajeros.
+- Tripulantes de servicio.
+- Pasajeros mayores de un año.
+E: Regla 1.7. La MEPC.200(62) añadió la definición de pasajero, que excluye al capitán, los tripulantes y los niños menores de un año.
+
+P: Según la regla 1 del Anexo IV del MARPOL, en la redacción de la Resolución MEPC.200(62), es «buque de pasaje» el que transporta:
++ Más de 12 pasajeros.
+- Más de 15 personas.
+- Más de 36 pasajeros.
+- Más de 50 personas.
+E: Regla 1.7 ter (MEPC.200(62)).
+
+P: Según la regla 1.1 del Anexo IV del MARPOL, es «buque nuevo», entre otros, aquel cuya entrega se produce, después de la entrada en vigor del Anexo:
++ Tres años o más.
+- Dos años o más.
+- Cinco años o más.
+- Un año o más.
+E: Regla 1.1.2; también el contratado o con la quilla colocada en esa fecha o después (regla 1.1.1).
+
+P: Según la regla 2.1 del Anexo IV del MARPOL, sus disposiciones se aplican, en viajes internacionales, a los buques nuevos de arqueo bruto:
++ Igual o superior a 400, o inferior si están autorizados a transportar más de 15 personas.
+- Igual o superior a 300, o inferior si están autorizados a transportar más de 12 personas.
+- Igual o superior a 400, o inferior si están autorizados a transportar más de 12 pasajeros.
+- Igual o superior a 500, o inferior si están autorizados a transportar más de 15 personas.
+E: Regla 2.1.1 y 2.1.2 del Anexo IV revisado.
+
+P: Según la regla 2.1 del Anexo IV del MARPOL, los buques existentes de arqueo bruto igual o superior a 400 en viajes internacionales quedan sujetos al Anexo:
++ Cinco años después de su entrada en vigor.
+- Tres años después de su entrada en vigor.
+- Desde el mismo día de su entrada en vigor.
+- Diez años después de su entrada en vigor.
+E: Regla 2.1.3; igual para los existentes de menos de 400 autorizados a más de 15 personas (regla 2.1.4).
+
+P: Según la regla 2.2 del Anexo IV del MARPOL, los buques existentes con la quilla colocada antes del 2 de octubre de 1983 se equiparán para descargar las aguas sucias conforme a la regla 11:
++ En la medida de lo posible.
+- En el plazo de un año.
+- En el primer reconocimiento.
+- Antes del 1 de enero de 2013.
+E: Regla 2.2 del Anexo IV revisado.
+
+P: Según la regla 3 del Anexo IV del MARPOL, la regla 11 no se aplica a la descarga de aguas sucias resultante de una avería si:
++ Se tomaron precauciones razonables.
+- El buque estaba a más de 12 millas de la tierra más próxima.
+- El capitán la comunicó a la Administración en las 24 horas siguientes.
+- La avería afectaba a la instalación de tratamiento de aguas sucias.
+E: Regla 3.1.2; también la descarga necesaria para la seguridad del buque y de las personas o para salvar vidas (regla 3.1.1).
+
+P: Según la regla 4.1 del Anexo IV del MARPOL, los reconocimientos a los que está sujeto todo buque obligado a cumplir el Anexo son:
++ El inicial, el de renovación y el adicional.
+- El inicial, el anual, el de renovación y el adicional.
+- El inicial, el intermedio y el de renovación.
+- El inicial, el periódico y el adicional.
+E: Regla 4.1: a diferencia de los Anexos I y II, el Anexo IV no prevé reconocimientos anuales ni intermedios.
+
+P: Según la regla 4.1.2 del Anexo IV del MARPOL, el reconocimiento de renovación se hará a intervalos que fije la Administración sin exceder de:
++ Cinco años, salvo los casos de la regla 8.
+- Cuatro años, salvo los casos de la regla 8.
+- Tres años, salvo los casos de la regla 8.
+- Seis años, salvo los casos de la regla 8.
+E: Regla 4.1.2 del Anexo IV revisado.
+
+P: Según la regla 4.4 del Anexo IV del MARPOL, la Administración que delegue los reconocimientos facultará, como mínimo, a los inspectores u organizaciones reconocidas para:
++ Exigir reparaciones y reconocer a petición del Estado del puerto.
+- Expedir certificados en nombre de cualquier Parte del Convenio que lo pida.
+- Imponer sanciones al propietario del buque por incumplimiento del Anexo.
+- Detener el buque en cualquier puerto sin intervención de la Administración.
+E: Regla 4.4 del Anexo IV revisado.
+
+P: Según la regla 5.1 del Anexo IV del MARPOL, el Certificado internacional de prevención de la contaminación por aguas sucias se expide a todo buque que:
++ Haga viajes a puertos o terminales mar adentro de otras Partes.
+- Tenga un arqueo bruto igual o superior a 400, aunque haga viajes nacionales.
+- Transporte más de 12 pasajeros en cualquier tipo de viaje.
+- Disponga de instalación de tratamiento de aguas sucias aprobada.
+E: Regla 5.1, tras un reconocimiento inicial o de renovación.
+
+P: Según la regla 5.2 del Anexo IV del MARPOL, cuando el certificado lo expide una persona u organización autorizada:
++ La Administración asume la plena responsabilidad del certificado.
+- La organización autorizada responde en exclusiva del certificado.
+- El certificado no tiene validez internacional.
+- El certificado vale para los puertos del Estado de abanderamiento.
+E: Regla 5.2 del Anexo IV revisado.
+
+P: Según la regla 6.4 del Anexo IV del MARPOL, el Certificado internacional de prevención de la contaminación por aguas sucias:
++ No se expedirá a buques con pabellón de un Estado que no sea Parte.
+- Se expedirá a cualquier buque que lo solicite en un puerto de una Parte.
+- Podrá expedirse a buques de Estados no Partes por un año.
+- Lo expide el Estado rector del puerto a buques de Estados no Partes.
+E: Regla 6.4 del Anexo IV revisado.
+
+P: Según la regla 7 del Anexo IV del MARPOL, el certificado se extenderá al menos en español, francés o inglés y, si también se usa un idioma oficial del país expedidor:
++ Este prevalecerá en caso de controversia o discrepancia.
+- Prevalecerá el inglés en caso de controversia o discrepancia.
+- Decidirá la Organización en caso de controversia o discrepancia.
+- Prevalecerá el idioma del Estado rector del puerto.
+E: Regla 7 del Anexo IV revisado.
+
+P: Según la regla 8.1 del Anexo IV del MARPOL, el Certificado internacional de prevención de la contaminación por aguas sucias se expide por un período que fije la Administración y que no exceda de:
++ Cinco años desde su expedición.
+- Cuatro años desde su expedición.
+- Tres años desde su expedición.
+- Seis años desde su expedición.
+E: Regla 8.1 del Anexo IV revisado.
+
+P: Según la regla 8.5 del Anexo IV del MARPOL, si al expirar el certificado el buque no está en el puerto en que ha de ser reconocido, la prórroga no excederá de:
++ Tres meses.
+- Cinco meses.
+- Un mes.
+- Seis meses.
+E: Regla 8.5: solo para que el buque termine su viaje al puerto del reconocimiento.
+
+P: Según la regla 9.1 del Anexo IV del MARPOL, todo buque sujeto al Anexo estará equipado con uno de los siguientes sistemas:
++ Un tanque de retención de capacidad suficiente.
+- Un separador de agua e hidrocarburos de 15 ppm aprobado.
+- Un incinerador de residuos aprobado por la Administración.
+- Un sistema de gestión del agua de lastre homologado.
+E: Regla 9.1.3; los otros sistemas son la instalación de tratamiento aprobada (9.1.1) y el sistema de desmenuzamiento y desinfección aprobado (9.1.2).
+
+P: Según la regla 9.1.2 del Anexo IV del MARPOL, el sistema de desmenuzamiento y desinfección aprobado contará con medios de almacenamiento temporal de las aguas sucias para cuando el buque esté:
++ A menos de 3 millas de la tierra más próxima.
+- A menos de 12 millas de la tierra más próxima.
+- En una zona especial del Anexo IV.
+- Atracado en un puerto sin instalaciones de recepción.
+E: Regla 9.1.2 del Anexo IV revisado.
+
+P: Según la regla 9.1.3 del Anexo IV del MARPOL, la capacidad del tanque de retención se fijará atendiendo, entre otros factores, a:
++ La explotación y el número de personas a bordo.
+- El arqueo bruto y la eslora del buque.
+- La potencia propulsora y la velocidad de servicio.
+- La zona de navegación y la estación del año.
+E: Regla 9.1.3: además, dispondrá de un medio que indique visualmente la cantidad de su contenido.
+
+P: Según la regla 9.2 del Anexo IV del MARPOL, introducida por la Resolución MEPC.200(62), el buque de pasaje al que se aplique la regla 11.3 en una zona especial irá equipado con:
++ Una instalación de tratamiento aprobada o un tanque de retención.
+- Un sistema de desmenuzamiento y desinfección o un tanque de retención.
+- Un sistema de desmenuzamiento y desinfección o una instalación aprobada.
+- Cualquiera de los tres sistemas de la regla 9.1, a su elección.
+E: Regla 9.2: en zona especial no vale el sistema de desmenuzamiento y desinfección.
+
+P: Según la regla 9.1.1 del Anexo IV del MARPOL, la instalación de tratamiento de aguas sucias será de un tipo aprobado por:
++ La Administración, teniendo en cuenta las normas de la Organización.
+- El Estado rector del puerto en el que se instale.
+- La sociedad de clasificación, sin intervención de la Administración.
+- El fabricante, conforme a las normas ISO aplicables.
+E: Regla 9.1.1 del Anexo IV revisado.
+
+P: Según la regla 10.1 del Anexo IV del MARPOL, la brida de la conexión universal de descarga de aguas sucias tiene un diámetro exterior de:
++ 210 mm.
+- 170 mm.
+- 100 mm.
+- 180 mm.
+E: Regla 10.1: diámetro exterior 210 mm, círculo de pernos 170 mm, 4 agujeros de 18 mm y espesor de 16 mm.
+
+P: Según la regla 10.1 del Anexo IV del MARPOL, la brida de la conexión universal de descarga de aguas sucias será adecuada para una presión de servicio de:
++ 600 kPa.
+- 1 000 kPa.
+- 300 kPa.
+- 1 600 kPa.
+E: Regla 10.1: admite tuberías de hasta 100 mm de diámetro interior.
+
+P: Según la regla 10.1 del Anexo IV del MARPOL, en los buques con un puntal de trazado de 5 metros o menos, el diámetro interior de la conexión de descarga puede ser de:
++ 38 mm.
+- 50 mm.
+- 25 mm.
+- 75 mm.
+E: Regla 10.1 del Anexo IV revisado.
+
+P: Según la regla 10.2 del Anexo IV del MARPOL, en los buques dedicados a tráficos especiales, como los transbordadores de pasaje:
++ Puede usarse otra conexión aceptada, como acoplamientos rápidos.
+- La brida de la conexión universal debe ser de acero inoxidable de 20 mm de espesor.
+- No se exige ninguna conexión de descarga, porque descargan en el mar.
+- La conexión debe ser la del Anexo I para residuos de hidrocarburos.
+E: Regla 10.2 del Anexo IV revisado.
+
+P: Según la regla 11.1 del Anexo IV del MARPOL, las aguas sucias desmenuzadas y desinfectadas con un sistema aprobado pueden descargarse a una distancia de la tierra más próxima superior a:
++ 3 millas.
+- 4 millas.
+- 12 millas.
+- 25 millas.
+E: Regla 11.1.1: más de 3 millas para las desmenuzadas y desinfectadas; más de 12 millas para las que no lo están.
+
+P: Según la regla 11.1 del Anexo IV del MARPOL, las aguas sucias sin desmenuzar ni desinfectar pueden descargarse a una distancia de la tierra más próxima superior a:
++ 12 millas.
+- 3 millas.
+- 4 millas.
+- 25 millas.
+E: Regla 11.1.1 del Anexo IV.
+
+P: Según la regla 11.1 del Anexo IV del MARPOL, las aguas sucias almacenadas en tanques de retención no se descargarán instantáneamente, sino a un régimen moderado, con el buque en ruta y a una velocidad no inferior a:
++ 4 nudos.
+- 7 nudos.
+- 3 nudos.
+- 6 nudos.
+E: Regla 11.1.1; el régimen de descarga lo aprueba la Administración según las normas de la OMI.
+
+P: Según la regla 11.1.1 del Anexo IV del MARPOL, en la redacción de la MEPC.200(62), deben descargarse a un régimen moderado, en ruta, además de las almacenadas en tanques de retención, las aguas sucias procedentes de:
++ Espacios con animales vivos.
+- Locales de asistencia médica.
+- Cocinas y oficios.
+- Inodoros de la tripulación.
+E: Regla 11.1.1 del Anexo IV en la redacción de la MEPC.200(62).
+
+P: Según la regla 11.1.2 del Anexo IV del MARPOL, la descarga desde una instalación de tratamiento aprobada en funcionamiento exige que el efluente:
++ No produzca sólidos flotantes visibles ni decoloración.
+- Se haga a más de 12 millas de la tierra más próxima.
+- Se haga con el buque a una velocidad de 7 nudos o más.
+- Se anote en el Libro registro de aguas sucias del buque.
+E: Regla 11.1.2: además, los resultados de las pruebas de la instalación constan en el certificado.
+
+P: Según la regla 11.2 del Anexo IV del MARPOL, las normas de descarga de la regla 11.1 no se aplican a los buques que naveguen en aguas bajo la jurisdicción de un Estado:
++ Que imponga requisitos menos rigurosos y descarguen conforme a ellos.
+- Que no sea Parte del Convenio y no disponga de instalaciones de recepción.
+- Que tenga declaradas zonas especiales para las aguas sucias.
+- Que exija la retención a bordo de todas las aguas sucias.
+E: Regla 11.2 del Anexo IV.
+
+P: Según la regla 11.3 del Anexo IV del MARPOL, en la redacción de la MEPC.200(62), dentro de una zona especial la descarga de aguas sucias de los buques de pasaje:
++ Está prohibida, salvo con instalación de tratamiento aprobada.
+- Está permitida a más de 12 millas de la tierra más próxima.
+- Está permitida si las aguas sucias se desmenuzan y desinfectan previamente.
+- Está permitida a régimen moderado, en ruta y a 4 nudos o más.
+E: Regla 11.3: además, el efluente no producirá sólidos flotantes visibles ni decoloración del agua.
+
+P: Según la regla 1 del Anexo IV del MARPOL, en la redacción de la MEPC.200(62), es zona especial a efectos de ese Anexo:
++ El mar Báltico.
+- El mar Mediterráneo.
+- El mar del Norte.
+- El mar Negro.
+E: Regla 1.6.1 del Anexo IV, introducida por la MEPC.200(62), en vigor el 1-1-2013.
+
+P: Según la Resolución MEPC.275(69), la regla 11.3 del Anexo IV del MARPOL surte efecto en la zona especial del mar Báltico para los buques de pasaje nuevos el:
++ 1 de junio de 2019.
+- 1 de junio de 2021.
+- 1 de junio de 2023.
+- 1 de enero de 2016.
+E: MEPC.275(69): 1-6-2019 para los nuevos, 1-6-2021 para los existentes y 1-6-2023 para ciertos existentes que van directamente a o desde puertos situados al este de 28° 10' E.
+
+P: Según la Resolución MEPC.275(69), la regla 11.3 del Anexo IV del MARPOL surte efecto en el mar Báltico para los buques de pasaje existentes, con carácter general, el:
++ 1 de junio de 2021.
+- 1 de junio de 2019.
+- 1 de enero de 2018.
+- 1 de junio de 2025.
+E: MEPC.275(69), apartado 1.2.
+
+P: Según la regla 11.4 del Anexo IV del MARPOL, cuando las aguas sucias estén mezcladas con residuos o aguas residuales de otros Anexos:
++ Se cumplirán también esos Anexos.
+- Se aplicarán las prescripciones del Anexo IV y no las de los otros.
+- Se aplicará la norma del Anexo más favorable a la descarga.
+- La mezcla quedará exceptuada de todos los Anexos.
+E: Regla 11.4 (antes 11.3) del Anexo IV.
+
+P: Según la regla 12bis del Anexo IV del MARPOL, una vez recibidas notificaciones suficientes de los Estados ribereños sobre las instalaciones de recepción para buques de pasaje en una zona especial, la fecha de efecto de la regla 11.3 la fija:
++ La Organización.
+- Cada Estado ribereño.
+- El Estado de abanderamiento.
+- La Comisión Europea.
+E: Regla 12bis.2: la Organización lo notifica a todas las Partes con 12 meses de antelación como mínimo.
+
+P: Según la regla 12bis.2 del Anexo IV del MARPOL, la Organización notificará a las Partes la fecha de efecto de la regla 11.3 en una zona especial con una antelación no inferior a:
++ 12 meses antes de esa fecha.
+- 6 meses antes de esa fecha.
+- 18 meses antes de esa fecha.
+- 24 meses antes de esa fecha.
+E: Regla 12bis.2; hasta esa fecha, los buques en la zona especial cumplen la regla 11.1.
+
+P: Según la regla 12 del Anexo IV del MARPOL, los Gobiernos de las Partes notificarán a la Organización:
++ Las presuntas deficiencias de las instalaciones de recepción.
+- Cada descarga de aguas sucias hecha por buques de su pabellón.
+- La lista de buques con tanque de retención de su pabellón.
+- Las tarifas aplicadas en sus instalaciones de recepción.
+E: Regla 12.2 del Anexo IV revisado.
+
+P: Según la Resolución MEPC.143(54), la regla 13 del Anexo IV del MARPOL, sobre supervisión por el Estado rector del puerto de las prescripciones operacionales, entró en vigor el:
++ 1 de agosto de 2007.
+- 1 de agosto de 2005.
+- 1 de enero de 2013.
+- 1 de febrero de 2007.
+E: MEPC.143(54): aceptación tácita el 1-2-2007 y entrada en vigor el 1-8-2007.
+
+P: Según la Resolución MEPC.115(51), el Anexo IV revisado del MARPOL entró en vigor el:
++ 1 de agosto de 2005.
+- 1 de febrero de 2005.
+- 1 de enero de 2007.
+- 27 de septiembre de 2003.
+E: MEPC.115(51), adoptada el 1-4-2004: aceptación tácita el 1-2-2005 y entrada en vigor el 1-8-2005.
