@@ -231,8 +231,7 @@ def aplicar_estilos():
         .barra-prog {{ margin: .15rem 0 .7rem; }}
         .barra-txt {{ font-size: .88rem; color: #334155; margin-bottom: .25rem; }}
         .barra-fondo {{ height: 10px; border-radius: 6px; background: #e8edf3; overflow: hidden; }}
-        .barra-relleno {{ height: 100%; border-radius: 6px; background-repeat: no-repeat;
-            background-image: linear-gradient(90deg, #d32f2f 0%, #f57c00 30%, #fbc02d 55%, #9ccc3c 78%, #2e7d32 100%); }}
+        .barra-relleno {{ height: 100%; border-radius: 6px; }}
         .epigrafe {{ color: #475569; font-size: .95rem; border-left: 3px solid #b8892d; padding-left: .8rem; margin: .3rem 0 1rem; }}
         .nuevo {{ background: #dc2626; color: white; border-radius: 6px; padding: 1px 7px; font-size: .75rem; font-weight: 700; }}
         @media (max-width: 640px) {{
@@ -246,16 +245,25 @@ def aplicar_estilos():
     )
 
 
+_SEMAFORO = [(0.0, (211, 47, 47)), (0.35, (245, 124, 0)), (0.6, (251, 192, 45)), (0.8, (156, 204, 60)), (1.0, (46, 125, 50))]
+
+
+def _color_semaforo(v):
+    """Color único según el avance: rojo al empezar, naranja, amarillo y verde al llegar al 100 %."""
+    for (x0, c0), (x1, c1) in zip(_SEMAFORO, _SEMAFORO[1:]):
+        if v <= x1:
+            k = (v - x0) / (x1 - x0)
+            return "#%02x%02x%02x" % tuple(round(a + (b - a) * k) for a, b in zip(c0, c1))
+    return "#2e7d32"
+
+
 def barra_progreso(valor, texto=""):
-    """Barra de progreso semáforo: rojo al empezar, naranja y amarillo por el camino, verde al completar.
-    La parte rellena muestra el degradado hasta donde se ha llegado."""
-    v = max(0.0, min(1.0, float(valor or 0)))
-    pct = v * 100
-    escala = 100 / pct * 100 if pct else 100  # el degradado ocupa toda la barra; se ve solo hasta el relleno
+    """Barra de progreso de un solo color, que pasa de rojo a verde a medida que se acerca al 100 %."""
     import html as _html
+    v = max(0.0, min(1.0, float(valor or 0)))
     st.markdown(
         f'<div class="barra-prog"><div class="barra-txt">{_html.escape(texto)}</div>'
-        f'<div class="barra-fondo"><div class="barra-relleno" style="width:{pct:.1f}%;background-size:{escala:.1f}% 100%">'
+        f'<div class="barra-fondo"><div class="barra-relleno" style="width:{v * 100:.1f}%;background:{_color_semaforo(v)}">'
         f'</div></div></div>',
         unsafe_allow_html=True,
     )
