@@ -1095,6 +1095,20 @@
    "fuente": "BOE-A-2022-12013",
    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013",
    "id": 73
+  },
+  {
+   "temas": [
+    "E069"
+   ],
+   "instrumento": "Reglamento de radiocomunicaciones marítimas a bordo de los buques civiles españoles (RD 1185/2006)",
+   "ambito": "Capítulo IV, sección 2.ª (arts. 56 a 60): equipamiento radioeléctrico de las embarcaciones de recreo",
+   "resolucion": "Real Decreto 587/2022",
+   "adopcion": "2022-07-19",
+   "vigor": "2022-07-21",
+   "resumen": "La sección pasa a referirse solo a embarcaciones de recreo. Zona 1: ETB o, en su lugar, MF/HF, más VHF y radiobaliza de 406 MHz; el receptor NAVTEX solo es exigible a las que se explotan con fines lucrativos (lista sexta). Zona 4: como mínimo, VHF radiotelefónico de tipo fijo. Zona 5: VHF fijo o VHF portátil estanco IPX7.",
+   "fuente": "BOE-A-2022-12013",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013",
+   "id": 74
   }
  ]
 }

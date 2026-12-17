@@ -1,0 +1,627 @@
+# E069 · Reglamento de radiocomunicaciones marítimas a bordo de los buques civiles españoles (RD 1185/2006)
+# Fuentes: Real Decreto 1185/2006, de 16 de octubre (BOE-A-2006-18968, texto consolidado con las modificaciones de los RD 1435/2010 y 587/2022).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: clases de pesca (2017 y 2020), zonas A1-A3 españolas (2021), LEB y zona 4 de recreo (2024) y zonas marítimas españolas (2025).
+
+P: Según el artículo 1 del Reglamento aprobado por el Real Decreto 1185/2006, sobre radiocomunicaciones marítimas, su objeto es regular las instalaciones radioeléctricas de los buques civiles españoles destinadas a emisiones:
++ Del servicio móvil marítimo, desde la perspectiva de la seguridad marítima.
+- Del servicio de radiodifusión, desde la perspectiva de la calidad del servicio.
+- De cualquier servicio, desde la perspectiva de la gestión del espectro radioeléctrico.
+- Del servicio fijo por satélite, desde la perspectiva de la defensa nacional.
+E: Art. 1: regular las radiocomunicaciones marítimas y las instalaciones radioeléctricas de los buques civiles españoles destinadas al servicio móvil marítimo del RR de la UIT, desde la perspectiva de la tutela de la seguridad marítima.
+
+P: Según el artículo 2 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los buques pesqueros españoles de eslora igual o superior a 24 metros se rigen en esta materia por el RD 1032/1999 y por:
++ El capítulo III del Reglamento.
+- El capítulo II del Reglamento.
+- El capítulo IV del Reglamento.
+- La sección 2.ª del capítulo II del Reglamento.
+E: Art. 2.4: los pesqueros sujetos al RD 1032/1999 (24 m o más) se rigen por sus preceptos y por el capítulo III del Reglamento. El capítulo II es para los buques SOLAS y el IV para los demás.
+
+P: Según el artículo 2 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), las embarcaciones de recreo y los buques de servicios de puerto de la clase S se rigen por:
++ El capítulo IV del Reglamento.
+- El capítulo II del Reglamento.
+- El capítulo III del Reglamento.
+- El Convenio SOLAS y su capítulo IV.
+E: Art. 2.5: los mercantes no SOLAS, los pesqueros no regulados por el RD 1032/1999, los de recreo, los de clase T menores de 300 GT, los de clase S y, en general, los restantes buques civiles se rigen por el capítulo IV.
+
+P: Según la disposición transitoria segunda del Real Decreto 1185/2006, los buques españoles mantienen en la mar una escucha continua en la frecuencia de socorro radiotelefónica de 156,800 MHz desde:
++ El puesto de gobierno.
+- La sala de radio del buque.
+- El cuarto de derrota del buque.
+- El puente alto o magistral del buque.
+E: Disposición transitoria segunda: escucha continua en 156,800 MHz (canal 16 de VHF) desde el puesto de gobierno; se mantiene indefinidamente mientras la Administración no modifique la obligación (Resolución de 4-12-2007).
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el certificado de Operador Restringido del SMSSM (COR) habilita a su titular para operar las estaciones de barco:
++ En la zona marítima A1.
+- En las zonas A1 y A2.
+- En las zonas A1, A2 y A3.
+- En todas las zonas.
+E: Art. 3.5 d): el COR habilita para operar estaciones de barco únicamente en la zona A1; el COG (letra c) habilita en todas las zonas marítimas del SMSSM, cualquiera que sea el porte del buque.
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el servicio NAVTEX internacional transmite la información sobre seguridad marítima en 518 kHz:
++ En idioma inglés.
+- En el idioma nacional.
+- En inglés y en francés.
+- En inglés y en español.
+E: Art. 3.5 o): coordinación de la transmisión y recepción automática en 518 kHz de información sobre seguridad marítima mediante telegrafía de impresión directa de banda estrecha utilizando el idioma inglés.
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la zona marítima A2 es la zona, excluida la A1, comprendida en la cobertura radiotelefónica de una estación costera:
++ De ondas hectométricas.
+- De ondas decamétricas.
+- De ondas métricas.
+- De ondas kilométricas.
+E: Art. 3.5 u): A2, excluida la A1, cobertura radiotelefónica de al menos una estación costera de ondas hectométricas, con alerta de LSD continuo; A1 es la de ondas métricas (letra t).
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la zona marítima A3 es la zona, excluidas la A1 y la A2, comprendida en la cobertura de:
++ Un satélite geoestacionario de Inmarsat.
+- Un satélite de órbita polar de Cospas-Sarsat.
+- Una estación costera de ondas decamétricas.
+- Una estación terrena costera de Iridium.
+E: Art. 3.5 v): A3 es la zona, excluidas A1 y A2, comprendida en la cobertura de un satélite geoestacionario de Inmarsat con alerta continuo; A4 es cualquier otra zona (letra w).
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la «escucha continua» puede interrumpirse:
++ Por breves intervalos debidos a las propias comunicaciones o al mantenimiento.
+- Por las noches, si el buque navega en una zona marítima A1 cubierta.
+- Cuando el buque permanece fondeado en aguas de un puerto nacional.
+- Cuando el capitán lo decida por razones operativas del buque.
+E: Art. 3.5 k): escucha no interrumpida, salvo durante los breves intervalos en que la recepción esté bloqueada por las propias comunicaciones o las instalaciones sean objeto de mantenimiento o verificación periódicos.
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el tráfico operacional y de correspondencia pública distinto de los mensajes de socorro, urgencia y seguridad se denomina:
++ Radiocomunicaciones generales.
+- Comunicaciones de puente a puente.
+- Información sobre seguridad marítima.
+- Comunicaciones de rutina portuaria.
+E: Art. 3.5 n): radiocomunicaciones generales es el tráfico operacional y de correspondencia pública, que puede incluir tráfico de seguridad distinto de los mensajes de socorro, urgencia y seguridad.
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), son identidades del SMSSM las del servicio móvil marítimo, las de Inmarsat, en ciertos casos el número de serie y:
++ El distintivo de llamada del buque.
+- El número de la patente de navegación.
+- El número OMI de identificación.
+- La matrícula y el folio del buque.
+E: Art. 3.5 b): identidades del servicio móvil marítimo, distintivo de llamada, identidades de Inmarsat y, en ciertos casos, la identidad del número de serie transmitidas por el equipo y que identifican al buque.
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), a efectos de equipamiento, la zona de navegación de recreo 2 comprende la navegación entre la costa y la línea paralela a la misma trazada a:
++ 60 millas.
+- 25 millas.
+- 12 millas.
+- 150 millas.
+E: Art. 3.6: zona 1 ilimitada; zona 2, 60 millas; zona 3, 25 millas; zona 4, 12 millas; zona 5, 5 millas de un abrigo; zona 6, 2 millas de un abrigo; zona 7, aguas protegidas.
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la zona de navegación de recreo en la que la embarcación no se aleja más de 5 millas de un abrigo o playa accesible es la:
++ Zona 5.
+- Zona 4.
+- Zona 6.
+- Zona 3.
+E: Art. 3.6 e): zona 5, no más de 5 millas de un abrigo o playa accesible; la zona 6 es de 2 millas y la zona 4 llega a 12 millas de la costa.
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la zona de navegación de recreo 7 corresponde a:
++ Aguas protegidas: puertos, radas y bahías abrigadas.
+- La navegación a menos de 2 millas de un abrigo o playa accesible.
+- La navegación hasta 12 millas de la costa, paralela a ella.
+- Las aguas interiores de embalses, ríos, lagos y canales navegables.
+E: Art. 3.6 g): zona 7, navegación para aguas costeras protegidas, puertos, radas, bahías abrigadas y aguas protegidas en general.
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la pesca de litoral es la que se practica entre el litoral y la línea de 60 millas paralela al mismo y entre los paralelos:
++ 52° N y 20° N.
+- 60° N y 35° S.
+- 45° N y 25° N.
+- 52° N y 35° S.
+E: Art. 3.7 b): pesca de litoral, entre el litoral y la línea de 60 millas y entre los paralelos 52° N y 20° N; la de altura, fuera de las 60 millas, entre 60° N y 35° S y los meridianos 52° E y 20° W.
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la pesca que se ejerce sin limitación de mares ni distancias a la costa fuera de la zona de la pesca de altura es la pesca:
++ De gran altura.
+- De altura.
+- De litoral.
+- De altura oceánica.
+E: Art. 3.7 d): pesca de gran altura. Las clases del capítulo IV son local (10 millas), litoral, altura y gran altura.
+
+P: Según el artículo 3 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), en su redacción dada por el RD 1435/2010, la embarcación de recreo es la que tiene un casco de eslora comprendida entre:
++ 2,5 y 24 metros.
+- 2,5 y 15 metros.
+- 6 y 24 metros.
+- 2,5 y 12 metros.
+E: Art. 3.5 z): embarcación de recreo, de 2,5 a 24 metros de eslora; buque de recreo (zz), eslora superior a 24 metros.
+
+P: Según el artículo 4 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), en las zonas marítimas españolas el servicio en ondas decamétricas (HF) se presta de manera parcial en las frecuencias de:
++ 8414,5 kHz y 12577 kHz.
+- 2187,5 kHz y 4207,5 kHz.
+- 6312 kHz y 16804,5 kHz.
+- 2182 kHz y 8291 kHz.
+E: Art. 4.1: zonas A1, A2 y A3 con cobertura de al menos una costera nacional con escucha continua en VHF, MF y HF; en HF el servicio se presta de manera parcial en 8414,5 kHz y 12577 kHz.
+
+P: Según el artículo 4 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), a efectos del equipamiento radioeléctrico, la zona norte/sur de la costa portuguesa se considera zona marítima:
++ A2.
+- A1.
+- A3.
+- A4.
+E: Art. 4.2 c): la zona norte/sur de la costa portuguesa se considera A2.
+
+P: Según el artículo 4 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la zona comprendida entre cualquier punto de la costa nacional peninsular o insular y los puertos del archipiélago canario tiene la consideración de zona marítima:
++ A3.
+- A1.
+- A2.
+- A4.
+E: Art. 4.2 d): A3, igual que la zona de la costa del noroeste africano a más de 150 millas de una costera nacional; en cambio, entre islas del archipiélago canario es A1 (letra a).
+
+P: Según el artículo 4 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la zona entre el litoral mediterráneo y sur peninsulares y los puertos de Ceuta o Melilla se considera zona marítima:
++ A1.
+- A2.
+- A3.
+- A4.
+E: Art. 4.2 a): se considera a todos los efectos zona A1, como la zona entre islas de los archipiélagos canario o balear.
+
+P: Según el artículo 5 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el órgano competente para asignar las identidades del servicio móvil marítimo (MMSI) a los buques nacionales es:
++ La Dirección General de la Marina Mercante.
+- La Secretaría de Estado de Telecomunicaciones.
+- La Sociedad de Salvamento y Seguridad Marítima.
+- La Capitanía marítima del puerto de matrícula.
+E: Art. 5.1: la DGMM asigna los MMSI para los equipos LSD y las radiobalizas y mantiene una base de datos conectada con el CNCS; también asigna las identidades de las costeras y CCS.
+
+P: Según el artículo 5 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el plazo máximo para resolver y notificar la asignación de un MMSI y el sentido del silencio son:
++ Un mes, con silencio desestimatorio.
+- Un mes, con silencio estimatorio.
+- Tres meses, con silencio desestimatorio.
+- Quince días, con silencio estimatorio.
+E: Art. 5.2: plazo máximo de un mes; se entiende desestimada la solicitud si en dicho plazo no se dicta y notifica la resolución.
+
+P: Según el artículo 6 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el diario del servicio radioeléctrico debe estar legalizado por:
++ La Capitanía marítima de primera o la DGMM.
+- Un notario o el cónsul del puerto de escala.
+- La organización reconocida del buque.
+- El armador y el capitán conjuntamente.
+E: Art. 6.2: legalizado por la Capitanía marítima de primera o por la DGMM y firmado por el capitán o responsable; tiene validez de documento público.
+
+P: Según el artículo 6 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los diarios del servicio radioeléctrico se conservan a bordo durante un período de:
++ Al menos dos años.
+- Al menos un año.
+- Al menos tres años.
+- Al menos cinco años.
+E: Art. 6.3: se conservan en la estación radioeléctrica y, una vez completados, a bordo al menos dos años, a disposición de la Administración marítima.
+
+P: Según el artículo 6 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), si en el diario del servicio radioeléctrico se reflejan datos falsos, el responsable ante la Administración marítima es:
++ El oficial de guardia correspondiente.
+- El capitán del buque, como responsable de la estación.
+- El operador o armador del buque.
+- El oficial radioelectrónico del buque.
+E: Art. 6.2: si hubiera datos falsos reflejados en el diario, será responsable ante la Administración marítima el oficial de guardia correspondiente.
+
+P: Según el artículo 6 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el diario del servicio radioeléctrico consta de:
++ Cien hojas, de 210 x 297 mm y encuadernado apaisado.
+- Doscientas hojas, de 210 x 297 mm y encuadernado vertical.
+- Cien hojas, de 148 x 210 mm y encuadernado vertical.
+- Cincuenta hojas, de 210 x 297 mm y encuadernado apaisado.
+E: Art. 6.4: páginas de 210 x 297 mm, encuadernado de forma apaisada, cien hojas; anotaciones con tinta y sin arrancar ninguna página.
+
+P: Según el artículo 7 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), están excluidas de la obligación de disponer de licencia de estación de barco (LEB):
++ Las de recreo de las zonas 4 a 7, salvo que instalen un fijo con LSD o una radiobaliza.
+- Las de recreo de las zonas 1 a 3, si llevan un equipo de VHF fijo con LSD y radiobaliza.
+- Las de recreo de cualquier zona, si su eslora es igual o inferior a 12 metros.
+- Las de pesca local, salvo que instalen voluntariamente un equipo de MF con LSD.
+E: Art. 7.1: se excluye a las de recreo de las zonas 4 a 7, salvo que instalen voluntariamente un equipo fijo con LSD o una radiobaliza, en cuyo caso deben disponer de MMSI.
+
+P: Según el artículo 7 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), no se incluyen en la licencia de estación de barco:
++ Los radares, sondas y emisores que no son de radiocomunicación.
+- Los equipos de VHF fijos instalados de manera voluntaria a bordo del buque.
+- Las radiobalizas de 406 MHz de activación automática y manual del buque.
+- Los equipos de MF/HF con llamada selectiva digital instalados en el buque.
+E: Art. 7.1: no se incluyen equipos emisores como radares, sondas u otros que no sean transmisores de radiocomunicaciones marítimas; tampoco necesitan LEB los buques que solo llevan VHF portátiles de emergencia.
+
+P: Según el artículo 7 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la licencia de estación de barco tiene un período de validez de cinco años para:
++ Los buques de pasaje, los de carga de 300 GT o más y los pesqueros de 24 m o más.
+- Todos los buques civiles españoles, con independencia de su tipo y de su porte.
+- Las embarcaciones de recreo de las zonas 1 a 3 y los pesqueros de altura.
+- Los buques de carga de menos de 300 GT y los de servicios de puerto de la clase S.
+E: Art. 7.2: 5 años para los de pasaje, carga de 300 GT o más, pesca de 24 m o más y servicios de puerto clase T; para el resto, validez indefinida.
+
+P: Según el artículo 7 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), cuando un buque con licencia en vigor cambia de nombre o de propietario sin modificar su equipamiento radioeléctrico:
++ Se expide una nueva licencia con el mismo período de vigencia que la original.
+- Se expide una nueva licencia con un nuevo período de validez de cinco años.
+- Basta con anotar el cambio en el diario del servicio radioeléctrico del buque.
+- La licencia original queda sin efecto y debe tramitarse una inspección completa.
+E: Art. 7.4: se expide una nueva licencia con el mismo período de vigencia que figuraba en la original y se deja constancia escrita en el reverso.
+
+P: Según el artículo 7 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la licencia provisional que expida una organización reconocida a un buque que se encuentra en el extranjero tendrá una validez:
++ Hasta cinco meses o hasta el primer puerto español.
+- No superior a tres meses, prorrogable una vez por otros tres.
+- No superior a un año o hasta la siguiente inspección periódica.
+- Igual a la de la licencia caducada, sin ningún límite máximo.
+E: Art. 7.5: el período de validez de esta licencia no podrá ser superior a cinco meses o hasta la llegada del buque al primer puerto español.
+
+P: Según el artículo 8 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), cuando un buque vaya a abanderarse en otro Estado, la baja de su radiobaliza de 406 MHz en la base de datos la comunica:
++ El armador o su representante legal a la DGMM.
+- El distribuidor autorizado de la radiobaliza.
+- La organización reconocida del nuevo pabellón.
+- La Capitanía marítima del puerto de salida.
+E: Art. 8.5: el armador o su representante legal comunican la baja a la DGMM, directamente o a través de cualquier capitanía marítima.
+
+P: Según el artículo 8 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la hoja de programación de una radiobaliza de 406 MHz, antes de su envío al buque, la remite a la DGMM:
++ El distribuidor autorizado que la programa.
+- El armador del buque en que se instale.
+- El capitán tras su primera prueba.
+- La Capitanía marítima del puerto.
+E: Art. 8.2: una vez programada y antes de enviarla al buque, el distribuidor autorizado remite a la DGMM la hoja de programación (anexo III) con copia del registro de programación original.
+
+P: Según el artículo 8 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), toda radiobaliza instalada en un buque español debe llevar marcadas en su exterior:
++ Las instrucciones en castellano, la caducidad de las baterías y la identificación del buque.
+- Las instrucciones en inglés, la fecha de instalación y el número de serie del fabricante.
+- El número de registro de la DGMM, la potencia de emisión y la zona marítima autorizada.
+- La fecha de la última prueba anual, el nombre del armador y la capitanía de matrícula.
+E: Art. 8.6: instrucciones de funcionamiento en castellano, fecha de caducidad de las baterías e identificación del buque (nombre, distintivo de llamada y MMSI).
+
+P: Según el artículo 8 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), cuando la radiobaliza de un buque se acciona involuntariamente, el capitán debe:
++ Ponerlo en conocimiento de la Administración marítima.
+- Desconectarla y anotar el hecho en el diario, sin necesidad de otra comunicación.
+- Comunicarlo al distribuidor autorizado para que la reprograme en el primer puerto.
+- Esperar a la llegada a puerto para informar a la Capitanía marítima por escrito.
+E: Art. 8.7: debe ponerlo en conocimiento de la Administración marítima para evitar la utilización injustificada de los medios de salvamento, a través de cualquier estación costera o CCS.
+
+P: Según el artículo 9 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), las empresas instaladoras de tipo M-2 están autorizadas a instalar todos los equipos de los buques que naveguen por las zonas marítimas:
++ A1 y A2.
+- A1, A2 y A3.
+- A3 y A4.
+- A1.
+E: Art. 9.10: M-1, todos los equipos con independencia de la zona; M-2, todos los equipos de buques de zonas A1 y A2; M-3, equipos determinados.
+
+P: Según el artículo 9 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el seguro de responsabilidad civil exigido a las empresas instaladoras de tipo M-1 es de:
++ 300.000 euros.
+- 150.000 euros.
+- 600.000 euros.
+- 30.000 euros.
+E: Art. 9.8 f): 300.000 € para las empresas de tipo M-1, 150.000 € para las M-2 y 30.000 € para las M-3.
+
+P: Según el artículo 9 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la autorización de inscripción como empresa instaladora tendrá una vigencia de:
++ Cinco años prorrogables.
+- Tres años prorrogables.
+- Diez años no prorrogables.
+- Duración indefinida.
+E: Art. 9.5: la DGMM resuelve en el plazo máximo de tres meses y la autorización tiene una vigencia de cinco años prorrogables.
+
+P: Según el artículo 10 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los proyectos de la instalación radioeléctrica de los buques de eslora inferior a 24 metros se remiten para su tramitación a:
++ La Capitanía marítima de primera donde vaya a realizarse la instalación.
+- El Director General de la Marina Mercante, que resuelve en tres meses.
+- La organización reconocida que vaya a emitir el certificado del buque.
+- El colegio profesional del técnico que firma el proyecto de instalación.
+E: Art. 10.5: los de 24 metros o más se dirigen al Director General de la Marina Mercante (resolución en tres meses); los de eslora inferior, a la Capitanía marítima de primera.
+
+P: Según el artículo 10 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), a efectos de la instalación radioeléctrica se considera transformación o reforma:
++ La instalación de tres o más equipos radioeléctricos.
+- La sustitución de un equipo por otro de iguales características.
+- El cambio de baterías de una radiobaliza o de un respondedor.
+- La instalación de un equipo portátil de VHF adicional.
+E: Art. 10.4: adaptación al SMSSM, modificaciones estructurales que exijan desmontar equipos, cableado o antenas, instalación de tres o más equipos e instalación del registrador de datos de travesía (RDT).
+
+P: Según el artículo 11 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los puntos de activación de servicios (PSA) de Inmarsat se comprometen a enviar a Inmarsat las solicitudes de activación en un plazo no superior a:
++ Seis horas.
+- Veinticuatro horas.
+- Doce horas.
+- Una hora.
+E: Art. 11.1 b): aceptar todas las solicitudes de activación y enviarlas a Inmarsat en un plazo no superior a seis horas desde su recepción; necesitan autorización de la DGMM.
+
+P: Según el artículo 12 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), en las embarcaciones de recreo la instalación de equipos radioeléctricos:
++ Solo debe notificarse, y no si tienen 12 m o menos y carecen de LEB.
+- Requiere autorización previa de la Capitanía marítima de primera.
+- Requiere autorización previa de la DGMM si la eslora pasa de 12 m.
+- No requiere notificación ni autorización alguna, en ningún caso.
+E: Art. 12.1: todos los equipos se registran y precisan autorización previa, salvo en las de recreo, en las que solo es obligatoria la notificación; las de 12 metros o menos no notifican salvo que tengan LEB.
+
+P: Según el artículo 13 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el certificado de seguridad radioeléctrica de los buques de pesca de eslora inferior a 24 metros tiene una validez máxima de:
++ Dos años.
+- Un año.
+- Cinco años.
+- Cuatro años.
+E: Art. 13.1: validez máxima de dos años para los buques de pesca de eslora inferior a 24 metros y de un año para el resto de los buques.
+
+P: Según el artículo 18 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el número de registro asignado por la DGMM a un tipo de equipo tiene, salvo que el certificado exprese otro, un período de validez de:
++ Cinco años.
+- Tres años.
+- Ocho años.
+- Diez años.
+E: Art. 18.3: cinco años desde la emisión del certificado reglamentario que avale la aprobación del equipo, salvo que este exprese otro período.
+
+P: Según el artículo 20 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los fabricantes deben disponer de repuestos para el mantenimiento de sus equipos durante un período no inferior a:
++ Ocho años desde la asignación del número de registro.
+- Cinco años desde la venta del equipo al armador del buque.
+- Diez años contados desde la fecha de fabricación del equipo.
+- La vida útil del equipo declarada por el propio fabricante.
+E: Art. 20: al menos durante un período no inferior a ocho años contados a partir de la asignación del número de registro.
+
+P: Según el artículo 21 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el receptor de llamada intensificada a grupos (LIG) es obligatorio para los buques que naveguen permanentemente:
++ Por zonas sin servicio NAVTEX.
+- Por las zonas marítimas A3 y A4 del SMSSM.
+- Por zonas a más de 60 millas de la costa.
+- Por zonas sin cobertura de estaciones de MF.
+E: Art. 21.2: el receptor LIG es obligatorio para todos los buques que naveguen de manera permanente por zonas en las que no esté establecido el servicio NAVTEX.
+
+P: Según el artículo 21 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los mensajes impresos por los receptores NAVTEX y LIG se conservan a bordo durante:
++ Al menos un año desde que se acaba el rollo.
+- Al menos dos años desde su recepción a bordo.
+- Al menos seis meses desde su recepción.
+- El viaje en curso y hasta la siguiente escala.
+E: Art. 21.1: se conservan durante un período mínimo de un año desde la finalización del rollo de papel impreso.
+
+P: Según el artículo 21 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los receptores NAVTEX que se instalen a partir del 1 de junio de 2007 deben ser aptos para recibir en las frecuencias de:
++ 518 kHz y 490 kHz.
+- 518 kHz y 4209,5 kHz.
+- 490 kHz y 2182 kHz.
+- 518 kHz y 2187,5 kHz.
+E: Art. 21.3: los receptores NAVTEX deben recibir en 518 kHz; los instalados desde el 1 de junio de 2007, en 518 kHz y 490 kHz.
+
+P: Según el artículo 22 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la radiobaliza de 406 MHz de activación automática se instalará:
++ En la cubierta del puente, fuera y cerca de él, junto a la salida a los alerones.
+- En lo alto del mástil de radar, libre de obstáculos y accesible por escala vertical.
+- Dentro del puente de navegación, junto a la consola de radiocomunicaciones.
+- Junto a las embarcaciones de supervivencia, en la cubierta de botes del buque.
+E: Art. 22.1 a) y c): en la misma cubierta del puente, fuera de él y cercana, cerca de la puerta de salida a los alerones, libre para flotar; nunca en mástiles a los que solo se acceda por escala vertical.
+
+P: Según el artículo 22 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la radiobaliza de 406 MHz que se instale en los buques españoles deberá llevar un localizador que emita en:
++ 121,5 MHz.
+- 156,525 MHz.
+- 243 MHz.
+- 9 GHz.
+E: Art. 22.1 b): del tipo de activación y liberación automática y también manual, y provista de un localizador en la frecuencia aeronáutica de emergencia de 121,5 MHz.
+
+P: Según el artículo 22 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la prueba de funcionamiento de las radiobalizas de las embarcaciones de recreo tiene una periodicidad:
++ Cuatrienal, por empresas autorizadas.
+- Anual, por inspectores de la capitanía.
+- Bienal, por la entidad colaboradora.
+- Quinquenal, por el propio fabricante.
+E: Art. 22.1 e): prueba anual por inspectores de la capitanía o empresas autorizadas; en las embarcaciones de recreo, cuatrienal y por empresas autorizadas.
+
+P: Según el artículo 22 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), por regla general, el dispositivo de liberación de una radiobaliza tiene una vida útil desde su instalación no superior a:
++ Dos años.
+- Cuatro años.
+- Un año.
+- Cinco años.
+E: Art. 22.1 g) y h): las baterías, por regla general, no más de cuatro años; el dispositivo de liberación, no más de dos años.
+
+P: Según el artículo 22 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), las radiobalizas personales de los buques pesqueros:
++ Funcionan en 121,5 MHz, van en el chaleco y se activan en el agua.
+- Funcionan en 406 MHz, van en el chaleco y se activan pulsando un botón.
+- Funcionan en 121,5 MHz, van en el puente y se activan a distancia.
+- Funcionan en 406 MHz, van en la balsa y se activan al zafarse.
+E: Art. 22.2 a): han de funcionar únicamente en 121,5 MHz, incorporadas al chaleco salvavidas, con activación automática en caso de caída al agua y también manual; en el puente habrá un receptor de sus señales.
+
+P: Según el artículo 23 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los VHF portátiles disponen de una batería primaria precintada para emergencias, que será de color:
++ Amarillo o naranja.
+- Rojo o naranja.
+- Amarillo o verde.
+- Blanco o rojo.
+E: Art. 23.1: batería primaria de color amarillo o naranja precintada, apta solo para emergencias, y otra secundaria recargable para uso diario; la primaria tiene una vida útil de cuatro años.
+
+P: Según el artículo 24 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), en los buques obligados a disponer de dos respondedores de radar, estos se sitúan:
++ En ambas bandas, visibles desde el puente.
+- En los dos botes salvavidas más alejados del puente.
+- En la sala de radio, junto a la consola del SMSSM.
+- En el mástil de proa, junto a la antena de radar.
+E: Art. 24.1: en soportes a ambas bandas del buque, dentro o fuera del mismo, claramente visibles desde el puente y de recogida sencilla para llevarlos a las embarcaciones de supervivencia.
+
+P: Según el artículo 25 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), entre los documentos de servicio de los buques de los capítulos II y III que navegan por las zonas A2, A3 o A4 figura:
++ El nomenclátor de estaciones costeras (Lista IV UIT).
+- El registro de las inspecciones del Estado rector del puerto.
+- El manual de gestión de la seguridad del buque (Código IGS).
+- El libro de registro de hidrocarburos del buque (MARPOL).
+E: Art. 25.1: LEB, certificados de operadores, diario, Lista VIIA, cuadro de identidades, nomenclátores de costeras (Lista IV) y de estaciones de barco (Lista V), manual o RR y listas de costeras, CCS y NAVTEX españoles.
+
+P: Según el artículo 26 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el cargador de las baterías de reserva debe iniciar la carga cuando su capacidad alcance un nivel:
++ No inferior al 70 por ciento de su carga útil.
+- No inferior al 50 por ciento de su carga útil.
+- No inferior al 90 por ciento de su carga útil.
+- No inferior al 30 por ciento de su carga útil.
+E: Art. 26.6: carga continua y automática, iniciándose cuando la capacidad alcance un nivel no inferior al 70 % de su carga útil y manteniéndose en flotación al 100 %.
+
+P: Según el artículo 26 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), las baterías de reserva de los equipos radioeléctricos:
++ No se situarán nunca en la sala de máquinas.
+- Se situarán preferentemente en la sala de máquinas.
+- Se situarán en la magistral, sobre el puente de gobierno.
+- Se situarán bajo la línea de flotación, para estabilidad.
+E: Art. 26.11: se sitúan en posición elevada, accesible y cerca de la instalación, preferentemente en un pañol estanco y ventilado; nunca en la sala de máquinas, y se evitará la magistral.
+
+P: Según el artículo 27 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los equipos de VHF utilizados únicamente para telefonía deberán llevar:
++ El canal 70 inhibido.
+- El canal 16 inhibido.
+- El canal 13 inhibido.
+- El canal 6 inhibido.
+E: Art. 27.7: los VHF solo funcionarán en los canales del apéndice 18 del RR; los utilizados únicamente para telefonía llevarán el canal 70 (LSD) inhibido.
+
+P: Según el artículo 27 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), las antenas transmisoras de VHF tendrán polarización vertical y se situarán a una distancia de cualquier superestructura de material conductivo de:
++ Al menos 2 metros.
+- Al menos 5 metros.
+- Al menos 1 metro.
+- Al menos 3 metros.
+E: Art. 27.11: polarización vertical, en posición elevada y libre de obstáculos y a una distancia mínima de 2 metros de cualquier superestructura de materiales conductivos.
+
+P: Según el artículo 27 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la potencia de los equipos de comunicaciones a bordo en frecuencias entre 450 y 470 MHz no podrá ser superior a:
++ 2 vatios.
+- 5 vatios.
+- 1 vatio.
+- 25 vatios.
+E: Art. 27.16: potencia nunca superior a 2 vatios y, si se instalan en puntos fijos, sus antenas no sobrepasarán el nivel del puente en más de 3,5 metros.
+
+P: Según el artículo 27 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el reloj de precisión de la estación radioeléctrica estará regulado:
++ Con el tiempo universal coordinado (UTC).
+- Con la hora oficial del puerto de matrícula.
+- Con la hora legal de la zona de navegación.
+- Con la hora del Centro de Salvamento.
+E: Art. 27.6: toda instalación llevará marcados el distintivo de llamada y el MMSI e irá provista de un reloj de precisión regulado exclusivamente con el UTC.
+
+P: Según el artículo 29 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), si el operador del buque opta por el mantenimiento en tierra, el contrato con la empresa de servicios incluirá un mantenimiento preventivo:
++ Al menos una vez al año.
+- Al menos cada seis meses.
+- Al menos cada dos años.
+- Al menos en cada escala.
+E: Art. 29.2: obligatoriedad de realizar un mantenimiento preventivo del equipamiento radioeléctrico al menos una vez al año, en lo posible antes de la inspección de la instalación.
+
+P: Según el artículo 30 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), las condiciones de funcionamiento del radar se revisan antes de cada navegación y, navegando:
++ Al menos cada cuatro horas.
+- Al menos cada dos horas.
+- Al menos cada guardia de doce horas.
+- Al menos una vez al día.
+E: Art. 30.5: antes del inicio de cada navegación y, al menos, cada cuatro horas cuando el buque se encuentre navegando; el resultado se anota en el diario radioeléctrico o en el de navegación.
+
+P: Según el artículo 30 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el diámetro efectivo mínimo de la pantalla del radar obligatorio en buques iguales o mayores de 1.000 toneladas es de:
++ 340 mm.
+- 250 mm.
+- 180 mm.
+- 400 mm.
+E: Art. 30.3: 340 mm en buques de 1.000 toneladas o más; 250 mm en los de 300 o más y en las naves de gran velocidad; 180 mm en el resto.
+
+P: Según el artículo 34 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), entre los buques SOLAS no están obligados a llevar el diario del servicio radioeléctrico los autorizados a viajes entre puertos españoles en navegaciones de:
++ 20 millas o menos desde la costa.
+- 60 millas o menos desde la costa.
+- 12 millas o menos desde la costa.
+- 150 millas o menos desde la costa.
+E: Art. 34: con la excepción de los buques autorizados a realizar únicamente viajes entre puertos españoles en navegaciones iguales o inferiores a 20 millas desde la costa.
+
+P: Según el artículo 35 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la potencia de emisión de los transmisores de MF y HF de los buques SOLAS que naveguen por las zonas A3 o A4 no será inferior a:
++ 100 vatios.
+- 75 vatios.
+- 150 vatios.
+- 50 vatios.
+E: Art. 35.2: no inferior a 100 vatios en zonas A3 o A4 y a 75 vatios para los que solo naveguen por la zona A2.
+
+P: Según el artículo 36 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), en un buque SOLAS que navega solo por la zona A1 y no opta por el mantenimiento a bordo, el capitán y los oficiales de guardia deben poseer:
++ El certificado de Operador Restringido (COR).
+- El certificado de Operador General (COG).
+- El certificado de Operador Radiotelefonista.
+- El título de oficial radioelectrónico.
+E: Art. 36.1: deben estar en posesión del COG si el buque navega por zonas A2, A3 o A4, o del COR si navega únicamente por la zona A1.
+
+P: Según el artículo 38 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el equipo principal de un buque SOLAS que navega por las zonas A3/A4 será la ETB, salvo que navegue en zona A4 de manera permanente, en cuyo caso será:
++ La instalación de MF/HF, y la ETB el duplicado.
+- Una segunda ETB, y la MF/HF el duplicado.
+- La instalación de VHF, y la MF/HF el duplicado.
+- La radiobaliza de 406 MHz, y la ETB el duplicado.
+E: Art. 38.5: si navega por A4 permanentemente o por prolongados períodos, el equipo principal será la MF/HF, cuya telegrafía de impresión directa no podrá sustituirse, y el duplicado será la ETB.
+
+P: Según el artículo 43 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), en los buques pesqueros del capítulo III, el diario del servicio radioeléctrico es obligatorio a partir de una eslora de:
++ 35 metros, salvo si faenan solo en la zona A1.
+- 24 metros, en todas las zonas marítimas.
+- 45 metros, salvo si faenan solo en la zona A1.
+- 75 metros, en todas las zonas marítimas.
+E: Art. 43: obligatorio para los de 35 metros o más; no lo están los de 24 a 35 metros ni los mayores de 35 que faenan exclusivamente en la zona A1, que anotan en el diario de a bordo.
+
+P: Según el artículo 47 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los pesqueros de eslora inferior a 45 metros que faenan exclusivamente en la zona A1 podrán ir provistos únicamente de dos VHF portátiles si llevan a bordo:
++ Seis o menos tripulantes.
+- Diez o menos tripulantes.
+- Cuatro o menos tripulantes.
+- Doce o menos tripulantes.
+E: Art. 47.2: podrán ir provistos únicamente de dos equipos radiotelefónicos portátiles de VHF si llevan a bordo seis o menos tripulantes.
+
+P: Según el artículo 51 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), ningún buque del capítulo IV podrá salir de puerto mientras no esté en condiciones de transmitir y recibir los alertas de socorro:
++ Buque-costera, costera-buque y buque-buque.
+- Buque-costera, buque-aeronave y buque-satélite.
+- Costera-buque, costera-CCS y aeronave-buque.
+- Buque-buque, buque-satélite y satélite-costera.
+E: Art. 51.1: transmitir y recibir los alertas de socorro buque-costera, costera-buque y buque-buque a través de los equipos que esté obligado a llevar.
+
+P: Según el artículo 52 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), en los buques del capítulo IV la potencia de emisión de los transmisores de MF o MF/HF no será inferior a:
++ 75 vatios.
+- 100 vatios.
+- 50 vatios.
+- 25 vatios.
+E: Art. 52.6: no inferior a 75 vatios. Además, los equipos de VHF de LSD podrán ser de clase D (art. 52.4).
+
+P: Según el artículo 54 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), en los buques del capítulo IV el diario del servicio radioeléctrico es obligatorio para:
++ Los de clase T de 150 GT o más y los de pasaje que naveguen a más de 20 millas.
+- Todos los buques de pesca de litoral, altura y gran altura del capítulo IV.
+- Las embarcaciones de recreo de las zonas 1 y 2 explotadas con fines lucrativos.
+- Los buques de servicios de puerto de clase S con espacios cubiertos habitables.
+E: Art. 54: obligatorio para los de carga o servicios de puerto clase T de 150 toneladas o más y para los de pasaje autorizados a navegaciones superiores a 20 millas.
+
+P: Según el artículo 55 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), en los buques del capítulo IV las fuentes de reserva alimentan las instalaciones obligatorias durante un tiempo mínimo de seis horas en:
++ Los de pasaje a más de 20 millas.
+- Los de pesca de altura y gran altura.
+- Las embarcaciones de recreo de la zona 1.
+- Los de carga de la clase T de 150 GT o más.
+E: Art. 55.1: seis horas en los buques de pasaje autorizados a navegaciones superiores a 20 millas y tres horas en los demás buques.
+
+P: Según el artículo 56 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), en la redacción del RD 587/2022, el receptor NAVTEX es obligatorio en las embarcaciones de recreo de la zona 1:
++ Cuando se exploten con fines lucrativos.
+- Cuando naveguen a más de 60 millas de la costa.
+- Cuando su eslora sea superior a 12 metros.
+- Cuando no lleven instalada una ETB a bordo.
+E: Art. 56.3 a): además de VHF portátil y respondedor de radar, un receptor NAVTEX si se trata de embarcaciones que se exploten con fines lucrativos (lista sexta).
+
+P: Según el artículo 56 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), las embarcaciones de recreo autorizadas a navegar por la zona 1 llevarán una ETB o, en su lugar:
++ Una MF/HF con 2182 kHz y comunicaciones entre 1605 y 27500 kHz.
+- Una MF con 2182 kHz y comunicaciones entre 1605 y 4000 kHz.
+- Un VHF con LSD y un segundo VHF portátil estanco IPX7.
+- Un receptor de LIG de Inmarsat y una radiobaliza manual.
+E: Art. 56.1 a): una ETB o una MF/HF que pueda transmitir y recibir en 2182 kHz y comunicaciones generales en las bandas entre 1.605 kHz y 27.500 kHz; además, VHF y radiobaliza de 406 MHz automática y manual.
+
+P: Según el artículo 58 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), las embarcaciones de recreo de la zona 3 llevarán una instalación de VHF y una radiobaliza de 406 MHz:
++ De activación automática y manual o únicamente manual.
+- De activación automática y manual, sin alternativa posible.
+- De activación únicamente automática con zafa hidrostática.
+- Personal de 121,5 MHz incorporada al chaleco salvavidas.
+E: Art. 58.1: VHF y radiobaliza de 406 MHz de activación automática y manual o únicamente manual; en las zonas 1 y 2 debe ser automática y manual.
+
+P: Según el Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el equipo mínimo de una embarcación de recreo autorizada a navegar por la zona 4 es:
++ Una instalación radiotelefónica de VHF de tipo fijo.
+- Una instalación de VHF fija con LSD y una radiobaliza.
+- Un VHF portátil y un respondedor de radar de 9 GHz.
+- Un receptor NAVTEX y un VHF portátil estanco.
+E: Art. 59: como mínimo, una instalación radiotelefónica de VHF de tipo fijo. Para la zona 5 se admite como alternativa un VHF portátil estanco IPX7 (art. 60).
+
+P: Según el artículo 60 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), para las embarcaciones de recreo de la zona 5 se admite como alternativa a la instalación de VHF fija:
++ Un VHF portátil estanco conforme a la norma IEC 60529 IPX7.
+- Un teléfono móvil con cobertura en toda la zona de navegación.
+- Una radiobaliza personal de 406 MHz con GPS integrado.
+- Un receptor NAVTEX con alarma acústica para mensajes D.
+E: Art. 60: VHF fija con radiotelefonía, o radiotelefonía y LSD; se admite como alternativa un VHF portátil que cumpla la estanqueidad de la norma europea IEC 60529 IPX7.
+
+P: Según el artículo 61 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los equipos de las embarcaciones que participan en regatas de ámbito local o regional los determina:
++ La Capitanía marítima de primera.
+- La Dirección General de la Marina Mercante.
+- La federación deportiva correspondiente.
+- El comité organizador de la regata.
+E: Art. 61: los considerados adecuados por la DGMM en regatas transoceánicas o por la Capitanía marítima de primera en regatas de ámbito local o regional.
+
+P: Según el artículo 62 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los buques de carga de la clase T menores de 300 GT que naveguen por las zonas A1, A2, A3 y A4 llevarán, además del equipo de la zona A1:
++ Una instalación de MF/HF y una ETB de Inmarsat.
+- Una instalación de MF o, en su lugar, una ETB.
+- Una ETB o una instalación de MF/HF a elegir.
+- Una segunda radiobaliza de 406 MHz y un LIG.
+E: Art. 62.4: en A1-A4, como mínimo, una instalación de MF/HF y una ETB de Inmarsat; en A1-A2, MF o ETB; en A1-A3, ETB o MF/HF.
+
+P: Según el artículo 63 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los buques de servicios de puerto de la clase S que no dispongan de espacios cubiertos habitables irán provistos de:
++ Un equipo de VHF fijo o portátil.
+- Un VHF fijo, un portátil y una ecosonda.
+- Un VHF fijo y una radiobaliza manual.
+- Ningún equipo radioeléctrico obligatorio.
+E: Art. 63.1 b): un equipo de VHF fijo o portátil; los que tienen espacios cubiertos habitables llevan VHF, un VHF portátil y una ecosonda (letra a).
+
+P: Según el artículo 64 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los pesqueros de pesca local sin espacios cubiertos habitables que faenen más allá de las tres millas de la costa llevarán:
++ Un VHF portátil o una radiobaliza manual, a criterio de la Capitanía.
+- Un VHF fijo con LSD y una radiobaliza automática de 406 MHz.
+- Un VHF portátil y un respondedor de radar de 9 GHz.
+- Los equipos que determine la DGMM según la zona de navegación.
+E: Art. 64.2: un equipo portátil de VHF o una radiobaliza de 406 MHz de activación manual, según criterio de la Capitanía marítima de primera de la zona.
+
+P: Según el artículo 65 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la instalación de MF (o ETB) exigida a los pesqueros de litoral no es aplicable a los que faenan:
++ En el litoral mediterráneo.
+- En el litoral cantábrico.
+- En aguas de Canarias.
+- En la zona marítima A2.
+E: Art. 65.1 a): MF con 2182 kHz y comunicaciones entre 1.605 y 4.000 kHz, o una ETB; esta prescripción no se aplica a los buques que faenan en el litoral mediterráneo.
+
+P: Según el artículo 66 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los pesqueros de altura y gran altura del capítulo IV llevarán, entre otros equipos:
++ Dos VHF portátiles y un respondedor de radar.
+- Un VHF portátil y dos respondedores de radar.
+- Dos radiobalizas de 406 MHz y un VHF portátil.
+- Un VHF portátil y un receptor de LIG de Inmarsat.
+E: Art. 66.1: MF/HF o ETB, VHF, radiobaliza de 406 MHz automática y manual, dos VHF portátiles y un respondedor de radar de 9 GHz.
+
+P: Según el artículo 67 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los pesqueros de altura y gran altura llevarán una radiobaliza personal de 121,5 MHz:
++ Por cada tripulante cuya función principal se realice sobre cubierta.
+- Por cada balsa salvavidas que deban llevar de forma obligatoria.
+- Por cada tripulante, con independencia de su función a bordo.
+- Para el patrón y el tripulante designado para las radiocomunicaciones.
+E: Art. 67.2: una radiobaliza personal de 121,5 MHz por cada tripulante cuya principal función a bordo se lleve a cabo sobre cubierta.
+
+P: Según el artículo 68 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), los buques de pasaje de menos de 24 m no sujetos al RD 1247/1999 llevarán una instalación de MF, MF/HF o una ETB:
++ Solo si navegan a más de 20 millas de la costa.
+- Si transportan más de 50 personas a bordo.
+- Si navegan entre ambas orillas del Estrecho.
+- En todo caso, con independencia de su zona.
+E: Art. 68.2 d): solo si el buque realiza navegaciones superiores a las 20 millas desde la costa; además, VHF con LSD, radiobaliza y uno o dos VHF portátiles según transporte menos o más de 50 personas.
