@@ -7,7 +7,7 @@ import pandas as pd
 import streamlit as st
 
 from comun import (
-    barra_progreso,
+    barra_progreso, _color_semaforo,
     enlaces_normativa,
     BASE_DIR, BLOQUES, MAT_DIR, aplicar_estilos, archivos_carpeta, codigo_tema, epigrafe,
     es_nuevo, estado_temario, fecha_ultimo_commit, formatear_fecha, inventario, materiales_tema,
@@ -20,6 +20,7 @@ from progreso import cargar_fallos, cargar_historial, renderizar_panel_progreso,
 from sorteo import renderizar_sorteo_bolas
 from analiticas import pagina_analiticas
 from usuarios import es_admin, renderizar_acceso_lateral
+from comun import renderizar_autor
 
 st.set_page_config(page_title="Marina Civil 2027 · Preparación", page_icon="⚓", layout="wide")
 aplicar_estilos()
@@ -53,16 +54,72 @@ def ir_a_tema(codigo):
 
 
 # ====================================================================== INICIO
+ICONOS = {
+    "libro": '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/>',
+    "barco": '<path d="M3 17l2 3h14l2-3"/><path d="M12 3v14M12 3l6 11h-6M12 6l-5 8h5"/>',
+    "test": '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+    "reloj": '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
+}
+
+
+@st.cache_data(ttl=3600)
+def _cifras_portada():
+    """Cifras de la franja de inicio, calculadas a partir del material publicado."""
+    import csv
+    preguntas = 0
+    for tipo in BLOQUES:
+        for f in archivos_carpeta(tipo, "tests", extensiones={".csv"}):
+            with open(f, encoding="utf-8-sig", newline="") as fh:
+                preguntas += max(0, sum(1 for _ in csv.reader(fh)) - 1)
+    oficiales = convocatorias = 0
+    for f in sorted((BASE_DIR / "contenidos" / "examenes").glob("EX*.json")):
+        oficiales += len(json.loads(f.read_text(encoding="utf-8")).get("preguntas", []))
+        convocatorias += 1
+    temas = sum(cfg["total"] for cfg in BLOQUES.values())
+    return temas, preguntas, oficiales, convocatorias
+
+
+def _miles(n):
+    return f"{n:,}".replace(",", ".")
+
+
+def _tarjeta_acceso(icono, titulo, texto, pagina, enlace):
+    with st.container(border=True, key=f"acceso_{pagina}"):
+        st.markdown(f'<div class="acceso"><svg viewBox="0 0 24 24">{ICONOS[icono]}</svg>'
+                    f'<div class="t">{titulo}</div><p>{texto}</p></div>', unsafe_allow_html=True)
+        st.page_link(PAGINAS[pagina], label=enlace, icon=":material/arrow_forward:")
+
+
 def pagina_inicio():
-    banner = BASE_DIR / "assets" / "banner.png"
-    if banner.exists():
-        st.image(str(banner), use_container_width=True)
-    else:
-        st.title("Cuerpo Especial Facultativo de Marina Civil 2027")
-    st.caption("Plataforma **no oficial** de preparación · Convocatoria 2026 (OEP 2025)")
-    if usuario_id():
-        st.page_link(PAGINAS["preparador"], label="🧭 Mi preparador: tus metas de hoy, tu ritmo y tu nota estimada",
-                     icon=":material/arrow_forward:")
+    st.markdown('<div class="aviso-portada"><b>¿Quieres ser inspector en una Capitanía Marítima?</b>'
+                '<span>Prepárate aquí: gratis, con el código a la vista y el material al día.</span></div>', unsafe_allow_html=True)
+    with st.container(key="hero"):
+        c_txt, c_img = st.columns([1.45, 0.75], vertical_alignment="center", gap="large")
+        with c_txt:
+            st.markdown(
+                '<div class="ante">Oposiciones 2027</div>'
+                '<div class="hero-titulo"><span>Cuerpo Especial Facultativo</span><span>de Marina Civil</span></div>'
+                '<div class="hero-sub">Prepara la oposición con método, tema a tema.</div>'
+                '<p class="hero-lead">Resúmenes, audios, esquemas y tests construidos sobre la normativa vigente '
+                'del BOE y la OMI, y orientados a lo que pregunta el Tribunal.</p>', unsafe_allow_html=True)
+            b1, b2, _ = st.columns([1.25, 1, 0.6])
+            if b1.button("Empezar con mi preparador", type="primary", icon=":material/arrow_forward:", use_container_width=True):
+                st.switch_page(PAGINAS["preparador"])
+            if b2.button("Ver el temario", use_container_width=True):
+                st.switch_page(PAGINAS["especificas"])
+            st.caption("Plataforma **no oficial** de preparación · Convocatoria 2026 (OEP 2025)")
+        with c_img:
+            imagen = BASE_DIR / "assets" / "portada_puerto.png"
+            if imagen.exists():
+                st.image(str(imagen), use_container_width=True)
+
+    temas, preguntas, oficiales, convocatorias = _cifras_portada()
+    st.markdown(
+        '<div class="franja-cifras">'
+        f'<div><b>{temas}</b><span>temas del programa</span></div>'
+        f'<div><b>{_miles(preguntas)}</b><span>preguntas de test</span></div>'
+        f'<div><b>{_miles(oficiales)}</b><span>preguntas oficiales</span></div>'
+        f'<div><b>{convocatorias}</b><span>convocatorias analizadas</span></div></div>', unsafe_allow_html=True)
 
     # --- Continuar estudiando
     if usuario_id():
@@ -96,12 +153,26 @@ def pagina_inicio():
         )
 
     # --- Accesos directos
-    st.subheader("Empieza aquí")
+    st.markdown('<div class="ante">Empieza aquí</div><div class="seccion">Todo lo que necesitas, en un solo sitio</div>',
+                unsafe_allow_html=True)
     a1, a2, a3, a4 = st.columns(4)
-    a1.page_link(PAGINAS["comunes"], label="Materias Comunes", icon=":material/menu_book:")
-    a2.page_link(PAGINAS["especificas"], label="Materias Específicas", icon=":material/sailing:")
-    a3.page_link(PAGINAS["tests"], label="Tests y repaso", icon=":material/quiz:")
-    a4.page_link(PAGINAS["sorteo"], label="Simulacro de bolas", icon=":material/casino:")
+    with a1:
+        _tarjeta_acceso("libro", "Materias comunes", "17 temas de Derecho y Administración, con resumen, audio, test y esquema.", "comunes", "Abrir")
+    with a2:
+        _tarjeta_acceso("barco", "Materias específicas", "101 temas: SOLAS, MARPOL, STCW, COLREG, inspección y normativa nacional.", "especificas", "Abrir")
+    with a3:
+        _tarjeta_acceso("test", "Tests y repaso", "Por tema o mezclados, con la corrección del examen y tus fallos guardados.", "tests", "Practicar")
+    with a4:
+        _tarjeta_acceso("reloj", "Exámenes oficiales", "Las convocatorias de 2017 a 2026, para hacerlas como el día del examen.", "examenes", "Ver exámenes")
+
+    st.markdown(
+        '<div class="ante">Cómo estudiar cada tema</div><div class="seccion">Cuatro pasos, siempre el mismo orden</div>'
+        '<div class="pasos">'
+        '<div><i>01</i><b>Lee el resumen</b><p>Desarrollo con la norma y las novedades desde 2020.</p></div>'
+        '<div><i>02</i><b>Escucha el audio</b><p>El mismo tema, para repasar en el coche o paseando.</p></div>'
+        '<div><i>03</i><b>Fija el esquema</b><p>Una página con lo que más pregunta el Tribunal (★).</p></div>'
+        '<div><i>04</i><b>Haz el test</b><p>Y vuelve a tus fallos hasta que no quede ninguno.</p></div></div>',
+        unsafe_allow_html=True)
 
     # --- Novedades oficiales
     novedades = []
@@ -110,25 +181,25 @@ def pagina_inicio():
             if es_nuevo(_rel(doc)):
                 novedades.append((titulo, doc))
     if novedades:
-        st.subheader("Novedades del proceso selectivo")
+        st.markdown('<div class="ante">Convocatoria</div><div class="seccion">Novedades del proceso selectivo</div>', unsafe_allow_html=True)
         for titulo, doc in novedades:
             st.markdown(f'<span class="nuevo">NUEVO</span> **{titulo}** — {doc.name}', unsafe_allow_html=True)
         st.page_link(PAGINAS["convocatoria"], label="Ver todo el expediente", icon=":material/arrow_forward:")
 
     # --- Estado del temario
-    st.subheader("Material disponible")
+    st.markdown('<div class="ante">Material disponible</div><div class="seccion">Estado del temario</div>', unsafe_allow_html=True)
     filas = estado_temario()
     df = pd.DataFrame(filas)
-    cols = st.columns(2)
+    cols = st.columns(2, gap="large")
     for col, (tipo, cfg) in zip(cols, BLOQUES.items()):
-        nombre = cfg["nombre"].replace("Materias ", "")
-        sub = df[df["Bloque"] == nombre]
-        con_material = int(sub["_tiene"].sum())
-        con_test = int((sub["Test"] > 0).sum())
-        with col:
-            st.markdown(f"**{cfg['nombre']}**")
-            barra_progreso(con_material / cfg["total"], f"{con_material} de {cfg['total']} temas con material")
-            barra_progreso(con_test / cfg["total"], f"{con_test} de {cfg['total']} temas con test")
+        sub = df[df["Bloque"] == cfg["nombre"].replace("Materias ", "")]
+        filas_html = ""
+        for etiqueta, columna in (("Resúmenes", "Resumen"), ("Tests", "Test"), ("Audios", "Audio"), ("Esquemas", "Esquemas")):
+            hechos = int((sub[columna] > 0).sum()) if columna in sub else 0
+            v = hechos / cfg["total"]
+            filas_html += (f'<div class="fila-estado"><span class="l">{etiqueta}</span><span class="b"><i style="width:{v * 100:.1f}%;'
+                           f'background:{_color_semaforo(v)}"></i></span><span class="v">{hechos}/{cfg["total"]}</span></div>')
+        col.markdown(f'<div class="bloque-estado"><h4>{cfg["nombre"]}</h4>{filas_html}</div>', unsafe_allow_html=True)
     with st.expander("Ver detalle por tema"):
         f1, f2 = st.columns(2)
         bloque = f1.segmented_control("Bloque", ["Comunes", "Específicas"], key="flt_bloque")
@@ -147,6 +218,14 @@ def pagina_inicio():
     ) if vacia]
     if pendientes:
         st.caption("Próximamente: " + " · ".join(pendientes))
+
+    with st.container(key="cierre"):
+        c1, c2 = st.columns([3, 1], vertical_alignment="center")
+        c1.markdown('<div class="ante">Mi preparador</div><div class="seccion">Tu camino hasta el examen, día a día</div>'
+                    '<p class="hero-lead" style="margin:0">Metas diarias y semanales, tu ritmo y tu nota estimada.</p>',
+                    unsafe_allow_html=True)
+        if c2.button("Abrir mi preparador", type="primary", icon=":material/arrow_forward:", use_container_width=True, key="cierre_prep"):
+            st.switch_page(PAGINAS["preparador"])
 
 
 # ====================================================================== CONVOCATORIA
@@ -499,9 +578,11 @@ with st.sidebar:
         _donativo = st.secrets.get("DONATIVO_URL", "")
     except Exception:
         _donativo = ""
+    renderizar_autor()
     if _donativo:
         st.link_button("☕ Invítame a un café", _donativo, use_container_width=True)
-        st.caption("Si la plataforma te ayuda, cualquier aportación ayuda a mantenerla.")
+        st.caption("Esto es gratis y su código es público en GitHub. Si te ayuda y quieres invitarme a un café, "
+                   "te lo agradezco: el internet no se paga solo.")
     st.caption(f"Actualizado: {formatear_fecha(fecha_ultimo_commit())}  \nPlataforma no oficial de preparación.")
 
 navegacion.run()
