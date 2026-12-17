@@ -895,6 +895,20 @@
    "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.553%28108%29.pdf",
    "url_omi": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.553%28108%29.pdf",
    "id": 59
+  },
+  {
+   "temas": [
+    "E052"
+   ],
+   "instrumento": "RD 701/2016",
+   "ambito": "Anexo III, punto 19 (laboratorios de ensayo)",
+   "resolucion": "RD 587/2022",
+   "adopcion": "2022-07-19",
+   "vigor": "2022-07-21",
+   "resumen": "Los laboratorios de ensayo que usen los organismos notificados deben cumplir la norma UNE-EN ISO/IEC 17025:2017 (antes, EN ISO/IEC 17025:2005).",
+   "fuente": "BOE-A-2022-12013",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013",
+   "id": 60
   }
  ]
 }

@@ -342,5 +342,9 @@
  "E051": [
   {"titulo": "Real Decreto 1837/2000, Reglamento de inspección y certificación de buques civiles (texto consolidado)", "boe": "BOE-A-2000-21432", "alcance": "Títulos I a III: ámbito, inspectores, procedimiento, construcción, servicio, equipos y sanciones", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-21432"},
   {"titulo": "Real Decreto 799/2011, obligaciones del Ministerio como Estado de abanderamiento (Directiva 2009/21/CE)", "boe": "BOE-A-2011-10132", "alcance": "Artículos 1 a 7 y disposiciones adicional y transitoria", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10132"}
+ ],
+ "E052": [
+  {"titulo": "Real Decreto 701/2016, requisitos de los equipos marinos (texto consolidado)", "boe": "BOE-A-2016-12273", "alcance": "Artículos 1 a 33, disposiciones y anexos I a V (rueda de timón, módulos, organismos notificados)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-12273"},
+  {"titulo": "Real Decreto 587/2022, modifica diversas normas de seguridad marítima", "boe": "BOE-A-2022-12013", "alcance": "Artículo 7: anexo III, punto 19, del RD 701/2016 (laboratorios de ensayo)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013"}
  ]
 }

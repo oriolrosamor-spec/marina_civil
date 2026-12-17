@@ -1,0 +1,452 @@
+# E052 · Equipos marinos (Real Decreto 701/2016)
+# Fuentes: Real Decreto 701/2016, texto consolidado (BOE-A-2016-12273); Real Decreto 587/2022, artículo 7 (BOE-A-2022-12013).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: requisitos de los organismos notificados y subcontratación (2017).
+
+P: El Real Decreto 701/2016, sobre equipos marinos, incorpora al ordenamiento español:
++ La Directiva 2014/90/UE, sobre equipos marinos.
+- La Directiva 96/98/CE, sobre equipos marinos.
+- La Directiva 2009/16/CE, sobre control del Estado rector del puerto.
+- La Directiva 2009/15/CE, sobre organizaciones de inspección.
+E: RD 701/2016, disposición final segunda. La Directiva 2014/90/UE derogó la 96/98/CE.
+
+P: Según su disposición derogatoria, el Real Decreto 701/2016 deroga:
++ El Real Decreto 809/1999, salvo su anexo A (versión de la Orden FOM/2258/2015), vigente transitoriamente.
+- El Real Decreto 1837/2000, salvo su capítulo VIII sobre equipos, que sigue vigente transitoriamente hasta su revisión.
+- El Real Decreto 809/1999 en su totalidad, incluido su anexo A, desde el día siguiente al de su publicación.
+- La Orden FOM/2258/2015 en su totalidad, manteniendo vigente el anexo A del Real Decreto 809/1999.
+E: RD 701/2016, disposición derogatoria única y disposición transitoria única: el anexo A del RD 809/1999 (Orden FOM/2258/2015) sigue hasta que la Comisión comunique los actos de ejecución.
+
+P: Conforme a la disposición final quinta del Real Decreto 701/2016, este entró en vigor:
++ Al día siguiente de su publicación en el BOE.
+- A los veinte días de su publicación en el BOE.
+- A los tres meses de su publicación en el BOE.
+- El 1 de enero de 2017, con carácter general.
+E: RD 701/2016, disposición final quinta. Se publicó el 24-12-2016 y entró en vigor el 25-12-2016.
+
+P: Según el artículo 1 del Real Decreto 701/2016, su objeto es incrementar la seguridad marítima y prevenir la contaminación mediante la aplicación uniforme de los instrumentos internacionales sobre equipos marinos y, además:
++ Garantizar la libre circulación de dichos equipos dentro de la Unión Europea.
+- Establecer un sistema nacional de homologación propio de la Administración española.
+- Regular las inspecciones de los buques extranjeros en los puertos españoles.
+- Fijar los precios máximos de venta de los equipos marinos en el mercado nacional.
+E: RD 701/2016, artículo 1.
+
+P: A efectos del artículo 2 del Real Decreto 701/2016, los «Convenios internacionales» cuyos requisitos de aprobación de equipos se aplican son:
++ COLREG 1972, MARPOL 1973 y SOLAS 1974.
+- SOLAS 1974, Líneas de Carga 1966 y Arqueo 1969.
+- SOLAS 1974, STCW 1978 y MLC 2006.
+- MARPOL 1973, SAR 1979 y AFS 2001.
+E: RD 701/2016, artículo 2.3: COLREG, MARPOL y SOLAS, con sus protocolos y códigos obligatorios.
+
+P: Según el artículo 2 del Real Decreto 701/2016, NO figura entre los organismos cuyas normas de ensayo se consideran «normas de ensayo»:
++ La Asociación Internacional de Sociedades de Clasificación.
+- La Organización Internacional de Normalización (ISO).
+- El Instituto Europeo de Normas de Telecomunicaciones (ETSI).
+- El Comité Europeo de Normalización Electrónica (Cenelec).
+E: RD 701/2016, artículo 2.4: OMI, ISO, CEI, CEN, Cenelec, UIT, ETSI, la Comisión y las autoridades de los acuerdos de reconocimiento mutuo de la UE.
+
+P: Conforme al artículo 2 del Real Decreto 701/2016, se entiende por «agentes económicos»:
++ El fabricante, el representante autorizado, el importador y el distribuidor.
+- El fabricante, el armador, el capitán y el organismo notificado del equipo.
+- El fabricante, el astillero, la sociedad de clasificación y el importador.
+- El importador, el distribuidor, el consignatario y el instalador a bordo.
+E: RD 701/2016, artículo 2.15.
+
+P: Según el artículo 2 del Real Decreto 701/2016, la «introducción en el mercado» es:
++ La primera comercialización de equipos marinos en el mercado de la UE.
+- Cualquier suministro de equipos marinos a un buque de la UE, sea o no el primero.
+- La instalación a bordo del equipo una vez evaluada su conformidad por un organismo.
+- La importación del equipo desde un tercer país, con independencia de su venta.
+E: RD 701/2016, artículo 2.10. La «comercialización» (2.9) es todo suministro, remunerado o gratuito, en el curso de una actividad comercial.
+
+P: Conforme al artículo 2 del Real Decreto 701/2016, la medida destinada a lograr la devolución de equipos marinos ya instalados a bordo o comprados para instalarlos se denomina:
++ Recuperación.
+- Retirada.
+- Precinto.
+- Inmovilización.
+E: RD 701/2016, artículo 2.19. La «retirada» (2.20) impide la comercialización de productos que están en la cadena de suministro.
+
+P: Según el artículo 2 del Real Decreto 701/2016, las autoridades españolas de vigilancia del mercado de equipos marinos son:
++ El Ministerio de Fomento a través de la Dirección General de la Marina Mercante.
+- La Entidad Nacional de Acreditación a través de sus comités técnicos sectoriales.
+- Las comunidades autónomas costeras a través de sus servicios de industria.
+- La Sociedad de Salvamento y Seguridad Marítima a través de sus centros.
+E: RD 701/2016, artículo 2.24 (hoy, Ministerio de Transportes).
+
+P: Conforme al artículo 2 del Real Decreto 701/2016, el «organismo de evaluación de la conformidad» es un organismo de control regulado en:
++ El artículo 15 de la Ley 21/1992, de Industria, y el Real Decreto 2200/1995.
+- El artículo 263 del texto refundido de la Ley de Puertos y de la Marina Mercante.
+- El Real Decreto 877/2011, sobre organizaciones de inspección y reconocimiento de buques.
+- El Reglamento (CE) 391/2009, sobre organizaciones de inspección y reconocimiento.
+E: RD 701/2016, artículo 2.8.
+
+P: Según el artículo 3 del Real Decreto 701/2016, este se aplica a los equipos instalados o que se vayan a instalar a bordo de:
++ Buques españoles y de otros Estados miembros en aguas españolas, si se exige aprobación del Ministerio.
+- Cualquier buque que haga escala en un puerto español, sea cual sea su pabellón y aunque no se exija aprobación.
+- Buques españoles de pasaje exclusivamente, sea cual sea su zona de navegación y su arqueo bruto.
+- Buques españoles de arqueo bruto igual o superior a 500 que realicen viajes internacionales.
+E: RD 701/2016, artículo 3.1.
+
+P: Conforme al artículo 4 del Real Decreto 701/2016, el cumplimiento de los requisitos de diseño, construcción y rendimiento de los equipos marinos se acreditará:
++ Exclusivamente con las normas de ensayo y los procedimientos de evaluación de la conformidad.
+- Con una declaración responsable del armador ante la Capitanía Marítima del puerto de matrícula.
+- Con el certificado de clase expedido por la organización reconocida que clasifica el buque.
+- Con cualquier medio de prueba admitido en Derecho, a criterio del inspector actuante.
+E: RD 701/2016, artículo 4.2 y 4.5 (anexo II).
+
+P: Según el artículo 4 del Real Decreto 701/2016, los requisitos de diseño, construcción y rendimiento y las normas de ensayo exigidos a los equipos marinos son los comunicados:
++ Por la Comisión Europea mediante actos de ejecución.
+- Por la OMI mediante circulares del Comité de Seguridad Marítima.
+- Por la DGMM mediante instrucciones de servicio de la Inspección.
+- Por la EMSA mediante guías técnicas de los organismos notificados.
+E: RD 701/2016, artículo 4.4.
+
+P: Conforme al artículo 5 del Real Decreto 701/2016, cuando el Ministerio expida, refrende o renueve los certificados de un buque, los servicios de inspección comprobarán los equipos según el Reglamento de inspección y certificación de buques civiles, en especial su:
++ Capítulo VIII.
+- Capítulo II.
+- Título III.
+- Anexo IV.
+E: RD 701/2016, artículo 5.1 (RD 1837/2000, capítulo VIII).
+
+P: Según el artículo 6 del Real Decreto 701/2016, respecto de los equipos marinos que cumplen lo dispuesto en él, el Ministerio:
++ No podrá prohibir su comercialización ni su instalación a bordo de buques de otros Estados miembros.
+- Podrá prohibir su instalación en buques de otros Estados miembros si no se fabricaron en España.
+- Podrá exigir un nuevo ensayo en España antes de autorizar su instalación a bordo de buques españoles.
+- Podrá denegar la renovación de los certificados del buque si los equipos se compraron fuera de España.
+E: RD 701/2016, artículo 6 (funcionamiento del mercado interior).
+
+P: Conforme al artículo 7 del Real Decreto 701/2016, cuando un buque de pabellón extracomunitario vaya a abanderarse en España, sus equipos marinos:
++ Serán inspeccionados por la DGMM y deberán llevar la rueda de timón o ser equivalentes a su criterio.
+- Se aceptarán sin inspección si el buque tiene certificados vigentes del Estado de su pabellón anterior.
+- Deberán sustituirse todos por equipos nuevos, lleven o no la marca de la rueda de timón.
+- Serán inspeccionados por la organización reconocida, que decidirá por sí sola sobre su equivalencia.
+E: RD 701/2016, artículo 7.1.
+
+P: Según el artículo 7 del Real Decreto 701/2016, cuando un equipo de un buque extracomunitario que se abandera en España se considere equivalente, la DGMM:
++ Expedirá un certificado que deberá acompañar siempre al equipo.
+- Colocará en el equipo la marca de la rueda de timón con su número.
+- Anotará la equivalencia en el certificado de clase del buque.
+- Exigirá su sustitución en el primer reconocimiento de renovación.
+E: RD 701/2016, artículo 7.4: el certificado recoge la autorización para conservarlo a bordo y las restricciones de uso.
+
+P: Conforme al artículo 7 del Real Decreto 701/2016, los equipos marinos de un buque extracomunitario que no lleven la rueda de timón ni se consideren equivalentes:
++ Deberán sustituirse por otros conformes para abanderar el buque en España.
+- Podrán conservarse a bordo durante un plazo máximo de cinco años desde el abanderamiento.
+- Podrán mantenerse hasta el siguiente reconocimiento de renovación del certificado.
+- Quedarán precintados a bordo hasta que el fabricante obtenga su evaluación de conformidad.
+E: RD 701/2016, artículo 7.3.
+
+P: Según el artículo 7 del Real Decreto 701/2016, cuando no pueda establecerse la fecha de instalación a bordo de un equipo de un buque extracomunitario que se abandera en España:
++ La DGMM podrá fijar requisitos de equivalencia admisibles según los instrumentos aplicables.
+- Se presumirá que fue instalado antes de la entrada en vigor del real decreto y se aceptará sin más.
+- El armador deberá aportar una declaración jurada del fabricante sobre la fecha de su instalación.
+- El equipo se considerará no conforme y deberá desembarcarse antes de expedir los certificados.
+E: RD 701/2016, artículo 7.2.
+
+P: Conforme al artículo 9 del Real Decreto 701/2016, la marca de la rueda de timón será colocada:
++ Por el fabricante, en el producto o su placa de datos, de forma visible, legible e indeleble.
+- Por el organismo notificado, en el certificado del equipo, una vez concluido el examen de tipo.
+- Por la DGMM, en el equipo instalado a bordo, tras el reconocimiento inicial del buque.
+- Por el importador, en el embalaje exterior, antes de su introducción en el mercado.
+E: RD 701/2016, artículo 9.1. Si no es posible por la naturaleza del producto, se coloca en el embalaje y en los documentos que lo acompañan.
+
+P: Según el artículo 9 del Real Decreto 701/2016, la marca de la rueda de timón se colocará al final de la fase de producción e irá seguida:
++ Del número del organismo notificado (si controló la producción) y del año de colocación.
+- Del número OMI del buque en el que se instale y del distintivo de llamada asignado al mismo.
+- Del número de serie del equipo y de la fecha de caducidad de su certificado de examen de tipo.
+- Del nombre del fabricante y del país de fabricación, en al menos un idioma de uso marítimo.
+E: RD 701/2016, artículo 9.2.
+
+P: Conforme al anexo I del Real Decreto 701/2016, los diferentes elementos de la marca de la rueda de timón tendrán una dimensión vertical apreciablemente igual que no será inferior a:
++ 5 mm.
+- 3 mm.
+- 10 mm.
+- 15 mm.
+E: RD 701/2016, anexo I; se puede eximir de esa dimensión mínima a los dispositivos de pequeño tamaño.
+
+P: Según el artículo 10 del Real Decreto 701/2016, para los equipos identificados por la Comisión, la marca de la rueda de timón podrá sustituirse por una etiqueta electrónica en los:
++ Cinco años siguientes a la adopción de los criterios técnicos.
+- Tres años siguientes a la adopción de los criterios técnicos.
+- Diez años siguientes a la entrada en vigor del real decreto.
+- Dos años siguientes a la entrada en vigor del real decreto.
+E: RD 701/2016, artículo 10.3. Para complementarla, el plazo es de tres años (artículo 10.2).
+
+P: Conforme al artículo 10 del Real Decreto 701/2016, para los equipos identificados por la Comisión, la marca de la rueda de timón podrá complementarse con una etiqueta electrónica en los:
++ Tres años siguientes a la adopción de los criterios técnicos.
+- Cinco años siguientes a la adopción de los criterios técnicos.
+- Seis meses siguientes a la entrada en vigor del real decreto.
+- Diez años siguientes a la entrada en vigor del real decreto.
+E: RD 701/2016, artículo 10.2.
+
+P: Según el artículo 11 del Real Decreto 701/2016, los fabricantes conservarán la documentación técnica y la declaración UE de conformidad durante:
++ Al menos diez años desde la colocación de la marca y nunca menos que la vida útil del equipo.
+- Al menos cinco años desde la colocación de la marca, con independencia de la vida útil del equipo.
+- Al menos quince años desde la fabricación del equipo, salvo que antes se retire del mercado.
+- El tiempo que el equipo permanezca a bordo del buque en el que se haya instalado por primera vez.
+E: RD 701/2016, artículo 11.4.
+
+P: Conforme al artículo 11 del Real Decreto 701/2016, el fabricante que tenga motivos para pensar que un producto con la rueda de timón no es conforme y entraña un riesgo:
++ Adoptará medidas correctoras e informará inmediatamente a la DGMM.
+- Esperará a que el organismo notificado le retire el certificado de conformidad.
+- Lo comunicará al armador para que lo sustituya en la siguiente varada.
+- Informará únicamente a la Comisión Europea a través de su sistema de información.
+E: RD 701/2016, artículo 11.9: medidas correctoras, retirada o recuperación, e información inmediata a la DGMM sobre la no conformidad y las medidas.
+
+P: Según el artículo 11 del Real Decreto 701/2016, previa solicitud motivada de la DGMM, el fabricante le facilitará la información y documentación necesarias para demostrar la conformidad del producto:
++ Sin demora y en lengua española.
+- En el plazo de un mes y en inglés.
+- En el plazo de diez días y en cualquier lengua oficial de la UE.
+- Solo a través del organismo notificado que intervino.
+E: RD 701/2016, artículo 11.10.
+
+P: Conforme al artículo 12 del Real Decreto 701/2016, los fabricantes no establecidos en el territorio de al menos un Estado miembro:
++ Designarán, mediante mandato escrito, un representante autorizado para España.
+- Deberán constituir una sociedad filial con domicilio social en territorio español.
+- Solo podrán comercializar sus equipos a través de un organismo notificado español.
+- Necesitarán una autorización previa de la DGMM para cada lote que vendan en España.
+E: RD 701/2016, artículo 12.1.
+
+P: Según el artículo 12 del Real Decreto 701/2016, NO formará parte del mandato del representante autorizado:
++ La redacción de la documentación técnica del equipo marino.
+- Conservar la declaración UE de conformidad durante al menos diez años.
+- Facilitar a la DGMM la información que demuestre la conformidad del producto.
+- Cooperar con la DGMM en las acciones para eliminar riesgos de los productos.
+E: RD 701/2016, artículo 12.2 y 12.3: tampoco forman parte del mandato las obligaciones del artículo 11.1.
+
+P: Conforme al artículo 13 del Real Decreto 701/2016, se considerará fabricante, sujeto a las obligaciones del artículo 11, al importador o distribuidor que:
++ Introduzca el equipo con su nombre o marca, o lo modifique afectando al cumplimiento.
+- Venda el equipo a un armador de otro Estado miembro de la Unión Europea, sin modificarlo.
+- Almacene el equipo en territorio español durante más de seis meses antes de venderlo.
+- Instale el equipo a bordo siguiendo las instrucciones del fabricante y sin alterarlo.
+E: RD 701/2016, artículo 13.3.
+
+P: Según el artículo 13 del Real Decreto 701/2016, los agentes económicos deben poder identificar ante la DGMM a quien les suministró un producto y a quien se lo suministraron durante:
++ Al menos diez años desde la colocación de la marca.
+- Al menos cinco años desde la venta del producto.
+- Al menos tres años desde la instalación a bordo.
+- El plazo de garantía comercial del producto.
+E: RD 701/2016, artículo 13.4, y en ningún caso menos que la vida útil prevista del equipo.
+
+P: Conforme al artículo 14 del Real Decreto 701/2016, si se utiliza el examen CE de tipo (módulo B), antes de su introducción en el mercado los equipos se evaluarán además mediante:
++ El módulo D, el módulo E o el módulo F.
+- El módulo A, el módulo C o el módulo H.
+- El módulo G, exclusivamente.
+- Una inspección a bordo de la DGMM.
+E: RD 701/2016, artículo 14.2.a): aseguramiento de calidad de la producción (D), aseguramiento de calidad del producto (E) o verificación de los productos (F).
+
+P: Según el artículo 14 del Real Decreto 701/2016, para equipos marinos fabricados individualmente o en pequeñas cantidades, y no en serie, el procedimiento de evaluación de la conformidad podrá ser:
++ La verificación CE por unidad (módulo G).
+- El examen CE de tipo (módulo B) aislado.
+- La verificación de los productos (módulo F).
+- El aseguramiento de calidad (módulo D).
+E: RD 701/2016, artículo 14.2.b).
+
+P: Conforme al artículo 14 del Real Decreto 701/2016, la evaluación de la conformidad de un equipo marino la realizan el fabricante o su representante autorizado:
++ A través de un organismo notificado.
+- A través de la Capitanía Marítima.
+- A través de la Comisión Europea.
+- A través de la propia OMI.
+E: RD 701/2016, artículo 14.2.
+
+P: Según el artículo 15 del Real Decreto 701/2016, la declaración UE de conformidad de un equipo instalado a bordo:
++ Se conservará a bordo hasta que el equipo se retire del buque.
+- Se conservará en la oficina del armador durante cinco años.
+- Se remitirá a la Capitanía Marítima para su archivo.
+- Solo será necesaria durante el primer año de servicio.
+E: RD 701/2016, artículo 15.4.
+
+P: Conforme al artículo 15 del Real Decreto 701/2016, la copia de la declaración UE de conformidad que se entrega con el equipo será traducida por el fabricante al idioma o idiomas que exija el Ministerio, incluido al menos:
++ Un idioma de uso común en el sector del transporte marítimo.
+- El idioma oficial del Estado en que se fabricó el equipo.
+- Las lenguas cooficiales de la comunidad autónoma del puerto.
+- El idioma de trabajo del capitán y de los oficiales del buque.
+E: RD 701/2016, artículo 15.4.
+
+P: Según el artículo 15 del Real Decreto 701/2016, la declaración UE de conformidad:
++ La elabora el fabricante con la estructura del anexo III de la Decisión 768/2008/CE.
+- La elabora el organismo notificado con la estructura del anexo IV del real decreto.
+- La expide la DGMM con el modelo aprobado por la Orden FOM/2258/2015.
+- La firma el armador con el modelo de la circular de la OMI aplicable.
+E: RD 701/2016, artículo 15.1 y 15.2.
+
+P: Conforme al artículo 17 del Real Decreto 701/2016, en lo que atañe al seguimiento de los organismos notificados, la DGMM comprobará el cumplimiento de lo dispuesto en el real decreto:
++ Cada dos años.
+- Cada año.
+- Cada cinco años.
+- Solo a petición de la Comisión.
+E: RD 701/2016, artículo 17.1, último párrafo.
+
+P: Según el artículo 17 del Real Decreto 701/2016, la autoridad notificante responsable de evaluar y notificar los organismos de evaluación de la conformidad es:
++ El Ministerio de Fomento.
+- La Comisión Europea.
+- La Agencia Europea de Seguridad Marítima.
+- El Ministerio de Industria.
+E: RD 701/2016, artículo 17.1 (hoy, Ministerio de Transportes); puede encargar la evaluación y el seguimiento al organismo nacional de acreditación (17.2).
+
+P: Conforme al artículo 17 del Real Decreto 701/2016, si el Ministerio encarga la evaluación y el seguimiento de los organismos notificados al organismo nacional de acreditación:
++ El Ministerio asumirá la plena responsabilidad de las tareas que este realice.
+- La responsabilidad pasará íntegramente al organismo nacional de acreditación.
+- La responsabilidad se compartirá a partes iguales con la Comisión Europea.
+- El organismo notificado responderá de las tareas del organismo de acreditación.
+E: RD 701/2016, artículo 17.4.
+
+P: Según el artículo 19 del Real Decreto 701/2016, ¿puede un organismo notificado subcontratar tareas de evaluación de la conformidad o recurrir a una filial?
++ Sí, si cumplen el anexo III, se informa a la autoridad notificante y consiente el cliente.
+- No, en ningún caso, porque perdería la independencia exigida por el anexo III.
+- Sí, pero solo a filiales establecidas en España y con autorización previa de la Comisión.
+- Sí, y la responsabilidad de esas tareas pasa al subcontratista o a la filial que las realice.
+E: RD 701/2016, artículo 19.1 a 19.3. Es la cuestión de 2017: no es cierto que «no podrá tener filiales o subcontratas en ningún caso».
+
+P: Conforme al artículo 19 del Real Decreto 701/2016, de las tareas realizadas por los subcontratistas o filiales de un organismo notificado responde:
++ El organismo notificado, plenamente, con independencia de dónde estén establecidos.
+- El subcontratista o la filial, en exclusiva, si está establecido fuera de España.
+- La autoridad notificante, que autorizó previamente la subcontratación o filial.
+- El fabricante del equipo marino, por haber consentido la subcontratación.
+E: RD 701/2016, artículo 19.2.
+
+P: Según el anexo III del Real Decreto 701/2016, la remuneración de la alta dirección y del personal de evaluación de un organismo de evaluación de la conformidad:
++ No dependerá del número de evaluaciones ni de sus resultados.
+- Dependerá del número de evaluaciones con resultado favorable.
+- La fijará anualmente la DGMM según el número de certificados.
+- Se calculará como un porcentaje del precio de cada equipo evaluado.
+E: RD 701/2016, anexo III, punto 14.
+
+P: Conforme al anexo III del Real Decreto 701/2016, NO podrá ser organismo de evaluación de la conformidad, ni formar parte de su alta dirección o personal de evaluación:
++ El fabricante, el instalador o el usuario del equipo marino que se evalúa.
+- Una persona jurídica constituida conforme al ordenamiento jurídico español.
+- Un organismo que pertenezca a una asociación empresarial, si demuestra su independencia.
+- Un organismo que tenga suscrito un seguro de responsabilidad civil.
+E: RD 701/2016, anexo III, puntos 2, 4, 5 y 15.
+
+P: Según el anexo III del Real Decreto 701/2016, el personal de un organismo de evaluación de la conformidad deberá guardar el secreto profesional sobre la información recabada en sus tareas:
++ Salvo con respecto al Ministerio.
+- Salvo con respecto al fabricante.
+- Salvo con respecto al armador.
+- Salvo con respecto a la OMI.
+E: RD 701/2016, anexo III, punto 16.
+
+P: Conforme al anexo III del Real Decreto 701/2016, en la redacción dada por el Real Decreto 587/2022, los laboratorios de ensayo usados para la evaluación de la conformidad deben cumplir la norma:
++ UNE-EN ISO/IEC 17025:2017.
+- EN ISO/IEC 17065:2012.
+- UNE-EN ISO 9001:2015.
+- EN ISO/IEC 17020:2012.
+E: RD 701/2016, anexo III, punto 19, modificado por el artículo 7 del RD 587/2022. El organismo, por su parte, cumple la EN ISO/IEC 17065:2012 (punto 18).
+
+P: Según el anexo III del Real Decreto 701/2016, un organismo de evaluación de la conformidad deberá suscribir un seguro de responsabilidad civil, aval u otra garantía financiera:
++ Salvo que el Ministerio asuma la responsabilidad o sea directamente responsable de la evaluación.
+- Solo si evalúa equipos de salvamento o de lucha contra incendios destinados a buques de pasaje.
+- Solo si subcontrata tareas de evaluación de la conformidad con organismos de otros Estados.
+- Por un importe mínimo igual al valor de los equipos que haya certificado en el último año.
+E: RD 701/2016, anexo III, punto 15.
+
+P: Conforme al anexo IV del Real Decreto 701/2016, si la notificación de un organismo no se basa en un certificado de acreditación, solo podrá actuar como organismo notificado si no hay objeciones de la Comisión ni de los Estados miembros en el plazo de:
++ Dos meses desde la notificación.
+- Dos semanas desde la notificación.
+- Seis meses desde la notificación.
+- Un mes desde la notificación.
+E: RD 701/2016, anexo IV, punto 2.5: dos semanas si se usa certificado de acreditación y dos meses si no.
+
+P: Según el anexo IV del Real Decreto 701/2016, el número de identificación de cada organismo notificado lo asigna:
++ La Comisión Europea, con un solo número aunque esté notificado según varios actos de la UE.
+- El Ministerio, con un número distinto para cada módulo de evaluación de la conformidad.
+- La OMI, con un número que se publica en el módulo GISIS de equipos aprobados.
+- La Entidad Nacional de Acreditación, con un número para cada equipo que evalúe.
+E: RD 701/2016, anexo IV, puntos 3.1 y 3.2.
+
+P: Conforme al artículo 20 del Real Decreto 701/2016, si un organismo notificado deja de cumplir los requisitos del anexo III, el Ministerio, previa audiencia del organismo:
++ Restringirá, suspenderá o retirará la notificación, según la gravedad del incumplimiento.
+- Le impondrá en todo caso una multa conforme a la Ley 21/1992, de Industria.
+- Pedirá a la Comisión que sea ella quien retire la notificación del organismo.
+- Retirará en todo caso los certificados que hubiera expedido el organismo.
+E: RD 701/2016, artículo 20.1; informará inmediatamente a la Comisión y a los demás Estados miembros.
+
+P: Según el artículo 22 del Real Decreto 701/2016, si un organismo notificado comprueba que un fabricante no cumple las obligaciones del artículo 11:
++ Le instará a adoptar medidas correctoras y no expedirá el certificado de conformidad.
+- Expedirá un certificado provisional por seis meses mientras se corrigen las deficiencias.
+- Pondrá el caso en conocimiento de la OMI para que lo publique en su base de datos GISIS.
+- Precintará los equipos en fábrica y resolverá sobre su retirada definitiva del mercado.
+E: RD 701/2016, artículo 22.2.
+
+P: Conforme al artículo 24 del Real Decreto 701/2016, cuando la Inspección Marítima acuerde el precinto o la retirada provisional de equipos no instalados a bordo, el interesado podrá formular alegaciones y proponer prueba en el plazo improrrogable de:
++ Tres días desde la notificación.
+- Diez días desde la notificación.
+- Quince días desde la notificación.
+- Un mes desde la notificación.
+E: RD 701/2016, artículo 24.5. El periodo de prueba se practica en un máximo de diez días.
+
+P: Según el artículo 24 del Real Decreto 701/2016, en el procedimiento de precinto o retirada de equipos no instalados a bordo, el periodo de prueba se practicará en un plazo máximo de:
++ Diez días.
+- Tres días.
+- Quince días.
+- Treinta días.
+E: RD 701/2016, artículo 24.5, en los términos del artículo 77 de la Ley 39/2015.
+
+P: Conforme al artículo 24 del Real Decreto 701/2016, si las actuaciones sobre equipos no instalados a bordo se iniciaron por los servicios periféricos, la resolución que levanta el precinto o retira el producto la dicta:
++ El capitán marítimo.
+- El Director General de la Marina Mercante.
+- El delegado del Gobierno.
+- El Ministro de Transportes.
+E: RD 701/2016, artículo 24.5: si se iniciaron por los servicios centrales, resuelve el Director General. Contra la resolución cabe recurso de alzada.
+
+P: Según el artículo 24 del Real Decreto 701/2016, contra la resolución que acuerda la retirada de un equipo marino del mercado se podrá interponer:
++ Recurso de alzada.
+- Recurso de reposición.
+- Recurso extraordinario de revisión.
+- Únicamente recurso contencioso-administrativo.
+E: RD 701/2016, artículo 24.5, último párrafo (Ley 39/2015).
+
+P: Conforme al artículo 24 del Real Decreto 701/2016, las muestras necesarias para una inspección por muestreo de la DGMM se facilitarán:
++ Por cuenta del fabricante.
+- Por cuenta de la DGMM.
+- Por cuenta del armador.
+- Por cuenta del organismo notificado.
+E: RD 701/2016, artículo 24.6.
+
+P: Según el artículo 25 del Real Decreto 701/2016, una medida provisional adoptada por la DGMM sobre un equipo marino que entraña riesgos se considerará justificada si ningún Estado miembro ni la Comisión presentan objeciones en el plazo de:
++ Cuatro meses.
+- Dos meses.
+- Seis meses.
+- Un año.
+E: RD 701/2016, artículo 25.8.
+
+P: Conforme al artículo 28 del Real Decreto 701/2016, NO es un supuesto de incumplimiento formal:
++ Que el equipo entrañe riesgos para la seguridad aun siendo conforme.
+- Que no se haya colocado la marca de la rueda de timón.
+- Que no se haya enviado al buque la declaración UE de conformidad.
+- Que la documentación técnica no esté disponible o sea incompleta.
+E: RD 701/2016, artículo 28.1. Los productos conformes que entrañan riesgos se regulan en el artículo 27.
+
+P: Según el artículo 30 del Real Decreto 701/2016, el Ministerio puede autorizar por motivos de ensayo o evaluación la instalación de equipos que no cumplan la evaluación de la conformidad en buques de otros Estados miembros, siempre que:
++ El equipo conforme siga a bordo en funcionamiento y listo para su uso inmediato.
+- El equipo ensayado sustituya al conforme durante un plazo máximo de dos años.
+- La Comisión Europea haya autorizado previamente el ensayo mediante acto de ejecución.
+- El buque no realice viajes internacionales mientras dure el periodo de ensayo.
+E: RD 701/2016, artículo 30: certificado que acompaña al equipo, periodo lo más corto posible y sin sustituir al equipo conforme.
+
+P: Conforme al artículo 31 del Real Decreto 701/2016, cuando deba sustituirse un equipo en un puerto fuera de la UE en circunstancias excepcionales y no sea posible instalar uno con la rueda de timón, el equipo instalado irá acompañado de:
++ Documentación de un Estado miembro de la OMI, parte en los Convenios, que certifique su conformidad.
+- Un certificado de aprobación provisional expedido por la Comisión Europea en un plazo de diez días.
+- Una declaración del capitán con el visto bueno del cónsul español del puerto de escala.
+- Un certificado de la organización reconocida que clasifica el buque, válido durante un año.
+E: RD 701/2016, artículo 31.1 a 31.4; se informará inmediatamente al Ministerio.
+
+P: Según el artículo 31 del Real Decreto 701/2016, cuando se demuestre que un equipo con la rueda de timón no está disponible en el mercado, el equipo autorizado irá acompañado de:
++ Un certificado de aprobación provisional del Ministerio o de otro Estado miembro.
+- Una declaración del fabricante de que el equipo cumple los requisitos de la OMI.
+- Un certificado de exención expedido por la OMI tras consultar a los Estados.
+- Una autorización de la EMSA válida hasta la siguiente renovación del buque.
+E: RD 701/2016, artículo 31.5 a 31.8; se informará de inmediato a la Comisión.
+
+P: Conforme al artículo 29 del Real Decreto 701/2016, en el caso de innovaciones técnicas excepcionales, el Ministerio podrá autorizar la instalación de equipos que no cumplan los procedimientos de evaluación de la conformidad:
++ En buques de otros Estados miembros, si se comprueba que cumplen los objetivos del real decreto.
+- En cualquier buque español, sin necesidad de ensayos y con la sola declaración del fabricante.
+- Solo en buques de Estado no dedicados a actividades comerciales, previa autorización de la OMI.
+- En buques de terceros países que hagan escala en España, por un plazo máximo de seis meses.
+E: RD 701/2016, artículo 29.1; el Ministerio expide un certificado que acompaña siempre al equipo y lo comunica a la Comisión y a los Estados.
+
+P: Según la disposición adicional única del Real Decreto 701/2016, las infracciones de lo dispuesto en él se sancionarán conforme:
++ Al TRLPEMM, sin perjuicio de las competencias sancionadoras de la Ley 21/1992, de Industria.
+- Al Código Penal, por tratarse de delitos contra la seguridad del tráfico marítimo.
+- Exclusivamente al Reglamento (CE) 765/2008, que fija las sanciones aplicables en la UE.
+- Al Real Decreto 1837/2000, que tipifica las infracciones en materia de equipos marinos.
+E: RD 701/2016, disposición adicional única: título IV del libro tercero del texto refundido de la Ley de Puertos del Estado y de la Marina Mercante (RDL 2/2011).
