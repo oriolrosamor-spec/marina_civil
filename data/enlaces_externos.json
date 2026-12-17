@@ -302,5 +302,9 @@
  "E049": [
   {"titulo": "Enmiendas de 2014 al SOLAS: nuevo capítulo XIV (Resolución MSC.386(94))", "boe": "BOE-A-2017-2185", "alcance": "Reglas XIV/1 a XIV/4: definiciones, ámbito, certificación y proyectos alternativos", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-2185"},
   {"titulo": "Código Polar (texto refundido de las Resoluciones MSC.385(94) y MEPC.264(68))", "boe": "BOE-A-2017-4869", "alcance": "Introducción, Partes I-A, I-B, II-A y II-B y modelo de certificado", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-4869"}
+ ],
+ "E050": [
+  {"titulo": "Enmiendas de 2022 al SOLAS: nuevo capítulo XV (Resolución MSC.521(106))", "boe": "BOE-A-2024-26110", "alcance": "Reglas XV/1 a XV/5: definiciones, generalidades, ámbito, otros capítulos y prescripciones", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-26110"},
+  {"titulo": "Código internacional de seguridad para buques que transportan personal industrial, Código IP (Resolución MSC.527(106))", "boe": "BOE-A-2024-26251", "alcance": "Preámbulo, Partes I a V y modelo de certificado", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-26251"}
  ]
 }

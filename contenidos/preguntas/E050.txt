@@ -1,0 +1,410 @@
+# E050 · SOLAS capítulo XV y Código IP
+# Fuentes: SOLAS capítulo XV, Resolución MSC.521(106) (BOE-A-2024-26110); Código IP, Resolución MSC.527(106) (BOE-A-2024-26251).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye la cuestión preguntada por el Tribunal: certificado del Código IP (2025).
+
+P: El nuevo capítulo XV del Convenio SOLAS, sobre buques que transportan personal industrial, fue adoptado mediante:
++ La Resolución MSC.521(106), de 10 de noviembre de 2022.
+- La Resolución MSC.527(106), de 10 de noviembre de 2022.
+- La Resolución MSC.386(94), de 21 de noviembre de 2014.
+- La Resolución MSC.496(105), de 28 de abril de 2022.
+E: La MSC.527(106) adoptó el Código IP; la MSC.386(94), el capítulo XIV.
+
+P: De acuerdo con la Resolución MSC.521(106), el capítulo XV del Convenio SOLAS entró en vigor, con carácter general y para España:
++ El 1 de julio de 2024.
+- El 1 de enero de 2024.
+- El 1 de enero de 2025.
+- El 1 de julio de 2023.
+E: BOE-A-2024-26110.
+
+P: Según la regla XV/1 del Convenio SOLAS, se entiende por personal industrial:
++ Toda persona transportada o alojada a bordo para actividades industriales mar adentro realizadas en otros buques o instalaciones.
+- Todo tripulante que realiza labores de mantenimiento industrial a bordo del propio buque durante la navegación.
+- Toda persona transportada a bordo que no sea capitán, tripulante ni niño menor de un año, sea cual sea su actividad.
+- Toda persona que trabaja en una instalación mar adentro, aunque nunca embarque en un buque de carga ni de pasaje.
+E: Regla XV/1.1.
+
+P: Conforme a la regla XV/1 del Convenio SOLAS, ¿cuál de las siguientes NO figura entre las actividades industriales mar adentro que menciona la definición?
++ El transporte de pasajeros en cruceros turísticos.
+- La explotación de recursos de energía renovable mar adentro.
+- La acuicultura y la minería marina.
+- La reparación de instalaciones de hidrocarburos.
+E: Regla XV/1.3: construcción, mantenimiento, retirada de servicio, operación o reparación de instalaciones mar adentro (energía renovable, hidrocarburos, acuicultura, minería marina o similares).
+
+P: De acuerdo con la regla XV/2 del Convenio SOLAS, a los efectos del capítulo XV, los miembros del personal industrial:
++ No se tratarán ni considerarán como pasajeros.
+- Se considerarán siempre pasajeros a todos los efectos.
+- Se considerarán miembros de la tripulación del buque.
+- Se considerarán personal especial del Código SPS.
+E: Regla XV/2.2.
+
+P: Según la regla XV/2 del Convenio SOLAS, cuando el número de miembros del personal industrial aparezca como parámetro, se referirá al número combinado de personal industrial, personal especial y pasajeros, sin que el número de pasajeros pueda exceder de:
++ 12.
+- 36.
+- 24.
+- 60.
+E: Regla XV/2.3.
+
+P: Conforme a la regla XV/2 del Convenio SOLAS, siempre que en el Código IP se haga referencia a las prescripciones sobre buques de pasaje:
++ Se considerará que se cumplen las prescripciones correspondientes sobre buques de carga.
+- Se aplicarán en su totalidad las prescripciones de buques de pasaje del Convenio SOLAS.
+- Se aplicarán siempre las del Código de seguridad para buques para fines especiales, 2008.
+- Se aplicarán las prescripciones que determine el Estado ribereño de la instalación.
+E: Regla XV/2.1.
+
+P: De acuerdo con la regla XV/3 del Convenio SOLAS, el capítulo XV se aplica a los buques de carga y a las naves de carga de gran velocidad construidos el 1 de julio de 2024 o posteriormente, que transporten más de 12 miembros del personal industrial y de arqueo bruto igual o superior a:
++ 500.
+- 300.
+- 1.000.
+- 3.000.
+E: Regla XV/3.1.
+
+P: Según la regla XV/3 del Convenio SOLAS, los buques de carga construidos antes del 1 de julio de 2024 ya autorizados para transportar más de 12 miembros del personal industrial cumplirán las reglas III/1, III/2, IV/7 y IV/8 del Código IP a más tardar:
++ En el primer reconocimiento intermedio o de renovación, si es anterior, posterior al 1 de julio de 2024.
+- En el tercer reconocimiento periódico o el primero de renovación, si es anterior, posterior al 1 de julio de 2024.
+- En el primer reconocimiento anual posterior al 1 de enero de 2025, cualquiera que sea su arqueo bruto.
+- Antes del 1 de julio de 2026, mediante un reconocimiento extraordinario solicitado a la Administración.
+E: Regla XV/3.2. El tercer reconocimiento periódico es el plazo de las naves de carga de gran velocidad (XV/3.3).
+
+P: Conforme a la regla XV/3 del Convenio SOLAS, un buque de carga que antes del 1 de julio de 2024 no estuviera autorizado a transportar más de 12 miembros del personal industrial:
++ Debe cumplir el capítulo y el Código IP y obtener el certificado antes de transportar más de 12.
+- Queda exento del Código IP si fue construido antes del 1 de julio de 2024.
+- Puede transportar hasta 60 miembros con una simple autorización del capitán.
+- Solo debe cumplir las reglas relativas a los dispositivos de salvamento.
+E: Regla XV/3.4, con independencia de su fecha de construcción.
+
+P: De acuerdo con la regla XV/5 del Convenio SOLAS, los buques a los que se aplica el capítulo XV se certificarán como:
++ Buques de carga o naves de carga de gran velocidad.
+- Buques de pasaje o naves de pasaje de gran velocidad.
+- Buques para fines especiales conforme al Código SPS.
+- Unidades móviles de perforación mar adentro.
+E: Regla XV/5.1.1, de conformidad con los capítulos I, VIII o X, según proceda.
+
+P: Según la regla XV/5 del Convenio SOLAS, los buques con certificado expedido conforme al capítulo XV estarán sujetos a la supervisión establecida en:
++ La regla I/19 o XI-1/4 y la sección 1.10 del Código NGV, según proceda.
+- La regla XI-2/9 y el Memorando de París sobre el control por el Estado del puerto.
+- La regla I/6 y la sección 3 del Código para la implantación de los instrumentos de la OMI.
+- La regla V/19 y el capítulo 18 del Código NGV, para cualquier tipo de buque o nave.
+E: Regla XV/5.2. Los certificados se consideran expedidos en virtud de la regla I/12 o I/13.
+
+P: De acuerdo con la regla XV/2 del Convenio SOLAS, una nave de gran velocidad certificada conforme al capítulo XV y al Código IP se considerará que cumple:
++ Los capítulos 2 a 12 y 18 del Código NGV.
+- Los capítulos 1 a 4 y 14 del Código NGV 2000.
+- Todos los capítulos del Código NGV 1994.
+- Solo el capítulo 8 del Código NGV.
+E: Regla XV/2.4.
+
+P: Según el preámbulo del Código IP, el Código se ha elaborado para:
++ Buques en viajes internacionales, aunque se alienta a aplicarlo también a viajes dentro de un Estado ribereño.
+- Buques que naveguen exclusivamente dentro de las aguas territoriales del Estado ribereño de la instalación.
+- Buques de pesca y de apoyo a la acuicultura de cualquier tamaño, en viajes nacionales e internacionales.
+- Plataformas y unidades móviles de perforación mar adentro, sin incluir los buques que transportan a su personal.
+E: Preámbulo, párrafo 6.
+
+P: Conforme al preámbulo del Código IP, en el caso de buques de arqueo bruto inferior a 500 que transporten un número combinado de pasajeros, personal especial y personal industrial superior a 12, si cumplen el Código:
++ La Administración podrá expedir el certificado, siempre que se indiquen todas las exenciones concedidas.
+- La Administración no podrá expedir en ningún caso el Certificado de seguridad del personal industrial.
+- La Administración podrá expedir el certificado solo si el buque no tiene ninguna exención concedida.
+- El certificado lo expedirá la Organización Marítima Internacional a petición del Estado de abanderamiento.
+E: Preámbulo, párrafo 7. Preguntado en 2025: era incorrecto afirmar que se exige que no tengan exenciones concedidas.
+
+P: De acuerdo con la sección 1 de la Parte I del Código IP, su objetivo es garantizar:
++ El transporte seguro del personal industrial y su seguridad durante el transbordo de personal.
+- La seguridad de las instalaciones mar adentro frente a los abordajes de buques de apoyo.
+- La protección del medio marino durante las actividades de exploración de hidrocarburos.
+- La formación profesional del personal industrial en materia de prevención de riesgos.
+E: Parte I, sección 1, frente a riesgos no suficientemente mitigados por el SOLAS.
+
+P: Según la Parte I del Código IP, se entiende por «transporte»:
++ Traslado, alojamiento o ambos.
+- Solo el traslado entre puertos.
+- Solo el alojamiento a bordo.
+- El transbordo en el mar.
+E: Parte I, párrafo 2.1.
+
+P: Conforme a la Parte I del Código IP, la «zona IP» es:
++ Toda zona o espacio que el personal industrial vaya a ocupar o al que esté autorizado a acceder.
+- La zona de cubierta designada exclusivamente para el transbordo de personal en el mar.
+- El área de seguridad de 500 metros alrededor de la instalación mar adentro de destino.
+- El conjunto de camarotes del personal industrial, excluidos los espacios comunes del buque.
+E: Parte I, párrafo 2.5.
+
+P: De acuerdo con la Parte I del Código IP, el «transbordo de personal» es:
++ La secuencia completa de transferir personal y su equipo en el mar a o desde otro buque o instalación.
+- El embarque del personal industrial en el puerto base antes de iniciar el viaje hacia la instalación.
+- El cambio de turno del personal industrial dentro de la propia instalación mar adentro de destino.
+- El traslado del personal industrial en helicóptero desde tierra firme hasta la instalación mar adentro.
+E: Parte I, párrafo 2.7.
+
+P: Según el párrafo 3 de la Parte I del Código IP, todo buque al que se aplique el Código llevará a bordo:
++ Un Certificado de seguridad del personal industrial válido.
+- Un Certificado de seguridad para buque de pasaje válido.
+- Un Documento de autorización del Estado ribereño vigente.
+- Un Certificado de seguridad para buques especiales.
+E: Parte I, 3.1. Se expide tras un reconocimiento inicial o de renovación (3.2).
+
+P: Conforme al párrafo 3 de la Parte I del Código IP, el Certificado de seguridad del personal industrial y el Inventario del equipo:
++ Se expedirán adicionalmente a los certificados de buque de carga o nave de carga de gran velocidad.
+- Sustituirán al Certificado de seguridad del equipo para buque de carga mientras se lleve IP a bordo.
+- Se expedirán solo si el buque renuncia a los certificados de buque de carga del Convenio SOLAS.
+- Tendrán una validez máxima de un año, independiente de los demás certificados del Convenio.
+E: Parte I, 3.6, en relación con la regla XV/5.1.1.
+
+P: De acuerdo con el párrafo 3 de la Parte I del Código IP, la validez del Certificado de seguridad del personal industrial, las fechas de los reconocimientos y los refrendos:
++ Se armonizarán con los certificados del SOLAS, conforme a la regla I/14 o X/3.2.
+- Serán fijados libremente por la organización reconocida que expida el certificado.
+- Coincidirán con la duración del contrato de la actividad industrial mar adentro.
+- Se armonizarán con el Certificado internacional de protección del buque (PBIP).
+E: Parte I, 3.5. El certificado incluye un suplemento con el equipo prescrito.
+
+P: Según el párrafo 3 de la Parte I del Código IP, el Certificado de seguridad del personal industrial será expedido por:
++ La Administración o una organización reconocida por ella, asumiendo la Administración toda la responsabilidad.
+- El Estado ribereño en cuyas aguas se encuentre la instalación mar adentro, con validez solo en ellas.
+- La compañía que contrata al personal industrial, previa inspección de una sociedad de clasificación.
+- La Organización Marítima Internacional, a propuesta del Estado de abanderamiento del buque.
+E: Parte I, 3.3, conforme a la regla XI-1/1 del SOLAS.
+
+P: Conforme a la regla III/1 del Código IP, todos los miembros del personal industrial tendrán como mínimo:
++ 16 años.
+- 18 años.
+- 21 años.
+- 15 años.
+E: Regla III/1.1, con pruebas documentales ante el capitán de su aptitud física y médica.
+
+P: De acuerdo con la regla III/1 del Código IP, la formación o instrucción del personal industrial en supervivencia personal, seguridad contra incendios y seguridad personal se recibirá:
++ Antes de embarcar.
+- En las primeras 24 horas a bordo.
+- Antes del primer transbordo.
+- En el primer ejercicio semanal.
+E: Regla III/1.3. No se lleva a bordo a quien no acredite esa formación ante el capitán (III/1.5).
+
+P: Según la regla III/1 del Código IP, la formación de familiarización con la seguridad específica del buque se impartirá al personal industrial:
++ Antes de abandonar el puerto o inmediatamente después de embarcarse.
+- Antes de que transcurra una semana desde la salida del puerto base.
+- En el primer ejercicio de abandono del buque, dentro del primer mes.
+- Solo si el viaje hasta la instalación dura más de 24 horas.
+E: Regla III/1.6: disposición del buque, dispositivos de salvamento, puestos de reunión, vías de evacuación, señales y alarmas.
+
+P: Conforme a la regla III/1 del Código IP, en materia de idioma, todos los miembros del personal industrial demostrarán que poseen:
++ Conocimientos adecuados del idioma de trabajo a bordo para comunicarse con la tripulación.
+- Un certificado oficial de inglés de nivel B2 como mínimo, expedido por un organismo reconocido por la Administración.
+- Conocimientos del idioma oficial del Estado de abanderamiento del buque en el que embarcan.
+- Conocimientos del Vocabulario normalizado de la OMI para las comunicaciones marítimas.
+E: Regla III/1.2.
+
+P: De acuerdo con la regla III/1 del Código IP, la formación de familiarización con los procedimientos y medios de transbordo del buque se recibirá:
++ Antes de cada transbordo a otros buques o instalaciones.
+- Antes de embarcar, en un centro de formación homologado.
+- Una vez al año, en un ejercicio general de la tripulación.
+- Solo la primera vez que embarca en ese tipo de buque.
+E: Regla III/1.7.
+
+P: Según la regla III/2 del Código IP, el montaje y la utilización de los medios de transbordo de personal:
++ Serán supervisados por un oficial responsable y utilizados por personal formado debidamente.
+- Serán responsabilidad exclusiva del jefe del personal industrial que se transborda.
+- Serán supervisados por un representante del Estado ribereño de la instalación.
+- Podrán realizarse sin supervisión si el estado de la mar es inferior a fuerza 3.
+E: Regla III/2.1.2. Habrá comunicación entre ese oficial y el puente (2.1.3).
+
+P: Conforme a la regla III/2 del Código IP, antes de realizar un transbordo de personal en el mar:
++ Se llevará a cabo un análisis de la seguridad en el trabajo y se comprobarán los medios de transbordo.
+- Se solicitará autorización expresa de la Administración del Estado de abanderamiento del buque.
+- Se realizará un ejercicio completo de abandono del buque con todo el personal industrial a bordo.
+- Se notificará al centro de coordinación de salvamento más próximo con 24 horas de antelación.
+E: Regla III/2.1.5 y 2.1.9. El análisis tiene en cuenta las condiciones ambientales y las limitaciones operacionales y del equipo.
+
+P: De acuerdo con la regla III/2 del Código IP, la iluminación de los medios de transbordo de personal, del agua situada por debajo de ellos y del paso:
++ Será suministrada por la fuente de energía de emergencia.
+- Será portátil, a cargo del personal que se transborda.
+- Solo se exige en las operaciones de transbordo nocturnas.
+- Será proporcionada por la instalación mar adentro.
+E: Regla III/2.1.7.
+
+P: Según la regla III/2 del Código IP, todos los medios de transbordo de personal:
++ Se señalarán de manera permanente y se mantendrá a bordo un registro de uso y mantenimiento.
+- Se desmontarán y guardarán bajo cubierta cuando el buque se encuentre en navegación.
+- Se someterán a una prueba de carga del 200 % antes de cada operación de transbordo.
+- Serán certificados por el fabricante cada año, sin necesidad de registro a bordo.
+E: Regla III/2.1.4.
+
+P: Conforme a la regla III/2 del Código IP, el análisis de fallos de los medios de transbordo de personal considerará los efectos de:
++ Un fallo individual, un incendio en cualquier espacio o la inundación de cualquier compartimiento estanco.
+- La pérdida simultánea de todas las fuentes de energía principal y de emergencia del buque.
+- Un abordaje con la instalación mar adentro de destino a velocidad máxima de maniobra.
+- La caída al agua de todo el personal industrial que se encuentre en la pasarela de acceso.
+E: Regla III/2.3.2.1.
+
+P: De acuerdo con la regla III/2 del Código IP, para que pueda conocerse en todo momento el número real de personas a bordo:
++ Habrá procedimientos para disponer de información correcta sobre el número y la identidad del personal.
+- El capitán comunicará cada hora al Estado ribereño el número de miembros del personal industrial.
+- El personal industrial llevará una baliza personal de localización activada durante todo el viaje.
+- Se realizará un recuento en el puesto de reunión antes y después de cada comida a bordo.
+E: Regla III/2.5, en relación con la prescripción funcional II/2.2.4.
+
+P: Según la Parte II del Código IP, los medios de transbordo de personal se proyectarán y construirán de manera que:
++ Sean a prueba de fallos y permitan el retorno seguro de las personas si se pierde la energía.
+- Puedan ser accionados a distancia desde la instalación mar adentro de destino.
+- Funcionen sin energía eléctrica, mediante accionamiento manual exclusivamente.
+- Puedan utilizarse con cualquier estado de la mar sin limitaciones operacionales.
+E: Parte II, 2.2.2.
+
+P: Conforme a la regla IV/2 del Código IP, en el cálculo de la estabilidad con avería, si el buque está autorizado a transportar más de 240 personas, se asignará un valor de R igual a:
++ R.
+- 0,8R.
+- 0,9R.
+- 0,5R.
+E: Regla IV/2.1.2.1. Con 60 personas o menos, 0,8R; entre 60 y 240, interpolación lineal.
+
+P: De acuerdo con la regla IV/2 del Código IP, si el buque no está autorizado a transportar más de 60 personas, el valor de R para la estabilidad con avería será:
++ 0,8R.
+- R.
+- 0,6R.
+- 0,5R.
+E: Regla IV/2.1.2.2.
+
+P: Según la regla IV/2 del Código IP, a efectos del compartimentado y la estabilidad con avería, el buque se considera:
++ Buque de pasaje, y los miembros del personal industrial, pasajeros.
+- Buque de carga, y los miembros del personal industrial, tripulantes.
+- Buque para fines especiales, y el personal industrial, personal especial.
+- Nave de gran velocidad, y el personal industrial, pasajeros.
+E: Regla IV/2.1.2, con el valor de R que corresponda según el número de personas.
+
+P: Conforme a la regla IV/3 del Código IP, en materia de instalaciones de máquinas, el buque cumplirá como si fuera un buque de pasaje la regla del SOLAS relativa a:
++ II-1/35-1 (medios de bombeo de sentina).
+- II-1/41 (fuente de energía principal).
+- II-2/10 (lucha contra incendios).
+- III/31 (embarcaciones de supervivencia).
+E: Regla IV/3.1. Con más de 240 personas, también la regla II-1/29 (aparato de gobierno) (IV/3.2).
+
+P: De acuerdo con la regla IV/6 del Código IP, si el buque está autorizado a transportar a bordo más de 240 personas, se aplicarán las prescripciones del capítulo II-2 del SOLAS para:
++ Los buques de pasaje que transportan más de 36 pasajeros.
+- Los buques de pasaje que transportan no más de 36 pasajeros.
+- Los buques de carga de arqueo bruto igual o superior a 500.
+- Los buques de carga rodada de cualquier arqueo bruto.
+E: Regla IV/6.1. Entre 61 y 240 personas, las de buques de pasaje con no más de 36 pasajeros, sin las reglas II-2/21 y 22 (IV/6.2).
+
+P: Según la regla IV/7 del Código IP, respecto de los buques que transportan más de 60 personas a bordo, se aplicarán las prescripciones del capítulo III del SOLAS para:
++ Los buques de pasaje en viajes internacionales que no sean cortos.
+- Los buques de pasaje en viajes internacionales cortos.
+- Los buques de carga de arqueo bruto superior a 500.
+- Los buques de carga que no sean graneleros.
+E: Regla IV/7.1. Las reglas III/2 y III/19.2.3 no se aplican, con independencia del número de personas (IV/7.2).
+
+P: Conforme a la regla IV/7 del Código IP, el número requerido de chalecos salvavidas para bebés y para niños se calculará:
++ Basándose únicamente en el número de pasajeros a bordo.
+- Basándose en el número total de personas a bordo.
+- Como el 10 % del número de miembros del personal industrial.
+- Como el 2,5 % del número total de personas a bordo.
+E: Regla IV/7.4.
+
+P: De acuerdo con la regla IV/8 del Código IP, el personal industrial solo podrá subir a bordo mercancías peligrosas:
++ Para su función fuera del buque y con el consentimiento previo del capitán, como carga.
+- Si van en su equipaje de mano y en cantidades inferiores a 5 kilogramos por persona.
+- Con autorización del Estado ribereño de la instalación, sin intervención del capitán.
+- En ningún caso, ya que está prohibido llevar mercancías peligrosas con IP a bordo.
+E: Regla IV/8.1: se transportan conforme a la parte A del capítulo VII del SOLAS.
+
+P: Según la regla IV/8 del Código IP, a los efectos del Código IMDG, los buques autorizados a transportar más de 240 personas a bordo se considerarán:
++ Buques de pasaje.
+- Buques de carga.
+- Buques especiales.
+- Naves de carga.
+E: Regla IV/8.2.2. Con 240 personas o menos, se consideran buques de carga.
+
+P: Conforme a la regla IV/5 del Código IP, en relación con la parte E del capítulo II-1 del SOLAS (espacios de máquinas sin dotación permanente), se considerarán buques de pasaje los buques que transportan a bordo:
++ Más de 240 personas.
+- Más de 60 personas a bordo.
+- Más de 12 personas.
+- Más de 36 personas.
+E: Regla IV/5.
+
+P: De acuerdo con la regla IV/4 del Código IP, a las instalaciones de los buques que transportan más de 60 personas a bordo se aplicará:
++ La regla II-1/42 del SOLAS (fuente de energía eléctrica de emergencia en buques de pasaje).
+- La regla II-1/43 del SOLAS, sin otras prescripciones adicionales sobre la energía de emergencia.
+- Únicamente el capítulo 12 del Código NGV, relativo a las instalaciones eléctricas.
+- La regla II-2/21 del SOLAS sobre el regreso a puerto en condiciones de seguridad.
+E: Regla IV/4.1.2. En buques de eslora > 50 m con 60 personas o menos: II-1/42.2.6.1 además de la II-1/43 (IV/4.1.1).
+
+P: Según la regla IV/1 del Código IP, los buques que transportan personal industrial cumplirán, salvo disposición en otro sentido:
++ Las prescripciones relativas a los buques de carga del Convenio SOLAS y las reglas aplicables de la parte IV.
+- Todas las prescripciones de buques de pasaje del SOLAS, sin las modificaciones de la parte IV.
+- Únicamente las prescripciones del Código IP, que sustituyen a las del Convenio SOLAS.
+- Las prescripciones del Código de seguridad para buques para fines especiales, 2008.
+E: Regla IV/1.1. Se considera que así cumplen los objetivos y prescripciones funcionales de los párrafos II/3 a II/9 (IV/1.2).
+
+P: Conforme a la estructura del Código IP, la Parte V contiene:
++ Reglas adicionales para las naves certificadas conforme al capítulo X del SOLAS.
+- Reglas adicionales para los buques certificados conforme al capítulo I del SOLAS.
+- Los objetivos y las prescripciones funcionales aplicables a todos los buques.
+- El modelo de Certificado de seguridad del personal industrial y su inventario.
+E: La Parte IV es para buques del capítulo I; la Parte V, para naves del capítulo X; el apéndice contiene el modelo de certificado.
+
+P: De acuerdo con la Parte II del Código IP, ¿cuál de los siguientes NO es un objetivo del capítulo relativo al personal industrial?
++ Que el personal industrial forme parte de la dotación mínima de seguridad del buque.
+- Que el personal industrial sea físicamente apto para las operaciones a bordo.
+- Que el personal industrial esté familiarizado con los peligros potenciales.
+- Que el personal industrial pueda comunicarse con la tripulación del buque.
+E: Parte II, 1.1 y 1.2.
+
+P: Según el preámbulo del Código IP, en el momento de su elaboración, el personal industrial:
++ Era una categoría especial de personas todavía por definir en la regla I/2 del SOLAS.
+- Ya estaba definido en la regla I/2 del SOLAS como una clase de pasajero especial.
+- Estaba definido en el Código SPS 2008 como personal especial a todos los efectos.
+- Se consideraba tripulación en el Convenio STCW y en el Convenio sobre el trabajo marítimo.
+E: Preámbulo, párrafo 3.
+
+P: Según la regla XV/1 del Convenio SOLAS, el Código IP es el Código internacional de seguridad para buques que transportan personal industrial adoptado mediante la resolución:
++ MSC.527(106).
+- MSC.521(106).
+- MSC.385(94).
+- MSC.266(84).
+E: Regla XV/1.2. La MSC.521(106) adoptó el propio capítulo XV y la MSC.385(94), el Código Polar.
+
+P: Conforme a la regla XV/4 del Convenio SOLAS, a los buques de carga a los que se aplica el capítulo XV:
++ Se aplican las reglas de buques de carga de los demás capítulos del Convenio, salvo las modificaciones del capítulo XV.
+- Se aplican las reglas de buques de pasaje de los demás capítulos del Convenio, sin modificación alguna del capítulo XV.
+- Solo se aplica el Código IP, que sustituye a todas las demás reglas del Convenio SOLAS mientras se lleve personal industrial.
+- Se aplican las reglas que determine el Estado ribereño de la instalación mar adentro en la que trabaje el personal industrial.
+E: Regla XV/4.1. A las naves de gran velocidad se les aplican las reglas para naves de carga del Código NGV (XV/4.2).
+
+P: Según la regla XV/5 del Convenio SOLAS, además de lo prescrito en las reglas I/8, I/9 y I/10, los buques a los que se aplica el capítulo XV:
++ Serán objeto de reconocimiento y certificación tal como se prevé en el Código IP.
+- Serán objeto de un reconocimiento anual adicional por parte del Estado ribereño.
+- Quedarán exentos de los reconocimientos intermedios del Certificado de construcción.
+- Serán objeto de reconocimiento semestral mientras transporten personal industrial.
+E: Regla XV/5.1.3 (o secciones 1.5 a 1.9 del Código NGV, según proceda).
+
+P: Según la regla XV/3 del Convenio SOLAS, las naves de carga de gran velocidad construidas antes del 1 de julio de 2024 ya autorizadas a transportar más de 12 miembros del personal industrial cumplirán las reglas V/7 y V/8 del Código IP a más tardar:
++ En el tercer reconocimiento periódico o el primero de renovación, si es anterior.
+- En el primer reconocimiento intermedio o de renovación, si es anterior, tras la entrada en vigor.
+- En el primer reconocimiento anual posterior al 1 de enero de 2026, con independencia de su arqueo.
+- Antes del 1 de julio de 2025, mediante un reconocimiento extraordinario solicitado a la Administración.
+E: Regla XV/3.3, en ambos casos posterior al 1 de julio de 2024.
+
+P: De acuerdo con el párrafo 3 de la Parte I del Código IP, si el idioma del Certificado de seguridad del personal industrial no es el español, el francés ni el inglés:
++ El texto irá acompañado de una traducción a uno de esos idiomas.
+- El certificado no tendrá validez para los viajes internacionales del buque.
+- La Organización Marítima Internacional expedirá una copia oficial en inglés.
+- El capitán deberá llevar a bordo una copia notarial del certificado en inglés.
+E: Parte I, 3.4.
+
+P: Según la regla IV/2 del Código IP, en el cálculo de la estabilidad con avería, el valor N empleado se calculará como:
++ N = N1 + 2N2, sin ser inferior a N1 + N2.
+- N = 2N1 + N2, sin que pueda superar a N1 + N2.
+- N = N1 + N2, sin aplicar coeficiente alguno a las personas.
+- N = 3N1 + N2, sin ser inferior al número total de personas.
+E: Regla IV/2.1.3. N1 = personas con botes salvavidas; N2 = personas (incluidos oficiales y tripulantes) que excedan de N1.
+
+P: Conforme a la regla IV/6 del Código IP, si el buque está autorizado a transportar más de 60 personas, pero no más de 240, se aplicarán las prescripciones del capítulo II-2 del SOLAS para buques de pasaje que transporten no más de 36 pasajeros, excepto:
++ Las reglas II-2/21 y II-2/22.
+- Las reglas II-2/7 y II-2/9.
+- Las reglas II-2/10 y II-2/13.
+- Las reglas II-2/18 y II-2/20.
+E: Regla IV/6.2.
+
+P: De acuerdo con la regla IV/7 del Código IP, en los buques que transportan personal industrial, con independencia del número de personas a bordo:
++ No se aplicarán las reglas III/2 y III/19.2.3 del SOLAS.
+- Se aplicarán las reglas III/21 y III/31 del SOLAS como buque de pasaje.
+- Se aplicarán siempre todas las reglas del capítulo III para buques de pasaje.
+- No se aplicará ninguna regla del capítulo III del SOLAS sobre salvamento.
+E: Regla IV/7.2.
