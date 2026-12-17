@@ -445,5 +445,10 @@
   {"titulo": "Resolución A.1001(25) de la OMI, criterios para los sistemas de comunicaciones móviles por satélite del SMSSM (texto oficial OMI en inglés)", "boe": "", "alcance": "Texto íntegro (en inglés): definiciones, reconocimiento, prioridades, disponibilidad y estaciones terrenas", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1001%2825%29.pdf"},
   {"titulo": "Convenio constitutivo de la IMSO, enmiendas de 2008 (texto enmendado)", "boe": "BOE-A-2010-9992", "alcance": "Arts. 1 a 22: finalidad, supervisión, órganos, Asamblea, Director General, costes y enmiendas", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-9992"},
   {"titulo": "Real Decreto 1185/2006, Reglamento de radiocomunicaciones marítimas", "boe": "BOE-A-2006-18968", "alcance": "Art. 8 (registro de radiobalizas en la DGMM) y art. 22 (ubicación de la radiobaliza)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-18968"}
+ ],
+ "E071": [
+  {"titulo": "Resolución MSC.469(101), Documento guía revisado OMI/OHI del Servicio Mundial de Radioavisos Náuticos (texto oficial OMI en inglés)", "boe": "", "alcance": "Texto vigente de la A.706(17) desde el 1-1-2020: definiciones, métodos de difusión, tipos de avisos, idioma, coordinadores y enmiendas", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.469%28101%29.pdf"},
+  {"titulo": "Resolución A.706(17) de la OMI, Servicio Mundial de Radioavisos Náuticos (texto original de 1991, en inglés)", "boe": "", "alcance": "Resolución de la Asamblea que crea el servicio; sus anexos están sustituidos por la MSC.469(101)", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.706%2817%29.pdf"},
+  {"titulo": "Real Decreto 1185/2006, Reglamento de radiocomunicaciones marítimas", "boe": "BOE-A-2006-18968", "alcance": "Art. 21: receptores NAVTEX y LIG a bordo de los buques españoles", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-18968"}
  ]
 }

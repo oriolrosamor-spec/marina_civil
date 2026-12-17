@@ -1123,6 +1123,20 @@
    "fuente": "BOE-A-2024-5063",
    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5063",
    "id": 75
+  },
+  {
+   "temas": [
+    "E071"
+   ],
+   "instrumento": "Servicio Mundial de Radioavisos Náuticos (Resolución A.706(17))",
+   "ambito": "Documento guía OMI/OHI completo (anexos 1 y 2 y apéndice de NAVAREA)",
+   "resolucion": "MSC.469(101)",
+   "adopcion": "2019-06-14",
+   "vigor": "2020-01-01",
+   "resumen": "Documento guía revisado que sustituye por completo los anexos y el apéndice de la A.706(17). Habla de «servicio móvil por satélite reconocido» en lugar de Inmarsat, define los servicios internacionales SafetyNET e Iridium y la LIG nacional, añade como asuntos de avisos NAVAREA las anomalías del ECDIS, la piratería, los avisos sanitarios de la OMS y los requisitos de protección, y encarga las enmiendas al Subcomité NCSR.",
+   "fuente": "MSC.469(101)",
+   "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.469%28101%29.pdf",
+   "id": 76
   }
  ]
 }
