@@ -381,5 +381,10 @@
   {"titulo": "Resolución MSC.483(103), enmiendas de 2021 al Código ESP 2011", "boe": "BOE-A-2023-6730", "alcance": "Anexo B, parte A, anexo 2 (mediciones de espesores)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-6730"},
   {"titulo": "Resolución MSC.525(106), enmiendas de 2022 al Código ESP 2011", "boe": "BOE-A-2024-26252", "alcance": "Tanques de lastre, espacios vacíos del doble forro y pruebas de tanques de carga", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-26252"},
   {"titulo": "Resolución MSC.553(108), enmiendas de 2024 al Código ESP 2011 (texto oficial OMI en inglés)", "boe": "", "alcance": "Aprobación y auditoría de las empresas de medición de espesores", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.553%28108%29.pdf"}
+ ],
+ "E059": [
+  {"titulo": "Real Decreto 543/2007, normas de seguridad y prevención de la contaminación de los buques pesqueros menores de 24 metros de eslora (L)", "boe": "BOE-A-2007-10867", "alcance": "Artículos 1 a 21, disposiciones adicionales segunda y tercera y anexos II y IX", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-10867"},
+  {"titulo": "Real Decreto 119/2024, régimen especial para la pesca de túnidos (modifica el RD 543/2007)", "boe": "BOE-A-2024-2851", "alcance": "Costera del bonito del norte y túnidos en Canarias", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-2851"},
+  {"titulo": "Real Decreto 239/2019, condiciones para el desarrollo de la actividad de pesca-turismo", "boe": "BOE-A-2019-5816", "alcance": "Artículos 1 a 13", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-5816"}
  ]
 }
