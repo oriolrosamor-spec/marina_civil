@@ -362,5 +362,10 @@
   {"titulo": "Resolución A.1207(34), Directrices de reconocimientos del SARC 2025 (texto oficial OMI en inglés)", "boe": "", "alcance": "Secciones 1 a 5 de la parte general; revoca la A.1186(33)", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1207%2834%29.pdf"},
   {"titulo": "Decreto 3384/1971, Reglamento de Reconocimiento de Buques y Embarcaciones Mercantes (BOE de 1972, PDF)", "boe": "BOE-A-1972-399", "alcance": "Capítulos II, III y V (vigentes con rango de Orden)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1972-399"},
   {"titulo": "Real Decreto 1837/2000, Reglamento de inspección y certificación de buques civiles", "boe": "BOE-A-2000-21432", "alcance": "Disposiciones derogatorias primera y segunda y transitoria primera", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-21432"}
+ ],
+ "E056": [
+  {"titulo": "Real Decreto 733/2019, sistema de inspecciones de buques de pasaje de transbordo rodado y naves de pasaje de gran velocidad en servicio regular", "boe": "BOE-A-2019-18361", "alcance": "Artículos 1 a 11, anexos I a III y disposición final primera", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-18361"},
+  {"titulo": "Real Decreto 587/2024, prescripciones específicas de estabilidad aplicables a los buques de pasaje de transbordo rodado", "boe": "BOE-A-2024-12861", "alcance": "Artículos 1 a 12 y anexo I", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-12861"},
+  {"titulo": "Real Decreto 1544/2007, condiciones básicas de accesibilidad en los modos de transporte para personas con discapacidad", "boe": "BOE-A-2007-20785", "alcance": "Artículo 3, anexo II y disposición adicional quinta", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20785"}
  ]
 }

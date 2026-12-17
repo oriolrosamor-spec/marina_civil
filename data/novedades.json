@@ -979,6 +979,20 @@
    "fuente": "OMI A.1207(34) (texto oficial en inglés)",
    "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1207%2834%29.pdf",
    "id": 65
+  },
+  {
+   "temas": [
+    "E056"
+   ],
+   "instrumento": "Prescripciones específicas de estabilidad de los buques de pasaje de transbordo rodado",
+   "ambito": "Texto completo (sustituye al RD 1861/2004 y a la Orden FOM/191/2006)",
+   "resolucion": "Real Decreto 587/2024",
+   "adopcion": "2024-06-25",
+   "vigor": "2024-12-05",
+   "resumen": "Incorpora la Directiva (UE) 2023/946: régimen probabilístico (SOLAS 2020) para buques nuevos de más de 1 350 personas y opción entre las secciones A y B del anexo I para los de 1 350 o menos; los buques que ya operaban en la UE antes del 5-12-2024 mantienen sus prescripciones.",
+   "fuente": "BOE-A-2024-12861",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-12861",
+   "id": 66
   }
  ]
 }
