@@ -1,0 +1,453 @@
+# E070 · Armonización de las prescripciones del SMSSM para los buques SOLAS. Sistemas móviles por satélite (A.1001(25)) e IMSO
+# Fuentes: SOLAS cap. IV en la redacción de la MSC.496(105) (BOE-A-2024-5063); Resolución A.1001(25) (índice de resoluciones de la OMI); Convenio IMSO enmendado en 2008 (BOE-A-2010-9992) y 1998 (BOE-A-2001-10939); RD 1185/2006, arts. 8 y 22 (BOE-A-2006-18968).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: zona A1 (2017), orden de prioridad de la A.1001(25) (2018, 2022 y 2025), ubicación de la RLS (2020), órganos de la IMSO (2022), código de las RLS en la base de la DGMM (2022), SART con botes de caída libre (2022) y terminal móvil marítimo (2024).
+# No se incluye el cambio de pabellón y la licencia del equipo por satélite (2018): la COMSAR/Circ.32 no está en las fuentes abiertas permitidas.
+
+P: Según la regla IV/2 del Convenio SOLAS, en la redacción de la Resolución MSC.496(105), la extensión de las zonas marítimas A1 y A2 la delimita:
++ El Gobierno Contratante interesado.
+- La Organización Marítima Internacional.
+- La Unión Internacional de Telecomunicaciones.
+- El Subcomité COMSAR de la OMI.
+E: Regla IV/2.1.15 y .16: las zonas A1 y A2 se definen por la cobertura de estaciones costeras de ondas métricas y hectométricas con alerta de LSD continuo, «cuya extensión está delimitada por el Gobierno Contratante interesado».
+
+P: Según la regla IV/2 del Convenio SOLAS (MSC.496(105)), la zona marítima A2 es la zona, excluida la A1, comprendida en la cobertura radiotelefónica de al menos una estación costera:
++ De ondas hectométricas con alerta de LSD continuo.
+- De ondas métricas con alerta de LSD continuo.
+- De ondas decamétricas con alerta de LSD continuo.
+- De ondas hectométricas con escucha en 2182 kHz.
+E: Regla IV/2.1.16: zona A2, cobertura radiotelefónica de al menos una estación costera de ondas hectométricas (MF) en la que se dispondrá continuamente del alerta de LSD. La A1 es la de ondas métricas (VHF).
+
+P: Según la regla IV/2 del Convenio SOLAS, en la redacción de la MSC.496(105) en vigor desde el 1 de enero de 2024, la zona marítima A3 se define por la cobertura de:
++ Un servicio móvil por satélite reconocido, con alerta continuo.
+- Un satélite geoestacionario de Inmarsat, con alerta continuo.
+- Una estación costera de ondas decamétricas con LSD continuo.
+- El sistema Cospas-Sarsat de 406 MHz, con alerta continuo.
+E: Regla IV/2.1.17: zona A3, excluidas A1 y A2, la comprendida en la cobertura de un servicio móvil por satélite reconocido respaldado por la estación terrena de buque de a bordo, con alerta continuo. La redacción anterior se refería a Inmarsat.
+
+P: Según la regla IV/2 del Convenio SOLAS (MSC.496(105)), un «servicio móvil por satélite reconocido» es todo servicio que funciona mediante un sistema por satélite y que está reconocido para su uso en el SMSSM por:
++ La Organización Marítima Internacional.
+- La Administración del Estado de abanderamiento.
+- La IMSO.
+- La Unión Internacional de Telecomunicaciones.
+E: Regla IV/2.1.13: el reconocimiento lo hace la Organización (OMI). La IMSO supervisa a los proveedores reconocidos, pero no los reconoce.
+
+P: Según la regla IV/4.1 del Convenio SOLAS (MSC.496(105)), los criterios, procedimientos y medios para evaluar, reconocer, examinar y supervisar los servicios móviles por satélite del SMSSM los determina:
++ El Comité de Seguridad Marítima.
+- La Asamblea de la IMSO.
+- El Consejo de la OMI.
+- La Conferencia Mundial de Radiocomunicaciones de la UIT.
+E: Regla IV/4.1 (proveedores de servicios por satélite del SMSSM): el Comité de Seguridad Marítima determinará los criterios, procedimientos y medios para la evaluación, reconocimiento, examen y supervisión de esos servicios.
+
+P: Según las reglas IV/8 a IV/11 del Convenio SOLAS, la prescripción de poder iniciar el alerta por el servicio de satélites de 406 MHz desde el puesto habitual de gobierno puede cumplirse instalando la RLS de la regla 7.1.5:
++ Cerca del puesto de gobierno, en un lugar desde el que aún pueda zafarse y flotar.
+- Dentro de la caseta de gobierno, en un soporte fijo con liberación manual.
+- En el tope del mástil del radar, para que no haya obstáculos al zafarse.
+- Junto a las embarcaciones de supervivencia, en la cubierta de embarco.
+E: Reglas IV/8.2, 9.3, 10.3 y 11.4: puede instalarse la RLS cerca del puesto habitual de gobierno, en un lugar desde el que todavía pueda zafarse y flotar en caso de emergencia; o en otro lugar con activación a distancia desde cerca del puesto de gobierno; o una segunda RLS cerca de ese puesto.
+
+P: Según las reglas IV/8 a IV/11 del Convenio SOLAS, si la RLS exigida por la regla 7.1.5 se instala lejos del puesto habitual de gobierno, para cumplir la prescripción de alerta desde ese puesto debe:
++ Disponer de activación a distancia instalada cerca del puesto de gobierno.
+- Sustituirse por una RLS de activación manual situada en el puente.
+- Duplicarse con una estación terrena de buque situada en la sala de radio.
+- Contar con un repetidor acústico en el puente que avise de su activación.
+E: Reglas IV/8.2.2, 9.3.2, 10.3.2 y 11.4.2: la RLS puede estar en otro lugar del buque siempre que tenga un medio de activación a distancia instalado cerca del puesto habitual de gobierno. También cabe una segunda RLS cerca de ese puesto.
+
+P: Según el artículo 22 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la radiobaliza de 406 MHz de activación automática de los buques nacionales se instala:
++ En la cubierta del puente, fuera de él y cerca de la salida a los alerones.
+- Dentro del puente de navegación, junto al panel de socorro del SMSSM.
+- En el mástil más alto del buque, para facilitar su libre flotación.
+- En la cubierta de botes, junto a la embarcación de supervivencia mayor.
+E: Art. 22.1 a): en la misma cubierta del puente de navegación, fuera de él y cercana al mismo, cerca de la puerta de salida a los alerones y libre de obstrucciones que impidan su libre flotación. Nunca en mástiles a los que solo se llegue por escala vertical (art. 22.1 c).
+
+P: Según el artículo 22 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la radiobaliza de 406 MHz no debe situarse en mástiles u otros lugares a los que solo se llegue mediante una escala vertical porque:
++ Debe poder liberarse a mano con facilidad para llevarla a una embarcación de supervivencia.
+- Su señal de 121,5 MHz sufre interferencias de las antenas de radar y de VHF próximas.
+- La zafa hidrostática no funciona correctamente a más de cuatro metros de altura.
+- El reglamento exige que la prueba anual se haga sin necesidad de desmontarla.
+E: Art. 22.1 c): la radiobaliza debe poder ser liberada manualmente con facilidad para ser llevada a una embarcación de supervivencia, por lo que nunca habrá de estar situada en mástiles u otros lugares en los que solo pueda alcanzarse mediante una escalera vertical.
+
+P: Según la regla IV/7 del Convenio SOLAS (MSC.496(105)), en un buque que lleve dos SART de radar o AIS-SART y esté equipado con botes salvavidas de caída libre, el segundo SART, además del estibado en el bote de caída libre, se sitúa:
++ En las proximidades inmediatas del puente de navegación.
+- En la balsa salvavidas más próxima al castillo de proa.
+- En la sala de radio, conectado a la fuente de reserva.
+- En el puesto de reunión designado para el abandono.
+E: Regla IV/7.5: uno de los SART irá estibado en un bote salvavidas de caída libre y el otro estará situado en las proximidades inmediatas del puente de navegación, para poder utilizarlo a bordo y trasladarlo a cualquier otra embarcación de supervivencia.
+
+P: Según la regla IV/7 del Convenio SOLAS (MSC.496(105)), como alternativa a estibarlos donde puedan colocarse rápidamente en cualquier embarcación de supervivencia, los SART de radar o AIS-SART pueden:
++ Estibarse uno en cada embarcación de supervivencia distinta de las balsas de la regla III/31.1.4.
+- Instalarse en un soporte fijo en cada alerón del puente, conectados a la fuente de reserva.
+- Guardarse en la sala de radio, junto a los VHF portátiles de las embarcaciones de supervivencia.
+- Colocarse en la caseta de gobierno, en un panel común con la radiobaliza de activación manual.
+E: Regla IV/7.5: los SART se estibarán en lugares que permitan colocarlos rápidamente en cualquier embarcación de supervivencia, salvo las balsas de la regla III/31.1.4; de manera alternativa, se estibará uno en cada embarcación de supervivencia distinta de esas balsas.
+
+P: Según la regla IV/6 del Convenio SOLAS (MSC.496(105)), los medios para las radiocomunicaciones desde los alerones del puente, cuando sean necesarios, pueden consistir en:
++ Un equipo portátil de ondas métricas.
+- Una estación terrena.
+- Un altavoz conectado al VHF del puente.
+- Un equipo fijo de ondas hectométricas.
+E: Regla IV/6.3: el control de los canales de ondas métricas para la seguridad de la navegación estará en el puente, al alcance del puesto de órdenes de maniobra, y si fuere necesario se dispondrán medios para comunicar desde los alerones; para ello se podrá utilizar un equipo portátil de ondas métricas.
+
+P: Según la regla IV/6 del Convenio SOLAS (MSC.496(105)), el panel de socorro de los buques de pasaje se instala:
++ En el puesto de órdenes de maniobra.
+- En la sala de radio.
+- En el puesto de control de emergencias.
+- En cada alerón del puente de navegación.
+E: Regla IV/6.4: en los buques de pasaje se instalará un panel de socorro en el puesto de órdenes de maniobra, con un pulsador único o uno por instalación y medios que eviten la activación involuntaria.
+
+P: Según la regla IV/7 del Convenio SOLAS (MSC.496(105)), todo buque de carga de arqueo bruto igual o superior a 300 pero inferior a 500 llevará, como mínimo:
++ Un SART de radar o AIS-SART y dos aparatos bidireccionales de VHF.
+- Dos SART de radar o AIS-SART y tres aparatos bidireccionales de VHF.
+- Un SART de radar o AIS-SART y tres aparatos bidireccionales de VHF.
+- Dos SART de radar o AIS-SART y dos aparatos bidireccionales de VHF.
+E: Regla IV/7.2: carga de 300 a 499 GT, un SART de radar o AIS-SART y dos aparatos radiotelefónicos bidireccionales de ondas métricas. Los de pasaje y carga de 500 GT o más llevan uno a cada costado y tres aparatos (regla 7.3).
+
+P: Según el artículo 8 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), la Dirección General de la Marina Mercante mantiene una base de datos de las radiobalizas de los buques nacionales con el fin de:
++ Facilitar la actividad de los servicios de salvamento.
+- Controlar la caducidad de las baterías y de las zafas.
+- Liquidar las tasas por el uso del espectro radioeléctrico.
+- Autorizar a las empresas instaladoras y distribuidoras.
+E: Art. 8.1: las radiobalizas deben estar registradas en la DGMM, que mantendrá una base de datos actualizada de las mismas al objeto de facilitar la actividad de los servicios de salvamento.
+
+P: Según el artículo 8 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), el código que se programa en las radiobalizas de 406 MHz registradas en la DGMM es:
++ El MMSI.
+- El número de serie del fabricante.
+- El distintivo de llamada del buque.
+- El número de registro del equipo.
+E: Art. 8.1: el código a programar será el número de identificación del servicio móvil marítimo (MMSI). Los buques que la tenían programada con el distintivo de llamada podían mantenerla hasta la caducidad de las baterías.
+
+P: Según el artículo 8 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), cuando un buque español vaya a ser abanderado en otro Estado, la baja de su radiobaliza de 406 MHz en la base de datos la comunica a la DGMM:
++ El armador o su representante legal.
+- La empresa instaladora autorizada.
+- El distribuidor que la programó.
+- La Administración del nuevo pabellón.
+E: Art. 8.5: cuando se desmonte la radiobaliza o el buque vaya a ser abanderado en otro Estado, el armador o su representante legal comunicarán su baja a la DGMM, directamente o a través de cualquier capitanía marítima.
+
+P: Según el artículo 8 del Reglamento de radiocomunicaciones marítimas (RD 1185/2006), si cambian los datos de la hoja de registro original de una radiobaliza, por ejemplo por cambio de propietario, el propietario del buque debe:
++ Entregar a la DGMM una nueva hoja de registro.
+- Reprogramar la radiobaliza en un centro aprobado.
+- Solicitar un nuevo MMSI a la Capitanía marítima.
+- Anotarlo en el diario del servicio radioeléctrico.
+E: Art. 8.8: cuando varíen los datos de la hoja de registro original (cambio de propietario, datos del buque, caducidad de baterías o zafas, etc.), el propietario facilitará a la DGMM una nueva hoja de registro para actualizar la base de datos.
+
+P: Según la Resolución A.1001(25) de la OMI, de 29 de noviembre de 2007, sobre criterios aplicables a los sistemas de comunicaciones móviles por satélite del SMSSM, esta resolución revoca:
++ La Resolución A.888(21).
+- La Resolución A.706(17).
+- La Resolución A.801(19).
+- La Resolución A.707(17).
+E: A.1001(25), párrafo 5 dispositivo: revoca la Resolución A.888(21) y la MSC/Circ.1077. La A.706(17) es el Servicio Mundial de Radioavisos Náuticos y la A.707(17) trata de las tarifas de los mensajes de socorro.
+
+P: Según la Resolución A.1001(25) de la OMI, la estación terrena de un sistema de comunicaciones móviles por satélite del SMSSM es:
++ Toda estación fija que actúa como pasarela entre el segmento espacial y las redes terrenales.
+- Todo equipo de radiocomunicaciones que funciona con un sistema reconocido a bordo de un buque.
+- El conjunto de satélites y de medios de control del sistema de comunicaciones por satélite.
+- Toda red de comunicación en tierra que ofrece a los abonados servicios de teléfono o datos.
+E: A.1001(25), anexo, 1.1.1: estación terrena, toda estación fija de comunicaciones por satélite que actúa como pasarela (cabecera) entre el segmento espacial y las redes terrenales. El equipo a bordo es el terminal móvil marítimo (1.1.2).
+
+P: Según la Resolución A.1001(25) de la OMI, el «segmento espacial» de un sistema de comunicaciones móviles por satélite del SMSSM comprende:
++ Los satélites y sus medios radioeléctricos de control y de servicio.
+- Las estaciones terrenas y los centros de control de la red.
+- Los terminales marítimos y las antenas de las estaciones de buque.
+- Las redes terrenales de telefonía, fax y datos de los abonados.
+E: A.1001(25), anexo, 1.1.3: segmento espacial, los satélites y los medios de radiocomunicaciones que llevan, tanto de control como para prestar los servicios del SMSSM, con los enlaces de ida y vuelta con la Tierra.
+
+P: Según la Resolución A.1001(25) de la OMI, la «zona de cobertura» de un sistema de comunicaciones móviles por satélite es la zona en la que el sistema ofrece la disponibilidad exigida en ambos sentidos y en la que:
++ Se dispone de alerta continuo.
+- Hay estación terrena.
+- Existe un CCS asociado al proveedor.
+- Llega la señal de 406 MHz de las RLS.
+E: A.1001(25), anexo, 1.3: zona geográfica en la que el sistema ofrece la disponibilidad prevista en 3.5 en los sentidos buque-costera y costera-buque, y en la que se dispone de alerta continuo.
+
+P: Según la Resolución A.1001(25) de la OMI, la disponibilidad de un sistema o servicio móvil por satélite del SMSSM se define como:
++ El porcentaje de tiempo en que el sistema está disponible para el acceso y las comunicaciones.
+- El número de terminales que pueden conectarse a la vez a una misma estación terrena del sistema.
+- La proporción de la superficie oceánica cubierta por los satélites del sistema y sus estaciones.
+- El tiempo máximo que tarda el sistema en entregar un alerta de socorro al CCS asociado.
+E: A.1001(25), anexo, 1.4: disponibilidad, porcentaje de tiempo en el que el sistema o servicio en su conjunto está disponible para el acceso y las comunicaciones; se calcula como (tiempo previsto − tiempo de inactividad) / tiempo previsto × 100 %.
+
+P: Según la Resolución A.1001(25) de la OMI, los proveedores de sistemas por satélite que deseen participar en el SMSSM solicitan su reconocimiento a la Organización:
++ A través de un Estado Miembro.
+- Directamente ante el Subcomité COMSAR.
+- A través de la Asamblea de la IMSO.
+- Mediante solicitud a la Secretaría de la UIT.
+E: A.1001(25), anexo, 2.2.1: los proveedores deben solicitarlo a la Organización a través de un Estado Miembro; las solicitudes las notifican los Gobiernos. El MSC las examina y las remite al COMSAR para su evaluación.
+
+P: Según la Resolución A.1001(25) de la OMI, una vez que el Comité de Seguridad Marítima no tiene objeciones de principio a la solicitud de reconocimiento de un sistema por satélite, la evaluación la realiza:
++ El Subcomité COMSAR de la OMI.
+- La Dirección de la IMSO.
+- El Consejo de la OMI.
+- La Oficina de Radiocomunicaciones de la UIT.
+E: A.1001(25), anexo, 2.2.1 y 2.3.1: el MSC remite la solicitud al Subcomité COMSAR para su evaluación; el COMSAR verifica y evalúa la información y decide si el sistema cumple los criterios.
+
+P: Según la Resolución A.1001(25) de la OMI, el reconocimiento de un sistema por satélite para el SMSSM se recoge:
++ En una resolución del Comité de Seguridad Marítima.
+- En un acuerdo firmado entre el proveedor y la UIT.
+- En una circular del Subcomité COMSAR a los Estados.
+- En una resolución de la Asamblea de la IMSO.
+E: A.1001(25), anexo, 2.3.2: el reconocimiento se recogerá en una resolución del MSC titulada «Statement of Recognition of Maritime Mobile Satellite Services provided by [empresa]», con copia a la IMSO.
+
+P: Según la Resolución A.1001(25) de la OMI, entre lo que debe acreditar el Gobierno que propone un sistema por satélite para el SMSSM figura que el proveedor:
++ Acepta la supervisión de la IMSO y firma con ella un Acuerdo de servicios públicos.
+- Dispone de estaciones terrenas en el territorio de todos los Estados de la región.
+- Ha prestado servicios comerciales por satélite durante diez años seguidos.
+- Ofrece gratis todas las comunicaciones generales de los buques de su zona de cobertura.
+E: A.1001(25), anexo, 2.2.2: debe probarse que el sistema cumple los criterios, que respeta la política de tarifas de la A.707(17), que la empresa es viable y que el proveedor está dispuesto a someterse a la supervisión de la IMSO y a firmar el PSA.
+
+P: Según la Resolución A.1001(25) de la OMI, ningún sistema por satélite debe utilizarse en el SMSSM sin haber sido reconocido por la Organización y sin que su proveedor haya firmado:
++ Un Acuerdo de servicios públicos con la IMSO.
+- Un convenio de explotación con el Estado de abanderamiento.
+- Un acuerdo de interconexión con cada CCS de la región.
+- Un contrato de seguro con una entidad aprobada por la OMI.
+E: A.1001(25), anexo, 2.4.1: los servicios reconocidos están sometidos a la supervisión de la IMSO según el Acuerdo de servicios públicos (PSA); ningún sistema debe usarse en el SMSSM sin reconocimiento de la OMI y sin PSA firmado con la IMSO.
+
+P: Según la Resolución A.1001(25) de la OMI, la IMSO pone a disposición de la Organización un informe sobre la disponibilidad y el funcionamiento de cada servicio reconocido con una periodicidad de:
++ Al menos una vez al año.
+- Al menos una vez cada dos años.
+- Al menos una vez cada seis meses.
+- Al menos una vez cada cinco años.
+E: A.1001(25), anexo, 2.5 y 3.5.2: al menos una vez al año, la IMSO informará a la Organización sobre la disponibilidad, el funcionamiento y demás información de cada servicio reconocido.
+
+P: Según la Resolución A.1001(25) de la OMI, en los sistemas por satélite del SMSSM las comunicaciones marítimas se procesan conforme a la prioridad de los mensajes definida por el Reglamento de Radiocomunicaciones de la UIT. El nivel 3 corresponde a las comunicaciones:
++ De seguridad.
+- De urgencia.
+- Rutinarias.
+- De socorro.
+E: A.1001(25), anexo, 3.3.1: el orden de procesamiento es 1, socorro; 2, urgencia; 3, seguridad; y 4, rutinarias (comunicaciones generales).
+
+P: Según la Resolución A.1001(25) de la OMI, en los sistemas por satélite del SMSSM las comunicaciones que ocupan el nivel 4 de prioridad, el más bajo, son:
++ Las rutinarias.
+- Las de seguridad.
+- Las de urgencia.
+- Las de búsqueda y salvamento.
+E: A.1001(25), anexo, 3.3.1: el cuarto nivel corresponde a las comunicaciones rutinarias (comunicaciones generales). Por delante van socorro, urgencia y seguridad.
+
+P: Según la Resolución A.1001(25) de la OMI, para dar acceso inmediato a los alertas y llamadas de socorro, el sistema por satélite y la estación terrena deben poder, si es necesario:
++ Interrumpir las comunicaciones en curso de prioridad rutinaria.
+- Interrumpir las comunicaciones en curso de prioridad de seguridad.
+- Retener el alerta hasta que quede libre un canal de urgencia.
+- Retransmitir el alerta por la red NAVTEX de la zona afectada.
+E: A.1001(25), anexo, 3.3.2.3.4: dar acceso inmediato a los alertas y llamadas de socorro, si es necesario por prioridad preferente sobre las comunicaciones en curso de prioridad rutinaria.
+
+P: Según la Resolución A.1001(25) de la OMI, en los sistemas por satélite de almacenamiento y retransmisión, los alertas y llamadas de socorro:
++ Se colocan por delante de todo el demás tráfico.
+- Se entregan en el orden en que se reciben.
+- Se tratan igual que los mensajes de urgencia.
+- Se retransmiten a todos los buques de la zona.
+E: A.1001(25), anexo, 3.3.2.1: los alertas y llamadas de socorro (nivel 1) tienen acceso inmediato; en los sistemas de almacenamiento y retransmisión se colocarán por delante de todo el demás tráfico.
+
+P: Según la Resolución A.1001(25) de la OMI, los sistemas por satélite que también prestan otras comunicaciones móviles deben tratar con prioridad las comunicaciones marítimas de los niveles 1 a 3 que procedan, entre otros, de:
++ Entidades registradas en la estación terrena, como los CCS o los centros médicos.
+- Cualquier abonado de las redes terrenales que marque el código de prioridad.
+- Los armadores de los buques, cuando comuniquen con sus capitanes en la mar.
+- Las Administraciones de los Estados ribereños, sin necesidad de registro previo.
+E: A.1001(25), anexo, 3.3.2.2: deben reconocer automáticamente las peticiones de comunicaciones marítimas de los terminales móviles marítimos y de entidades reconocidas de importancia crítica para la seguridad (CCS, oficinas hidrográficas y meteorológicas, centros médicos) registradas en la estación terrena.
+
+P: Según la Resolución A.1001(25) de la OMI, la información sobre las zonas de cobertura de los sistemas por satélite que forman parte del SMSSM la publica la Organización en:
++ El Plan general del SMSSM.
+- El Manual SafetyNET internacional.
+- El nomenclátor de la UIT.
+- El Manual IAMSAR, volumen III.
+E: A.1001(25), anexo, 3.4.2 y 3.4.3: la zona de cobertura se dibuja en un mapa y se describe en relación con las zonas de la regla IV/2 del SOLAS; la Organización la publica en el Plan general del SMSSM (GMDSS Master Plan).
+
+P: Según la Resolución A.1001(25) de la OMI, la red completa de comunicaciones móviles por satélite de un servicio reconocido, incluidas sus estaciones terrenas, debe alcanzar una disponibilidad de al menos:
++ El 99,9 %, unas 8,8 horas de inactividad al año.
+- El 99 %, unas 88 horas de inactividad al año.
+- El 99,99 %, unos 53 minutos de inactividad al año.
+- El 95 %, unos 18 días de inactividad al año.
+E: A.1001(25), anexo, 3.5.4: se espera que la red completa, incluidas las estaciones terrenas, logre al menos un 99,9 % de disponibilidad, equivalente a un total de 8,8 horas de inactividad al año.
+
+P: Según la Resolución A.1001(25) de la OMI, en caso de fallo parcial o total de un satélite, los servicios de socorro y seguridad en la zona afectada deben restablecerse a su disponibilidad normal en un plazo:
++ No superior a una hora.
+- No superior a seis horas.
+- No superior a 24 horas.
+- No superior a 10 minutos.
+E: A.1001(25), anexo, 3.6.1: debe haber capacidad de reserva y medios preparados para que los servicios se restablezcan a su disponibilidad normal no más de una hora después del fallo.
+
+P: Según la Resolución A.1001(25) de la OMI, los proveedores deben comunicar las interrupciones no programadas de los servicios reconocidos, tan pronto como sea posible tras su inicio, a:
++ La IMSO.
+- La UIT.
+- Los Estados de abanderamiento.
+- Todos los buques de la zona afectada.
+E: A.1001(25), anexo, 3.5.3: los proveedores avisarán a sus CCS asociados y a la IMSO de los cortes programados, a los buques del tiempo de inactividad previsto, y a la IMSO de las interrupciones no programadas tan pronto como sea posible tras su inicio y cuando se restablezca el servicio.
+
+P: Según la Resolución A.1001(25) de la OMI, para todas las comunicaciones de socorro, urgencia y seguridad, el número de identificación del terminal móvil marítimo o el MMSI debe:
++ Formar parte del alerta y facilitarse al CCS junto con él.
+- Enviarse al CCS por un canal distinto pasados 5 minutos.
+- Conservarse en la estación terrena sin darlo a conocer.
+- Sustituirse por la posición del buque en el mensaje.
+E: A.1001(25), anexo, 3.8: el número de identificación del terminal o el MMSI será parte integrante del alerta de socorro y se facilitará al CCS con el alerta; los demás datos de registro se referirán a ese número.
+
+P: Según la Resolución A.1001(25) de la OMI, el sistema por satélite debe ofrecer a los terminales móviles marítimos medios que les permitan:
++ Probar su capacidad de socorro sin iniciar un alerta.
+- Desactivar a distancia los alertas falsos ya emitidos.
+- Elegir la estación terrena según su tarifa más barata.
+- Transmitir alertas sin registrarse en la estación terrena.
+E: A.1001(25), anexo, 3.11: el sistema debe ofrecer medios para que los terminales móviles marítimos prueben la capacidad de socorro de sus estaciones sin iniciar un alerta o llamada de socorro.
+
+P: Según la Resolución A.1001(25) de la OMI, entre las funciones de las estaciones terrenas que dan servicio al SMSSM figura:
++ Estar conectadas a un CCS asociado.
+- Difundir los avisos NAVTEX de su zona.
+- Asignar los MMSI a los terminales.
+- Expedir las licencias de los terminales.
+E: A.1001(25), anexo, 4.1.1: las estaciones terrenas deben estar en funcionamiento continuo, conectadas a un CCS asociado, mantener escucha continua en los canales de comunicación por satélite y poder tratar, como mínimo, las comunicaciones de socorro y seguridad.
+
+P: Según la Resolución A.1001(25) de la OMI, la estación terrena dispondrá de una alarma visual y acústica para avisar a la persona responsable si la conexión automática con el CCS no se consigue en:
++ 60 segundos.
+- 5 minutos.
+- 10 minutos.
+- 30 segundos.
+E: A.1001(25), anexo, 4.4.3: alarma visual y acústica si la conexión automática con el CCS no se logra en 60 segundos; el personal debe garantizar que el alerta llegue al CCS en 5 minutos desde que suena la alarma.
+
+P: Según la Resolución A.1001(25) de la OMI, cuando suena la alarma de la estación terrena porque no se ha logrado la conexión automática con el CCS, el alerta de socorro debe remitirse al CCS en un plazo de:
++ 5 minutos desde que suena la alarma.
+- 60 segundos desde que suena la alarma.
+- 10 minutos desde que se recibe el alerta.
+- Una hora desde que se recibe el alerta.
+E: A.1001(25), anexo, 4.4.3: siempre debe haber personal disponible para reaccionar a la alarma y asegurar que el alerta o llamada de socorro se remite a un CCS en un plazo de 5 minutos desde que se activó la alarma.
+
+P: Según la Resolución A.1001(25) de la OMI, los sistemas de almacenamiento y retransmisión harán el primer intento de entrega de un mensaje marítimo que no sea de socorro en un plazo de:
++ 10 minutos desde su recepción.
+- 60 segundos desde su recepción.
+- 4 minutos desde su recepción.
+- Una hora desde su recepción.
+E: A.1001(25), anexo, 4.8.1: primer intento de entrega en 60 segundos para los alertas y el tráfico de socorro y en 10 minutos para los demás mensajes marítimos, desde que la estación receptora recibe el mensaje.
+
+P: Según la Resolución A.1001(25) de la OMI, en los sistemas de almacenamiento y retransmisión, la notificación de no entrega de un alerta o mensaje de socorro se genera, como máximo:
++ 4 minutos después de su recepción.
+- 60 segundos después de su recepción.
+- 10 minutos después de su recepción.
+- 5 minutos después del primer intento.
+E: A.1001(25), anexo, 4.8.2: la notificación de no entrega se genera de inmediato cuando el mensaje se considera no entregable y, para los alertas y mensajes de socorro, no más tarde de 4 minutos después de su recepción.
+
+P: Según la Resolución A.1001(25) de la OMI, los medios de difusión de información sobre seguridad marítima (ISM) de los sistemas por satélite deben permitir dirigirla, entre otras, a:
++ Una zona temporal circular o rectangular elegida por el originador.
+- Los buques de un mismo armador, con independencia de su posición.
+- Cada buque por separado, a través de su número de teléfono.
+- Las estaciones costeras de ondas métricas de la zona afectada.
+E: A.1001(25), anexo, 4.9.4: toda la región cubierta por el satélite; las NAVAREA/METAREA de la OMI, la OHI y la OMM; y una zona temporal elegida por el originador, incluidas zonas circulares o rectangulares.
+
+P: Según la Resolución A.1001(25) de la OMI, entre los tipos de información sobre seguridad marítima que deben poder difundir como mínimo los sistemas por satélite del SMSSM figuran:
++ Los radioavisos náuticos y los avisos y pronósticos meteorológicos.
+- Los partes de posición de los buques y las listas de tráfico portuario.
+- Los avisos de piratería y las noticias de interés general para la flota.
+- Los boletines médicos y las listas de correspondencia pública pendientes.
+E: A.1001(25), anexo, 4.9.5: información de coordinación SAR (incluidas las retransmisiones de alertas), radioavisos náuticos, y avisos y pronósticos meteorológicos.
+
+P: Según la Resolución A.1001(25) de la OMI, el servicio de difusión por satélite debe ofrecer, en las zonas costeras no cubiertas por el servicio NAVTEX internacional, difusiones similares al NAVTEX con el sistema de identificación de los caracteres:
++ B1, B2, B3 y B4.
+- A1, A2, A3 y A4.
+- N1, N2, N3 y N4.
+- C1, C2, C3 y C4.
+E: A.1001(25), anexo, 4.9.8: el servicio debe ofrecer difusiones similares al NAVTEX a las zonas costeras no cubiertas por el servicio NAVTEX internacional, con el sistema de identificación de los caracteres B1, B2, B3 y B4.
+
+P: Según la Resolución A.1001(25) de la OMI, la Organización puede aprobar provisionalmente el uso de técnicas nuevas en los sistemas por satélite, para permitir su evaluación, durante un período de hasta:
++ 12 meses.
+- 6 meses.
+- 24 meses.
+- 5 años.
+E: A.1001(25), anexo, sección 6: la OMI puede aprobar provisionalmente técnicas nuevas por un período de hasta 12 meses; el reconocimiento definitivo solo se da tras un informe de evaluación técnica y operacional completa.
+
+P: Según la Resolución A.1001(25) de la OMI, entre los servicios heredados, ya aprobados antes de la resolución y exentos del procedimiento de reconocimiento, figura:
++ El servicio internacional SafetyNET.
+- El sistema Cospas-Sarsat de 406 MHz.
+- El servicio NAVTEX internacional.
+- El sistema de identificación automática.
+E: A.1001(25), anexo, 7.1: Inmarsat-A (retirada el 31-12-2007), Inmarsat-B, Inmarsat-C y el servicio internacional SafetyNET. Siguen sujetos al PSA con la IMSO (7.2).
+
+P: Según el artículo 1 del Convenio constitutivo de la IMSO, en la redacción de las enmiendas de 2008 (BOE-A-2010-9992), se entiende por «Proveedor»:
++ La entidad que presta servicios para el SMSSM con un sistema por satélite reconocido por la OMI.
+- La empresa a la que la IMSO adjudica en exclusiva el segmento espacial del sistema del SMSSM.
+- El Estado Parte que notifica a la OMI un sistema por satélite para su reconocimiento en el SMSSM.
+- La sociedad comercial que gestiona los bienes transferidos por la antigua organización INMARSAT.
+E: Art. 1 c): Proveedor, cualquier entidad o entidades que, a través de un sistema de comunicaciones móviles por satélite reconocido por la OMI, presta servicios para el SMSSM.
+
+P: Según el artículo 3 del Convenio constitutivo de la IMSO (enmiendas de 2008, BOE-A-2010-9992), la finalidad principal de la Organización es:
++ Asegurar la provisión por cada Proveedor de servicios por satélite para el SMSSM.
+- Explotar directamente el segmento espacial de las comunicaciones móviles por satélite.
+- Reconocer los sistemas por satélite que pueden utilizarse en el SMSSM.
+- Fijar las tarifas de las comunicaciones de socorro, urgencia y seguridad.
+E: Art. 3.1: asegurar la provisión, por parte de cada Proveedor, de servicios de comunicaciones móviles marítimas por satélite para el SMSSM, conforme al marco legal de la OMI. El reconocimiento corresponde a la OMI.
+
+P: Según el artículo 4 del Convenio constitutivo de la IMSO (enmiendas de 2008, BOE-A-2010-9992), además de la supervisión del SMSSM, la Organización puede asumir, a reserva de la decisión de la Asamblea, las funciones de:
++ Coordinador LRIT.
+- Registro AIS.
+- Coordinador NAVAREA.
+- Proveedor de servicios SafetyNET.
+E: Art. 4: la Organización podrá asumir las funciones y obligaciones de Coordinador LRIT, sin que ello represente gasto alguno para las Partes, de conformidad con las decisiones de la OMI.
+
+P: Según el artículo 5 del Convenio constitutivo de la IMSO (enmiendas de 2008, BOE-A-2010-9992), los Acuerdos de servicios públicos que la Organización suscribe con cada Proveedor:
++ Los firma el Director General y los aprueba la Asamblea.
+- Los firma el Presidente de la Asamblea y los aprueba la OMI.
+- Los firman las Partes y los aprueba el Secretario General de la OMI.
+- Los firma el Proveedor y los aprueba el Comité de Seguridad Marítima.
+E: Art. 5.4: todos los Proveedores suscribirán Acuerdos de servicios públicos que también firmará el Director General en nombre de la Organización; los aprueba la Asamblea, y se consideran aprobados salvo objeción escrita de más de un tercio de las Partes en tres meses.
+
+P: Según el artículo 8 del Convenio constitutivo de la IMSO, en la redacción de las enmiendas de 2008 (BOE-A-2010-9992), los órganos de la Organización son:
++ La Asamblea y una Dirección, encabezada por un Director General.
+- La Asamblea, el Consejo y una Secretaría, dirigida por un Secretario General.
+- El Consejo de Administración y una Presidencia rotatoria cada cinco años.
+- La Conferencia de las Partes y un Comité de supervisión de proveedores.
+E: Art. 8 (Estructura): los órganos de la Organización serán la Asamblea y una Dirección, encabezada por un Director General.
+
+P: Según el artículo 9 del Convenio constitutivo de la IMSO (enmiendas de 2008, BOE-A-2010-9992), la Asamblea se reúne en sesiones ordinarias:
++ Una vez cada dos años.
+- Una vez cada año.
+- Una vez cada cuatro años.
+- Una vez cada tres años.
+E: Art. 9.2: la Asamblea se reunirá en sesiones ordinarias una vez cada dos años; podrán convocarse sesiones extraordinarias a solicitud de un tercio de las Partes, del Director General o según su Reglamento interno.
+
+P: Según el artículo 10 del Convenio constitutivo de la IMSO (enmiendas de 2008, BOE-A-2010-9992), las decisiones de la Asamblea sobre cuestiones de fondo se toman por:
++ Mayoría de dos tercios.
+- Mayoría simple de las Partes.
+- Unanimidad de las Partes presentes.
+- Mayoría absoluta.
+E: Art. 10.2: cada Parte tiene un voto; las cuestiones de fondo se deciden por mayoría de dos tercios y las de procedimiento por mayoría simple de las Partes presentes y votantes. El quórum es la mayoría simple de las Partes (10.4).
+
+P: Según el artículo 12 del Convenio constitutivo de la IMSO (enmiendas de 2008, BOE-A-2010-9992), el mandato del Director General dura:
++ Cuatro años, con un máximo de dos mandatos consecutivos.
+- Dos años, con un máximo de tres mandatos consecutivos.
+- Cinco años, sin posibilidad de reelección.
+- Seis años, renovable una sola vez.
+E: Art. 12.1 y 2: el mandato dura cuatro años o el plazo que decida la Asamblea, y el Director General desempeñará su cargo durante dos mandatos consecutivos como máximo, salvo que la Asamblea decida lo contrario.
+
+P: Según el artículo 13 del Convenio constitutivo de la IMSO (enmiendas de 2008, BOE-A-2010-9992), los costes del funcionamiento de la Dirección y de las sesiones de la Asamblea los sufragan:
++ Los Proveedores y las entidades con Acuerdos de Servicios LRIT.
+- Las Partes, en proporción a su arqueo bruto mercante.
+- La OMI, con cargo a su presupuesto ordinario anual.
+- Las Partes, a partes iguales entre todas ellas.
+E: Art. 13.1 y 2: los costes se dividen entre los Proveedores y las entidades con Acuerdos de Servicios LRIT o contratos; las Partes no pagan los gastos de Coordinador LRIT y cada Parte sufraga solo su propia representación (13.3 y 13.4).
+
+P: Según el artículo 17 del Convenio constitutivo de la IMSO, si una controversia entre Partes no se resuelve por negociación en el plazo de un año desde que se solicitó, y no se acuerda otra vía, puede someterse:
++ Al arbitraje previsto en el anexo del Convenio.
+- A la decisión inapelable del Director General.
+- Al Comité de Seguridad Marítima de la OMI.
+- A los tribunales del Estado sede de la IMSO.
+E: Art. 17: las controversias se resuelven por negociación; si en un año no hay solución y las partes no acuerdan someterla al Tribunal Internacional de Justicia (entre Partes) u otro procedimiento, se somete a arbitraje conforme al anexo (tribunal de tres miembros).
+
+P: Según el artículo 18 del Convenio constitutivo de la IMSO (enmiendas de 2008, BOE-A-2010-9992), respecto de las reservas al Convenio:
++ No podrán hacerse reservas.
+- Se admiten sin límite.
+- Las decide la Asamblea por dos tercios.
+- Se admiten al aplicarlo provisionalmente.
+E: Art. 18.3: no podrán hacerse reservas al presente Convenio. La renuncia, en cambio, puede notificarse por escrito en cualquier momento (art. 21).
+
+P: Según el artículo 20 del Convenio constitutivo de la IMSO (enmiendas de 2008, BOE-A-2010-9992), una enmienda aprobada por la Asamblea entra en vigor:
++ 120 días después de que el Depositario reciba la aceptación de dos tercios de las Partes.
+- 60 días después de que el Depositario reciba la aceptación de la mitad de las Partes.
+- Un año después de su aprobación, salvo objeción de un tercio de las Partes.
+- Seis meses después de su aprobación, para todas las Partes sin excepción.
+E: Art. 20.2: la enmienda entrará en vigor ciento veinte días después de que el Depositario reciba las notificaciones de aceptación de dos tercios de los Estados que eran Partes al aprobarla la Asamblea. La Asamblea no la examina antes de seis meses desde su presentación (20.1).
+
+P: Según el artículo 22 del Convenio constitutivo de la IMSO (enmiendas de 2008, BOE-A-2010-9992), el Depositario del Convenio es:
++ El Secretario General de la OMI.
+- El Director General de la IMSO.
+- El Secretario General de la UIT.
+- El Gobierno del Reino Unido.
+E: Art. 22.1: el Depositario del presente Convenio será el Secretario General de la OMI.
+
+P: Según el Instrumento de aceptación por España de las enmiendas al Convenio constitutivo de INMARSAT (BOE-A-2001-10939), estas enmiendas, que separan la organización intergubernamental de la explotación comercial, entraron en vigor de forma general y para España el:
++ 31 de julio de 2001.
+- 6 de octubre de 2008.
+- 3 de septiembre de 1976.
+- 1 de febrero de 1999.
+E: BOE-A-2001-10939: las enmiendas de 1998 entraron en vigor de forma general y para España el 31 de julio de 2001. Los bienes y actividades comerciales pasaron a Inmarsat Ltd y la organización quedó como supervisora (IMSO). El Convenio original es de 3-9-1976 y las enmiendas de 2008 se aplican provisionalmente desde el 6-10-2008.

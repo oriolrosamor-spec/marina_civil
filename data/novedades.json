@@ -1109,6 +1109,20 @@
    "fuente": "BOE-A-2022-12013",
    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013",
    "id": 74
+  },
+  {
+   "temas": [
+    "E070"
+   ],
+   "instrumento": "Convenio SOLAS, capítulo IV (base de la COMSAR/Circ.32)",
+   "ambito": "Regla IV/2 (zona marítima A3) y regla IV/4.1 (proveedores de servicios por satélite del SMSSM)",
+   "resolucion": "MSC.496(105)",
+   "adopcion": "2022-04-28",
+   "vigor": "2024-01-01",
+   "resumen": "La zona A3 deja de definirse por la cobertura de un satélite geoestacionario de Inmarsat y pasa a ser la cobertura de un servicio móvil por satélite reconocido por la OMI, respaldado por la estación terrena de buque. El Comité de Seguridad Marítima fija los criterios de reconocimiento y supervisión de los proveedores (regla IV/4.1). Las directrices de armonización anteriores a 2024 que citan Inmarsat deben leerse con esta redacción.",
+   "fuente": "BOE-A-2024-5063",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5063",
+   "id": 75
   }
  ]
 }

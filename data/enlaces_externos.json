@@ -435,5 +435,15 @@
   {"titulo": "Instrumento de Ratificación de la Constitución y Convenio de la UIT (Ginebra, 1992)", "boe": "BOE-A-1996-12149", "alcance": "Constitución arts. 1–16 y 40–48 y Anexo (definiciones); Convenio art. 12 (Oficina de Radiocomunicaciones)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-12149"},
   {"titulo": "Reglamento de Radiocomunicaciones (Ginebra, 1979), publicación en el BOE", "boe": "BOE-A-1987-11975", "alcance": "Art. 1 (definiciones de servicios, estaciones e interferencias) y art. 2 (nomenclatura de bandas)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-11975"},
   {"titulo": "Orden TDF/732/2026, Cuadro Nacional de Atribución de Frecuencias (CNAF)", "boe": "BOE-A-2026-15661", "alcance": "Definiciones de servicios del RR, art. 5 (regiones, servicios primarios y secundarios) y notas marítimas (CMR-23)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-15661"}
+ ],
+ "E069": [
+  {"titulo": "Real Decreto 1185/2006, Reglamento de radiocomunicaciones marítimas a bordo de los buques civiles españoles (texto consolidado)", "boe": "BOE-A-2006-18968", "alcance": "Texto íntegro: ámbito, definiciones y zonas, LEB, radiobalizas, instalaciones y equipamiento por tipo de buque", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-18968"},
+  {"titulo": "Real Decreto 587/2022, que modifica el equipamiento radioeléctrico de las embarcaciones de recreo", "boe": "BOE-A-2022-12013", "alcance": "Art. 3: nueva redacción de los arts. 56 a 60 del RD 1185/2006 (zonas de navegación de recreo 1 a 5)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013"}
+ ],
+ "E070": [
+  {"titulo": "Enmiendas de 2022 al Convenio SOLAS (MSC.496(105)): nuevo capítulo IV, texto en español", "boe": "BOE-A-2024-5063", "alcance": "Reglas IV/2 (zonas marítimas), IV/4.1, IV/6 y IV/7 a IV/11 (instalación y equipo por zona)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5063"},
+  {"titulo": "Resolución A.1001(25) de la OMI, criterios para los sistemas de comunicaciones móviles por satélite del SMSSM (texto oficial OMI en inglés)", "boe": "", "alcance": "Texto íntegro (en inglés): definiciones, reconocimiento, prioridades, disponibilidad y estaciones terrenas", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1001%2825%29.pdf"},
+  {"titulo": "Convenio constitutivo de la IMSO, enmiendas de 2008 (texto enmendado)", "boe": "BOE-A-2010-9992", "alcance": "Arts. 1 a 22: finalidad, supervisión, órganos, Asamblea, Director General, costes y enmiendas", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-9992"},
+  {"titulo": "Real Decreto 1185/2006, Reglamento de radiocomunicaciones marítimas", "boe": "BOE-A-2006-18968", "alcance": "Art. 8 (registro de radiobalizas en la DGMM) y art. 22 (ubicación de la radiobaliza)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-18968"}
  ]
 }
