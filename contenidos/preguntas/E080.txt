@@ -1,0 +1,487 @@
+# E080 · Reglamento (UE) 2015/757 (MRV) y Reglamento (UE) 2023/1805 (FuelEU Maritime)
+# Fuentes: Reglamento (UE) 2015/757 (DOUE-L-2015-80964), modificado por el Reglamento (UE) 2023/957 (DOUE-L-2023-80662); Reglamento (UE) 2023/1805 (DOUE-L-2023-81311). Textos del DOUE publicados en el BOE.
+# Estilo examen: se cita la norma y el artículo en el enunciado y las opciones tienen longitud parecida.
+# Cubre con otro enfoque la cuestión de 2017 sobre el seguimiento de cada buque, por viaje y por año, desde el 1-1-2018 (art. 8 del Reglamento 2015/757).
+
+P: Según el artículo 8 del Reglamento (UE) 2015/757, las empresas realizan el seguimiento de las emisiones de cada buque, por viaje y por año, a partir del:
++ 1 de enero de 2018.
+- 1 de enero de 2017.
+- 31 de agosto de 2017.
+- 30 de abril de 2019.
+E: Art. 8: desde el 1-1-2018, sobre la base del plan de seguimiento evaluado, de cada buque, por viaje y por año.
+
+P: Según el artículo 8 del Reglamento (UE) 2015/757, para determinar las emisiones de cada buque las empresas aplican el método adecuado de entre los descritos en:
++ El anexo I, parte B, del Reglamento.
+- El anexo VI del Convenio MARPOL.
+- El Código técnico sobre los NOx 2008.
+- La Directiva 2009/16/CE, anexo IV.
+E: Art. 8: método del anexo I, parte B, y cálculo con arreglo al anexo I, parte A.
+
+P: Según el artículo 2.1 del Reglamento (UE) 2015/757, en la redacción del Reglamento (UE) 2023/957, el Reglamento se aplica a los buques de pasaje y carga con fines comerciales de arqueo bruto:
++ De 5 000 toneladas de arqueo bruto o más.
+- De 3 000 toneladas de arqueo bruto o más.
+- De 1 000 toneladas de arqueo bruto o más.
+- De 10 000 toneladas de arqueo bruto o más.
+E: Art. 2.1: buques de 5 000 GT o más, por sus viajes para transportar pasajeros y carga con fines comerciales.
+
+P: Según el artículo 2.1 bis del Reglamento (UE) 2015/757, desde el 1 de enero de 2025 se aplica también a los buques de carga general y a los buques de alta mar de arqueo bruto:
++ Inferior a 5 000 pero no inferior a 400.
+- Inferior a 5 000 pero no inferior a 1 000.
+- Inferior a 3 000 pero no inferior a 500.
+- Inferior a 5 000 pero no inferior a 100.
+E: Art. 2.1 bis (Reglamento 2023/957): carga general y alta mar de 400 a menos de 5 000 GT desde el 1-1-2025.
+
+P: Según el artículo 2.1 quater del Reglamento (UE) 2015/757, además del CO2, el Reglamento se aplica a las emisiones liberadas a partir de 2024 de:
++ Metano (CH4) y óxido nitroso (N2O).
+- Óxidos de nitrógeno (NOx) y de azufre (SOx).
+- Metano (CH4) y hexafluoruro de azufre (SF6).
+- Óxido nitroso (N2O) y partículas en suspensión.
+E: Art. 2.1 quater (Reglamento 2023/957): CO2, y CH4 y N2O por las emisiones liberadas a partir de 2024.
+
+P: Según el artículo 2.1 del Reglamento (UE) 2015/757, el Reglamento abarca las emisiones de los viajes desde el último puerto de escala hasta un puerto de un Estado miembro, desde este hasta el siguiente puerto de escala y:
++ En el interior de los puertos de escala de los Estados miembros.
+- Las del tránsito por el mar territorial de los Estados miembros.
+- Las de todos los viajes del buque durante el año, en cualquier mar.
+- Las de los viajes de cabotaje en aguas de terceros países.
+E: Art. 2.1: también las emisiones en el interior de los puertos de escala bajo jurisdicción de un Estado miembro.
+
+P: Según el artículo 2.2 del Reglamento (UE) 2015/757, el Reglamento no se aplica a:
++ Los buques pesqueros o factoría.
+- Los buques de pasaje de transbordo rodado.
+- Los buques tanque para productos químicos.
+- Los buques de carga general de 5 000 GT.
+E: Art. 2.2: excluye buques de guerra, unidades navales auxiliares, pesqueros o factoría, de madera de construcción primitiva, sin propulsión mecánica y del Estado con fines no comerciales.
+
+P: Según el artículo 3 del Reglamento (UE) 2015/757, en la redacción del Reglamento (UE) 2023/957, «viaje» es:
++ Todo desplazamiento de un buque que comience o termine en un puerto de escala.
+- Todo desplazamiento entre dos puertos de escala del mismo Estado miembro.
+- El trayecto entre la salida de un puerto y el atraque en el puerto de destino.
+- El conjunto de desplazamientos de un buque en un mismo período de notificación.
+E: Art. 3.c).
+
+P: Según el artículo 3 del Reglamento (UE) 2015/757, en la redacción del Reglamento (UE) 2023/957, «empresa» es:
++ La empresa naviera definida en el art. 3.w) de la Directiva 2003/87/CE.
+- El propietario registrado del buque que figura en el registro del pabellón.
+- La sociedad de clasificación que expide el certificado de clase del buque.
+- El fletador por tiempo que explota comercialmente el buque durante el año.
+E: Art. 3.d) (Reglamento 2023/957), por remisión a la Directiva 2003/87/CE.
+
+P: Según el artículo 3 del Reglamento (UE) 2015/757, el «período de notificación» es:
++ Del 1 de enero al 31 de diciembre de un año determinado.
+- Los doce meses siguientes a la aprobación del plan de seguimiento.
+- Del 1 de julio de un año al 30 de junio del año siguiente.
+- Los dieciocho meses que preceden a la expedición del documento.
+E: Art. 3.m): año civil; los viajes que empiezan y terminan en años distintos se computan en el año que corresponda.
+
+P: Según el artículo 3 del Reglamento (UE) 2015/757, en la redacción del Reglamento (UE) 2023/957, la «autoridad responsable de la gestión» es la autoridad responsable respecto de una empresa naviera a que se refiere:
++ La Directiva 2003/87/CE (comercio de derechos de emisión).
+- La Directiva 2009/16/CE (control por el Estado rector del puerto).
+- El Reglamento (CE) 765/2008 (acreditación de organismos).
+- El Reglamento (UE) 2023/1804 (infraestructura de combustibles).
+E: Art. 3.p): la del art. 3 octies septies de la Directiva 2003/87/CE.
+
+P: Según el artículo 6 del Reglamento (UE) 2015/757, las empresas presentaron a los verificadores el plan de seguimiento de cada buque a más tardar el:
++ 31 de agosto de 2017.
+- 1 de enero de 2018.
+- 30 de junio de 2017.
+- 31 de diciembre de 2016.
+E: Art. 6.1.
+
+P: Según el artículo 6.2 del Reglamento (UE) 2015/757, en el caso de un buque al que el Reglamento se aplique por primera vez después del 31 de agosto de 2017, la empresa presenta el plan de seguimiento:
++ A más tardar dos meses después de su primera escala en un puerto de la UE.
+- Antes de que el buque haga su primera escala en un puerto de la UE.
+- A más tardar seis meses después de su primera escala en un puerto de la UE.
+- Con el primer informe de emisiones verificado por el verificador.
+E: Art. 6.2: sin demoras indebidas y a más tardar dos meses después de la primera escala.
+
+P: Según el artículo 6.3 del Reglamento (UE) 2015/757, entre las fuentes de emisión que describe el plan de seguimiento figuran:
++ Motores principales y auxiliares, turbinas de gas, calderas y generadores de gas inerte.
+- Motores principales, incineradores, separadores de sentinas y plantas de tratamiento.
+- Calderas, grupos de emergencia, botes salvavidas y bombas contraincendios.
+- Motores auxiliares, plantas frigoríficas, equipos de carga y hélices transversales.
+E: Art. 6.3.c).
+
+P: Según el artículo 6.6 del Reglamento (UE) 2015/757, introducido por el Reglamento (UE) 2023/957, las empresas presentaron a la autoridad responsable de la gestión un plan de seguimiento que reflejase la inclusión del CH4 y el N2O a más tardar el:
++ 1 de abril de 2024.
+- 31 de agosto de 2024.
+- 1 de enero de 2025.
+- 31 de marzo de 2025.
+E: Art. 6.6 (Reglamento 2023/957).
+
+P: Según el artículo 6.8 del Reglamento (UE) 2015/757, introducido por el Reglamento (UE) 2023/957, las autoridades responsables de la gestión debían aprobar los planes de seguimiento a más tardar el:
++ 6 de junio de 2025.
+- 1 de abril de 2024.
+- 31 de diciembre de 2024.
+- 30 de abril de 2025.
+E: Art. 6.8.
+
+P: Según el artículo 7.1 del Reglamento (UE) 2015/757, las empresas comprueban si el plan de seguimiento corresponde a las características y el funcionamiento del buque:
++ Periódicamente, y por lo menos una vez al año.
+- Cada vez que el buque entra en dique seco.
+- Cada cinco años, con la renovación del plan.
+- Cuando lo solicita el Estado de abanderamiento.
+E: Art. 7.1.
+
+P: Según el artículo 7.2 del Reglamento (UE) 2015/757, es causa de modificación del plan de seguimiento:
++ Que cambie la empresa.
+- Que cambie el capitán del buque.
+- Que cambie el puerto de destino habitual.
+- Que cambie la sociedad de clasificación.
+E: Art. 7.2.a); también nuevas fuentes o combustibles, entre otros supuestos.
+
+P: Según el artículo 9.1 del Reglamento (UE) 2015/757, es un parámetro del seguimiento por viaje:
++ La carga transportada.
+- La tripulación embarcada.
+- El calado medio a la salida.
+- El rumbo medio verdadero.
+E: Art. 9.1: puertos y horas, combustible y factor de emisión, emisiones, distancia, tiempo en el mar, carga y transporte.
+
+P: Según el artículo 9.2 del Reglamento (UE) 2015/757, la empresa está exenta del seguimiento por viaje si todos los viajes del período empiezan o terminan en un puerto de la UE y el buque realiza, según su planificación:
++ Más de 300 viajes durante el período de notificación.
+- Más de 100 viajes durante el período de notificación.
+- Más de 500 viajes durante el período de notificación.
+- Más de 200 viajes durante el período de notificación.
+E: Art. 9.2: ambas condiciones a la vez, sin perjuicio del seguimiento por año.
+
+P: Según el artículo 10 del Reglamento (UE) 2015/757, es un parámetro del seguimiento por año:
++ Las emisiones en el interior de puertos de la UE con el buque atracado.
+- Las emisiones de óxidos de azufre en las zonas de control de emisiones.
+- El número de tripulantes con certificado de suficiencia a bordo.
+- El consumo de aceite lubricante de los motores principales del buque.
+E: Art. 10.f); también la eficiencia energética media, la distancia y el tiempo total en el mar, etc.
+
+P: Según el artículo 10 del Reglamento (UE) 2015/757, el seguimiento anual incluye:
++ La eficiencia energética media.
+- El índice EEXI exigido.
+- La clasificación del CII.
+- El valor del EEDI exigido.
+E: Art. 10.j).
+
+P: Según el artículo 11.1 del Reglamento (UE) 2015/757, en su redacción original, las empresas presentaban el informe de emisiones verificado de cada año a partir de 2019 a más tardar el:
++ 30 de abril.
+- 31 de marzo.
+- 30 de junio.
+- 31 de enero.
+E: Art. 11.1 original: a la Comisión y al Estado de abanderamiento.
+
+P: Según el artículo 11.1 del Reglamento (UE) 2015/757, en la redacción del Reglamento (UE) 2023/957, a partir de 2025 el informe de emisiones verificado se presenta a más tardar el:
++ 31 de marzo de cada año.
+- 30 de abril de cada año.
+- 30 de junio de cada año.
+- 28 de febrero de cada año.
+E: Art. 11.1: a la autoridad responsable de la gestión, al Estado de abanderamiento (si es un Estado miembro) y a la Comisión.
+
+P: Según el artículo 11.1 del Reglamento (UE) 2015/757, en la redacción del Reglamento (UE) 2023/957, desde 2025 el informe de emisiones se presenta a la autoridad responsable de la gestión, a la Comisión y:
++ A las autoridades del Estado de abanderamiento que sea Estado miembro.
+- A la Agencia Europea de Seguridad Marítima y a la Organización Marítima Internacional.
+- A la autoridad portuaria de cada puerto de escala de la UE del período.
+- A la sociedad de clasificación y a la aseguradora de responsabilidad civil.
+E: Art. 11.1, párrafo añadido por el Reglamento 2023/957.
+
+P: Según el artículo 11.1 del Reglamento (UE) 2015/757, en la redacción del Reglamento (UE) 2023/957, la autoridad responsable de la gestión puede exigir que el informe de emisiones se presente antes del 31 de marzo, pero no antes del:
++ 28 de febrero.
+- 31 de enero.
+- 15 de marzo.
+- 1 de enero.
+E: Art. 11.1.
+
+P: Según el artículo 11.2 del Reglamento (UE) 2015/757, en la redacción del Reglamento (UE) 2023/957, en caso de cambio de empresa, la empresa anterior presenta un informe verificado del período bajo su responsabilidad a más tardar:
++ Tres meses después del cambio.
+- Seis meses después de completarse el cambio.
+- Un mes después de completarse el cambio.
+- Doce meses después de completarse el cambio.
+E: Art. 11.2: lo más cerca posible del cambio y, a más tardar, tres meses después.
+
+P: Según el artículo 11 bis del Reglamento (UE) 2015/757, introducido por el Reglamento (UE) 2023/957, a partir de 2025 las empresas presentan a la autoridad responsable de la gestión, a más tardar el 31 de marzo:
++ Los datos agregados sobre emisiones por empresa, verificados.
+- El plan de seguimiento revisado de cada uno de sus buques.
+- El documento de conformidad de cada buque de su flota.
+- La lista de verificadores acreditados con los que trabaja.
+E: Art. 11 bis.2.
+
+P: Según el artículo 16 del Reglamento (UE) 2015/757, los verificadores que evalúan los planes de seguimiento y los informes de emisiones están acreditados conforme al:
++ Reglamento (CE) 765/2008.
+- Reglamento (CE) 391/2009.
+- Reglamento (CE) 336/2006.
+- Reglamento (UE) 1257/2013.
+E: Art. 16.1: por un organismo nacional de acreditación.
+
+P: Según el artículo 17 del Reglamento (UE) 2015/757, el documento de conformidad lo expide:
++ El verificador, sobre la base del informe de verificación.
+- La Comisión, tras recibir el informe de emisiones del buque.
+- El Estado de abanderamiento, a propuesta de la empresa naviera.
+- La autoridad portuaria del primer puerto de escala de la UE.
+E: Art. 17.1.
+
+P: Según el artículo 17.3 del Reglamento (UE) 2015/757, los documentos de conformidad son válidos durante:
++ Dieciocho meses tras el final del período de notificación.
+- Doce meses tras el final del período de notificación.
+- Veinticuatro meses desde la fecha de su expedición.
+- Cinco años desde la fecha de su expedición.
+E: Art. 17.3.
+
+P: Según el artículo 18 del Reglamento (UE) 2015/757, los buques que arriben, zarpen o se encuentren en puertos de la UE y hayan hecho viajes durante el período de notificación conservan a bordo un documento de conformidad válido a:
++ 30 de junio del año siguiente.
+- 30 de abril del año siguiente.
+- 31 de marzo del año siguiente.
+- 31 de diciembre del mismo año.
+E: Art. 18.
+
+P: Según el artículo 19.2 del Reglamento (UE) 2015/757, toda inspección de un buque efectuada con arreglo a la Directiva 2009/16/CE incluye la comprobación de que:
++ Se lleva a bordo un documento de conformidad válido.
+- Se ha presentado el informe de emisiones del último mes.
+- El plan de seguimiento ha sido aprobado por la Comisión.
+- Se lleva a bordo el informe de verificación del verificador.
+E: Art. 19.2.
+
+P: Según el artículo 20.3 del Reglamento (UE) 2015/757, la autoridad del Estado del puerto de entrada puede dictar una orden de expulsión contra un buque que haya incumplido las obligaciones de seguimiento y notificación durante:
++ Dos o más períodos de notificación consecutivos.
+- Un período de notificación completo.
+- Tres períodos de notificación consecutivos.
+- Cinco períodos de notificación consecutivos.
+E: Art. 20.3, cuando hayan fracasado otras medidas y tras oír a la empresa.
+
+P: Según el artículo 20.3 del Reglamento (UE) 2015/757, en la redacción del Reglamento (UE) 2023/957, cuando el buque objeto de la orden de expulsión enarbola el pabellón de un Estado miembro y entra en uno de sus puertos, ese Estado:
++ Procede a inmovilizar el buque hasta que la empresa cumpla.
+- Le deniega la entrada en sus puertos hasta que la empresa cumpla.
+- Retira el certificado de clase del buque hasta que la empresa cumpla.
+- Impone una sanción y deja el buque en libertad de zarpar.
+E: Art. 20.3: los demás Estados le deniegan la entrada; el del pabellón lo inmoviliza.
+
+P: Según el artículo 21.1 del Reglamento (UE) 2015/757, la Comisión publica la información sobre las emisiones notificadas a más tardar el:
++ 30 de junio de cada año.
+- 30 de abril de cada año.
+- 31 de marzo de cada año.
+- 31 de diciembre de cada año.
+E: Art. 21.1.
+
+P: Según el artículo 1 del Reglamento (UE) 2023/1805 (FuelEU Maritime), el Reglamento impone un límite a la intensidad de gases de efecto invernadero de la energía usada a bordo y:
++ Una obligación de usar electricidad desde tierra o una tecnología de emisión cero en puerto.
+- Una obligación de llevar a bordo un sistema de depuración de gases de escape homologado.
+- Un límite al contenido de azufre del combustible usado en el atraque en puertos de la UE.
+- Una tasa por tonelada de CO2 emitida en los viajes con origen o destino en la UE.
+E: Art. 1.
+
+P: Según el artículo 2.1 del Reglamento (UE) 2023/1805, el Reglamento se aplica a los buques de pasajeros o mercancías con fines comerciales de arqueo bruto:
++ Superior a 5 000, independientemente de su pabellón.
+- Superior a 5 000, que enarbolen pabellón de la UE.
+- Superior a 400, independientemente de su pabellón.
+- Superior a 3 000, que enarbolen pabellón de la UE.
+E: Art. 2.1.
+
+P: Según el artículo 2.1 del Reglamento (UE) 2023/1805, en los viajes con origen o destino en un puerto de la UE cuando el puerto anterior o siguiente está en un tercer país, el Reglamento abarca:
++ La mitad de la energía utilizada.
+- La totalidad de la energía utilizada.
+- La cuarta parte de la energía utilizada.
+- Ninguna parte de la energía utilizada.
+E: Art. 2.1.d); la totalidad en los viajes entre puertos de la UE (letra b).
+
+P: Según el artículo 2.1 del Reglamento (UE) 2023/1805, en los viajes con origen o destino en un puerto de una región ultraperiférica, el Reglamento abarca:
++ La mitad de la energía utilizada en el viaje.
+- La totalidad de la energía utilizada en el viaje.
+- La energía utilizada durante el atraque.
+- La energía utilizada en las últimas 12 millas.
+E: Art. 2.1.c).
+
+P: Según el artículo 2.2 del Reglamento (UE) 2023/1805, la Comisión incluye un puerto en la lista de puertos vecinos de transbordo de contenedores cuando está fuera de la UE, a menos de 300 millas de un puerto de la UE, y su proporción de transbordo supera el:
++ 65 % del tráfico total de contenedores.
+- 50 % del tráfico total de contenedores.
+- 75 % del tráfico total de contenedores.
+- 80 % del tráfico total de contenedores.
+E: Art. 2.2: lista adoptada a más tardar el 31-12-2025 y actualizada cada dos años.
+
+P: Según el artículo 2.3 del Reglamento (UE) 2023/1805, los Estados miembros pueden eximir, hasta el 31 de diciembre de 2029, la energía de los viajes de buques de pasajeros distintos de los cruceros a islas con:
++ Menos de 200 000 residentes permanentes.
+- Menos de 100 000 residentes permanentes.
+- Menos de 500 000 residentes permanentes.
+- Menos de 50 000 residentes permanentes.
+E: Art. 2.3.
+
+P: Según el artículo 2 del Reglamento (UE) 2023/1805, las exenciones que pueden conceder los Estados miembros para islas, regiones ultraperiféricas o servicios públicos no se aplican después del:
++ 31 de diciembre de 2029.
+- 31 de diciembre de 2034.
+- 31 de diciembre de 2027.
+- 31 de diciembre de 2039.
+E: Art. 2.3 a 2.6.
+
+P: Según el artículo 2.6 del Reglamento (UE) 2023/1805, a efectos de la exención de los servicios públicos entre el territorio continental y las islas, las ciudades de Ceuta y Melilla:
++ Se consideran puertos de escala situados en una isla.
+- Se consideran regiones ultraperiféricas de la Unión.
+- Se consideran puertos de un tercer país vecino.
+- Se consideran puertos vecinos de transbordo.
+E: Art. 2.6.
+
+P: Según el artículo 3 del Reglamento (UE) 2023/1805, a efectos del Reglamento, los gases de efecto invernadero son:
++ El dióxido de carbono, el metano y el óxido nitroso.
+- El dióxido de carbono, los óxidos de nitrógeno y de azufre.
+- El dióxido de carbono, el metano y los hidrofluorocarburos.
+- El dióxido de carbono y las partículas en suspensión.
+E: Art. 3.1).
+
+P: Según el artículo 3 del Reglamento (UE) 2023/1805, «crucero» es un buque de pasajeros que:
++ Carece de cubierta de carga y lleva pasajeros en alojamiento nocturno.
+- Transporta más de 400 pasajeros en viajes internacionales de recreo.
+- Realiza viajes de más de 24 horas con escalas en puertos turísticos.
+- Tiene cubierta de vehículos y presta servicios regulares de línea.
+E: Art. 3.30).
+
+P: Según el artículo 3 del Reglamento (UE) 2023/1805, el «período de verificación» es:
++ El año civil que sigue directamente al período de notificación.
+- Los seis meses siguientes al cierre del período de notificación.
+- El período de validez del documento de conformidad FuelEU.
+- El mismo año civil en que se realiza el seguimiento del buque.
+E: Art. 3.42).
+
+P: Según el artículo 4.2 del Reglamento (UE) 2023/1805, el límite de intensidad de gases de efecto invernadero se calcula reduciendo un valor de referencia de:
++ 91,16 gramos de CO2 equivalente por MJ.
+- 89,34 gramos de CO2 equivalente por MJ.
+- 94,00 gramos de CO2 equivalente por MJ.
+- 85,69 gramos de CO2 equivalente por MJ.
+E: Art. 4.2.
+
+P: Según el artículo 4.2 del Reglamento (UE) 2023/1805, la reducción del valor de referencia aplicable a partir del 1 de enero de 2030 es del:
++ 6 %.
+- 2 %.
+- 14,5 %.
+- 31 %.
+E: Art. 4.2: 2 % (2025), 6 % (2030), 14,5 % (2035), 31 % (2040), 62 % (2045) y 80 % (2050).
+
+P: Según el artículo 4.2 del Reglamento (UE) 2023/1805, la reducción del valor de referencia aplicable a partir del 1 de enero de 2050 es del:
++ 80 %.
+- 62 %.
+- 100 %.
+- 90 %.
+E: Art. 4.2.
+
+P: Según el artículo 5.1 del Reglamento (UE) 2023/1805, entre el 1 de enero de 2025 y el 31 de diciembre de 2033, para recompensar el uso de carburantes renovables de origen no biológico puede aplicarse un multiplicador de valor:
++ 2.
+- 1,5.
+- 3.
+- 1,1.
+E: Art. 5.1.
+
+P: Según el artículo 5.3 del Reglamento (UE) 2023/1805, si la cuota de carburantes renovables de origen no biológico en el período de notificación 2031 es inferior al 1 %, se aplica desde el 1 de enero de 2034 un subobjetivo del:
++ 2 %.
+- 1 %.
+- 5 %.
+- 6 %.
+E: Art. 5.3, salvo lo dispuesto en los apartados 4 y 5.
+
+P: Según el artículo 6.1 del Reglamento (UE) 2023/1805, los buques amarrados en los puertos objeto del artículo 9 del Reglamento (UE) 2023/1804 se conectan a la electricidad desde tierra para toda su demanda en el atraque:
++ Desde el inicio del año 2030.
+- Desde el inicio del año 2025.
+- Desde el inicio del año 2035.
+- Desde el inicio del año 2028.
+E: Art. 6.1; en los demás puertos con suministro disponible, desde el 1-1-2035 (art. 6.2).
+
+P: Según el artículo 6.4 del Reglamento (UE) 2023/1805, la obligación de conectarse a la electricidad desde tierra en el atraque se aplica a:
++ Los buques portacontenedores y los de pasajeros.
+- Los buques tanque y los buques de pasajeros.
+- Los graneleros y los buques portacontenedores.
+- Los buques de pasajeros y los de carga rodada.
+E: Art. 6.4.
+
+P: Según el artículo 6.5 del Reglamento (UE) 2023/1805, la obligación de conectarse a la electricidad desde tierra no se aplica a los buques que permanezcan amarrados en el muelle menos de:
++ Dos horas.
+- Seis horas.
+- Una hora.
+- Cuatro horas.
+E: Art. 6.5.a); otras excepciones: tecnología de emisión cero, escala no programada por seguridad o salvamento, falta de puntos de conexión, etc.
+
+P: Según el artículo 6.3 del Reglamento (UE) 2023/1805, un Estado miembro que decida exigir la conexión a tierra entre 2030 y 2034 en puertos no incluidos en el artículo 9 del Reglamento (UE) 2023/1804 notifica su decisión a la Comisión:
++ Un año antes de su aplicación.
+- Seis meses antes de su aplicación.
+- Dos años antes de su aplicación.
+- Tres meses antes de su aplicación.
+E: Art. 6.3.
+
+P: Según el artículo 8.1 del Reglamento (UE) 2023/1805, las empresas presentaron a los verificadores el plan de seguimiento FuelEU de cada buque a más tardar el:
++ 31 de agosto de 2024.
+- 1 de enero de 2025.
+- 31 de agosto de 2017.
+- 1 de abril de 2024.
+E: Art. 8.1; los arts. 8 y 9 son aplicables desde el 31-8-2024 y el resto desde el 1-1-2025 (art. 32).
+
+P: Según el artículo 15.3 del Reglamento (UE) 2023/1805, la empresa facilita al verificador el informe FuelEU de cada buque a más tardar el:
++ 31 de enero del período de verificación.
+- 31 de marzo del período de verificación.
+- 30 de abril del período de verificación.
+- 30 de junio del período de verificación.
+E: Art. 15.3; el verificador lo registra en la base de datos FuelEU a más tardar el 31 de marzo (art. 16.5).
+
+P: Según el artículo 17.1 del Reglamento (UE) 2023/1805, la autoridad competente del Estado responsable de la gestión puede efectuar comprobaciones adicionales relativas a:
++ Los dos períodos de notificación anteriores.
+- Los cinco períodos de notificación anteriores.
+- El período de notificación en curso y el siguiente.
+- Los tres períodos de notificación anteriores.
+E: Art. 17.1.
+
+P: Según el artículo 20.2 del Reglamento (UE) 2023/1805, el anticipo del excedente de conformidad tomado en préstamo se deduce del balance del buque en el siguiente período de notificación multiplicado por:
++ 1,1.
+- 1,5.
+- 2.
+- 1,2.
+E: Art. 20.2: no puede superar el 2 % del límite por el consumo de energía ni tomarse en dos períodos consecutivos.
+
+P: Según el artículo 20.2 del Reglamento (UE) 2023/1805, no puede tomarse en préstamo un anticipo del excedente de conformidad:
++ Durante dos períodos de notificación consecutivos.
+- Por un buque que forme parte de una agrupación.
+- Por un buque que haya acumulado un excedente antes.
+- Durante los cinco primeros períodos de notificación.
+E: Art. 20.2.b); tampoco por encima del 2 % (letra a).
+
+P: Según el artículo 21.1 del Reglamento (UE) 2023/1805, en la agrupación de balances de la conformidad, el balance de un buque:
++ No puede incluirse en más de una agrupación por período.
+- Puede incluirse en dos agrupaciones del mismo armador.
+- Debe agruparse con los demás buques de la misma empresa.
+- Puede agruparse con buques de otras flotas cada trimestre.
+E: Art. 21.1: pueden usarse dos agrupaciones separadas para el objetivo de intensidad y para el subobjetivo de RFNBO.
+
+P: Según el artículo 22.1 del Reglamento (UE) 2023/1805, el verificador expide el documento de conformidad FuelEU a más tardar el:
++ 30 de junio del período de verificación.
+- 31 de marzo del período de verificación.
+- 1 de mayo del período de verificación.
+- 31 de enero del período de verificación.
+E: Art. 22.1: si no hay déficit tras acumulación, préstamo y agrupación, ni escalas no conformes.
+
+P: Según el artículo 23.2 del Reglamento (UE) 2023/1805, si un buque presenta un déficit de conformidad durante dos o más períodos consecutivos, el importe de la sanción FuelEU se multiplica por:
++ 1 + (n − 1)/10.
+- 1 + (n − 1)/2.
+- 1 + n/5.
+- 2n.
+E: Art. 23.2: «n» es el número de períodos consecutivos con sanción para ese buque.
+
+P: Según el artículo 23.5 del Reglamento (UE) 2023/1805, la sanción FuelEU por escalas portuarias no conformes resulta de multiplicar la demanda eléctrica del buque atracado y las horas de incumplimiento por:
++ 1,5 euros.
+- 2,4 euros.
+- 0,5 euros.
+- 15 euros.
+E: Art. 23.5.
+
+P: Según el anexo IV, parte B, del Reglamento (UE) 2023/1805, la sanción FuelEU por déficit de intensidad se calcula con un importe por tonelada equivalente de fuelóleo de muy bajo contenido de azufre de:
++ 2 400 euros.
+- 1 500 euros.
+- 4 100 euros.
+- 3 000 euros.
+E: Anexo IV, parte B: 2 400 EUR por tonelada equivalente de VLSFO, que equivale a 41 000 MJ.
+
+P: Según el artículo 23.2 del Reglamento (UE) 2023/1805, la empresa abona el importe de la sanción FuelEU a más tardar el:
++ 30 de junio del período de verificación.
+- 1 de mayo del período de verificación.
+- 31 de marzo del período de verificación.
+- 31 de diciembre del período de verificación.
+E: Art. 23.2; el verificador registra los balances antes del 1 de mayo (art. 23.1).
+
+P: Según el artículo 25.3 del Reglamento (UE) 2023/1805, cuando un buque de otro pabellón no tiene documento de conformidad FuelEU válido durante dos o más períodos consecutivos, la autoridad del Estado del puerto de escala puede:
++ Dictar una orden de expulsión, tras oír a la empresa.
+- Retirar el registro del buque en su Estado de pabellón.
+- Imponer al capitán una sanción penal por contaminación.
+- Retener la carga del buque hasta el pago de la sanción.
+E: Art. 25.3: la notifica a través de la base de datos FuelEU y los demás Estados (salvo el del pabellón) deniegan la entrada.
+
+P: Según el artículo 31 del Reglamento (UE) 2023/1805, el documento de conformidad FuelEU se añade a la lista del anexo IV de:
++ La Directiva 2009/16/CE, sobre control por el Estado rector del puerto.
+- La Directiva 2003/87/CE, sobre comercio de derechos de emisión.
+- El Reglamento (UE) 2023/1804, sobre infraestructura de combustibles.
+- La Directiva (UE) 2018/2001, sobre fomento de energías renovables.
+E: Art. 31.

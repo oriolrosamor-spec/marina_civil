@@ -500,5 +500,10 @@
   {"titulo": "ECA de SOx del Mediterráneo (MEPC.361(79))", "boe": "", "alcance": "Regla 14.3 y apéndice VII", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.361%2879%29.pdf"},
   {"titulo": "ECA del Ártico canadiense y del mar de Noruega (MEPC.392(82))", "boe": "", "alcance": "Reglas 13, 14 y apéndice VII", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.392%2882%29.pdf"},
   {"titulo": "Código técnico sobre los NOx 2008 (MEPC.177(58))", "boe": "", "alcance": "Capítulos 1 a 7 y apéndices", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.177%2858%29.pdf"}
+ ],
+ "E080": [
+  {"titulo": "Reglamento (UE) 2015/757 (MRV), texto original", "boe": "DOUE-L-2015-80964", "alcance": "Arts. 1 a 25 y anexos", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2015-80964"},
+  {"titulo": "Reglamento (UE) 2023/957, que modifica el MRV", "boe": "DOUE-L-2023-80662", "alcance": "Art. 1 (modificaciones del Reglamento 2015/757)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-80662"},
+  {"titulo": "Reglamento (UE) 2023/1805 (FuelEU Maritime)", "boe": "DOUE-L-2023-81311", "alcance": "Arts. 1 a 32 y anexos", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81311"}
  ]
 }

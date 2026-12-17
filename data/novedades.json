@@ -1269,6 +1269,34 @@
    "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.392%2882%29.pdf",
    "url_omi": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.392%2882%29.pdf",
    "id": 85
+  },
+  {
+   "temas": [
+    "E080"
+   ],
+   "instrumento": "Reglamento (UE) 2015/757 (MRV)",
+   "ambito": "Título, arts. 1 a 3, 6, 11, 11 bis, 20 y otros",
+   "resolucion": "Reglamento (UE) 2023/957",
+   "adopcion": "2023-05-10",
+   "vigor": "2023-06-05",
+   "resumen": "Extiende el MRV a los gases de efecto invernadero (CH4 y N2O desde 2024), a los buques de alta mar y, desde el 1-1-2025, a los buques de carga general y de alta mar de 400 a 5 000 GT. Crea la autoridad responsable de la gestión y los datos agregados por empresa, y adelanta el informe de emisiones al 31 de marzo desde 2025.",
+   "fuente": "DOUE-L-2023-80662",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-80662",
+   "id": 86
+  },
+  {
+   "temas": [
+    "E080"
+   ],
+   "instrumento": "FuelEU Maritime",
+   "ambito": "Reglamento completo (nuevo)",
+   "resolucion": "Reglamento (UE) 2023/1805",
+   "adopcion": "2023-09-13",
+   "vigor": "2025-01-01",
+   "resumen": "Límite a la intensidad de gases de efecto invernadero de la energía usada a bordo de los buques de más de 5 000 GT (reducción del 2 % en 2025 al 80 % en 2050 sobre 91,16 gCO2e/MJ) y obligación de electricidad desde tierra para portacontenedores y buques de pasajeros desde 2030. En vigor el 12-10-2023; aplicable desde el 1-1-2025 (plan de seguimiento desde el 31-8-2024).",
+   "fuente": "DOUE-L-2023-81311",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81311",
+   "id": 87
   }
  ]
 }
