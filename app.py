@@ -7,6 +7,7 @@ import pandas as pd
 import streamlit as st
 
 from comun import (
+    barra_progreso,
     enlaces_normativa,
     BASE_DIR, BLOQUES, MAT_DIR, aplicar_estilos, archivos_carpeta, codigo_tema, epigrafe,
     es_nuevo, estado_temario, fecha_ultimo_commit, formatear_fecha, inventario, materiales_tema,
@@ -125,8 +126,8 @@ def pagina_inicio():
         con_test = int((sub["Test"] > 0).sum())
         with col:
             st.markdown(f"**{cfg['nombre']}**")
-            st.progress(con_material / cfg["total"], text=f"{con_material} de {cfg['total']} temas con material")
-            st.progress(con_test / cfg["total"], text=f"{con_test} de {cfg['total']} temas con test")
+            barra_progreso(con_material / cfg["total"], f"{con_material} de {cfg['total']} temas con material")
+            barra_progreso(con_test / cfg["total"], f"{con_test} de {cfg['total']} temas con test")
     with st.expander("Ver detalle por tema"):
         f1, f2 = st.columns(2)
         bloque = f1.segmented_control("Bloque", ["Comunes", "Específicas"], key="flt_bloque")

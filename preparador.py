@@ -13,7 +13,7 @@ import pandas as pd
 import streamlit as st
 
 import almacen
-from comun import BASE_DIR, BLOQUES, MAT_DIR, ZONA, inventario, tema_desde_codigo, titulo_corto
+from comun import BASE_DIR, barra_progreso, BLOQUES, MAT_DIR, ZONA, inventario, tema_desde_codigo, titulo_corto
 from estadisticas import _firma as firma_examenes
 from estadisticas import _tabla_temas
 from motor_test import id_pregunta, renderizar_test
@@ -618,7 +618,7 @@ def _pestana_semana(hoy, agenda, estado, historial, plan):
     c2.metric("Tests esta semana", len(tests_semana))
     c3.metric("Nota media semanal", f"{sum(r['nota'] for r in tests_semana) / len(tests_semana):.1f}" if tests_semana else "—")
     if temas:
-        st.progress(len(hechos) / len(temas), text="Objetivo semanal de temas")
+        barra_progreso(len(hechos) / len(temas), "Objetivo semanal de temas")
     st.markdown("#### Objetivos de la semana")
     _meta(len(hechos) >= len(temas) and bool(temas), f"Trabajar los {len(temas)} temas previstos")
     _meta(len(tests_semana) >= 5, "Hacer al menos 5 tests", f"Llevas {len(tests_semana)}.")
@@ -645,7 +645,7 @@ def _pestana_como_vamos(estado, pesos, nota_est, cortes, historial, fallos):
         for anio, corte in list(cortes.items())[:3]:
             falta = corte - nota_est
             st.markdown(f"- Corte **{anio}**: {corte:g} → " + ("✅ lo superarías" if falta <= 0 else f"te faltan **{falta:.1f}** puntos"))
-    st.progress(min(1.0, nota_est / 100), text="Camino hasta el aprobado (el corte suele estar entre 50 y 55)")
+    barra_progreso(min(1.0, nota_est / 100), "Camino hasta el aprobado (el corte suele estar entre 50 y 55)")
 
     st.markdown("#### Dominio del temario")
     filas = []
