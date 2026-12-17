@@ -1,0 +1,466 @@
+# E047 · SOLAS capítulo XII. Graneleros, Resolución 4 de la Conferencia de 1997, MSC.169(79) y MSC.168(79)
+# Fuentes: SOLAS capítulo XII, Resolución MSC.170(79) (BOE-A-2007-2657) y MSC.216(82) (BOE-A-2009-12852); Resoluciones 3 y 4 de la Conferencia SOLAS de 1997 (BOE-A-2009-13246); MSC.169(79) (BOE-A-2007-16452); MSC.168(79) (BOE-A-2007-16334).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: declaración y verificación de la densidad (2017) y comprobaciones de las tapas de escotilla durante el viaje (2018).
+
+P: El texto vigente del capítulo XII del Convenio SOLAS, que sustituyó al aprobado por la Conferencia de 1997, fue adoptado mediante la resolución:
++ MSC.170(79).
+- MSC.168(79).
+- MSC.169(79).
+- MSC.216(82).
+E: La MSC.170(79) sustituyó el texto del capítulo XII; la MSC.168(79) y la MSC.169(79) adoptaron normas a las que remite.
+
+P: Según la Resolución MSC.170(79), el capítulo XII revisado del Convenio SOLAS entró en vigor, de forma general y para España:
++ El 1 de julio de 2006.
+- El 1 de julio de 1999.
+- El 1 de enero de 2009.
+- El 1 de julio de 2004.
+E: BOE-A-2007-2657.
+
+P: Según la regla XII/1 del Convenio SOLAS, se entiende por granelero:
++ El buque destinado principalmente a transportar carga seca a granel, incluidos los mineraleros y los de carga combinada.
+- El buque destinado a transportar cargas sólidas o líquidas a granel, excluidos siempre los mineraleros y los de carga combinada.
+- Todo buque de carga de eslora igual o superior a 150 m que transporte mineral de densidad igual o superior a 1.780 kg/m³.
+- El buque que transporta carga sólida a granel en más del 50 % de sus viajes, con independencia de su tipo de construcción.
+E: Regla XII/1.1.
+
+P: De acuerdo con la regla XII/1 del Convenio SOLAS, un granelero construido antes del 1 de enero de 2000 se considera de forro sencillo en el costado si alguna bodega limita con un doble forro de anchura inferior a:
++ 760 mm.
+- 600 mm.
+- 800 mm.
+- 1.000 mm.
+E: Regla XII/1.2.2. Para los construidos entre el 1-1-2000 y el 1-7-2006, inferior a 1.000 mm.
+
+P: Conforme a la regla XII/1 del Convenio SOLAS, un granelero construido el 1 de enero de 2000 o posteriormente, pero antes del 1 de julio de 2006, se considera de forro sencillo en el costado si alguna bodega limita con un doble forro de anchura inferior a:
++ 1.000 mm.
+- 760 mm.
+- 1.200 mm.
+- 800 mm.
+E: Regla XII/1.2.2, medida perpendicularmente al forro del costado.
+
+P: Según la regla XII/1 del Convenio SOLAS, el «doble forro en el costado» es la configuración en que cada costado está constituido por:
++ El forro exterior y un mamparo longitudinal que conecta el doble fondo y la cubierta.
+- Dos planchas del forro exterior soldadas entre sí y reforzadas con cuadernas transversales.
+- El forro exterior y los tanques laterales de pantoque, sin necesidad de mamparo longitudinal.
+- El forro exterior y una tapa de escotilla de doble chapa con refuerzos longitudinales y transversales.
+E: Regla XII/1.4. Los tanques laterales de pantoque y superiores pueden formar parte de la configuración.
+
+P: De acuerdo con la regla XII/1 del Convenio SOLAS, las «Normas relativas a la resistencia de los mamparos y del doble fondo de los graneleros» son las adoptadas mediante:
++ La Resolución 4 de la Conferencia de 1997.
+- La Resolución MSC.169(79) del Comité.
+- La Resolución 3 de la Conferencia de 1997.
+- La Resolución A.744(18) de la Asamblea.
+E: Regla XII/1.7.
+
+P: Según la regla XII/1 del Convenio SOLAS, a efectos de un granelero cuya construcción se halle en una fase similar a la colocación de la quilla, ha de haberse utilizado como mínimo:
++ 50 toneladas o el 1 % del total estimado de material estructural, si este valor es inferior.
+- 100 toneladas o el 5 % del total estimado de material estructural, si este valor es inferior.
+- 50 toneladas o el 10 % del total estimado de material estructural, si este valor es superior.
+- 25 toneladas o el 2,5 % del total estimado de material estructural, si este valor es superior.
+E: Regla XII/1.9.2.
+
+P: De acuerdo con la regla XII/3 del Convenio SOLAS, un granelero existente de edad inferior a 15 años el 1 de julio de 1999 debía cumplir las reglas 4 o 6:
++ En el primer reconocimiento periódico tras cumplir 15 años y, a más tardar, a los 17 años.
+- En el primer reconocimiento intermedio posterior al 1 de julio de 1999, cualquiera que fuera su edad.
+- En el primer reconocimiento periódico posterior al 1 de julio de 1999 y, a más tardar, el 1 de julio de 2002.
+- Al cumplir 20 años, en el primer reconocimiento de renovación del certificado de seguridad del equipo.
+E: Regla XII/3.3. La tercera opción es el plazo de los buques de 15 a 20 años (3.2).
+
+P: Conforme a la regla XII/4 del Convenio SOLAS, los graneleros de forro sencillo en el costado de eslora igual o superior a 150 m, construidos el 1 de julio de 1999 o posteriormente, deben resistir la inundación de una cualquiera de sus bodegas si están proyectados para cargas de densidad igual o superior a:
++ 1.000 kg/m³.
+- 1.250 kg/m³.
+- 1.780 kg/m³.
+- 3.000 kg/m³.
+E: Regla XII/4.1.
+
+P: Según la regla XII/4 del Convenio SOLAS, los graneleros de doble forro en el costado de eslora igual o superior a 150 m, construidos el 1 de julio de 2006 o posteriormente, deben resistir la inundación de cualquier bodega si alguna parte de sus mamparos longitudinales está situada dentro de:
++ B/5 o 11,5 m, si este valor es inferior.
+- B/10 o 5 m, si este valor es inferior.
+- B/5 o 11,5 m, si este valor es superior.
+- B/2 o 15 m, si este valor es inferior.
+E: Regla XII/4.2, medido desde el costado hacia el interior con la línea de carga de verano asignada.
+
+P: De acuerdo con la regla XII/4 del Convenio SOLAS, los graneleros de forro sencillo en el costado de eslora igual o superior a 150 m, construidos antes del 1 de julio de 1999, que transporten cargas de densidad igual o superior a 1.780 kg/m³, deberán resistir:
++ La inundación de la bodega de carga más cercana a proa.
+- La inundación de dos bodegas de carga adyacentes cualesquiera.
+- La inundación de una cualquiera de sus bodegas de carga.
+- La inundación de la cámara de máquinas y de la bodega más a popa.
+E: Regla XII/4.3, conforme al plan de implantación de la regla 3.
+
+P: Según la regla XII/4 del Convenio SOLAS, en la hipótesis de inundación se supondrá, salvo que se use la de una carga particular, que la permeabilidad de una bodega cargada es de:
++ 0,9.
+- 0,95.
+- 0,85.
+- 0,60.
+E: Regla XII/4.4. La de una bodega vacía es 0,95.
+
+P: Conforme a la regla XII/4 del Convenio SOLAS, en la hipótesis de inundación se supondrá que la permeabilidad de una bodega vacía es de:
++ 0,95.
+- 0,9.
+- 0,85.
+- 1,0.
+E: Regla XII/4.4.
+
+P: De acuerdo con la regla XII/4 del Convenio SOLAS, el estado de equilibrio después de la inundación satisfará lo estipulado en el anexo de:
++ La Resolución A.320(IX), enmendada por la A.514(13).
+- La Resolución A.744(18), sobre reconocimientos mejorados.
+- La Resolución 4 de la Conferencia de 1997, en su anexo 2.
+- La Resolución MSC.168(79), sobre estructuras laterales.
+E: Regla XII/4.4: regla equivalente a la regla 27 del Convenio de líneas de carga, 1966.
+
+P: Según la regla XII/5 del Convenio SOLAS, los graneleros a los que se aplica deben tener resistencia suficiente para soportar la inundación de cualquier bodega:
++ En todas las condiciones de carga y lastre, teniendo en cuenta los efectos dinámicos del agua.
+- Solo en la condición de plena carga, sin tener en cuenta los efectos dinámicos del agua embarcada.
+- Solo en la condición de lastre, por ser la más desfavorable para la viga-casco del buque.
+- En la condición de carga homogénea, con un asiento máximo de 1 metro hacia proa.
+E: Regla XII/5.1.
+
+P: Conforme a la regla XII/6 del Convenio SOLAS, los graneleros de forro sencillo de eslora igual o superior a 150 m, construidos antes del 1 de julio de 1999, que transporten cargas de densidad igual o superior a 1.780 kg/m³, deberán tener resistencia suficiente para soportar la inundación de la bodega más cercana a proa en:
++ El mamparo transversal estanco entre las dos bodegas más a proa y el doble fondo de la de proa.
+- La tapa de escotilla y la brazola de la bodega de carga más cercana a proa, con sus trincas.
+- El mamparo de colisión y el pique de proa, incluidos los tanques de lastre situados en él.
+- El forro exterior del costado y las cuadernas laterales de todas las bodegas de carga.
+E: Regla XII/6.1.1, conforme a las normas de la Resolución 4 de la Conferencia de 1997, que tienen carácter obligatorio.
+
+P: Según la regla XII/6 del Convenio SOLAS, al considerar si es necesario reforzar el mamparo transversal o el doble fondo de los graneleros existentes, se podrán tener en cuenta:
++ Restricciones a la distribución de la carga entre bodegas y al peso muerto máximo.
+- Restricciones a la velocidad máxima del buque y a la zona de navegación autorizada.
+- Exenciones concedidas por el Estado rector del puerto de carga del mineral.
+- Restricciones al número máximo de tripulantes y a la duración de los viajes.
+E: Regla XII/6.1.2. Esas restricciones se observarán siempre que se transporten cargas de densidad igual o superior a 1.780 kg/m³.
+
+P: De acuerdo con la regla XII/6 del Convenio SOLAS, en los graneleros de eslora igual o superior a 150 m construidos el 1 de julio de 2006 o posteriormente, la distancia entre el forro exterior y el forro interior del doble forro en el costado no será inferior a:
++ 1.000 mm.
+- 760 mm.
+- 800 mm.
+- 600 mm.
+E: Regla XII/6.2.2, medida perpendicularmente al forro del costado.
+
+P: Según la regla XII/6 del Convenio SOLAS, la anchura mínima del paso libre a través del doble forro en el costado, en las inmediaciones de obstrucciones como tuberías o escalas verticales, no será inferior a:
++ 600 mm.
+- 500 mm.
+- 800 mm.
+- 1.000 mm.
+E: Regla XII/6.2.2.2.
+
+P: Conforme a la regla XII/6 del Convenio SOLAS, cuando los forros interior y exterior tengan estructura longitudinal, el espacio libre mínimo entre las superficies interiores de las cuadernas no será inferior a:
++ 800 mm, aunque fuera de la parte paralela puede reducirse, sin bajar de 600 mm.
+- 600 mm, aunque fuera de la parte paralela puede reducirse, sin bajar de 500 mm.
+- 1.000 mm en toda la eslora de las bodegas de carga, sin ninguna reducción.
+- 760 mm, aunque fuera de la parte paralela puede reducirse, sin bajar de 600 mm.
+E: Regla XII/6.2.2.4. Con estructura transversal, el mínimo es 600 mm (6.2.2.3).
+
+P: De acuerdo con la regla XII/6 del Convenio SOLAS, en los graneleros construidos el 1 de julio de 2006 o posteriormente, las estructuras primarias de refuerzo del doble forro en el costado:
++ No deberán estar dentro de la bodega de carga.
+- Deberán estar siempre dentro de la bodega de carga.
+- Se dispondrán solo en la bodega más cercana a proa.
+- Serán de acero inoxidable en las zonas de lastre.
+E: Regla XII/6.2.1.
+
+P: Según la regla XII/6 del Convenio SOLAS, los espacios del doble forro en el costado:
++ No se utilizarán para el transporte de carga, salvo los tanques laterales superiores.
+- Se podrán utilizar para el transporte de carga si la densidad es inferior a 1.000 kg/m³.
+- Se utilizarán solo para el transporte de combustible líquido y de agua de lastre limpia.
+- Se podrán utilizar para carga en los viajes en lastre, con autorización expresa del capitán.
+E: Regla XII/6.4 (antes 6.5; la MSC.216(82) suprimió el párrafo 3 y renumeró los siguientes).
+
+P: Conforme a la regla XII/6 del Convenio SOLAS, en los graneleros de eslora igual o superior a 150 m construidos el 1 de julio de 2006 o posteriormente, que transporten cargas de densidad igual o superior a 1.000 kg/m³, la estructura de las zonas de carga será tal que:
++ Un solo fallo de un elemento de refuerzo no ocasione el fallo inmediato de otros miembros estructurales.
+- Pueda soportar simultáneamente la inundación de todas las bodegas de carga sin pérdida de estanquidad.
+- Permita cargar y descargar con cualquier medio, aunque se produzcan daños en la estructura del buque.
+- Las bodegas se puedan cargar en alternancia sin restricciones durante toda la vida del buque.
+E: Regla XII/6.4.3 (antes 6.5.3). También se exige continuidad entre forro y casco y carga y descarga sin daños con medios normales.
+
+P: Según la Resolución MSC.216(82), en la regla XII/6 del Convenio SOLAS:
++ Se suprime el párrafo 3, y los párrafos 4 y 5 pasan a ser 3 y 4.
+- Se añade un nuevo párrafo 6 sobre el revestimiento de las bodegas.
+- Se suprime el párrafo 2 sobre la anchura mínima del doble forro.
+- Se sustituye la densidad de 1.780 kg/m³ por la de 1.250 kg/m³.
+E: Enmienda 46 de la MSC.216(82). El párrafo suprimido trataba del revestimiento de los espacios de doble forro y tanques de lastre, conforme a la regla II-1/3-2.
+
+P: De acuerdo con la regla XII/7 del Convenio SOLAS, un granelero de forro sencillo de eslora igual o superior a 150 m, construido antes del 1 de julio de 1999 y de 10 o más años de edad, no transportará cargas de densidad igual o superior a 1.780 kg/m³ a menos que haya superado:
++ Un reconocimiento periódico del programa mejorado de inspecciones o uno de todas las bodegas de igual alcance.
+- Un reconocimiento extraordinario de la sociedad de clasificación en cada puerto de carga del mineral.
+- Una inspección del Estado rector del puerto de carga, con resultado satisfactorio y sin deficiencias.
+- Una prueba de estanquidad de todas las tapas de escotilla con chorro de manguera a presión.
+E: Regla XII/7.1, en relación con la regla XI-1/2.
+
+P: Según la regla XII/7 del Convenio SOLAS, los graneleros cumplirán las prescripciones de mantenimiento de la regla II-1/3-1 y las normas para las inspecciones y el mantenimiento de las tapas de escotilla por parte del propietario adoptadas mediante:
++ La Resolución MSC.169(79).
+- La Resolución MSC.168(79).
+- La Resolución A.744(18).
+- La Resolución 4 de 1997.
+E: Regla XII/7.2.
+
+P: Conforme a la regla XII/8 del Convenio SOLAS, el cuadernillo prescrito en la regla VI/7.2 se refrendará para indicar que el granelero cumple:
++ Las reglas 4, 5, 6 y 7, según proceda.
+- Las reglas 10, 11 y 12 del capítulo XII.
+- El Código IMSBC y el Código internacional para el transporte de grano.
+- La regla 14, sobre la navegación con bodega vacía.
+E: Regla XII/8.1. Las restricciones para cargas de densidad igual o superior a 1.780 kg/m³ se consignan en él (8.2).
+
+P: Según la regla XII/8 del Convenio SOLAS, los graneleros con restricciones para transportar cargas de densidad igual o superior a 1.780 kg/m³ llevarán marcado permanentemente en el forro exterior, a media eslora y en ambos costados:
++ Un triángulo equilátero lleno de 500 mm de lado con el vértice a 300 mm bajo la línea de cubierta.
+- Un círculo de 300 mm de diámetro atravesado por una línea horizontal a la altura de la línea de carga.
+- Un cuadrado de 500 mm de lado con la inscripción «1780» en un color que contraste con el del casco.
+- Un triángulo equilátero vacío, sin relleno, de 300 mm de lado con el vértice a 500 mm bajo la línea de cubierta.
+E: Regla XII/8.3, pintado de un color que contraste con el del casco.
+
+P: De acuerdo con la regla XII/9 del Convenio SOLAS, a los graneleros construidos antes del 1 de julio de 1999 que no puedan cumplir la regla 4.3 por tener un número insuficiente de mamparos, la Administración podrá permitir que se suspenda la aplicación de las reglas 4.3 y 6 si, entre otras condiciones:
++ Cuentan con alarmas en el puente de nivel alto de agua en los pozos de sentina de todas las bodegas.
+- Navegan siempre con la bodega más cercana a proa vacía y lastrada con agua de mar limpia.
+- Transportan exclusivamente cargas de densidad inferior a 1.000 kg/m³ en todas sus bodegas.
+- Limitan su velocidad a 10 nudos cuando la altura significativa de las olas supera los 4 metros.
+E: Regla XII/9.2. También inspecciones de reconocimiento intermedio en la bodega de proa e información sobre hipótesis de inundación.
+
+P: Según la regla XII/10 del Convenio SOLAS, antes de embarcar carga a granel en un granelero de eslora igual o superior a 150 m, la densidad de la carga la declarará:
++ El expedidor.
+- El capitán del buque.
+- El primer oficial.
+- La terminal de carga.
+E: Regla XII/10.1, además de la información prescrita en la regla VI/2.
+
+P: Se desea transportar una carga sólida a granel de densidad superior a 1.000 kg/m³ en un granelero de eslora superior a 150 m construido después del 1 de julio de 2006. Conforme a la regla XII/10 del Convenio SOLAS, antes del embarque:
++ Si el buque cumple las prescripciones para cargas de densidad igual o superior a 1.780 kg/m³, no es necesario verificar la densidad.
+- Una organización acreditada verificará siempre la densidad de la carga, cualquiera que sea su valor declarado.
+- Una organización acreditada verificará la densidad solo cuando se declare que es superior a 1.780 kg/m³.
+- El expedidor no está obligado a declarar la densidad al cargarse en un granelero de esa eslora.
+E: Regla XII/10. Cuestión preguntada en 2017 (respuesta: no es necesario verificarla).
+
+P: De acuerdo con la regla XII/10 del Convenio SOLAS, en los graneleros sujetos a la regla 6 que no cumplan todas las prescripciones aplicables al transporte de cargas de densidad igual o superior a 1.780 kg/m³, una organización acreditada verificará la densidad declarada cuando esté comprendida entre:
++ 1.250 y 1.780 kg/m³.
+- 1.000 y 1.250 kg/m³.
+- 1.000 y 1.780 kg/m³.
+- 1.780 y 3.000 kg/m³.
+E: Regla XII/10.2.
+
+P: Según la regla XII/11 del Convenio SOLAS, los graneleros de eslora igual o superior a 150 m estarán provistos de un instrumento de carga capaz de proporcionar información sobre:
++ Las fuerzas cortantes y los momentos flectores de la viga-casco.
+- La estabilidad sin avería y el calado en todas las condiciones.
+- La densidad de la carga y su ángulo de reposo en cada bodega.
+- El nivel de agua en las bodegas y en los tanques de lastre.
+E: Regla XII/11.1.
+
+P: Conforme a la regla XII/11 del Convenio SOLAS, los graneleros de eslora inferior a 150 m construidos el 1 de julio de 2006 o posteriormente estarán provistos de un instrumento de carga capaz de proporcionar información sobre:
++ La estabilidad del buque en condición sin avería.
+- Las fuerzas cortantes y los momentos flectores, solamente.
+- La estabilidad con avería tras inundarse la bodega de proa.
+- Los esfuerzos en las tapas de escotilla con cargas en cubierta.
+E: Regla XII/11.3. La Administración aprueba el programa informático.
+
+P: Según la regla XII/12 del Convenio SOLAS, los detectores del nivel del agua de cada bodega de carga activarán una primera alarma cuando el nivel del agua por encima del doble fondo llegue a:
++ 0,5 m.
+- 0,1 m.
+- 1,0 m.
+- 2,0 m.
+E: Regla XII/12.1.1. La segunda, a no menos del 15 % de la profundidad de la bodega, sin superar 2,0 m.
+
+P: De acuerdo con la regla XII/12 del Convenio SOLAS, la segunda alarma de los detectores de nivel de agua de las bodegas se activará cuando el nivel llegue a una altura:
++ No inferior al 15 % de la profundidad de la bodega pero no superior a 2,0 m.
+- No inferior al 10 % de la profundidad de la bodega pero no superior a 1,0 m.
+- Igual al 50 % de la profundidad de la bodega en cualquier caso.
+- No inferior a 2,0 m, con independencia de la profundidad de la bodega.
+E: Regla XII/12.1.1. En los graneleros a los que se aplica la regla 9.2 solo es necesaria esta segunda alarma.
+
+P: Conforme a la regla XII/12 del Convenio SOLAS, los detectores del nivel del agua de las bodegas de carga se instalarán:
++ En el extremo de popa de las bodegas.
+- En el extremo de proa de las bodegas.
+- En el centro de la bodega, en crujía.
+- Junto a la brazola de la escotilla.
+E: Regla XII/12.1.1. En las bodegas que se usen para lastre puede instalarse un neutralizador de alarmas.
+
+P: Según la regla XII/12 del Convenio SOLAS, en todo tanque de lastre situado a proa del mamparo de colisión, la alarma se activará cuando el líquido llegue a un nivel que no exceda:
++ Del 10 % de la capacidad del tanque.
+- Del 15 % de la capacidad del tanque.
+- Del 50 % de la capacidad del tanque.
+- De 0,5 m sobre el fondo del tanque.
+E: Regla XII/12.1.2. Puede instalarse un neutralizador que actúe cuando el tanque esté en uso.
+
+P: De acuerdo con la regla XII/12 del Convenio SOLAS, en los espacios secos o vacíos con alguna parte a proa de la bodega de proa, la alarma se activará cuando el agua llegue a una altura de 0,1 m sobre la cubierta, aunque no se requiere:
++ En la caja de cadenas ni en espacios cerrados de volumen no superior al 0,1 % del desplazamiento máximo.
+- En los espacios secos de los graneleros construidos antes del 1 de julio de 2004, en ningún caso.
+- En los espacios secos de volumen inferior a 100 m³, cualquiera que sea el desplazamiento del buque.
+- En los espacios secos situados por encima de la cubierta de francobordo y de la línea de flotación.
+E: Regla XII/12.1.3.
+
+P: Según la regla XII/12 del Convenio SOLAS, las alarmas audibles y visuales para detectar la entrada de agua estarán situadas en:
++ El puente de navegación.
+- La cámara de control de máquinas.
+- El puesto de control de la carga.
+- La cabina del primer oficial.
+E: Regla XII/12.2.
+
+P: Conforme a la regla XII/13 del Convenio SOLAS, los medios de drenaje y bombeo de los tanques de lastre a proa del mamparo de colisión y de las sentinas de los espacios secos de proa se podrán poner en funcionamiento desde:
++ Un espacio cerrado de fácil acceso desde el puente o desde el control de máquinas, sin atravesar la cubierta expuesta.
+- La cubierta de francobordo expuesta, junto al castillo, mediante válvulas de accionamiento manual protegidas.
+- El pañol del contramaestre situado a proa, al que se accede únicamente por la cubierta principal.
+- La propia bodega de carga más cercana a proa, mediante un volante de mando situado sobre el doble fondo.
+E: Regla XII/13.1.
+
+P: Según la regla XII/13 del Convenio SOLAS, los graneleros construidos antes del 1 de julio de 2004 debían cumplir la regla sobre disponibilidad de los sistemas de bombeo en el primer reconocimiento intermedio o de renovación posterior a esa fecha, pero en ningún caso después del:
++ 1 de julio de 2007.
+- 1 de julio de 2006.
+- 1 de enero de 2005.
+- 1 de julio de 2009.
+E: Regla XII/13.2.
+
+P: De acuerdo con la regla XII/14 del Convenio SOLAS, los graneleros de forro sencillo de eslora igual o superior a 150 m que transporten cargas de densidad igual o superior a 1.780 kg/m³ y no cumplan la regla 5.1 ni la MSC.168(79), después de cumplir 10 años, no navegarán con ninguna bodega que contenga menos del:
++ 10 % de la carga máxima permitida en plena carga.
+- 20 % de la carga máxima permitida en plena carga.
+- 50 % de la carga máxima permitida en plena carga.
+- 5 % de la carga máxima permitida en plena carga.
+E: Regla XII/14.
+
+P: Según la regla XII/14 del Convenio SOLAS, la condición de plena carga aplicable a las restricciones de navegación con alguna bodega vacía es una carga equivalente o superior al:
++ 90 % del peso muerto correspondiente al francobordo asignado.
+- 80 % del desplazamiento en la línea de carga de verano.
+- 95 % de la capacidad volumétrica de las bodegas de carga.
+- 100 % del peso muerto en la línea de carga tropical.
+E: Regla XII/14.
+
+P: La Resolución 4 de la Conferencia de 1997 aprobó, a efectos de la aplicación de la regla XII/6 del Convenio SOLAS:
++ Normas para el mamparo acanalado entre las dos bodegas más a proa y para la carga admisible de la bodega de proa.
+- Normas para la inspección y el mantenimiento de las tapas de escotilla de los graneleros por el propietario.
+- Normas relativas a las estructuras laterales de los graneleros de forro sencillo en el costado.
+- Recomendaciones para cumplir la regla XII/5 mediante las prescripciones unificadas S17, S18 y S20 de la IACS.
+E: Resolución 4, anexos 1 y 2. La última opción describe la Resolución 3 de la misma Conferencia.
+
+P: Según el anexo 1 de la Resolución 4 de la Conferencia de 1997, se entienden por condiciones de carga homogéneas aquellas en que la relación entre los niveles de llenado máximo y mínimo de las dos bodegas más cercanas a proa no excede de:
++ 1,20.
+- 1,10.
+- 1,50.
+- 2,00.
+E: Anexo 1, sección 1, corregida en función de la densidad de la carga.
+
+P: Conforme a la Resolución 4 de la Conferencia de 1997, en los buques de peso muerto inferior a 50.000 toneladas con francobordo para buques de tipo B, la altura de inundación se mide hasta un nivel situado sobre la línea base a una distancia igual a:
++ 0,95·D.
+- 0,90·D.
+- 1,00·D.
+- 0,85·D.
+E: Anexo 1, 2.2 b), y anexo 2, 2.2. D es la distancia de la línea base a la cubierta de francobordo a media eslora en el costado; en general, se toma D.
+
+P: De acuerdo con el anexo 1 de la Resolución 4 de la Conferencia de 1997, para calcular la presión en la bodega inundada con carga de mineral se supondrá una permeabilidad de la carga de:
++ 0,3.
+- 0,6.
+- 0,9.
+- 0,5.
+E: Anexo 1, 2.3. Se supone en general que la densidad del mineral de hierro es de 3,0 t/m³.
+
+P: Según el anexo 1 de la Resolución 4 de la Conferencia de 1997, la renovación del acero del mamparo acanalado es necesaria cuando el espesor medido es inferior:
++ Al espesor neto más 0,5 mm.
+- Al espesor neto más 2,5 mm.
+- Al espesor de construcción.
+- Al 75 % del espesor neto.
+E: Anexo 1, compensación por corrosión. Entre el neto + 0,5 mm y el neto + 1,0 mm cabe un revestimiento o una medición anual.
+
+P: Conforme al anexo 1 de la Resolución 4 de la Conferencia de 1997, cuando sea necesario renovar o reforzar el acero del mamparo, el espesor de las partes renovadas o reforzadas será como mínimo el espesor neto más:
++ 2,5 mm.
+- 0,5 mm.
+- 1,0 mm.
+- 3,5 mm.
+E: Anexo 1, compensación por corrosión y renovación del acero.
+
+P: De acuerdo con el anexo 2 de la Resolución 4 de la Conferencia de 1997, la carga admisible de la bodega más cercana a proa, con inundación:
++ No se supondrá en ningún caso superior a la carga de proyecto de la bodega sin avería.
+- Podrá superar en un 10 % la carga de proyecto si el doble fondo ha sido reforzado.
+- Será siempre igual al doble de la carga de proyecto de la bodega sin avería.
+- La fija el capitán en cada viaje según la densidad declarada por el expedidor.
+E: Anexo 2, sección 1.
+
+P: Según el anexo 2 de la Resolución 4 de la Conferencia de 1997, para calcular la resistencia al esfuerzo cortante del doble fondo se usarán espesores netos, considerando en general una disminución por corrosión de:
++ 2 mm.
+- 1 mm.
+- 3 mm.
+- 0,5 mm.
+E: Anexo 2, sección 3. Puede adoptarse un valor inferior si lo justifican las mediciones a juicio de la Administración.
+
+P: La Resolución MSC.169(79), sobre normas para la inspección y el mantenimiento de las tapas de escotilla de los graneleros por parte del propietario, se adoptó a efectos de la aplicación de:
++ La regla XII/7 del Convenio SOLAS.
+- La regla XII/14 del Convenio SOLAS.
+- La regla II-1/3-1 del Convenio SOLAS.
+- El artículo 14 del Convenio de líneas de carga.
+E: Párrafo dispositivo 1 de la MSC.169(79).
+
+P: De acuerdo con la Resolución MSC.169(79), las comprobaciones durante el viaje comprenderán un examen externo de la tapa de escotilla cerrada y de los medios de sujeción, antes y después de condiciones meteorológicas extremas, pero en cualquier caso, si el tiempo lo permite:
++ Al menos una vez por semana.
+- Al menos una vez al día.
+- Al menos dos veces por semana.
+- Al menos una vez al mes.
+E: MSC.169(79), 3.3. Cuestión preguntada en 2018.
+
+P: Según la Resolución MSC.169(79), en las comprobaciones durante el viaje se prestará especial atención al estado de las tapas de escotilla situadas:
++ En el cuarto proel de la eslora del buque.
+- En la bodega más cercana a la cámara de máquinas.
+- En el tercio central de la eslora del buque.
+- A popa de la superestructura de habilitación.
+E: MSC.169(79), 3.3: es donde las cargas del mar suelen ser mayores.
+
+P: Conforme a la Resolución MSC.169(79), los dispositivos de cada conjunto de escotilla se inspeccionarán cuando se abran o sean accesibles en cada ciclo del viaje, pero no es necesario inspeccionarlos más de:
++ Una vez por mes.
+- Una vez por semana.
+- Una vez por viaje.
+- Una vez al año natural.
+E: MSC.169(79), 3.4.
+
+P: De acuerdo con la Resolución MSC.169(79), los planes de mantenimiento de las tapas de escotilla:
++ Deberán formar parte del sistema de gestión de la seguridad del buque del Código IGS.
+- Deberán ser aprobados por el Estado rector del puerto antes de cada viaje con mineral.
+- Los elaborará la sociedad de clasificación y se conservarán solo en la oficina de la compañía.
+- Solo son obligatorios en los graneleros de forro sencillo de más de 10 años de edad, de cualquier eslora.
+E: MSC.169(79), 2.5. Los armadores contarán con un plan de mantenimiento y un libro registro.
+
+P: Según la Resolución MSC.169(79), durante la navegación las tapas de escotilla solo podrán abrirse:
++ Cuando sea necesario, con mar en calma y condiciones meteorológicas favorables.
+- Con autorización previa del Estado de abanderamiento y de la sociedad de clasificación.
+- Para ventilar la carga, en cualquier estado de la mar, si la carga es mineral de hierro.
+- Una vez al día, durante el día, para realizar las comprobaciones semanales del viaje.
+E: MSC.169(79), 2.8. Todas las tapas se sujetarán antes de iniciar la travesía.
+
+P: Conforme a la Resolución MSC.169(79), todo desagüe de las tapas de escotilla instalado en el lado interno de las líneas de junta deberá contar con:
++ Válvulas de retención.
+- Una rejilla de acero.
+- Un tapón roscado.
+- Un filtro de arena.
+E: MSC.169(79), 2.3.6: para impedir la entrada de agua en las bodegas en caso de golpes de mar.
+
+P: Según la Resolución MSC.169(79), la Administración efectuará los reconocimientos reglamentarios de las tapas y brazolas de escotilla como parte de:
++ La inspección periódica del artículo 14 del Convenio de líneas de carga y los reconocimientos mejorados de la A.744(18).
+- Las inspecciones del Estado rector del puerto conforme al Memorando de París sobre supervisión de buques extranjeros.
+- Las auditorías del sistema de gestión de la seguridad de la compañía conforme al Código IGS.
+- Las comprobaciones semanales durante el viaje, que realiza un inspector embarcado de la Administración.
+E: MSC.169(79), 3.1. El propietario o armador establece además un programa regular de inspecciones entre reconocimientos.
+
+P: La Resolución MSC.168(79), sobre normas y criterios relativos a las estructuras laterales de los graneleros de forro sencillo en el costado, se adoptó a efectos de la aplicación de:
++ La regla XII/14.
+- La regla XII/7.
+- La regla XII/6.
+- La regla XII/12.
+E: Párrafo dispositivo 1 de la MSC.168(79). La regla XII/14 trata de las restricciones de navegación con alguna bodega vacía.
+
+P: De acuerdo con el anexo 1 de la Resolución MSC.168(79), las normas relativas a las estructuras laterales se aplican a los graneleros de forro sencillo en el costado de eslora igual o superior a 150 m que transporten carga sólida a granel de densidad igual o superior a:
++ 1.780 kg/m³.
+- 1.000 kg/m³.
+- 1.250 kg/m³.
+- 3.000 kg/m³.
+E: Anexo 1, sección 1: para eximirlos de las restricciones relativas a la navegación con cualquier bodega vacía.
+
+P: Según el anexo 1 de la Resolución MSC.168(79), las cuadernas laterales de acero dulce podrán ser asimétricas y tener cartabones independientes en los buques de eslora:
++ Inferior a 190 m.
+- Inferior a 150 m.
+- Superior a 200 m.
+- Inferior a 100 m.
+E: Anexo 1, 5.3. Con carácter general, las cuadernas serán de secciones simétricas con cartabones incorporados (5.1).
+
+P: Conforme al anexo 2 de la Resolución MSC.168(79), la evaluación del cumplimiento de los criterios de renovación de cuadernas y cartabones se llevará a cabo:
++ Al cumplir el buque 10 años y en cada reconocimiento intermedio y de renovación siguiente.
+- Al cumplir el buque 5 años y después en cada reconocimiento anual de la sociedad de clasificación.
+- Solo cuando el buque vaya a transportar por primera vez mineral de hierro de densidad elevada.
+- En cada inspección del Estado rector del puerto en un puerto de carga de mineral de hierro.
+E: Anexo 2, sección 1.
+
+P: De acuerdo con el anexo 2 de la Resolución MSC.168(79), los análisis por el método de elementos finitos u otros análisis numéricos:
++ No sustituyen el cumplimiento del anexo, salvo en estructuras atípicas.
+- Sustituyen siempre a los criterios de renovación del anexo.
+- Solo pueden emplearse en los buques reforzados para hielo.
+- Son obligatorios en todos los buques de más de 10 años.
+E: Anexo 2, sección 1.

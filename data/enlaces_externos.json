@@ -312,5 +312,12 @@
   {"titulo": "Enmiendas de 2014 al SOLAS: nuevo capítulo XIII, Verificación del cumplimiento (Resolución MSC.366(93))", "boe": "BOE-A-2016-5122", "alcance": "Reglas XIII/1 a XIII/3 y lectura de «debería» en el Código III", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-5122"},
   {"titulo": "Código para la implantación de los instrumentos de la OMI, Código III (Resolución A.1070(28), texto oficial OMI en inglés)", "boe": "", "alcance": "Partes 1 a 4: ámbitos comunes, Estado de abanderamiento, ribereño y rector del puerto", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1070%2828%29.pdf"},
   {"titulo": "Marco y Procedimientos del Plan de auditorías de los Estados Miembros de la OMI (Resolución A.1211(34), texto oficial OMI en inglés)", "boe": "", "alcance": "Ciclo de nueve años, LOA, memorando de cooperación, plan de medidas correctivas y seguimiento; revoca la A.1067(28) desde el 30-6-2026", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1211%2834%29.pdf"}
+ ],
+ "E047": [
+  {"titulo": "Enmiendas de 2004 al SOLAS: capítulo XII revisado, graneleros (Resolución MSC.170(79))", "boe": "BOE-A-2007-2657", "alcance": "Reglas XII/1 a XII/14", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-2657"},
+  {"titulo": "Enmiendas de 2006 al SOLAS, capítulos II-1, II-2, III y XII (Resolución MSC.216(82))", "boe": "BOE-A-2009-12852", "alcance": "Supresión de la regla XII/6.3 y remisiones de las reglas XII/12 y XII/13", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-12852"},
+  {"titulo": "Resoluciones 3 a 9 de la Conferencia SOLAS de 1997", "boe": "BOE-A-2009-13246", "alcance": "Resolución 4: normas del mamparo acanalado y de la carga admisible de la bodega de proa; Resolución 3: prescripciones IACS", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-13246"},
+  {"titulo": "Normas para la inspección y el mantenimiento de las tapas de escotilla de los graneleros (Resolución MSC.169(79))", "boe": "BOE-A-2007-16452", "alcance": "Mantenimiento e inspección por el propietario (regla XII/7)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-16452"},
+  {"titulo": "Normas y criterios relativos a las estructuras laterales de los graneleros de forro sencillo (Resolución MSC.168(79))", "boe": "BOE-A-2007-16334", "alcance": "Anexo 1, normas; anexo 2, criterios de renovación (regla XII/14)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-16334"}
  ]
 }
