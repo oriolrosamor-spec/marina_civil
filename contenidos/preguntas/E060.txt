@@ -120,7 +120,7 @@ P: Según la regla I/13.5 del Acuerdo de Ciudad del Cabo (en vigor el 24-2-2027)
 - Cinco meses.
 - Un mes.
 - Seis meses.
-E: Regla 13.5: ningún certificado se prorrogará por un periodo superior a tres meses. El RD 1032/1999 remite aún a la regla I/11 del Protocolo de 1993 (véase la duda del resumen).
+E: Regla 13.5: ningún certificado se prorrogará por un periodo superior a tres meses. Hasta el 24-2-2027 rige el Protocolo de 1993 (al que remite el RD 1032/1999), con 5 meses: respuesta oficial de 2022.
 
 P: Según la regla I/13.2 del Acuerdo de Ciudad del Cabo, si el reconocimiento de renovación se efectúa dentro de los tres meses anteriores a la expiración del certificado, el nuevo será válido hasta cinco años contados desde:
 + La fecha de expiración del certificado existente.
@@ -464,3 +464,11 @@ P: El Reglamento (UE) 2017/1130, por el que se definen las características de l
 - El Reglamento (CE) n.º 26/2004.
 - La Directiva 93/103/CE del Consejo.
 E: Art. 8: queda derogado el Reglamento (CEE) n.º 2930/86; las referencias a él se entienden hechas al nuevo Reglamento según la tabla de correspondencias del anexo III.
+
+P: De acuerdo con el Real Decreto 1032/1999, que remite al Protocolo de Torremolinos de 1993, mientras no entre en vigor el Acuerdo de Ciudad del Cabo (24-2-2027), el periodo máximo para prorrogar el certificado de un pesquero que, fuera de puerto español, deba proseguir viaje al puerto del reconocimiento es de:
++ Cinco meses.
+- Tres meses.
+- Un mes.
+- Un año.
+E: Respuesta oficial del examen de 2022, confirmada con la plantilla del Tribunal. Con el Acuerdo de Ciudad del Cabo en vigor, esa prórroga pasa a ser de tres meses (regla I/13.5).
+
