@@ -374,5 +374,12 @@
   {"titulo": "Directiva (UE) 2017/2108, que modifica la Directiva 2009/45/CE (DOUE)", "boe": "DOUE-L-2017-82335", "alcance": "Ámbito, definiciones, zonas marítimas, equivalencias y exenciones", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-82335"},
   {"titulo": "Reglamento Delegado (UE) 2020/411, nuevos anexos I, II y III de la Directiva 2009/45/CE (DOUE)", "boe": "DOUE-L-2020-80420", "alcance": "Anexo I (secciones 1 y 2), anexo II (certificado) y anexo III (movilidad reducida)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2020-80420"},
   {"titulo": "Real Decreto 587/2022, que añade la disposición adicional única del RD 1247/1999 y suprime sus anexos", "boe": "BOE-A-2022-12013", "alcance": "Artículo relativo al RD 1247/1999", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013"}
+ ],
+ "E058": [
+  {"titulo": "Código ESP 2011, Resolución A.1049(27), texto en español (BOE de 19-10-2018, PDF)", "boe": "BOE-A-2018-14291", "alcance": "Anexo A (graneleros) y anexo B (petroleros) en su versión original", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-14291"},
+  {"titulo": "Resolución MSC.461(101), texto revisado del Código ESP 2011 (BOE de 29-7-2022)", "boe": "BOE-A-2022-12645", "alcance": "Texto completo vigente desde el 1-1-2021", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12645"},
+  {"titulo": "Resolución MSC.483(103), enmiendas de 2021 al Código ESP 2011", "boe": "BOE-A-2023-6730", "alcance": "Anexo B, parte A, anexo 2 (mediciones de espesores)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-6730"},
+  {"titulo": "Resolución MSC.525(106), enmiendas de 2022 al Código ESP 2011", "boe": "BOE-A-2024-26252", "alcance": "Tanques de lastre, espacios vacíos del doble forro y pruebas de tanques de carga", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-26252"},
+  {"titulo": "Resolución MSC.553(108), enmiendas de 2024 al Código ESP 2011 (texto oficial OMI en inglés)", "boe": "", "alcance": "Aprobación y auditoría de las empresas de medición de espesores", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.553%28108%29.pdf"}
  ]
 }
