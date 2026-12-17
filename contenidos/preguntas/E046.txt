@@ -583,3 +583,18 @@ P: Según el artículo 20 bis del Real Decreto 1617/2007, el Ministerio del Inte
 - Personal de seguridad privada contratado por la compañía y autorizado por Interior.
 - Oficiales de protección del puerto de salida, hasta la llegada al puerto de destino.
 E: Artículo 20 bis.1. Su presencia no altera la autoridad del capitán en materia de seguridad de la navegación (20 bis.3).
+
+P: De acuerdo con la Resolución A.959(23), enmendada por la Resolución MSC.198(80), cuando un buque cambia de pabellón, el nuevo Estado de abanderamiento debe expedir un nuevo documento del Registro sinóptico continuo:
++ Lo antes posible y, como máximo, tres meses después del cambio de pabellón.
+- Lo antes posible y, como máximo, un mes después del cambio de pabellón.
+- Lo antes posible y, como máximo, seis meses después del cambio de pabellón.
+- En la primera inspección anual que se realice después del cambio de pabellón.
+E: Párrafo 8 de las directrices, en la redacción de la MSC.198(80). El Estado anterior envía copia del archivo preferiblemente en un mes como máximo.
+
+P: Según la Resolución A.959(23), enmendada por la Resolución MSC.198(80), si el Estado de pabellón anterior no envía el archivo del Registro sinóptico continuo en el plazo de tres meses, el nuevo Estado expide el documento con la información de a bordo y le asigna:
++ El segundo número correlativo tras el último que conste, dejando el primero sin usar.
+- El número 1, como si se tratara del primer documento del buque.
+- El número siguiente al último que conste, sin dejar ningún hueco.
+- Un número provisional, hasta recibir el archivo completo del Estado de pabellón anterior.
+E: Párrafo 9.1 de las directrices. El motivo se explica en la casilla 14, «Observaciones», y el número que falta se considera una deficiencia imputable al Estado anterior (13.1).
+
