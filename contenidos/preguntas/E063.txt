@@ -33,7 +33,7 @@ E: Art. 2.3: solo les aplican los arts. 17 a 25 (incidentes, accidentes y lugare
 
 P: Según el artículo 2.2 del Real Decreto 210/2004, salvo disposición expresa, el real decreto NO se aplica a:
 + Los buques de la defensa nacional y los públicos que no presten servicios comerciales.
-- Los buques de pasaje de cualquier tamaño que realicen exclusivamente travesías nacionales.
+- Los buques de pasaje de cualquier tamaño que realicen travesías nacionales.
 - Los buques que enarbolen el pabellón de un Estado que no sea miembro de la Unión Europea.
 - Los buques de arqueo bruto inferior a 3.000 toneladas que no transporten carga peligrosa.
 E: Art. 2.2: quedan fuera los buques de la defensa nacional y los de titularidad o uso público que presten servicios públicos de carácter no comercial, sin perjuicio de la DA 4.ª.
@@ -48,8 +48,8 @@ E: Art. 2.4: no son mercancía sujeta las provisiones y el equipo de a bordo de 
 P: Conforme al Real Decreto 210/2004, de 6 de febrero, la Administración marítima la componen:
 + La DGMM y, bajo su dirección, las capitanías marítimas y SASEMAR.
 - La Dirección General de la Marina Mercante y Puertos del Estado.
-- La Dirección General de la Marina Mercante exclusivamente.
-- La DGMM y, bajo su dirección, las capitanías marítimas exclusivamente.
+- La Dirección General de la Marina Mercante.
+- La DGMM y, bajo su dirección, las capitanías marítimas.
 E: Art. 3.l: son autoridades competentes la DGMM y, bajo su dirección, las capitanías marítimas y SASEMAR, integradas todas ellas en la Administración marítima.
 
 P: Según el artículo 3 del Real Decreto 210/2004, se entiende por «operador»:
@@ -76,13 +76,13 @@ E: Art. 3.ñ: estación costera son los centros de coordinación de salvamento a
 P: Según el artículo 3 del Real Decreto 210/2004, la «Administración portuaria» comprende:
 + Puertos del Estado, las Autoridades Portuarias y los órganos portuarios autonómicos.
 - La Dirección General de la Marina Mercante y las capitanías marítimas.
-- Las Autoridades Portuarias exclusivamente, sin incluir a Puertos del Estado.
+- Las Autoridades Portuarias, sin incluir a Puertos del Estado.
 - Puertos del Estado y la Sociedad de Salvamento y Seguridad Marítima.
 E: Art. 3.m: Puertos del Estado y las Autoridades Portuarias en el ámbito de la AGE, y los órganos portuarios de los puertos que dependen de las comunidades autónomas.
 
 P: Según el artículo 3 del Real Decreto 210/2004, se entiende por «lugar de refugio»:
 + Un puerto, atracadero, fondeadero u otra zona establecida para acoger buques necesitados de asistencia.
-- Exclusivamente un puerto de interés general designado por el Ministerio para acoger buques averiados.
+- Un puerto de interés general designado por el Ministerio para acoger buques averiados.
 - Cualquier zona de las aguas interiores en la que un buque fondee por razones meteorológicas.
 - Un puerto de un Estado miembro vecino designado en virtud de un acuerdo bilateral.
 E: Art. 3.n: un puerto o parte de él, cualquier atracadero o fondeadero natural o artificial, o cualquier otra zona que establezca la Administración marítima para acoger buques necesitados de asistencia.
@@ -124,7 +124,7 @@ E: Art. 4.1: al menos 24 horas antes de la llegada, o al salir del puerto anteri
 
 P: Según el artículo 4.1 del Real Decreto 210/2004, si la duración de la travesía es inferior a 24 horas, la notificación previa a la entrada en puerto se realizará:
 + Cuando el buque abandone el puerto anterior.
-- Al menos 12 horas antes de la llegada.
+- 12 horas antes de la llegada.
 - Al embarcar el práctico en el puerto de destino.
 - Dentro de la primera hora de la travesía.
 E: Art. 4.1: si la travesía dura menos de 24 h, en el momento en que el buque abandona el puerto anterior.
@@ -154,7 +154,7 @@ P: Según el Real Decreto 210/2004, ¿qué buques pesqueros abanderados en Espa�
 + Los de eslora total superior a 15 metros.
 - Los de eslora total igual o superior a 15 metros.
 - Los de eslora total superior a 12 metros.
-- Únicamente los de eslora igual o superior a 45 metros.
+- Los de eslora igual o superior a 45 metros.
 E: Art. 6 bis: pesqueros de eslora total superior a 15 m (no «igual o superior»), con SIA de clase A.
 
 P: Según el artículo 6 bis del Real Decreto 210/2004, el SIA que deben llevar los buques pesqueros obligados es de:
@@ -196,7 +196,7 @@ P: Según el anexo II del Real Decreto 210/2004, en los buques de carga construi
 + Un registrador de datos de la travesía simplificado (RDT-S).
 - Sustituido por un SIA de clase A con registro de posiciones.
 - Sustituido por un sistema LRIT conforme a la regla V/19-1.
-- Un registrador instalado únicamente en el puente de navegación.
+- Un registrador de las comunicaciones VHF del puente.
 E: Anexo II.II: en los buques de carga construidos antes del 1-7-2002, el RDT podrá ser un RDT-S.
 
 P: Según el anexo II del Real Decreto 210/2004, la DGMM podrá eximir de la obligación de llevar SIA a los buques de pasaje dedicados a travesías no internacionales de:
@@ -208,7 +208,7 @@ E: Anexo II.IV.1.a: pasaje de menos de 15 m de eslora o arqueo bruto inferior a 
 
 P: Según el anexo II del Real Decreto 210/2004, la DGMM puede eximir del SIA a buques que no sean de pasaje, de 300 GT o más pero menos de 500 GT, cuando:
 + Solo naveguen por aguas interiores, fuera de las rutas habituales con SIA.
-- Realicen exclusivamente travesías internacionales de menos de 12 horas.
+- Realicen travesías internacionales de menos de 12 horas.
 - Lleven instalado un registrador de datos de la travesía simplificado.
 - Operen en servicios regulares entre puertos de la misma comunidad autónoma.
 E: Anexo II.IV.1.b: si navegan exclusivamente por aguas marítimas interiores españolas, fuera de las rutas normalmente usadas por otros buques con SIA.
@@ -377,13 +377,13 @@ E: Art. 24.4: verbalmente y sin formalidades por urgencia, con notificación esc
 P: Según el artículo 24 del Real Decreto 210/2004, contra la resolución sobre el acceso a un lugar de refugio cabe:
 + Recurso de reposición, porque pone fin a la vía administrativa.
 - Recurso de alzada ante el Ministro de Transportes y Movilidad Sostenible.
-- Únicamente reclamación económico-administrativa ante Hacienda.
+- Reclamación económico-administrativa ante Hacienda.
 - Recurso extraordinario de revisión ante el Consejo de Ministros.
 E: Art. 24.5: la resolución pone fin a la vía administrativa; cabe recurso de reposición.
 
 P: Según el artículo 24 del Real Decreto 210/2004, el procedimiento de acceso a un lugar de refugio se inicia a solicitud de:
 + El capitán o un representante del operador.
-- La Capitanía Marítima, siempre de oficio.
+- La Capitanía Marítima, de oficio.
 - La Autoridad Portuaria del puerto más cercano.
 - El Estado del pabellón a través de su consulado.
 E: Art. 24.2: a solicitud del capitán del buque o de un representante del operador o de la naviera; instruye la capitanía marítima.

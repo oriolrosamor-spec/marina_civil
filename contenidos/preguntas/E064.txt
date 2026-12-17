@@ -5,8 +5,8 @@
 
 P: Según la regla 1 del COLREG 1972, el Reglamento se aplicará:
 + A todos los buques en alta mar y en las aguas comunicadas con ella navegables por buques de navegación marítima.
-- Exclusivamente a los buques mercantes de arqueo bruto igual o superior a 100 toneladas en viajes internacionales.
-- Únicamente en alta mar, sin extenderse a las aguas interiores ni al mar territorial de los Estados Parte.
+- A los buques mercantes de arqueo bruto igual o superior a 100 toneladas en viajes internacionales.
+- En alta mar, sin extenderse a las aguas interiores ni al mar territorial de los Estados Parte.
 - A todos los buques mercantes en las aguas sometidas a la jurisdicción de los Estados Parte del Convenio.
 E: Regla 1 a): a todos los buques en alta mar y en todas las aguas que tengan comunicación con ella y sean navegables por los buques de navegación marítima.
 
@@ -82,7 +82,7 @@ E: Regla 3 k): únicamente cuando uno pueda ser observado visualmente desde el o
 
 P: Según la regla 5 del COLREG 1972, todos los buques mantendrán en todo momento una eficaz vigilancia:
 + Visual y auditiva, con todos los medios apropiados disponibles.
-- Por radar, al menos cuando haya visibilidad reducida.
+- Por radar, cuando haya visibilidad reducida.
 - Visual, con un vigía dedicado en la proa del buque.
 - Auditiva, mediante escucha continua en el canal 16.
 E: Regla 5: vigilancia visual y auditiva, utilizando asimismo todos los medios disponibles apropiados a las circunstancias para evaluar la situación y el riesgo de abordaje.
@@ -131,9 +131,9 @@ E: Regla 9 g): siempre que las circunstancias lo permitan, los buques evitarán 
 
 P: Según la regla 10 del COLREG 1972, ¿cuál es la forma adecuada de cruzar un dispositivo de separación del tráfico?
 + Con rumbo que, en lo posible, sea perpendicular a la dirección general del tráfico.
-- Poniendo siempre la proa al punto al que se quiere llegar al otro lado del dispositivo.
+- Poniendo la proa al punto al que se quiere llegar al otro lado del dispositivo.
 - Con el menor ángulo posible respecto a la dirección general de la corriente del tráfico.
-- Siguiendo siempre el meridiano verdadero, para facilitar la identificación del buque.
+- Siguiendo el meridiano verdadero, para facilitar la identificación del buque.
 E: Regla 10 c): siempre que puedan, los buques evitarán cruzar las vías; si se ven obligados, con un rumbo que en lo posible forme una perpendicular con la dirección general del tráfico.
 
 P: De acuerdo con el COLREG 1972, ¿puede un buque cruzar las vías de circulación de un dispositivo de separación del tráfico?
@@ -187,7 +187,7 @@ E: Regla 14 a): cada uno caerá a estribor de forma que pase por la banda de bab
 
 P: Según la regla 14 b) del COLREG 1972, existe situación de vuelta encontrada cuando, de noche, un buque ve del otro:
 + Las luces de tope enfiladas o casi enfiladas y/o las dos luces de costado.
-- Únicamente la luz de costado verde y la luz de tope de proa.
+- La luz de costado verde y la luz de tope de proa.
 - La luz de alcance y una de sus luces de costado.
 - Solo la luz roja de costado y las dos luces de tope abiertas.
 E: Regla 14 b): las luces de tope de ambos palos enfiladas o casi enfiladas y/o las dos luces de costado.
@@ -201,7 +201,7 @@ E: Regla 15: el buque que tenga al otro por su costado de estribor se mantendrá
 
 P: Según la regla 17 c) del COLREG 1972, el buque de propulsión mecánica que sigue a rumbo y decide maniobrar en una situación de cruce para evitar el abordaje, si las circunstancias lo permiten:
 + No caerá a babor hacia un buque situado por esa banda.
-- Caerá siempre a babor para pasar por la popa del otro buque.
+- Caerá a babor para pasar por la popa del otro buque.
 - Aumentará la velocidad para cruzar por la proa del otro buque.
 - No reducirá su velocidad, para no confundir al otro buque.
 E: Regla 17 c): no cambiará su rumbo a babor para maniobrar a un buque que se encuentre por esa misma banda.
@@ -209,8 +209,8 @@ E: Regla 17 c): no cambiará su rumbo a babor para maniobrar a un buque que se e
 P: Según la regla 17 a) ii) del COLREG 1972, el buque que debe mantener su rumbo y velocidad puede maniobrar para evitar el abordaje:
 + Tan pronto como sea evidente que el otro no actúa como debe.
 - Solo cuando el abordaje ya sea inevitable por la sola maniobra del otro.
-- Únicamente si lo autoriza por radio el centro de tráfico marítimo.
-- Nunca, porque debe mantener rumbo y velocidad en todo caso.
+- Cuando lo autorice por radio el centro de tráfico marítimo.
+- Nunca, porque debe mantener rumbo y velocidad.
 E: Regla 17 a) ii): puede actuar tan pronto como le resulte evidente que el buque que debería apartarse no actúa; y debe hacerlo cuando ya no baste la maniobra del otro (17 b).
 
 P: Según la regla 18 del COLREG 1972, un buque de propulsión mecánica en navegación se mantendrá apartado de la derrota de:
@@ -252,7 +252,7 @@ P: Según la regla 20 del COLREG 1972, las reglas relativas a las luces deberán
 + Desde la puesta del sol hasta su salida.
 - Solo cuando haya visibilidad reducida.
 - Desde el ocaso hasta el orto civil.
-- Únicamente de noche y en alta mar.
+- De noche y en alta mar.
 E: Regla 20 b): desde la puesta del sol hasta su salida; también de día con visibilidad reducida (20 c). Las marcas, de día (20 d).
 
 P: Según la regla 21 del COLREG 1972, la «luz de tope» es una luz blanca colocada sobre el eje longitudinal del buque, que muestra su luz sin interrupción en un arco del horizonte de:
@@ -374,11 +374,11 @@ P: Según la regla 25 e) del COLREG 1972, un buque que navegue a vela y sea tamb
 - Una bola en el lugar más visible.
 E: Regla 25 e): una marca cónica con el vértice hacia abajo, a proa, en el lugar más visible.
 
-P: Con arreglo a la regla 26 b) del COLREG 1972, ¿qué buques dedicados a la pesca de arrastre NO tienen obligación de exhibir una luz de tope a popa?
-+ Los de eslora inferior a 50 metros.
-- Los de eslora inferior a 100 metros.
-- Los de eslora inferior a 80 metros.
-- Los de eslora inferior a 60 metros.
+P: Según la regla 26 b) ii) del COLREG 1972, un buque de 40 metros de eslora dedicado a la pesca de arrastre, respecto de la luz de tope a popa y más elevada que la luz verde todo horizonte:
++ No está obligado a exhibirla, aunque puede hacerlo.
+- Está obligado a exhibirla.
+- Solo debe exhibirla cuando tenga arrancada.
+- No puede exhibirla, por estar reservada a los mayores.
 E: Regla 26 b) ii): luz de tope a popa y más elevada que la verde todo horizonte; los de menos de 50 m no tienen obligación de exhibirla, aunque pueden.
 
 P: Según la regla 26 b) del COLREG 1972, un buque dedicado a la pesca de arrastre exhibirá dos luces todo horizonte en línea vertical:
@@ -448,14 +448,14 @@ P: Según la regla 29 b) del COLREG 1972, cuando la embarcación del práctico n
 + Las luces y marcas de las embarcaciones de su eslora.
 - Las mismas luces que en servicio, pero sin las de costado.
 - Una luz blanca todo horizonte sobre una luz verde.
-- Únicamente la luz roja todo horizonte del tope.
+- La luz roja todo horizonte del tope.
 E: Regla 29 b): exhibirá las luces y marcas prescritas para las embarcaciones de su misma eslora.
 
-P: Según el Reglamento internacional para prevenir los abordajes, ¿qué buque exhibe una marca consistente en una bola en el lugar más visible de la parte de proa?
-+ Un buque fondeado.
-- Un buque sin gobierno.
-- Un pesquero de arrastre navegando.
-- Un buque de maniobra restringida con arrancada.
+P: Según la regla 30 a) del COLREG 1972, ¿qué marca exhibirá de día un buque fondeado en la parte de proa?
++ Una bola.
+- Dos bolas en línea vertical.
+- Tres bolas en línea vertical.
+- Un cilindro bien visible.
 E: Regla 30 a) i): el buque fondeado exhibe en la parte de proa una luz blanca todo horizonte o una bola.
 
 P: Según la regla 30 c) del COLREG 1972, la utilización de las luces de trabajo o equivalentes para iluminar las cubiertas de un buque fondeado es obligatoria en los buques de eslora:
@@ -629,7 +629,7 @@ E: Anexo I, 2 a) ii): la de popa deberá estar por lo menos a 4,50 metros por en
 P: Según la sección 2 a) i) del anexo I del COLREG 1972, la luz de tope de proa de un buque de propulsión mecánica de 20 m o más irá a una altura sobre el casco no inferior a:
 + 6 metros, o a la manga si es mayor, sin necesidad de pasar de 12 metros.
 - 4 metros, o a la eslora dividida por diez, sin necesidad de pasar de 10 metros.
-- 12 metros en todo caso, cualquiera que sea la manga del buque.
+- 12 metros, cualquiera que sea la manga del buque.
 - La manga del buque, sin necesidad de pasar de 6 metros.
 E: Anexo I, 2 a) i): no inferior a 6 m; si la manga supera 6 m, no inferior a la manga, pero no es necesario que supere 12 m.
 

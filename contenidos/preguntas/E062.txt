@@ -7,7 +7,7 @@ P: Según su artículo 1, el Real Decreto 1661/1982 declara de aplicación los p
 + Todos los buques y embarcaciones mercantes nacionales.
 - Los buques de pasaje nacionales en viajes internacionales.
 - Los buques de carga nacionales de más de 500 TRB.
-- Los buques nacionales de nueva construcción exclusivamente.
+- Los buques nacionales de nueva construcción.
 E: Art. 1: a todos los buques y embarcaciones mercantes nacionales, cualquiera que sea su tamaño y sus tráficos, dentro de las limitaciones que aconsejen sus características y actividades.
 
 P: El Real Decreto 1661/1982, de 25 de junio, sobre aplicación del Convenio SOLAS 1974 a los buques nacionales, derogó:
@@ -119,7 +119,7 @@ P: Según la norma complementaria a la regla I/2 de la Orden de 10 de junio de 1
 + Será considerado buque de pasaje.
 - Será considerado buque de carga de la clase X.
 - Quedará excluido de las normas complementarias.
-- Se clasificará siempre en la clase Q de recreo.
+- Se clasificará en la clase Q de recreo.
 E: Regla I/2.f: buque de pasaje es el que transporta más de 12 pasajeros, pero la norma nacional considera de pasaje al que lleva 12 o menos si no tiene espacios de carga.
 
 P: Según la regla I/2 del Convenio SOLAS recogida en la Orden de 10 de junio de 1983, la «milla» es una longitud igual a:
@@ -188,7 +188,7 @@ E: Clase H: máximo 250 pasajeros, buen tiempo y períodos restringidos, nunca a
 P: Según la clasificación nacional de buques de la Orden de 10 de junio de 1983, la clase I comprende los buques y embarcaciones con un máximo de 50 pasajeros que:
 + Hagan travesías de hasta 6 millas, a no más de 3 de la costa, todo el año.
 - Naveguen con buen tiempo, a no más de 15 millas de un puerto de refugio.
-- Naveguen exclusivamente por puertos, canales y ríos.
+- Naveguen por puertos, canales y ríos.
 - Hagan viajes menores de 70 millas, a no más de 20 de la costa.
 E: Clase I: máximo 50 pasajeros, travesías no mayores de 6 millas, sin alejarse más de 3 millas de la costa, sin restricción en cuanto a época del año.
 
@@ -213,12 +213,12 @@ P: Según la clasificación nacional de buques de la Orden de 10 de junio de 198
 - La J es de pasaje y la K es de recreo con fines comerciales.
 E: Clase J: aguas abrigadas (bahías, radas, rías). Clase K: aguas tranquilas (puertos, canales, ríos).
 
-P: Según la clasificación nacional de buques de la Orden de 10 de junio de 1983, un buque frigorífico dedicado al transporte de pescado congelado de 1600 GT se clasifica en:
-+ Grupo II, clase Z.
-- Grupo III, clase R.
-- Grupo III, clase T.
-- Grupo II, clase X.
-E: Es un buque de carga (no se dedica a la pesca), no tanque y de más de 500: grupo II, clase Z.
+P: Según la clasificación nacional de buques de la Orden de 10 de junio de 1983, a efectos de clasificación un buque frigorífico que transporta pescado congelado se considera:
++ Buque de carga del grupo II.
+- Buque de pesca del grupo III, clase R.
+- Buque de servicio de puerto del grupo III, clase T.
+- Buque del grupo I, por asimilación a la clase más próxima.
+E: El frigorífico no se dedica a la pesca: es un buque de carga (grupo II); su clase dependerá de si es tanque y de su arqueo (Z si no es tanque y tiene 500 TRB o más).
 
 P: Según la clasificación nacional de buques de la Orden de 10 de junio de 1983, un buque tanque de 300 TRB se clasifica en la clase:
 + W.
@@ -279,15 +279,15 @@ E: Nota 2.1: los elementos de salvamento, medios contraincendios y material náu
 P: Según las notas de generalidad de la Orden de 10 de junio de 1983, los casos que no encajen en ninguna de las clases señaladas:
 + Se clasificarán en el grupo y la clase que más se aproximen.
 - Quedarán excluidos de la aplicación de las normas complementarias.
-- Se clasificarán siempre en la clase más exigente del grupo I.
+- Se clasificarán en la clase más exigente del grupo I.
 - Requerirán una clasificación especial por orden ministerial.
 E: Nota 2.5: los casos distintos de los señalados se clasificarán en los grupos y clases que más se les aproximen.
 
-P: Según la Orden de 10 de junio de 1983 sobre normas complementarias del SOLAS 1974, ¿a cuál de los siguientes buques NO le es de aplicación el Convenio, ni lo extiende a ellos el Gobierno español?
-+ Buques de guerra.
-- Buques pesqueros.
-- Buques de madera de construcción primitiva.
-- Buques de carga de menos de 500 TAB.
+P: Según la regla I/3 y su norma complementaria en la Orden de 10 de junio de 1983, ¿a cuál de estos buques, excluidos del SOLAS salvo disposición expresa, SÍ extiende el Gobierno español la aplicación del Convenio?
++ Buques de madera de construcción primitiva.
+- Buques de guerra.
+- Buques de transporte de tropas.
+- A ninguno: solo a los de viajes internacionales.
 E: Regla I/3: el SOLAS excluye guerra y tropas, carga < 500 TAB, sin propulsión, madera primitiva, yates no comerciales y pesqueros; España lo extiende a todos salvo los del apartado i) (guerra y tropas).
 
 P: Según la regla I/3 del Convenio SOLAS recogida en la Orden de 10 de junio de 1983, salvo disposición expresa, las reglas NO se aplican a los buques de carga de arqueo bruto inferior a:
@@ -360,12 +360,12 @@ P: Según la norma complementaria a la regla I/12 de la Orden de 10 de junio de 
 - Certificado de Exención de la regla I/4.
 E: Norma a la regla I/12: Certificado de Reconocimiento de Material Náutico, con el equipo de navegación, las ayudas electrónicas y las fechas de los certificados de garantía de los compases.
 
-P: Según la regla I/14 y su norma complementaria en la Orden de 10 de junio de 1983, ¿cuál es el plazo máximo de validez de un Certificado Nacional de Seguridad para embarcaciones menores de 16 metros de eslora de un buque del grupo III, clase S?
-+ 2 años.
-- 1 año.
-- 3 años.
-- 5 años.
-E: Regla I/14: dos años para las embarcaciones menores de 16 m que no son de pasaje; un año si son de pasaje.
+P: Según la regla I/14 y su norma complementaria en la Orden de 10 de junio de 1983, ¿cuál de los siguientes certificados tiene una validez de dos años?
++ Seguridad para embarcaciones menores de 16 m que no son de pasaje.
+- Seguridad para embarcaciones menores de 16 m de pasaje.
+- Seguridad de construcción para buque de carga.
+- Seguridad radiotelefónica de buque de carga.
+E: Regla I/14: dos años para el equipo de buque de carga y para las embarcaciones menores de 16 m que no son de pasaje; un año para las de pasaje y la radiotelefónica; cinco años para la construcción de buque de carga.
 
 P: Según la regla I/14 y su norma complementaria en la Orden de 10 de junio de 1983, el Certificado de Seguridad para Buque de Pasaje tiene una validez de:
 + Un año.
