@@ -1,5 +1,5 @@
 # E075 · Convenio MARPOL. Anexo I. Reglas para prevenir la contaminación por hidrocarburos
-# Fuentes: Anexo I revisado, MEPC.117(52) (BOE-A-2007-2951); regla 12A, MEPC.141(54) (BOE-A-2008-4788); capítulo 8, MEPC.186(59) (BOE-A-2011-2539); regla 12, MEPC.187(59) (BOE-A-2011-2540); regla 43A, MEPC.329(76) (índice de resoluciones de la OMI).
+# Fuentes: Anexo I revisado, MEPC.117(52) (BOE-A-2007-2951); regla 12A, MEPC.141(54) (BOE-A-2008-4788); capítulo 8, MEPC.186(59) (BOE-A-2011-2539); regla 12, MEPC.187(59) (BOE-A-2011-2540); regla 1.11.10, MEPC.154(55); regla 43A, MEPC.329(76) (índice de resoluciones de la OMI).
 # Estilo examen: se cita la norma y la regla en el enunciado y las opciones tienen longitud parecida.
 # Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: capacidad máxima de los tanques de combustible (2017 y 2018), ámbito del trasbordo entre petroleros (2017), descargas desde los espacios de máquinas (2020 y 2025), acceso a programas de estabilidad en tierra (2020), eliminación de fangos (2021), doble fondo de la cámara de bombas (2021), buques de menos de 400 (2022), plan de emergencia (2022), reconocimientos (2024) y zona especial (2026).
 
@@ -22,7 +22,7 @@ P: Según la regla 1.11 del Anexo I del MARPOL, ¿cuál de las siguientes es una
 - El mar Caspio y sus accesos fluviales.
 - El mar de Barents al norte del paralelo 70° N.
 - La zona del Caribe y el golfo de México.
-E: Regla 1.11 del Anexo I: Mediterráneo, Báltico, mar Negro, mar Rojo, zona de los Golfos, golfo de Adén, Antártico, aguas noroccidentales de Europa y zona de Omán del mar Arábigo.
+E: Regla 1.11 del Anexo I: Mediterráneo, Báltico, mar Negro, mar Rojo, zona de los Golfos, golfo de Adén, Antártico, aguas noroccidentales de Europa, zona de Omán del mar Arábigo y aguas meridionales de Sudáfrica (MEPC.154(55), en vigor el 1-3-2008).
 
 P: Según la regla 1.11 del Anexo I del MARPOL, a efectos de ese Anexo la zona del Antártico es la extensión de mar situada:
 + Al sur del paralelo 60° S.
@@ -576,3 +576,10 @@ P: Según la Resolución MEPC.117(52), el Anexo I revisado del MARPOL entró en 
 - 19-5-2005.
 - 1-8-2007.
 E: MEPC.117(52) (BOE-A-2007-2951). El 1 de agosto de 2007 es la entrada en vigor de la regla 12A (MEPC.141(54)).
+
+P: Según la regla 1.11.10 del Anexo I del MARPOL, añadida por la Resolución MEPC.154(55), tienen la consideración de zona especial:
++ Las aguas meridionales de Sudáfrica.
+- Las aguas occidentales de Australia.
+- Las aguas septentrionales de Noruega.
+- Las aguas orientales del Canadá.
+E: La MEPC.154(55) añadió el apartado .10 a la regla 1.11 del Anexo I revisado: aguas meridionales de Sudáfrica, delimitadas por coordenadas. En vigor el 1-3-2008.
