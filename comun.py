@@ -228,7 +228,7 @@ def aplicar_estilos():
         }}
         .tarjeta .cifra {{ font-size: 2rem; font-weight: 700; color: #0b2e59; line-height: 1.1; }}
         .tarjeta .etq {{ font-size: .85rem; color: #475569; }}
-        .epigrafe {{ color: #475569; font-size: .95rem; border-left: 3px solid #0b2e59; padding-left: .8rem; margin: .3rem 0 1rem; }}
+        .epigrafe {{ color: #475569; font-size: .95rem; border-left: 3px solid #b8892d; padding-left: .8rem; margin: .3rem 0 1rem; }}
         .nuevo {{ background: #dc2626; color: white; border-radius: 6px; padding: 1px 7px; font-size: .75rem; font-weight: 700; }}
         @media (max-width: 640px) {{
             .block-container {{ padding-left: .8rem; padding-right: .8rem; padding-top: 3.5rem; }}
