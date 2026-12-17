@@ -18,7 +18,8 @@ from motor_test import renderizar_test
 from preparador import boton_leido, renderizar_preparador
 from progreso import cargar_fallos, cargar_historial, renderizar_panel_progreso, usuario_id
 from sorteo import renderizar_sorteo_bolas
-from usuarios import renderizar_acceso_lateral
+from analiticas import pagina_analiticas
+from usuarios import es_admin, renderizar_acceso_lateral
 
 st.set_page_config(page_title="Marina Civil 2027 · Preparación", page_icon="⚓", layout="wide")
 aplicar_estilos()
@@ -470,6 +471,7 @@ PAGINAS = {
     "ingles": st.Page(pagina_ingles, title="Inglés", icon=":material/translate:", url_path="ingles"),
     "supuestos": st.Page(pagina_supuestos, title="Supuesto práctico", icon=":material/engineering:", url_path="supuestos"),
     "progreso": st.Page(renderizar_panel_progreso, title="Mi progreso", icon=":material/monitoring:", url_path="progreso"),
+    "analiticas": st.Page(pagina_analiticas, title="Analíticas", icon=":material/query_stats:", url_path="analiticas"),
 }
 
 hay_audios = any(archivos_carpeta(t, "audios") for t in BLOQUES)
@@ -485,6 +487,8 @@ menu = {
     + ([PAGINAS["supuestos"]] if hay_supuestos else []),
     "Tu cuenta": [PAGINAS["progreso"]],
 }
+if es_admin():
+    menu["Administración"] = [PAGINAS["analiticas"]]
 navegacion = st.navigation(menu)
 
 with st.sidebar:

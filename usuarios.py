@@ -10,6 +10,7 @@ import hmac
 import secrets
 import string
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 import streamlit as st
 
@@ -92,9 +93,22 @@ def autenticar_usuario(identificador: str, clave: str):
                     us[uid]["hash"] = hash_clave(clave)
                 return us
             almacen.actualizar_json(RUTA_USUARIOS, migrar, f"Migrar clave de {user_id}", {})
+        _registrar_acceso(user_id)
         # El rol de administrador solo se concede desde los secretos.
         return {"usuario": user_id, "nombre": info.get("nombre", user_id), "email": info.get("email", ""), "rol": "opositor"}
     return None
+
+
+def _registrar_acceso(user_id):
+    """Guarda fecha del último acceso y número de accesos (para las analíticas del administrador)."""
+    ahora = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d/%m/%Y %H:%M")
+
+    def marcar(us, uid=user_id):
+        if uid in us:
+            us[uid]["ultimo_acceso"] = ahora
+            us[uid]["accesos"] = int(us[uid].get("accesos", 0)) + 1
+        return us
+    almacen.actualizar_json(RUTA_USUARIOS, marcar, "Acceso de usuario", {})
 
 
 # ---------------------------------------------------------------- UI barra lateral
