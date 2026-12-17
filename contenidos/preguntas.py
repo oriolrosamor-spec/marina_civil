@@ -17,10 +17,11 @@ se reparte por igual entre A, B, C y D.
 Uso:  python3 contenidos/preguntas.py C002 C003   |   python3 contenidos/preguntas.py todos
       python3 contenidos/preguntas.py --revisar C002   (solo informa del sesgo de longitud)
 
-Control de calidad: la respuesta correcta no debe delatarse por ser la más larga.
-Por azar lo sería en torno al 25 % de las preguntas; se avisa por encima del 35 %
-y se listan las preguntas en que la correcta supera en más de un 30 % al distractor
-más largo.
+Control de calidad: la respuesta correcta no debe delatarse por su longitud.
+Por azar sería la más larga (y la más corta) en torno al 25 % de las preguntas.
+Se avisa si es la más larga en más del 35 % o la más corta (estrictamente) en menos
+del 15 %, y se listan las preguntas en que la correcta supera en más de un 30 % al
+distractor más largo.
 """
 
 import csv
@@ -66,6 +67,7 @@ def leer(ruta):
 
 
 UMBRAL_SESGO = 0.35   # proporción máxima tolerada de preguntas con la correcta como opción más larga
+UMBRAL_CORTA = 0.15   # proporción mínima de preguntas con la correcta como opción estrictamente más corta
 UMBRAL_RATIO = 1.30   # la correcta no debe superar en más de un 30 % al distractor más largo
 
 
@@ -78,10 +80,17 @@ def sesgo(preguntas, codigo, detalle=True):
             larga += 1
         if len(q["ok"]) > UMBRAL_RATIO * mayor:
             claras.append(q)
+    corta = sum(1 for q in preguntas if len(q["ok"]) < min(len(m) for m in q["mal"]))
     prop = larga / len(preguntas) if preguntas else 0
-    aviso = "  ⚠ SESGO" if prop > UMBRAL_SESGO else "  ✓"
+    prop_c = corta / len(preguntas) if preguntas else 0
+    fallos = []
+    if prop > UMBRAL_SESGO or claras:
+        fallos.append("más larga")
+    if preguntas and prop_c < UMBRAL_CORTA:
+        fallos.append("casi nunca la más corta")
+    aviso = f"  ⚠ SESGO ({', '.join(fallos)})" if fallos else "  ✓"
     print(f"{codigo}: la correcta es la más larga en {larga}/{len(preguntas)} ({prop:.0%}); "
-          f"claramente más larga en {len(claras)}{aviso}")
+          f"la más corta en {corta} ({prop_c:.0%}); claramente más larga en {len(claras)}{aviso}")
     if detalle:
         for q in claras:
             print(f"   l.{q['linea']}: {q['p'][:90]}")
