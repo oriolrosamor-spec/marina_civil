@@ -4,7 +4,7 @@
 
 P: ¿Qué artículo de la Constitución Española establece que nadie podrá ser privado de sus bienes sino por causa justificada de utilidad pública o interés social?
 + El artículo 33.3
-- El artículo 24.1
+- El artículo 149.1
 - El artículo 106.2
 - El artículo 128.2
 E: Art. 33.3 CE: privación solo por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con las leyes.
@@ -48,7 +48,7 @@ P: De acuerdo con el artículo 2.3 de la Ley de Expropiación Forzosa, ¿quién 
 + Cualquier persona que cumpla la ley especial
 - Solo las entidades públicas empresariales del Estado
 - Solo los concesionarios de servicios públicos locales
-- Únicamente los Municipios y las Diputaciones
+- Únicamente los Municipios y las Diputaciones provinciales
 E: Art. 2.3 LEF: cualquier persona natural o jurídica.
 
 P: De acuerdo con el artículo 9 de la Ley de Expropiación Forzosa, ¿cuál es el requisito indispensable previo a la expropiación?
@@ -90,7 +90,7 @@ P: De acuerdo con el artículo 18.2 de la Ley de Expropiación Forzosa, en las e
 + En el BOE, el boletín provincial y un diario provincial
 - Únicamente en el tablón de anuncios del Ayuntamiento afectado
 - Únicamente en el Boletín Oficial del Estado, sin más difusión
-- En el Diario Oficial de la Unión Europea y en el BOE
+- En el Diario Oficial de la Unión Europea y también en el BOE
 E: Art. 18.2 LEF: en uno de los diarios de mayor circulación de la provincia, comunicándose además a los Ayuntamientos.
 
 P: De acuerdo con el artículo 19.1 de la Ley de Expropiación Forzosa, ¿quién puede alegar en la información pública sobre la necesidad de ocupación?
@@ -151,7 +151,7 @@ E: Art. 24 LEF: si no se llega a acuerdo, se sigue el procedimiento de los artí
 
 P: De acuerdo con el artículo 26 de la Ley de Expropiación Forzosa, ¿cómo se tramita la determinación del justiprecio?
 + En pieza separada por cada propietario o bien
-- En un expediente único para todos los bienes
+- En un expediente único para todos los bienes afectados
 - En la vía judicial civil ante el juez del lugar
 - Ante el Consejo de Estado en Comisión Permanente
 E: Art. 26 LEF.
@@ -174,7 +174,7 @@ P: De acuerdo con el artículo 30.1 de la Ley de Expropiación Forzosa, si la Ad
 + El justiprecio queda fijado y se procede al pago
 - El expediente pasa al Jurado para ratificarlo
 - Se abre un nuevo trámite de información pública
-- El propietario tiene diez días para retractarse
+- El propietario tiene diez días hábiles para retractarse
 E: Art. 30.1 LEF: se entiende determinado definitivamente el justo precio.
 
 P: De acuerdo con el artículo 30.2 de la Ley de Expropiación Forzosa, si la Administración rechaza la hoja del propietario y notifica la suya, ¿qué plazo tiene este para aceptarla o rechazarla?
@@ -215,7 +215,7 @@ E: Art. 32.1.d) LEF: Notario de libre designación por el Decano del Colegio Not
 P: De acuerdo con el artículo 32.1.c) de la Ley de Expropiación Forzosa, cuando se expropia propiedad rústica, ¿qué entidad aporta un vocal al Jurado?
 + La Cámara Agraria Provincial
 - La Cámara de la Propiedad Urbana
-- El Colegio de Registradores
+- El Colegio de Registradores de la Propiedad
 - La Confederación Hidrográfica
 E: Art. 32.1.c) LEF.
 
@@ -228,7 +228,7 @@ E: Art. 33.1 LEF: en primera, todos; en segunda, Presidente y dos Vocales, uno d
 
 P: De acuerdo con el artículo 33.2 de la Ley de Expropiación Forzosa, ¿cómo adopta sus acuerdos el Jurado?
 + Por mayoría de votos
-- Por unanimidad
+- Por unanimidad de sus miembros
 - Por mayoría de dos tercios
 - Por decisión del Presidente
 E: Art. 33.2 LEF.
@@ -242,14 +242,14 @@ E: Art. 34 LEF.
 
 P: De acuerdo con el artículo 35.2 de la Ley de Expropiación Forzosa, ¿qué recurso procede contra la resolución del Jurado?
 + El contencioso-administrativo
-- El de alzada ante Hacienda
+- El de alzada ante el Ministerio de Hacienda
 - El de casación ante el Supremo
 - Ninguno; es firme e inatacable
 E: Art. 35.2 LEF: la resolución ultima la vía gubernativa. Hoy cabe también, potestativamente, reposición (Ley 39/2015).
 
 P: De acuerdo con el artículo 35.1 de la Ley de Expropiación Forzosa, ¿qué requisito formal debe cumplir la resolución del Jurado?
 + Ser motivada, razonando los criterios de valoración
-- Estar firmada también por el propietario expropiado
+- Estar firmada también por el propietario expropiado y el beneficiario
 - Publicarse en el Boletín Oficial del Estado en todo caso
 - Ser ratificada por el Consejo de Estado antes de notificarse
 E: Art. 35.1 LEF.
@@ -286,7 +286,7 @@ P: De acuerdo con el artículo 50.1 de la Ley de Expropiación Forzosa, ¿qué s
 + Se consigna en la Caja General de Depósitos
 - Se archiva el expediente sin más trámite
 - Se entrega el importe al beneficiario
-- Se reduce el precio en un cinco por ciento
+- Se reduce el precio en un cinco por ciento de su importe
 E: Art. 50.1 LEF: a disposición de la autoridad o Tribunal competente.
 
 P: De acuerdo con el artículo 50.2 de la Ley de Expropiación Forzosa, aunque exista litigio, ¿qué puede exigir el expropiado?
@@ -396,7 +396,7 @@ E: Art. 54.3 LEF: desde la notificación de la Administración.
 
 P: De acuerdo con el artículo 108 de la Ley de Expropiación Forzosa, ¿para qué permite la ley la ocupación temporal de terrenos?
 + Para estudios u operaciones facultativas de corta duración
-- Para su venta posterior a terceros interesados en ellos
+- Para su venta posterior a terceros que estén interesados en ellos
 - Para fines privados del beneficiario, sin ninguna limitación
 - Para que la Administración los explote como fincas agrícolas
 E: Art. 108 LEF, entre otros casos tasados.

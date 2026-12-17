@@ -27,14 +27,14 @@ P: De acuerdo con el artículo 134.4 de la Constitución Española, ¿qué suced
 + Se prorrogan automáticamente los del ejercicio anterior
 - La Administración no puede realizar ningún tipo de gasto
 - Se aplica un presupuesto provisional aprobado por decreto
-- Se disuelven las Cortes y se convocan nuevas elecciones
+- Se disuelven las Cortes y se convocan nuevas elecciones generales
 E: Art. 134.4 CE y art. 38.1 LGP: se prorrogan los presupuestos iniciales del ejercicio anterior hasta la aprobación de los nuevos.
 
 P: De acuerdo con el artículo 38.2 de la Ley 47/2003, General Presupuestaria, ¿qué créditos no se prorrogan?
 + Los de programas que terminen en ese ejercicio
 - Los créditos destinados a gastos de personal
 - Los créditos destinados a la deuda pública
-- Los de pensiones de Clases Pasivas del Estado
+- Los créditos de pensiones de Clases Pasivas del Estado
 E: Art. 38.2 LGP: ni los de obligaciones que se extingan en él.
 
 P: De acuerdo con el artículo 134.7 de la Constitución Española, ¿puede la Ley de Presupuestos crear tributos?
@@ -46,7 +46,7 @@ E: Art. 134.7 CE: cuando una ley tributaria sustantiva así lo prevea.
 
 P: De acuerdo con el artículo 134.6 de la Constitución Española, ¿qué requiere una enmienda que aumente los créditos o disminuya los ingresos?
 + La conformidad del Gobierno
-- Una mayoría de tres quintos
+- Una mayoría de tres quintos de la Cámara
 - Un informe del Tribunal de Cuentas
 - La aprobación previa del Senado
 E: Art. 134.6 CE: toda proposición o enmienda en ese sentido.
@@ -138,7 +138,7 @@ E: Art. 40.1.a) LGP: los asignados a los distintos centros gestores.
 P: De acuerdo con el artículo 40.1.c) de la Ley 47/2003, General Presupuestaria, ¿qué agrupa la clasificación económica?
 + Los créditos por capítulos
 - Los créditos por ministerios
-- Los créditos por objetivos
+- Los créditos por objetivos y metas
 - Los créditos por territorios
 E: Art. 40.1.c) LGP: separando operaciones corrientes, de capital, financieras y el Fondo de Contingencia.
 
@@ -242,7 +242,7 @@ E: Art. 52.1.a) LGP: tampoco desde operaciones financieras al resto.
 
 P: De acuerdo con los artículos 52.1.b) y 61 de la Ley 47/2003, General Presupuestaria, ¿caben transferencias entre distintas secciones?
 + No, salvo excepciones legales
-- Sí, libremente y sin límites
+- Sí, libremente y sin ningún tipo de límite
 - Sí, con autorización de cualquier Ministro
 - Solo durante el mes de diciembre
 E: Salvo, por ejemplo, contratación centralizada o reorganizaciones administrativas autorizadas por el Gobierno.
@@ -272,7 +272,7 @@ P: De acuerdo con el artículo 55.1 de la Ley 47/2003, General Presupuestaria, �
 + Un suplemento de crédito
 - Un crédito extraordinario
 - Una transferencia entre secciones
-- Un anticipo de caja fija
+- Un anticipo de caja fija a justificar
 E: Art. 55.1 LGP.
 
 P: De acuerdo con el artículo 55.1.a) de la Ley 47/2003, General Presupuestaria, ¿cómo se financian los créditos extraordinarios y suplementos en operaciones no financieras?
@@ -298,7 +298,7 @@ E: Art. 73.1 LGP: aprobación, compromiso, reconocimiento de la obligación, ord
 
 P: De acuerdo con el artículo 73.2 de la Ley 47/2003, General Presupuestaria, ¿qué acto autoriza un gasto por cuantía cierta o aproximada, reservando crédito?
 + La aprobación
-- El compromiso
+- El compromiso de gasto
 - El reconocimiento
 - El pago material
 E: Art. 73.2 LGP: inicia el procedimiento de ejecución del gasto.

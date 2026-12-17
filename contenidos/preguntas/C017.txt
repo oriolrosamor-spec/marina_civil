@@ -6,7 +6,7 @@ P: ¿Qué artículo de la Constitución Española consagra la igualdad ante la l
 + El artículo 14
 - El artículo 9.2
 - El artículo 1.1
-- El artículo 49
+- El artículo 49.1
 E: Art. 14 CE: igualdad formal.
 
 P: ¿Qué artículo de la Constitución Española obliga a los poderes públicos a promover la igualdad real y efectiva?
@@ -103,7 +103,7 @@ E: Art. 52 LOIEMH.
 P: De acuerdo con el artículo 45.2 de la Ley Orgánica 3/2007, ¿qué empresas están obligadas a elaborar un plan de igualdad?
 + Las de cincuenta o más trabajadores
 - Las de más de doscientos cincuenta trabajadores
-- Todas las empresas, sin excepción
+- Todas las empresas, sin ninguna excepción
 - Solo las empresas del sector público
 E: Art. 45.2 LOIEMH.
 
@@ -180,7 +180,7 @@ E: Art. 2.1 Ley 15/2022: con independencia de nacionalidad, edad o residencia le
 P: De acuerdo con el artículo 6.3.a) de la Ley 15/2022, ¿qué es la discriminación múltiple?
 + La sufrida por dos o más causas
 - La sufrida por varias personas a la vez
-- La que se repite en el tiempo
+- La que se repite de forma reiterada en el tiempo
 - La causada por varias Administraciones
 E: Art. 6.3.a) Ley 15/2022: simultánea o consecutivamente.
 
@@ -223,12 +223,12 @@ P: ¿Qué ley de 2023 regula la igualdad real y efectiva de las personas trans y
 + La Ley 4/2023
 - La Ley 15/2022
 - La Ley Orgánica 2/2024
-- La Ley 8/2021
+- La Ley 8/2021, de 2 de junio
 E: Ley 4/2023, de 28 de febrero.
 
 P: ¿Qué tratado internacional inspira el modelo social de la discapacidad, ratificado por España en 2007?
 + La Convención de la ONU de 2006
-- La Carta Social Europea de 1961
+- La Carta Social Europea de Turín de 1961
 - El Convenio Europeo de Derechos Humanos
 - La Declaración de Filadelfia de 1944
 E: Convención de Naciones Unidas sobre los Derechos de las Personas con Discapacidad: modelo social y de derechos humanos.
@@ -286,7 +286,7 @@ P: ¿Qué ley de 2021 sustituyó la incapacitación judicial por un sistema de a
 + La Ley 8/2021
 - La Ley 15/2022
 - La Ley 39/2006
-- La Ley 4/2023
+- La Ley 4/2023, de 28 de febrero
 E: Ley 8/2021, de 2 de junio: apoyo en el ejercicio de su capacidad jurídica.
 
 P: ¿Qué ley regula la promoción de la autonomía personal y la atención a las personas en situación de dependencia?
@@ -321,7 +321,7 @@ P: De acuerdo con el artículo 26.1.a) de la Ley 39/2006, ¿qué grado correspon
 + Grado I
 - Grado II
 - Grado III
-- Grado 0
+- Grado cero
 E: Art. 26.1.a) Ley 39/2006: ayuda para varias actividades al menos una vez al día.
 
 P: De acuerdo con el artículo 26.1.b) de la Ley 39/2006, ¿qué grado corresponde a la dependencia severa?
@@ -347,7 +347,7 @@ E: Art. 14.1 Ley 39/2006.
 
 P: De acuerdo con el artículo 27.1 de la Ley 39/2006, ¿quién determina los órganos de valoración de la dependencia?
 + Las comunidades autónomas
-- El Ministerio de Hacienda
+- El Ministerio de Hacienda del Estado
 - Los Ayuntamientos, en exclusiva
 - El Instituto de Mayores estatal
 E: Art. 27.1 Ley 39/2006: emiten dictamen sobre el grado.
@@ -355,7 +355,7 @@ E: Art. 27.1 Ley 39/2006: emiten dictamen sobre el grado.
 P: De acuerdo con el artículo 14.2 de la Ley 39/2006, ¿qué enfoque deben tener las prestaciones de dependencia?
 + Comunitario y centrado en la persona
 - Exclusivamente institucional y residencial
-- Centrado en el menor coste posible
+- Centrado en lograr el menor coste posible
 - Decidido sin participación del afectado
 E: Art. 14.2 Ley 39/2006: con enfoque de derechos, acorde a la voluntad y preferencias de la persona.
 

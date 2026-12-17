@@ -340,7 +340,7 @@ E: Art. 34.2 LCSP: directamente vinculadas y con relaciones de complementariedad
 
 P: De acuerdo con el artículo 25.1.a) de la Ley 9/2017, ¿qué carácter tienen los contratos típicos celebrados por una Administración Pública?
 + Administrativo, con excepciones
-- Privado, en todo caso
+- Privado, en todo caso y sin excepción
 - Laboral, por su objeto
 - Mixto, según la fase
 E: Art. 25.1.a) LCSP: salvo excepciones como los servicios financieros, la creación artística o la suscripción a revistas y bases de datos.
