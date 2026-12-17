@@ -351,5 +351,11 @@
   {"titulo": "Real Decreto 877/2011, organizaciones de inspección y reconocimiento de buques (texto consolidado)", "boe": "BOE-A-2011-10972", "alcance": "Artículos 1 a 14, disposiciones adicionales y anexo (elementos de la resolución de autorización)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10972"},
   {"titulo": "Real Decreto 927/2020, amplía las funciones de las organizaciones autorizadas", "boe": "BOE-A-2020-13021", "alcance": "Artículo primero: modificación del RD 877/2011", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-13021"},
   {"titulo": "Resolución MSC.349(92), Código para las organizaciones reconocidas (Código OR), texto oficial en inglés", "boe": "", "alcance": "Partes 1 a 3 y apéndices", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.349%2892%29.pdf"}
+ ],
+ "E054": [
+  {"titulo": "Real Decreto 1737/2010, Reglamento de inspecciones de buques extranjeros en puertos españoles (texto consolidado)", "boe": "BOE-A-2010-20055", "alcance": "Artículos 1 a 29 y anexos I a XVII", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-20055"},
+  {"titulo": "Reglamento (UE) 428/2010, inspecciones ampliadas de buques", "boe": "DOUE-L-2010-80872", "alcance": "Artículos 1 y 2 y anexo (aspectos por tipo de buque)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2010-80872"},
+  {"titulo": "Directiva (UE) 2024/3099, modifica la Directiva 2009/16/CE (pendiente de incorporación)", "boe": "DOUE-L-2024-81846", "alcance": "Artículo 1 y transposición (6-7-2027)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81846"},
+  {"titulo": "Resolución A.1206(34), Procedimientos para la supervisión por el Estado rector del puerto, 2025 (texto oficial OMI en inglés)", "boe": "", "alcance": "Capítulos 1 a 5 y apéndices; revoca la A.1185(33)", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1206%2834%29.pdf"}
  ]
 }

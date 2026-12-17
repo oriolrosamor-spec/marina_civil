@@ -1,0 +1,473 @@
+# E054 · Inspección de buques extranjeros en puertos españoles (RD 1737/2010), inspecciones ampliadas (Reglamento (UE) 428/2010) y Procedimientos de supervisión por el Estado rector del puerto 2025 (A.1206(34))
+# Fuentes: Real Decreto 1737/2010, texto consolidado (BOE-A-2010-20055); Reglamento (UE) 428/2010 (DOUE-L-2010-80872); Resolución A.1206(34) de la OMI (texto oficial en inglés); Directiva (UE) 2024/3099 (DOUE-L-2024-81846).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: intervalos según el perfil de riesgo (2017), pabellón no parte en un convenio (2018 y 2021), factores prioritarios (2020 y 2022), buques de Estado con fines comerciales (2024) y margen del compromiso de inspección (2025).
+
+P: El Real Decreto 1737/2010, por el que se aprueba el Reglamento de inspecciones de buques extranjeros en puertos españoles, incorpora:
++ La Directiva 2009/16/CE.
+- La Directiva (UE) 2017/2110.
+- La Directiva 2009/21/CE.
+- La Directiva 2014/90/UE.
+E: RD 1737/2010, disposición final segunda (control de los buques por el Estado rector del puerto).
+
+P: Según su disposición final cuarta, el Real Decreto 1737/2010 entró en vigor:
++ El 1 de enero de 2011.
+- El 24 de diciembre de 2010.
+- El 1 de julio de 2011.
+- El 1 de enero de 2012.
+E: RD 1737/2010, disposición final cuarta. Derogó el RD 91/2003.
+
+P: Conforme al artículo 2 del Reglamento aprobado por el Real Decreto 1737/2010, a efectos del Reglamento se entiende por «buque»:
++ Todo navío sujeto a algún Convenio que enarbole pabellón distinto del español.
+- Todo navío de navegación marítima, sea cual sea su pabellón, incluidos los de pabellón español.
+- Solo los buques de arqueo bruto igual o superior a 500 que enarbolen pabellón no comunitario.
+- Todo buque mercante de pabellón no comunitario que realice viajes internacionales de carga.
+E: RD 1737/2010, Reglamento, artículo 2.5.
+
+P: Según el artículo 2 del Reglamento de inspecciones de buques extranjeros (RD 1737/2010), el «horario nocturno» es el periodo comprendido entre:
++ Las siete de la tarde y las siete de la mañana.
+- Las ocho de la tarde y las seis de la mañana.
+- Las diez de la noche y las seis de la mañana.
+- La puesta y la salida del sol en el puerto.
+E: RD 1737/2010, Reglamento, artículo 2.10.
+
+P: Conforme al artículo 2 del Reglamento aprobado por el Real Decreto 1737/2010, la «inspección ampliada» es la regulada en su artículo 14, que comprende como mínimo los elementos relacionados en:
++ El anexo VII.
+- El anexo IV.
+- El anexo V.
+- El anexo X.
+E: RD 1737/2010, Reglamento, artículo 2.13. El anexo IV es la lista de certificados; el V, la de motivos fundados; el X, los criterios de inmovilización.
+
+P: Según el artículo 2 del Reglamento de inspecciones de buques extranjeros (RD 1737/2010), la prohibición oficial de que un buque continúe una operación por deficiencias que la hacen peligrosa se denomina:
++ Detención de una operación.
+- Inmovilización del buque.
+- Denegación de acceso.
+- Suspensión de la inspección.
+E: RD 1737/2010, Reglamento, artículo 2.17. La inmovilización (2.15) es la prohibición de que el buque se haga a la mar.
+
+P: Conforme al artículo 2 del Reglamento aprobado por el Real Decreto 1737/2010, la autoridad competente es:
++ El Ministerio, a través de la DGMM y las Capitanías.
+- Puertos del Estado, a través de las Autoridades Portuarias.
+- La Delegación del Gobierno en cada comunidad autónoma.
+- La Sociedad de Salvamento y Seguridad Marítima.
+E: RD 1737/2010, Reglamento, artículos 2.9 y 4.
+
+P: Según el artículo 3 del Reglamento aprobado por el Real Decreto 1737/2010, este se aplica a todo buque que haga escala en un puerto o fondeadero:
++ Para una interfaz buque/puerto, y a su tripulación.
+- Para cargar mercancías peligrosas, excluida su tripulación.
+- Durante más de 24 horas, sea cual sea la operación que realice.
+- Procedente de un puerto situado fuera de la Unión Europea.
+E: RD 1737/2010, Reglamento, artículo 3.1. También se consideran las inspecciones en aguas marítimas españolas no portuarias.
+
+P: Conforme al artículo 3 del Reglamento aprobado por el Real Decreto 1737/2010, el buque que enarbole el pabellón de un Estado que no sea parte en un convenio:
++ No recibirá trato más favorable y será objeto de una inspección más detallada.
+- Quedará exento de inspección respecto de ese convenio por no estar obligado a cumplirlo.
+- Será objeto solo de una inspección inicial, limitada a sus certificados nacionales.
+- Recibirá una notificación de denegación de acceso a todos los puertos de la Unión Europea.
+E: RD 1737/2010, Reglamento, artículo 3.4. Cuestión de 2018 y 2021.
+
+P: Según el artículo 3 del Reglamento aprobado por el Real Decreto 1737/2010, en el caso de buques con arqueo bruto inferior a 500, cuando no exista convenio aplicable se tomarán como pauta:
++ El anexo 1 del Memorando de París.
+- Las reglas del Convenio SOLAS 74.
+- Las normas del Estado de abanderamiento.
+- Los criterios del anexo X del Reglamento.
+E: RD 1737/2010, Reglamento, artículo 3.3.
+
+P: Conforme al artículo 3 del Reglamento aprobado por el Real Decreto 1737/2010, NO están excluidos de su ámbito de aplicación:
++ Los buques de titularidad estatal utilizados con fines comerciales.
+- Los buques pesqueros.
+- Los buques de guerra y las embarcaciones auxiliares.
+- Las embarcaciones de recreo no dedicadas al comercio.
+E: RD 1737/2010, Reglamento, artículo 3.5: solo se excluyen los buques de Estado utilizados con fines no comerciales. Cuestión de 2024.
+
+P: Según el artículo 3 del Reglamento aprobado por el Real Decreto 1737/2010, quedan excluidos de su ámbito de aplicación:
++ Los buques pesqueros.
+- Los buques de pasaje de transbordo rodado.
+- Los buques tanque de menos de 500 GT.
+- Las naves de pasaje de gran velocidad.
+E: RD 1737/2010, Reglamento, artículo 3.5.
+
+P: Conforme al artículo 5 del Reglamento aprobado por el Real Decreto 1737/2010, para cumplir su compromiso anual de inspección el Ministerio inspeccionará:
++ Todos los buques con prioridad I que hagan escala en España.
+- Todos los buques con prioridad II que hagan escala en puertos y fondeaderos españoles.
+- Un buque de cada cuatro de los que hagan escala, elegido por sorteo en la base de datos.
+- Todos los buques que hagan escala, sea cual sea su prioridad y su perfil de riesgo.
+E: RD 1737/2010, Reglamento, artículo 5.2.a). Además, un número total de inspecciones de prioridad I y II no inferior a su cuota en la zona del MA de París.
+
+P: Según el artículo 6 del Reglamento aprobado por el Real Decreto 1737/2010, se considera que el Ministerio cumple su compromiso aunque no inspeccione:
++ Hasta el 5 % de los buques de riesgo alto con prioridad I, o el 10 % de los demás con prioridad I.
+- Hasta el 10 % de los buques de riesgo alto con prioridad I, o el 5 % de los demás con prioridad I.
+- Hasta el 15 % de todos los buques con prioridad I, sea cual sea su perfil de riesgo.
+- Hasta el 30 % de los buques con prioridad II, siempre que inspeccione todos los de prioridad I.
+E: RD 1737/2010, Reglamento, artículo 6.1. Cuestión de 2025.
+
+P: Conforme al artículo 7 del Reglamento aprobado por el Real Decreto 1737/2010, si las escalas de buques con prioridad I o II son inferiores a la cuota de inspección, el Ministerio cumple si inspecciona todos los de prioridad I y, como mínimo, de los de prioridad II:
++ El 85 %.
+- El 70 %.
+- El 50 %.
+- El 95 %.
+E: RD 1737/2010, Reglamento, artículo 7.2. Si las escalas de prioridad I superan la cuota, las no realizadas no pueden superar el 30 % (artículo 7.1).
+
+P: Según el artículo 8 del Reglamento aprobado por el Real Decreto 1737/2010, la inspección de un buque con prioridad I puede aplazarse a su siguiente escala en otro puerto español siempre que el aplazamiento no exceda de:
++ 15 días.
+- 30 días.
+- 7 días.
+- 72 horas.
+E: RD 1737/2010, Reglamento, artículo 8.1.a), y que entretanto no haga escala en otros puertos de la UE o del MA de París.
+
+P: Conforme al artículo 8 del Reglamento aprobado por el Real Decreto 1737/2010, la inspección no realizada de un buque con prioridad I por motivos operativos no se computa como incumplida si:
++ El buque hace escala en el puerto únicamente en horario nocturno.
+- El buque tiene un perfil de riesgo bajo y no ha sido inmovilizado nunca.
+- El capitán del buque se opone a la inspección por motivos comerciales.
+- El buque enarbola el pabellón de un Estado de la lista blanca.
+E: RD 1737/2010, Reglamento, artículo 8.2, registrando el motivo en la base de datos. También si la inspección supusiera un riesgo para la seguridad.
+
+P: Según el anexo III del Reglamento aprobado por el Real Decreto 1737/2010, el buque que pueda ser objeto de una inspección ampliada notificará su llegada:
++ Al menos con tres días de antelación.
+- Al menos con 24 horas de antelación.
+- Al menos con siete días de antelación.
+- Al llegar al fondeadero exterior.
+E: RD 1737/2010, Reglamento, artículo 9 y anexo III, o antes de salir del puerto anterior si el viaje dura menos de tres días.
+
+P: Conforme al anexo III del Reglamento aprobado por el Real Decreto 1737/2010, entre la información que notifica el buque que puede ser objeto de una inspección ampliada figura:
++ La fecha de la última inspección ampliada en la zona del MA de París.
+- La lista completa de los tripulantes con sus títulos profesionales.
+- El certificado de clasificación vigente expedido por su organización.
+- La relación de los puertos visitados durante los últimos doce meses.
+E: RD 1737/2010, Reglamento, anexo III, letra f).
+
+P: Según el artículo 10 del Reglamento aprobado por el Real Decreto 1737/2010, los parámetros genéricos del perfil de riesgo del buque se basan en:
++ El tipo, la edad y el pabellón del buque, las organizaciones reconocidas y la naviera.
+- El número de deficiencias e inmovilizaciones registradas en un periodo determinado.
+- El arqueo bruto, la eslora y la potencia propulsora del buque y su zona de navegación.
+- El número de tripulantes, su nacionalidad y la lengua de trabajo a bordo del buque.
+E: RD 1737/2010, Reglamento, artículo 10.2.a). Los parámetros históricos (10.2.b) son las deficiencias e inmovilizaciones.
+
+P: Conforme al anexo I del Reglamento aprobado por el Real Decreto 1737/2010, se considera que presentan mayor riesgo por su edad los buques con una antigüedad de:
++ Más de 12 años.
+- Más de 15 años.
+- Más de 20 años.
+- Más de 25 años.
+E: RD 1737/2010, Reglamento, anexo I, parte I, 1.b).
+
+P: Según el anexo I del Reglamento aprobado por el Real Decreto 1737/2010, por su tipo se consideran de mayor riesgo:
++ Los de pasaje, petroleros, quimiqueros, gaseros y graneleros.
+- Los portacontenedores, los frigoríficos y los de carga general.
+- Los remolcadores, los buques de suministro y las plataformas.
+- Los buques de carga rodada y los transportes de vehículos.
+E: RD 1737/2010, Reglamento, anexo I, parte I, 1.a).
+
+P: Conforme al anexo II del Reglamento aprobado por el Real Decreto 1737/2010, son buques de riesgo alto los que cumplen criterios hasta un valor total de:
++ 5 o más puntos de ponderación.
+- 3 o más puntos de ponderación.
+- 7 o más puntos de ponderación.
+- 10 o más puntos de ponderación.
+E: RD 1737/2010, Reglamento, anexo II. Los de riesgo bajo cumplen todos los criterios de bajo riesgo y los de riesgo normal no son ni de alto ni de bajo riesgo.
+
+P: Según el artículo 11 del Reglamento aprobado por el Real Decreto 1737/2010, en las inspecciones periódicas:
++ El intervalo aumenta al disminuir el riesgo; para el alto riesgo, seis meses como máximo.
+- El intervalo es de doce meses para todos los buques, sea cual sea su perfil de riesgo.
+- El intervalo disminuye a medida que disminuye el riesgo y no excede de tres meses para los de bajo riesgo.
+- El intervalo lo fija cada Capitanía Marítima según el número de escalas en su puerto.
+E: RD 1737/2010, Reglamento, artículo 11.a). Por eso el intervalo de un buque de riesgo normal es mayor que el de uno de alto riesgo (cuestión de 2017).
+
+P: Conforme al anexo I del Reglamento aprobado por el Real Decreto 1737/2010, un buque con perfil de riesgo normal será inspeccionado periódicamente si no lo ha sido en la UE o en la zona del MA de París en los últimos:
++ 12 meses, y puede inspeccionarse a partir del décimo mes.
+- 6 meses, y puede inspeccionarse a partir del quinto mes.
+- 24 meses, y puede inspeccionarse a partir del vigésimo mes.
+- 36 meses, y puede inspeccionarse a partir del vigesimocuarto mes.
+E: RD 1737/2010, Reglamento, anexo I, parte II, 1.
+
+P: Según el anexo I del Reglamento aprobado por el Real Decreto 1737/2010, un buque con perfil de riesgo bajo será inspeccionado periódicamente si no lo ha sido en los últimos:
++ 36 meses.
+- 24 meses.
+- 18 meses.
+- 48 meses.
+E: RD 1737/2010, Reglamento, anexo I, parte II, 1; puede inspeccionarse a partir del vigesimocuarto mes.
+
+P: Conforme al anexo I del Reglamento aprobado por el Real Decreto 1737/2010, NO es un factor prioritario para la inspección de un buque:
++ Haber sido objeto de una queja de la tripulación por salarios impagados.
+- Haberse visto envuelto en un abordaje cuando se dirigía al puerto.
+- No poder ser identificado en la base de datos de inspecciones.
+- Haber sido objeto de una retirada de clase por razones de seguridad.
+E: RD 1737/2010, Reglamento, anexo I, parte II, 2A y 2B: las denuncias y quejas son factores imprevistos. Cuestión de 2020.
+
+P: Según el anexo I del Reglamento aprobado por el Real Decreto 1737/2010, es obligatorio inspeccionar, con independencia del tiempo transcurrido desde la última inspección periódica:
++ Un granelero con la clase retirada por razones de seguridad desde su última inspección en la zona del MA de París.
+- Un petrolero cuya organización reconocida ha perdido el reconocimiento desde su última inspección en la zona del MA de París.
+- Un buque de carga general sobre el que el práctico ha notificado anomalías aparentes en la maniobra de entrada.
+- Un portacontenedores que fue inmovilizado hace más de tres meses en un puerto de otro Estado de la Unión Europea.
+E: RD 1737/2010, Reglamento, anexo I, parte II, 2A (factor prioritario). Las demás son factores imprevistos (2B). Cuestión de 2022.
+
+P: Conforme al anexo I del Reglamento aprobado por el Real Decreto 1737/2010, es un factor imprevisto, cuya inspección queda al criterio profesional de la autoridad:
++ Tener certificados de una organización con el reconocimiento retirado.
+- Haber maniobrado de forma errática o insegura al dirigirse al puerto.
+- Haber sido acusado de una descarga ilegal de sustancias peligrosas.
+- Haber sido objeto de una notificación por otro Estado miembro.
+E: RD 1737/2010, Reglamento, anexo I, parte II, 2B. Las otras tres son factores prioritarios (2A).
+
+P: Según el artículo 12 del Reglamento aprobado por el Real Decreto 1737/2010, los buques que han de someterse a una inspección obligatoria se denominan:
++ Buques con prioridad I.
+- Buques con prioridad II.
+- Buques de riesgo alto.
+- Buques seleccionados.
+E: RD 1737/2010, Reglamento, artículo 12. Los buques con prioridad II son los susceptibles de inspección.
+
+P: Conforme al anexo I del Reglamento aprobado por el Real Decreto 1737/2010, con prioridad I se realizará una inspección ampliada de:
++ Todo buque de riesgo alto que no haya sido inspeccionado en los últimos seis meses.
+- Todo buque de riesgo bajo que no haya sido inspeccionado en los últimos doce meses.
+- Todo buque de carga general de más de 12 años, sea cual sea su perfil de riesgo.
+- Todo buque que haga escala por primera vez en un puerto de la Unión Europea.
+E: RD 1737/2010, Reglamento, anexo I, parte II, 3A.a); también de los de pasaje, petroleros, quimiqueros, gaseros y graneleros de más de 12 años y riesgo normal no inspeccionados en 12 meses.
+
+P: Según el artículo 13 del Reglamento aprobado por el Real Decreto 1737/2010, la inspección inicial comprende, entre otras comprobaciones:
++ Los certificados del anexo IV y las condiciones generales y de higiene.
+- La verificación completa de los requisitos operativos y un ejercicio de abandono del buque.
+- Las mediciones de espesores del casco y la inspección de todos los tanques de lastre.
+- El examen de los aspectos del Reglamento (UE) 428/2010 sobre inspección ampliada.
+E: RD 1737/2010, Reglamento, artículo 13.1: también si se han corregido las deficiencias pendientes de la inspección anterior.
+
+P: Conforme al artículo 13 del Reglamento aprobado por el Real Decreto 1737/2010, se realizará una inspección más detallada cuando, tras la inspección inicial:
++ Haya motivos fundados de incumplimiento sustancial de un Convenio.
+- El buque tenga más de 12 años, sea cual sea el resultado de la inspección inicial.
+- El capitán lo solicite para acreditar el buen estado del buque ante el fletador.
+- Hayan transcurrido más de seis meses desde la última inspección periódica.
+E: RD 1737/2010, Reglamento, artículo 13.2. La lista indicativa de motivos fundados figura en el anexo V.
+
+P: Según el artículo 14 del Reglamento aprobado por el Real Decreto 1737/2010, podrán ser objeto de inspección ampliada los buques de pasaje, petroleros, quimiqueros, gaseros y graneleros:
++ De más de 12 años.
+- De más de 15 años.
+- De más de 20 años.
+- De cualquier edad.
+E: RD 1737/2010, Reglamento, artículo 14.1.b); también los de perfil de riesgo alto y los sujetos a nueva inspección tras una denegación de acceso.
+
+P: Conforme al artículo 14 del Reglamento aprobado por el Real Decreto 1737/2010, mientras dure una inspección ampliada, sin perjuicio de las medidas de protección marítima:
++ El buque permanecerá en puerto hasta que la inspección haya finalizado.
+- El buque podrá zarpar y completar la inspección en el siguiente puerto.
+- El buque podrá seguir sus operaciones comerciales y salir sin aviso.
+- El buque deberá trasladarse al astillero de reparaciones más próximo.
+E: RD 1737/2010, Reglamento, artículo 14.2.
+
+P: Según el artículo 14 bis del Reglamento aprobado por el Real Decreto 1737/2010, introducido por el Real Decreto 733/2019, los buques ro-ro de pasaje y las naves de pasaje de gran velocidad en servicio regular podrán optar a inspecciones conforme:
++ Al anexo XVII.
+- Al anexo VII.
+- Al anexo XI.
+- Al anexo III.
+E: RD 1737/2010, Reglamento, artículo 14 bis.1. Esas inspecciones cuentan para el compromiso anual de inspección.
+
+P: Según el Reglamento (UE) 428/2010, este desarrolla:
++ El artículo 14 de la Directiva 2009/16/CE, sobre inspecciones ampliadas.
+- El artículo 10 de la Directiva 2009/16/CE, sobre el perfil de riesgo.
+- El artículo 16 de la Directiva 2009/16/CE, sobre denegación de acceso.
+- El anexo I de la Directiva 2009/16/CE, sobre factores prioritarios.
+E: Reglamento (UE) 428/2010, título y artículo 1.
+
+P: Conforme a su artículo 2, el Reglamento (UE) 428/2010 es aplicable a partir:
++ Del 1 de enero de 2011.
+- Del 21 de mayo de 2010.
+- Del 1 de enero de 2010.
+- Del 1 de julio de 2011.
+E: Reglamento (UE) 428/2010, artículo 2: entra en vigor a los 20 días de su publicación (DOUE de 21-5-2010) y es aplicable desde el 1-1-2011.
+
+P: Según el artículo 1 del Reglamento (UE) 428/2010, cuando no se indiquen áreas de riesgo específicas para un tipo de buque, el inspector:
++ Decidirá con su criterio profesional qué aspectos inspecciona.
+- Aplicará íntegramente la lista prevista para los petroleros y quimiqueros.
+- Limitará la inspección ampliada a la comprobación de los certificados.
+- Pedirá a la Comisión instrucciones antes de continuar la inspección.
+E: Reglamento (UE) 428/2010, artículo 1, segundo párrafo.
+
+P: Conforme al anexo del Reglamento (UE) 428/2010, en la inspección ampliada de todo tipo de buques, dentro de los sistemas de emergencia se comprueba:
++ La simulación de un apagón y la puesta en marcha del generador de emergencia.
+- La prueba de estabilidad con el buque cargado en su calado máximo de verano.
+- El desmontaje y examen de la bomba principal de lastre y de sus válvulas.
+- La comprobación de las mediciones de espesores de todos los tanques de carga.
+E: Reglamento (UE) 428/2010, anexo, sección A.c); también el alumbrado de emergencia, el achique, las puertas estancas y el aparato de gobierno.
+
+P: Según el anexo del Reglamento (UE) 428/2010, en la inspección ampliada de todo tipo de buques, el ensayo de la bomba contraincendios de emergencia se realiza:
++ Con dos mangueras.
+- Con una manguera.
+- Con cuatro mangueras.
+- Sin mangueras.
+E: Reglamento (UE) 428/2010, anexo, sección A.e).
+
+P: Conforme al anexo del Reglamento (UE) 428/2010, en la inspección ampliada de un granelero o de un petrolero se examinará:
++ Al menos uno de los tanques de lastre de la zona de carga.
+- Todos los tanques de lastre del buque, sin excepción.
+- Únicamente el pique de proa y el pique de popa.
+- Ningún tanque, salvo que lo pida el Estado de abanderamiento.
+E: Reglamento (UE) 428/2010, anexo, secciones B.b) y E.b): desde el registro o acceso de cubierta, o entrando si el inspector lo justifica.
+
+P: Según el anexo del Reglamento (UE) 428/2010, en la inspección ampliada de un petrolero, en materia de seguridad contra incendios se comprueba:
++ El sistema fijo de espuma de cubierta y la presión y el oxígeno del gas inerte.
+- El sistema de rociadores de los alojamientos y las bombas de sentina de proa.
+- El ejercicio de abandono con arriado de los botes salvavidas de ambas bandas.
+- La prueba de la ducha de cubierta y del equipo de detección química de gases.
+E: Reglamento (UE) 428/2010, anexo, sección E.c). La ducha de cubierta y el equipo de detección química son propios de gaseros y quimiqueros (sección C).
+
+P: Conforme al anexo del Reglamento (UE) 428/2010, en la inspección ampliada de un buque de pasaje, dentro de la documentación se comprueba la formación en:
++ Control de multitudes y gestión de crisis.
+- Manejo de mercancías peligrosas y estiba de la carga rodada.
+- Navegación en aguas polares y uso del sistema ECDIS.
+- Seguridad de la carga y sujeción de vehículos pesados.
+E: Reglamento (UE) 428/2010, anexo, sección F.a); también familiarización y asistencia al pasaje, en particular a personas mayores y con discapacidad.
+
+P: Según el anexo del Reglamento (UE) 428/2010, en la inspección ampliada de un buque de pasaje se realizarán prácticas de abandono del buque que incluyan:
++ Arriar y poner a flote un bote de rescate y un bote salvavidas.
+- El arriado de todos los botes salvavidas de ambas bandas a la vez.
+- La puesta a flote de todas las balsas salvavidas del buque.
+- La evacuación completa del pasaje por el sistema de evacuación.
+E: Reglamento (UE) 428/2010, anexo, sección F.g).
+
+P: Conforme al artículo 16 del Reglamento aprobado por el Real Decreto 1737/2010, el capitán marítimo denegará el acceso a un buque cuyo pabellón figure en la lista negra del MA de París si ha sido inmovilizado:
++ Más de dos veces en los 36 meses precedentes.
+- Más de dos veces en los 24 meses precedentes.
+- Más de una vez en los 12 meses precedentes.
+- Más de tres veces en los 36 meses precedentes.
+E: RD 1737/2010, Reglamento, artículo 16.1.a). Si el pabellón está en la lista gris, el plazo es de 24 meses (16.1.b).
+
+P: Según el artículo 16 del Reglamento aprobado por el Real Decreto 1737/2010, la primera denegación de acceso solo podrá levantarse una vez transcurridos:
++ Tres meses desde que se dictó.
+- Seis meses desde que se dictó.
+- Doce meses desde que se dictó.
+- Un mes desde que se dictó.
+E: RD 1737/2010, Reglamento, artículo 16.2: doce meses si es la segunda denegación; la tercera, 24 meses.
+
+P: Conforme al anexo VIII del Reglamento aprobado por el Real Decreto 1737/2010, la nueva inspección para levantar una denegación de acceso consistirá en:
++ Una inspección ampliada, cuyos costes pagará el propietario o el naviero.
+- Una inspección inicial, cuyos costes asumirá la Capitanía Marítima.
+- Un reconocimiento de renovación de todos los certificados estatutarios.
+- Una auditoría de la compañía conforme al Código IGS por la DGMM.
+E: RD 1737/2010, Reglamento, anexo VIII, puntos 8 y 9.
+
+P: Según el artículo 18 del Reglamento aprobado por el Real Decreto 1737/2010, en la tramitación de una denuncia:
++ No se revelará al capitán ni al naviero la identidad del denunciante.
+- Se comunicará al capitán la identidad del denunciante para su descargo.
+- Solo se admitirán las denuncias presentadas por la tripulación del buque.
+- Se dará traslado de la denuncia al armador antes de cualquier actuación.
+E: RD 1737/2010, Reglamento, artículo 18.2.
+
+P: Conforme al artículo 19 del Reglamento aprobado por el Real Decreto 1737/2010, si la inspección revela que un buque no está equipado con un registrador de datos de la travesía en correcto funcionamiento, cuando su uso sea obligatorio:
++ La capitanía marítima procederá a su inmovilización.
+- Se anotará como deficiencia a corregir en el siguiente puerto de escala.
+- Se informará al Estado de abanderamiento sin otra consecuencia.
+- Se le denegará el acceso a todos los puertos de la Unión Europea.
+E: RD 1737/2010, Reglamento, artículo 19.4; si no puede rectificarse de inmediato, puede ir al astillero más próximo o corregirse en 30 días.
+
+P: Según el artículo 19 del Reglamento aprobado por el Real Decreto 1737/2010, el riesgo de congestión de un puerto:
++ No podrá utilizarse como argumento para decidir una inmovilización o su levantamiento.
+- Permite levantar la inmovilización si el buque se compromete a reparar en otro puerto.
+- Es motivo suficiente para trasladar el buque inmovilizado fuera de las aguas españolas.
+- Obliga a la Autoridad Portuaria a decidir sobre el levantamiento de la inmovilización.
+E: RD 1737/2010, Reglamento, artículo 19.9; sí puede autorizarse el traslado del buque a otro lugar del mismo puerto.
+
+P: Conforme al artículo 20 del Reglamento aprobado por el Real Decreto 1737/2010, en el procedimiento especial sumario de retención de buques el interesado puede formular alegaciones y proponer prueba en el plazo improrrogable de:
++ Tres días.
+- Cinco días.
+- Diez días.
+- Quince días.
+E: RD 1737/2010, Reglamento, artículo 20.a). La prueba se practica en un máximo de cinco días y la resolución se dicta en dos días.
+
+P: Según el artículo 21 del Reglamento aprobado por el Real Decreto 1737/2010, contra la resolución de inmovilización del capitán marítimo cabe:
++ Alzada ante el Director General de la Marina Mercante, sin efecto suspensivo.
+- Recurso de reposición ante el propio capitán marítimo, que suspende la inmovilización.
+- Únicamente recurso contencioso-administrativo ante la Audiencia Nacional.
+- Reclamación ante el Memorando de París, que resuelve en un plazo de diez días.
+E: RD 1737/2010, Reglamento, artículo 21.1.
+
+P: Conforme al artículo 23 del Reglamento aprobado por el Real Decreto 1737/2010, los inspectores del Estado rector del puerto:
++ No podrán estar empleados en organizaciones que expidan certificados estatutarios o de clase.
+- Podrán trabajar a la vez para una sociedad de clasificación si lo declaran previamente.
+- Deberán ser funcionarios con al menos veinte años de experiencia en la Marina Mercante.
+- Serán designados por el Memorando de París a propuesta de cada Estado miembro.
+E: RD 1737/2010, Reglamento, artículo 23.3; tampoco pueden tener interés comercial en los puertos ni en los buques que inspeccionan.
+
+P: Según el artículo 27 del Reglamento aprobado por el Real Decreto 1737/2010, los costes de las inspecciones que den lugar a la inmovilización de un buque o a la denegación de acceso:
++ Correrán a cargo del propietario o del explotador del buque.
+- Correrán a cargo de la Autoridad Portuaria del puerto de inspección.
+- Se repartirán entre el Estado de abanderamiento y la Capitanía.
+- Serán asumidos en todo caso por la organización reconocida.
+E: RD 1737/2010, Reglamento, artículo 27; no se levanta la inmovilización hasta que se paguen o se preste garantía suficiente.
+
+P: La resolución A.1206(34) de la Asamblea de la OMI, por la que se adoptan los Procedimientos para la supervisión por el Estado rector del puerto, 2025:
++ Revoca la resolución A.1185(33).
+- Revoca la resolución A.1155(32) y la A.1186(33).
+- Revoca la resolución A.1070(28).
+- Revoca la resolución A.1207(34).
+E: Resolución A.1206(34), párrafo 4. La A.1185(33) contenía los Procedimientos de 2023.
+
+P: Según los Procedimientos para la supervisión por el Estado rector del puerto, 2025 (A.1206(34)), a los buques de Estados que no son Parte en un convenio:
++ No se les debe dar un trato más favorable.
+- No se les aplican los Procedimientos.
+- Se les aplica un trato más benévolo.
+- Se les deniega siempre la entrada.
+E: Resolución A.1206(34), sección 1.5.
+
+P: Conforme a los Procedimientos para la supervisión por el Estado rector del puerto, 2025 (A.1206(34)), los «motivos fundados» son:
++ Pruebas de que el buque, su equipo o su tripulación no cumplen sustancialmente.
+- Cualquier deficiencia detectada en la inspección inicial, aunque sea de carácter menor.
+- La falta de pago de las tasas portuarias o de los gastos de la inspección anterior.
+- Las sospechas del práctico, sin necesidad de ninguna prueba ni observación a bordo.
+E: Resolución A.1206(34), 1.7.2; también que la tripulación no conozca los procedimientos esenciales de a bordo.
+
+P: Según los Procedimientos para la supervisión por el Estado rector del puerto, 2025 (A.1206(34)), NO es uno de los ejemplos de «motivos fundados» para una inspección más detallada:
++ Que el buque tenga más de 15 años de antigüedad.
+- La emisión de falsas alertas de socorro sin cancelar.
+- Que los tripulantes clave no puedan comunicarse entre sí.
+- La recepción de una denuncia de que el buque parece deficiente.
+E: Resolución A.1206(34), 2.4.2.
+
+P: Conforme a los Procedimientos para la supervisión por el Estado rector del puerto, 2025 (A.1206(34)), un certificado válido es el expedido por una Parte o por una OR en su nombre:
++ En papel o electrónicamente, con fechas correctas y datos conformes con el buque.
+- Solo en papel, con el sello original de la Administración del Estado de abanderamiento.
+- Solo electrónicamente, a través de la plataforma GISIS de la propia OMI.
+- En papel o electrónicamente, aunque sus datos no coincidan con los del buque.
+E: Resolución A.1206(34), 1.7.12 y 2.2.3.
+
+P: Según los Procedimientos para la supervisión por el Estado rector del puerto, 2025 (A.1206(34)), los inspectores del Estado rector del puerto:
++ No deben trabajar para organizaciones reconocidas ni sociedades de clasificación.
+- Deben pertenecer a la sociedad de clasificación del buque que inspeccionan.
+- Pueden tener intereses comerciales en el puerto si los declaran a la Administración.
+- Deben comunicarse con la tripulación en la lengua oficial del Estado del puerto.
+E: Resolución A.1206(34), 1.8.3; deben poder comunicarse en inglés con la tripulación clave (1.9.2).
+
+P: Conforme a los Procedimientos para la supervisión por el Estado rector del puerto, 2025 (A.1206(34)), cuando una inspección se inicia por una denuncia, especialmente de un tripulante:
++ No debe revelarse la fuente de la información.
+- Debe comunicarse al capitán quién la ha presentado.
+- Debe exigirse al denunciante que suba a bordo.
+- Solo se tramita si la firma el delegado sindical.
+E: Resolución A.1206(34), 2.3.4.
+
+P: Según los Procedimientos para la supervisión por el Estado rector del puerto, 2025 (A.1206(34)), respecto del recurso de la compañía contra una inmovilización:
++ La compañía tiene derecho a recurrir, pero el recurso no suspende la inmovilización.
+- El recurso suspende automáticamente la inmovilización hasta que se resuelva.
+- Solo el Estado de abanderamiento puede recurrir, nunca la compañía ni el capitán.
+- La inmovilización no es recurrible, por tratarse de una medida de seguridad.
+E: Resolución A.1206(34), 2.3.11; el inspector debe informar al capitán del derecho a recurrir.
+
+P: Conforme a los Procedimientos para la supervisión por el Estado rector del puerto, 2025 (A.1206(34)), cuando los motivos de inmovilización se deban a un daño accidental sufrido por el buque, no se dictará la orden de inmovilización siempre que, entre otras condiciones:
++ Se haya notificado el accidente y se estén tomando medidas correctoras.
+- El buque tenga un perfil de riesgo bajo y su pabellón figure en la lista blanca.
+- El capitán acepte pagar los gastos de la inspección antes de abandonar el puerto.
+- El daño haya ocurrido fuera de las aguas jurisdiccionales del Estado del puerto.
+E: Resolución A.1206(34), 2.3.7.
+
+P: Según los Procedimientos para la supervisión por el Estado rector del puerto, 2025 (A.1206(34)), en caso de inmovilización el inspector notificará inmediatamente:
++ Por escrito al Estado de abanderamiento, con el informe de inspección.
+- Verbalmente al capitán, sin necesidad de informar al Estado de abanderamiento.
+- A la OMI, que decidirá sobre el levantamiento de la inmovilización.
+- Al fletador del buque, para que busque un buque de sustitución.
+E: Resolución A.1206(34), 3.5.2; también, si procede, a la OR que expidió los certificados.
+
+P: Conforme a los Procedimientos para la supervisión por el Estado rector del puerto, 2025 (A.1206(34)), el inspector puede suspender una inspección cuando:
++ El estado general del buque sea claramente deficiente, tras inmovilizarlo.
+- La inspección deba interrumpirse por la noche y continuar al día siguiente.
+- El capitán solicite más tiempo para preparar los certificados del buque.
+- El buque tenga programada la salida en menos de seis horas.
+E: Resolución A.1206(34), 3.6: la suspensión no se usa cuando se interrumpe por motivos operativos o de seguridad (por ejemplo, de noche).
+
+P: La Directiva (UE) 2024/3099, que modifica la Directiva 2009/16/CE sobre el control por el Estado rector del puerto, debe incorporarse al Derecho de los Estados miembros a más tardar:
++ El 6 de julio de 2027.
+- El 5 de enero de 2025.
+- El 1 de enero de 2026.
+- El 31 de diciembre de 2028.
+E: Directiva (UE) 2024/3099, artículo de transposición. Entró en vigor el 5-1-2025; añade los Convenios BWM, Nairobi y Hong Kong y permite inspeccionar pesqueros de eslora igual o superior a 24 m.

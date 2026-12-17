@@ -937,6 +937,34 @@
    "fuente": "BOE-A-2022-12013",
    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013",
    "id": 62
+  },
+  {
+   "temas": [
+    "E054"
+   ],
+   "instrumento": "RD 1737/2010",
+   "ambito": "Anexo IV (certificados y documentos), puntos 49 y 50",
+   "resolucion": "RD 587/2022",
+   "adopcion": "2022-07-19",
+   "vigor": "2022-07-21",
+   "resumen": "Se añaden a la lista de certificados el inventario de materiales peligrosos (Reglamento (UE) 1257/2013) y el documento de conformidad de emisiones de CO2 (Reglamento (UE) 2015/757).",
+   "fuente": "BOE-A-2022-12013",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013",
+   "id": 63
+  },
+  {
+   "temas": [
+    "E054"
+   ],
+   "instrumento": "Directiva 2009/16/CE",
+   "ambito": "Varios artículos y anexos (pendiente de incorporar al RD 1737/2010)",
+   "resolucion": "Directiva (UE) 2024/3099",
+   "adopcion": "2024-11-27",
+   "vigor": "2027-07-06",
+   "resumen": "Añade los Convenios BWM, Nairobi y Hong Kong; permite inspeccionar pesqueros de eslora igual o superior a 24 m; regula los certificados electrónicos e incorpora parámetros medioambientales al perfil de riesgo. En vigor en la UE desde el 5-1-2025; la fecha indicada es el límite de transposición.",
+   "fuente": "DOUE-L-2024-81846",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81846",
+   "id": 64
   }
  ]
 }
