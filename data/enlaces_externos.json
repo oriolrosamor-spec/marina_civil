@@ -450,5 +450,12 @@
   {"titulo": "Resolución MSC.469(101), Documento guía revisado OMI/OHI del Servicio Mundial de Radioavisos Náuticos (texto oficial OMI en inglés)", "boe": "", "alcance": "Texto vigente de la A.706(17) desde el 1-1-2020: definiciones, métodos de difusión, tipos de avisos, idioma, coordinadores y enmiendas", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.469%28101%29.pdf"},
   {"titulo": "Resolución A.706(17) de la OMI, Servicio Mundial de Radioavisos Náuticos (texto original de 1991, en inglés)", "boe": "", "alcance": "Resolución de la Asamblea que crea el servicio; sus anexos están sustituidos por la MSC.469(101)", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.706%2817%29.pdf"},
   {"titulo": "Real Decreto 1185/2006, Reglamento de radiocomunicaciones marítimas", "boe": "BOE-A-2006-18968", "alcance": "Art. 21: receptores NAVTEX y LIG a bordo de los buques españoles", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-18968"}
+ ],
+ "E072": [
+  {"titulo": "Convenio internacional sobre búsqueda y salvamento marítimos, 1979 (SAR)", "boe": "BOE-A-1993-11058", "alcance": "Articulado y texto original del anexo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1993-11058"},
+  {"titulo": "Enmiendas de 1998 al Convenio SAR, Resolución MSC.70(69)", "boe": "BOE-A-1999-20292", "alcance": "Anexo vigente, capítulos 1 a 5", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-20292"},
+  {"titulo": "Enmiendas de 2004 al Convenio SAR, Resolución MSC.155(78)", "boe": "BOE-A-2007-3430", "alcance": "Párrafos 2.1.1, 3.1.6.4, 3.1.9 y 4.8.5 (lugar seguro)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-3430"},
+  {"titulo": "Real Decreto 665/1999, registro de las personas a bordo de buques de pasaje (consolidado)", "boe": "BOE-A-1999-10807", "alcance": "Texto completo con el RD 724/2019", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-10807"},
+  {"titulo": "Orden de 23 de junio de 1999, que desarrolla el RD 665/1999", "boe": "BOE-A-1999-14613", "alcance": "Arts. 2 a 6", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-14613"}
  ]
 }
