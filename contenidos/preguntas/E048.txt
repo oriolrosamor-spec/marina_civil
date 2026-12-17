@@ -41,7 +41,7 @@ E: Regla XIII/3.2, basándose en las directrices elaboradas por la Organización
 P: De acuerdo con la regla XIII/3 del Convenio SOLAS, todo Gobierno Contratante será responsable de:
 + Facilitar las auditorías e implantar un programa de medidas para abordar las conclusiones.
 - Elegir la organización reconocida que realizará la auditoría de su Administración marítima.
-- Auditar cada cinco años a los demás Gobiernos Contratantes de su misma región geográfica.
+- Auditar cada cinco años a los demás Gobiernos Contratantes de su misma región geográfica marítima.
 - Publicar en su diario oficial el informe final completo de la auditoría en el plazo de un mes.
 E: Regla XIII/3.3.
 
@@ -62,8 +62,8 @@ E: Párrafo dispositivo 2 de la MSC.366(93). Esos párrafos tratan de la cualifi
 P: El Código para la implantación de los instrumentos de la OMI (Código III) fue adoptado por:
 + La Asamblea, mediante la Resolución A.1070(28), de 4 de diciembre de 2013.
 - El Comité de Seguridad Marítima, mediante la Resolución MSC.366(93), de 2014.
-- La Asamblea, mediante la Resolución A.1067(28), de 4 de diciembre de 2013.
-- El Consejo de la OMI, mediante la Resolución A.1054(27), aprobada en 2011.
+- La Asamblea, mediante la Resolución A.1067(28), de 4 de diciembre del año 2013.
+- El Consejo de la OMI, mediante la Resolución A.1054(27), aprobada en el año 2011.
 E: A.1070(28). La MSC.366(93) introdujo el capítulo XIII que hace obligatorio su uso.
 
 P: Según la Resolución A.1070(28), el Código III revoca:
@@ -145,7 +145,7 @@ E: Código III, párrafo 16.2.
 
 P: Según el párrafo 17 del Código III, el Estado de abanderamiento debe asegurarse de que los buques que tienen derecho a enarbolar su pabellón:
 + Tienen una dotación suficiente y eficiente.
-- Cuentan con al menos un inspector a bordo.
+- Cuentan con al menos un inspector oficial a bordo.
 - Están clasificados por una sociedad miembro de IACS.
 - Navegan con un práctico en aguas restringidas.
 E: Código III, párrafo 17, teniendo en cuenta los Principios relativos a la dotación de seguridad.
@@ -189,7 +189,7 @@ P: De acuerdo con el párrafo 22 del Código III, entre las medidas que debe ado
 + Prohibir que zarpen sus buques hasta que puedan hacerse a la mar cumpliendo las normas.
 - Prohibir que los buques extranjeros entren en sus puertos si su Estado no ha sido auditado.
 - Exigir a la tripulación de sus buques un examen anual de conocimientos ante la Administración.
-- Encomendar la inspección periódica de sus buques al Estado rector del puerto de escala.
+- Encomendar la inspección periódica de sus buques al Estado rector del puerto de escala habitual.
 E: Código III, párrafo 22.1.
 
 P: Según el párrafo 22 del Código III, el Estado de abanderamiento entablará procedimientos, una vez realizada una investigación, contra los buques de su pabellón que hayan infringido las normas internacionales:
@@ -251,7 +251,7 @@ E: Código III, párrafo 34.
 P: Conforme al párrafo 37 del Código III, el Estado de abanderamiento expedirá al inspector:
 + Un documento de identificación que llevará consigo en el desempeño de sus funciones.
 - Un certificado de competencia válido por cinco años, renovable tras un examen de la OMI.
-- Una credencial de la OMI que le permite inspeccionar buques de cualquier pabellón.
+- Una credencial de la OMI que le permite inspeccionar buques de cualquier pabellón extranjero.
 - Un uniforme oficial y un distintivo que lo acrediten ante los capitanes de los buques.
 E: Código III, párrafo 37.
 
@@ -264,7 +264,7 @@ E: Código III, párrafo 38, a reserva de los acuerdos sobre el Estado o Estados
 
 P: Según el párrafo 40 del Código III, se recomienda investigar todo accidente con lesiones personales que obligue a una ausencia del trabajo de:
 + Tres días o más.
-- Un día o más.
+- Un día natural o más.
 - Siete días o más.
 - Quince días o más.
 E: Código III, párrafo 40: también las muertes por accidentes laborales y los siniestros de buques, haciendo públicos los resultados.
@@ -306,16 +306,16 @@ E: Código III, párrafo 62: libres de presiones comerciales, financieras o de o
 
 P: Según la Resolución A.1211(34), adoptada por la Asamblea de la OMI el 3 de diciembre de 2025, la Resolución A.1067(28) queda revocada:
 + Con efecto desde el 30 de junio de 2026.
-- Con efecto desde el 1 de enero de 2026.
+- Con efecto desde el 1 de enero del año 2026.
 - Con efecto desde el 3 de diciembre de 2025.
-- Con efecto desde el 1 de enero de 2027.
+- Con efecto desde el 1 de enero del año 2027.
 E: Párrafo dispositivo 4 de la A.1211(34).
 
 P: De acuerdo con el Marco del Plan de auditorías de los Estados Miembros de la OMI (Resolución A.1211(34)), la norma de auditoría es:
 + El Código III.
 - La norma ISO 19011.
-- El Código IGS.
-- El Código OR.
+- El Código IGS 1993.
+- El Código OR 2013.
 E: Marco, sección 3.1, en coherencia con la regla XIII/1.4 del SOLAS.
 
 P: Según la Resolución A.1211(34), las auditorías de todos los Estados Miembros se realizarán a intervalos periódicos dentro de un ciclo de auditorías que no exceda de:
@@ -341,7 +341,7 @@ E: Procedimientos, 4.2.1.4.
 
 P: De acuerdo con la Resolución A.1211(34), para planificar el ciclo de auditorías los Estados Miembros se agrupan, y cada grupo estará compuesto por un número de Estados que puedan ser auditados en un periodo de:
 + Dos años.
-- Un año.
+- Un solo año.
 - Tres años.
 - Cuatro años.
 E: Procedimientos, 4.2.1.1: los grupos se forman según la fecha de inicio de su auditoría en el ciclo anterior.
@@ -362,7 +362,7 @@ E: Procedimientos, 4.3.2. Si no, se realiza una auditoría completa in situ (FOA
 
 P: De acuerdo con la Resolución A.1211(34), en una auditoría limitada in situ (LOA), la Parte 1 (Ámbitos comunes) del Código III:
 + Se incluirá siempre.
-- Se excluirá siempre.
+- Se excluirá en todo caso.
 - Se incluirá a petición del Estado.
 - Solo se incluirá si hay hallazgos.
 E: Procedimientos, 4.4.1: es esencial para auditar las demás partes del Código III.
@@ -427,7 +427,7 @@ P: Según la Resolución A.1211(34), con los informes finales de auditoría la S
 + Informes resumidos consolidados anónimos con las lecciones aprendidas.
 - Una clasificación pública de los Estados según el resultado de su auditoría.
 - Una lista negra de Estados de abanderamiento para el Memorando de París y otros.
-- Un informe nominativo de los hallazgos de cada Estado para el público.
+- Un informe nominativo de los hallazgos de cada Estado para difundirlo al público.
 E: Marco, 6.3.7, y Procedimientos, 7.4.4 (CASR).
 
 P: De acuerdo con la Resolución A.1211(34), el mecanismo de seguimiento continuo del Plan de auditorías (ICMM) se basa en:
