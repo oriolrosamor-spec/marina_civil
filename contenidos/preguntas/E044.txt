@@ -12,9 +12,9 @@ E: Resolución A.741(18). La Conferencia de 1994 añadió el capítulo IX del SO
 
 P: De acuerdo con la parte dispositiva de la Resolución A.741(18) de la OMI, por la que se aprueba el Código IGS, la Asamblea revoca la resolución:
 + A.680(17).
-- A.443(XI).
-- A.441(XI).
-- A.596(15).
+- A.443(XI), solo.
+- A.441(XI), solo.
+- A.596(15), solo.
 E: Párrafo 6 de la Resolución A.741(18). La A.680(17) contenía las Directrices de la OMI sobre gestión para la seguridad operacional del buque y la prevención de la contaminación.
 
 P: Según la regla IX/2 del Convenio SOLAS, el capítulo IX se aplica a los buques de pasaje, incluidas las naves de pasaje de gran velocidad:
@@ -138,7 +138,7 @@ E: Párrafo 1.2.2.2, en la redacción de la MSC.273(85).
 
 P: Según el párrafo 1.3 del Código IGS, las prescripciones del Código:
 + Podrán aplicarse a todos los buques.
-- Solo se aplican a buques de pasaje.
+- Solo se aplican a buques de pasaje en viajes internacionales.
 - Solo se aplican a buques de 500 GT o más.
 - Solo se aplican en viajes internacionales.
 E: Párrafo 1.3. La obligatoriedad y su alcance resultan de la regla IX/2 del SOLAS.
@@ -208,9 +208,9 @@ E: Párrafo 8.2. El párrafo 8.3 exige que la compañía pueda actuar eficazment
 
 P: Conforme al párrafo 9.2 del Código IGS, en la redacción de la Resolución MSC.273(85), la compañía adoptará procedimientos para aplicar las correspondientes medidas correctivas:
 + Incluidas las destinadas a evitar que se repitan los problemas.
-- Solo cuando lo ordene expresamente la Administración del buque.
+- Solo cuando lo ordene expresamente la Administración del buque o la OR.
 - Exclusivamente tras accidentes con daños personales o materiales.
-- Una vez al año, coincidiendo con la verificación del documento.
+- Una vez al año, coincidiendo con la verificación anual del documento.
 E: Párrafo 9.2.
 
 P: De acuerdo con el párrafo 10.3 del Código IGS, la compañía averiguará cuáles son los elementos del equipo y los sistemas técnicos:
@@ -250,7 +250,7 @@ E: Sección 12 del Código (párrafo 12.4 en el texto anterior a la MSC.353(92))
 
 P: Conforme al párrafo 13.2 del Código IGS, el documento de cumplimiento se expedirá por un período determinado por la Administración que no excederá de:
 + Cinco años.
-- Tres años.
+- Tres años y medio.
 - Doce meses.
 - Seis meses.
 E: Párrafo 13.2. El Reglamento (CE) 336/2006 fija también un máximo de cinco años (art. 8).
@@ -341,9 +341,9 @@ E: Párrafo 14.1. La segunda opción describe los supuestos del certificado prov
 
 P: Según el párrafo 14.1 del Código IGS, el documento provisional de cumplimiento se expedirá por un período máximo de:
 + Doce meses.
-- Seis meses.
-- Tres meses.
-- Cinco años.
+- Seis meses en total.
+- Tres meses en total.
+- Cinco años en total.
 E: Párrafo 14.1.
 
 P: De acuerdo con el párrafo 14.2 del Código IGS, ¿en cuál de los siguientes casos puede expedirse un Certificado provisional de gestión de la seguridad?
@@ -357,13 +357,13 @@ P: Conforme a los párrafos 14.2 y 14.3 del Código IGS, el Certificado provisio
 + En casos especiales, puede ampliarse por un período adicional de seis meses como máximo.
 - No puede prorrogarse en ningún caso, ni siquiera a petición de la Administración del buque.
 - Puede prorrogarse sucesivamente cuantas veces sea necesario hasta la auditoría del buque.
-- En casos especiales, puede ampliarse por un período adicional de doce meses como máximo.
+- En casos especiales, puede ampliarse por un período adicional de doce meses como máximo, una vez.
 E: Párrafos 14.2 y 14.3. Preguntado en 2018.
 
 P: Según el párrafo 14.4 del Código IGS, enmendado por la Resolución MSC.273(85), para expedir un Certificado provisional de gestión de la seguridad debe verificarse, entre otras cosas, que la compañía tiene previsto realizar:
 + Una auditoría interna del buque en los tres meses siguientes.
 - Una auditoría externa de la compañía en los seis meses siguientes.
-- Un ejercicio de abandono del buque antes de hacerse a la mar.
+- Un ejercicio de abandono del buque antes de hacerse a la mar por vez primera.
 - Una inspección del Estado rector del puerto en el primer puerto.
 E: Párrafo 14.4.3, al que la MSC.273(85) añadió la palabra «interna».
 
@@ -397,9 +397,9 @@ E: Artículo 3.2.e): no se aplica a los buques de pasaje de las clases C y D, ex
 
 P: Según el artículo 3.2 del Reglamento (CE) 336/2006, el Reglamento no se aplica a los buques de carga y a las unidades móviles de perforación mar adentro de arqueo bruto inferior a:
 + 500.
-- 300.
+- 300 o más.
 - 3000.
-- 100.
+- 100 o más.
 E: Artículo 3.2.d). Tampoco se aplica a los buques de pesca (art. 3.2.c).
 
 P: Conforme al artículo 2 del Reglamento (CE) 336/2006, a los efectos del Reglamento se considera «buque de pasaje» el que transporta:

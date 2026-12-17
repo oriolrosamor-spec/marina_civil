@@ -61,9 +61,9 @@ E: Párrafo 1.3.4.2, al 90 % de la velocidad máxima.
 
 P: Según el párrafo 1.3.1 del Código NGV 2000, el Código es aplicable a las naves de gran velocidad que realicen viajes internacionales y cuya quilla haya sido colocada:
 + El 1 de julio de 2002 o posteriormente.
-- El 1 de enero de 1996 o posteriormente.
-- El 1 de julio de 2008 o posteriormente.
-- El 1 de enero de 2002 o posteriormente.
+- El 1 de enero de 1996 o posteriormente, sin excepción.
+- El 1 de julio de 2008 o posteriormente, sin excepción.
+- El 1 de enero de 2002 o posteriormente, sin excepción.
 E: Párrafo 1.3.1.
 
 P: Conforme al párrafo 1.3.2 del Código NGV 2000, se considera fase equivalente a la colocación de la quilla el montaje que suponga la utilización de no menos de:
@@ -124,16 +124,16 @@ E: Definición de nave de categoría A de la sección 1.4 (1.4.12). Preguntado e
 
 P: Según la definición de nave de categoría A del Código NGV 2000, el número máximo de pasajeros que puede transportar es:
 + 450.
-- 400.
-- 500.
-- 250.
+- 400 pasajeros.
+- 500 pasajeros.
+- 250 pasajeros.
 E: Párrafo 1.4.12.2.
 
 P: De acuerdo con la definición de nave de categoría A del Código NGV 2000, el tiempo de rescate de todas las personas será el menor del necesario para evitar la hipotermia, el adecuado a la ruta y:
 + 4 horas.
-- 8 horas.
-- 2 horas.
-- 6 horas.
+- 8 horas en total.
+- 2 horas en total.
+- 6 horas en total.
 E: Párrafo 1.4.12.1.
 
 P: Según el Código NGV 2000, la nave de categoría B es la nave de pasaje que no es de categoría A y que:
@@ -167,7 +167,7 @@ E: Definición de lugar de refugio. El puerto con esos servicios es el puerto ba
 P: Según el párrafo 1.4.7 del Código NGV 2000, el puerto base es un puerto determinado que se indica en:
 + El manual de travesía.
 - El Permiso de explotación.
-- El plan de evacuación.
+- El plan de evacuación de la nave.
 - El certificado de arqueo.
 E: Párrafo 1.4.7.
 
@@ -271,9 +271,9 @@ E: Párrafo 1.9.4.
 
 P: Según el párrafo 1.9.6 del Código NGV 2000, el Permiso de explotación para naves de gran velocidad se ajustará al modelo que figura en:
 + El anexo 2 del Código.
-- El anexo 1 del Código.
+- El anexo 1 del Código NGV.
 - El anexo 12 del Código.
-- El apéndice del SOLAS.
+- El apéndice del Convenio SOLAS.
 E: Párrafo 1.9.6. El anexo 1 contiene el modelo del Certificado de seguridad.
 
 P: De acuerdo con el párrafo 1.9.7 del Código NGV 2000, para determinar las peores condiciones previstas y las limitaciones operacionales que se incluyen en el Permiso de explotación, la Administración tendrá en cuenta los parámetros indicados en:
@@ -294,7 +294,7 @@ P: Conforme al párrafo 1.15.1 del Código NGV 2000, en la redacción de la Reso
 + Seis años.
 - Cuatro años.
 - Cinco años.
-- Diez años.
+- Diez años como máximo.
 E: Párrafo 1.15.1: la MSC.222(82) sustituyó «cuatro años» por «seis años».
 
 P: Según el párrafo 2.6.7 del Código NGV 2000, la extensión longitudinal de la avería en el costado será el menor de los valores siguientes:
@@ -320,9 +320,9 @@ E: Párrafo 2.6.9.2.1 (antes 2.6.8.2.1). La otra es el 35 % de L en cualquier lu
 
 P: Conforme al Código NGV 2000, la segunda extensión longitudinal de la avería por desgarradura, en cualquier lugar de la eslora de una nave con L igual o superior a 50 m, es:
 + El 35 % de la eslora L.
-- El 55 % de la eslora L.
-- El 50 % de la eslora L.
-- El 25 % de la eslora L.
+- El 55 % de la eslora L, en todo caso.
+- El 50 % de la eslora L, en todo caso.
+- El 25 % de la eslora L, en todo caso.
 E: Párrafo 2.6.9.2.1.2 (antes 2.6.8.2.1.2). Si L < 50 m, (L/2 + 10) %.
 
 P: Según el Código NGV 2000, la penetración perpendicular al forro de la avería por desgarradura será de:
@@ -341,14 +341,14 @@ E: Párrafo 2.13.2. Preguntado en 2018.
 
 P: Según el párrafo 2.13.2 del Código NGV 2000, tras la avería por desgarradura del 100 % de la eslora, en las naves de categoría B el ángulo de inclinación en la posición de equilibrio no excederá de:
 + 20°.
-- 10°.
-- 15°.
-- 30°.
+- 10° de escora.
+- 15° de escora.
+- 30° de escora.
 E: Párrafo 2.13.2.1. La gama de brazos positivos será de al menos 15° y el área de 0,015 m·rad.
 
 P: Conforme al párrafo 2.13.1 del Código NGV 2000, después de cualquiera de las averías supuestas, el ángulo de inclinación de la nave de pasaje no excederá normalmente de:
 + 10°, admitiéndose 15° inmediatamente después si se reducen a 10° en 15 minutos.
-- 15°, admitiéndose 20° inmediatamente después si se reducen a 15° en 30 minutos.
+- 15°, admitiéndose 20° inmediatamente después si se reducen a 15° en 30 minutos como máximo.
 - 20°, admitiéndose 25° si no se produce la inmersión de la cubierta de intemperie.
 - 7°, sin posibilidad de admitir ángulos mayores en ninguna fase de la inundación.
 E: Párrafo 2.13.1.1. Con superficies antideslizantes y asideros apropiados.
@@ -362,9 +362,9 @@ E: Párrafo 2.6.11.1 (actual 2.6.12.1). En las anfibias aerosustentadas, el 25 %
 
 P: Conforme al párrafo 2.6.2 del Código NGV 2000, la permeabilidad que se adopta en general para los espacios ocupados por máquinas es:
 + 85 %.
-- 95 %.
-- 60 %.
-- 90 %.
+- 95 % del volumen.
+- 60 % del volumen.
+- 90 % del volumen.
 E: Párrafo 2.6.2: carga o provisiones 60 %, alojamientos 95 %, máquinas 85 %, vehículos 90 %.
 
 P: Según el párrafo 2.10 del Código NGV 2000, añadido por la Resolución MSC.222(82), para calcular el momento escorante de los pasajeros, cuando haya asientos se considerará cada asiento ocupado y los demás pasajeros distribuidos por las zonas libres a razón de:

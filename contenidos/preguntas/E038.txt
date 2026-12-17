@@ -26,7 +26,7 @@ E: Apartado 1.1 (preguntado en 2022). En particular, a las cargas cuya estiba y 
 
 P: De acuerdo con el prólogo del Código ESC (Resolución A.714(17)), al dar sus orientaciones debe tenerse en cuenta que el responsable de la conducción segura del viaje y de la seguridad del buque, su tripulación y su carga es:
 + El capitán.
-- El armador.
+- El armador del buque.
 - El expedidor.
 - El primer oficial.
 E: Prólogo del Código.
@@ -47,15 +47,15 @@ E: Principios generales. El personal encargado debe estar debidamente cualificad
 
 P: De acuerdo con el apartado 1.2 del Código ESC (Resolución A.714(17)), un recipiente intermedio para graneles (RIG) es un embalaje portátil rígido, semirrígido o flexible de una capacidad:
 + No superior a 3 m³ (3.000 litros).
-- No superior a 1 m³ (1.000 litros).
-- No inferior a 3 m³ (3.000 litros).
-- No superior a 6 m³ (6.000 litros).
+- No superior a 1 m³ (1.000 litros) en total.
+- No inferior a 3 m³ (3.000 litros) en total.
+- No superior a 6 m³ (6.000 litros) en total.
 E: Apartado 1.2. Está proyectado para la manipulación mecánica y probado frente a los esfuerzos de manipulación y transporte.
 
 P: Según el apartado 1.2 del Código ESC (Resolución A.714(17)), una cisterna portátil es una cisterna no fijada permanentemente a bordo, con una capacidad:
 + Superior a 450 litros.
 - Superior a 3.000 litros.
-- Inferior a 450 litros.
+- Inferior a 450 litros en total.
 - Superior a 1.000 litros.
 E: Apartado 1.2: con elementos estabilizadores exteriores y el equipo de servicio y estructural necesario para transportar gases, líquidos o sólidos.
 
@@ -348,9 +348,9 @@ E: Anexo 1, apartado 1.1. Los contenedores no sobresaldrán del costado del buqu
 
 P: Según el anexo 1 del Código ESC (Resolución A.714(17)), en la sujeción de contenedores en cubierta de buques no proyectados para ello, los puntales de madera no deberán exceder de:
 + 2 m de longitud.
-- 1 m de longitud.
-- 3 m de longitud.
-- 5 m de longitud.
+- 1 m de longitud sin apoyo.
+- 3 m de longitud sin apoyo.
+- 5 m de longitud sin apoyo.
 E: Anexo 1, apartado 2.4. Las trincas serán preferentemente de cable o cadena (apartado 2.3).
 
 P: Conforme al anexo 6 del Código ESC (Resolución A.714(17)), las bobinas de chapa de acero estibadas en redondo se estibarán:
@@ -441,16 +441,16 @@ E: Párrafo 5.1. El método supone una aceleración transversal de 1 g (9,81 m/s
 
 P: De acuerdo con la tabla 1 del anexo 13 del Código ESC (MSC.1/Circ.1623), la carga máxima de sujeción (MSL) de un cable de acero reutilizable es:
 + El 30 % de su resistencia a la rotura.
-- El 50 % de su resistencia a la rotura.
-- El 80 % de su resistencia a la rotura.
-- El 70 % de su resistencia a la rotura.
+- El 50 % de su resistencia a la rotura, en general.
+- El 80 % de su resistencia a la rotura, en general.
+- El 70 % de su resistencia a la rotura, en general.
 E: Tabla 1. El cable de un solo uso, 80 %; el cabo de fibra, 33 %; las cadenas, grilletes y cinchas, 50 %; el fleje de un solo uso, 70 %.
 
 P: Conforme a la tabla 1 del anexo 13 del Código ESC (MSC.1/Circ.1623), la carga máxima de sujeción (MSL) de un cabo de fibra es:
 + El 33 % de su resistencia a la rotura.
-- El 50 % de su resistencia a la rotura.
-- El 25 % de su resistencia a la rotura.
-- El 80 % de su resistencia a la rotura.
+- El 50 % de su resistencia a la rotura, en general.
+- El 25 % de su resistencia a la rotura, en general.
+- El 80 % de su resistencia a la rotura, en general.
 E: Tabla 1 del anexo 13.
 
 P: Según el anexo 13 del Código ESC (MSC.1/Circ.1623), en los cálculos de equilibrio de deslizamiento transversal la resistencia calculada (CS) de un dispositivo de sujeción se obtiene:
@@ -462,9 +462,9 @@ E: Párrafos 6.1 y 7.2.4.1: CS = MSL / 1,5.
 
 P: De acuerdo con la tabla 5 del anexo 13 del Código ESC (MSC.1/Circ.1623), el coeficiente de fricción entre acero y madera es:
 + 0,3.
-- 0,4.
-- 0,1.
-- 0,0.
+- 0,4 en seco.
+- 0,1 en seco.
+- 0,0 en seco.
 E: Tabla 5: madera-madera 0,4; acero-madera o acero-caucho 0,3; acero-acero seco 0,1; acero-acero húmedo 0,0.
 
 P: Según el párrafo 5.3 del anexo 13 del Código ESC (MSC.1/Circ.1623), en la regla práctica, las trincas transversales que formen con la cubierta un ángulo superior a 60°:

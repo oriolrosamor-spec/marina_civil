@@ -82,15 +82,15 @@ E: Regla 3.10: no se les exige impedir el paso del humo y las llamas ni limitar 
 
 P: De acuerdo con la regla II-2/3 del Convenio SOLAS, un material es incombustible si no arde ni desprende vapores inflamables suficientes para autoinflamarse al calentarse a unos:
 + 750 °C.
-- 550 °C.
-- 950 °C.
+- 550 °C durante 30 minutos.
+- 950 °C durante 15 minutos.
 - 1 000 °C.
 E: Regla 3.33, determinado según el Código de Procedimientos de Ensayo de Exposición al Fuego.
 
 P: Según la regla II-2/3 del Convenio SOLAS, un espacio que contenga motores de combustión interna no destinados a la propulsión principal es de categoría A para máquinas si su potencia conjunta es:
 + No inferior a 375 kW.
-- No inferior a 750 kW.
-- No inferior a 175 kW.
+- No inferior a 750 kW en conjunto.
+- No inferior a 175 kW por motor.
 - No inferior a 1 000 kW.
 E: Regla 3.31: también son de categoría A los que contienen motores de propulsión principal, calderas o instalaciones de combustible líquido, o equipo de combustión como generadores de gas inerte o incineradores.
 
@@ -110,16 +110,16 @@ E: Regla 3.3 del capítulo II-2.
 
 P: De acuerdo con la regla II-2/3 del Convenio SOLAS, la longitud y anchura media de las zonas verticales principales no excede, por regla general, en ninguna cubierta de:
 + 40 m.
-- 48 m.
-- 30 m.
-- 60 m.
+- 48 m en cualquier caso.
+- 30 m en buques de carga.
+- 60 m en buques de pasaje.
 E: Regla 3.32. La regla 9.2.2.1.2 permite extenderla hasta 48 m en ciertos casos.
 
 P: Según la regla II-2/9.2.2.1 del Convenio SOLAS, la longitud y anchura de una zona vertical principal puede extenderse hasta 48 m siempre que el área total de la zona no supere en ninguna cubierta:
 + 1 600 m².
-- 2 000 m².
-- 1 200 m².
-- 2 400 m².
+- 2 000 m² en cada cubierta.
+- 1 200 m² en la cubierta superior.
+- 2 400 m² en el conjunto de la zona.
 E: Regla 9.2.2.1.2: la ampliación sirve para hacer coincidir los extremos con mamparos estancos o dar cabida a un gran espacio público.
 
 P: De acuerdo con la regla II-2/9.2.2.1 del Convenio SOLAS, en los buques que transportan más de 36 pasajeros las zonas verticales principales se separan mediante divisiones de clase:
@@ -131,9 +131,9 @@ E: Regla 9.2.2.1.1: las bayonetas y nichos necesarios también serán de clase "
 
 P: Según la regla II-2/3 del Convenio SOLAS, la instalación de combustible líquido incluye las bombas, filtros y calentadores que trabajan a una presión superior a:
 + 0,18 N/mm².
-- 0,25 N/mm².
-- 0,40 N/mm².
-- 0,10 N/mm².
+- 0,25 N/mm² en servicio normal.
+- 0,40 N/mm² en la prueba hidrostática.
+- 0,10 N/mm² en la aspiración.
 E: Regla 3.34 del capítulo II-2.
 
 P: De acuerdo con la regla II-2/3 del Convenio SOLAS, un espacio de carga rodada se considera abierto si sus aberturas permanentes suman, como mínimo, este porcentaje de la superficie total de sus costados:
@@ -159,16 +159,16 @@ E: Regla 3.44: el calor lo suministra una superficie caliente, por ejemplo un ho
 
 P: Según la regla II-2/4.2.1 del Convenio SOLAS, salvo en los casos autorizados, no se usará combustible líquido cuyo punto de inflamación sea inferior a:
 + 60 °C.
-- 43 °C.
-- 55 °C.
-- 65 °C.
+- 43 °C en vaso abierto.
+- 55 °C en vaso cerrado.
+- 65 °C en vaso abierto.
 E: Regla 4.2.1.1. En los generadores de emergencia se admite combustible con punto de inflamación no inferior a 43 °C.
 
 P: De acuerdo con la regla II-2/4.2.1 del Convenio SOLAS, en los generadores de emergencia puede utilizarse combustible líquido cuyo punto de inflamación no sea inferior a:
 + 43 °C.
-- 60 °C.
-- 35 °C.
-- 50 °C.
+- 60 °C, como el resto del combustible.
+- 35 °C en vaso cerrado.
+- 50 °C en vaso abierto.
 E: Regla 4.2.1.2 del capítulo II-2.
 
 P: Según la regla II-2/4.2.1 del Convenio SOLAS, en los buques de carga puede permitirse como combustible el petróleo crudo, con punto de inflamación inferior al general, a condición de que:
@@ -201,9 +201,9 @@ E: Regla 4.2.2.3.5.1: como regla general tampoco terminarán en espacios de máq
 
 P: Según la regla II-2/4.2.2.6 del Convenio SOLAS, estarán debidamente aisladas las superficies con las que pueda entrar en contacto el combustible por un fallo del sistema cuando su temperatura supere:
 + 220 °C.
-- 180 °C.
-- 250 °C.
-- 300 °C.
+- 180 °C en servicio continuo.
+- 250 °C en cualquier condición.
+- 300 °C en régimen de plena carga.
 E: Regla 4.2.2.6.1 del capítulo II-2.
 
 P: De acuerdo con la regla II-2/4.5.1 del Convenio SOLAS, en los buques tanque las cámaras de bombas de carga, los tanques de carga, los tanques de decantación y los coferdanes se situarán:
@@ -292,9 +292,9 @@ E: Regla 7.5.5.2. El método IC exige detección de humo en pasillos y el IIIC d
 
 P: De acuerdo con la regla II-2/7.7 del Convenio SOLAS, los avisadores de accionamiento manual de los pasillos estarán dispuestos de modo que ninguna parte del pasillo diste de uno de ellos más de:
 + 20 m.
-- 10 m.
-- 30 m.
-- 40 m.
+- 10 m en buques de pasaje.
+- 30 m en cualquier caso.
+- 40 m en los pasillos largos.
 E: Regla 7.7: además, habrá un avisador manual en cada salida.
 
 P: Según la regla II-2/7.8 del Convenio SOLAS, en los buques que transportan más de 36 pasajeros cada miembro de la patrulla de incendios irá provisto de:
@@ -313,9 +313,9 @@ E: Regla 8.2: las tomas se dispondrán para que el humo no pueda entrar por amba
 
 P: Según la regla II-2/8.4 del Convenio SOLAS, las pantallas supresoras de corrientes de aire en las cámaras de aire detrás de cielos rasos y revestimientos estarán separadas por distancias no superiores a:
 + 14 m.
-- 20 m.
-- 10 m.
-- 40 m.
+- 20 m en los buques de carga.
+- 10 m en los buques de pasaje.
+- 40 m en los espacios públicos.
 E: Regla 8.4: en sentido vertical, las cámaras de aire estarán cerradas en cada cubierta.
 
 P: De acuerdo con la regla II-2/8.5 del Convenio SOLAS, el sistema de extracción de humo de los atrios debe poder extraer todo el humo acumulado en el espacio en un tiempo máximo de:
@@ -341,8 +341,8 @@ E: Tabla 9.7 (regla 9.2.4): también A-60 entre los alojamientos y las cámaras 
 
 P: Según la regla II-2/9.2.4.2.5 del Convenio SOLAS, en los buques tanque los contornos exteriores de las superestructuras con alojamientos que den a la zona de carga se aislarán a la norma "A-60", y en las partes laterales hasta una distancia del mamparo límite de:
 + 3 m.
-- 5 m.
-- 2 m.
+- 5 m del mamparo límite.
+- 2 m desde el puente.
 - 10 m.
 E: Regla 9.2.4.2.5: en los laterales, el aislamiento llega hasta la cara inferior de la cubierta del puente de navegación.
 
@@ -369,9 +369,9 @@ E: Regla 9.7.3.1.3: la válvula también podrá cerrarse a mano desde ambos lado
 
 P: Según la regla II-2/9.7.2.4 del Convenio SOLAS, en la redacción de MSC.365(93), los conductos de una cocina que atraviesen alojamientos, si su sección libre es superior a 0,45 m², serán de acero de un espesor mínimo de:
 + 5 mm.
-- 3 mm.
-- 4 mm.
-- 6 mm.
+- 3 mm en todo su recorrido.
+- 4 mm en los tramos verticales.
+- 6 mm, con aislamiento A-60.
 E: Regla 9.7.2.4.1.1: 3 mm por debajo de 0,075 m², 4 mm entre 0,075 y 0,45 m² y 5 mm por encima de 0,45 m².
 
 P: De acuerdo con la regla II-2/10.2.1.4 del Convenio SOLAS, ¿dónde se instalan las válvulas de aislamiento que separan la sección del colector contraincendios del espacio de máquinas de la bomba principal?
@@ -390,16 +390,16 @@ E: Regla 10.2.1.4.4: también en el frente de la toldilla, en lugar protegido.
 
 P: De acuerdo con la regla II-2/10.2.1.6 del Convenio SOLAS, en un buque de pasaje de arqueo bruto igual o superior a 4 000, la presión mínima en todas las bocas contraincendios será de:
 + 0,40 N/mm².
-- 0,30 N/mm².
-- 0,27 N/mm².
-- 0,25 N/mm².
+- 0,30 N/mm² con dos bombas.
+- 0,27 N/mm² en las bocas más altas.
+- 0,25 N/mm², como en los de carga.
 E: Regla 10.2.1.6: pasaje 0,40 (≥ 4 000) y 0,30 (< 4 000); carga 0,27 (≥ 6 000) y 0,25 (< 6 000) N/mm².
 
 P: Según la regla II-2/10.2.1.6 del Convenio SOLAS, en un buque de carga de arqueo bruto inferior a 6 000, la presión mínima en todas las bocas contraincendios será de:
 + 0,25 N/mm².
-- 0,27 N/mm².
-- 0,30 N/mm².
-- 0,20 N/mm².
+- 0,27 N/mm² en las bocas más altas.
+- 0,30 N/mm² con dos bombas.
+- 0,20 N/mm² en la cubierta expuesta.
 E: Regla 10.2.1.6 del capítulo II-2.
 
 P: De acuerdo con la regla II-2/10.2.1.7 del Convenio SOLAS, llevarán al menos una conexión internacional a tierra los buques de arqueo bruto igual o superior a:
@@ -425,16 +425,16 @@ E: Regla 10.2.2.2.2. Por debajo de 1 000: dos bombas motorizadas, una de ellas d
 
 P: Según la regla II-2/10.2.2.4 del Convenio SOLAS, en un buque de carga el caudal total de las bombas contraincendios principales no tiene que exceder de:
 + 180 m³/h.
-- 140 m³/h.
-- 250 m³/h.
-- 120 m³/h.
+- 140 m³/h por bomba.
+- 250 m³/h entre todas.
+- 120 m³/h en total.
 E: Regla 10.2.2.4.1.2: al menos 4/3 del caudal de cada bomba de sentina independiente de un buque de pasaje de las mismas dimensiones, sin que haga falta superar 180 m³/h.
 
 P: De acuerdo con la regla II-2/10.2.2.4 del Convenio SOLAS, cada una de las bombas contraincendios principales tendrá una capacidad no inferior a:
 + 25 m³/h.
-- 15 m³/h.
-- 40 m³/h.
-- 10 m³/h.
+- 15 m³/h en cualquier caso.
+- 40 m³/h en los buques de pasaje.
+- 10 m³/h en los buques pequeños.
 E: Regla 10.2.2.4.2: y no menos del 80 % del caudal total dividido por el número mínimo de bombas; podrá mantener al menos dos chorros.
 
 P: Según la regla II-2/10.2.3.1 del Convenio SOLAS, la longitud de las mangueras contraincendios en los espacios de máquinas estará entre:
@@ -509,9 +509,9 @@ E: Regla 10.5.6.2: en buques de pasaje de arqueo bruto igual o superior a 500 y 
 
 P: Según la regla II-2/10.6.3 del Convenio SOLAS, un pañol de pinturas protegido por un sistema de anhídrido carbónico debe recibir un volumen mínimo de gas libre igual al siguiente porcentaje del volumen bruto del espacio:
 + 40 %.
-- 30 %.
-- 35 %.
-- 50 %.
+- 30 % del volumen bruto.
+- 35 % del volumen neto.
+- 50 % del volumen bruto.
 E: Regla 10.6.3.1.1: otras opciones son polvo seco de 0,5 kg/m³ o agua de 5 l/m²·min.
 
 P: De acuerdo con la regla II-2/10.7.1 del Convenio SOLAS, los espacios de carga de los buques de carga de arqueo bruto igual o superior a 2 000 (salvo los de carga rodada y para vehículos) estarán protegidos por:
@@ -572,9 +572,9 @@ E: Regla 10.10.2.5: basta una si el buque (pasaje de no más de 36 pasajeros o c
 
 P: De acuerdo con la regla II-2/11.3 del Convenio SOLAS, el aislamiento de los componentes estructurales de aleación de aluminio debe impedir que la temperatura del alma supere la ambiente en más de:
 + 200 °C.
-- 140 °C.
-- 180 °C.
-- 250 °C.
+- 140 °C sobre la temperatura inicial.
+- 180 °C en cualquier punto.
+- 250 °C en una hora.
 E: Regla 11.3.1: en los elementos que soportan zonas de botes y balsas y divisiones "A", el límite se mantiene durante una hora; en los de divisiones "B", media hora.
 
 P: Según la regla II-2/11.6.2 del Convenio SOLAS, las aberturas de los buques tanque para los pequeños escapes por variaciones térmicas estarán por encima de la cubierta de tanques de carga a una altura no inferior a:

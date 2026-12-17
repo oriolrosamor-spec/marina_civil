@@ -14,7 +14,7 @@ P: Según la regla III/1 del Convenio SOLAS, un buque de carga que se transforme
 + Construido en la fecha en que comience la transformación.
 - Construido en la fecha en que se colocó su quilla original.
 - Construido en la fecha de expedición del nuevo certificado.
-- Construido en la fecha en que finalice la transformación.
+- Construido en la fecha en que finalice la transformación del buque.
 E: Regla 1.3.
 
 P: De acuerdo con la regla III/1.5 del Convenio SOLAS (MSC.317(89)), los mecanismos de suelta con carga de los botes salvavidas que no cumplían el Código IDS debían sustituirse, como máximo:
@@ -26,8 +26,8 @@ E: Regla 1.5, añadida por la MSC.317(89).
 
 P: Conforme a la regla III/2 del Convenio SOLAS, la Administración podrá eximir de prescripciones del capítulo a los buques que en su viaje no se alejen de la tierra más próxima más de:
 + 20 millas.
-- 50 millas.
-- 12 millas.
+- 50 millas de la costa.
+- 12 millas de la línea de base.
 - 200 millas.
 E: Regla 2.1. Pregunta del examen de 2026.
 
@@ -110,7 +110,7 @@ E: Regla 6.4.2. Al activarse, los sistemas de sonido recreativos se apagan autom
 
 P: De acuerdo con la regla III/6.5 del Convenio SOLAS, en los buques de pasaje construidos el 1-7-1997 o después, el sistema megafónico:
 + Tendrá al menos dos bucles separados y dos amplificadores independientes.
-- Tendrá un único bucle y un amplificador conectado a la fuente principal.
+- Tendrá un único bucle y un amplificador conectado a la fuente principal de energía.
 - Podrá ser sustituido por altavoces portátiles en cada uno de los puestos de reunión.
 - Tendrá al menos tres bucles y se alimentará exclusivamente desde baterías propias.
 E: Regla 6.5. Estará conectado a la fuente de energía eléctrica de emergencia.
@@ -173,9 +173,9 @@ E: Regla 10.2. En las balsas, la Administración puede aceptar personas adiestra
 
 P: De acuerdo con la regla III/11 del Convenio SOLAS, los puestos de reunión tendrán espacio suficiente para todas las personas asignadas a ellos, con al menos:
 + 0,35 m² por persona.
-- 0,25 m² por persona.
-- 0,50 m² por persona.
-- 1,00 m² por persona.
+- 0,25 m² por persona asignada.
+- 0,50 m² por persona asignada.
+- 1,00 m² por persona asignada.
 E: Regla 11.2.
 
 P: Conforme a la regla III/11.7 del Convenio SOLAS, en su redacción de la MSC.216(82), la escala de embarco de cada puesto deberá llegar hasta la flotación con calado mínimo:
@@ -195,14 +195,14 @@ E: Regla 12. Los puestos deben estar alejados de las hélices y de las partes mu
 P: De acuerdo con la regla III/13.1 del Convenio SOLAS, cada embarcación de supervivencia se estibará de modo que, en su posición de embarco, quede al menos:
 + A 2 m por encima de la flotación con el buque en carga máxima.
 - A 4,5 m por encima de la flotación con el buque en calado mínimo.
-- A 1 m por encima de la flotación con el buque en carga máxima.
+- A 1 m por encima de la flotación con el buque en carga máxima y adrizado.
 - A 15 m por encima de la flotación con el buque en calado mínimo.
 E: Regla 13.1.2. Se consideran asiento de hasta 10° y escora de hasta 20° o la que sumerja el borde de la cubierta de intemperie.
 
 P: Conforme a la regla III/13.1 del Convenio SOLAS, la estiba de las embarcaciones de supervivencia permitirá que dos tripulantes las preparen para el embarco y la puesta a flote en:
 + Menos de 5 minutos.
 - Menos de 10 minutos.
-- Menos de 2 minutos.
+- Menos de 2 minutos cada una.
 - Menos de 30 minutos.
 E: Regla 13.1.3.
 
@@ -243,7 +243,7 @@ E: Regla 17.3.
 
 P: Conforme a la regla III/17 del Convenio SOLAS, el tiempo de recuperación del bote de rescate con mar moderada y su asignación completa no excederá de:
 + 5 minutos.
-- 3 minutos.
+- 3 minutos en total.
 - 10 minutos.
 - 15 minutos.
 E: Regla 17.4.
@@ -300,7 +300,7 @@ E: Regla 19.3.6. También el equipo de protección personal, las comunicaciones 
 P: De acuerdo con la regla III/19.3 del Convenio SOLAS (MSC.152(78)), cada bote salvavidas se pondrá a flote con su tripulación y se maniobrará en el agua:
 + Al menos una vez cada tres meses durante un ejercicio de abandono.
 - Al menos una vez al mes durante un ejercicio de abandono del buque.
-- Al menos una vez cada seis meses en un puerto con aguas abrigadas.
+- Al menos una vez cada seis meses en un puerto con aguas abrigadas y sin pasaje.
 - Al menos una vez al año en presencia de un inspector de la Administración.
 E: Regla 19.3.4.4.
 
@@ -348,7 +348,7 @@ E: Regla 19.4.3. Cuando sea posible, se inflará y arriará una balsa destinada 
 
 P: Conforme a la regla III/19.5 del Convenio SOLAS, las fechas de las reuniones, los ejercicios y las sesiones de formación a bordo se anotarán:
 + En el diario de navegación que prescriba la Administración.
-- En un registro especial que custodia la compañía en tierra.
+- En un registro especial que custodia la compañía en sus oficinas de tierra.
 - En el certificado de seguridad del equipo del buque de carga.
 - En el cuadro de obligaciones expuesto en el puente del buque.
 E: Regla 19.5. Si no se hacen completos, se anotan las circunstancias y su alcance.
@@ -390,16 +390,16 @@ E: Regla 20.8.1. Pregunta del examen de 2025.
 
 P: Conforme a la regla III/20.8 del Convenio SOLAS, cada sistema de evacuación marino se desplegará desde el buque, de forma alternada:
 + Al menos una vez cada seis años.
-- Al menos una vez cada dos años.
+- Al menos una vez cada dos años, en puerto.
 - Al menos una vez cada cinco años.
 - Al menos una vez cada doce meses.
 E: Regla 20.8.2. Pregunta del examen de 2025.
 
 P: Según la regla III/20.9 del Convenio SOLAS, las unidades de destrinca hidrostática que no sean desechables recibirán servicio a intervalos de:
 + 12 meses, ampliables a 17 meses si no es viable.
-- 24 meses, ampliables a 30 meses si no es viable.
-- 6 meses, ampliables a 12 meses si no es viable.
-- Dos años y medio, sin posibilidad de ampliación.
+- 24 meses, ampliables a 30 meses si no es viable hacerlo.
+- 6 meses, ampliables a 12 meses si no es viable hacerlo.
+- Dos años y medio, sin posibilidad de ampliación alguna.
 E: Regla 20.9.
 
 P: De acuerdo con la regla III/20.11 del Convenio SOLAS (MSC.404(96)), los dispositivos de puesta a flote se someterán a una prueba de funcionamiento al menos cada cinco años con una carga de:
@@ -441,14 +441,14 @@ P: Según la regla III/21 del Convenio SOLAS, en los buques de pasaje que no efe
 + Seis.
 - Nueve.
 - Cuatro.
-- Doce.
+- Doce balsas.
 E: Regla 21.3.1. En los viajes internacionales cortos con las normas especiales de compartimentado, nueve (regla 21.3.2).
 
 P: De acuerdo con la regla III/22 del Convenio SOLAS, un buque de pasaje de eslora igual o superior a 120 m pero inferior a 180 m llevará, como mínimo:
 + 18 aros salvavidas.
-- 12 aros salvavidas.
-- 24 aros salvavidas.
-- 14 aros salvavidas.
+- 12 aros salvavidas en total.
+- 24 aros salvavidas en total.
+- 14 aros salvavidas en total.
 E: Regla 22.1. Escala: 8, 12, 18, 24 y 30 aros.
 
 P: Conforme a la regla III/22.2 del Convenio SOLAS, además de los chalecos prescritos, los buques de pasaje llevarán chalecos salvavidas para:
@@ -551,9 +551,9 @@ E: Regla 31.1.7. Pregunta del examen de 2020. Los que transporten cargas tóxica
 
 P: De acuerdo con la regla III/32 del Convenio SOLAS, un buque de carga de eslora igual o superior a 150 m pero inferior a 200 m llevará, como mínimo:
 + 12 aros salvavidas.
-- 10 aros salvavidas.
-- 14 aros salvavidas.
-- 18 aros salvavidas.
+- 10 aros salvavidas en total.
+- 14 aros salvavidas en total.
+- 18 aros salvavidas en total.
 E: Regla 32.1.1. Escala: 8, 10, 12 y 14 aros.
 
 P: Conforme a la regla III/32.3 del Convenio SOLAS (MSC.152(78)), en los buques de carga se proveerá un traje de inmersión de talla adecuada:
@@ -595,7 +595,7 @@ P: De acuerdo con la regla III/37 del Convenio SOLAS, el cuadro de obligaciones 
 + Avisarlos, comprobar su abrigo y chalecos, reunirlos, mantener el orden y llevar mantas.
 - Asignarles un bote salvavidas concreto y entregarles una radiobaliza personal a cada uno.
 - Anotar su nacionalidad en el diario de navegación antes de iniciar cada ejercicio semanal.
-- Realizar con ellos un ejercicio de abandono con puesta a flote de los botes cada semana.
+- Realizar con ellos un ejercicio de abandono con puesta a flote de los botes cada semana en puerto.
 E: Regla 37.5.
 
 P: Conforme a la regla III/38 del Convenio SOLAS, añadida por la MSC.216(82), los proyectos y disposiciones alternativos de dispositivos y medios de salvamento:

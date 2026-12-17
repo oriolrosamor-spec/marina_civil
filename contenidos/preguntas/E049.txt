@@ -34,7 +34,7 @@ E: Regla XIV/2.2.
 P: Según la regla XIV/2 del Convenio SOLAS, en la redacción de MSC.532(107) en vigor desde el 1-1-2026, los pesqueros de eslora total igual o superior a 24 m que operen en aguas polares:
 + Cumplen los capítulos 9-1 y 11-1 de la Parte I-A del Código Polar.
 - Quedan excluidos del capítulo XIV por no estar certificados conforme al capítulo I.
-- Cumplen toda la Parte I-A y llevan el Certificado para buque polar.
+- Cumplen toda la Parte I-A y llevan Certificado para buque polar.
 - Solo cumplen la Parte II-A del Código, relativa a la prevención de la contaminación.
 E: Regla XIV/2.1.2 y 2.3 (MSC.532(107)). Lo mismo los yates de recreo de arqueo bruto igual o superior a 300 sin fines comerciales y los buques de carga de arqueo bruto entre 300 y 500. Los construidos antes del 1-1-2026 cumplen a más tardar el 1-1-2027. Los capítulos 9-1 (navegación) y 11-1 (planificación del viaje) los añadió MSC.538(107).
 
@@ -167,7 +167,7 @@ E: Párrafo 1.3.6. El Certificado incluye un suplemento con el equipo prescrito 
 P: Según el párrafo 1.3 de la Parte I-A del Código Polar, si el idioma utilizado en el Certificado para buque polar no es el español, el francés ni el inglés:
 + El texto irá acompañado de una traducción a uno de estos idiomas.
 - El certificado deberá expedirse de nuevo en inglés por la Administración.
-- Bastará con una traducción al idioma de trabajo de la tripulación.
+- Bastará una traducción al idioma de trabajo de la tripulación.
 - El certificado no será válido en las aguas de los Estados árticos.
 E: Párrafo 1.3.5.
 

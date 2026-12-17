@@ -28,7 +28,7 @@ P: El Código internacional de Quimiqueros (Código CIQ) adoptado por Resolució
 + Dedicados al transporte a granel de productos químicos peligrosos o SNL que no sean petróleo.
 - De arqueo bruto inferior a 500 que transporten petróleo a granel en tanques independientes.
 - De arqueo bruto superior a 500 que transporten en bultos productos con riesgos de incendio.
-- Dedicados al transporte en bultos de productos químicos peligrosos y de sustancias nocivas.
+- Dedicados al transporte en bultos de productos químicos peligrosos y de sustancias nocivas sólidas.
 E: Párrafo 1.1.1. Preguntado en 2024.
 
 P: Según el párrafo 1.1.1 del Código CIQ, el Código es aplicable a los buques dedicados al transporte a granel de productos químicos peligrosos:
@@ -47,9 +47,9 @@ E: Párrafo 1.1.3. Por encima de ese valor se trata de gases licuados (Código C
 
 P: Según el párrafo 1.1.2 del Código CIQ, los productos cuyos riesgos para la seguridad y la contaminación no justifican la aplicación del Código figuran en:
 + El capítulo 18.
-- El capítulo 17.
-- El capítulo 19.
-- El capítulo 16.
+- El capítulo 17 del Código.
+- El capítulo 19 del Código.
+- El capítulo 16 del Código.
 E: Párrafo 1.1.2.
 
 P: Conforme al párrafo 1.1.4 del Código CIQ, a los efectos del Convenio SOLAS el Código es aplicable a los buques que transporten productos del capítulo 17 identificados en la columna d con:
@@ -61,7 +61,7 @@ E: Párrafo 1.1.4.
 
 P: De acuerdo con el párrafo 1.1.5 del Código CIQ, a los efectos del MARPOL el Código es aplicable a los buques tanque para sustancias nocivas líquidas que transporten sustancias identificadas en la columna c del capítulo 17 con:
 + Las letras X, Y o Z.
-- Las letras S o S/P.
+- Las letras S o S/P solamente.
 - Las letras A, B, C o D.
 - Los números 1, 2 o 3.
 E: Párrafo 1.1.5. Son las categorías de contaminación del Anexo II del MARPOL.
@@ -75,21 +75,21 @@ E: Párrafo 1.1.7: buques con quilla colocada el 1-7-1986 o posteriormente, de c
 
 P: Según el párrafo 1.1.7 del Código CIQ, salvo disposición expresa en otro sentido, el Código es aplicable a todo buque cuya quilla haya sido colocada, o se encuentre en fase equivalente:
 + El 1 de julio de 1986 o posteriormente.
-- El 1 de enero de 2007 o posteriormente.
-- El 1 de julio de 2016 o posteriormente.
-- El 6 de abril de 1987 o posteriormente.
+- El 1 de enero de 2007 o posteriormente, sin excepción.
+- El 1 de julio de 2016 o posteriormente, sin excepción.
+- El 6 de abril de 1987 o posteriormente, sin excepción.
 E: Párrafo 1.1.7.
 
 P: De acuerdo con el párrafo 1.1.7 del Código CIQ, se considera fase equivalente a la colocación de la quilla el montaje que suponga la utilización de no menos de:
 + 50 toneladas del material estructural estimado o un 1 % de dicho total, si es menor.
 - 100 toneladas del material estructural estimado o un 5 % de dicho total, si es menor.
-- 50 toneladas del material estructural estimado o un 3 % de dicho total, si es mayor.
-- 10 toneladas del material estructural estimado o un 1 % de dicho total, si es mayor.
+- 50 toneladas del material estructural estimado o un 3 % de dicho total, si este es mayor.
+- 10 toneladas del material estructural estimado o un 1 % de dicho total, si este es mayor.
 E: Párrafo 1.1.7.2.
 
 P: Conforme al párrafo 1.1.8 del Código CIQ, todo buque transformado en buque tanque quimiquero el 1 de julio de 1986 o posteriormente:
 + Se considerará construido en la fecha en que comience la transformación.
-- Se considerará construido en la fecha en que termine la transformación.
+- Se considerará construido en la fecha en que termine la transformación del buque.
 - Se considerará construido en la fecha de colocación de la quilla original.
 - Quedará exento del Código si fue construido antes del 1 de julio de 1986.
 E: Párrafo 1.1.8.
@@ -313,8 +313,8 @@ E: Párrafo 2.5.2.
 
 P: Según el párrafo 2.6.1 del Código CIQ, en los buques de tipo 1 y de tipo 2 los tanques de carga no estarán, en ningún punto, a una distancia de la chapa del forro inferior a:
 + 760 mm.
-- 350 mm.
-- 600 mm.
+- 350 mm medidos en vertical.
+- 600 mm medidos en vertical.
 - 1000 mm.
 E: Párrafos 2.6.1.1 y 2.6.1.2. No se aplica a los tanques de residuos diluidos del lavado de tanques.
 
@@ -341,9 +341,9 @@ E: Párrafo 2.6.2.
 
 P: Según el párrafo 2.7.2 del Código CIQ, la permeabilidad que se supone en los espacios ocupados como alojamientos es:
 + 0,95.
-- 0,85.
-- 0,60.
-- 0,90.
+- 0,85 en todo caso.
+- 0,60 en todo caso.
+- 0,90 en todo caso.
 E: Párrafo 2.7.2. Maquinaria, 0,85; pertrechos, 0,60; espacios perdidos, 0,95.
 
 P: Conforme al párrafo 2.7.3 del Código CIQ, cuando la avería suponga la perforación de un tanque que contenga líquido:
@@ -406,7 +406,7 @@ P: De acuerdo con el párrafo 3.1.3 del Código CIQ, las cargas que reaccionen d
 + Dispondrán de sistemas separados de bombeo, tuberías y respiración de los tanques.
 - Podrán compartir el sistema de respiración si se instalan válvulas de presión y vacío.
 - Solo podrán transportarse en buques de tipo 1 con tanques independientes de presión.
-- Se separarán de las demás cargas únicamente mediante un mamparo de acero sencillo.
+- Se separarán de las demás cargas únicamente mediante un mamparo de acero sencillo y estanco.
 E: Párrafo 3.1.3. Se segregan por coferdán, espacio perdido, cámara de bombas, tanque vacío o tanque con carga compatible.
 
 P: Según el párrafo 3.2.3 del Código CIQ, las entradas y aberturas de los espacios de alojamiento se situarán a una distancia del extremo de la superestructura encarado con la zona de la carga de al menos:
@@ -418,9 +418,9 @@ E: Párrafo 3.2.3. Las ventanas y portillos en esa zona serán de tipo fijo.
 
 P: Conforme al párrafo 3.4.2 del Código CIQ, el paso libre de los accesos a través de aberturas horizontales, escotillas o registros será como mínimo de:
 + 600 mm × 600 mm.
-- 600 mm × 800 mm.
-- 500 mm × 500 mm.
-- 800 mm × 800 mm.
+- 600 mm × 800 mm, en general.
+- 500 mm × 500 mm, en general.
+- 800 mm × 800 mm, en general.
 E: Párrafo 3.4.2. Las aberturas verticales, 600 × 800 mm (3.4.3).
 
 P: Según el párrafo 3.7.2 del Código CIQ, los conductos de carga y descarga por la proa o por la popa:
@@ -474,16 +474,16 @@ E: Párrafo 5.7.2.
 
 P: Según el capítulo 6 del Código CIQ, la información sobre la compatibilidad de la carga con los materiales de construcción antes de transportar el producto la facilitará:
 + El expedidor de la carga, al explotador del buque o al capitán.
-- El astillero, a la Administración del Estado de abanderamiento.
+- El astillero constructor, a la Administración del Estado de abanderamiento.
 - La organización reconocida, al Estado rector del puerto de carga.
 - El capitán, a la terminal de carga antes de iniciar la operación.
 E: Párrafo 6.4. El astillero informa antes de la entrega del buque (6.2).
 
 P: Conforme al párrafo 8.1.1 del Código CIQ, salvo disposición expresa en otro sentido, el capítulo 8 sobre medios de respiración de los tanques se aplica a los buques construidos:
 + El 1 de enero de 1994 o posteriormente.
-- El 1 de julio de 1986 o posteriormente.
-- El 1 de enero de 2007 o posteriormente.
-- El 1 de julio de 2002 o posteriormente.
+- El 1 de julio de 1986 o posteriormente, sin excepción.
+- El 1 de enero de 2007 o posteriormente, sin excepción.
+- El 1 de julio de 2002 o posteriormente, sin excepción.
 E: Párrafo 8.1.1.
 
 P: Según el párrafo 8.3.1 del Código CIQ, en el sistema de respiración libre de los tanques:
@@ -502,9 +502,9 @@ E: Párrafo 8.2.4.2.
 
 P: Según el párrafo 8.5 del Código CIQ, introducido por la Resolución MSC.369(93), la purga de los tanques de carga con gas inerte antes de la desgasificación continuará hasta que la concentración de vapores inflamables se haya reducido a menos del:
 + 2 % en volumen.
-- 5 % en volumen.
-- 8 % en volumen.
-- 1 % en volumen.
+- 5 % en volumen de oxígeno.
+- 8 % en volumen de oxígeno.
+- 1 % en volumen de oxígeno.
 E: Párrafo 8.5. Los tubos de salida permiten 20 m/s y están al menos a 2 m sobre cubierta.
 
 P: Conforme a las notas aclaratorias del capítulo 17 del Código CIQ, en la redacción de la Resolución MSC.460(101), la columna c indica:

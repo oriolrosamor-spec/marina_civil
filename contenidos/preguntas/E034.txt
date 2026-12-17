@@ -5,9 +5,9 @@
 
 P: De acuerdo con la Resolución MSC.48(66), el Código internacional de dispositivos de salvamento (Código IDS) es obligatorio en virtud del Convenio SOLAS desde:
 + El 1 de julio de 1998.
-- El 1 de julio de 1996.
+- El 1 de julio de 1996, para todos.
 - El 1 de febrero de 1992.
-- El 1 de enero de 2002.
+- El 1 de enero de 2002, para todos.
 E: Preámbulo del Código IDS. Es obligatorio en virtud de la regla III/34 del SOLAS.
 
 P: Según el preámbulo del Código IDS (MSC.48(66)), las enmiendas al Código se aprobarán y entrarán en vigor:
@@ -41,7 +41,7 @@ E: Párrafo 1.2.2.6.
 P: Conforme al párrafo 1.2.3 del Código IDS, las baterías de los dispositivos de salvamento que no lleven marcada la fecha de caducidad:
 + Podrán utilizarse si se sustituyen cada año.
 - Podrán utilizarse si se sustituyen cada dos años.
-- No podrán utilizarse en ningún caso a bordo.
+- No podrán utilizarse en ningún caso a bordo del buque.
 - Se sustituyen en cada reconocimiento de renovación.
 E: Párrafo 1.2.3. En los acumuladores basta con poder comprobar fácilmente el estado del electrolito.
 
@@ -61,9 +61,9 @@ E: Párrafo 2.1.1.3. Su masa mínima es de 2,5 kg.
 
 P: Conforme a la sección 2.1 del Código IDS, el aro salvavidas resistirá sin daños una caída al agua desde la altura a la que vaya estibado o desde:
 + 30 m, si este valor es mayor.
-- 18 m, si este valor es mayor.
+- 18 m, si este valor es mayor que aquella.
 - 4,5 m, si este valor es mayor.
-- 60 m, si este valor es mayor.
+- 60 m, si este valor es mayor que aquella.
 E: Párrafo 2.1.1.6.
 
 P: Según la sección 2.1 del Código IDS, las luces de encendido automático de los aros salvavidas serán:
@@ -89,9 +89,9 @@ E: Párrafo 2.1.4.
 
 P: Según el cuadro 2.1 del Código IDS (MSC.207(81)), los chalecos salvavidas de talla «niño» corresponden a usuarios con un peso:
 + De 15 kg o más, pero de menos de 43 kg.
-- De 10 kg o más, pero de menos de 40 kg.
-- De 15 kg o más, pero de menos de 50 kg.
-- De 20 kg o más, pero de menos de 43 kg.
+- De 10 kg o más, pero de menos de 40 kg de peso.
+- De 15 kg o más, pero de menos de 50 kg de peso.
+- De 20 kg o más, pero de menos de 43 kg de peso.
 E: Párrafo 2.2.1.2. Bebé: menos de 15 kg; adulto: 43 kg o más.
 
 P: De acuerdo con la sección 2.2 del Código IDS (MSC.207(81)), los chalecos salvavidas para adultos estarán fabricados de modo que:
@@ -111,7 +111,7 @@ E: Párrafo 2.2.1.5.6.
 P: Según la sección 2.2 del Código IDS, la flotabilidad del chaleco salvavidas no se reducirá, tras 24 horas de inmersión en agua dulce, en más de:
 + Un 5 %.
 - Un 10 %.
-- Un 2 %.
+- Un 2 % de la inicial.
 - Un 15 %.
 E: Párrafo 2.2.1.11.
 
@@ -187,9 +187,9 @@ E: Párrafo 4.1.1.1.
 
 P: Conforme a la sección 4.1 del Código IDS, la balsa salvavidas y su equipo seguirán funcionando correctamente cuando se la deje caer al agua desde una altura de:
 + 18 m, o desde su altura de estiba si es mayor.
-- 30 m, o desde su altura de estiba si es mayor.
+- 30 m, o desde su altura de estiba si esta es mayor.
 - 4,5 m, o desde su altura de estiba si es mayor.
-- 15 m, o desde su altura de estiba si es mayor.
+- 15 m, o desde su altura de estiba si esta es mayor.
 E: Párrafo 4.1.1.2.
 
 P: Según la sección 4.1 del Código IDS, en las balsas salvavidas que puedan dar cabida a más de ocho personas habrá:
@@ -202,15 +202,15 @@ E: Párrafo 4.1.1.5.3.
 P: De acuerdo con la sección 4.1 del Código IDS, no se aprobará ninguna balsa salvavidas cuya capacidad de transporte sea inferior a:
 + Seis personas.
 - Cuatro personas.
-- Ocho personas.
-- Diez personas.
+- Ocho personas como mínimo.
+- Diez personas como mínimo.
 E: Párrafo 4.1.2.1.
 
 P: Conforme a la sección 4.1 del Código IDS, salvo que se ponga a flote con un dispositivo aprobado o no esté proyectada para ser trasladada de banda, la masa total de la balsa con su envoltura y equipo no excederá de:
 + 185 kg.
-- 150 kg.
-- 250 kg.
-- 100 kg.
+- 150 kg con su equipo.
+- 250 kg con su equipo.
+- 100 kg sin su equipo.
 E: Párrafo 4.1.2.2, modificado por la MSC.218(82).
 
 P: Según la sección 4.1 del Código IDS, la boza de la balsa salvavidas tendrá una longitud igual, como mínimo:
@@ -229,8 +229,8 @@ E: Párrafo 4.1.4.1.1 (BOE-A-1999-5464 corrige «3,8 m/s» por «3,5 m/s»). Cue
 
 P: Conforme a la sección 4.1 del Código IDS, todas las balsas salvavidas de pescante de los buques de carga estarán dispuestas de modo que su asignación completa de personas pueda embarcar en ellas, desde la orden de embarco, en:
 + Tres minutos como máximo.
-- Seis minutos como máximo.
-- Diez minutos como máximo.
+- Seis minutos como máximo, de día.
+- Diez minutos como máximo, de noche.
 - Treinta minutos como máximo.
 E: Párrafo 4.1.4.3. Pregunta del examen de 2020, que proponía «seis minutos» como distractor.
 
@@ -306,9 +306,9 @@ E: Párrafo 4.2.8.1.1. A –30 °C, con las válvulas de alivio funcionando, 1,1
 
 P: De acuerdo con la sección 4.4 del Código IDS, no se aprobará ningún bote salvavidas destinado a llevar más de:
 + 150 personas.
-- 100 personas.
-- 200 personas.
-- 120 personas.
+- 100 personas en total.
+- 200 personas en total.
+- 120 personas en total.
 E: Párrafo 4.4.2.1.
 
 P: Conforme a la sección 4.4 del Código IDS (MSC.272(85)), la capacidad de un bote salvavidas arriado con tiras se calcula con personas de una masa media de:
@@ -363,8 +363,8 @@ E: Párrafo 4.4.7.6.9. Los cables de accionamiento tienen un factor de seguridad
 P: Según la sección 4.4 del Código IDS, el equipo de todo bote salvavidas incluirá agua dulce en cantidad de:
 + 3 litros por persona que el bote esté autorizado a llevar.
 - 1,5 litros por persona que el bote esté autorizado a llevar.
-- 5 litros por persona que el bote esté autorizado a llevar.
-- 2 litros por persona que el bote esté autorizado a llevar.
+- 5 litros por persona que el bote esté autorizado a llevar a bordo.
+- 2 litros por persona que el bote esté autorizado a llevar a bordo.
 E: Párrafo 4.4.8.9. Pregunta relacionada con el examen de 2022: la lista del equipo del bote figura en el Código IDS.
 
 P: De acuerdo con la sección 4.4 del Código IDS (MSC.459(101)), no necesitan llevar remos flotantes:
@@ -397,8 +397,8 @@ E: Párrafo 4.6.6.1, para el número de personas que el bote puede llevar. El me
 
 P: Según la Resolución MSC.535(107), que añade los párrafos 4.6.6 y 4.6.7 al Código IDS sobre la ventilación de los botes salvavidas totalmente cerrados, estas disposiciones se aplican a los botes:
 + Instalados a partir del 1 de enero de 2029.
-- Instalados a partir del 1 de enero de 2026.
-- Instalados a partir del 1 de julio de 2025.
+- Instalados a partir del 1 de enero de 2026, todos.
+- Instalados a partir del 1 de julio de 2025, todos.
 - Instalados en cualquier fecha, en la próxima revisión.
 E: Párrafo 4 de la resolución. Las enmiendas entraron en vigor el 1 de enero de 2026, pero se aplican a los botes totalmente cerrados instalados a partir del 1 de enero de 2029.
 
@@ -439,8 +439,8 @@ E: Sección 4.8. La presión interior no variará más de 20 hPa respecto de la 
 
 P: De acuerdo con la sección 4.9 del Código IDS, todo bote salvavidas protegido contra incendios podrá proteger, a flote y envuelto en llamas de hidrocarburos, al número total de personas que esté autorizado a llevar durante:
 + Ocho minutos como mínimo.
-- Diez minutos como mínimo.
-- Tres minutos como mínimo.
+- Diez minutos como mínimo, a plena carga.
+- Tres minutos como mínimo, a plena carga.
 - Quince minutos como mínimo.
 E: Párrafo 4.9.1. El sistema de aspersión toma el agua del mar con una bomba autocebante.
 
@@ -475,8 +475,8 @@ E: Párrafo 5.1.4.4.
 P: Según la sección 5.1 del Código IDS, las cámaras neumáticas de un bote de rescate inflado proveerán un volumen mínimo por persona de:
 + 0,17 m³.
 - 0,096 m³.
-- 0,35 m³.
-- 0,50 m³.
+- 0,35 m³ por persona.
+- 0,50 m³ por persona.
 E: Párrafo 5.1.3.6.
 
 P: De acuerdo con la sección 6.1 del Código IDS, el dispositivo de puesta a flote no dependerá para poner a flote la embarcación:
@@ -488,9 +488,9 @@ E: Párrafo 6.1.1.3. La MSC.459(101) exime a ciertos botes de rescate de hasta 7
 
 P: Conforme a la sección 6.1 del Código IDS (MSC.425(98)), el dispositivo de puesta a flote y sus accesorios, salvo el chigre, soportarán una carga estática de prueba de fábrica de, como mínimo:
 + 2,2 veces la carga máxima de trabajo.
-- 1,1 veces la carga máxima de trabajo.
-- 1,5 veces la carga máxima de trabajo.
-- 4,5 veces la carga máxima de trabajo.
+- 1,1 veces la carga máxima de trabajo prevista.
+- 1,5 veces la carga máxima de trabajo prevista.
+- 4,5 veces la carga máxima de trabajo prevista.
 E: Párrafo 6.1.1.5. Factor de seguridad de 4,5 en elementos estructurales y de 6 en tiras, cadenas, eslabones y motones.
 
 P: Según la sección 6.1 del Código IDS, los frenos del chigre de un dispositivo de puesta a flote superarán:
@@ -523,16 +523,16 @@ E: Párrafo 6.1.1.9. Los de botes de rescate rápidos izan el bote con seis pers
 
 P: Según la sección 6.1 del Código IDS, la velocidad de arriado de un bote de rescate rápido con su asignación completa de personas y equipo:
 + No será superior a 1 m/s.
-- No será inferior a 1 m/s.
+- No será inferior a 1 m/s en ningún caso.
 - No será superior a 0,3 m/s.
-- No será inferior a 2 m/s.
+- No será inferior a 2 m/s en ningún caso.
 E: Párrafo 6.1.7.5 (MSC.218(82)).
 
 P: De acuerdo con la sección 6.1 del Código IDS, los peldaños de las escalas de embarco estarán colocados a intervalos iguales de:
 + 300 mm como mínimo y 380 mm como máximo.
-- 250 mm como mínimo y 300 mm como máximo.
-- 350 mm como mínimo y 450 mm como máximo.
-- 400 mm como mínimo y 480 mm como máximo.
+- 250 mm como mínimo y 300 mm como máximo entre sí.
+- 350 mm como mínimo y 450 mm como máximo entre sí.
+- 400 mm como mínimo y 480 mm como máximo entre sí.
 E: Párrafo 6.1.6.2.4. Sus dimensiones mínimas son 480 × 115 × 25 mm.
 
 P: Conforme al apartado 6.2 del Código IDS, un sistema de evacuación marino:
@@ -544,9 +544,9 @@ E: Párrafo 6.2.2.1.1. Pregunta de los exámenes de 2018 y 2026.
 
 P: Según el apartado 6.2 del Código IDS, el sistema de evacuación marino permitirá trasladar a todas las personas para las que esté proyectado hasta las balsas infladas, desde la señal de abandono, en:
 + 30 minutos en un buque de pasaje y 10 minutos en un buque de carga.
-- 20 minutos en un buque de pasaje y 10 minutos en un buque de carga.
-- 30 minutos en un buque de pasaje y 20 minutos en un buque de carga.
-- 10 minutos en un buque de pasaje y 30 minutos en un buque de carga.
+- 20 minutos en un buque de pasaje y 10 minutos en un buque de carga, en total.
+- 30 minutos en un buque de pasaje y 20 minutos en un buque de carga, en total.
+- 10 minutos en un buque de pasaje y 30 minutos en un buque de carga, en total.
 E: Párrafo 6.2.2.1.2. Pregunta de los exámenes de 2018, 2024 y 2026.
 
 P: De acuerdo con el apartado 6.2 del Código IDS y su corrección de erratas, el sistema de evacuación marino se podrá desplegar desde el buque:
@@ -600,9 +600,9 @@ E: Párrafo 2.1. También a los dispositivos de puesta a flote y aparejos de sue
 
 P: Conforme a la Resolución MSC.402(96), las prescripciones sobre mantenimiento, examen minucioso, prueba de funcionamiento, revisión y reparación de los botes tienen efecto desde:
 + El 1 de enero de 2020.
-- El 1 de julio de 2016.
-- El 1 de julio de 2014.
-- El 1 de enero de 2024.
+- El 1 de julio de 2016, para todos.
+- El 1 de julio de 2014, para todos.
+- El 1 de enero de 2024, para todos.
 E: Resolución MSC.402(96), punto 2, con la entrada en vigor de las enmiendas MSC.404(96) a las reglas III/3 y III/20.
 
 P: Según la Resolución MSC.402(96), las inspecciones semanales y mensuales y el mantenimiento de rutina especificados en los manuales serán realizados:

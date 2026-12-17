@@ -12,8 +12,8 @@ E: Resolución MSC.391(95) y regla II-1/57 del SOLAS (parte G, añadida por MSC.
 
 P: Según la regla II-1/57 del Convenio SOLAS, los buques a los que se aplica la parte G del capítulo II-1 cumplirán las prescripciones del:
 + Código IGF.
-- Código CIG.
-- Código IBC.
+- Código CIG, en todo caso.
+- Código IBC, en lo aplicable.
 - Código SSCI.
 E: Regla 57, introducida por la Resolución MSC.392(95), salvo lo dispuesto en las reglas 56.4 y 56.5.
 
@@ -82,8 +82,8 @@ E: Regla 6.3.1.
 
 P: Según la regla 6.3.2 del Código IGF, la presión de servicio máxima autorizada (PSMA) del tanque de combustible de gas no será superior al:
 + 90 % del MARVS.
-- 75 % del MARVS.
-- 98 % del MARVS.
+- 75 % del MARVS, como máximo.
+- 98 % del MARVS en servicio.
 - 110 % del MARVS.
 E: Regla 6.3.2.
 
@@ -103,9 +103,9 @@ E: Definición 2.2.18.
 
 P: En el Código IGF, se considera «alta presión» la presión máxima de servicio superior a:
 + 1,0 MPa.
-- 0,7 MPa.
+- 0,7 MPa manométricos.
 - 0,28 MPa.
-- 2,0 MPa.
+- 2,0 MPa manométricos.
 E: Definición 2.2.22.
 
 P: El Código IGF define el «límite de carga» como:
@@ -189,7 +189,7 @@ P: Según el Código IGF, en un buque de carga con un tanque de combustible de v
 + 2 m.
 - 0,8 m.
 - 1,5 m.
-- 3 m.
+- 3 m como mínimo.
 E: Regla 5.3.3.4.2. Para Vc ≤ 1 000 m³ es 0,8 m y entre ambos valores se aplica una fórmula.
 
 P: Conforme a la regla 5.3.3 del Código IGF, el límite más bajo de los tanques de combustible estará por encima de la línea de trazado del forro del fondo a una distancia mínima de:
@@ -229,15 +229,15 @@ E: Regla 6.4.4.1, salvo criterios diferentes para viajes concretos.
 
 P: Según la regla 6.8.1 del Código IGF, los tanques de almacenamiento de gas licuado no se llenarán a más de un volumen equivalente, a la temperatura de referencia, al:
 + 98 % de su capacidad.
-- 95 % de su capacidad.
-- 90 % de su capacidad.
-- 85 % de su capacidad.
+- 95 % de su capacidad total.
+- 90 % de su capacidad total.
+- 85 % de su capacidad total.
 E: Regla 6.8.1. Con medidas especiales, si el calentamiento por incendio exterior es improbable, puede admitirse un límite superior, nunca por encima del 95 % (6.8.2 y, para buques desde 2024, 6.8.3).
 
 P: Conforme al Código IGF, cuando la probabilidad de que el contenido del tanque se caliente por un incendio externo sea insignificante, se puede permitir un límite de carga superior al calculado con la temperatura de referencia, pero nunca por encima del:
 + 95 %.
-- 98 %.
-- 99 %.
+- 98 % de la capacidad.
+- 99 % de la capacidad.
 - 100 %.
 E: Regla 6.8.2 (6.8.3 para buques construidos desde el 1-1-2024, según MSC.458(101)).
 
@@ -257,9 +257,9 @@ E: Regla 6.9.1. Ventilar el vapor para controlar la presión no es aceptable sal
 
 P: Conforme a la regla 6.9.2.1 del Código IGF, para el servicio a escala mundial las temperaturas ambiente superiores de proyecto serán:
 + 32 °C para el mar y 45 °C para el aire.
-- 25 °C para el mar y 35 °C para el aire.
-- 35 °C para el mar y 50 °C para el aire.
-- 30 °C para el mar y 40 °C para el aire.
+- 25 °C para el mar y 35 °C para el aire, en verano.
+- 35 °C para el mar y 50 °C para el aire, a la sombra.
+- 30 °C para el mar y 40 °C para el aire, en cubierta.
 E: Regla 6.9.2.1. Para zonas especialmente frías o cálidas decide la Administración.
 
 P: Según el Código IGF enmendado por la Resolución MSC.475(102), los sistemas de control de la presión de los tanques de combustible:
@@ -376,8 +376,8 @@ E: Regla 12.4.1. Las zonas se dividen en emplazamientos 0, 1 y 2 (12.4.2).
 
 P: Según el Código IGF, el interior de los tanques de combustible y de las tuberías de alivio de presión y respiración de los tanques es:
 + Emplazamiento 0 de una zona potencialmente peligrosa.
-- Emplazamiento 1 de una zona potencialmente peligrosa.
-- Emplazamiento 2 de una zona potencialmente peligrosa.
+- Emplazamiento 1 de una zona potencialmente peligrosa, en todo caso.
+- Emplazamiento 2 de una zona potencialmente peligrosa, con ventilación.
 - Una zona no potencialmente peligrosa si está inertizada.
 E: Regla 12.5.1.
 

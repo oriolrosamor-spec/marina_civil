@@ -14,7 +14,7 @@ P: Según la Resolución MSC.370(93), de 22 de mayo de 2014, relativa al Código
 + Se sustituye el texto íntegro del Código CIG, con entrada en vigor el 1 de enero de 2016.
 - Se añade un nuevo capítulo sobre buques que utilicen gas como combustible, en vigor en 2017.
 - Se deroga el Código CIG y sus disposiciones se incorporan al capítulo VII del Convenio SOLAS.
-- Se modifica solo el capítulo 19 del Código, que contiene la lista de productos regulados.
+- Se modifica solo el capítulo 19 del Código, que contiene la lista de productos regulados por él.
 E: Párrafos 1 y 3 de la Resolución MSC.370(93) y anexo: «Se sustituye el texto íntegro del Código CIG».
 
 P: De acuerdo con el párrafo 1.1.1 del Código CIG, el Código se aplica a los buques que se dediquen al transporte a granel de gases licuados:
@@ -33,16 +33,16 @@ E: Párrafo 1.1.1.
 
 P: Conforme al párrafo 1.1.2 del Código CIG, revisado por la Resolución MSC.370(93), el texto revisado se aplica a los buques cuya quilla haya sido colocada, o cuya construcción se halle en una fase equivalente:
 + El 1 de julio de 2016 o posteriormente.
-- El 1 de enero de 2016 o posteriormente.
-- El 1 de julio de 1986 o posteriormente.
-- El 1 de enero de 2014 o posteriormente.
+- El 1 de enero de 2016 o posteriormente, sin excepción.
+- El 1 de julio de 1986 o posteriormente, sin excepción.
+- El 1 de enero de 2014 o posteriormente, sin excepción.
 E: Párrafo 1.1.2.1. A los construidos entre el 1-7-1986 y el 1-7-2016 se les aplica el Código de la MSC.5(48) enmendado (1.1.2.3).
 
 P: Según el párrafo 1.1.3 del Código CIG, todo buque que sea transformado en buque gasero el 1 de julio de 2016 o posteriormente:
 + Se considerará construido en la fecha en que comience la transformación.
 - Se considerará construido en la fecha de colocación de su quilla original.
 - Quedará exento del Código si fue construido antes del 1 de julio de 1986.
-- Se considerará construido en la fecha en que termine la transformación.
+- Se considerará construido en la fecha en que termine la transformación del buque.
 E: Párrafo 1.1.3.
 
 P: Según lo estipulado en el Código internacional de gaseros (Código CIG), ¿cuál de las siguientes afirmaciones es correcta?
@@ -68,7 +68,7 @@ E: Párrafo 1.1.6.1.
 
 P: Según el preámbulo del Código CIG revisado, las instalaciones flotantes de producción, almacenamiento y descarga (IFPAD) proyectadas para manipular gases licuados a granel:
 + No quedan comprendidas en el Código, aunque sus proyectistas pueden aplicarlo.
-- Deben cumplir íntegramente el Código como si fueran buques gaseros de tipo 1G.
+- Deben cumplir íntegramente el Código como si fueran buques gaseros de tipo 1G, sin excepciones.
 - Solo deben cumplir los capítulos 4 y 11 del Código, sobre contención e incendios.
 - Quedan sujetas al Código solo cuando realicen operaciones de trasbordo de carga.
 E: Párrafo 10 del preámbulo.
@@ -126,7 +126,7 @@ P: Según el párrafo 1.4.4 del Código CIG, a todo buque gasero que realice via
 + Un Certificado internacional de aptitud para el transporte de gases licuados a granel.
 - Un Certificado internacional de aptitud para el transporte de productos químicos peligrosos.
 - Un Certificado de seguridad del equipo para buque de carga con anexo de gases licuados.
-- Un Certificado internacional de prevención de la contaminación por sustancias nocivas.
+- Un Certificado internacional de prevención de la contaminación por sustancias nocivas líquidas.
 E: Párrafo 1.4.4.1.
 
 P: De acuerdo con el párrafo 1.4.6.1 del Código CIG, el Certificado internacional de aptitud para el transporte de gases licuados a granel se expedirá para un periodo que no excederá de:
@@ -236,9 +236,9 @@ E: Párrafo 2.3.1.1.3.
 
 P: Según el párrafo 2.3.1 del Código CIG, la extensión vertical de la avería en el fondo es:
 + B/15 o 2 m, si este valor es menor.
-- B/6 o 10 m, si este valor es menor.
+- B/6 o 10 m, si este valor es menor, en todo caso.
 - B/5 o 11,5 m, si este valor es menor.
-- B/10 o 3 m, si este valor es menor.
+- B/10 o 3 m, si este valor es menor, en todo caso.
 E: Párrafo 2.3.1.2.3, medida desde la línea de trazado del forro del fondo en el eje longitudinal.
 
 P: De acuerdo con el párrafo 2.3.1 del Código CIG, la extensión transversal de la avería en el fondo situada a 0,3 L de la perpendicular de proa es:
@@ -259,12 +259,12 @@ P: Conforme al párrafo 2.4.1 del Código CIG, para tanques de carga de volumen 
 + 2 m.
 - 0,8 m.
 - 1,2 m.
-- 3 m.
+- 3 m en todo caso.
 E: Párrafo 2.4.1.1.4. Para Vc ≤ 1000 m³ es 0,8 m.
 
 P: Según el párrafo 2.4.4 del Código CIG, los tanques de carga:
 + No se ubicarán a proa del mamparo de colisión.
-- No se ubicarán a popa del espacio de máquinas.
+- No se ubicarán a popa del espacio de máquinas, en ningún caso.
 - Se ubicarán siempre por encima del doble fondo.
 - Se ubicarán siempre en la mitad de proa del buque.
 E: Párrafo 2.4.4.
@@ -278,9 +278,9 @@ E: Párrafo 2.4.3.
 
 P: Según el párrafo 2.5.2 del Código CIG, la permeabilidad que se supone en los espacios ocupados por maquinaria es:
 + 0,85.
-- 0,95.
-- 0,60.
-- 0,90.
+- 0,95 en todo caso.
+- 0,60 en todo caso.
+- 0,90 en todo caso.
 E: Párrafo 2.5.2. Alojamiento y espacios perdidos, 0,95; pertrechos, 0,60.
 
 P: Conforme al párrafo 2.6.1 del Código CIG, se supondrá que resisten averías en cualquier punto de su eslora, sin salvedades:
@@ -292,15 +292,15 @@ E: Párrafo 2.6.1.1 y 2.6.1.2. Los demás tipos tienen salvedades.
 
 P: Según el párrafo 2.7.1 del Código CIG, en cualquier fase de la inundación, el ángulo de escora máximo debido a la inundación asimétrica no excederá de:
 + 30°.
-- 25°.
-- 20°.
-- 15°.
+- 25° de escora.
+- 20° de escora.
+- 15° de escora.
 E: Párrafo 2.7.1.2.
 
 P: De acuerdo con el párrafo 2.7.2 del Código CIG, en la condición de equilibrio final después de la inundación, la curva de brazos adrizantes tendrá más allá de la posición de equilibrio:
 + Un arco de al menos 20° con un brazo residual máximo de al menos 0,1 m.
 - Un arco de al menos 15° con un brazo residual máximo de al menos 0,05 m.
-- Un arco de al menos 30° con un brazo residual máximo de al menos 0,2 m.
+- Un arco de al menos 30° con un brazo residual máximo de al menos 0,2 m en todo caso.
 - Un arco de al menos 25° con un área mínima de 0,055 m·rad bajo la curva.
 E: Párrafo 2.7.2.1. El área dentro de ese arco no será inferior a 0,0175 m·rad.
 
@@ -411,9 +411,9 @@ E: Párrafo 11.4.1.
 
 P: De acuerdo con el párrafo 11.4.3 del Código CIG, el sistema de extinción a base de polvo químico seco se proyectará con un mínimo de dos unidades independientes, salvo en los buques con una capacidad de carga inferior a:
 + 1000 m³, en los que basta una unidad.
-- 5000 m³, en los que basta una unidad.
+- 5000 m³, en los que basta una unidad independiente.
 - 500 m³, en los que no hace falta ninguna.
-- 3000 m³, en los que basta una unidad.
+- 3000 m³, en los que basta una unidad independiente.
 E: Párrafo 11.4.3.
 
 P: Según el párrafo 14.3.1 del Código CIG, además de los equipos de bombero, se proveerá un número de juegos completos de equipo de seguridad que nunca será inferior a:

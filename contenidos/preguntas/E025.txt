@@ -89,9 +89,9 @@ E: Regla I/2 n).
 
 P: De acuerdo con la regla 2 del capítulo I del Convenio SOLAS 1974, a efectos de las reglas, una milla equivale a:
 + 1.852 metros.
-- 1.609 metros.
-- 1.853 metros.
-- 1.000 metros.
+- 1.609 metros (milla terrestre).
+- 1.853 metros redondeados.
+- 1.000 metros exactos.
 E: Regla I/2 m) (6.080 pies).
 
 P: Conforme a la regla 3 del capítulo I del Convenio SOLAS 1974, salvo disposición expresa en otro sentido, las reglas NO son aplicables a:
@@ -152,9 +152,9 @@ E: Regla I/6 d).
 
 P: De acuerdo con la regla 7 del capítulo I del Convenio SOLAS 74/88, el reconocimiento de renovación de los buques de pasaje se realizará:
 + Cada 12 meses.
-- Cada 24 meses.
+- Cada 24 meses, en seco.
 - Cada cinco años.
-- Cada 30 meses.
+- Cada 30 meses, en seco.
 E: Regla I/7 a) ii), salvo lo dispuesto en la regla 14.
 
 P: Conforme a la regla 7 del capítulo I del Convenio SOLAS 74/88, el reconocimiento inicial de un buque de pasaje comprenderá:
@@ -173,9 +173,9 @@ E: Regla I/8 a) iii). Puede sustituir a uno de los reconocimientos anuales.
 
 P: De acuerdo con la regla 8 del capítulo I del Convenio SOLAS 74/88, el reconocimiento de renovación de los dispositivos de salvamento y otro equipo de los buques de carga se realizará a intervalos especificados por la Administración que no excedan de:
 + Cinco años.
-- Doce meses.
-- Tres años.
-- Diez años.
+- Doce meses en total.
+- Tres años y medio.
+- Diez años en total.
 E: Regla I/8 a) ii).
 
 P: Según la regla 10 del capítulo I del Convenio SOLAS 74/88, en los buques de carga, el reconocimiento intermedio de la estructura, las máquinas y el equipo se realizará:
@@ -237,7 +237,7 @@ E: Regla I/12 a) iii).
 P: De acuerdo con la regla 12 del capítulo I del Convenio SOLAS 74/88, el Certificado de seguridad radioeléctrica para buque de carga acredita el cumplimiento de las prescripciones del capítulo:
 + IV.
 - III.
-- V.
+- V y VI.
 - II-2.
 E: Regla I/12 a) iv).
 
@@ -271,16 +271,16 @@ E: Regla I/13. El certificado lleva una declaración de que se expidió a petici
 
 P: Conforme a la regla 14 del capítulo I del Convenio SOLAS 74/88, el Certificado de seguridad para buque de pasaje se expedirá para un periodo que no exceda de:
 + 12 meses.
-- 24 meses.
+- 24 meses en total.
 - Cinco años.
-- 18 meses.
+- 18 meses en total.
 E: Regla I/14 a).
 
 P: Según la regla 14 del capítulo I del Convenio SOLAS 74/88, los certificados de seguridad de construcción, de equipo y radioeléctrico para buque de carga se expedirán para un periodo especificado por la Administración que no excederá de:
 + Cinco años.
-- Doce meses.
-- Tres años.
-- Diez años.
+- Doce meses en total.
+- Tres años y medio.
+- Diez años en total.
 E: Regla I/14 a).
 
 P: De acuerdo con la regla 14 del capítulo I del Convenio SOLAS 74/88, cuando el reconocimiento de renovación de un buque de carga se efectúe dentro de los tres meses anteriores a la expiración del certificado existente, el nuevo certificado será válido:

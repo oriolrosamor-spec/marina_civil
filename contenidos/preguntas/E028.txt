@@ -61,9 +61,9 @@ E: Regla 26.10, añadida por la Resolución MSC.57(67).
 
 P: De acuerdo con la regla II-1/27.4 del Convenio SOLAS, llevarán válvulas de seguridad contra explosiones del cárter los motores de combustión interna con un diámetro de cilindro de 200 mm o un volumen del cárter igual o superior a:
 + 0,6 m³.
-- 0,2 m³.
-- 1,0 m³.
-- 1,6 m³.
+- 0,2 m³ o más.
+- 1,0 m³ o más.
+- 1,6 m³ o más.
 E: Regla 27.4. Su descarga se orientará de modo que se reduzca al mínimo el riesgo de lesiones al personal.
 
 P: Según la regla II-1/28 del Convenio SOLAS, para uso del capitán o del personal designado, habrá a bordo información registrada en pruebas sobre:
@@ -82,9 +82,9 @@ E: Regla 29.1.
 
 P: Según la regla II-1/29.3.2 del Convenio SOLAS, navegando a la velocidad máxima de servicio en marcha avante y con su calado máximo en agua salada, el aparato de gobierno principal permitirá el cambio del timón desde 35° a cualquiera de ambas bandas hasta 30° a la banda opuesta en no más de:
 + 28 segundos.
-- 60 segundos.
-- 30 segundos.
-- 45 segundos.
+- 60 segundos como máximo.
+- 30 segundos como máximo.
+- 45 segundos como máximo.
 E: Regla 29.3.2. También debe poder llevar el timón de 35° a una banda a 35° a la otra.
 
 P: De acuerdo con la regla II-1/29.4.2 del Convenio SOLAS, el aparato de gobierno auxiliar permitirá el cambio del timón desde 15° a una banda hasta 15° a la banda opuesta sin que ello lleve más de:
@@ -96,16 +96,16 @@ E: Regla 29.4.2, con el buque a su calado máximo en agua salada.
 
 P: Según la regla II-1/29.3.3 del Convenio SOLAS, el aparato de gobierno principal será de accionamiento a motor, en todo caso, cuando la Administración exija que la mecha del timón tenga, a la altura de la caña, un diámetro superior a:
 + 120 mm.
-- 230 mm.
-- 100 mm.
-- 150 mm.
+- 230 mm a la altura de la caña.
+- 100 mm a la altura de la caña.
+- 150 mm a la altura de la caña.
 E: Regla 29.3.3, excluido el refuerzo necesario para navegar en hielo. Para el aparato auxiliar, el límite es de 230 mm (29.4.3).
 
 P: De acuerdo con la regla II-1/29.4.3 del Convenio SOLAS, el aparato de gobierno auxiliar será de accionamiento a motor, en todo caso, cuando la mecha del timón tenga, a la altura de la caña, un diámetro superior a:
 + 230 mm.
-- 120 mm.
-- 200 mm.
-- 350 mm.
+- 120 mm a la altura de la caña.
+- 200 mm a la altura de la caña.
+- 350 mm a la altura de la caña.
 E: Regla 29.4.3, excluido el refuerzo para navegar en hielo.
 
 P: Según la regla II-1/29.2.2 del Convenio SOLAS, la presión de proyecto utilizada para determinar los escantillones de las tuberías y componentes del aparato de gobierno sometidos a presión hidráulica será, por lo menos:
@@ -159,8 +159,8 @@ E: Regla 29.14. En todo otro buque, 10 minutos como mínimo.
 
 P: De acuerdo con la regla II-1/29.15 del Convenio SOLAS, el aparato de gobierno principal irá provisto de dos o más servomotores idénticos en todo buque tanque, quimiquero o gasero de arqueo bruto igual o superior a 10 000 y en todo otro buque de arqueo bruto igual o superior a:
 + 70 000.
-- 50 000.
-- 40 000.
+- 50 000 o más.
+- 40 000 o más.
 - 100 000.
 E: Regla 29.15.
 
@@ -313,8 +313,8 @@ E: Regla 41.6. Se iluminará automáticamente cuando el alumbrado normal del cam
 
 P: Según la regla II-1/41.4 del Convenio SOLAS, en los buques no regidos por el párrafo 5, las barras colectoras principales estarán subdivididas al menos en dos partes cuando la potencia total de los grupos electrógenos principales exceda de:
 + 3 MW.
-- 1 MW.
-- 5 MW.
+- 1 MW en total.
+- 5 MW en total.
 - 10 MW.
 E: Regla 41.4. En los buques construidos desde el 1-7-1998, la subdivisión se exige cuando la fuente principal sea necesaria para la propulsión (41.5).
 

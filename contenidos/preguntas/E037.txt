@@ -7,7 +7,7 @@ P: Según la regla VI/1 del Convenio SOLAS, salvo disposición expresa en otro s
 + Los buques de carga de arqueo bruto inferior a 500.
 - Los buques de pasaje de arqueo bruto inferior a 500.
 - Los buques de pesca de eslora igual o superior a 24 m.
-- Los buques de carga de arqueo bruto inferior a 300.
+- Los buques de carga de arqueo bruto inferior a 300, sin excepción.
 E: Regla VI/1.1. Por eso el capítulo alcanza a todo buque de carga en viaje internacional, sea cual sea su arqueo (preguntado en 2024).
 
 P: De acuerdo con la regla VI/1 del Convenio SOLAS, el capítulo VI NO rige el transporte de:
@@ -33,9 +33,9 @@ E: Regla VI/1-1.2.
 
 P: De acuerdo con la regla VI/1-2 del Convenio SOLAS, el transporte de cargas sólidas a granel que no sean grano se ajustará a las disposiciones pertinentes del:
 + Código IMSBC.
-- Código IMDG.
+- Código IMDG, en lo aplicable.
 - Código de grano.
-- Código ESC.
+- Código ESC, en todo caso.
 E: Regla VI/1-2. El Código IMSBC fue adoptado por la Resolución MSC.268(85).
 
 P: Conforme a la regla VI/2 del Convenio SOLAS, la información apropiada sobre la carga, con tiempo suficiente antes del embarque, debe facilitarla:
@@ -243,7 +243,7 @@ E: Regla VII/1.1, en la redacción de la MSC.123(75). La MSC.268(85) es el IMSBC
 
 P: Según la regla VII/2 del Convenio SOLAS, la Parte A del capítulo VII es aplicable al transporte de mercancías peligrosas en bultos en todos los buques regidos por las reglas y en los buques de carga de arqueo bruto:
 + Inferior a 500.
-- Inferior a 300.
+- Inferior a 300 en todo caso.
 - Igual o superior a 500.
 - Igual o superior a 1 600.
 E: Regla VII/2.1.
@@ -252,14 +252,14 @@ P: Conforme a la regla VII/2 del Convenio SOLAS, las disposiciones de la Parte A
 + Las provisiones ni el equipo de a bordo.
 - Los buques de pasaje de transbordo rodado.
 - Los contenedores transportados en cubierta.
-- Los buques de carga de menos de 500 GT.
+- Los buques de carga de menos de 500 GT en viaje nacional.
 E: Regla VII/2.2.
 
 P: Según la regla VII/3 del Convenio SOLAS, ¿a qué instrumento se ajustará el transporte de mercancías peligrosas en bultos en todos los buques a los que se aplica la Parte A del capítulo VII?
 + Al Código IMDG.
 - Al Código IMSBC.
-- Al Código IGF.
-- Al Código CIQ.
+- Al Código IGF, en lo aplicable.
+- Al Código CIQ, en lo aplicable.
 E: Regla VII/3 (preguntado en 2022).
 
 P: De acuerdo con la regla VII/4 del Convenio SOLAS, en la redacción de la Resolución MSC.325(90), todo buque que transporte mercancías peligrosas en bultos llevará:
@@ -285,7 +285,7 @@ E: Regla VII/6.1 (preguntado en 2025).
 
 P: Según la regla VII/6 del Convenio SOLAS, si el buque que ha perdido mercancías peligrosas es abandonado, o el informe de ese buque está incompleto o no puede recibirse:
 + La compañía asumirá, en la mayor medida posible, las obligaciones que recaen en el capitán.
-- El Estado ribereño más próximo enviará una unidad de salvamento para inspeccionar el buque.
+- El Estado ribereño más próximo enviará una unidad de salvamento para inspeccionar el buque abandonado.
 - La Administración del Estado de bandera notificará el suceso a la Organización en el plazo de un mes.
 - El expedidor de la mercancía asumirá la notificación y los costes de la recuperación de los bultos.
 E: Regla VII/6.2 (compañía según la regla IX/1.2).
@@ -348,7 +348,7 @@ E: Reglas VII/10.2 y VII/13.2. A tal fin, el certificado se considera expedido e
 
 P: Según la regla VII/12 del Convenio SOLAS, un buque que, independientemente de su fecha de construcción, sea transformado en buque gasero será considerado:
 + Buque gasero construido en la fecha en que comenzó dicha transformación.
-- Buque gasero construido en la fecha en que se colocó su quilla original.
+- Buque gasero construido en la fecha en que se colocó su quilla original, sin más.
 - Buque existente, al que solo se aplican las prescripciones de su fecha original.
 - Buque nuevo solo si la transformación afecta a más del 50 % de su estructura.
 E: Regla VII/12.3. La regla VII/9.3 dispone lo mismo para la transformación en quimiquero.

@@ -110,7 +110,7 @@ E: Sección 1.7. Una carga puede ser a la vez de los grupos A y B.
 
 P: Según la sección 1.7 del Código IMSBC, una carga sólida a granel de alta densidad es la que tiene:
 + Un factor de estiba igual o inferior a 0,56 m³/t.
-- Un factor de estiba igual o superior a 1,67 m³/t.
+- Un factor de estiba igual o superior a 1,67 m³/t en todo caso.
 - Una densidad aparente superior a 1 000 kg/m³ en todo caso.
 - Un ángulo de reposo superior a 35° en la caja basculante.
 E: Sección 1.7. La densidad de 1 000 kg/m³ es un umbral del capítulo XII del SOLAS.
@@ -145,8 +145,8 @@ E: Sección 1.7; véase también 9.2.3.
 
 P: Según la sección 1.7 del Código IMSBC, se consideran fuentes de calor las estructuras calentadas del buque donde es probable que la temperatura de la superficie sobrepase:
 + Los 55 °C.
-- Los 35 °C.
-- Los 80 °C.
+- Los 35 °C en servicio.
+- Los 80 °C en servicio.
 - Los 100 °C.
 E: Sección 1.7: por ejemplo, tuberías de vapor, serpentines de calefacción y mamparos de los espacios de máquinas.
 
@@ -307,8 +307,8 @@ E: Sección 4.6.4: hasta 15 000 t, cada 125 t; hasta 60 000 t, cada 250 t; más 
 P: Según la sección 4.8.3 del Código IMSBC, los buques sujetos a la regla II-2/19.4 del SOLAS que transporten mercancías peligrosas sólidas a granel llevarán un documento de cumplimiento, salvo cuando transporten mercancías de las clases:
 + 6.2 y 7.
 - 4.1 y 4.2.
-- 5.1 y 8.
-- 9 y PPG.
+- 5.1 y 8, en bultos.
+- 9 y PPG, en bultos.
 E: Sección 4.8.3: buques de carga de arqueo bruto ≥ 500 construidos desde el 1-9-1984 y < 500 construidos desde el 1-2-1992.
 
 P: Según la sección 5.1.1 del Código IMSBC, el enrasado de la carga:

@@ -5,8 +5,8 @@
 
 P: De acuerdo con la regla IV/1 del Convenio SOLAS, el capítulo IV se aplica, salvo disposición expresa en contrario, a todos los buques regidos por las reglas y a los buques de carga de arqueo bruto igual o superior a:
 + 300.
-- 500.
-- 150.
+- 500 o más.
+- 150 o más.
 - 1 600.
 E: Regla 1.1. Preguntas de los exámenes de 2017 y 2022.
 
@@ -33,7 +33,7 @@ E: Regla 2.1.1.
 
 P: Según la regla IV/2 del Convenio SOLAS, el SART de radar es un respondedor de búsqueda y salvamento que funciona en frecuencias de radar de la banda de:
 + 9,2 a 9,5 GHz.
-- 2,9 a 3,1 GHz.
+- 2,9 a 3,1 GHz (banda S).
 - 406,0 a 406,1 MHz.
 - 121,5 a 123,1 MHz.
 E: Regla 2.1.11.
@@ -112,7 +112,7 @@ P: De acuerdo con la regla IV/4.1 del Convenio SOLAS (MSC.496(105)), los criteri
 + El Comité de Seguridad Marítima de la OMI.
 - La Unión Internacional de Telecomunicaciones.
 - La Organización Hidrográfica Internacional.
-- Cada Gobierno Contratante para sus buques.
+- Cada Gobierno Contratante para sus propios buques.
 E: Regla 4.1.
 
 P: Según la regla IV/5 del Convenio SOLAS, cada Gobierno Contratante se compromete a proporcionar, según estime práctico y necesario, instalaciones en tierra para, entre otros:
@@ -126,7 +126,7 @@ P: Conforme a la regla IV/5.1 del Convenio SOLAS, los Gobiernos Contratantes reg
 + Las 24 horas del día.
 - En horario de oficina.
 - Con preaviso de 24 horas.
-- Solo en emergencias.
+- Solo en caso de emergencia.
 E: Regla 5.1.2. Las asignaciones se notifican a registros internacionales como el sistema MARS de la UIT.
 
 P: De acuerdo con la regla IV/6 del Convenio SOLAS, toda instalación radioeléctrica estará provista de alumbrado eléctrico fiable, permanentemente dispuesto e:
@@ -390,9 +390,9 @@ E: Regla 18.2. Normalmente, el equipo recibe la situación automáticamente del 
 
 P: Según la Resolución MSC.496(105), las enmiendas que sustituyen el texto del capítulo IV del Convenio SOLAS entraron en vigor:
 + El 1 de enero de 2024.
-- El 1 de julio de 2022.
-- El 1 de enero de 2023.
-- El 1 de julio de 2025.
+- El 1 de julio de 2022, para todos.
+- El 1 de enero de 2023, para todos.
+- El 1 de julio de 2025, para todos.
 E: Resolución MSC.496(105), punto 3. Se adoptaron el 28 de abril de 2022.
 
 P: Conforme a la Resolución MSC.496(105), los párrafos 1 y 2 de la regla III/6 del Convenio SOLAS, relativos a los dispositivos radioeléctricos de salvamento:
@@ -434,5 +434,5 @@ P: Según la regla IV/7 del Convenio SOLAS, la instalación de radiocomunicacion
 + 156 MHz y 174 MHz.
 - 406 MHz y 406,1 MHz.
 - 1 605 kHz y 4 000 kHz.
-- 9,2 GHz y 9,5 GHz.
+- 9,2 GHz y 9,5 GHz (banda X).
 E: Regla 7.1.6. Puede añadirse esta capacidad al equipo de la regla 7.1.1.

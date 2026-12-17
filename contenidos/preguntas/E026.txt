@@ -19,8 +19,8 @@ E: MSC.421(98), regla II-1/1.1.1.1: contrato desde el 1-1-2020, quilla desde el 
 
 P: Según la regla 1 del capítulo II-1 del SOLAS, la Administración podrá eximir del cumplimiento del capítulo a un buque que, por la índole protegida de sus viajes, no se aleje de la tierra más próxima más de:
 + 20 millas.
-- 50 millas.
-- 12 millas.
+- 50 millas de la costa.
+- 12 millas de la línea de base.
 - 200 millas.
 E: Regla II-1/1.4. También pueden eximirse los buques de pasaje en tráficos especiales, como el de peregrinos.
 
@@ -82,7 +82,7 @@ E: Regla II-1/3-5, en la redacción de MSC.282(86) (preguntado en 2026).
 
 P: Según la regla 3-2 del capítulo II-1 del SOLAS, todos los tanques dedicados a lastre de agua de mar estarán revestidos durante la construcción conforme a la Norma de rendimiento (MSC.215(82)) en los buques de arqueo bruto no inferior a:
 + 500.
-- 150.
+- 150, en todos los casos.
 - 3 000.
 - 20 000.
 E: Regla II-1/3-2.1 y 2. También se revisten los espacios del doble forro en el costado de los graneleros de eslora ≥ 150 m.
@@ -132,7 +132,7 @@ E: Regla II-1/3-9.1 (MSC.256(84)). En todos los buques esos medios se inspeccion
 P: Según la regla 3-11 del capítulo II-1 del SOLAS, la protección contra la corrosión de los tanques de carga de hidrocarburos se exige a los petroleros para crudos de peso muerto igual o superior a:
 + 5 000 toneladas.
 - 20 000 toneladas.
-- 3 000 toneladas.
+- 3 000 toneladas o más de peso muerto.
 - 30 000 toneladas.
 E: Regla II-1/3-11.1 (MSC.291(87)). No se aplica a los buques de carga combinados ni a los quimiqueros.
 
@@ -152,7 +152,7 @@ E: Regla II-1/3-10.1 (MSC.290(87)). En los graneleros, se aplica a los de una so
 
 P: Según la regla 4 del capítulo II-1 del SOLAS, las prescripciones de estabilidad con avería de las reglas 6 a 7-3 se aplican a los buques de carga de eslora igual o superior a:
 + 80 m.
-- 24 m.
+- 24 m o más, en todo caso.
 - 100 m.
 - 150 m.
 E: Regla II-1/4.2. Se excluyen los buques que cumplen otros instrumentos de compartimentado, como MARPOL Anexo I, CIQ, CIG o el Convenio de líneas de carga.
@@ -215,16 +215,16 @@ E: Regla II-1/6.1.
 
 P: Conforme a la regla 6 del capítulo II-1 del SOLAS, los índices parciales As, Ap y Al de los buques de pasaje no serán inferiores a:
 + 0,9 R.
-- 0,5 R.
-- 0,7 R.
-- 1,0 R.
+- 0,5 R en cada condición.
+- 0,7 R en la condición parcial.
+- 1,0 R en la condición de calado máximo.
 E: Regla II-1/6.1. En los buques de carga el mínimo es 0,5 R.
 
 P: Según la regla 6 del capítulo II-1 del SOLAS, en la redacción de MSC.421(98), el índice de compartimentado prescrito R para un buque de pasaje con menos de 400 personas a bordo es:
 + R = 0,722.
-- R = 0,500.
-- R = 0,900.
-- R = 0,650.
+- R = 0,500 para cualquier número.
+- R = 0,900 con independencia de N.
+- R = 0,650, como en buques de carga.
 E: Regla II-1/6.2.3. Para N mayores se aplican fórmulas que aumentan R con el número de personas.
 
 P: Según la regla 7 del capítulo II-1 del SOLAS, el índice de compartimentado obtenido A se calcula mediante la fórmula:
@@ -243,9 +243,9 @@ E: Reglas II-1/7, 7-1 (factor p) y 7-2 (factor s). La permeabilidad está en la 
 
 P: Según la regla 8 del capítulo II-1 del SOLAS (MSC.421(98)), todo buque de pasaje destinado a transportar 36 personas o más será capaz de resistir una avería en el costado, demostrando que el factor si no es inferior a:
 + 0,9.
-- 0,5.
-- 1,0.
-- 0,7.
+- 0,5 en cada condición.
+- 1,0 en todas las condiciones.
+- 0,7 en la condición parcial.
 E: Regla II-1/8.2. Con 400 personas o más, la avería tiene una longitud de 0,03 L (mínimo 3 m) y una penetración de 0,1 B (mínimo 0,75 m).
 
 P: Conforme a la regla 8-1 del capítulo II-1 del SOLAS, todo buque de pasaje estará proyectado de modo que los sistemas esenciales de la regla II-2/21.4 permanezcan operacionales cuando:
@@ -320,23 +320,23 @@ E: Regla II-1/13.8.3 (preguntado en 2017). La prueba de estabilidad del buque ge
 
 P: Según la regla 13 del capítulo II-1 del SOLAS, las puertas estancas correderas de accionamiento a motor de un buque de pasaje podrán cerrarse simultáneamente desde la consola central de mando del puente, con el buque adrizado, en un tiempo no superior a:
 + 60 s.
-- 90 s.
-- 40 s.
+- 90 s como máximo.
+- 40 s como mínimo.
 - 120 s.
 E: Regla II-1/13.5.1.
 
 P: Conforme a la regla 13 del capítulo II-1 del SOLAS, el mecanismo individual de accionamiento manual de una puerta estanca de un buque de pasaje deberá cerrarla, con el buque adrizado, en un tiempo máximo de:
 + 90 s.
-- 60 s.
-- 40 s.
+- 60 s como máximo.
+- 40 s como mínimo.
 - 180 s.
 E: Regla II-1/13.7.1.4.
 
 P: Según la regla 13 del capítulo II-1 del SOLAS, las puertas estancas de los buques de pasaje deberán poder cerrarse con el buque escorado:
 + 15° a cualquiera de las dos bandas.
 - 22,5° a cualquiera de las dos bandas.
-- 10° a cualquiera de las dos bandas.
-- 30° a cualquiera de las dos bandas.
+- 10° a cualquiera de las dos bandas, con asiento nulo.
+- 30° a cualquiera de las dos bandas, sin asiento.
 E: Regla II-1/13.5.2.
 
 P: Según la regla 13 del capítulo II-1 del SOLAS, cuando una puerta estanca de un buque de pasaje se cierra por telemando, la alarma acústica sonará antes de que la puerta empiece a moverse durante:
@@ -362,16 +362,16 @@ E: Regla II-1/13.7.3.1.
 
 P: Según la regla 13 del capítulo II-1 del SOLAS, en el puente de un buque de pasaje, los indicadores de posición de las puertas estancas mostrarán:
 + Luz roja si la puerta está abierta y luz verde si está cerrada.
-- Luz verde si la puerta está abierta y luz roja si está cerrada.
+- Luz verde si la puerta está abierta y luz roja si está cerrada del todo.
 - Luz blanca si la puerta está abierta y luz roja si está cerrada.
 - Luz amarilla si la puerta está abierta y luz azul si está cerrada.
 E: Regla II-1/13.8.1. La consola central tiene un selector con las modalidades "control local" y "puertas cerradas".
 
 P: Conforme a la regla 13 del capítulo II-1 del SOLAS, la abertura libre de las puertas estancas de accionamiento a motor de los buques de pasaje no excederá, normalmente, de:
 + 1,2 m de anchura.
-- 0,8 m de anchura.
-- 2,5 m de anchura.
-- 1,6 m de anchura.
+- 0,8 m de anchura en cualquier caso.
+- 2,5 m de anchura en espacios de máquinas.
+- 1,6 m de anchura libre total.
 E: Regla II-1/13.7.1.2. La Administración puede autorizar puertas mayores en casos justificados.
 
 P: Según la regla 13-1 de la Parte B-2 del capítulo II-1 del SOLAS, relativa a las aberturas en los mamparos estancos de los buques de carga, todas las puertas correderas de accionamiento a motor:

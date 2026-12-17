@@ -117,7 +117,7 @@ E: Apartado 2.0.0.1 del Código IMDG.
 
 P: De acuerdo con lo dispuesto en el Código marítimo internacional de mercancías peligrosas (Código IMDG), las sustancias sujetas al mismo se clasifican en:
 + 9 clases.
-- 4 clases.
+- 4 clases principales.
 - 8 clases y 6 divisiones.
 - 6 clases y 9 divisiones.
 E: Apartado 2.0.1.1: clases 1 a 9, algunas subdivididas en divisiones (pregunta del examen de 2021).
@@ -131,9 +131,9 @@ E: Apartado 2.0.1.1 del Código IMDG.
 
 P: De acuerdo con el Código IMDG (Resolución MSC.122(75)), ¿a qué clase se adscriben las sustancias que, en contacto con el agua, desprenden gases inflamables?
 + 4.3.
-- 2.1.
-- 6.1.
-- 5.2.
+- 2.1 (gases inflamables).
+- 6.1 (tóxicas).
+- 5.2 (peróxidos orgánicos).
 E: Apartado 2.0.1.1 (pregunta del examen de 2025). La 2.1 son gases inflamables, la 6.1 sustancias tóxicas y la 5.2 peróxidos orgánicos.
 
 P: De acuerdo con el Código IMDG (Resolución MSC.122(75)), ¿a qué clase se adscriben las sustancias que pueden experimentar combustión espontánea?
@@ -188,15 +188,15 @@ E: Apartado 2.0.1.1. Las otras opciones describen las divisiones 1.5, 1.2 y 1.1.
 P: Según el apartado 2.1.2.1 del Código IMDG, los grupos de compatibilidad de las mercancías de la clase 1 se designan con:
 + Una letra código, de la A a la L (excluida la I), N y S.
 - Un número del 1 al 6, que coincide con la división de la clase.
-- Una letra código, de la A a la Z, sin ninguna excepción.
+- Una letra código, de la A a la Z, sin ninguna excepción posible.
 - Los números romanos I, II y III del grupo de embalaje/envase.
 E: Apartado 2.1.2.1 del Código IMDG.
 
 P: Según el apartado 2.3.1.2 del Código IMDG, los líquidos inflamables de la clase 3 son los que desprenden vapores inflamables, en ensayos en vaso cerrado, a una temperatura:
 + Igual o inferior a 60 °C.
-- Igual o inferior a 23 °C.
-- Igual o inferior a 93 °C.
-- Igual o inferior a 35 °C.
+- Igual o inferior a 23 °C en todo caso.
+- Igual o inferior a 93 °C en todo caso.
+- Igual o inferior a 35 °C en todo caso.
 E: Apartado 2.3.1.2: 60 °C en vaso cerrado (65,6 °C en vaso abierto).
 
 P: Según el apartado 2.0.1.3 del Código IMDG, a efectos de embalaje/envasado, las sustancias que presentan peligrosidad media se asignan al:
@@ -271,9 +271,9 @@ E: Apartado 3.2.1. Si se indica más de un grupo, se determina según las propie
 
 P: Según el apartado 3.2.1 del Código IMDG, en la columna 6 de la Lista de mercancías peligrosas, los números de las disposiciones especiales propias del modo marítimo comienzan a partir de:
 + 900.
-- 100.
-- 500.
-- 300.
+- 100 en adelante.
+- 500 en adelante.
+- 300 en adelante.
 E: Apartado 3.2.1, columna 6 (disposiciones especiales del capítulo 3.3).
 
 P: Según el apartado 3.2.1 del Código IMDG, las columnas 7a y 7b de la Lista de mercancías peligrosas se refieren, respectivamente, a:
@@ -320,7 +320,7 @@ E: Apartado 7.2.3.1 del Código IMDG.
 
 P: Según el apartado 3.2.1 del Código IMDG, cuando en el nombre de expedición de la columna 2 se indica un punto de inflamación, este se ha determinado:
 + Mediante métodos de ensayo en vaso cerrado («v.c.»).
-- Mediante métodos de ensayo en vaso abierto («v.a.»).
+- Mediante métodos de ensayo en vaso abierto («v.a.»), en general.
 - Mediante el ensayo de la caja basculante en laboratorio.
 - Mediante cálculo teórico a partir de la presión de vapor.
 E: Apartado 3.2.1, columna 2.
@@ -376,16 +376,16 @@ E: Apartado 5.2.2.2.1.1.2. Los rótulos de las unidades de transporte son de 250
 
 P: Según el capítulo 5.3 del Código IMDG, los rótulos de las unidades de transporte (salvo los de la clase 7) tendrán forma de rombo con unas dimensiones mínimas de:
 + 250 mm × 250 mm.
-- 100 mm × 100 mm.
-- 400 mm × 400 mm.
-- 150 mm × 150 mm.
+- 100 mm × 100 mm, como las etiquetas.
+- 400 mm × 400 mm en todo caso.
+- 150 mm × 150 mm en todo caso.
 E: Capítulo 5.3: línea interna a 12,5 mm del borde y paralela a él.
 
 P: Según el capítulo 5.3 del Código IMDG, la marca de contaminante del mar en las unidades de transporte y contenedores para graneles tendrá unas dimensiones mínimas de:
 + 250 mm × 250 mm.
-- 100 mm × 100 mm.
-- 300 mm × 300 mm.
-- 150 mm × 150 mm.
+- 100 mm × 100 mm, como en los bultos.
+- 300 mm × 300 mm en todo caso.
+- 150 mm × 150 mm en todo caso.
 E: Apartado 5.3.2.3.2. En los bultos, la marca es de 100 mm × 100 mm como mínimo (5.2.1.6.3).
 
 P: Según el apartado 5.2.1.6.3 del Código IMDG, la marca de contaminante del mar:
@@ -460,7 +460,7 @@ E: Apartado 7.2.2.2 del Código IMDG.
 
 P: Según el apartado 7.2.3.3 del Código IMDG, las disposiciones de segregación correspondientes a un peligro secundario de la clase 1 son las aplicables a:
 + La división 1.3 de la clase 1.
-- La división 1.1 de la clase 1.
-- La división 1.4 de la clase 1.
-- La división 1.6 de la clase 1.
+- La división 1.1 de la clase 1, en todo caso.
+- La división 1.4 de la clase 1, en todo caso.
+- La división 1.6 de la clase 1, en todo caso.
 E: Apartado 7.2.3.3. Además, prevalece la segregación del peligro secundario si es más rigurosa que la del principal.

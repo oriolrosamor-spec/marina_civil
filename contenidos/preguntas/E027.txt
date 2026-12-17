@@ -5,9 +5,9 @@
 
 P: De acuerdo con el artículo 5 del Convenio internacional sobre líneas de carga, 1966, el Convenio no se aplicará a los buques nuevos de eslora inferior a:
 + 24 metros.
-- 12 metros.
-- 15 metros.
-- 45 metros.
+- 12 metros de eslora total.
+- 15 metros entre perpendiculares.
+- 45 metros de eslora total.
 E: Art. 5.1.b. Tampoco se aplica a los buques de guerra, a los existentes de menos de 150 toneladas, a los yates de recreo no comerciales ni a los buques de pesca.
 
 P: Según el artículo 5 del Convenio internacional sobre líneas de carga, 1966, ¿a cuál de los siguientes buques se aplica el Convenio?
@@ -180,9 +180,9 @@ E: Regla 4. Se marca en el centro del buque, a cada costado.
 
 P: De acuerdo con la regla 6 del anexo I del Protocolo de líneas de carga de 1988, las líneas de carga son trazos horizontales que se extienden hacia proa de una línea vertical marcada a una distancia del centro del anillo de:
 + 540 mm.
-- 450 mm.
-- 300 mm.
-- 230 mm.
+- 450 mm hacia popa.
+- 300 mm a cada lado.
+- 230 mm hacia popa.
 E: Regla 6.1. Los trazos miden 230 mm por 25 mm. Las líneas de madera se marcan a 540 mm a popa del anillo.
 
 P: Según la regla 6 del anexo I del Protocolo de líneas de carga de 1988, la línea de carga de verano en agua dulce y la línea de carga en agua dulce tropical se marcan:
@@ -215,9 +215,9 @@ E: Regla 10.3.b. Si la prueba no es practicable o segura, el peso en rosca se de
 
 P: De acuerdo con la regla 12 del anexo I del Protocolo de líneas de carga de 1988, la altura de los umbrales de las aberturas de acceso en los mamparos de los extremos de las superestructuras cerradas será, salvo otra disposición, de al menos:
 + 380 mm.
-- 230 mm.
-- 600 mm.
-- 760 mm.
+- 230 mm sobre la cubierta.
+- 600 mm en cualquier emplazamiento.
+- 760 mm sobre la cubierta.
 E: Regla 12.3. Las puertas son estancas a la intemperie, maniobrables desde ambos lados y, salvo otra disposición, se abren hacia fuera.
 
 P: Según la regla 13 del anexo I del Protocolo de líneas de carga de 1988, ¿cuál de los siguientes lugares es un emplazamiento de clase 1?
@@ -229,16 +229,16 @@ E: Regla 13. Clase 1: cubiertas expuestas de francobordo y de saltillo, y de sup
 
 P: De acuerdo con la regla 14-1 del anexo I del Protocolo de líneas de carga de 1988, la altura mínima de las brazolas de escotilla en un emplazamiento de clase 1 será de:
 + 600 mm.
-- 450 mm.
-- 760 mm.
-- 900 mm.
+- 450 mm sobre la cubierta.
+- 760 mm en todo caso.
+- 900 mm sobre la cubierta.
 E: Regla 14-1.1. En emplazamientos de clase 2, 450 mm.
 
 P: Según la regla 19 del anexo I del Protocolo de líneas de carga de 1988, los ventiladores situados en un emplazamiento de clase 1 tendrán brazolas de una altura mínima sobre la cubierta de:
 + 900 mm.
-- 760 mm.
-- 600 mm.
-- 450 mm.
+- 760 mm en todo caso.
+- 600 mm sobre la cubierta.
+- 450 mm sobre la cubierta.
 E: Regla 19.1. En clase 2, 760 mm. No necesitan dispositivos de cierre si la brazola supera 4,5 m (clase 1) o 2,3 m (clase 2).
 
 P: De acuerdo con la regla 20 del anexo I del Protocolo de líneas de carga de 1988, la altura de los tubos de aireación, desde la cubierta hasta el punto por el que el agua pueda penetrar, será al menos de:
@@ -250,9 +250,9 @@ E: Regla 20.1. Los tubos contarán con dispositivos de cierre automático (regla
 
 P: Según la regla 21 del anexo I del Protocolo de líneas de carga de 1988, salvo otra disposición de la Administración, el borde inferior de las portas de carga situadas bajo la cubierta de francobordo no estará por debajo de una línea situada sobre la línea de carga más elevada a:
 + 230 mm.
-- 380 mm.
-- 500 mm.
-- 760 mm.
+- 380 mm por encima.
+- 500 mm en cualquier caso.
+- 760 mm por encima.
 E: Regla 21.2. Si quedan por debajo, una medida aceptable es una segunda puerta con detección de fugas entre ambas.
 
 P: De acuerdo con la regla 22 del anexo I del Protocolo de líneas de carga de 1988, una descarga cuyo extremo interior esté a más de 0,02L por encima de la línea de carga de verano podrá tener:
@@ -271,9 +271,9 @@ E: Regla 22-2.3 (preguntado en 2022). Los tubos de gatera y las cajas de cadenas
 
 P: Según la regla 23 del anexo I del Protocolo de líneas de carga de 1988, se entenderá por portillos las aberturas redondas u ovaladas cuya área no supere:
 + 0,16 m².
-- 0,25 m².
-- 0,10 m².
-- 0,50 m².
+- 0,25 m² de luz.
+- 0,10 m² de luz.
+- 0,50 m² en total.
 E: Regla 23.2. Si el área es mayor, se consideran ventanas. No se admiten marcos no metálicos (regla 23.1).
 
 P: De acuerdo con la regla 23 del anexo I del Protocolo de líneas de carga de 1988, el borde inferior de los portillos no estará por debajo de una línea situada sobre la línea de carga de verano a:
@@ -306,7 +306,7 @@ E: Regla 40.6. Para los demás buques, el francobordo de invierno en el Atlánti
 
 P: De acuerdo con la regla 40 del anexo I del Protocolo de líneas de carga de 1988, el francobordo de verano en agua salada, sin la corrección por línea de cubierta, no será inferior a:
 + 50 mm.
-- 25 mm.
+- 25 mm en cualquier caso.
 - 100 mm.
 - 230 mm.
 E: Regla 40.2. Será al menos de 150 mm si las tapas de escotilla de clase 1 no cumplen la regla 16, párrafos 1) a 5), o la regla 26.
@@ -320,9 +320,9 @@ E: Regla 40.7. Si no puede determinarse el desplazamiento, la deducción es 1/48
 
 P: De acuerdo con la regla 43 del anexo I del Protocolo de líneas de carga de 1988, los buques a los que se asigne francobordo para el transporte de madera en cubierta tendrán un castillo de altura normal como mínimo y de una longitud de al menos:
 + 0,07L.
-- 0,10L.
-- 0,25L.
-- 0,05L.
+- 0,10L como mínimo.
+- 0,25L en cada extremo.
+- 0,05L a proa.
 E: Regla 43.1. Si la eslora es inferior a 100 m, también una toldilla o una cubierta de saltillo con caseta de altura normal.
 
 P: Según la Introducción del Código internacional de estabilidad sin avería, 2008 (Código IS 2008), adoptado por la Resolución MSC.267(85), tienen carácter obligatorio:
@@ -362,16 +362,16 @@ E: Parte A, 2.2.1. Hasta 40° (o el ángulo de inundación, si es menor), 0,09 m
 
 P: De acuerdo con la parte A del Código IS 2008, adoptado por la Resolución MSC.267(85), la altura metacéntrica inicial GM0 no será inferior a:
 + 0,15 m.
-- 0,20 m.
-- 0,10 m.
-- 0,35 m.
+- 0,20 m en todos los casos.
+- 0,10 m en la salida de puerto.
+- 0,35 m con carga de grano.
 E: Parte A, 2.2.4. El brazo GZ será al menos de 0,2 m a 30° o más (2.2.2).
 
 P: Según la parte A del Código IS 2008, adoptado por la Resolución MSC.267(85), el brazo adrizante máximo corresponderá a un ángulo de escora no inferior a:
 + 25°.
-- 30°.
-- 15°.
-- 40°.
+- 30° de escora.
+- 15° de escora.
+- 40° de escora.
 E: Parte A, 2.2.3. Si no es posible, la Administración puede aprobar criterios de seguridad equivalente.
 
 P: De acuerdo con el criterio de viento y balance intensos de la parte A del Código IS 2008, el ángulo de escora provocado por un viento constante no deberá ser superior a:
@@ -383,8 +383,8 @@ E: Parte A, 2.3.1.2. El área b debe ser igual o superior al área a (2.3.1.4).
 
 P: Según el criterio meteorológico de la parte A del Código IS 2008, la presión del viento P utilizada para calcular el brazo escorante lw1 es de:
 + 504 Pa.
-- 400 Pa.
-- 26 Pa.
+- 400 Pa en todos los casos.
+- 26 Pa por metro.
 - 1 000 Pa.
 E: Parte A, 2.3.2. Puede reducirse en servicio restringido con aprobación de la Administración. El brazo de ráfaga lw2 es 1,5·lw1.
 

@@ -131,9 +131,9 @@ E: Sección A 7.1.1 del Código de grano.
 
 P: Según la sección A 7.1 del Código de grano (MSC.23(59)), el área neta o residual entre las curvas de brazos escorantes y adrizantes no será inferior, en ninguna condición de carga, a:
 + 0,075 metros radián.
-- 0,055 metros radián.
-- 0,090 metros radián.
-- 0,030 metros radián.
+- 0,055 metros radián como mínimo.
+- 0,090 metros radián como mínimo.
+- 0,030 metros radián como mínimo.
 E: Sección A 7.1.2: hasta la máxima diferencia de ordenadas, 40 grados o el ángulo de inundación, el menor.
 
 P: Según la sección A 7.1 del Código de grano (MSC.23(59)), la altura metacéntrica inicial, corregida por superficies libres de los líquidos de los tanques, no será inferior a:
@@ -243,9 +243,9 @@ E: Sección A 14.1 del Código de grano.
 
 P: Según la sección A 14.2 del Código de grano (MSC.23(59)), en un buque con una manga de trazado igual o superior a 18,30 m, la profundidad de la cubeta, medida desde su fondo hasta la línea de cubierta, no será inferior a:
 + 1,80 m.
-- 1,20 m.
-- 2,40 m.
-- 0,90 m.
+- 1,20 m de profundidad.
+- 2,40 m de profundidad.
+- 0,90 m de profundidad.
 E: Sección A 14.2: hasta 9,10 m de manga, no menos de 1,20 m; entre 9,10 y 18,30 m, por interpolación.
 
 P: Según la sección A 16.2 del Código de grano (MSC.23(59)), en la sobreestiba de un compartimiento parcialmente lleno, el entarimado o la lona de separación se cubrirá con grano ensacado hasta una altura no inferior a:
@@ -258,7 +258,7 @@ E: Sección A 16.2. En lugar de grano ensacado puede usarse otra carga que ejerz
 P: Según la sección A 17 del Código de grano (MSC.23(59)), en la sujeción con flejes o trincas, las trincas podrán ser de cable de acero de 19 mm, de cadena de resistencia equivalente o de doble fleje de acero de 50 × 1,30 mm con una carga de rotura mínima de:
 + 49 kN.
 - 19,6 kN.
-- 98 kN.
+- 98 kN por trinca.
 - 26,87 kN.
 E: Sección A 17.4. Se tensan con un acollador de 32 mm.
 
@@ -383,9 +383,9 @@ E: Párrafo 1.3.4: también si no se hace el reconocimiento prescrito en 1.3.3 o
 
 P: Según el capítulo 4 del Código CNI (MSC.88(71)), en los buques de las clases CNI 1, 2 y 3 se proveerá ventilación o refrigeración adecuada en los espacios de carga cerrados de manera que la temperatura ambiente no exceda en ningún momento de:
 + 55 °C.
-- 45 °C.
-- 65 °C.
-- 38 °C.
+- 45 °C en la bodega.
+- 65 °C en la bodega.
+- 38 °C en la bodega.
 E: Párrafo 4.1.1. Los sistemas serán independientes y los dispositivos esenciales irán por duplicado para cada espacio de carga.
 
 P: Según el capítulo 6 del Código CNI (MSC.88(71)), los dispositivos permanentes de sujeción de los bultos se proyectarán teniendo en cuenta, entre otras, una aceleración del buque en sentido vertical descendente de:

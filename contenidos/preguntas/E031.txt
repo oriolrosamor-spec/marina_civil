@@ -28,7 +28,7 @@ P: Según el capítulo 2 del Código SSCI, la conexión internacional a tierra e
 + 1 N/mm².
 - 0,5 N/mm².
 - 1,5 N/mm².
-- 2 N/mm².
+- 2 N/mm² de prueba.
 E: Capítulo 2, párrafo 2.2: será de acero u otro material equivalente.
 
 P: De acuerdo con el capítulo 2 del Código SSCI, la conexión internacional a tierra se guardará a bordo con una junta y con:
@@ -68,16 +68,16 @@ E: Capítulo 3, párrafo 2.1.2.1 (MSC.339(91)): todas las botellas serán interc
 
 P: Según el capítulo 3 del Código SSCI, en la redacción de la Resolución MSC.339(91), el aparato respiratorio de aire comprimido avisará al usuario antes de que el volumen de aire de la botella sea inferior a:
 + 200 l.
-- 100 l.
-- 300 l.
-- 400 l.
+- 100 l de aire.
+- 300 l de aire.
+- 400 l de aire.
 E: Capítulo 3, párrafo 2.1.2.2: alarma audible y dispositivo visual o de otro tipo.
 
 P: De acuerdo con el capítulo 3 del Código SSCI, el cable de seguridad de cada aparato respiratorio será ignífugo y tendrá una longitud de al menos:
 + 30 m.
-- 20 m.
-- 15 m.
-- 50 m.
+- 20 m de longitud.
+- 15 m de longitud.
+- 50 m de longitud.
 E: Capítulo 3, párrafo 2.1.3: se someterá a una prueba de carga estática de 3,5 kN durante cinco minutos.
 
 P: Según el capítulo 3 del Código SSCI, el cable de seguridad del aparato respiratorio se someterá a una prueba de carga estática de:
@@ -110,16 +110,16 @@ E: Capítulo 3, párrafo 2.2.3.3. Tendrá capucha o máscara completa de materia
 
 P: Según el capítulo 4 del Código SSCI, todo extintor de polvo seco o de anhídrido carbónico tendrá una capacidad mínima de:
 + 5 kg.
-- 6 kg.
-- 9 kg.
-- 3 kg.
+- 6 kg de agente.
+- 9 kg de agente.
+- 3 kg de agente.
 E: Capítulo 4, párrafo 3.1.1.1: los de espuma, 9 l como mínimo.
 
 P: De acuerdo con el capítulo 4 del Código SSCI, la masa de un extintor portátil de incendios no será superior a:
 + 23 kg.
-- 20 kg.
-- 25 kg.
-- 30 kg.
+- 20 kg con su carga.
+- 25 kg con su carga.
+- 30 kg con su carga.
 E: Capítulo 4, párrafo 3.1.1.1: su capacidad de extinción será al menos equivalente a la de un extintor de carga líquida de 9 l.
 
 P: Según el capítulo 4 del Código SSCI, en la redacción de MSC.217(82), el dispositivo lanzaespuma portátil incluirá un recipiente portátil con al menos 20 l de concentrado de espuma y:
@@ -145,23 +145,23 @@ E: Capítulo 5, párrafo 2.1.1.1 (MSC.206(81)): el sistema llevará válvulas de
 
 P: De acuerdo con el capítulo 5 del Código SSCI, las tuberías, accesorios y boquillas de descarga instalados en los espacios protegidos serán de materiales con una temperatura de fusión superior a:
 + 925 °C.
-- 750 °C.
-- 600 °C.
+- 750 °C o superior.
+- 600 °C o superior.
 - 1 100 °C.
 E: Capítulo 5, párrafo 2.1.2.5 (MSC.206(81)).
 
 P: Según el capítulo 5 del Código SSCI, las tuberías de un sistema fijo por gas pueden atravesar espacios de alojamiento si tienen espesor considerable, están unidas por soldadura y se han probado tras su instalación con una carga hidrostática de al menos:
 + 5 N/mm².
-- 2 N/mm².
+- 2 N/mm² de prueba.
 - 10 N/mm².
-- 1 N/mm².
+- 1 N/mm² de prueba.
 E: Capítulo 5, párrafo 2.1.3.1. Las tuberías no atravesarán espacios refrigerados.
 
 P: De acuerdo con el capítulo 5 del Código SSCI, la alarma previa a la descarga de un sistema fijo de extinción por gas sonará, en cualquier caso, antes de la descarga durante al menos:
 + 20 segundos.
-- 10 segundos.
-- 30 segundos.
-- 60 segundos.
+- 10 segundos como mínimo.
+- 30 segundos como mínimo.
+- 60 segundos como mínimo.
 E: Capítulo 5, párrafo 2.1.3.2: se activa automáticamente, por ejemplo al abrir la puerta del dispositivo de descarga, y suena el tiempo necesario para evacuar el espacio. Cuestión preguntada por el Tribunal en 2026.
 
 P: Según el capítulo 5 del Código SSCI, la alarma previa a la descarga de un sistema fijo por gas se activará:
@@ -187,9 +187,9 @@ E: Capítulo 5, párrafo 2.1.3.4.
 
 P: De acuerdo con el capítulo 5 del Código SSCI, en los espacios de carga la cantidad disponible de anhídrido carbónico será suficiente, salvo otra disposición, para liberar un volumen mínimo de gas igual al siguiente porcentaje del volumen bruto del mayor espacio de carga protegido:
 + 30 %.
-- 35 %.
-- 40 %.
-- 45 %.
+- 35 % del volumen.
+- 40 % del volumen.
+- 45 % del volumen.
 E: Capítulo 5, párrafo 2.2.1.1 (MSC.206(81)). Cuestión preguntada por el Tribunal en 2025.
 
 P: Según el capítulo 5 del Código SSCI, en la redacción de MSC.339(91), en los espacios para vehículos y de carga rodada que no sean de categoría especial, el CO₂ disponible será suficiente para liberar un volumen de gas igual a:
@@ -208,9 +208,9 @@ E: Capítulo 5, párrafo 2.2.1.3 (2.2.1.2 antes de la renumeración de MSC.339(9
 
 P: Según el capítulo 5 del Código SSCI, a efectos del cálculo de la cantidad de anhídrido carbónico, el volumen de CO₂ libre se calculará a razón de:
 + 0,56 m³/kg.
-- 0,65 m³/kg.
-- 0,50 m³/kg.
-- 0,75 m³/kg.
+- 0,65 m³/kg de CO₂.
+- 0,50 m³/kg de CO₂.
+- 0,75 m³/kg de CO₂.
 E: Capítulo 5, párrafo 2.2.1.5, tras la renumeración de MSC.339(91).
 
 P: De acuerdo con el capítulo 5 del Código SSCI, en los espacios de máquinas el sistema fijo de tuberías de CO₂ podrá descargar el 85 % del gas dentro del espacio en un plazo de:
@@ -292,9 +292,9 @@ E: Capítulo 6, párrafo 4.1.2.
 
 P: Según el capítulo 8 del Código SSCI, en los espacios de alojamiento y de servicio los rociadores automáticos empezarán a funcionar a una temperatura comprendida entre:
 + 68 °C y 79 °C.
-- 54 °C y 78 °C.
-- 57 °C y 68 °C.
-- 79 °C y 93 °C.
+- 54 °C y 78 °C, en general.
+- 57 °C y 68 °C, en general.
+- 79 °C y 93 °C, en general.
 E: Capítulo 8, párrafo 2.3.1.1: en cuartos de secado puede aumentarse hasta 30 °C por encima de la máxima prevista.
 
 P: De acuerdo con el capítulo 8 del Código SSCI, un buque con entre 300 y 1 000 cabezales rociadores llevará el siguiente número de cabezales de respeto:
@@ -306,23 +306,23 @@ E: Capítulo 8, párrafo 2.3.1.2: 6 con menos de 300 y 24 con más de 1 000.
 
 P: Según el capítulo 8 del Código SSCI, la bomba y las tuberías del sistema de rociadores asegurarán un suministro de agua para cubrir un área mínima de:
 + 280 m².
-- 200 m².
-- 300 m².
-- 500 m².
+- 200 m² como mínimo.
+- 300 m² como mínimo.
+- 500 m² como mínimo.
 E: Capítulo 8, párrafo 2.3.3.2, al régimen de aplicación de 5 l/m²/min.
 
 P: De acuerdo con el capítulo 8 del Código SSCI, cada sección de rociadores tendrá como máximo:
 + 200 rociadores.
-- 100 rociadores.
-- 300 rociadores.
-- 150 rociadores.
+- 100 rociadores por sección.
+- 300 rociadores por sección.
+- 150 rociadores por sección.
 E: Capítulo 8, párrafo 2.4.2.1: en pasaje, ninguna sección servirá a más de dos cubiertas ni a más de una zona vertical principal, salvo autorización.
 
 P: Según el capítulo 8 del Código SSCI, el régimen medio de aplicación de los rociadores automáticos sobre el área nominal de la zona protegida será de al menos:
 + 5 l/m²/min.
 - 10 l/m²/min.
-- 3 l/m²/min.
-- 6 l/m²/min.
+- 3 l/m²/min en total.
+- 6 l/m²/min en total.
 E: Capítulo 8, párrafo 2.5.2.3.
 
 P: De acuerdo con el capítulo 9 del Código SSCI, en la redacción de MSC.311(88), una sección de detectores que dé servicio a un puesto de control, un espacio de servicio o un espacio de alojamiento:
@@ -376,9 +376,9 @@ E: Capítulo 9, párrafo 2.3.1.3. En espacios de secado pueden llegar a 130 °C 
 
 P: Según el capítulo 9 del Código SSCI, en las saunas la temperatura de funcionamiento de los detectores de calor podrá ser de hasta:
 + 140 °C.
-- 130 °C.
-- 120 °C.
-- 100 °C.
+- 130 °C como máximo.
+- 120 °C como máximo.
+- 100 °C como máximo.
 E: Capítulo 9, párrafo 2.3.1.4: en los espacios de secado y análogos, hasta 130 °C.
 
 P: De acuerdo con el cuadro 9.1 del Código SSCI, la superficie máxima de piso por detector de humo es de:
@@ -425,9 +425,9 @@ E: Capítulo 10, párrafo 2.3.1.2: habrá al menos un acumulador en cada espacio
 
 P: De acuerdo con el capítulo 12 del Código SSCI, la capacidad de la bomba contraincendios de emergencia de un buque de carga de arqueo bruto inferior a 2 000 no será inferior al 40 % de la capacidad total de las bombas prescritas ni, en ningún caso, inferior a:
 + 15 m³/h.
-- 25 m³/h.
-- 10 m³/h.
-- 20 m³/h.
+- 25 m³/h en todo caso.
+- 10 m³/h en todo caso.
+- 20 m³/h en todo caso.
 E: Capítulo 12, párrafo 2.2.1.1.2. Cuestión preguntada por el Tribunal en 2020.
 
 P: Según el capítulo 12 del Código SSCI, la capacidad mínima de la bomba contraincendios de emergencia de 25 m³/h se exige en:
@@ -467,9 +467,9 @@ E: Capítulo 13, párrafo 2.2.3.
 
 P: De acuerdo con el capítulo 13 del Código SSCI, en los buques de carga las escaleras y pasillos que se utilicen como vías de evacuación tendrán una anchura libre mínima de:
 + 700 mm.
-- 600 mm.
-- 800 mm.
-- 900 mm.
+- 600 mm en general.
+- 800 mm en general.
+- 900 mm en general.
 E: Capítulo 13, sección 3: con pasamanos en un lado; con 1 800 mm o más, a ambos lados.
 
 P: Según el capítulo 14 del Código SSCI, en la redacción de MSC.339(91), el concentrado de espuma del sistema fijo en cubierta de un buque tanque provisto de gas inerte asegurará la producción de espuma durante al menos:

@@ -20,7 +20,7 @@ E: BOE-A-2007-2657.
 P: Según la regla XII/1 del Convenio SOLAS, se entiende por granelero:
 + El buque destinado principalmente a transportar carga seca a granel, incluidos los mineraleros y los de carga combinada.
 - El buque destinado a transportar cargas sólidas o líquidas a granel, excluidos siempre los mineraleros y los de carga combinada.
-- Todo buque de carga de eslora igual o superior a 150 m que transporte mineral de densidad igual o superior a 1.780 kg/m³.
+- Todo buque de carga de eslora ≥ 150 m que transporte mineral de densidad igual o superior a 1.780 kg/m³.
 - El buque que transporta carga sólida a granel en más del 50 % de sus viajes, con independencia de su tipo de construcción.
 E: Regla XII/1.1.
 
@@ -54,7 +54,7 @@ E: Regla XII/1.7.
 
 P: Según la regla XII/1 del Convenio SOLAS, a efectos de un granelero cuya construcción se halle en una fase similar a la colocación de la quilla, ha de haberse utilizado como mínimo:
 + 50 toneladas o el 1 % del total estimado de material estructural, si este valor es inferior.
-- 100 toneladas o el 5 % del total estimado de material estructural, si este valor es inferior.
+- 100 toneladas o el 5 % del total estimado de material estructural, si es inferior.
 - 50 toneladas o el 10 % del total estimado de material estructural, si este valor es superior.
 - 25 toneladas o el 2,5 % del total estimado de material estructural, si este valor es superior.
 E: Regla XII/1.9.2.
@@ -83,7 +83,7 @@ E: Regla XII/4.2, medido desde el costado hacia el interior con la línea de car
 P: De acuerdo con la regla XII/4 del Convenio SOLAS, los graneleros de forro sencillo en el costado de eslora igual o superior a 150 m, construidos antes del 1 de julio de 1999, que transporten cargas de densidad igual o superior a 1.780 kg/m³, deberán resistir:
 + La inundación de la bodega de carga más cercana a proa.
 - La inundación de dos bodegas de carga adyacentes cualesquiera.
-- La inundación de una cualquiera de sus bodegas de carga.
+- La inundación de cualquiera de sus bodegas de carga.
 - La inundación de la cámara de máquinas y de la bodega más a popa.
 E: Regla XII/4.3, conforme al plan de implantación de la regla 3.
 
@@ -202,7 +202,7 @@ E: Regla XII/8.1. Las restricciones para cargas de densidad igual o superior a 1
 P: Según la regla XII/8 del Convenio SOLAS, los graneleros con restricciones para transportar cargas de densidad igual o superior a 1.780 kg/m³ llevarán marcado permanentemente en el forro exterior, a media eslora y en ambos costados:
 + Un triángulo equilátero lleno de 500 mm de lado con el vértice a 300 mm bajo la línea de cubierta.
 - Un círculo de 300 mm de diámetro atravesado por una línea horizontal a la altura de la línea de carga.
-- Un cuadrado de 500 mm de lado con la inscripción «1780» en un color que contraste con el del casco.
+- Un cuadrado de 500 mm de lado con la inscripción «1780» en color que contraste con el casco.
 - Un triángulo equilátero vacío, sin relleno, de 300 mm de lado con el vértice a 500 mm bajo la línea de cubierta.
 E: Regla XII/8.3, pintado de un color que contraste con el del casco.
 
