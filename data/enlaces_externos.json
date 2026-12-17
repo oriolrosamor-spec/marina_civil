@@ -346,5 +346,10 @@
  "E052": [
   {"titulo": "Real Decreto 701/2016, requisitos de los equipos marinos (texto consolidado)", "boe": "BOE-A-2016-12273", "alcance": "Artículos 1 a 33, disposiciones y anexos I a V (rueda de timón, módulos, organismos notificados)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-12273"},
   {"titulo": "Real Decreto 587/2022, modifica diversas normas de seguridad marítima", "boe": "BOE-A-2022-12013", "alcance": "Artículo 7: anexo III, punto 19, del RD 701/2016 (laboratorios de ensayo)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013"}
+ ],
+ "E053": [
+  {"titulo": "Real Decreto 877/2011, organizaciones de inspección y reconocimiento de buques (texto consolidado)", "boe": "BOE-A-2011-10972", "alcance": "Artículos 1 a 14, disposiciones adicionales y anexo (elementos de la resolución de autorización)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10972"},
+  {"titulo": "Real Decreto 927/2020, amplía las funciones de las organizaciones autorizadas", "boe": "BOE-A-2020-13021", "alcance": "Artículo primero: modificación del RD 877/2011", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-13021"},
+  {"titulo": "Resolución MSC.349(92), Código para las organizaciones reconocidas (Código OR), texto oficial en inglés", "boe": "", "alcance": "Partes 1 a 3 y apéndices", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.349%2892%29.pdf"}
  ]
 }
