@@ -260,7 +260,7 @@ def aplicar_estilos():
         .hero-lead {{ font-size: 1.08rem; line-height: 1.55; color: #5b6474; max-width: 560px; }}
         .st-key-hero, .st-key-cierre {{ margin-bottom: 1.2rem; }}
         .st-key-hero button, .st-key-cierre button {{ border-radius: 999px !important; font-weight: 600; }}
-        .st-key-hero img {{ border-radius: 14px; box-shadow: 0 18px 40px -18px rgba(11,46,89,.45); }}
+        .st-key-hero img {{ border-radius: 0; box-shadow: none; transform: scale(1.12); transform-origin: center; }}
         .franja-cifras {{ display: grid; grid-template-columns: repeat(4, 1fr); background: rgba(11,46,89,.06);
                           border: 1px solid rgba(11,46,89,.08); border-radius: 14px; padding: 1.6rem 1.8rem; margin: .6rem 0 2.6rem; }}
         .franja-cifras div + div {{ border-left: 1px solid rgba(11,46,89,.12); padding-left: 1.6rem; }}
