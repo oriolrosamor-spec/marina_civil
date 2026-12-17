@@ -1,0 +1,690 @@
+# E064 · Reglamento Internacional para Prevenir los Abordajes, 1972 (COLREG)
+# Fuentes: Convenio sobre el Reglamento Internacional para Prevenir los Abordajes, 1972, texto consolidado del BOE (BOE-A-1977-15605, última actualización 13-1-2017), con las enmiendas A.464(XII), A.626(15), A.678(16), A.736(18), A.910(22), A.1004(25) y A.1085(28).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: bola a proa del buque fondeado (2017), luces de la embarcación de práctico (2018), luz de tope a popa del arrastrero (2020), arco de las luces de costado (2021), cruce de un dispositivo de separación del tráfico (2022, 2024, 2025) y ámbito de la regla 1 (2026).
+
+P: Según la regla 1 del COLREG 1972, el Reglamento se aplicará:
++ A todos los buques en alta mar y en las aguas comunicadas con ella navegables por buques de navegación marítima.
+- Exclusivamente a los buques mercantes de arqueo bruto igual o superior a 100 toneladas en viajes internacionales.
+- Únicamente en alta mar, sin extenderse a las aguas interiores ni al mar territorial de los Estados Parte.
+- A todos los buques mercantes en las aguas sometidas a la jurisdicción de los Estados Parte del Convenio.
+E: Regla 1 a): a todos los buques en alta mar y en todas las aguas que tengan comunicación con ella y sean navegables por los buques de navegación marítima.
+
+P: Según la regla 1 c) del COLREG 1972, los Gobiernos pueden establecer luces o señales adicionales para buques de guerra, buques en convoy y:
++ Buques de pesca en flotilla.
+- Buques de pasaje de gran velocidad.
+- Buques de salvamento marítimo.
+- Buques con mercancías peligrosas.
+E: Regla 1 c): buques de guerra y buques navegando en convoy, y luces o marcas adicionales para buques dedicados a la pesca en flotilla.
+
+P: Según la regla 1 d) del COLREG 1972, los dispositivos de separación del tráfico a efectos del Reglamento podrá adoptarlos:
++ La Organización.
+- El Estado ribereño.
+- La autoridad portuaria.
+- La Comisión Europea.
+E: Regla 1 d): la Organización (OMI) podrá adoptar dispositivos de separación de tráfico a los efectos del Reglamento; la regla 10 a) se aplica a los aprobados por la Organización.
+
+P: Según la regla 2 b) del COLREG 1972, en la interpretación y cumplimiento del Reglamento puede ser necesario apartarse de él para:
++ Evitar un peligro inmediato.
+- Ahorrar tiempo de navegación.
+- Cumplir las órdenes del armador.
+- Seguir la derrota prevista.
+E: Regla 2 b): se tendrán en cuenta los peligros de la navegación, los riesgos de abordaje y las circunstancias especiales que pudieran hacer necesario apartarse del Reglamento para evitar un peligro inmediato.
+
+P: Según la regla 3 del COLREG 1972, la palabra «buque» designa toda clase de embarcaciones utilizadas como medio de transporte sobre el agua, incluidas:
++ Las naves sin desplazamiento, las de vuelo rasante y los hidroaviones.
+- Solo las embarcaciones con propulsión mecánica y los buques de vela con motor.
+- Las de eslora igual o superior a 12 metros, excluidos los hidroaviones.
+- Las plataformas fijas y las instalaciones mar adentro de cualquier tipo.
+E: Regla 3 a), en la redacción de la A.910(22): incluye las embarcaciones sin desplazamiento, las naves de vuelo rasante y los hidroaviones.
+
+P: Según la regla 3 d) del COLREG 1972, la expresión «buque dedicado a la pesca» NO incluye a los buques que pesquen con:
++ Curricán.
+- Redes de deriva.
+- Palangre.
+- Artes de arrastre.
+E: Regla 3 d): no incluye a los buques que pesquen con curricán u otro arte que no restrinja su maniobrabilidad.
+
+P: Según la regla 3 f) del COLREG 1972, se entiende por «buque sin gobierno»:
++ El que por una circunstancia excepcional es incapaz de maniobrar como exige el Reglamento.
+- El que por la naturaleza de su trabajo tiene reducida su capacidad de maniobra.
+- El que por su calado tiene muy restringida su capacidad de apartarse de su derrota.
+- El que navega sin práctico en aguas donde el practicaje es obligatorio.
+E: Regla 3 f): por cualquier circunstancia excepcional es incapaz de maniobrar en la forma exigida y no puede apartarse de la derrota de otro buque.
+
+P: Según la regla 3 g) del COLREG 1972, ¿cuál de los siguientes buques NO figura entre los ejemplos de buque con capacidad de maniobra restringida?
++ El buque que pesca con redes de arrastre.
+- El buque dedicado a la limpieza de minas.
+- El que se aprovisiona de combustible en navegación.
+- El dedicado al lanzamiento o recuperación de aeronaves.
+E: Regla 3 g): marcas, cables y conductos; dragados y trabajos submarinos; aprovisionamiento en navegación; aeronaves; limpieza de minas; ciertos remolques. El pesquero es otra categoría (regla 3 d).
+
+P: Según la regla 3 h) del COLREG 1972, un «buque restringido por su calado» es necesariamente un buque:
++ De propulsión mecánica.
+- De más de 200 metros de eslora.
+- Tanque cargado.
+- Que navegue por un canal angosto.
+E: Regla 3 h) (A.626(15)): buque de propulsión mecánica que, por su calado en relación con la profundidad y la anchura disponibles, tiene muy restringida su capacidad de apartarse.
+
+P: Según la regla 3 i) del COLREG 1972, la expresión «en navegación» se aplica a un buque que:
++ No esté fondeado, ni amarrado a tierra, ni varado.
+- Tenga arrancada avante o atrás sobre el agua.
+- Esté navegando con su máquina en marcha.
+- Se encuentre fuera de las aguas portuarias.
+E: Regla 3 i): un buque que no esté ni fondeado ni amarrado a tierra ni varado. Puede estar en navegación sin arrancada.
+
+P: Según la regla 3 k) del COLREG 1972, se entiende que los buques están a la vista uno del otro:
++ Únicamente cuando uno pueda ser observado visualmente desde el otro.
+- Cuando uno detecte al otro por radar a menos de seis millas.
+- Cuando ambos reciban por AIS la posición del otro.
+- Cuando estén dentro del alcance acústico de sus pitos.
+E: Regla 3 k): únicamente cuando uno pueda ser observado visualmente desde el otro.
+
+P: Según la regla 5 del COLREG 1972, todos los buques mantendrán en todo momento una eficaz vigilancia:
++ Visual y auditiva, con todos los medios apropiados disponibles.
+- Por radar, al menos cuando haya visibilidad reducida.
+- Visual, con un vigía dedicado en la proa del buque.
+- Auditiva, mediante escucha continua en el canal 16.
+E: Regla 5: vigilancia visual y auditiva, utilizando asimismo todos los medios disponibles apropiados a las circunstancias para evaluar la situación y el riesgo de abordaje.
+
+P: Según la regla 7 a) del COLREG 1972, en caso de abrigarse alguna duda sobre si existe riesgo de abordaje:
++ Se considerará que el riesgo existe.
+- Se consultará por VHF al otro buque.
+- Se mantendrá el rumbo y la velocidad.
+- Se reducirá a la mitad la velocidad.
+E: Regla 7 a): en caso de abrigarse alguna duda, se considerará que el riesgo existe.
+
+P: Según la regla 7 d) del COLREG 1972, se considerará que existe riesgo de abordaje si:
++ La demora de un buque que se aproxima no varía en forma apreciable.
+- La distancia a un buque que se aproxima no varía en forma apreciable.
+- El otro buque se encuentra a popa del través y a más de dos millas.
+- La demora del buque que se aproxima varía rápidamente hacia proa.
+E: Regla 7 d) i): existe el riesgo si la demora no varía apreciablemente; puede existir aunque varíe, con un buque grande, un remolque o a muy corta distancia.
+
+P: Según la regla 7 c) del COLREG 1972, se evitarán las suposiciones basadas en información insuficiente, especialmente la obtenida por:
++ Radar.
+- Radio.
+- AIS.
+- Prismáticos.
+E: Regla 7 c): se evitarán las suposiciones basadas en información insuficiente, especialmente la obtenida por radar.
+
+P: Según la regla 9 a) del COLREG 1972, los buques que naveguen a lo largo de un paso o canal angosto se mantendrán lo más cerca posible del límite exterior:
++ Que quede por su costado de estribor.
+- Que quede por su costado de babor.
+- Más profundo del canal o paso.
+- Que les indique la autoridad portuaria.
+E: Regla 9 a): del límite exterior del paso o canal que quede por su costado de estribor, siempre que puedan hacerlo sin peligro.
+
+P: Según la regla 9 b) del COLREG 1972, NO estorbarán el tránsito de un buque que solo pueda navegar con seguridad dentro de un canal angosto:
++ Los buques de eslora inferior a 20 metros y los de vela.
+- Los buques de eslora inferior a 50 metros y los de pesca.
+- Los buques de propulsión mecánica de más de 100 metros.
+- Los buques con capacidad de maniobra restringida.
+E: Regla 9 b): los buques de eslora inferior a 20 metros o los buques de vela. Los pesqueros no estorban a ningún buque que navegue por el canal (regla 9 c).
+
+P: Según la regla 9 g) del COLREG 1972, siempre que las circunstancias lo permitan, los buques evitarán en un canal angosto:
++ Fondear.
+- Adelantar.
+- Dar atrás.
+- Usar el radar.
+E: Regla 9 g): siempre que las circunstancias lo permitan, los buques evitarán fondear en un canal angosto.
+
+P: Según la regla 10 del COLREG 1972, ¿cuál es la forma adecuada de cruzar un dispositivo de separación del tráfico?
++ Con rumbo que, en lo posible, sea perpendicular a la dirección general del tráfico.
+- Poniendo siempre la proa al punto al que se quiere llegar al otro lado del dispositivo.
+- Con el menor ángulo posible respecto a la dirección general de la corriente del tráfico.
+- Siguiendo siempre el meridiano verdadero, para facilitar la identificación del buque.
+E: Regla 10 c): siempre que puedan, los buques evitarán cruzar las vías; si se ven obligados, con un rumbo que en lo posible forme una perpendicular con la dirección general del tráfico.
+
+P: De acuerdo con el COLREG 1972, ¿puede un buque cruzar las vías de circulación de un dispositivo de separación del tráfico?
++ Sí, tratando de evitarlo y, si es obligado, con rumbo perpendicular al tráfico.
+- No, el cruce de las vías de circulación está prohibido sin excepción alguna.
+- Sí, a la menor velocidad posible y con un rumbo paralelo al sentido de las vías.
+- Sí, con el menor ángulo posible entre los extremos de las vías de circulación.
+E: Regla 10 c): se evitará siempre que se pueda, pero cuando sea obligado se hará con un rumbo que en lo posible forme una perpendicular con la dirección general del tráfico.
+
+P: Según la regla 10 d) del COLREG 1972, pueden utilizar la zona de navegación costera, aunque puedan navegar con seguridad por la vía de circulación:
++ Los de eslora inferior a 20 m, los de vela y los de pesca.
+- Los de pasaje, los de vela y los restringidos por su calado.
+- Solo los de eslora inferior a 12 m y los de remo.
+- Los de propulsión mecánica que transporten mercancías peligrosas.
+E: Regla 10 d) i) (A.678(16)): los buques de eslora inferior a 20 m, los de vela y los de pesca; además, cualquiera en ruta hacia o desde un puerto o lugar de la zona, o para evitar un peligro inmediato.
+
+P: Según la regla 10 i) y j) del COLREG 1972, en un dispositivo de separación del tráfico los buques de vela y los de eslora inferior a 20 m no estorbarán el tránsito seguro de:
++ Los buques de propulsión mecánica que naveguen en una vía de circulación.
+- Los buques de pesca que estén calando sus redes en la zona de separación.
+- Cualquier buque que navegue por la zona de navegación costera adyacente.
+- Los buques que crucen el dispositivo con un rumbo perpendicular al tráfico.
+E: Regla 10 j): no estorbarán el tránsito seguro de los buques de propulsión mecánica que naveguen en una vía de circulación; los pesqueros no estorbarán a ningún buque de la vía (10 i).
+
+P: Según la regla 12 del COLREG 1972, cuando dos buques de vela reciben el viento por bandas contrarias, se mantendrá apartado:
++ El que lo reciba por babor.
+- El que lo reciba por estribor.
+- El que esté a sotavento.
+- El de mayor eslora.
+E: Regla 12 a) i): por bandas contrarias, el que recibe el viento por babor se aparta; por la misma banda, el de barlovento (12 a) ii).
+
+P: Según la regla 12 del COLREG 1972, cuando dos buques de vela reciben el viento por la misma banda, se mantendrá apartado de la derrota del otro:
++ El que esté a barlovento.
+- El que esté a sotavento.
+- El que navegue más rápido.
+- El que lleve más trapo.
+E: Regla 12 a) ii): el buque que esté a barlovento se mantendrá apartado de la derrota del que esté a sotavento.
+
+P: Según la regla 13 del COLREG 1972, se considera buque que alcanza el que se aproxima a otro viniendo desde una marcación mayor de:
++ 22,5 grados a popa del través de este último.
+- 22,5 grados a proa del través de este último.
+- 67,5 grados a popa del través de este último.
+- 45 grados a popa del través de este último.
+E: Regla 13 b): más de 22,5° a popa del través; de noche solo vería la luz de alcance y ninguna de las de costado.
+
+P: Según la regla 14 del COLREG 1972, cuando dos buques de propulsión mecánica naveguen de vuelta encontrada con riesgo de abordaje:
++ Cada uno caerá a estribor y pasará por babor del otro.
+- Cada uno caerá a babor para pasar por la banda de estribor del otro.
+- El de mayor eslora mantendrá su rumbo y el otro caerá a estribor.
+- Ambos pararán sus máquinas hasta acordar la maniobra por VHF.
+E: Regla 14 a): cada uno caerá a estribor de forma que pase por la banda de babor del otro.
+
+P: Según la regla 14 b) del COLREG 1972, existe situación de vuelta encontrada cuando, de noche, un buque ve del otro:
++ Las luces de tope enfiladas o casi enfiladas y/o las dos luces de costado.
+- Únicamente la luz de costado verde y la luz de tope de proa.
+- La luz de alcance y una de sus luces de costado.
+- Solo la luz roja de costado y las dos luces de tope abiertas.
+E: Regla 14 b): las luces de tope de ambos palos enfiladas o casi enfiladas y/o las dos luces de costado.
+
+P: Según la regla 15 del COLREG 1972, cuando dos buques de propulsión mecánica se crucen con riesgo de abordaje, se mantendrá apartado:
++ El que tenga al otro por su estribor.
+- El que tenga al otro por su babor.
+- El de menor eslora de los dos.
+- El que navegue a menor velocidad.
+E: Regla 15: el buque que tenga al otro por su costado de estribor se mantendrá apartado y, si las circunstancias lo permiten, evitará cortarle la proa.
+
+P: Según la regla 17 c) del COLREG 1972, el buque de propulsión mecánica que sigue a rumbo y decide maniobrar en una situación de cruce para evitar el abordaje, si las circunstancias lo permiten:
++ No caerá a babor hacia un buque situado por esa banda.
+- Caerá siempre a babor para pasar por la popa del otro buque.
+- Aumentará la velocidad para cruzar por la proa del otro buque.
+- No reducirá su velocidad, para no confundir al otro buque.
+E: Regla 17 c): no cambiará su rumbo a babor para maniobrar a un buque que se encuentre por esa misma banda.
+
+P: Según la regla 17 a) ii) del COLREG 1972, el buque que debe mantener su rumbo y velocidad puede maniobrar para evitar el abordaje:
++ Tan pronto como sea evidente que el otro no actúa como debe.
+- Solo cuando el abordaje ya sea inevitable por la sola maniobra del otro.
+- Únicamente si lo autoriza por radio el centro de tráfico marítimo.
+- Nunca, porque debe mantener rumbo y velocidad en todo caso.
+E: Regla 17 a) ii): puede actuar tan pronto como le resulte evidente que el buque que debería apartarse no actúa; y debe hacerlo cuando ya no baste la maniobra del otro (17 b).
+
+P: Según la regla 18 del COLREG 1972, un buque de propulsión mecánica en navegación se mantendrá apartado de la derrota de:
++ Los sin gobierno, de maniobra restringida, de pesca y de vela.
+- Los buques de vela, salvo que naveguen dentro de un canal angosto.
+- Los sin gobierno y los de maniobra restringida, pero no de los de vela.
+- Los hidroaviones en vuelo y los buques de mayor eslora que la suya.
+E: Regla 18 a): de un buque sin gobierno, con capacidad de maniobra restringida, dedicado a la pesca y de vela (sin perjuicio de las reglas 9, 10 y 13).
+
+P: Según la regla 18 f) del COLREG 1972, las naves de vuelo rasante que naveguen por la superficie del agua cumplirán las reglas de la parte B como si fueran:
++ Buques de propulsión mecánica.
+- Hidroaviones amarados.
+- Buques sin gobierno.
+- Buques de maniobra restringida.
+E: Regla 18 f) ii) (A.910(22)): como si fueran buques de propulsión mecánica; al despegar, aterrizar o volar cerca de la superficie se mantienen alejadas.
+
+P: Según la regla 19 a) del COLREG 1972, la regla de conducta en visibilidad reducida se aplica a los buques que:
++ No estén a la vista uno de otro cerca o dentro de una zona de visibilidad reducida.
+- Estén a la vista uno del otro en una zona de visibilidad reducida o de niebla.
+- Naveguen de noche sin luna, aunque la visibilidad sea buena.
+- Naveguen con el radar averiado, cualquiera que sea la visibilidad.
+E: Regla 19 a): buques que no estén a la vista uno de otro cuando naveguen cerca o dentro de una zona de visibilidad reducida.
+
+P: Según la regla 19 d) del COLREG 1972, el buque que detecte solo por radar a otro buque situado a proa del través y deba cambiar de rumbo evitará, en lo posible:
++ Caer a babor, salvo que el otro esté siendo alcanzado.
+- Caer a estribor, salvo que el otro esté siendo alcanzado.
+- Reducir su velocidad hasta la mínima de gobierno.
+- Dar señales acústicas antes de la maniobra.
+E: Regla 19 d) i): evitar un cambio de rumbo a babor para un buque situado a proa del través, salvo que esté siendo alcanzado; y ii) caer hacia un buque por el través o a popa de él.
+
+P: Según la regla 19 e) del COLREG 1972, el buque que oiga, al parecer a proa de su través, la señal de niebla de otro buque, salvo que se haya comprobado que no hay riesgo:
++ Reducirá su velocidad hasta la mínima de gobierno.
+- Caerá inmediatamente a estribor 90 grados.
+- Responderá con cinco pitadas cortas y rápidas.
+- Mantendrá rumbo y velocidad hasta verlo.
+E: Regla 19 e): reducirá su velocidad hasta la mínima de gobierno; si fuera necesario, suprimirá su arrancada y navegará con extremada precaución.
+
+P: Según la regla 20 del COLREG 1972, las reglas relativas a las luces deberán cumplirse:
++ Desde la puesta del sol hasta su salida.
+- Solo cuando haya visibilidad reducida.
+- Desde el ocaso hasta el orto civil.
+- Únicamente de noche y en alta mar.
+E: Regla 20 b): desde la puesta del sol hasta su salida; también de día con visibilidad reducida (20 c). Las marcas, de día (20 d).
+
+P: Según la regla 21 del COLREG 1972, la «luz de tope» es una luz blanca colocada sobre el eje longitudinal del buque, que muestra su luz sin interrupción en un arco del horizonte de:
++ 225 grados.
+- 112,5 grados.
+- 135 grados.
+- 360 grados.
+E: Regla 21 a): 225°, visible desde la proa hasta 22,5° a popa del través de cada costado.
+
+P: Conforme al COLREG 1972, las luces de costado serán visibles sin interrupción en un arco de horizonte:
++ De 112,5 grados, desde la proa hasta 22,5 grados a popa del través de su costado.
+- De 122,5 grados, desde la proa hasta 32,5 grados a popa del través de su costado.
+- De 90 grados, desde la proa hasta el través de su costado respectivo.
+- De 67,5 grados, desde la proa hasta 22,5 grados a proa del través de su costado.
+E: Regla 21 b): verde a estribor y roja a babor, cada una en 112,5°, visibles desde la proa hasta 22,5° a popa del través de su costado.
+
+P: Según la regla 21 c) del COLREG 1972, la «luz de alcance» es una luz blanca colocada lo más cerca posible de la popa, visible en un arco de:
++ 135 grados, 67,5 grados a cada banda desde la popa.
+- 112,5 grados, desde la popa hasta el través de babor.
+- 225 grados, 112,5 grados a cada banda desde la popa.
+- 90 grados, 45 grados a cada banda desde la popa.
+E: Regla 21 c): 135°, visible en un arco de 67,5° contados a partir de la popa hacia cada una de las bandas.
+
+P: Según la regla 21 f) del COLREG 1972, la «luz centelleante» produce centelleos a intervalos regulares con una frecuencia de:
++ 120 o más centelleos por minuto.
+- 60 o más centelleos por minuto.
+- 50 a 70 centelleos por minuto.
+- 30 centelleos por minuto como máximo.
+E: Regla 21 f): 120 o más centelleos por minuto.
+
+P: Según la regla 21 b) del COLREG 1972, las luces de costado podrán ir combinadas en un solo farol, en el eje longitudinal, en los buques de eslora inferior a:
++ 20 metros.
+- 12 metros.
+- 50 metros.
+- 7 metros.
+E: Regla 21 b): en los buques de eslora inferior a 20 metros, las luces de costado podrán estar combinadas en un solo farol.
+
+P: Según la regla 22 del COLREG 1972, en un buque de eslora igual o superior a 50 metros, el alcance mínimo de la luz de tope es de:
++ 6 millas.
+- 5 millas.
+- 3 millas.
+- 8 millas.
+E: Regla 22 a): luz de tope, 6 millas; costado, alcance, remolque y todo horizonte, 3 millas.
+
+P: Según la regla 22 del COLREG 1972, en un buque de 30 metros de eslora, el alcance mínimo de las luces de costado es de:
++ 2 millas.
+- 1 milla.
+- 3 millas.
+- 5 millas.
+E: Regla 22 b): buques de 12 a menos de 50 m: tope 5 millas (3 si < 20 m) y costado, alcance, remolque y todo horizonte, 2 millas.
+
+P: Según la regla 22 del COLREG 1972, en los buques de eslora inferior a 12 metros, la luz de costado debe ser visible a una distancia mínima de:
++ 1 milla.
+- 2 millas.
+- 3 millas.
+- 0,5 millas.
+E: Regla 22 c): en los buques de menos de 12 m, la luz de tope a 2 millas, la de costado a 1 milla y las demás a 2 millas.
+
+P: Según la regla 23 del COLREG 1972, ¿qué buques de propulsión mecánica en navegación no tienen obligación de exhibir la segunda luz de tope a popa, aunque pueden hacerlo?
++ Los de menos de 50 metros de eslora.
+- Los de menos de 20 metros de eslora.
+- Los de menos de 100 metros de eslora.
+- Los de menos de 12 metros de eslora.
+E: Regla 23 a) ii): los buques de menos de 50 metros no tienen obligación de exhibir la segunda luz de tope, más alta que la de proa, aunque podrán hacerlo.
+
+P: Según la regla 23 b) del COLREG 1972, los aerodeslizadores que operen en la condición sin desplazamiento exhibirán, además de las luces de un buque de propulsión mecánica:
++ Una luz amarilla de centelleos todo horizonte.
+- Una luz roja centelleante todo horizonte de gran intensidad.
+- Dos luces rojas todo horizonte en línea vertical.
+- Una luz azul giratoria en el punto más alto.
+E: Regla 23 b): una luz amarilla de centelleos todo horizonte. La roja centelleante de gran intensidad es la de las naves de vuelo rasante (23 c).
+
+P: Según la regla 24 del COLREG 1972, un buque de propulsión mecánica que remolque a otro, cuando la longitud del remolque sea superior a 200 metros, exhibirá a proa:
++ Tres luces de tope en una línea vertical.
+- Dos luces de tope en una línea vertical.
+- Tres luces rojas todo horizonte en vertical.
+- Una luz de tope y una luz de remolque.
+E: Regla 24 a) i): dos luces de tope en vertical; tres si el remolque, desde la popa del remolcador hasta el extremo de popa del remolque, supera 200 m.
+
+P: Según la regla 24 del COLREG 1972, el buque remolcador y el remolcado exhibirán de día una marca bicónica en el lugar más visible cuando:
++ El remolque mida más de 200 metros.
+- El remolque se haga por el costado o empujando.
+- El buque remolcado esté sin gobierno o varado.
+- La visibilidad sea inferior a dos millas náuticas.
+E: Regla 24 a) v) y e) iii): marca bicónica cuando la longitud del remolque sea superior a 200 metros.
+
+P: Según la regla 24 b) del COLREG 1972, cuando un buque que empuja y otro empujado estén unidos mediante una conexión rígida formando una unidad compuesta:
++ Exhibirán las luces de un buque de propulsión mecánica.
+- Exhibirán dos luces de tope en vertical y la de remolque.
+- Exhibirán cada uno sus propias luces de costado.
+- Exhibirán las luces de un buque sin gobierno.
+E: Regla 24 b): serán considerados como un buque de propulsión mecánica y exhibirán las luces de la regla 23.
+
+P: Según la regla 24 g) del COLREG 1972, cuando un objeto remolcado poco visible y parcialmente sumergido tenga una longitud superior a 100 metros, la distancia entre sus luces blancas todo horizonte no excederá de:
++ 100 metros.
+- 50 metros.
+- 200 metros.
+- 25 metros.
+E: Regla 24 g) iii): luces blancas adicionales de modo que la distancia entre luces no exceda de 100 metros.
+
+P: Según la regla 25 del COLREG 1972, un buque de vela en navegación exhibirá:
++ Luces de costado y una luz de alcance.
+- Luz de tope, luces de costado y luz de alcance.
+- Una luz blanca todo horizonte en el tope del palo.
+- Dos luces verdes todo horizonte en vertical.
+E: Regla 25 a): luces de costado y una luz de alcance; en < 20 m pueden ir en un farol combinado en el tope (25 b).
+
+P: Según la regla 25 c) del COLREG 1972, los buques de vela en navegación podrán exhibir en el tope del palo, además de sus luces, dos luces todo horizonte en línea vertical:
++ Roja la superior y verde la inferior.
+- Verde la superior y roja la inferior.
+- Blanca la superior y roja la inferior.
+- Roja la superior y blanca la inferior.
+E: Regla 25 c): roja la superior y verde la inferior, pero no junto con el farol combinado del párrafo b).
+
+P: Según la regla 25 e) del COLREG 1972, un buque que navegue a vela y sea también propulsado mecánicamente exhibirá a proa:
++ Una marca cónica con el vértice hacia abajo.
+- Una marca cónica con el vértice hacia arriba.
+- Dos conos unidos por sus vértices.
+- Una bola en el lugar más visible.
+E: Regla 25 e): una marca cónica con el vértice hacia abajo, a proa, en el lugar más visible.
+
+P: Con arreglo a la regla 26 b) del COLREG 1972, ¿qué buques dedicados a la pesca de arrastre NO tienen obligación de exhibir una luz de tope a popa?
++ Los de eslora inferior a 50 metros.
+- Los de eslora inferior a 100 metros.
+- Los de eslora inferior a 80 metros.
+- Los de eslora inferior a 60 metros.
+E: Regla 26 b) ii): luz de tope a popa y más elevada que la verde todo horizonte; los de menos de 50 m no tienen obligación de exhibirla, aunque pueden.
+
+P: Según la regla 26 b) del COLREG 1972, un buque dedicado a la pesca de arrastre exhibirá dos luces todo horizonte en línea vertical:
++ Verde la superior y blanca la inferior.
+- Roja la superior y blanca la inferior.
+- Blanca la superior y roja la inferior.
+- Blanca la superior y verde la inferior.
+E: Regla 26 b) i): verde sobre blanca. Los demás pesqueros, roja sobre blanca (26 c) i).
+
+P: Según la regla 26 c) del COLREG 1972, un buque dedicado a la pesca que no sea de arrastre exhibirá dos luces todo horizonte en línea vertical:
++ Roja la superior y blanca la inferior.
+- Verde la superior y blanca la inferior.
+- Blanca la superior y roja la inferior.
+- Roja la superior y verde la inferior.
+E: Regla 26 c) i): roja sobre blanca, o de día dos conos unidos por sus vértices.
+
+P: Según la regla 27 a) del COLREG 1972, un buque sin gobierno exhibirá de día:
++ Dos bolas en línea vertical.
+- Tres bolas en línea vertical.
+- Bola, bicónica y bola.
+- Un cilindro.
+E: Regla 27 a) ii): dos bolas o marcas similares en línea vertical; de noche, dos luces rojas todo horizonte.
+
+P: Según la regla 27 b) del COLREG 1972, un buque con capacidad de maniobra restringida exhibirá tres luces todo horizonte en línea vertical:
++ Roja la superior y la inferior, y blanca la central.
+- Blanca la superior y la inferior, y roja la central.
+- Roja la superior, blanca la central y verde la inferior.
+- Las tres de color rojo, en el lugar más visible.
+E: Regla 27 b) i): la más elevada y la más baja rojas y la central blanca; de día, bola, bicónica y bola.
+
+P: Según la regla 27 b) ii) del COLREG 1972, las marcas diurnas de un buque con capacidad de maniobra restringida son:
++ Bola, marca bicónica y bola, en línea vertical.
+- Tres bolas en línea vertical en el lugar más visible.
+- Dos conos unidos por sus vértices y una bola.
+- Un cilindro sobre una marca bicónica.
+E: Regla 27 b) ii): la más elevada y la más baja bolas y la central bicónica.
+
+P: Según la regla 27 d) del COLREG 1972, un buque dedicado a operaciones de dragado con una obstrucción indicará la banda por la que puede pasar otro buque con:
++ Dos luces verdes o dos marcas bicónicas en línea vertical.
+- Dos luces rojas o dos bolas en línea vertical.
+- Una luz blanca o un cono con el vértice hacia arriba.
+- Tres luces verdes o tres bolas en triángulo.
+E: Regla 27 d) ii): dos luces verdes todo horizonte o dos bicónicas en la banda de paso; la obstrucción, con dos rojas o dos bolas (27 d) i).
+
+P: Según la regla 27 f) del COLREG 1972, las tres luces verdes o tres bolas de un buque dedicado a la limpieza de minas indican que es peligroso acercarse a menos de:
++ 1.000 metros por la popa.
+- 500 metros por la proa.
+- 1.000 metros por cualquier banda.
+- 2 millas en cualquier dirección.
+E: Regla 27 f): es peligroso para otro buque acercarse a menos de 1.000 metros por la popa del buque dedicado a limpieza de minas.
+
+P: Según la regla 28 del COLREG 1972, un buque restringido por su calado podrá exhibir, además de las luces de propulsión mecánica, tres luces rojas todo horizonte en línea vertical o:
++ Un cilindro.
+- Tres bolas en vertical.
+- Una marca bicónica.
+- Dos conos unidos por sus vértices.
+E: Regla 28: podrá exhibir en el lugar más visible tres luces rojas todo horizonte en línea vertical o un cilindro.
+
+P: De acuerdo con la regla 29 del COLREG 1972, una embarcación en servicio de practicaje y en navegación exhibirá:
++ Dos luces todo horizonte, blanca la superior y roja la inferior, las de costado y una de alcance.
+- Dos luces todo horizonte rojas en el tope del palo, las de costado y una luz de tope blanca.
+- Una luz roja todo horizonte en el tope del palo, las de costado y una blanca de alcance.
+- Dos luces todo horizonte rojas en el tope del palo, las de costado y una luz de alcance.
+E: Regla 29 a): en el tope o cerca, blanca sobre roja todo horizonte; en navegación, además, las luces de costado y una luz de alcance.
+
+P: Según la regla 29 b) del COLREG 1972, cuando la embarcación del práctico no esté en servicio de practicaje exhibirá:
++ Las luces y marcas de las embarcaciones de su eslora.
+- Las mismas luces que en servicio, pero sin las de costado.
+- Una luz blanca todo horizonte sobre una luz verde.
+- Únicamente la luz roja todo horizonte del tope.
+E: Regla 29 b): exhibirá las luces y marcas prescritas para las embarcaciones de su misma eslora.
+
+P: Según el Reglamento internacional para prevenir los abordajes, ¿qué buque exhibe una marca consistente en una bola en el lugar más visible de la parte de proa?
++ Un buque fondeado.
+- Un buque sin gobierno.
+- Un pesquero de arrastre navegando.
+- Un buque de maniobra restringida con arrancada.
+E: Regla 30 a) i): el buque fondeado exhibe en la parte de proa una luz blanca todo horizonte o una bola.
+
+P: Según la regla 30 c) del COLREG 1972, la utilización de las luces de trabajo o equivalentes para iluminar las cubiertas de un buque fondeado es obligatoria en los buques de eslora:
++ De 100 metros o más.
+- Igual o superior a 50 metros.
+- Igual o superior a 150 metros.
+- Igual o superior a 200 metros.
+E: Regla 30 c): los fondeados podrán usar sus luces de trabajo; en los de 100 metros o más será obligatorio.
+
+P: Según la regla 30 d) del COLREG 1972, un buque varado exhibirá de día, en el lugar más visible:
++ Tres bolas en línea vertical.
+- Dos bolas en línea vertical.
+- Una bola a proa y otra a popa.
+- Bola, bicónica y bola.
+E: Regla 30 d): además de las de fondeo, dos luces rojas todo horizonte en vertical y tres bolas en línea vertical.
+
+P: Según la regla 30 b) del COLREG 1972, en vez de las dos luces de fondeo de proa y popa, podrán exhibir una sola luz blanca todo horizonte los buques de eslora inferior a:
++ 50 metros.
+- 20 metros.
+- 12 metros.
+- 100 metros.
+E: Regla 30 b): los buques de eslora inferior a 50 metros podrán exhibir una luz blanca todo horizonte en el lugar más visible.
+
+P: Según la regla 32 del COLREG 1972, la expresión «pitada larga» significa un sonido de una duración aproximada de:
++ Cuatro a seis segundos.
+- Uno a dos segundos.
+- Ocho a diez segundos.
+- Diez a quince segundos.
+E: Regla 32: pitada corta, aproximadamente un segundo; pitada larga, de cuatro a seis segundos.
+
+P: Según la regla 33 del COLREG 1972, los buques de eslora igual o superior a 100 metros llevarán, además del pito y la campana:
++ Un gong.
+- Una sirena.
+- Una bocina.
+- Un tambor.
+E: Regla 33 a): pito a partir de 12 m, campana a partir de 20 m y, a partir de 100 m, un gong cuyo tono no pueda confundirse con el de la campana.
+
+P: Según la regla 33 a) del COLREG 1972, deben ir dotados de campana, además del pito, los buques de eslora igual o superior a:
++ 20 metros.
+- 12 metros.
+- 50 metros.
+- 100 metros.
+E: Regla 33 a): los buques de 20 m o más llevan campana además del pito.
+
+P: Según la regla 34 a) del COLREG 1972, dos pitadas cortas emitidas por un buque de propulsión mecánica a la vista de otro indican:
++ «Caigo a babor».
+- «Caigo a estribor».
+- «Estoy dando atrás».
+- «Tengo dudas».
+E: Regla 34 a): una corta, caigo a estribor; dos cortas, caigo a babor; tres cortas, estoy dando atrás.
+
+P: Según la regla 34 a) del COLREG 1972, tres pitadas cortas indican:
++ «Estoy dando atrás».
+- «Caigo a babor».
+- «Buque fondeado».
+- «No le entiendo».
+E: Regla 34 a): tres pitadas cortas para indicar «estoy dando atrás».
+
+P: Según la regla 34 c) del COLREG 1972, en un canal angosto, el buque que pretende alcanzar a otro por su banda de babor emitirá:
++ Dos pitadas largas seguidas de dos cortas.
+- Dos pitadas largas seguidas de una corta.
+- Una larga, una corta, una larga y una corta.
+- Cinco pitadas cortas y rápidas.
+E: Regla 34 c) i): dos largas y una corta, por estribor; dos largas y dos cortas, por babor. El alcanzado indica su conformidad con larga, corta, larga, corta.
+
+P: Según la regla 34 c) ii) del COLREG 1972, el buque que va a ser alcanzado en un canal angosto indica su conformidad con:
++ Larga, corta, larga y corta.
+- Dos pitadas largas seguidas de una corta.
+- Una pitada larga seguida de tres cortas.
+- Al menos cinco pitadas cortas y rápidas.
+E: Regla 34 c) ii): una pitada larga, una corta, una larga y una corta, en este orden.
+
+P: Según la regla 34 d) del COLREG 1972, el buque que tenga dudas sobre las intenciones o la maniobra de otro buque a la vista emitirá:
++ Por lo menos cinco pitadas cortas y rápidas.
+- Tres pitadas cortas seguidas de una larga.
+- Una pitada larga cada dos minutos.
+- Dos pitadas largas y dos cortas.
+E: Regla 34 d): indicará inmediatamente esa duda emitiendo por lo menos cinco pitadas cortas y rápidas, que podrá complementar con cinco destellos o más.
+
+P: Según la regla 34 e) del COLREG 1972, el buque que se aproxime a un recodo de un canal donde la visión esté obstruida hará sonar:
++ Una pitada larga.
+- Dos pitadas largas.
+- Cinco pitadas cortas.
+- Una corta y una larga.
+E: Regla 34 e): una pitada larga, que será contestada con otra pitada larga por cualquier buque que se aproxime al otro lado del recodo.
+
+P: Según la regla 34 b) del COLREG 1972, en las señales luminosas de maniobra, el intervalo entre señales sucesivas no será inferior a:
++ Diez segundos.
+- Cinco segundos.
+- Dos segundos.
+- Un minuto.
+E: Regla 34 b) ii): destellos de un segundo, intervalo entre destellos de un segundo y, entre señales sucesivas, no inferior a diez segundos.
+
+P: Según la regla 35 a) del COLREG 1972, en visibilidad reducida, un buque de propulsión mecánica con arrancada emitirá a intervalos que no excedan de dos minutos:
++ Una pitada larga.
+- Dos pitadas largas.
+- Una larga y dos cortas.
+- Una larga y tres cortas.
+E: Regla 35 a): una pitada larga cada dos minutos como máximo; parado y sin arrancada, dos largas separadas unos dos segundos (35 b).
+
+P: Según la regla 35 b) del COLREG 1972, en visibilidad reducida un buque de propulsión mecánica en navegación, pero parado y sin arrancada, emitirá:
++ Dos pitadas largas, separadas por unos dos segundos.
+- Una pitada larga cada minuto como máximo.
+- Tres pitadas cortas cada dos minutos.
+- Un repique de campana de cinco segundos.
+E: Regla 35 b): a intervalos de no más de dos minutos, dos pitadas largas consecutivas separadas por un intervalo de unos dos segundos.
+
+P: Según la regla 35 c) del COLREG 1972, en visibilidad reducida un buque de vela emitirá a intervalos que no excedan de dos minutos:
++ Una larga seguida de dos cortas.
+- Una larga seguida de tres cortas.
+- Dos pitadas largas.
+- Una pitada larga.
+E: Regla 35 c): sin gobierno, maniobra restringida, restringido por calado, vela, pesca y remolcando o empujando: una larga y dos cortas.
+
+P: Según la regla 35 e) del COLREG 1972, en visibilidad reducida, el buque remolcado que vaya tripulado (o el último, si hay varios) emitirá:
++ Una larga y tres cortas.
+- Una pitada larga seguida de dos cortas.
+- Dos pitadas largas y una corta.
+- Cuatro pitadas cortas.
+E: Regla 35 e): una larga y tres cortas, a ser posible inmediatamente después de la señal del remolcador.
+
+P: Según la regla 35 g) del COLREG 1972, un buque fondeado en visibilidad reducida dará un repique de campana de unos cinco segundos a intervalos que no excedan de:
++ Un minuto.
+- Dos minutos.
+- Treinta segundos.
+- Cinco minutos.
+E: Regla 35 g): repique de campana de unos cinco segundos a intervalos de no más de un minuto; en buques de 100 m o más, además gong a popa.
+
+P: Según la regla 35 g) del COLREG 1972, un buque fondeado podrá, además del repique de campana, emitir para señalar su posición a un buque que se aproxime:
++ Una corta, una larga y una corta.
+- Una larga seguida de dos cortas.
+- Dos pitadas largas seguidas de una corta.
+- Al menos cinco pitadas cortas y rápidas.
+E: Regla 35 g): tres pitadas consecutivas, una corta, una larga y una corta.
+
+P: Según la regla 35 k) del COLREG 1972, una embarcación de práctico en servicio podrá emitir, además de las señales de visibilidad reducida, una señal de identificación consistente en:
++ Cuatro pitadas cortas.
+- Tres pitadas cortas.
+- Una larga y tres cortas.
+- Dos largas y dos cortas.
+E: Regla 35 k): una señal de identificación consistente en cuatro pitadas cortas.
+
+P: Según el anexo IV del COLREG 1972, ¿cuál de las siguientes NO es una señal de peligro?
++ Tres pitadas cortas emitidas con el pito.
+- Un sonido continuo con un aparato de niebla.
+- Una señal fumígena de humo naranja.
+- La señal «NC» del Código Internacional.
+E: Anexo IV: sonido continuo, humo naranja y «NC» son señales de peligro; tres pitadas cortas significan «estoy dando atrás» (regla 34).
+
+P: Según el anexo IV del COLREG 1972, un alerta de socorro por llamada selectiva digital en ondas métricas se transmite en el:
++ Canal 70.
+- Canal 16.
+- Canal 13.
+- La frecuencia de 500 kHz.
+E: Anexo IV, 1 l): alerta por LSD en el canal 70 de ondas métricas o en 2187,5, 4207,5, 6312, 8414,5, 12577 o 16804,5 kHz.
+
+P: Según el anexo IV del COLREG 1972, constituye una señal de peligro una bandera cuadrada que tenga encima o debajo:
++ Una bola u objeto análogo.
+- Un cono con el vértice abajo.
+- Una bandera triangular roja.
+- Un gallardete del Código.
+E: Anexo IV, 1 g): una bandera cuadrada que tenga encima o debajo de ella una bola u objeto análogo.
+
+P: Según la sección 2 del anexo I del COLREG 1972, en los buques de propulsión mecánica de 20 metros o más, cuando lleven dos luces de tope, la de popa estará por encima de la de proa al menos:
++ 4,50 metros.
+- 2,50 metros.
+- La mitad de la manga.
+- 1,50 metros.
+E: Anexo I, 2 a) ii): la de popa deberá estar por lo menos a 4,50 metros por encima de la de proa.
+
+P: Según la sección 2 a) i) del anexo I del COLREG 1972, la luz de tope de proa de un buque de propulsión mecánica de 20 m o más irá a una altura sobre el casco no inferior a:
++ 6 metros, o a la manga si es mayor, sin necesidad de pasar de 12 metros.
+- 4 metros, o a la eslora dividida por diez, sin necesidad de pasar de 10 metros.
+- 12 metros en todo caso, cualquiera que sea la manga del buque.
+- La manga del buque, sin necesidad de pasar de 6 metros.
+E: Anexo I, 2 a) i): no inferior a 6 m; si la manga supera 6 m, no inferior a la manga, pero no es necesario que supere 12 m.
+
+P: Según la sección 3 a) del anexo I del COLREG 1972, cuando un buque de propulsión mecánica lleve dos luces de tope, la distancia horizontal entre ellas no será menor que:
++ La mitad de la eslora, sin necesidad de exceder de 100 metros.
+- La cuarta parte de la eslora, sin necesidad de exceder de 50 metros.
+- La eslora completa, sin necesidad de exceder de 150 metros.
+- El doble de la manga, sin necesidad de exceder de 100 metros.
+E: Anexo I, 3 a): no menor que la mitad de la eslora, sin necesidad de que exceda de 100 m; la de proa, a no más de un cuarto de la eslora desde la roda.
+
+P: Según la sección 2 i) del anexo I del COLREG 1972, en los buques de eslora igual o superior a 20 metros, las luces colocadas en línea vertical irán separadas al menos:
++ 2 metros, y la más baja a 4 metros o más del casco.
+- 1 metro, con la más baja a 2 metros o más sobre la regala.
+- 1,5 metros, con la más baja a 3 metros sobre la cubierta.
+- 4,5 metros, con la más baja a 6 metros sobre el casco.
+E: Anexo I, 2 i) i): separación no inferior a 2 m y la más baja a no menos de 4 m sobre el casco, salvo cuando se exija luz de remolque; en < 20 m, 1 m y 2 m sobre la regala.
+
+P: Según la sección 6 del anexo I del COLREG 1972, las marcas serán de color negro y la distancia vertical mínima entre ellas será de:
++ 1,5 metros.
+- 1 metro.
+- 2 metros.
+- 0,6 metros.
+E: Anexo I, 6 b): la distancia vertical mínima entre marcas será de 1,5 metros.
+
+P: Según la sección 5 del anexo I del COLREG 1972, las luces de costado de los buques de 20 metros o más irán dotadas, por la parte de crujía, de pantallas pintadas de:
++ Negro mate.
+- Blanco brillante.
+- Gris claro.
+- Rojo y verde.
+E: Anexo I, 5: pantallas pintadas de negro mate que satisfagan los requisitos de la sección 9.
+
+P: Según la sección 2 del anexo II del COLREG 1972, un buque de 20 metros o más dedicado a la pesca de arrastre cerca de otros pesqueros, al cobrar sus redes, exhibirá:
++ Blanca sobre roja, en vertical.
+- Dos luces blancas en línea vertical.
+- Dos luces rojas en línea vertical.
+- Dos luces amarillas con destellos alternos.
+E: Anexo II, 2 a): al calar, dos blancas; al cobrar, blanca sobre roja; con la red enganchada, dos rojas.
+
+P: Según la sección 1 del anexo III del COLREG 1972, el alcance audible del pito de un buque de eslora igual o superior a 200 metros es de:
++ 2 millas.
+- 1 milla.
+- 1,5 millas.
+- 3 millas.
+E: Anexo III, 1 c): 200 m o más, 2 millas; 75 a < 200 m, 1,5; 20 a < 75 m, 1; < 20 m, 0,5 millas.
+
+P: Según la sección 2 del anexo III del COLREG 1972, la boca de la campana tendrá un diámetro no inferior a 300 milímetros en los buques de eslora igual o superior a:
++ 20 metros.
+- 12 metros.
+- 50 metros.
+- 100 metros.
+E: Anexo III, 2 b): no menos de 300 mm de diámetro para los buques de eslora igual o superior a 20 metros; badajo de al menos el 3 % de la masa de la campana.
+
+P: Según el artículo VI del Convenio COLREG 1972, una enmienda adoptada por la Asamblea entrará en vigor en la fecha que esta determine, salvo que antes la recusen:
++ Más de un tercio de las Partes Contratantes.
+- La mitad de las Partes Contratantes.
+- Dos tercios de los Miembros de la OMI.
+- Quince Estados con el 50 % de la flota mundial.
+E: Art. VI.4: salvo que, en una fecha anterior fijada por la Asamblea, más de un tercio de las Partes notifiquen que la recusan.

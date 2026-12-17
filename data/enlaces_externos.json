@@ -409,5 +409,10 @@
   {"titulo": "Orden FOM/1658/2015, disposición final primera", "boe": "BOE-A-2015-8867", "alcance": "La Orden de 1983 no se aplica a buques con certificados internacionales SOLAS", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8867"},
   {"titulo": "Real Decreto 587/2022, modificación de diversas normas de seguridad marítima", "boe": "BOE-A-2022-12013", "alcance": "Art. 1: clase T del capítulo III de la Orden de 1983", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013"},
   {"titulo": "Orden FOM/1144/2003, equipos de seguridad de las embarcaciones de recreo (derogada)", "boe": "BOE-A-2003-9581", "alcance": "Disposición derogatoria: deroga la Orden de 1983 para las embarcaciones de recreo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-9581"}
+ ],
+ "E064": [
+  {"titulo": "Convenio COLREG 1972, instrumento de adhesión de España (texto consolidado)", "boe": "BOE-A-1977-15605", "alcance": "Reglas 1 a 41 y anexos I a IV, con las enmiendas publicadas", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1977-15605"},
+  {"titulo": "Enmiendas de 2007 al COLREG, Resolución A.1004(25)", "boe": "BOE-A-2010-4648", "alcance": "Anexo IV: señales de peligro (alerta LSD, Inmarsat, radiobalizas)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-4648"},
+  {"titulo": "Enmiendas de 2013 al COLREG, Resolución A.1085(28)", "boe": "BOE-A-2017-377", "alcance": "Parte F: verificación del cumplimiento (reglas 39 a 41)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-377"}
  ]
 }
