@@ -54,7 +54,7 @@ E: Regla XV/2.1.
 
 P: De acuerdo con la regla XV/3 del Convenio SOLAS, el capítulo XV se aplica a los buques de carga y a las naves de carga de gran velocidad construidos el 1 de julio de 2024 o posteriormente, que transporten más de 12 miembros del personal industrial y de arqueo bruto igual o superior a:
 + 500.
-- 300.
+- 1.600.
 - 1.000.
 - 3.000.
 E: Regla XV/3.1.
@@ -153,8 +153,8 @@ E: Parte I, 3.6, en relación con la regla XV/5.1.1.
 P: De acuerdo con el párrafo 3 de la Parte I del Código IP, la validez del Certificado de seguridad del personal industrial, las fechas de los reconocimientos y los refrendos:
 + Se armonizarán con los certificados del SOLAS, conforme a la regla I/14 o X/3.2.
 - Serán fijados libremente por la organización reconocida que expida el certificado.
-- Coincidirán con la duración del contrato de la actividad industrial mar adentro.
-- Se armonizarán con el Certificado internacional de protección del buque (PBIP).
+- Coincidirán con la duración del contrato de la actividad industrial mar adentro correspondiente.
+- Se armonizarán con el Certificado internacional de protección del buque del Código PBIP del buque.
 E: Parte I, 3.5. El certificado incluye un suplemento con el equipo prescrito.
 
 P: Según el párrafo 3 de la Parte I del Código IP, el Certificado de seguridad del personal industrial será expedido por:
@@ -306,16 +306,16 @@ E: Regla IV/8.1: se transportan conforme a la parte A del capítulo VII del SOLA
 
 P: Según la regla IV/8 del Código IP, a los efectos del Código IMDG, los buques autorizados a transportar más de 240 personas a bordo se considerarán:
 + Buques de pasaje.
-- Buques de carga.
+- Buques de carga general.
 - Buques especiales.
-- Naves de carga.
+- Naves de carga rápidas.
 E: Regla IV/8.2.2. Con 240 personas o menos, se consideran buques de carga.
 
 P: Conforme a la regla IV/5 del Código IP, en relación con la parte E del capítulo II-1 del SOLAS (espacios de máquinas sin dotación permanente), se considerarán buques de pasaje los buques que transportan a bordo:
 + Más de 240 personas.
 - Más de 60 personas a bordo.
-- Más de 12 personas.
-- Más de 36 personas.
+- Más de 12 personas a bordo.
+- Más de 36 personas a bordo.
 E: Regla IV/5.
 
 P: De acuerdo con la regla IV/4 del Código IP, a las instalaciones de los buques que transportan más de 60 personas a bordo se aplicará:
@@ -362,14 +362,14 @@ E: Regla XV/1.2. La MSC.521(106) adoptó el propio capítulo XV y la MSC.385(94)
 
 P: Conforme a la regla XV/4 del Convenio SOLAS, a los buques de carga a los que se aplica el capítulo XV:
 + Se aplican las reglas de buques de carga de los demás capítulos del Convenio, salvo las modificaciones del capítulo XV.
-- Se aplican las reglas de buques de pasaje de los demás capítulos del Convenio, sin modificación alguna del capítulo XV.
+- Se aplican las reglas de buques de pasaje de los demás capítulos del Convenio, sin ninguna modificación introducida por el capítulo XV.
 - Solo se aplica el Código IP, que sustituye a todas las demás reglas del Convenio SOLAS mientras se lleve personal industrial.
 - Se aplican las reglas que determine el Estado ribereño de la instalación mar adentro en la que trabaje el personal industrial.
 E: Regla XV/4.1. A las naves de gran velocidad se les aplican las reglas para naves de carga del Código NGV (XV/4.2).
 
 P: Según la regla XV/5 del Convenio SOLAS, además de lo prescrito en las reglas I/8, I/9 y I/10, los buques a los que se aplica el capítulo XV:
 + Serán objeto de reconocimiento y certificación tal como se prevé en el Código IP.
-- Serán objeto de un reconocimiento anual adicional por parte del Estado ribereño.
+- Serán objeto de un reconocimiento anual adicional por parte del Estado ribereño de la instalación.
 - Quedarán exentos de los reconocimientos intermedios del Certificado de construcción.
 - Serán objeto de reconocimiento semestral mientras transporten personal industrial.
 E: Regla XV/5.1.3 (o secciones 1.5 a 1.9 del Código NGV, según proceda).
