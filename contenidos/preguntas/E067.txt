@@ -1,0 +1,424 @@
+# E067 · Carga y descarga de buques graneleros (RD 995/2003) y Código BLU (Res. A.862(20))
+# Fuentes: Real Decreto 995/2003, de 25 de julio (BOE-A-2003-15797, texto consolidado); Resolución A.862(20) de la OMI (Código BLU) y enmiendas MSC.238(82) y MSC.304(87) (textos oficiales en inglés).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: conservación del plan (2017 y 2022), daños sobrevenidos (2018), ámbito (2020 y 2026), plan firmado (2024) e información del capitán a la terminal (2025).
+
+P: Según el preámbulo del Real Decreto 995/2003, de 25 de julio, sobre carga y descarga de buques graneleros, esta norma transpone:
++ La Directiva 2001/96/CE.
+- La Directiva 2002/59/CE.
+- La Directiva 2009/16/CE.
+- La Directiva 98/41/CE.
+E: Preámbulo: la Directiva 2001/96/CE, de 4 de diciembre de 2001, establece los requisitos y procedimientos armonizados para la seguridad de las operaciones de carga y descarga de los graneleros.
+
+P: Según el artículo 1 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, su objeto es reducir los riesgos de:
++ Esfuerzos excesivos y daños físicos en la estructura del buque.
+- Contaminación por los residuos de carga en las aguas portuarias.
+- Accidentes laborales del personal estibador de las terminales.
+- Retrasos en las operaciones y estancias excesivas en el puerto.
+E: Art. 1: mejorar la seguridad de los graneleros, reduciendo los riesgos de que se produzcan esfuerzos excesivos y daños físicos en la estructura del buque durante la carga y descarga.
+
+P: Según el artículo 2 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, sus disposiciones se aplican a los graneleros que recalen en una terminal española para embarcar o desembarcar cargas sólidas a granel:
++ Con independencia del pabellón que enarbolen.
+- Que enarbolen pabellón de un Estado miembro de la UE.
+- Que enarbolen pabellón español o de un Estado del EEE.
+- Que tengan un arqueo bruto igual o superior a 500 GT.
+E: Art. 2 a): todos los graneleros, con independencia del pabellón que enarbolen, que recalen en una terminal española para el embarque o desembarque de cargas sólidas a granel; b) todas las terminales españolas en las que atraquen.
+
+P: Según el artículo 2 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el real decreto no se aplica cuando:
++ La carga y descarga se realiza solo con el equipo del propio granelero.
+- El granelero enarbola el pabellón de un Estado no miembro de la UE.
+- La terminal está situada fuera de un puerto de interés general.
+- La carga es mineral de hierro destinado a una siderurgia española.
+E: Art. 2, último párrafo: no se aplicará a las instalaciones utilizadas solo en circunstancias excepcionales ni cuando la carga y la descarga se realice únicamente con el equipo del granelero.
+
+P: Según el artículo 3 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, la «carga sólida a granel» es la definida en la regla XII/1.4 del SOLAS:
++ Excepto el grano.
+- Incluido el grano.
+- Excepto el carbón.
+- Excepto los minerales.
+E: Art. 3 e): carga seca o sólida a granel según la regla XII/1.4 del SOLAS, excepto el grano (definido aparte en la regla VI/8.2).
+
+P: Según el artículo 3 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el «representante de la terminal» es:
++ La persona designada por el operador de la terminal con responsabilidad general sobre las operaciones.
+- La persona designada por el capitán marítimo para supervisar las operaciones en la terminal.
+- El propietario de la terminal o la persona en quien haya delegado la explotación comercial.
+- El oficial del buque al que el capitán ha encargado las operaciones de carga y descarga.
+E: Art. 3 i): persona designada por el operador de la terminal que asume la responsabilidad general y la autoridad para controlar los preparativos, la ejecución y la finalización de las operaciones con un granelero concreto.
+
+P: Según el artículo 3 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, a efectos de la norma se entiende por «capitán»:
++ Quien manda el granelero o el oficial al que haya encargado la carga y descarga.
+- Quien manda el granelero, sin que pueda delegar las operaciones de carga.
+- El capitán marítimo del puerto donde se encuentra la terminal de carga.
+- El oficial de guardia que esté de servicio durante las operaciones de carga.
+E: Art. 3 j): la persona bajo cuyo mando se encuentra el granelero o un oficial del buque a quien el capitán haya responsabilizado de las operaciones de carga o descarga.
+
+P: Según el artículo 3 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, la «terminal» es:
++ Toda instalación fija, flotante o móvil equipada para cargar o descargar graneleros.
+- Toda instalación fija de un puerto de interés general con concesión otorgada.
+- Toda instalación portuaria con un sistema de gestión de calidad certificado.
+- Toda instalación fija con un calado mínimo de doce metros en el atraque.
+E: Art. 3 g): toda instalación fija, flotante o móvil equipada y utilizada para el embarque en un granelero o el desembarque desde dicho tipo de buque de carga seca a granel.
+
+P: Según el artículo 3 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el Código BLU es el anexo de la Resolución A.862(20) de la Asamblea de la OMI, de 27 de noviembre de 1997, en su versión de:
++ 4 de diciembre de 2001.
+- 1 de enero de 2007.
+- 25 de julio de 2003.
+- 1 de marzo de 2004.
+E: Art. 3 c): Código BLU incluido en el anexo de la Resolución A.862(20), de 27 de noviembre de 1997, en su versión de 4 de diciembre de 2001.
+
+P: Según el artículo 3 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el plan de carga o descarga se ajusta al formato que figura en:
++ El apéndice 2 del Código BLU.
+- El apéndice 3 del Código BLU.
+- El apéndice 5 del Código BLU.
+- El anexo III del real decreto.
+E: Art. 3 o): plan definido en la regla VI/7.3 del SOLAS y con el formato del apéndice 2 del Código BLU; la lista de comprobación, apéndice 3; el formulario de declaración de carga, apéndice 5.
+
+P: Según el artículo 4 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, la aptitud operativa de los graneleros para el embarque y desembarque de cargas sólidas a granel la comprueban:
++ Los operadores de las terminales.
+- Las sociedades de clasificación del buque.
+- Las Autoridades Portuarias.
+- Los inspectores de la Capitanía.
+E: Art. 4: los operadores de las terminales están obligados a comprobar la aptitud operativa de los graneleros, comprobando el cumplimiento del anexo I.
+
+P: Según el artículo 5 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el sistema de gestión de calidad de las terminales debe certificarse conforme a:
++ La norma ISO 9001:2000 o una equivalente.
+- La norma ISO 14001:2004 o una equivalente.
+- El Código IGS y la norma ISO 9001:2000.
+- La norma ISO 45001 o una equivalente.
+E: Art. 5 d): sistema de gestión de calidad certificado de conformidad con la norma ISO 9001:2000 o equivalente, y auditado según ISO 10011:1991 o equivalente.
+
+P: Según el artículo 5 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, los cuadernillos de información de la terminal deben:
++ Facilitarse obligatoriamente a los capitanes que hagan escala.
+- Presentarse a la Capitanía Marítima para su aprobación anual.
+- Publicarse en el Boletín Oficial de la provincia del puerto.
+- Remitirse a la Comisión Europea junto con el informe trienal.
+E: Art. 5 c): cuadernillos de información con las exigencias de la terminal y de las autoridades y los pormenores del puerto y la terminal (apartado 1.2 del apéndice 1 del BLU), facilitados con carácter obligatorio a los capitanes.
+
+P: Según el artículo 6 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, la seguridad de las operaciones de carga y descarga del granelero es responsabilidad en todo momento:
++ Del capitán del buque.
+- Del representante de la terminal.
+- Del operador de la terminal.
+- Del capitán marítimo.
+E: Art. 6 a) 1.ª: el capitán será responsable en todo momento de la seguridad de las operaciones de carga y descarga del granelero que tiene bajo su mando.
+
+P: Según el artículo 6 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, la información sobre la carga y, en su caso, la declaración de densidad se consignan en:
++ El formulario de declaración de carga del apéndice 5 del Código BLU.
+- La lista de comprobación de seguridad buque/tierra del apéndice 3 del BLU.
+- El plan de carga o descarga del apéndice 2 del Código BLU, firmado por ambos.
+- El cuadernillo de información de la terminal del apéndice 1 del Código BLU.
+E: Art. 6 a) 3.ª: la información de la regla VI/2.2 del SOLAS y la declaración de densidad se consignarán en el formulario de declaración de carga del apéndice 5 del Código BLU.
+
+P: Según el artículo 6 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el representante de la terminal debe notificar sin demora cualquier deficiencia observada a bordo que ponga en peligro la seguridad de las operaciones:
++ Al capitán, a la Capitanía Marítima y a la Autoridad Portuaria.
+- Al capitán y a la Administración del Estado de abanderamiento.
+- A la Autoridad Portuaria y a la organización reconocida del buque.
+- Al armador y al consignatario del buque en el puerto de carga.
+E: Art. 6 b) 3.ª: notificará sin demora al capitán, a la Capitanía Marítima del puerto y a la Autoridad Portuaria cualquier posible deficiencia observada a bordo.
+
+P: Según el anexo III del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el capitán debe facilitar a la terminal la hora prevista de llegada del buque:
++ A la altura del puerto, lo antes posible y actualizándola.
+- Al puesto de atraque, con 24 horas de antelación sobre la llegada.
+- A la zona de fondeo, en cuanto haya terminado el viaje anterior.
+- Al puesto de atraque, con 72 horas de antelación sobre la llegada.
+E: Anexo III, 1: la hora prevista de llegada del buque a la altura del puerto, lo antes posible; esta información se actualizará según proceda.
+
+P: Según el anexo III del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, junto con la notificación inicial de la hora prevista de llegada el capitán facilita a la terminal, entre otros datos:
++ El calado de llegada y el calado previsto de salida.
+- La lista de la tripulación y de los pasajeros a bordo.
+- El certificado de gestión de la seguridad del buque.
+- El último informe de inspección por el Estado del puerto.
+E: Anexo III, 2 c): calado de llegada y calado previsto de salida; también tiempo para lastrar o deslastrar, eslora y manga, escala real, altura de la obra muerta, amarras y reparaciones pendientes.
+
+P: Según el anexo III del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el capitán debe comunicar a la terminal la longitud del espacio de carga, medida:
++ De la brazola proel de la escotilla más a proa a la brazola popel de la más a popa.
+- De la perpendicular de proa a la perpendicular de popa en la flotación de verano.
+- Del mamparo de colisión al mamparo de proa de la cámara de máquinas del buque.
+- De la roda al codaste, en la flotación correspondiente al calado de llegada.
+E: Anexo III, 2 e): eslora y manga del buque y longitud del espacio de carga desde la brazola proel de la escotilla más a proa hasta la brazola popel de la escotilla más a popa en las que se vaya a operar.
+
+P: Según el anexo III del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el capitán debe informar a la terminal del emplazamiento de:
++ La escala real del buque.
+- La balsa salvavidas del buque.
+- El bote de rescate del buque.
+- El local de la radio del buque.
+E: Anexo III, 2 g): emplazamiento de la escala real del buque.
+
+P: Según el anexo III del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el capitán debe comunicar a la terminal los pormenores de toda reparación necesaria que pueda retrasar:
++ El atraque, el inicio de las operaciones o la salida programada.
+- El despacho de salida otorgado por la Capitanía Marítima.
+- La renovación de los certificados estatutarios del buque.
+- La siguiente inspección del buque por el Estado del puerto.
+E: Anexo III, 2 l): pormenores de toda reparación necesaria que pueda retrasar el atraque, el comienzo de las operaciones de carga o descarga o la salida programada del buque.
+
+P: Según el anexo V del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, entre la información que la terminal facilita al capitán figura:
++ La densidad del agua en el puesto de atraque.
+- La temperatura del agua en el puesto de atraque.
+- La salinidad del agua en el canal de acceso.
+- La previsión de marea para los siguientes siete días.
+E: Anexo V, 5: densidad del agua en el puesto de atraque; también profundidad mínima en el atraque y canales, costado de atraque, velocidad máxima de aproximación y remolcadores, amarras y calado máximo.
+
+P: Según el anexo V del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, sobre los remolcadores la terminal informa al capitán de los disponibles y de:
++ Su clase y su tracción a punto fijo.
+- Su eslora y su potencia propulsora.
+- Su bandera y su certificado de navegabilidad.
+- Su tripulación y su tarifa por hora de servicio.
+E: Anexo V, 9: máxima velocidad permitida de aproximación al pantalán y remolcadores disponibles, su clase y tracción a punto fijo.
+
+P: Según el anexo V del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, la terminal comunica al capitán el calado máximo permitido por:
++ La autoridad competente.
+- La sociedad de clasificación.
+- El armador del buque.
+- El práctico del puerto.
+E: Anexo V, 17: calado máximo permitido por la autoridad competente.
+
+P: Según el anexo IV del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, durante las operaciones el capitán debe cerciorarse de que la descarga del agua de lastre:
++ Se ajusta al plan convenido y no inunda el muelle ni las naves adyacentes.
+- Se hace después de terminar la carga y con la autorización de la terminal.
+- Se efectúa a través de las instalaciones de recepción de la terminal.
+- Se suspende mientras dura el enrasado final de la carga en las bodegas.
+E: Anexo IV, 8: la descarga del agua de lastre se ajusta al plan de carga convenido y no provoca inundación del muelle ni de las naves adyacentes.
+
+P: Según el anexo IV del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, los trabajos en caliente a bordo mientras el buque está en el puesto de atraque solo pueden hacerse:
++ Con permiso del representante de la terminal y según las autoridades competentes.
+- Con permiso del capitán marítimo y con un equipo contra incendios en el lugar.
+- Con permiso del armador y fuera de las horas de carga o descarga del buque.
+- Con permiso del oficial de guardia y anotándolos en el diario de navegación.
+E: Anexo IV, 10: no se llevan a cabo trabajos en caliente a bordo ni en las proximidades salvo con permiso del representante de la terminal y conforme a las prescripciones de las autoridades competentes. A la inversa, la terminal necesita el permiso del capitán (anexo VI, 11).
+
+P: Según el anexo IV del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, para evitar las torsiones de la estructura del buque el capitán se asegura de que:
++ La descarga del costado de babor coincide con la de estribor de la misma bodega.
+- La descarga de las bodegas de proa coincide con la de las bodegas de popa.
+- La carga de cada bodega no supera la mitad de su capacidad en cada lote.
+- El lastrado de los tanques de doble fondo precede a la descarga de las bodegas.
+E: Anexo IV, 14 (y anexo VI, 4): la descarga del costado de babor coincide exactamente con la de estribor de la misma bodega para evitar las torsiones de la estructura del buque.
+
+P: Según el anexo IV del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el capitán avisa al representante de la terminal cuando se vaya a proceder al enrasado final del buque para:
++ Permitir el vaciado del sistema transportador.
+- Reducir el número de cabezales de carga en uso.
+- Cerrar las escotillas de las bodegas ya cargadas.
+- Comprobar los calados con el inspector de la terminal.
+E: Anexo IV, 13: se avisa al representante de la terminal cuando se vaya a proceder al enrasado final del buque, a fin de permitir el vaciado del sistema transportador.
+
+P: Según el anexo VI del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el representante de la terminal debe advertir al capitán de posibles cargas de impacto considerables y localizadas en la estructura del buque cuando:
++ La carga es de alta densidad o la cantidad recogida por la cuchara es grande.
+- La carga es de baja densidad y se embarca con cintas transportadoras rápidas.
+- El buque está lastrado y la carga se embarca por las escotillas de proa.
+- La carga se embarca con lluvia y el buque está escorado hacia el muelle.
+E: Anexo VI, 5: con cargas de alta densidad o cuando la cantidad recogida por la cuchara sea grande, hasta que el techo del tanque esté completamente cubierto, sobre todo con caída libre desde altura.
+
+P: Según el anexo VI del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el representante de la terminal debe llevar un registro de:
++ El peso y la distribución de la carga embarcada o desembarcada.
+- Las horas de trabajo y de descanso de la tripulación del buque.
+- Los calados del buque leídos al inicio y al final de cada turno.
+- Las visitas a bordo del personal de la terminal y de los inspectores.
+E: Anexo VI, 7: llevará un registro del peso y la distribución de la carga embarcada o desembarcada y garantizará que los pesos de las bodegas no se aparten del plan acordado.
+
+P: Según el anexo VI del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, al calcular las cantidades de carga necesarias para obtener el calado y el asiento de salida, el representante de la terminal tiene en cuenta:
++ La carga que queda en los sistemas transportadores de la terminal.
+- La carga que se pierde por el viento durante las operaciones de carga.
+- La humedad que absorbe la carga durante la estancia en la terminal.
+- El combustible que consume el buque durante la estancia en el puerto.
+E: Anexo VI, 9: se tendrá en cuenta la carga que queda en los sistemas transportadores de la terminal y que se vacíe tras las operaciones; la terminal comunica el tonelaje nominal de su sistema.
+
+P: Según el artículo 7 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el plan de carga o descarga acordado debe incluir:
++ El número OMI del granelero y las firmas del capitán y del representante.
+- El número OMI del granelero y el visado previo del capitán marítimo.
+- La firma del operador de la terminal y el sello de la Autoridad Portuaria.
+- La firma del armador del buque y la del representante de la terminal.
+E: Art. 7 a): el plan se establecerá según el apéndice 2 del Código BLU, incluirá el número OMI del granelero, y el capitán y el representante de la terminal indicarán con su firma que están de acuerdo.
+
+P: Según el artículo 7 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, la modificación del plan de carga que, a juicio de una de las partes, pueda afectar a la seguridad del buque o de la tripulación se recoge en:
++ Un plan revisado preparado, aceptado y acordado por ambas partes.
+- Una anotación del capitán en el diario de navegación del buque.
+- Una comunicación escrita de la terminal a la Capitanía Marítima.
+- Una adenda firmada por el operador de la terminal y el armador.
+E: Art. 7 a), tercer párrafo: ambas partes prepararán, aceptarán y acordarán en un plan revisado cualquier modificación que pueda afectar a la seguridad del buque o de la tripulación.
+
+P: Según el artículo 7 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el plan de carga o descarga convenido y sus modificaciones se conservan:
++ En el buque y en la terminal.
+- En la Capitanía Marítima del puerto.
+- En la Autoridad Portuaria del puerto.
+- En la oficina del armador del buque.
+E: Art. 7 a), último párrafo: el buque y la terminal conservarán durante seis meses el plan convenido y toda modificación ulterior, para cualquier supervisión necesaria de las autoridades competentes.
+
+P: Según el artículo 7 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el plazo durante el que el buque y la terminal conservan el plan de carga o descarga convenido es de:
++ Seis meses.
+- Dos meses.
+- Nueve meses.
+- Dos años.
+E: Art. 7 a), último párrafo, y Código BLU 4.3.2: seis meses, junto con toda modificación ulterior acordada, para cualquier supervisión de las autoridades competentes.
+
+P: Según el artículo 7 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, la lista de comprobación de seguridad buque/tierra se cumplimenta y firma:
++ Conjuntamente por el capitán y el representante de la terminal.
+- Por el capitán y se entrega después al representante de la terminal.
+- Por el representante de la terminal y la visa el capitán marítimo.
+- Por el oficial de guardia y el operador del equipo de la terminal.
+E: Art. 7 b): antes de comenzar las operaciones, el capitán y el representante de la terminal cumplimentarán y firmarán conjuntamente la lista de comprobación, según el apéndice 4 del Código BLU.
+
+P: Según el artículo 7 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el representante de la terminal solo puede apartarse del plan de carga o descarga acordado:
++ Previa consulta con el capitán y con su conformidad por escrito.
+- Previa comunicación a la Capitanía Marítima y a la Autoridad Portuaria.
+- Por razones operativas de la terminal, informando después al capitán.
+- Con la autorización verbal del oficial de guardia del buque en el muelle.
+E: Art. 7 d): no se apartará del plan acordado, a menos que se consulte anteriormente con el capitán y éste manifieste su conformidad por escrito.
+
+P: Según el artículo 7 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, una vez finalizada la descarga, el capitán y el representante de la terminal hacen constar por escrito, entre otros extremos, que:
++ Las bodegas se han vaciado y limpiado siguiendo las indicaciones del capitán.
+- Las bodegas se han vaciado y limpiado según el criterio de la terminal.
+- El buque ha deslastrado por completo antes de abandonar el atraque.
+- La Capitanía Marítima ha inspeccionado las bodegas tras la descarga.
+E: Art. 7 e): en caso de descarga, se mencionará también que las bodegas se han vaciado y limpiado siguiendo las indicaciones del capitán y se anotarán los daños y las reparaciones.
+
+P: Según el artículo 7 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, debe mantenerse una comunicación efectiva entre el buque y la terminal para garantizar, entre otras cosas:
++ El rápido cumplimiento de la orden de suspender las operaciones.
+- La transmisión del plan de carga a la Capitanía antes de empezar.
+- El acceso del personal de la terminal a todas las zonas del buque.
+- La coordinación de los relevos de guardia del buque y la terminal.
+E: Art. 7 c): para responder a las solicitudes de información y garantizar un rápido cumplimiento en caso de que el capitán o el representante de la terminal ordene la suspensión de las operaciones.
+
+P: Según el artículo 8 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, cuando la Capitanía Marítima tenga claros elementos de prueba de que la seguridad del buque está en peligro por las operaciones:
++ Lo comunica a la Autoridad Portuaria para que impida o interrumpa las operaciones.
+- Ordena directamente al representante de la terminal que suspenda las operaciones.
+- Informa al Estado de abanderamiento para que dé instrucciones al capitán del buque.
+- Detiene el buque e informa a la Comisión Europea en el plazo de veinticuatro horas.
+E: Art. 8.1: lo comunicará a la Autoridad Portuaria a fin de que impida o interrumpa el embarque o desembarque, sin perjuicio de los derechos del capitán (regla VI/7.7 del SOLAS).
+
+P: Según el artículo 8 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, si hay desacuerdo entre el capitán y el representante de la terminal sobre los procedimientos del artículo 7:
++ La Capitanía Marítima interviene cuando sea necesario por la seguridad o el medio marino.
+- La Autoridad Portuaria decide y su resolución es recurrible ante Puertos del Estado.
+- Prevalece el criterio del representante de la terminal, salvo peligro para el buque.
+- Las partes se someten al arbitraje de la organización reconocida del buque afectado.
+E: Art. 8.2: la Capitanía Marítima intervendrá cuando sea necesario en interés de la seguridad y/o del entorno marino, adoptando las medidas pertinentes, que comunicará a la Autoridad Portuaria.
+
+P: Según el artículo 8 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, los actos administrativos del capitán marítimo en esta materia son recurribles en alzada ante:
++ El Director General de la Marina Mercante.
+- El Presidente de Puertos del Estado.
+- El Presidente de la Autoridad Portuaria del puerto.
+- El Secretario General de Transporte.
+E: Art. 8.3: los actos administrativos adoptados por el capitán marítimo serán recurribles en alzada ante el Director General de la Marina Mercante.
+
+P: Según el artículo 9 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, si los daños sufridos durante la carga o descarga pueden afectar a la estanquidad del casco, la decisión de si la reparación debe ser inmediata o puede aplazarse corresponde:
++ Al capitán marítimo del puerto.
+- Al capitán del buque afectado.
+- Al representante de la terminal.
+- A la Autoridad Portuaria del puerto.
+E: Art. 9.2: el capitán marítimo decidirá si es necesario efectuar las reparaciones de forma inmediata o si se pueden aplazar, teniendo en cuenta la opinión del Estado de abanderamiento (o su organización reconocida) y del capitán.
+
+P: Según el artículo 9 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, cuando se considere necesario reparar inmediatamente los daños sufridos durante las operaciones, la reparación se hará:
++ A satisfacción del capitán y de la Capitanía, antes de la salida.
+- A satisfacción de la terminal, que corre con todos los gastos.
+- A satisfacción de la organización reconocida, en el puerto siguiente.
+- A satisfacción del armador, antes del siguiente viaje con carga.
+E: Art. 9.2, último inciso: la reparación se llevará a cabo a satisfacción del capitán y de la Capitanía Marítima, antes de que la nave abandone el puerto.
+
+P: Según el artículo 9 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, para decidir sobre la reparación de los daños, el capitán marítimo puede acudir para que inspeccione los daños y le asesore a:
++ Una organización reconocida.
+- La Autoridad Portuaria del puerto.
+- El armador del buque afectado.
+- Un perito designado por la terminal.
+E: Art. 9.3: el capitán marítimo podrá acudir a una organización reconocida para que inspeccione los daños y le asesore sobre la necesidad de reparar o aplazar.
+
+P: Según el artículo 10 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, la supervisión periódica de las terminales, incluidas inspecciones sin previo aviso durante las operaciones, corresponde a:
++ La Autoridad Portuaria.
+- La Capitanía Marítima.
+- La organización reconocida.
+- La Comisión Europea.
+E: Art. 10.1: la Autoridad Portuaria supervisará periódicamente el cumplimiento por las terminales; el procedimiento incluirá inspecciones sin previo aviso durante las operaciones.
+
+P: Según el artículo 10 del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, el informe con los resultados de la supervisión que se presenta a la Comisión Europea se elabora:
++ Cada tres años, por la DGMM y Puertos del Estado.
+- Cada año, por la DGMM y las Autoridades Portuarias.
+- Cada dos años, por Puertos del Estado en solitario.
+- Cada cinco años, por la DGMM y las Capitanías.
+E: Art. 10.2: cada tres años, la DGMM y Puertos del Estado elaborarán conjuntamente un informe para la Comisión Europea, que se transmitirá a más tardar el 30 de abril del año siguiente.
+
+P: Según la disposición transitoria segunda del Real Decreto 995/2003, sobre carga y descarga de buques graneleros, la Autoridad Portuaria puede autorizar el funcionamiento temporal de terminales de reciente creación por un periodo máximo de:
++ Doce meses.
+- Tres meses.
+- Nueve meses.
+- Treinta y seis meses.
+E: Disposición transitoria segunda: por un periodo máximo de 12 meses; las terminales deberán presentar su plan para aplicar el sistema de gestión de calidad.
+
+P: Según la Resolución A.862(20) de la OMI, por la que se adopta el Código BLU, los Gobiernos con terminales de carga y descarga de cargas sólidas a granel deberían dictar normas portuarias según las cuales:
++ Las autoridades portuarias pueden detener las operaciones si peligra la seguridad del buque.
+- Las autoridades portuarias aprueban cada plan de carga antes del inicio de las operaciones.
+- El representante de la terminal es el responsable en todo momento de la carga del buque.
+- El capitán necesita la autorización de la terminal para detener la carga del buque.
+E: Res. A.862(20), párrafo 3: operadores que cumplen los códigos de la OMI y nombran un representante; el capitán responsable en todo momento y con derecho a detener la carga o descarga; las autoridades portuarias con derecho a detenerla si peligra el buque.
+
+P: Según la introducción del Código BLU, en su redacción tras la Resolución MSC.238(82), si hay conflicto entre el Código BLU y el Código Internacional para el Transporte sin Riesgos de Grano a Granel:
++ Prevalece el Código de Grano.
+- Prevalece el Código BLU enmendado.
+- Decide la Administración.
+- Decide la terminal.
+E: MSC.238(82), en vigor el 1-1-2007: se suprime la exclusión del grano del párrafo 3 y se añade el párrafo 8: en caso de conflicto, prevalecen las disposiciones del Código Internacional para el Transporte de Grano.
+
+P: Según la sección 1 del Código BLU (Res. A.862(20)), el «air draught» es la distancia vertical:
++ Del agua al punto más alto del palo o la antena.
+- Del agua a la parte superior de la brazola.
+- De la quilla al punto más alto del palo.
+- De la quilla a la cubierta de francobordo.
+E: Sección 1.1 (1.1 en la numeración original): air draught, distancia vertical desde la superficie del agua al punto más alto del palo o la antena.
+
+P: Según la sección 1 del Código BLU (Res. A.862(20)), se entiende por «pour» o lote:
++ La carga vertida por una escotilla en una etapa del plan de carga.
+- La carga total de una bodega al terminar la operación de carga.
+- La carga que cabe en una cuchara de la grúa de la terminal.
+- La carga que queda en la cinta al parar el sistema transportador.
+E: Sección 1: pour, cantidad de carga vertida por una escotilla como una etapa del plan de carga, desde que el cargador se sitúa sobre la escotilla hasta que se traslada a otra.
+
+P: Según la sección 2 del Código BLU (Res. A.862(20)), el cuadernillo de estabilidad y carga debe estar en un idioma que entiendan los oficiales y, si no es inglés, francés ni español, debe incluir:
++ Una traducción a uno de esos idiomas.
+- Un resumen en la lengua de la terminal.
+- Una copia visada por la Administración.
+- Un glosario en el idioma de la tripulación.
+E: Sección 2.2.1.2: cuadernillo de estabilidad y carga aprobado; si el idioma no es inglés, francés ni español, debe incluir una traducción a uno de estos idiomas.
+
+P: Según la sección 2 del Código BLU (Res. A.862(20)), el armador u operador que ofrece un buque para una carga debe asegurarse de que haya a bordo al menos un oficial que domine los idiomas de los puertos de carga y descarga o, en su defecto:
++ Un oficial que domine el inglés.
+- Un intérprete de la terminal.
+- Un práctico con conocimientos de inglés.
+- Un agente consignatario a bordo.
+E: Sección 2.1.2.3: al menos un oficial con dominio de los idiomas usados en los puertos de carga y descarga, o un oficial disponible que domine el inglés.
+
+P: Según la sección 3 del Código BLU (Res. A.862(20)), si no existen limitaciones de carga en el manual ni el buque tiene instrumento de carga aprobado, el régimen y el orden de carga se acordarán con:
++ Un procedimiento conservador.
+- El criterio de la terminal.
+- La práctica del puerto.
+- Un plan de la Administración.
+E: Sección 3.1.2: en primer lugar, las limitaciones del manual de carga o cuadernillo; si no existen y hay instrumento de carga aprobado, el plan se prepara en él; si no se cumple ninguna de las dos, se seguirá un procedimiento conservador.
+
+P: Según la sección 3 del Código BLU (Res. A.862(20)), los buques combinados (OBO u O/O) deben comunicar a la terminal, además de la información general:
++ La naturaleza de las tres cargas anteriores.
+- La naturaleza de las cinco cargas anteriores.
+- El último plan de carga de hidrocarburos.
+- El certificado de prevención de la contaminación.
+E: Sección 3.2.3: naturaleza de las tres cargas anteriores, fecha y lugar de la última descarga de hidrocarburos, contenido de los tanques de slop y último certificado de desgasificación.
+
+P: Según la sección 4 del Código BLU (Res. A.862(20)), además de conservarse seis meses en el buque y la terminal, una copia del plan de carga o descarga acordado y de sus modificaciones debería:
++ Entregarse a la autoridad competente del Estado rector del puerto.
+- Enviarse a la Administración del Estado de abanderamiento del buque.
+- Remitirse a la sociedad de clasificación que expidió los certificados.
+- Archivarse en la oficina de la compañía con el plan de protección.
+E: Sección 4.3.3: una copia del plan acordado y de toda modificación debería entregarse a la autoridad competente del Estado rector del puerto; 4.3.2: los planes se conservan seis meses.
+
+P: Según la sección 5 del Código BLU (Res. A.862(20)), los medidores de peso de la terminal deberían tener una precisión dentro del:
++ 1 % de la cantidad nominal.
+- 3 % de la cantidad nominal.
+- 5 % de la cantidad nominal.
+- 0,1 % de la cantidad nominal.
+E: Sección 5.3.3: la terminal debería usar medidores de peso bien mantenidos con una precisión dentro del 1 % de la cantidad nominal en el intervalo normal de regímenes de carga.
+
+P: Según la sección 6 del Código BLU (Res. A.862(20)), durante la descarga, la terminal debería facilitar al capitán:
++ La previsión de las condiciones meteorológicas locales adversas.
+- El certificado de limpieza de las bodegas tras la descarga.
+- El plan de lastrado que mejor se adapte a su equipo de descarga.
+- La relación de daños que el buque tenía antes de la descarga.
+E: Sección 6.3.7: el representante de la terminal debería vigilar las condiciones meteorológicas y facilitar al capitán la previsión de condiciones locales adversas.
+
+P: Según la Resolución MSC.304(87), que enmienda el Código BLU con efecto desde el 1 de enero de 2011, la «Bulk Cargo Shipping Name» (BCSN) de una carga que es mercancía peligrosa según el Código IMDG es:
++ Su nombre de expedición del Código IMDG.
+- El nombre comercial que indique el expedidor.
+- El nombre químico de su componente principal.
+- El nombre que figure en el plan de carga.
+E: MSC.304(87), nuevo 1.2: cuando la carga es una mercancía peligrosa según el Código IMDG, su nombre de expedición (Proper Shipping Name) es el BCSN; las enmiendas adaptan el BLU al Código IMSBC.

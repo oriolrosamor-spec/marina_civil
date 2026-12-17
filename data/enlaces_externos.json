@@ -423,5 +423,12 @@
   {"titulo": "Real Decreto 145/1989, Reglamento Nacional de Admisión, Manipulación y Almacenamiento de Mercancías Peligrosas en los Puertos", "boe": "BOE-A-1989-3496", "alcance": "Títulos I a VII (arts. 1 a 135) y apéndices", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-3496"},
   {"titulo": "Real Decreto 130/2017, Reglamento de Explosivos", "boe": "BOE-A-2017-2313", "alcance": "Título IX, capítulo V (arts. 163 a 170: transporte marítimo) e ITC n.º 20 (puertos)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-2313"},
   {"titulo": "Real Decreto 989/2015, Reglamento de artículos pirotécnicos y cartuchería", "boe": "BOE-A-2015-12054", "alcance": "Art. 8 (categorías y uso en la marina), arts. 105, 121, 127 y arts. 180 a 187 (transporte marítimo)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-12054"}
+ ],
+ "E067": [
+  {"titulo": "Real Decreto 995/2003, requisitos y procedimientos armonizados para la carga y descarga de buques graneleros", "boe": "BOE-A-2003-15797", "alcance": "Arts. 1 a 11, disposiciones y anexos I a VI", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-15797"},
+  {"titulo": "Directiva 2001/96/CE, seguridad de las operaciones de carga y descarga de graneleros", "boe": "CELEX 32001L0096", "alcance": "Texto de la Directiva que transpone el RD 995/2003", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32001L0096"},
+  {"titulo": "Resolución A.862(20) de la OMI: Código BLU (en inglés)", "boe": "OMI A 20/Res.862", "alcance": "Resolución, secciones 1 a 6 y apéndices 1 a 5", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.862%2820%29.pdf"},
+  {"titulo": "Resolución MSC.238(82): enmiendas al Código BLU (en inglés)", "boe": "OMI MSC.238(82)", "alcance": "Extensión al grano; prevalece el Código de Grano (efecto 1-1-2007)", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.238%2882%29.pdf"},
+  {"titulo": "Resolución MSC.304(87): enmiendas al Código BLU (en inglés)", "boe": "OMI MSC.304(87)", "alcance": "Adaptación al Código IMSBC y definición de BCSN (efecto 1-1-2011)", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.304%2887%29.pdf"}
  ]
 }
