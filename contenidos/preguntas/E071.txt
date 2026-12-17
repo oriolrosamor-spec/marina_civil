@@ -1,8 +1,8 @@
 # E071 · Servicio Mundial de Radioavisos Náuticos (SMRN). Resolución A.706(17) y servicios internacionales de difusión de ISM
-# Fuentes: Resolución A.706(17) en la redacción del Documento guía revisado OMI/OHI de la MSC.469(101), aplicable desde el 1-1-2020 (índice de resoluciones de la OMI); Resolución A.1001(25); RD 1185/2006, art. 21 (BOE-A-2006-18968).
+# Fuentes: MSC.1/Circ.1364/Rev.2 (Manual de los servicios internacionales SafetyNET); Resolución A.706(17) en la redacción del Documento guía revisado OMI/OHI de la MSC.469(101), aplicable desde el 1-1-2020 (índice de resoluciones de la OMI); Resolución A.1001(25); RD 1185/2006, art. 21 (BOE-A-2006-18968).
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: NAVAREA (2017 y 2021), avisos NAVAREA para el navegante de altura (2018), definición de la LIG (2018 y 2021), NAVTEX nacional (2020) e idioma de NAVTEX y SafetyNET (2022).
-# No se incluyen los servicios FleetNET del Manual SafetyNET (2017): la MSC.1/Circ.1364/Rev.2 no está en las fuentes abiertas permitidas.
+# Manual de los servicios SafetyNET: MSC.1/Circ.1364/Rev.2 (en vigor desde el 1-1-2021), facilitada por el usuario. La pregunta de 2017 sobre FleetNET se descarta: el Manual vigente ya no lo recoge (ahora habla de SafetyNET II, RescueNET y Fleet Safety).
 
 P: Según la Resolución MSC.469(101), que revisa el documento guía del Servicio Mundial de Radioavisos Náuticos (Resolución A.706(17)), el documento guía revisado es aplicable desde el:
 + 1 de enero de 2020.
@@ -409,3 +409,67 @@ P: Según el artículo 21 del Reglamento de radiocomunicaciones marítimas (RD 1
 - 490 kHz y 2187,5 kHz.
 - 518 kHz y 8414,5 kHz.
 E: Art. 21.3: los receptores NAVTEX deben recibir en 518 kHz; los que se instalen a partir del 1 de junio de 2007 deberán ser aptos para recibir en 518 kHz y 490 kHz.
+
+P: Según la Circular MSC.1/Circ.1364/Rev.2, que aprueba el Manual de los servicios internacionales SafetyNET, el Manual se aplica a partir del:
++ 1 de enero de 2021.
+- 1 de enero de 2020.
+- 1 de julio de 2021.
+- 1 de enero de 2018.
+E: MSC.1/Circ.1364/Rev.2, párrafo 3: el MSC 102 (noviembre de 2020) acordó que el Manual se aplicase desde el 1 de enero de 2021. Desde esa fecha queda derogada la MSC.1/Circ.1611 (Fleet Safety).
+
+P: Según el Manual de los servicios internacionales SafetyNET (MSC.1/Circ.1364/Rev.2), la expresión «servicios SafetyNET» se refiere a:
++ SafetyNET, SafetyNET II y RescueNET.
+- SafetyNET, NAVTEX y la IDBE en HF.
+- SafetyNET, FleetNET y el servicio LRIT.
+- SafetyNET y los servicios NAVTEX nacionales.
+E: Manual, 1.3: el término «servicios SafetyNET» abarca SafetyNET, SafetyNET II y RescueNET. SafetyNET II mejora SafetyNET con una interfaz web interactiva; RescueNET presta SafetyNET II a las autoridades SAR.
+
+P: Según el Manual de los servicios internacionales SafetyNET (MSC.1/Circ.1364/Rev.2), el servicio internacional RescueNET es el servicio SafetyNET de Inmarsat prestado a:
++ Las autoridades de búsqueda y salvamento.
+- Los coordinadores NAVAREA y METAREA.
+- Las compañías para sus propias flotas.
+- Los coordinadores nacionales de avisos.
+E: Manual, 1.2 y definiciones (.15): RescueNET presta los servicios de SafetyNET II a las autoridades de búsqueda y salvamento para difundir mensajes SAR, en inglés, a terminales Inmarsat C, Mini C y Fleet Safety.
+
+P: Según el Manual de los servicios internacionales SafetyNET (MSC.1/Circ.1364/Rev.2), Fleet Safety es el sistema digital por satélite formado por una estación terrena de buque FleetBroadband y:
++ Un terminal de seguridad marítima homologado.
+- Un receptor NAVTEX en 518 y 490 kHz.
+- Un terminal Inmarsat C de llamada intensificada.
+- Una radiobaliza de 406 MHz con GNSS.
+E: Manual, 1.4 y definiciones (.5): Fleet Safety combina una estación terrena de buque FleetBroadband y un terminal de seguridad marítima (MST) homologado, y permite cumplir la mayoría de los requisitos de comunicaciones por satélite del SMSSM.
+
+P: Según el Manual de los servicios internacionales SafetyNET (MSC.1/Circ.1364/Rev.2), el sistema de llamada intensificada a grupos da servicio en las regiones oceánicas de los satélites geoestacionarios, que llegan aproximadamente:
++ Entre 76° N y 76° S.
+- Entre 70° N y 70° S.
+- Entre 80° N y 80° S.
+- Entre 65° N y 65° S.
+E: Manual, 2.1.2: la cobertura son las regiones oceánicas de los satélites geoestacionarios (aproximadamente entre 76° N y 76° S). Además de la zona A3, sirve para difundir ISM a zonas de avisos costeros sin servicio NAVTEX internacional.
+
+P: Según el Manual de los servicios internacionales SafetyNET (MSC.1/Circ.1364/Rev.2), para un aviso de temporal local o un alerta de socorro costera-buque, en lugar de toda una región oceánica o NAVAREA, se usa:
++ Una zona definida por el usuario.
+- Una zona de servicio NAVTEX.
+- Una subzona METAREA fija.
+- Una zona de avisos costeros.
+E: Manual, 2.1.3: el mensaje puede dirigirse a una zona fija (NAVAREA/METAREA o zona de avisos costeros) o a una zona definida por el usuario, circular o rectangular, cuando no procede alertar a todo un océano o NAVAREA.
+
+P: Según el Manual de los servicios internacionales SafetyNET (MSC.1/Circ.1364/Rev.2), los mensajes se difunden según su prioridad, en este orden:
++ Socorro, urgencia y seguridad.
+- Urgencia, socorro y seguridad.
+- Seguridad, urgencia y socorro.
+- Socorro, seguridad y urgencia.
+E: Manual, 2.1.6 y 11.4: los mensajes se difunden según su prioridad (socorro, urgencia o seguridad) y se ponen en cola en la estación terrena terrestre transmitiendo primero los de mayor prioridad.
+
+P: Según el Manual de los servicios internacionales SafetyNET (MSC.1/Circ.1364/Rev.2), las retransmisiones de alertas de socorro costera-buque las emiten como proveedores de información:
++ Los centros coordinadores de salvamento.
+- Los coordinadores de las NAVAREA.
+- Los coordinadores nacionales de avisos.
+- Los coordinadores de las METAREA.
+E: Manual, 7.1: los coordinadores NAVAREA emiten los avisos NAVAREA; los coordinadores nacionales, los avisos costeros; los coordinadores METAREA, los avisos y previsiones meteorológicos; y los RCC, las retransmisiones de alertas de socorro e información SAR.
+
+P: Según el Manual de los servicios internacionales SafetyNET (MSC.1/Circ.1364/Rev.2), además de la emisión obligatoria en inglés, los avisos NAVAREA, METAREA y costeros pueden difundirse en un idioma nacional:
++ Por los servicios SafetyNET nacionales.
+- Por el mismo servicio internacional.
+- Solo por NAVTEX en 490 kHz.
+- Previa autorización de la OMI.
+E: Manual, 7.2: en los servicios internacionales SafetyNET se emiten solo en inglés (A.706(17) y A.1051(27)); además pueden emitirse en un idioma nacional mediante servicios SafetyNET nacionales.
+
