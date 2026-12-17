@@ -463,5 +463,12 @@
   {"titulo": "Real Decreto 141/2026, Estatuto orgánico de la Autoridad", "boe": "BOE-A-2026-4518", "alcance": "Estatuto completo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-4518"},
   {"titulo": "Real Decreto 800/2011, investigación de accidentes e incidentes marítimos", "boe": "BOE-A-2011-10133", "alcance": "Capítulos I y III (el II está derogado)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10133"},
   {"titulo": "Resolución MSC.255(84), Código de Investigación de Siniestros", "boe": "OMI", "alcance": "Partes I, II y III", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.255(84).pdf"}
+ ],
+ "E074": [
+  {"titulo": "Convenio MARPOL 1973 y Protocolo de 1978 (instrumento de ratificación de España)", "boe": "BOE-A-1984-23406", "alcance": "Artículos, Protocolos I y II y Protocolo de 1978", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1984-23406"},
+  {"titulo": "Enmiendas de 1985 al Protocolo de 1978 (nuevo Protocolo I, MEPC.21(22))", "boe": "BOE-A-1987-1981", "alcance": "Protocolo I", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-1981"},
+  {"titulo": "Resolución MEPC.68(38), enmiendas al Protocolo I", "boe": "OMI", "alcance": "Art. II.1 del Protocolo I", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.68(38).pdf"},
+  {"titulo": "Aceptación por España de los anexos III, IV y V del MARPOL", "boe": "BOE-A-1991-6196", "alcance": "Fechas de vigencia", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1991-6196"},
+  {"titulo": "Protocolo de 1997 que enmienda el MARPOL (anexo VI)", "boe": "BOE-A-2004-17882", "alcance": "Artículos 1 a 9", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-17882"}
  ]
 }

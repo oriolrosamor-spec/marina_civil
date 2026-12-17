@@ -1,0 +1,501 @@
+# E074 · Convenio MARPOL. Articulado. Protocolo I (informes sobre sucesos) y Protocolo II (arbitraje). Protocolo de 1978 y Protocolo de 1997
+# Fuentes: Convenio MARPOL 1973 y Protocolo de 1978 (BOE-A-1984-23406); Protocolo I según MEPC.21(22) (BOE-A-1987-1981) y MEPC.68(38) (índice de resoluciones de la OMI); aceptación de los anexos III, IV y V (BOE-A-1991-6196); Protocolo de 1997 (BOE-A-2004-17882).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: definición de descarga (2017 y 2018), información que se comunica a la OMI según el art. 11 (2024) y definición de buque (2025).
+
+P: Según el artículo 2 del Convenio MARPOL, por «descarga», en relación con las sustancias perjudiciales, se entiende:
++ Cualquier derrame procedente de un buque, por cualquier causa.
+- El derrame intencionado procedente de un buque en navegación.
+- El derrame procedente de un buque que supere el régimen permitido.
+- El derrame de un buque o plataforma que llegue a la costa.
+E: Art. 2.3.a) del MARPOL: comprende todo tipo de escape, evacuación, rebose, fuga, achique, emisión o vaciamiento.
+
+P: Según el artículo 2 del Convenio MARPOL, ¿cuál de los siguientes supuestos SÍ constituye una «descarga»?
++ El achique de sentinas con restos de hidrocarburos.
+- El vertimiento definido en el Convenio de Londres de 1972.
+- El derrame resultante de la explotación de los fondos marinos en instalaciones mar adentro.
+- El derrame para trabajos lícitos de investigación científica sobre el control de la contaminación.
+E: Art. 2.3 del MARPOL: el achique es una de las formas de descarga del apartado a). Los otros tres supuestos están excluidos por el apartado b).
+
+P: Según el artículo 2 del Convenio MARPOL, el término «descarga» NO incluye:
++ Las operaciones de vertimiento del Convenio de Londres de 1972.
+- El rebose de un tanque de carga durante la estancia en puerto.
+- La fuga de hidrocarburos por una avería en el casco.
+- La emisión de efluentes de una instalación de a bordo.
+E: Art. 2.3.b).i) del MARPOL. El rebose, la fuga y la emisión son formas de descarga (art. 2.3.a).
+
+P: Según el artículo 2 del Convenio MARPOL, se entiende por «sustancia perjudicial» la que, introducida en el mar, puede, entre otros efectos:
++ Menoscabar sus alicientes recreativos o entorpecer los usos legítimos de las aguas.
+- Alterar la temperatura o la salinidad de las aguas de forma permanente.
+- Producir una mancha visible en la superficie del agua o en la costa.
+- Superar los límites de concentración fijados por el Estado ribereño.
+E: Art. 2.2 del MARPOL: también ocasionar riesgos para la salud humana o dañar la flora, la fauna y los recursos vivos, y en particular toda sustancia sometida a control por el Convenio.
+
+P: Según el artículo 2 del Convenio MARPOL, la definición de «buque» incluye expresamente:
++ Los aliscafos, aerodeslizantes, sumergibles, artefactos flotantes y plataformas.
+- Los buques de navegación interior, los aliscafos y los hidroaviones amarrados.
+- Los aerodeslizantes y los hidroaviones cuando operen sobre el agua.
+- Las embarcaciones de propulsión mecánica que operen en el mar abierto.
+E: Art. 2.4 del MARPOL: todo tipo de embarcaciones que operen en el medio marino, incluidos los aliscafos, los aerodeslizantes, los sumergibles, los artefactos flotantes y las plataformas fijas o flotantes.
+
+P: Según el artículo 2 del Convenio MARPOL, respecto a una plataforma dedicada a la explotación de los fondos marinos sobre los que el Estado ribereño ejerce derechos soberanos, la «Administración» es:
++ El Gobierno del Estado ribereño.
+- El Gobierno del Estado de pabellón de la plataforma.
+- El Gobierno del Estado del operador de la plataforma.
+- La Organización Marítima Internacional.
+E: Art. 2.5 del MARPOL. Para un buque con derecho a enarbolar pabellón, la Administración es el Gobierno de ese Estado.
+
+P: Según el artículo 2 del Convenio MARPOL, se entiende por «suceso»:
++ Todo hecho que ocasione o pueda ocasionar la descarga en el mar de una sustancia perjudicial.
+- Todo hecho que ocasione la descarga en el mar de hidrocarburos por encima del nivel permitido.
+- Todo siniestro marítimo que cause la pérdida total del buque o daños graves al medio ambiente.
+- Todo abordaje, varada o incendio de un buque que transporte sustancias perjudiciales.
+E: Art. 2.6 del MARPOL. Los sucesos se notifican con arreglo al art. 8 y al Protocolo I.
+
+P: Según el artículo 2 del Convenio MARPOL, se entiende por «Reglas»:
++ Las contenidas en los anexos al Convenio.
+- Las contenidas en los artículos del Convenio.
+- Las contenidas en los Protocolos I y II.
+- Las resoluciones del Comité de Protección del Medio Marino.
+E: Art. 2.1 del MARPOL.
+
+P: Según el artículo 1 del Convenio MARPOL, salvo indicación expresa en otro sentido, toda referencia al Convenio constituye al mismo tiempo referencia:
++ A los Protocolos y a los anexos.
+- A los anexos obligatorios, pero no a los facultativos.
+- Al Convenio de 1954 y a sus enmiendas.
+- A las resoluciones de la Asamblea de la OMI.
+E: Art. 1.2 del MARPOL.
+
+P: Según el artículo 3 del Convenio MARPOL, el Convenio se aplica a los buques que:
++ Tengan derecho a enarbolar el pabellón de una Parte u operen bajo la autoridad de una Parte.
+- Tengan derecho a enarbolar el pabellón de una Parte y superen las 400 toneladas de arqueo bruto.
+- Entren en puertos de una Parte, cualquiera que sea su pabellón o su arqueo.
+- Naveguen dentro de la zona económica exclusiva de una Parte en el Convenio.
+E: Art. 3.1 del MARPOL. A los buques de Estados no Partes se aplica el Convenio en la medida necesaria para que no reciban un trato más favorable (art. 5.4).
+
+P: Según el artículo 3 del Convenio MARPOL, el Convenio NO se aplica a:
++ Las unidades navales auxiliares.
+- Los buques de pesca de menos de 24 metros de eslora.
+- Las plataformas fijas o flotantes.
+- Los buques de pasaje de bandera extranjera.
+E: Art. 3.3 del MARPOL: buques de guerra, unidades navales auxiliares y buques del Estado en servicios gubernamentales no comerciales. Las plataformas sí son «buques» (art. 2.4).
+
+P: Según el artículo 3 del Convenio MARPOL, respecto de los buques de guerra excluidos de su ámbito, cada Parte:
++ Procurará que actúen en consonancia con el Convenio dentro de lo razonable y practicable.
+- Les aplicará el Convenio íntegramente cuando naveguen en aguas de otra Parte.
+- Les aplicará el anexo I, pero no los demás anexos del Convenio.
+- No tiene ninguna obligación respecto de ellos en virtud del Convenio.
+E: Art. 3.3 del MARPOL, sin que ello perjudique las operaciones o la capacidad operativa de dichos buques.
+
+P: Según el artículo 4 del Convenio MARPOL, toda transgresión del Convenio, dondequiera que ocurra, será sancionada por la legislación:
++ De la Administración del buque interesado.
+- Del Estado ribereño más próximo al lugar de la transgresión.
+- Del Estado del puerto donde el buque haga la siguiente escala.
+- Del Estado cuya costa haya resultado contaminada.
+E: Art. 4.1 del MARPOL. Si la transgresión ocurre dentro de la jurisdicción de una Parte, la sanciona también la legislación de dicha Parte (art. 4.2).
+
+P: Según el artículo 4 del Convenio MARPOL, cuando una transgresión ocurre dentro de la jurisdicción de una Parte, esta debe:
++ Incoar un procedimiento o facilitar a la Administración del buque las pruebas que tenga.
+- Detener el buque hasta que la Administración del buque imponga la sanción correspondiente.
+- Remitir el caso a la Organización Marítima Internacional para que decida sobre la sanción.
+- Abstenerse de actuar y comunicar los hechos al Estado de pabellón del buque.
+E: Art. 4.2 del MARPOL.
+
+P: Según el artículo 4 del Convenio MARPOL, las sanciones que establezcan las Partes:
++ Serán igual de severas dondequiera que se produzca la transgresión.
+- Serán más severas si la transgresión ocurre en aguas de otra Parte.
+- Serán las que fije la OMI en un baremo común para todas las Partes.
+- Se limitarán a multas proporcionales al tonelaje del buque.
+E: Art. 4.4 del MARPOL: suficientemente severas para disuadir de toda transgresión.
+
+P: Según el artículo 5 del Convenio MARPOL, la inspección de un buque en un puerto de otra Parte se limita, en principio, a:
++ Comprobar que hay a bordo un certificado válido.
+- Comprobar el estado de las instalaciones de prevención de la contaminación.
+- Verificar los registros de hidrocarburos de los últimos doce meses.
+- Tomar muestras de las aguas de sentinas y de lastre.
+E: Art. 5.2 del MARPOL, salvo que existan motivos claros para pensar que la condición del buque o de sus equipos no corresponde sustancialmente a los pormenores del certificado.
+
+P: Según el artículo 5 del Convenio MARPOL, si el buque no lleva un certificado válido, la Parte que inspecciona tomará medidas para que no se haga a la mar hasta que pueda hacerlo:
++ Sin amenaza irrazonable de dañar el medio marino.
+- Con autorización expresa de la Administración del buque.
+- Tras el pago de la sanción que corresponda.
+- Una vez obtenido un nuevo certificado definitivo.
+E: Art. 5.2 del MARPOL. Puede autorizarse al buque a salir para dirigirse al astillero de reparaciones adecuado más próximo.
+
+P: Según el artículo 5 del Convenio MARPOL, cuando una Parte deniegue a un buque extranjero la entrada en sus puertos por no cumplir el Convenio, informará inmediatamente:
++ Al Cónsul o representante diplomático del Estado de pabellón.
+- Al Secretario General de la Organización Marítima Internacional.
+- Al capitán del buque, por escrito y en un idioma que entienda.
+- A la sociedad de clasificación del buque y a su aseguradora.
+E: Art. 5.3 del MARPOL o, de no ser posible, a la Administración del buque afectado.
+
+P: Según el artículo 5 del Convenio MARPOL, respecto a los buques de Estados que no son Partes en el Convenio, las Partes aplicarán sus disposiciones:
++ Para garantizar que no se da un trato más favorable a tales buques.
+- Cuando tales buques entren voluntariamente en sus puertos.
+- Respecto del anexo I, sobre hidrocarburos.
+- De ninguna forma, porque el Convenio no les obliga.
+E: Art. 5.4 del MARPOL.
+
+P: Según el artículo 6 del Convenio MARPOL, cuando la inspección en puerto indique que un buque ha efectuado una descarga que transgrede las Reglas:
++ Se enviará informe a la Administración para que tome las medidas oportunas.
+- El Estado del puerto impondrá directamente la sanción prevista en el anexo.
+- El buque quedará detenido hasta que la OMI resuelva sobre la transgresión.
+- Se comunicará al Tribunal de arbitraje previsto en el Protocolo II.
+E: Art. 6.2 del MARPOL.
+
+P: Según el artículo 7 del Convenio MARPOL, cuando un buque sufra una inmovilización o demora innecesaria por las medidas de los artículos 4, 5 y 6:
++ Tendrá derecho a ser indemnizado.
+- Podrá recurrir ante la Organización.
+- Quedará exento de nuevas inspecciones.
+- Podrá acudir al arbitraje del Protocolo II.
+E: Art. 7.2 del MARPOL. El art. 7.1 obliga a hacer todo lo posible para evitar inmovilizaciones o demoras innecesarias.
+
+P: Según el artículo 8 del Convenio MARPOL, la Parte que reciba un informe sobre un suceso lo retransmitirá sin demora a:
++ La Administración del buque y todo otro Estado que pueda resultar afectado.
+- La Organización Marítima Internacional y a la Comisión Europea.
+- El Estado ribereño más próximo y a la sociedad de clasificación.
+- La Administración del buque y al Secretario General de las Naciones Unidas.
+E: Art. 8.3 del MARPOL.
+
+P: Según el artículo 8 del Convenio MARPOL, cada Parte debe tomar las providencias necesarias para que reciba y tramite los informes sobre sucesos:
++ Un funcionario u órgano competente.
+- Su Ministerio de Asuntos Exteriores.
+- Su autoridad portuaria principal.
+- Su Tribunal Marítimo Central.
+E: Art. 8.2.a) del MARPOL. Debe notificarlo a la OMI con detalles completos (art. 8.2.b).
+
+P: Según el artículo 9 del Convenio MARPOL, a partir de su entrada en vigor, el Convenio sustituye entre sus Partes al:
++ Convenio para prevenir la contaminación de las aguas del mar por hidrocarburos, 1954.
+- Convenio sobre la prevención de la contaminación del mar por vertimiento de desechos, 1972.
+- Convenio sobre responsabilidad civil por daños debidos a contaminación por hidrocarburos, 1969.
+- Convenio relativo a la intervención en alta mar en casos de accidentes de contaminación, 1969.
+E: Art. 9.1 del MARPOL: el Convenio de 1954, reformado, entre las Partes en ese Convenio.
+
+P: Según el artículo 10 del Convenio MARPOL, la controversia entre Partes sobre la interpretación del Convenio que no se resuelva por negociación se somete, salvo otro acuerdo:
++ Al arbitraje del Protocolo II.
+- Al Tribunal Internacional del Derecho del Mar.
+- A la Corte Internacional de Justicia.
+- Al Consejo de la Organización Marítima Internacional.
+E: Art. 10 del MARPOL, a petición de cualquiera de las Partes en la controversia.
+
+P: Según el artículo 11 del Convenio MARPOL, las Partes se comprometen a comunicar a la OMI, entre otras informaciones:
++ Un informe estadístico anual sobre las sanciones impuestas por transgresiones.
+- Un informe estadístico mensual sobre los buques inspeccionados en sus puertos.
+- Una lista de los buques de su pabellón dados de baja en el año anterior.
+- Una relación de los capitanes sancionados por transgresiones al Convenio.
+E: Art. 11.1.f) del MARPOL. También textos legales, lista de inspectores u organizaciones reconocidas, muestras de certificados, instalaciones de recepción e informes oficiales.
+
+P: Según el artículo 11 del Convenio MARPOL, respecto de las instalaciones de recepción, las Partes comunicarán a la OMI una lista que puntualice:
++ Su emplazamiento, capacidad, equipo disponible y demás características.
+- Sus tarifas, horario de servicio y empresa que las gestiona.
+- Las cantidades de residuos recibidas en el año anterior y su destino.
+- Los buques que las han utilizado y las cantidades entregadas por cada uno.
+E: Art. 11.1.d) del MARPOL.
+
+P: Según el artículo 11 del Convenio MARPOL, en la redacción dada por el Protocolo de 1978, las Partes comunicarán a la OMI una lista de:
++ Los inspectores nombrados u organizaciones reconocidas autorizados a actuar en su nombre.
+- Los astilleros autorizados a construir buques tanque para el transporte de hidrocarburos.
+- Las sociedades de clasificación excluidas de actuar en su nombre por deficiencias graves.
+- Los buques tanque de su pabellón que cumplen las prescripciones del anexo I.
+E: Art. 11.1.b) del MARPOL, sustituido por el art. III del Protocolo de 1978. La Administración notifica también sus atribuciones concretas y las condiciones de la delegación.
+
+P: Según el artículo 12 del Convenio MARPOL, la Administración se compromete a investigar todo siniestro sobrevenido a sus buques sujetos a las Reglas si:
++ Ha causado efectos deletéreos importantes en el medio marino.
+- Ha causado la pérdida total del buque o de su carga.
+- Lo solicita el Estado ribereño afectado por el siniestro.
+- Ha ocurrido dentro de sus aguas jurisdiccionales.
+E: Art. 12.1 del MARPOL. Informa a la OMI de los resultados cuando contribuyan a determinar qué modificaciones convendría hacer al Convenio (art. 12.2).
+
+P: Según el artículo 14 del Convenio MARPOL, son anexos facultativos:
++ Los anexos III, IV y V.
+- Los anexos II, III y IV.
+- Los anexos IV, V y VI.
+- Los anexos I y II.
+E: Art. 14.1 del MARPOL. Un Estado puede declarar que no acepta alguno o ninguno de ellos, y aceptarlos después (art. 14.2).
+
+P: Según el artículo 14 del Convenio MARPOL, el Estado que haya declarado no aceptar un anexo facultativo:
++ Puede aceptarlo en cualquier momento posterior.
+- No puede aceptarlo ya, salvo que denuncie el Convenio.
+- Puede aceptarlo tras cinco años de vigencia.
+- Queda obligado por él tras la siguiente enmienda.
+E: Art. 14.2 del MARPOL, depositando el instrumento ante la Organización.
+
+P: Según el artículo 15 del Convenio MARPOL, el Convenio entraría en vigor doce meses después de que se hicieran Partes:
++ Al menos 15 Estados con no menos del 50 % del tonelaje bruto mundial.
+- Al menos 25 Estados con no menos del 50 % del tonelaje bruto mundial.
+- Al menos 15 Estados con no menos del 65 % del tonelaje bruto mundial.
+- Al menos 35 Estados con no menos del 35 % del tonelaje bruto mundial.
+E: Art. 15.1 del MARPOL. El art. V del Protocolo de 1978 y el art. 6 del Protocolo de 1997 repiten las mismas condiciones.
+
+P: Según el artículo 15 del Convenio MARPOL, para un Estado que deposita su instrumento con posterioridad a la entrada en vigor del Convenio, este empieza a regir:
++ A los tres meses de haberse depositado el instrumento.
+- A los doce meses de haberse depositado el instrumento.
+- Al mes de haberse depositado el instrumento.
+- A los seis meses de haberse depositado el instrumento.
+E: Art. 15.5 del MARPOL. El art. V.2 del Protocolo de 1978 fija también tres meses.
+
+P: Según el artículo 16 del Convenio MARPOL, toda enmienda propuesta por una Parte será distribuida por el Secretario General a los miembros de la Organización y a las Partes:
++ Por lo menos seis meses antes de su examen.
+- Por lo menos tres meses antes de su examen.
+- Por lo menos doce meses antes de su examen.
+- Por lo menos un mes antes de su examen.
+E: Art. 16.2.a) del MARPOL.
+
+P: Según el artículo 16 del Convenio MARPOL, las enmiendas previo examen por la Organización se adoptan por una mayoría de:
++ Dos tercios de las Partes presentes y votantes.
+- Dos tercios de todos los miembros de la Organización.
+- Mayoría absoluta de las Partes presentes y votantes.
+- Tres cuartos de las Partes en el Convenio.
+E: Art. 16.2.d) del MARPOL: solo votan las Partes en el Convenio.
+
+P: Según el artículo 16 del Convenio MARPOL, una enmienda a un artículo del Convenio se considerará aceptada cuando la hayan aceptado:
++ Dos tercios de las Partes que representen no menos del 50 % del tonelaje bruto mundial.
+- Un tercio de las Partes que representen no menos del 50 % del tonelaje bruto mundial.
+- Dos tercios de las Partes, cualquiera que sea el tonelaje de sus flotas mercantes.
+- La mayoría de las Partes, salvo objeción de un tercio de ellas en el plazo de diez meses.
+E: Art. 16.2.f).i) del MARPOL. Las enmiendas a los anexos siguen, en principio, el procedimiento de aceptación tácita.
+
+P: Según el artículo 16 del Convenio MARPOL, una enmienda a un apéndice de un anexo se considerará aceptada al término de un plazo, fijado al adoptarla, no menor de:
++ Diez meses.
+- Seis meses.
+- Doce meses.
+- Dieciocho meses.
+E: Art. 16.2.f).iii) del MARPOL, salvo que un tercio de las Partes, o Partes con el 50 % del tonelaje bruto mundial, notifiquen que la rechazan.
+
+P: Según el artículo 16 del Convenio MARPOL, las enmiendas al Protocolo I siguen el procedimiento previsto para:
++ Los anexos del Convenio.
+- Los artículos del Convenio.
+- El Protocolo II del Convenio.
+- Los Protocolos de 1978 y 1997.
+E: Art. 16.2.f).iv) del MARPOL. Las enmiendas al Protocolo II siguen el procedimiento de los artículos (art. 16.2.f).v).
+
+P: Según el artículo 16 del Convenio MARPOL, las enmiendas al Protocolo II siguen el procedimiento previsto para:
++ Los artículos del Convenio.
+- Los anexos del Convenio.
+- Los apéndices de los anexos.
+- El Protocolo I del Convenio.
+E: Art. 16.2.f).v) del MARPOL: aceptación expresa de dos tercios de las Partes con el 50 % del tonelaje bruto mundial.
+
+P: Según el artículo 16 del Convenio MARPOL, una enmienda aceptada por el procedimiento de aceptación tácita entra en vigor:
++ Seis meses después de su aceptación para todas las Partes, salvo las que se hayan opuesto.
+- Doce meses después de su aceptación para todas las Partes, salvo las que se hayan opuesto.
+- Seis meses después de su aceptación, para las Partes que la acepten expresamente.
+- Tres meses después de su adopción para todas las Partes, sin posibilidad de oposición.
+E: Art. 16.2.g).ii) del MARPOL.
+
+P: Según el artículo 16 del Convenio MARPOL, la conferencia de Partes para estudiar enmiendas la convoca la Organización a solicitud de cualquier Parte, siempre que concuerden en ello:
++ Un tercio cuando menos de las Partes.
+- La mitad cuando menos de las Partes.
+- Dos tercios cuando menos de las Partes.
+- Quince Partes con el 50 % del tonelaje.
+E: Art. 16.3.a) del MARPOL. Las enmiendas se adoptan en la conferencia por dos tercios de las Partes presentes y votantes (art. 16.3.b).
+
+P: Según el artículo 16 del Convenio MARPOL, la adopción y la entrada en vigor de un nuevo anexo siguen los mismos procedimientos que:
++ Una enmienda a un artículo del Convenio.
+- Una enmienda a un anexo del Convenio.
+- Una enmienda a un apéndice de un anexo.
+- Una enmienda al Protocolo I del Convenio.
+E: Art. 16.5 del MARPOL.
+
+P: Según el artículo 16 del Convenio MARPOL, salvo indicación expresa en otro sentido, una enmienda que se refiera a la estructura de un buque se aplicará a los buques:
++ Cuyo contrato de construcción o colocación de la quilla sea de la fecha de su entrada en vigor o posterior.
+- Existentes en la fecha de su entrada en vigor, en su primer reconocimiento de renovación.
+- Existentes en la fecha de su entrada en vigor, en su próxima entrada en dique seco.
+- Que realicen viajes internacionales, cualquiera que sea su fecha de construcción.
+E: Art. 16.6 del MARPOL.
+
+P: Según el artículo 17 del Convenio MARPOL, las Partes fomentarán la cooperación técnica con la asistencia y coordinación del:
++ Director Ejecutivo del Programa de las Naciones Unidas para el Medio Ambiente.
+- Director General de la Organización Internacional del Trabajo.
+- Secretario General de la Conferencia de las Naciones Unidas sobre Comercio y Desarrollo.
+- Presidente del Comité de Cooperación Técnica de la Organización.
+E: Art. 17 del MARPOL: formación de personal, suministro de instalaciones de recepción y vigilancia, otras medidas y fomento de la investigación.
+
+P: Según el artículo 18 del Convenio MARPOL, una Parte puede denunciar el Convenio o un anexo facultativo en cualquier momento posterior a la expiración de un plazo de:
++ Cinco años desde que entró en vigor para dicha Parte.
+- Tres años desde que entró en vigor para dicha Parte.
+- Diez años desde que entró en vigor para dicha Parte.
+- Un año desde que entró en vigor para dicha Parte.
+E: Art. 18.1 del MARPOL. La denuncia surte efecto doce meses después de recibida la notificación (art. 18.3).
+
+P: Según el artículo 20 del Convenio MARPOL de 1973, son textos igualmente auténticos los redactados en:
++ Español, francés, inglés y ruso.
+- Árabe, chino, español, francés, inglés y ruso.
+- Francés e inglés.
+- Alemán, español, francés, inglés, italiano y ruso.
+E: Art. 20 del MARPOL. Se hacen traducciones oficiales al alemán, árabe, italiano y japonés. El Protocolo de 1997 sí es auténtico en árabe, chino, español, francés, inglés y ruso (art. 9).
+
+P: Según el artículo I del Protocolo I del MARPOL, si el buque involucrado en un suceso ha sido abandonado, la obligación de informar la asumen, en todo lo posible:
++ El propietario, el fletador, el gestor o el armador del buque, o sus agentes.
+- El Estado ribereño más próximo al lugar del suceso, a través de su servicio de salvamento.
+- La Administración del buque, a través de sus inspectores o de las organizaciones reconocidas.
+- El primer buque que avista al buque abandonado y comunica su posición.
+E: Art. I.2 del Protocolo I (texto de la MEPC.21(22)). En principio informa el capitán u otra persona a cuyo cargo esté el buque (art. I.1).
+
+P: Según el artículo II del Protocolo I del MARPOL, se informará siempre que un suceso entrañe la descarga o descarga probable de sustancias perjudiciales:
++ En bultos, incluidos contenedores, tanques portátiles y vehículos de carretera o ferroviarios.
+- A granel en cantidad superior a 1 tonelada, cualquiera que sea la causa de la descarga.
+- En bultos, cuando se trate de mercancías de la clase 1 del Código IMDG.
+- A granel o en bultos, cuando el buque se encuentre dentro de una zona especial.
+E: Art. II.1.b) del Protocolo I. Las sustancias en bultos son las consideradas contaminantes del mar en el Código IMDG (art. II.2.c).
+
+P: Según el artículo II del Protocolo I del MARPOL, enmendado por la Resolución MEPC.68(38), se informa de los daños, fallos o averías que afecten a la seguridad del buque o de la navegación en buques de eslora igual o superior a:
++ 15 metros.
+- 24 metros.
+- 12 metros.
+- 50 metros.
+E: Art. II.1.c) del Protocolo I (MEPC.68(38), en vigor el 1-1-1998): abordaje, varada, incendio, explosión, fallo estructural, inundación, corrimiento de la carga o fallo del gobierno, la propulsión, la generación eléctrica o las ayudas a la navegación.
+
+P: Según el artículo II del Protocolo I del MARPOL, ¿cuál de las siguientes averías obliga a informar si menoscaba la seguridad de la navegación de un buque de 15 m o más?
++ El fallo del aparato de gobierno.
+- El fallo de la cocina del buque.
+- La avería del sistema de climatización.
+- El fallo de la planta potabilizadora.
+E: Art. II.1.c).ii) del Protocolo I (MEPC.68(38)): fallo o avería del aparato de gobierno, de la planta propulsora, del sistema de generación eléctrica y de las ayudas a la navegación esenciales.
+
+P: Según el artículo II del Protocolo I del MARPOL, debe informarse de la descarga de hidrocarburos por encima del nivel permitido:
++ Por cualquier causa, incluso la de garantizar la seguridad del buque o salvar vidas en el mar.
+- Cuando la descarga se deba a una avería sufrida por el buque o por su equipo.
+- Cuando la descarga sea intencionada y no responda a razones de seguridad.
+- Cuando la descarga se produzca dentro del mar territorial de otra Parte.
+E: Art. II.1.a) del Protocolo I, en la redacción de la MEPC.68(38).
+
+P: Según el artículo III del Protocolo I del MARPOL, en los informes sobre sucesos se hará constar, en cualquier caso:
++ La identidad de los buques, la hora, tipo y situación del suceso, la cantidad y tipo de las sustancias y las medidas de auxilio.
+- El nombre del capitán, el número de tripulantes, el puerto de destino y el nombre del armador del buque.
+- La identidad del buque, la última escala, el estado de la mar y el valor estimado de la carga perdida.
+- La identidad del buque, el certificado IOPP, el libro registro de hidrocarburos y la causa del suceso.
+E: Art. III del Protocolo I (texto de la MEPC.21(22)).
+
+P: Según el artículo V del Protocolo I del MARPOL, los informes sobre sucesos se cursarán:
++ Al Estado ribereño más próximo, por los canales más rápidos y con la máxima prioridad.
+- Al Estado de pabellón del buque, por escrito y en el plazo de 24 horas.
+- A la Organización Marítima Internacional, mediante el sistema GISIS.
+- Al puerto de destino del buque, antes de su llegada.
+E: Art. V.1 del Protocolo I (texto de la MEPC.21(22)). Las Partes dictan instrucciones sobre el procedimiento según las directrices de la OMI (art. V.2).
+
+P: Según el artículo IV del Protocolo I del MARPOL, la persona obligada a informar deberá, cuando sea posible:
++ Complementar el informe inicial y atender las peticiones de los Estados afectados.
+- Presentar un informe final ante la OMI en el plazo de treinta días.
+- Ratificar el informe ante el cónsul del Estado de pabellón en el primer puerto.
+- Remitir copia del informe a la sociedad de clasificación del buque.
+E: Art. IV del Protocolo I (texto de la MEPC.21(22)).
+
+P: Según el artículo III del Protocolo II del MARPOL, el Tribunal de arbitraje está constituido por:
++ Tres miembros: un árbitro por cada Parte y un tercero, que preside.
+- Cinco miembros nombrados por el Secretario General de la Organización.
+- Tres miembros nombrados por el Consejo de la Organización.
+- Un árbitro único designado de común acuerdo por las Partes.
+E: Art. III del Protocolo II: el tercer árbitro lo nombran de común acuerdo los dos primeros y asume la presidencia.
+
+P: Según el artículo IV del Protocolo II del MARPOL, si sesenta días después del nombramiento del segundo árbitro no se ha nombrado al Presidente del Tribunal, lo nombra:
++ El Secretario General de la Organización.
+- El Presidente de la Corte Internacional de Justicia.
+- El Consejo de la Organización por mayoría.
+- El árbitro de mayor edad.
+E: Art. IV.1 del Protocolo II: a petición de cualquiera de las Partes, en otros sesenta días, de una lista de personas calificadas compilada por el Consejo de la Organización.
+
+P: Según el artículo IV del Protocolo II del MARPOL, el Presidente del Tribunal nombrado por el Secretario General:
++ No puede ser ni haber sido nacional de una de las Partes, salvo que consienta la otra.
+- Debe ser nacional de un Estado que no sea Parte en el Convenio MARPOL.
+- Debe ser un miembro del Comité Jurídico de la Organización Marítima Internacional.
+- Debe tener la nacionalidad de la Parte que solicitó el arbitraje.
+E: Art. IV.4 del Protocolo II.
+
+P: Según el artículo VI del Protocolo II del MARPOL, la remuneración del Presidente del Tribunal de arbitraje y los gastos generales del arbitraje corren:
++ Por mitades a cargo de las Partes.
+- A cargo de la Parte que pierda.
+- A cargo de la Organización.
+- A cargo de la Parte que lo solicitó.
+E: Art. VI del Protocolo II. Cada Parte remunera a su árbitro y sufraga sus propios gastos.
+
+P: Según el artículo IX del Protocolo II del MARPOL, en caso de empate en las decisiones del Tribunal de arbitraje:
++ El Presidente tiene voto de calidad.
+- Decide el Secretario General de la Organización.
+- Se nombran dos árbitros más.
+- Se archiva la controversia.
+E: Art. IX.1 del Protocolo II. La ausencia o abstención de un árbitro nombrado por una Parte no impide que el Tribunal dictamine.
+
+P: Según el artículo X del Protocolo II del MARPOL, el Tribunal dictará su laudo en un plazo de cinco meses desde su constitución, que en caso de necesidad podrá ampliar:
++ Hasta un máximo de tres meses.
+- Hasta un máximo de seis meses.
+- Hasta un máximo de un mes.
+- Hasta un máximo de cinco meses.
+E: Art. X.1 del Protocolo II.
+
+P: Según el artículo X del Protocolo II del MARPOL, el laudo del Tribunal de arbitraje:
++ Es definitivo e inapelable.
+- Es recurrible ante la Asamblea de la OMI.
+- Es una recomendación no vinculante.
+- Necesita la ratificación del Consejo de la OMI.
+E: Art. X.1 del Protocolo II: irá acompañado de una exposición de motivos, se comunica al Secretario General y las Partes lo cumplen inmediatamente.
+
+P: Según el artículo VII del Protocolo II del MARPOL, una Parte con un interés jurídico que pueda resultar afectado por el dictamen del Tribunal puede sumarse al arbitraje:
++ Con el consentimiento del Tribunal.
+- Con el consentimiento de las dos Partes en la controversia.
+- Con la autorización del Secretario General de la Organización.
+- Antes de que se nombre al Presidente del Tribunal.
+E: Art. VII del Protocolo II, mediante notificación escrita a las Partes que iniciaron el procedimiento.
+
+P: Según el artículo I del Protocolo de 1978 relativo al MARPOL, las disposiciones del Convenio de 1973 y del Protocolo:
++ Se leerán e interpretarán conjuntamente como un instrumento único.
+- Se aplicarán por separado, prevaleciendo el Convenio en caso de conflicto.
+- Se aplicarán por separado, prevaleciendo el Protocolo en caso de conflicto.
+- Obligan conjuntamente a los Estados que ratifiquen ambos por separado.
+E: Art. I.2 del Protocolo de 1978. El art. 3.1 del Protocolo de 1997 dispone lo mismo respecto de este.
+
+P: Según el artículo II del Protocolo de 1978 relativo al MARPOL, las Partes no quedarían obligadas por el anexo II durante un periodo de:
++ Tres años desde la entrada en vigor del Protocolo, o más si lo fijan dos tercios de las Partes en el MEPC.
+- Cinco años desde la entrada en vigor del Protocolo, o más si lo decide la Asamblea de la Organización.
+- Un año desde la entrada en vigor del Protocolo, sin posibilidad de prórroga por ningún órgano.
+- Tres años desde la entrada en vigor del Protocolo, o más si lo decide el Secretario General.
+E: Art. II.1 del Protocolo de 1978. Durante ese periodo, las Partes no asumen obligaciones ni pueden reclamar privilegios en lo relacionado con el anexo II.
+
+P: Según la publicación en el BOE del Protocolo de 1978 relativo al MARPOL, el Convenio de 1973 y el Protocolo de 1978 entraron en vigor para España el:
++ 6 de octubre de 1984.
+- 2 de octubre de 1983.
+- 17 de febrero de 1978.
+- 22 de junio de 1984.
+E: BOE-A-1984-23406, conforme al art. V.2 del Protocolo. El instrumento de ratificación es de 22-6-1984 y excluía los anexos III, IV y V.
+
+P: Según la publicación en el BOE del instrumento de aceptación de España de los anexos III, IV y V del MARPOL, el anexo V entró en vigor para España el:
++ 21 de abril de 1991.
+- 6 de octubre de 1984.
+- 19 de mayo de 2005.
+- 27 de diciembre de 1990.
+E: BOE-A-1991-6196: el instrumento de aceptación es de 27-12-1990. En esa fecha, los anexos III y IV aún no estaban en vigor.
+
+P: Según el artículo 2 del Protocolo de 1997 que enmienda el MARPOL, el Protocolo añade al Convenio:
++ El anexo VI, sobre contaminación atmosférica.
+- El anexo V, sobre basuras de los buques.
+- El anexo IV, sobre aguas sucias.
+- El Protocolo III, sobre sistemas antiincrustantes.
+E: Art. 2 del Protocolo de 1997: «Reglas para prevenir la contaminación atmosférica ocasionada por los buques».
+
+P: Según el artículo 5 del Protocolo de 1997 que enmienda el MARPOL, pueden constituirse en Partes en el Protocolo:
++ Únicamente los Estados contratantes del Protocolo de 1978.
+- Todos los Estados miembros de la Organización Marítima Internacional.
+- Todos los Estados miembros de las Naciones Unidas.
+- Los Estados con flota mercante superior al 1 % del tonelaje mundial.
+E: Art. 5.1 del Protocolo de 1997.
+
+P: Según la publicación en el BOE del Protocolo de 1997 que enmienda el MARPOL, el Protocolo entró en vigor de forma general y para España el:
++ 19 de mayo de 2005.
+- 1 de enero de 2005.
+- 26 de septiembre de 1998.
+- 24 de julio de 2003.
+E: BOE-A-2004-17882, conforme a su art. 6. España se adhirió por instrumento de 24-7-2003.
+
+P: Según el artículo 7 del Protocolo de 1997 que enmienda el MARPOL, la denuncia del Protocolo de 1978:
++ Incluye la denuncia del Protocolo de 1997.
+- No afecta a la vigencia del Protocolo de 1997.
+- Requiere denunciar antes el Protocolo de 1997.
+- Es posible tras diez años de vigencia.
+E: Art. 7.4 del Protocolo de 1997: surte efecto en la fecha en que lo haga la denuncia del Protocolo de 1978.
+
+P: Según el artículo 4 del Protocolo de 1997 que enmienda el MARPOL, al aplicar el artículo 16 del Convenio a una enmienda al anexo VI, se entiende por «Parte en el Convenio»:
++ La Parte obligada por dicho anexo.
+- Cualquier Parte en el Protocolo de 1978.
+- Cualquier Estado miembro de la Organización.
+- La Parte que haya propuesto la enmienda.
+E: Art. 4 del Protocolo de 1997.
