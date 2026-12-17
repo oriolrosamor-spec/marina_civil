@@ -359,3 +359,38 @@ P: Según el art. 21 del Reglamento del RD 784/2021, las transmisiones de buques
 - El Código Civil sobre la compraventa de bienes muebles.
 - El TRLPEMM sobre el Registro de Buques y Empresas Navieras.
 E: Art. 21: art. 5 y títulos III y IV de la Ley 16/1985; los registradores de bienes muebles no inscriben la transmisión sin acreditar su cumplimiento.
+
+P: Según el art. 6.4 del Reglamento del RD 784/2021, el Registro de buques y embarcaciones históricos se coordinará, respecto de las titularidades y gravámenes, con:
++ La Sección de Buques del Registro de Bienes Muebles.
+- El Inventario General de Bienes Muebles del Patrimonio.
+- El Registro Especial de Buques y Empresas Navieras de Canarias.
+- La Lista séptima del Registro de matrícula de la Capitanía.
+E: Art. 6.4, en los términos de la Ley 14/2014, de Navegación Marítima.
+
+P: Según el art. 16.2 del Reglamento del RD 784/2021, los requisitos de seguridad de los buques y embarcaciones históricos se establecerán teniendo en cuenta:
++ Sus características, la finalidad de los servicios y las navegaciones previstas.
+- Únicamente su eslora y la fecha de su construcción o botadura.
+- Las prescripciones del SOLAS vigentes en su fecha de construcción.
+- Las mismas exigencias que a un buque nuevo de su tipo y servicio.
+E: Art. 16.2. Cuando sea preciso, se fijarán medidas operacionales complementarias y restricciones de navegación, de acuerdo con su sistema de gestión.
+
+P: Según el art. 17 del Reglamento del RD 784/2021, al inspeccionar los buques y embarcaciones históricos conforme a sus certificados de cumplimiento:
++ No se les pueden exigir requisitos adicionales.
+- Se les exigen además los requisitos del SOLAS vigentes.
+- Se les aplica el régimen general del RD 1837/2000 completo.
+- Se exige siempre la intervención de una organización reconocida.
+E: Art. 17. El control se hace mediante planes y programas individualizados de inspección y control de la Dirección General de la Marina Mercante.
+
+P: Según el art. 18.3 del Reglamento del RD 784/2021, en la inspección de buques históricos o reproducciones singulares extranjeros se podrá comprobar también:
++ La capacitación de la tripulación en seguridad y prevención de la contaminación.
+- La inscripción del buque en el Registro español de buques históricos.
+- La titulación náutica española de todos los miembros de la tripulación.
+- El certificado de cumplimiento expedido por la Administración española.
+E: Art. 18.3. Las Capitanías comprueban además que sus certificados están en vigor y que sus equipos cumplen los mínimos de su ley nacional (art. 18.1).
+
+P: Según el art. 21 del Reglamento del RD 784/2021, los registradores de bienes muebles, respecto de los buques históricos incluidos en el Inventario General de Bienes Muebles:
++ No inscribirán la transmisión sin acreditar el cumplimiento de la Ley 16/1985.
+- Inscribirán la transmisión con nota marginal de su condición de buque histórico.
+- Necesitan informe previo favorable de la Capitanía Marítima de su matrícula.
+- No pueden inscribir ninguna transmisión mientras el buque figure en el Registro.
+E: Art. 21: deben respetarse las limitaciones del art. 5 y de los títulos III y IV de la Ley 16/1985, del Patrimonio Histórico Español.
