@@ -400,5 +400,14 @@
   {"titulo": "Real Decreto 210/2004, sistema de seguimiento y de información sobre el tráfico marítimo (texto consolidado)", "boe": "BOE-A-2004-2752", "alcance": "Arts. 1 a 28, disposiciones y anexos I a IV", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2752"},
   {"titulo": "Orden TRM/1376/2025, modifica el apartado 4 del anexo I del RD 210/2004", "boe": "BOE-A-2025-24551", "alcance": "Certificados de seguro y de responsabilidad civil en los sistemas de notificación", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-24551"},
   {"titulo": "Directiva 2002/59/CE, sistema comunitario de seguimiento y de información sobre el tráfico marítimo", "boe": "CELEX 32002L0059", "alcance": "Contexto: directiva que transpone el RD 210/2004", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32002L0059"}
+ ],
+ "E062": [
+  {"titulo": "Real Decreto 1661/1982, aplicación del SOLAS 1974/78 a todos los buques y embarcaciones mercantes nacionales", "boe": "BOE-A-1982-18730", "alcance": "Arts. 1 a 3 y análisis jurídico (vigente)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1982-18730"},
+  {"titulo": "Orden de 10 de junio de 1983, normas complementarias de aplicación del SOLAS 1974/78 (1.ª parte)", "boe": "BOE-A-1983-26065", "alcance": "Capítulo I: clasificación nacional, reconocimientos y certificados; análisis jurídico", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1983-26065"},
+  {"titulo": "Orden de 10 de junio de 1983 (continuación)", "boe": "BOE-A-1983-50097", "alcance": "Continuación de las normas complementarias (BOE de 30-9-1983)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1983-50097"},
+  {"titulo": "Orden de 10 de junio de 1983 (conclusión)", "boe": "BOE-A-1983-50098", "alcance": "Conclusión de las normas complementarias y modelos de certificados (BOE de 1-10-1983)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1983-50098"},
+  {"titulo": "Orden FOM/1658/2015, disposición final primera", "boe": "BOE-A-2015-8867", "alcance": "La Orden de 1983 no se aplica a buques con certificados internacionales SOLAS", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8867"},
+  {"titulo": "Real Decreto 587/2022, modificación de diversas normas de seguridad marítima", "boe": "BOE-A-2022-12013", "alcance": "Art. 1: clase T del capítulo III de la Orden de 1983", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-12013"},
+  {"titulo": "Orden FOM/1144/2003, equipos de seguridad de las embarcaciones de recreo (derogada)", "boe": "BOE-A-2003-9581", "alcance": "Disposición derogatoria: deroga la Orden de 1983 para las embarcaciones de recreo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-9581"}
  ]
 }
