@@ -1,0 +1,578 @@
+# E075 · Convenio MARPOL. Anexo I. Reglas para prevenir la contaminación por hidrocarburos
+# Fuentes: Anexo I revisado, MEPC.117(52) (BOE-A-2007-2951); regla 12A, MEPC.141(54) (BOE-A-2008-4788); capítulo 8, MEPC.186(59) (BOE-A-2011-2539); regla 12, MEPC.187(59) (BOE-A-2011-2540); regla 43A, MEPC.329(76) (índice de resoluciones de la OMI).
+# Estilo examen: se cita la norma y la regla en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: capacidad máxima de los tanques de combustible (2017 y 2018), ámbito del trasbordo entre petroleros (2017), descargas desde los espacios de máquinas (2020 y 2025), acceso a programas de estabilidad en tierra (2020), eliminación de fangos (2021), doble fondo de la cámara de bombas (2021), buques de menos de 400 (2022), plan de emergencia (2022), reconocimientos (2024) y zona especial (2026).
+
+P: Según la regla 1.11 del Anexo I del MARPOL, una «zona especial» se define atendiendo, entre otras razones técnicas reconocidas, a:
++ Sus condiciones oceanográficas y ecológicas y el carácter particular de su tráfico marítimo.
+- La densidad de su tráfico y la proximidad de puertos con instalaciones de recepción.
+- Su consideración como zona marina especialmente sensible por la Organización.
+- La extensión de las aguas jurisdiccionales de los Estados ribereños de la zona.
+E: Regla 1.11 del Anexo I: por esas razones es necesario adoptar procedimientos especiales obligatorios para prevenir la contaminación por hidrocarburos.
+
+P: Según la regla 1.11 del Anexo I del MARPOL, en una zona especial es necesario adoptar:
++ Procedimientos especiales obligatorios para prevenir la contaminación por hidrocarburos.
+- Medidas de protección asociadas aprobadas por la Organización a propuesta del Estado ribereño.
+- Sistemas de organización del tráfico y de notificación obligatoria para todos los buques.
+- Zonas de control de emisiones de óxidos de azufre y de nitrógeno.
+E: Regla 1.11 del Anexo I. Las medidas de protección asociadas son propias de las zonas marinas especialmente sensibles, que son otra figura.
+
+P: Según la regla 1.11 del Anexo I del MARPOL, ¿cuál de las siguientes es una zona especial a efectos de ese Anexo?
++ La zona de Omán del mar Arábigo.
+- El mar Caspio y sus accesos fluviales.
+- El mar de Barents al norte del paralelo 70° N.
+- La zona del Caribe y el golfo de México.
+E: Regla 1.11 del Anexo I: Mediterráneo, Báltico, mar Negro, mar Rojo, zona de los Golfos, golfo de Adén, Antártico, aguas noroccidentales de Europa y zona de Omán del mar Arábigo.
+
+P: Según la regla 1.11 del Anexo I del MARPOL, a efectos de ese Anexo la zona del Antártico es la extensión de mar situada:
++ Al sur del paralelo 60° S.
+- Al sur del paralelo 50° S.
+- Al sur del paralelo 66° 33' S.
+- Al sur del paralelo 55° S.
+E: Regla 1.11 del Anexo I.
+
+P: Según la regla 1.11 del Anexo I del MARPOL, el límite occidental de la zona especial del mar Mediterráneo está en:
++ El meridiano 5° 36' W, que pasa por el estrecho de Gibraltar.
+- El meridiano 6° 00' W, frente al cabo Trafalgar.
+- El meridiano 5° 00' W, al este del peñón de Gibraltar.
+- El paralelo 36° N, entre Tarifa y Tánger.
+E: Regla 1.11.1 del Anexo I.
+
+P: Según la regla 1 del Anexo I del MARPOL, el «régimen instantáneo de descarga de hidrocarburos» es:
++ El caudal de descarga en litros por hora, dividido por la velocidad del buque en nudos.
+- El caudal de descarga en metros cúbicos por hora, multiplicado por la manga del buque en metros.
+- La cantidad total descargada en un viaje, dividida por las millas marinas recorridas en él.
+- El caudal de descarga en litros por minuto, dividido por la eslora del buque en metros.
+E: Regla 1 del Anexo I: el resultado se expresa en litros por milla.
+
+P: Según la regla 1 del Anexo I del MARPOL, «partes por millón» (ppm) significa partes de hidrocarburos por millón de partes de agua:
++ En volumen.
+- En peso.
+- En masa por litro.
+- En densidad relativa.
+E: Regla 1 del Anexo I.
+
+P: Según la regla 1 del Anexo I del MARPOL, se entiende por «lastre limpio» el de un tanque limpiado de modo que su efluente, descargado por un buque estacionario en aguas calmas y limpias en un día claro:
++ No deja rastros visibles de hidrocarburos en el agua.
+- No supera un contenido de hidrocarburos de 100 ppm en ningún momento.
+- Se mantiene por debajo del régimen de 30 litros por milla marina.
+- No forma una película de espesor medible en las inmediaciones.
+E: Regla 1 del Anexo I. Tampoco debe producir depósitos de fangos o emulsiones bajo la superficie ni en las costas adyacentes.
+
+P: Según la regla 1 del Anexo I del MARPOL, el «tanque de decantación» es el destinado a recoger:
++ Los residuos y aguas de lavado de tanques y otras mezclas oleosas.
+- El agua de lastre separado antes de su descarga al mar en zona especial.
+- Los fangos de la purificación del combustible y del aceite lubricante.
+- Las aguas de sentina de los espacios de máquinas antes de su filtrado.
+E: Regla 1 del Anexo I.
+
+P: Según la regla 1 del Anexo I del MARPOL, la expresión «de la tierra más próxima» significa desde:
++ La línea de base del mar territorial.
+- La línea de bajamar escorada de la costa continental más cercana.
+- La bocana del puerto de escala más próximo en la derrota del buque.
+- El límite exterior del mar territorial del Estado ribereño más próximo.
+E: Regla 1 del Anexo I. A lo largo de la costa nordeste de Australia se fija una línea especial.
+
+P: Según la regla 1 del Anexo I del MARPOL, el peso muerto es la diferencia entre el desplazamiento en agua de densidad relativa 1,025, a la flotación correspondiente al francobordo de verano asignado, y:
++ El peso en rosca del buque.
+- El peso de la carga más el combustible.
+- El arqueo neto multiplicado por 1,025.
+- El desplazamiento en agua dulce.
+E: Regla 1 del Anexo I.
+
+P: Según la regla 1 del Anexo I del MARPOL, en la redacción de la MEPC.187(59), ¿cuál de los siguientes se considera «residuo de hidrocarburos (fangos)»?
++ El aceite separado en el equipo filtrador de hidrocarburos de a bordo.
+- El agua de sentina oleosa antes de pasar por el separador.
+- El residuo de la carga recogido en el tanque de decantación.
+- El agua de lastre contaminada de un tanque de carga.
+E: Regla 1 del Anexo I (MEPC.187(59)): son los aceites de desecho de la explotación normal, como los de la purificación del combustible o del aceite lubricante, el aceite separado en el equipo filtrador o el recogido en bandejas de goteo.
+
+P: Según la regla 2 del Anexo I del MARPOL, a un buque no petrolero con espacios de carga destinados a hidrocarburos a granel se le aplican también determinadas reglas de los petroleros cuando la capacidad total de esos espacios es:
++ De 200 m³ o más.
+- De 100 m³ o más.
+- De 500 m³ o más.
+- De 1 000 m³ o más.
+E: Regla 2.2 del Anexo I. Si la capacidad es inferior a 1 000 m³, puede aplicar la regla 34.6 en lugar de las reglas 29, 31 y 32.
+
+P: Según la regla 2 del Anexo I del MARPOL, un buque no petrolero con espacios de carga para hidrocarburos de 200 m³ o más, pero de capacidad total inferior a 1 000 m³, puede aplicar la regla 34.6 en lugar de:
++ Las reglas 29, 31 y 32.
+- Las reglas 18, 19 y 20.
+- Las reglas 12, 14 y 15.
+- Las reglas 37, 38 y 39.
+E: Regla 2.2 del Anexo I. Las reglas 29, 31 y 32 se refieren al tanque de decantación, al sistema de vigilancia y control de las descargas y al detector de la interfaz hidrocarburos/agua.
+
+P: Según la regla 4 del Anexo I del MARPOL, las reglas sobre descargas no se aplican a la descarga de hidrocarburos:
++ Necesaria para proteger la seguridad del buque o para salvar vidas humanas en el mar.
+- Realizada a más de 50 millas de la tierra más próxima y fuera de zona especial.
+- Efectuada por un buque de arqueo bruto inferior a 400 en viaje nacional.
+- Autorizada por el Estado rector del puerto de la siguiente escala.
+E: Regla 4.1 del Anexo I. También se exceptúan ciertas descargas por avería y las de sustancias empleadas para combatir un suceso de contaminación.
+
+P: Según la regla 6 del Anexo I del MARPOL, el régimen de reconocimientos se aplica:
++ A los petroleros de arqueo bruto igual o superior a 150 y a los demás buques de arqueo bruto igual o superior a 400.
+- A los petroleros de peso muerto igual o superior a 150 toneladas y a los demás buques de arqueo bruto igual o superior a 500.
+- A todos los buques de arqueo bruto igual o superior a 400 que efectúen viajes a puertos o terminales mar adentro de otras Partes.
+- A los petroleros y quimiqueros de cualquier arqueo y a los demás buques de arqueo bruto igual o superior a 150.
+E: Regla 6.1 del Anexo I.
+
+P: Según la regla 6 del Anexo I del MARPOL, el reconocimiento de renovación se realiza a intervalos fijados por la Administración que no excedan de:
++ Cinco años.
+- Seis años.
+- Treinta meses.
+- Cuatro años y seis meses.
+E: Regla 6.1.2 del Anexo I. La excepción es la del párrafo 10.2.2, 10.5, 10.6 o 10.9 de la regla 10.
+
+P: Según la regla 6 del Anexo I del MARPOL, el reconocimiento intermedio se efectúa:
++ En los tres meses anteriores o posteriores a la 2.ª o 3.ª fecha de vencimiento anual.
+- Dentro de los seis meses anteriores o posteriores a la segunda fecha de vencimiento anual.
+- Dentro del mes anterior o posterior a la mitad del periodo de validez del certificado.
+- Dentro de los tres meses posteriores a la cuarta fecha de vencimiento anual.
+E: Regla 6.1.3 del Anexo I. El reconocimiento intermedio sustituye a uno de los anuales.
+
+P: Según la regla 6 del Anexo I del MARPOL, el reconocimiento anual se realiza:
++ Dentro de los tres meses anteriores o posteriores a cada fecha de vencimiento anual.
+- En la fecha de vencimiento anual del certificado, sin margen de días anterior ni posterior.
+- Dentro de los seis meses posteriores a cada fecha de vencimiento anual del certificado.
+- Cada doce meses contados desde la terminación del último reconocimiento intermedio.
+E: Regla 6.1.4 del Anexo I.
+
+P: Según la regla 6 del Anexo I del MARPOL, el reconocimiento que se realiza antes de que el buque entre en servicio o se expida el certificado por primera vez es el:
++ Inicial.
+- Adicional.
+- Intermedio.
+- De renovación.
+E: Regla 6.1.1 del Anexo I: incluye un examen completo de estructura, equipo, sistemas, accesorios, medios y materiales.
+
+P: Según la regla 6 del Anexo I del MARPOL, después de una reparación importante o de una renovación debidas a las investigaciones de un suceso se efectúa un reconocimiento:
++ Adicional, ya general, ya parcial, según dicten las circunstancias.
+- Intermedio, con independencia de la fecha de vencimiento anual.
+- De renovación, con expedición de un nuevo certificado IOPP.
+- Inicial, con examen completo de toda la estructura del buque.
+E: Regla 6.1.5 del Anexo I.
+
+P: Según la regla 10 del Anexo I del MARPOL, el Certificado internacional de prevención de la contaminación por hidrocarburos (IOPP) se expide por un periodo que no exceda de:
++ Cinco años.
+- Tres años.
+- Cuatro años.
+- Seis años.
+E: Regla 10.1 del Anexo I: el periodo lo fija la Administración, sin exceder de cinco años.
+
+P: Según la regla 10 del Anexo I del MARPOL, si el reconocimiento de renovación se termina dentro de los tres meses anteriores a la expiración del certificado, el nuevo certificado será válido:
++ Hasta una fecha que no exceda de cinco años contados desde la expiración del anterior.
+- Hasta una fecha que no exceda de cinco años contados desde la terminación del reconocimiento.
+- Hasta la misma fecha de expiración que tenía el certificado existente.
+- Hasta una fecha que no exceda de tres años contados desde la expiración del anterior.
+E: Regla 10.2.1 del Anexo I.
+
+P: Según la regla 12 del Anexo I del MARPOL, en la redacción de la MEPC.187(59), deben ir provistos de uno o varios tanques para los residuos de hidrocarburos (fangos):
++ Todos los buques de arqueo bruto igual o superior a 400, petroleros o no.
+- Los petroleros de arqueo bruto igual o superior a 150.
+- Todos los buques de arqueo bruto igual o superior a 10 000.
+- Los buques con capacidad de combustible de 600 m³ o más.
+E: Regla 12.1 del Anexo I: con capacidad adecuada según el tipo de maquinaria y la duración de los viajes.
+
+P: Según la regla 12 del Anexo I del MARPOL, en la redacción de la MEPC.187(59), los residuos de hidrocarburos (fangos) se eliminarán directamente desde el tanque mediante:
++ La conexión universal a tierra u otro medio aprobado.
+- El equipo filtrador de hidrocarburos de 15 ppm, una vez decantados.
+- La descarga al mar en ruta, a más de 12 millas de la tierra más próxima.
+- La mezcla con el agua de sentina oleosa antes de pasar por el separador.
+E: Regla 12.2 del Anexo I. El Suplemento del Certificado IOPP recoge como medios el incinerador de fangos y la caldera auxiliar capaz de incinerarlos.
+
+P: Según la regla 12 del Anexo I del MARPOL y el Suplemento del Certificado IOPP, ¿cuál de los siguientes es un medio de eliminación de fangos que puede figurar como aprobado?
++ Una caldera auxiliar con capacidad para incinerar fangos.
+- El separador de agua de sentinas de 15 ppm.
+- El tanque de aguas de sentina oleosas.
+- El tanque de decantación de la zona de la carga.
+E: Regla 12.2 del Anexo I y Suplemento del Certificado IOPP (MEPC.187(59)).
+
+P: Según la regla 12 del Anexo I del MARPOL, en la redacción de la MEPC.187(59), el tanque de fangos:
++ No tendrá conexiones de descarga con las sentinas ni con los separadores.
+- Podrá conectarse al tanque de aguas de sentina oleosas para facilitar su vaciado.
+- Descargará a través del equipo filtrador cuando el buque esté en ruta.
+- Compartirá la bomba del sistema de sentinas de la cámara de máquinas.
+E: Regla 12.3 del Anexo I: tendrá una bomba propia y no tendrá conexiones de descarga con el sistema de sentinas, el tanque de sentinas oleosas, el techo del doble fondo ni los separadores.
+
+P: Según la regla 12A del Anexo I del MARPOL, la regla se aplica a los buques cuya capacidad total de combustible líquido sea:
++ De 600 m³ o más.
+- De 400 m³ o más.
+- De 1 000 m³ o más.
+- De 2 500 m³ o más.
+E: Regla 12A.1 del Anexo I (MEPC.141(54)): entregados el 1 de agosto de 2010 o posteriormente.
+
+P: Según la regla 12A del Anexo I del MARPOL, la protección de los tanques de combustible líquido se exige a los buques entregados:
++ El 1 de agosto de 2010 o posteriormente.
+- El 1 de enero de 2007 o posteriormente.
+- El 6 de julio de 1996 o posteriormente.
+- El 1 de septiembre de 2012 o posteriormente.
+E: Regla 12A.1 del Anexo I (MEPC.141(54)), con capacidad total de combustible de 600 m³ o más.
+
+P: Según la regla 12A del Anexo I del MARPOL, ¿qué capacidad no podrá superar ninguno de los tanques de combustible líquido de los buques sujetos a la regla?
++ 2 500 m³.
+- 1 500 m³.
+- 5 000 m³.
+- 4 000 m³.
+E: Regla 12A.6 del Anexo I (MEPC.141(54)).
+
+P: Según la regla 12A del Anexo I del MARPOL, los tanques de combustible van por encima de la línea de trazado del forro del fondo a una distancia h igual a B/20 o a 2,0 m si este valor es menor, con un mínimo de:
++ 0,76 m.
+- 1,00 m.
+- 0,50 m.
+- 1,20 m.
+E: Regla 12A.7 del Anexo I (MEPC.141(54)).
+
+P: Según la regla 12A del Anexo I del MARPOL, en los buques con capacidad total de combustible de 600 m³ o más, pero inferior a 5 000 m³, la distancia mínima de los tanques al forro del costado es w = 0,4 + 2,4 C/20 000, con un mínimo de:
++ 1,0 m, o 0,76 m en los tanques de menos de 500 m³.
+- 0,76 m, o 0,5 m en los tanques de menos de 500 m³.
+- 2,0 m, o 1,0 m en los tanques de menos de 500 m³.
+- 1,5 m, o 1,0 m en los tanques de menos de 500 m³.
+E: Regla 12A.8.1 del Anexo I (MEPC.141(54)).
+
+P: Según la regla 12A del Anexo I del MARPOL, en los buques con capacidad total de combustible de 5 000 m³ o más, la distancia de los tanques al forro del costado es:
++ w = 0,5 + C/20 000, o 2,0 m si es inferior.
+- w = B/20, o 2,0 m si este valor es menor.
+- w = 0,4 + 2,4 C/20 000, o 1,0 m si es menor.
+- w = B/15, o 2,0 m si este valor es menor.
+E: Regla 12A.8.2 del Anexo I (MEPC.141(54)); el mínimo es 1,0 m.
+
+P: Según la regla 13 del Anexo I del MARPOL, para que la tubería de las instalaciones de recepción pueda conectarse con la de descarga de residuos de las sentinas de máquinas y de los fangos, ambas estarán provistas de:
++ Una conexión universal de dimensiones normalizadas.
+- Un equipo filtrador con alarma de 15 ppm a la salida.
+- Un sistema de vigilancia y control de las descargas.
+- Un detector de la interfaz hidrocarburos/agua.
+E: Regla 13 del Anexo I.
+
+P: Según la regla 14 del Anexo I del MARPOL, los buques de arqueo bruto igual o superior a 400, pero inferior a 10 000, llevarán:
++ Un equipo filtrador conforme a la regla 14.6.
+- Un tanque de retención de todas las aguas de sentina.
+- Un sistema de vigilancia y control de las descargas.
+- Un equipo filtrador con alarma y detención automática.
+E: Regla 14.1 del Anexo I. La alarma y la detención automática son las de la regla 14.7, para los buques de 10 000 o más.
+
+P: Según la regla 14 del Anexo I del MARPOL, el equipo filtrador de los buques de arqueo bruto igual o superior a 10 000 debe contar con:
++ Un dispositivo de alarma y de detención automática a 15 ppm.
+- Un sistema de vigilancia y control de las descargas con registro continuo.
+- Un tanque de retención de las aguas de sentina de capacidad suficiente.
+- Un separador doble de 5 ppm, de funcionamiento automático y continuo.
+E: Regla 14.2 y 14.7 del Anexo I.
+
+P: Según la regla 14 del Anexo I del MARPOL, la Administración se asegurará de que los buques de arqueo bruto inferior a 400 estén equipados, en la medida de lo posible, con instalaciones para:
++ Retener a bordo los hidrocarburos o descargarlos conforme a la regla 15.6 del Anexo.
+- Descargar directamente al mar las aguas de sentina en zonas especiales.
+- Incinerar a bordo la totalidad de las aguas de sentina oleosas.
+- Vigilar y controlar las descargas con un sistema homologado de 30 l/milla.
+E: Regla 14.4 del Anexo I.
+
+P: Según la regla 14 del Anexo I del MARPOL, en los buques hotel o de almacenamiento estacionarios, la Administración puede sustituir el equipo filtrador por:
++ Un tanque de retención de toda el agua de sentina oleosa.
+- Una conexión permanente de descarga a un oleoducto submarino de la terminal.
+- Una inspección mensual del agua de sentina por una organización reconocida.
+- Un dispositivo de descarga directa al mar con medidor de 30 litros por milla.
+E: Regla 14.5 del Anexo I. El agua retenida se descarga a las instalaciones de recepción.
+
+P: Según la regla 15 del Anexo I del MARPOL, fuera de las zonas especiales, un buque de arqueo bruto igual o superior a 400 puede descargar mezclas oleosas desde los espacios de máquinas si, entre otras condiciones:
++ Está en ruta y el efluente sin diluir no excede de 15 ppm.
+- Está a más de 50 millas de la tierra y el régimen de descarga no excede de 30 l/milla.
+- Está fondeado y el contenido de hidrocarburos del efluente diluido no excede de 100 ppm.
+- Está a más de 12 millas de la tierra y la mezcla ha pasado por el tanque de decantación.
+E: Regla 15.2 del Anexo I. Las 50 millas y los 30 litros por milla son condiciones de la regla 34, para la zona de la carga.
+
+P: Según la regla 15 del Anexo I del MARPOL, ¿de dónde NO puede proceder la mezcla oleosa que se descarga desde los espacios de máquinas de un petrolero?
++ De las sentinas de las cámaras de bombas de carga del petrolero.
+- De las sentinas de la cámara de máquinas principal.
+- De los pozos de sentina del túnel del eje.
+- De las bandejas de goteo de los motores auxiliares.
+E: Regla 15.2.4 y 15.3.4 del Anexo I. En los petroleros, además, la mezcla no puede estar mezclada con residuos de la carga.
+
+P: Según la regla 15 del Anexo I del MARPOL, en los petroleros la mezcla oleosa descargada desde los espacios de máquinas no puede estar mezclada con:
++ Residuos de la carga de hidrocarburos.
+- Agua de mar procedente de la refrigeración.
+- Fangos ya tratados por el separador.
+- Agua de lastre limpio de los piques.
+E: Regla 15.2.5 y 15.3.5 del Anexo I.
+
+P: Según la regla 15.3 del Anexo I del MARPOL, en una zona especial un buque de arqueo bruto igual o superior a 400 puede descargar mezclas oleosas desde los espacios de máquinas si, entre otras condiciones:
++ La mezcla pasa por un filtrador de la regla 14.7 y no excede de 15 ppm.
+- La mezcla pasa por el tanque de decantación y no excede de 100 ppm una vez diluida.
+- El buque está fondeado y la descarga la autoriza el Estado ribereño de la zona.
+- El buque está a más de 50 millas de la tierra y la descarga no excede de 30 l/milla.
+E: Regla 15.3 del Anexo I: además, en ruta, sin proceder de las sentinas de las cámaras de bombas de carga ni estar mezclada con residuos de la carga.
+
+P: Según la regla 15 del Anexo I del MARPOL, en la zona del Antártico la descarga en el mar de hidrocarburos o mezclas oleosas desde cualquier buque:
++ Está prohibida.
+- Se permite en ruta con un contenido de hasta 15 ppm.
+- Se permite a más de 50 millas de los hielos.
+- Requiere autorización del Estado de abanderamiento.
+E: Regla 15.4 del Anexo I.
+
+P: Según la regla 15 del Anexo I del MARPOL, un buque de arqueo bruto inferior a 400 que navega fuera de la zona del Antártico debe:
++ Retenerlos a bordo o descargarlos en ruta con equipo aprobado de 15 ppm.
+- Descargar los hidrocarburos libremente fuera de las zonas especiales, a más de 12 millas de la costa.
+- Llevar a bordo un sistema de vigilancia y control de las descargas como el de los petroleros de 150 o más.
+- Llevar un tanque de fangos con capacidad suficiente para un mes de navegación y descargarlo en puerto.
+E: Regla 15.6 del Anexo I.
+
+P: Según la regla 15 del Anexo I del MARPOL, cuando se observen rastros visibles de hidrocarburos en la superficie del agua o por debajo de ella en las proximidades de un buque o de su estela:
++ Los Gobiernos de las Partes investigarán de inmediato los hechos.
+- El buque deberá dirigirse al puerto más próximo para que se inspeccione su equipo filtrador.
+- El capitán deberá informar a la Organización en un plazo de 48 horas desde la observación.
+- El Estado ribereño podrá detener al buque en su zona económica exclusiva sin más trámite.
+E: Regla 15.7 del Anexo I: la investigación atiende, en particular, al viento y el estado de la mar, la derrota y velocidad del buque y las anotaciones del Libro registro.
+
+P: Según la regla 15 del Anexo I del MARPOL, las descargas en el mar no contendrán:
++ Productos químicos ni otras sustancias añadidas para eludir las condiciones.
+- Agua de mar utilizada para la refrigeración de los motores auxiliares del buque.
+- Restos de detergentes biodegradables empleados en la limpieza de la cámara de máquinas.
+- Agua de condensación procedente de los sistemas de climatización del buque.
+E: Regla 15.8 del Anexo I.
+
+P: Según la regla 15 del Anexo I del MARPOL, los residuos de hidrocarburos que no puedan descargarse en el mar conforme a la regla:
++ Se retendrán a bordo para descargarlos después en las instalaciones de recepción.
+- Se diluirán hasta 15 ppm y se descargarán fuera de las zonas especiales.
+- Se descargarán a más de 50 millas, previa notificación al Estado ribereño.
+- Se mezclarán con el combustible para quemarlos en el motor principal.
+E: Regla 15.9 del Anexo I.
+
+P: Según la regla 16 del Anexo I del MARPOL, en los buques no petroleros de arqueo bruto igual o superior a 4 000 y en los petroleros de arqueo bruto igual o superior a 150 entregados después del 31 de diciembre de 1979:
++ No se transportará agua de lastre en los tanques de combustible líquido.
+- No se transportará combustible en los tanques del pique de proa.
+- Se instalará un doble fondo bajo la cámara de máquinas.
+- Se llevará un tanque de retención de las aguas de sentina.
+E: Regla 16.1 del Anexo I.
+
+P: Según la regla 17 del Anexo I del MARPOL, deben llevar el Libro registro de hidrocarburos, Parte I (Operaciones en los espacios de máquinas):
++ Todos los petroleros de arqueo bruto igual o superior a 150 y los demás buques de arqueo bruto igual o superior a 400.
+- Todos los petroleros de peso muerto igual o superior a 5 000 toneladas y los demás buques de arqueo bruto igual o superior a 10 000.
+- Todos los buques de arqueo bruto igual o superior a 400 que efectúen viajes a puertos o terminales de otras Partes.
+- Los petroleros de cualquier tamaño y los buques de arqueo bruto igual o superior a 150 que no sean petroleros.
+E: Regla 17.1 del Anexo I.
+
+P: Según la regla 36 del Anexo I del MARPOL, el Libro registro de hidrocarburos, Parte II (Operaciones de carga y lastrado), lo llevará:
++ Cada petrolero de 150 o más de arqueo bruto.
+- Cada petrolero de 600 o más toneladas de peso muerto.
+- Cada buque, petrolero o no, de 400 o más de arqueo bruto.
+- Cada petrolero dedicado al tráfico internacional.
+E: Regla 36.1 del Anexo I.
+
+P: Según la regla 19 del Anexo I del MARPOL, los petroleros de peso muerto igual o superior a 5 000 toneladas entregados el 6 de julio de 1996 o posteriormente:
++ Tendrán doble casco y doble fondo en toda la longitud de los tanques de carga.
+- Tendrán un doble fondo bajo los tanques de carga, sin que se exija ninguna protección en el costado.
+- Llevarán tanques de lastre limpio especializados en lugar de tanques de lastre separado.
+- Podrán transportar hidrocarburos en los espacios del doble casco si cuentan con un detector de gases.
+E: Regla 19.3 del Anexo I: doble casco y doble fondo. La regla 19 se aplica a los petroleros de 600 tpm o más entregados desde esa fecha.
+
+P: Según la regla 22 del Anexo I del MARPOL, la exigencia de doble fondo en la cámara de bombas se aplica a los petroleros:
++ De peso muerto igual o superior a 5 000 toneladas construidos el 1 de enero de 2007 o posteriormente.
+- De peso muerto igual o superior a 600 toneladas entregados el 6 de julio de 1996 o posteriormente.
+- De arqueo bruto igual o superior a 150 construidos el 1 de agosto de 2010 o posteriormente.
+- De peso muerto igual o superior a 20 000 toneladas construidos el 1 de enero de 2010 o posteriormente.
+E: Regla 22.1 del Anexo I.
+
+P: Según la regla 22 del Anexo I del MARPOL, la distancia h entre el fondo de la cámara de bombas y la línea base del buque, medida perpendicularmente, es:
++ B/15 o 2 m, si este valor es menor.
+- B/20 o 2 m, si este valor es menor.
+- B/15 o 1 m, si este valor es mayor.
+- B/10 o 3 m, si este valor es menor.
+E: Regla 22.2 del Anexo I. El valor mínimo de h es 1 m.
+
+P: Según la regla 22 del Anexo I del MARPOL, el valor mínimo de la distancia h del doble fondo de la cámara de bombas es:
++ 1 m.
+- 0,76 m.
+- 1,5 m.
+- 2 m.
+E: Regla 22.2 del Anexo I: h = B/15 o 2 m, si es menor, con un mínimo de 1 m.
+
+P: Según la regla 22 del Anexo I del MARPOL, no se exige el doble fondo de la cámara de bombas cuando:
++ Su inundación no inutiliza el sistema de bombeo del lastre ni el de la carga.
+- El petrolero transporta productos refinados ligeros.
+- La cámara de bombas está situada a popa de la cámara de máquinas.
+- El petrolero lleva un sistema de lavado con crudo en todos los tanques.
+E: Regla 22.3 del Anexo I. Tampoco si el fondo de la cámara ya está por encima de la línea base a la distancia exigida.
+
+P: Según la regla 23 del Anexo I del MARPOL, la aptitud para prevenir escapes accidentales de hidrocarburos se exige a los petroleros:
++ Entregados el 1 de enero de 2010 o posteriormente.
+- Entregados el 6 de julio de 1996 o posteriormente.
+- Entregados el 1 de agosto de 2010 o posteriormente.
+- Entregados el 1 de enero de 2007 o posteriormente.
+E: Regla 23.1 del Anexo I.
+
+P: Según la regla 34 del Anexo I del MARPOL, fuera de las zonas especiales, un petrolero puede descargar en el mar hidrocarburos o mezclas oleosas procedentes de la zona de la carga si, entre otras condiciones:
++ Navegar a más de 50 millas de la tierra más próxima.
+- Navegar fuera del mar territorial de cualquier Estado.
+- Navegar a más de 3 millas de la tierra más próxima.
+- Navegar fuera de la zona económica exclusiva.
+E: Regla 34.1.2 del Anexo I.
+
+P: Según la regla 34 del Anexo I del MARPOL, en las descargas desde la zona de la carga fuera de zonas especiales, el régimen instantáneo de descarga no excederá de:
++ 30 litros por milla marina.
+- 15 litros por milla marina.
+- 60 litros por milla marina.
+- 50 litros por milla marina.
+E: Regla 34.1.4 del Anexo I.
+
+P: Según la regla 34 del Anexo I del MARPOL, para descargar en el mar mezclas oleosas desde la zona de la carga fuera de zonas especiales el petrolero debe tener en funcionamiento:
++ Un sistema de vigilancia y control de las descargas y un tanque de decantación.
+- Un equipo filtrador de 15 ppm con alarma y dispositivo de detención automática.
+- Un incinerador de fangos y un tanque de retención de las aguas de sentina.
+- Un sistema de lavado con crudo y un sistema de gas inerte en todos los tanques.
+E: Regla 34.1.6 del Anexo I.
+
+P: Según la regla 34 del Anexo I del MARPOL, dentro de las zonas especiales, desde la zona de la carga de un petrolero:
++ Se prohíbe la descarga, salvo la de lastre limpio o de lastre separado.
+- Se permite la descarga a 30 l/milla si el buque está a más de 50 millas.
+- Se permite la descarga con un contenido inferior a 15 ppm sin diluir.
+- Se permite la descarga del contenido del tanque de decantación en ruta.
+E: Regla 34 del Anexo I.
+
+P: Según el capítulo 4 del Anexo I del MARPOL, el sistema que regula la descarga de mezclas oleosas desde la zona de la carga de los petroleros es:
++ El sistema de vigilancia y control de las descargas.
+- El equipo filtrador de hidrocarburos de la regla 14.
+- El tanque de retención de aguas de sentina.
+- La conexión universal a tierra de la regla 13.
+E: Reglas 31 y 34 del Anexo I. El equipo filtrador de la regla 14 es propio de los espacios de máquinas.
+
+P: Según la regla 37 del Anexo I del MARPOL, llevarán a bordo un plan de emergencia en caso de contaminación por hidrocarburos aprobado por la Administración:
++ Los petroleros de arqueo bruto igual o superior a 150 y los demás buques de arqueo bruto igual o superior a 400.
+- Los petroleros de peso muerto igual o superior a 5 000 toneladas y los demás buques de arqueo bruto igual o superior a 500.
+- Todos los buques de arqueo bruto igual o superior a 150 que transporten hidrocarburos a granel como carga.
+- Los petroleros de cualquier tamaño y los demás buques de arqueo bruto igual o superior a 1 000.
+E: Regla 37.1 del Anexo I.
+
+P: Según la regla 37 del Anexo I del MARPOL, el plan de emergencia de a bordo en caso de contaminación por hidrocarburos estará redactado:
++ En el idioma de trabajo del capitán y los oficiales.
+- En inglés, con una traducción al idioma del Estado de abanderamiento.
+- En el idioma oficial del Estado de abanderamiento.
+- En inglés, francés o español, a elección del armador.
+E: Regla 37.1 del Anexo I: se ajusta a las directrices elaboradas por la Organización.
+
+P: Según la regla 37 del Anexo I del MARPOL, el plan de emergencia de a bordo en caso de contaminación por hidrocarburos contendrá, entre otros elementos:
++ El procedimiento para notificar un suceso de contaminación.
+- El programa de reconocimientos mejorado de la estructura de los tanques de carga y de lastre.
+- El manual de operaciones del sistema de vigilancia y control de las descargas de hidrocarburos.
+- El plan de gestión de los compuestos orgánicos volátiles de la carga durante la travesía.
+E: Regla 37.2 del Anexo I: también la lista de autoridades a las que avisar, las medidas inmediatas a bordo y el punto de contacto con las autoridades nacionales y locales.
+
+P: Según la regla 37 del Anexo I del MARPOL, en un buque al que se aplique también la regla 17 del Anexo II, el plan de emergencia por hidrocarburos:
++ Puede combinarse con el plan del Anexo II.
+- Debe llevarse por separado y aprobarse por una Administración distinta de la del Anexo II.
+- Queda sustituido íntegramente por el manual de procedimientos y medios del Anexo II.
+- Se incorpora como apéndice al Libro registro de carga del Anexo II, sin aprobación propia.
+E: Regla 37.3 del Anexo I.
+
+P: Según la regla 37.4 del Anexo I del MARPOL, ¿qué buques deben contar con acceso rápido a programas informáticos en tierra de cálculo de la estabilidad con avería y la resistencia residual?
++ Los petroleros de 5 000 tpm o más.
+- Los petroleros de 150 GT o más.
+- Los graneleros de 20 000 tpm o más.
+- Los buques de pasaje de 10 000 GT o más.
+E: Regla 37.4 del Anexo I.
+
+P: Según la regla 38 del Anexo I del MARPOL, las instalaciones y servicios de recepción que los Gobiernos se comprometen a garantizar deben ser adecuados para recibir los residuos y mezclas oleosas:
++ Sin causar demoras innecesarias a los buques.
+- Sin coste alguno para el buque que los entrega.
+- Dentro de las 24 horas siguientes a la llegada.
+- Con independencia del pabellón del buque.
+E: Regla 38.1 del Anexo I.
+
+P: Según la regla 38 del Anexo I del MARPOL, las Partes informarán a la Organización, para que esta lo comunique a las Partes interesadas, de los casos en que las instalaciones de recepción:
++ Resulten supuestamente inadecuadas.
+- Hayan cobrado tarifas excesivas.
+- Estén situadas en zona especial.
+- Pertenezcan a operadores privados.
+E: Regla 38.7 del Anexo I.
+
+P: Según la regla 40 del Anexo I del MARPOL (MEPC.186(59)), el capítulo 8 sobre trasbordo de cargas de hidrocarburos entre petroleros en el mar se aplica a los petroleros:
++ De arqueo bruto igual o superior a 150.
+- De peso muerto igual o superior a 5 000 toneladas.
+- De arqueo bruto igual o superior a 400.
+- De peso muerto igual o superior a 600 toneladas.
+E: Regla 40.1 del Anexo I, para las operaciones de buque a buque realizadas el 1 de abril de 2012 o posteriormente.
+
+P: Según la regla 40 del Anexo I del MARPOL (MEPC.186(59)), el capítulo 8 sobre trasbordo entre petroleros en el mar SÍ se aplica a:
++ Un trasbordo de carga entre dos petroleros fondeados en la ZEE.
+- Una operación de buque a buque necesaria para garantizar la seguridad del buque o salvar vidas.
+- Una operación de trasbordo de hidrocarburos con una plataforma fija o flotante de producción.
+- Una operación de toma de combustible líquido para el consumo del propio petrolero receptor.
+E: Regla 40.2 a 40.4 del Anexo I: se excluyen las plataformas, IFPAD y UFA, la toma de combustible, las operaciones de seguridad, salvamento o lucha contra la contaminación y los buques de guerra o de Estado.
+
+P: Según la regla 40 del Anexo I del MARPOL (MEPC.186(59)), las reglas del capítulo 8 se aplican a las operaciones de buque a buque realizadas:
++ El 1 de abril de 2012 o posteriormente.
+- El 1 de enero de 2011 o posteriormente.
+- El 1 de enero de 2013 o posteriormente.
+- El 1 de agosto de 2010 o posteriormente.
+E: Regla 40.1 del Anexo I. El plan, en cambio, debe estar a bordo desde el primer reconocimiento a partir del 1 de enero de 2011.
+
+P: Según la regla 41 del Anexo I del MARPOL (MEPC.186(59)), todo petrolero que realice operaciones de buque a buque llevará a bordo un plan de operaciones de buque a buque:
++ Aprobado por la Administración, desde el primer reconocimiento a partir del 1 de enero de 2011.
+- Aprobado por el Estado ribereño en cuyas aguas se hará la primera operación a partir de 2012.
+- Elaborado por el proveedor del servicio y refrendado por la organización reconocida del buque.
+- Aprobado por la Organización y redactado en inglés, francés o español, a partir de 2011.
+E: Regla 41.1 del Anexo I. El plan puede incorporarse al sistema de gestión de la seguridad del capítulo IX del SOLAS.
+
+P: Según la regla 41 del Anexo I del MARPOL (MEPC.186(59)), los registros de las operaciones de buque a buque se conservarán a bordo durante:
++ Durante tres años.
+- Hasta el siguiente reconocimiento anual.
+- Hasta la renovación del Certificado IOPP.
+- Durante doce meses.
+E: Regla 41.5 del Anexo I: estarán disponibles para su inspección por las Partes.
+
+P: Según la regla 41 del Anexo I del MARPOL (MEPC.186(59)), la persona que ejerza el control consultivo general de las operaciones de buque a buque:
++ Estará cualificada para desempeñar todas las funciones pertinentes de la operación.
+- Será el capitán del petrolero que entrega la carga, sin excepciones.
+- Será designada por el Estado ribereño en cuyas aguas se opera.
+- Será un inspector de la organización reconocida del petrolero.
+E: Regla 41.4 del Anexo I, teniendo en cuenta las directrices de mejores prácticas de la Organización.
+
+P: Según la regla 42 del Anexo I del MARPOL (MEPC.186(59)), el petrolero que vaya a realizar una operación de buque a buque en el mar territorial o la zona económica exclusiva de una Parte lo notificará a esa Parte con una antelación mínima de:
++ 48 horas.
+- 24 horas.
+- 72 horas.
+- 12 horas.
+E: Regla 42.1 del Anexo I.
+
+P: Según la regla 42 del Anexo I del MARPOL (MEPC.186(59)), ¿cuál de los siguientes datos figura en la notificación previa de una operación de buque a buque?
++ Si la operación se realizará con los buques al ancla o en marcha.
+- El número de tripulantes de cada uno de los petroleros.
+- El último puerto de escala del petrolero receptor.
+- La fecha del último reconocimiento del Certificado IOPP.
+E: Regla 42.2 del Anexo I: también la identificación de los petroleros, la fecha y situación, el tipo y cantidad de hidrocarburos, la duración, el proveedor del servicio y la confirmación de que hay plan a bordo.
+
+P: Según la regla 43A del Anexo I del MARPOL, introducida por la MEPC.329(76), el uso y el transporte como combustible de los hidrocarburos de la regla 43.1.2 en aguas árticas quedan prohibidos, con carácter general, a partir del:
++ 1-7-2024.
+- 1-7-2025.
+- 1-11-2022.
+- 1-7-2029.
+E: Regla 43A.1 del Anexo I. La enmienda entró en vigor el 1 de noviembre de 2022.
+
+P: Según la regla 43A del Anexo I del MARPOL (MEPC.329(76)), en los buques con tanques de combustible protegidos conforme a la regla 12A o al Código Polar, la prohibición del combustible pesado en aguas árticas se aplica a partir del:
++ 1 de julio de 2029.
+- 1 de julio de 2026.
+- 1 de enero de 2030.
+- 1 de julio de 2024.
+E: Regla 43A.1 del Anexo I. Las dispensas temporales de los Estados ribereños del Ártico tampoco valen desde esa fecha.
+
+P: Según la regla 43A del Anexo I del MARPOL (MEPC.329(76)), quedan exceptuados de la prohibición del combustible pesado en aguas árticas los buques dedicados a:
++ La búsqueda y salvamento.
+- La investigación científica.
+- La pesca de altura.
+- El transporte de pasaje.
+E: Regla 43A.1 del Anexo I: también los dedicados a la seguridad de otros buques y a la preparación y respuesta ante derrames.
+
+P: Según la regla 43A del Anexo I del MARPOL (MEPC.329(76)), las dispensas temporales de la prohibición del combustible pesado en aguas árticas pueden concederlas:
++ Los Estados ribereños del Ártico, en sus propias aguas.
+- La Organización, a petición del Estado de abanderamiento del buque.
+- Cualquier Parte, a los buques de su pabellón en cualquier aguas árticas.
+- El Consejo Ártico, previa consulta con los Estados ribereños.
+E: Regla 43A.2 del Anexo I. Ninguna dispensa vale a partir del 1 de julio de 2029.
+
+P: Según el Anexo I revisado del MARPOL (MEPC.117(52)), las reglas sobre prevención de la contaminación desde los espacios de máquinas de todos los buques figuran en:
++ El capítulo 3.
+- El capítulo 4.
+- El capítulo 2.
+- El capítulo 5.
+E: Anexo I revisado: capítulo 3 (reglas 12 a 17). El capítulo 4 se refiere a la zona de la carga de los petroleros y el 5 a la contaminación accidental.
+
+P: Según la Resolución MEPC.117(52), el Anexo I revisado del MARPOL entró en vigor el:
++ 1-1-2007.
+- 1-7-2006.
+- 19-5-2005.
+- 1-8-2007.
+E: MEPC.117(52) (BOE-A-2007-2951). El 1 de agosto de 2007 es la entrada en vigor de la regla 12A (MEPC.141(54)).

@@ -1179,6 +1179,21 @@
    "fuente": "BOE",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-4518",
    "id": 79
+  },
+  {
+   "temas": [
+    "E075"
+   ],
+   "instrumento": "MARPOL, Anexo I",
+   "ambito": "Nueva regla 43A (capítulo 9): combustible pesado en aguas árticas",
+   "resolucion": "MEPC.329(76)",
+   "adopcion": "2021-06-17",
+   "vigor": "2022-11-01",
+   "resumen": "Prohíbe desde el 1-7-2024 el uso y transporte como combustible de los hidrocarburos de la regla 43.1.2 en aguas árticas, salvo buques de seguridad, búsqueda y salvamento y respuesta a derrames. Los buques con tanques protegidos (regla 12A o Código Polar) quedan sujetos desde el 1-7-2029, y las dispensas temporales de los Estados ribereños del Ártico no valen desde esa fecha.",
+   "fuente": "OMI MEPC.329(76) (texto oficial en inglés)",
+   "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.329%2876%29.pdf",
+   "url_omi": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.329%2876%29.pdf",
+   "id": 80
   }
  ]
 }

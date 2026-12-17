@@ -470,5 +470,12 @@
   {"titulo": "Resolución MEPC.68(38), enmiendas al Protocolo I", "boe": "OMI", "alcance": "Art. II.1 del Protocolo I", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.68(38).pdf"},
   {"titulo": "Aceptación por España de los anexos III, IV y V del MARPOL", "boe": "BOE-A-1991-6196", "alcance": "Fechas de vigencia", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1991-6196"},
   {"titulo": "Protocolo de 1997 que enmienda el MARPOL (anexo VI)", "boe": "BOE-A-2004-17882", "alcance": "Artículos 1 a 9", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-17882"}
+ ],
+ "E075": [
+  {"titulo": "Anexo I revisado del MARPOL (MEPC.117(52))", "boe": "BOE-A-2007-2951", "alcance": "Reglas 1 a 39 y apéndices", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-2951"},
+  {"titulo": "Regla 12A, protección de los tanques de combustible (MEPC.141(54))", "boe": "BOE-A-2008-4788", "alcance": "Regla 12A", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-4788"},
+  {"titulo": "Capítulo 8, trasbordo entre petroleros en el mar (MEPC.186(59))", "boe": "BOE-A-2011-2539", "alcance": "Reglas 40 a 42", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-2539"},
+  {"titulo": "Regla 12, residuos de hidrocarburos (fangos) (MEPC.187(59))", "boe": "BOE-A-2011-2540", "alcance": "Reglas 1 y 12", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-2540"},
+  {"titulo": "Resolución MEPC.329(76), regla 43A (Ártico)", "boe": "OMI", "alcance": "Regla 43A", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.329%2876%29.pdf"}
  ]
 }
