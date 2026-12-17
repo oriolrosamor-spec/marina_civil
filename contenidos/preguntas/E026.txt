@@ -478,3 +478,18 @@ P: Según la regla 25 del capítulo II-1 del SOLAS, los detectores del nivel de 
 - Los buques de pasaje de transbordo rodado con espacios de carga por debajo de la cubierta de cierre.
 - Los petroleros de peso muerto inferior a 5 000 t con una sola bodega de carga seca.
 E: Regla II-1/25.2. El límite es de 100 m para los buques construidos antes del 1-7-1998.
+
+P: Según la regla II-1/3-13 del Convenio SOLAS (MSC.532(107), en vigor el 1-1-2026), los dispositivos de elevación instalados antes del 1-1-2026 se probarán y examinarán a fondo conforme a las directrices de la OMI:
++ A más tardar en el primer reconocimiento de renovación a partir del 1-1-2026.
+- Antes del 1-7-2026, con independencia de la fecha de los reconocimientos.
+- Solo si el buque cambia de pabellón o sufre una reforma importante.
+- En el primer reconocimiento anual, siempre que la carga de trabajo supere 1 000 kg.
+E: Regla 3-13.2.4. Los instalados desde el 1-1-2026 se proyectan conforme a una sociedad de clasificación reconocida, se someten a prueba de carga y examen antes del primer uso y se marcan con su carga de trabajo segura (3-13.2.1 y 2.3).
+
+P: Según la regla II-1/3-13 del Convenio SOLAS (MSC.532(107), en vigor el 1-1-2026), esta regla no se aplica a:
++ Los dispositivos de puesta a flote conformes con el Código IDS.
+- Las grúas de provisiones de los buques de pasaje de más de 36 pasajeros.
+- Los chigres de manejo de anclas de los remolcadores de altura.
+- Los dispositivos de elevación con carga de trabajo segura de 1 000 kg o más.
+E: Regla 3-13.1.2. Tampoco a los de las unidades móviles de perforación mar adentro, los de los buques de construcción mar adentro ni al equipo integrado de apertura y cierre de tapas de escotilla. Con carga de trabajo segura inferior a 1 000 kg, la Administración decide hasta qué punto se aplican los párrafos 2.1 y 2.4 (3-13.1.3).
+

@@ -31,12 +31,19 @@ P: Conforme a la regla XIV/2 del Convenio SOLAS, los buques construidos antes de
 - En la primera entrada en dique seco posterior al 1 de julio de 2017, cualquiera que sea su categoría.
 E: Regla XIV/2.2.
 
+P: Según la regla XIV/2 del Convenio SOLAS, en la redacción de MSC.532(107) en vigor desde el 1-1-2026, los pesqueros de eslora total igual o superior a 24 m que operen en aguas polares:
++ Cumplen los capítulos 9-1 y 11-1 de la Parte I-A del Código Polar.
+- Quedan excluidos del capítulo XIV por no estar certificados conforme al capítulo I.
+- Cumplen toda la Parte I-A y llevan el Certificado para buque polar.
+- Solo cumplen la Parte II-A del Código, relativa a la prevención de la contaminación.
+E: Regla XIV/2.1.2 y 2.3 (MSC.532(107)). Lo mismo los yates de recreo de arqueo bruto igual o superior a 300 sin fines comerciales y los buques de carga de arqueo bruto entre 300 y 500. Los construidos antes del 1-1-2026 cumplen a más tardar el 1-1-2027. Los capítulos 9-1 (navegación) y 11-1 (planificación del viaje) los añadió MSC.538(107).
+
 P: Según la regla XIV/2 del Convenio SOLAS, el capítulo XIV no se aplica a:
 + Los buques de un Gobierno Contratante utilizados solo en servicios gubernamentales no comerciales.
 - Los buques de pasaje que operen solo en la zona del Antártico durante el verano austral.
 - Los buques de carga de la categoría C que no estén reforzados para la navegación en hielo.
 - Los buques tanque que operen en aguas árticas con escolta permanente de un rompehielos.
-E: Regla XIV/2.4. Se les recomienda actuar conforme al capítulo en la medida razonable y factible.
+E: Regla XIV/2.5 (antes 2.4; renumerada por MSC.532(107), en vigor el 1-1-2026). Se les recomienda actuar conforme al capítulo en la medida razonable y factible.
 
 P: De acuerdo con la regla XIV/3 del Convenio SOLAS, el Certificado para buque polar estará sujeto a la supervisión establecida en las reglas:
 + I/19 y XI-1/4.

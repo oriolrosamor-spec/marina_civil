@@ -22,7 +22,14 @@ P: Según la Resolución MSC.501(105), última enmienda al Código IMDG publicad
 - Entraron en vigor el 1 de junio de 2022 y podían aplicarse voluntariamente desde el 1 de enero de 2021.
 - Entraron en vigor el 1 de enero de 2025 y podían aplicarse voluntariamente desde el 1 de enero de 2024.
 - Entraron en vigor el 1 de julio de 2023 y no podían aplicarse voluntariamente antes de esa fecha.
-E: BOE-A-2024-3734. Las fechas de la segunda opción corresponden a la Enmienda 40-20 (MSC.477(102)).
+E: BOE-A-2024-3734. Las fechas de la segunda opción corresponden a la Enmienda 40-20 (MSC.477(102)). Desde el 1-1-2026 está en vigor la Enmienda 42-24 (MSC.556(108)), no publicada en el BOE.
+
+P: Según la Resolución MSC.556(108) de la OMI, la Enmienda 42-24 del Código IMDG:
++ Entró en vigor el 1 de enero de 2026 y podía aplicarse voluntariamente desde el 1 de enero de 2025.
+- Entró en vigor el 1 de enero de 2025 y podía aplicarse voluntariamente desde el 1 de enero de 2024.
+- Entró en vigor el 1 de julio de 2025, fecha en que se consideró aceptada por los Gobiernos.
+- Entrará en vigor el 1 de enero de 2027, una vez publicada en el BOE su traducción al español.
+E: MSC.556(108): se consideró aceptada el 1-7-2025 y entró en vigor el 1-1-2026; aplicación voluntaria desde el 1-1-2025. No está publicada en el BOE.
 
 P: Según la regla VII/1 del SOLAS, reproducida en el capítulo 1.1 del Código IMDG, las enmiendas al Código IMDG se adoptan y entran en vigor:
 + Conforme al artículo VIII del SOLAS relativo a la enmienda del anexo, con la salvedad del capítulo I.

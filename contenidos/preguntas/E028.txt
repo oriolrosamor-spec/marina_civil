@@ -269,6 +269,27 @@ P: Según la regla II-1/38 del Convenio SOLAS, el dispositivo de alarma para maq
 - Todos los espacios de alojamiento.
 E: Regla 38. La Parte E exige que el sistema de alarma active este dispositivo si un fallo no se atiende en un breve lapso (regla 51.1.5).
 
+P: Según la regla II-1/35-1 del Convenio SOLAS, ¿cuántas bombas motorizadas conectadas al colector principal de sentina se exigen, como mínimo, en un buque de carga?
++ Dos.
+- Tres, una de ellas accionada por la máquina propulsora.
+- Una, si el buque tiene menos de 91,5 m de eslora.
+- Cuatro, repartidas a proa y a popa del espacio de máquinas.
+E: Regla 35-1.4 (MSC.194(80), en vigor el 1-1-2009 para buques construidos desde esa fecha): al menos dos bombas motorizadas, una de las cuales puede accionarla la máquina propulsora. En los buques de pasaje son al menos tres (35-1.3.2).
+
+P: Según la regla II-1/35-1 del Convenio SOLAS, en un buque de pasaje cada bomba de sentina motorizada será capaz de achicar el agua por el colector principal a una velocidad no inferior a:
++ 2 m/s.
+- 1 m/s, medidos en la aspiración directa de la cámara de máquinas.
+- 3 m/s, con todas las bombas funcionando a la vez.
+- 1,5 m/s, salvo en los compartimientos de los piques.
+E: Regla 35-1.3.6 (MSC.194(80), en vigor el 1-1-2009 para buques construidos desde esa fecha).
+
+P: Según la regla II-1/35-1 del Convenio SOLAS, si el canto de la cubierta de cierre o de francobordo se sumerge cuando el buque escora 5° o menos, el drenaje de los espacios de carga cerrados de esa cubierta se conducirá:
++ A uno o varios espacios de capacidad suficiente, con alarma de nivel alto y medios de descarga al mar.
+- Directamente al mar, mediante un número suficiente de imbornales de tamaño adecuado.
+- A la sentina de la cámara de máquinas, a través de válvulas de retención accionables desde arriba.
+- A los tanques de lastre de doble fondo más próximos, con alarma de nivel alto en el puente.
+E: Regla 35-1.2.6.2 (MSC.194(80), en vigor el 1-1-2009). Con escoras de más de 5° antes de sumergirse el canto, bastan imbornales que descarguen directamente al mar (35-1.2.6.1).
+
 P: De acuerdo con la regla II-1/39 del Convenio SOLAS, en los buques de pasaje no se montarán a proa del mamparo de colisión las instalaciones de emergencia esenciales para la seguridad del buque, salvo:
 + Los molinetes de ancla.
 - Los generadores de emergencia.

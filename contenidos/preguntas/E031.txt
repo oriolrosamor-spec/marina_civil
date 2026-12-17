@@ -562,3 +562,18 @@ P: Según el capítulo 17 del Código SSCI, añadido por MSC.403(96), el régime
 - 10 l/min/m².
 - 0,6 l/min/m².
 E: Capítulo 17, párrafo 3.2: al menos dos cañones o dos lanzas integradas, más dos carretes de manguera.
+
+P: Según la sección 2.5 del capítulo 7 del Código SSCI (MSC.555(108), en vigor el 1-1-2026), la capacidad conjunta de los cañones fijos que protegen la cubierta de intemperie para vehículos de un buque de pasaje de transbordo rodado construido desde esa fecha será como mínimo de:
++ 2,0 l/min por m² del área protegida.
+- 5,0 l/min por m² del área protegida, igual que la de las boquillas.
+- 10 l/min por m² en toda la manga y en una longitud de 20 m.
+- 1 250 l/min por m² en las zonas que los cañones no alcanzan.
+E: Párrafo 7.2.5.2. Ningún cañón tendrá un caudal inferior a 1 250 l/min; las zonas que los cañones no alcanzan se protegen con boquillas de 5,0 l/min por m² (7.2.5.4).
+
+P: Según la sección 2.5 del capítulo 7 del Código SSCI (MSC.555(108), en vigor el 1-1-2026), cada cañón fijo de la cubierta de intemperie para vehículos de un buque de pasaje de transbordo rodado:
++ Estará fuera de la zona que protege, en un lugar seguro.
+- Estará en el centro de la zona que protege, sobre una plataforma elevada.
+- Se accionará solo desde el puente, por telemando y con vigilancia por cámara.
+- Tendrá un alcance igual o menor que la distancia al extremo de su zona.
+E: Párrafo 7.2.5.4: fuera de la zona que protege, en lugar seguro y con acceso que un incendio no corte. La distancia al extremo más lejano de su zona no supera el 75 % de su alcance con aire en calma (7.2.5.3).
+

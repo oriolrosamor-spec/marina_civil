@@ -590,3 +590,38 @@ P: De acuerdo con la regla II-2/11.4 del Convenio SOLAS, en los espacios de cate
 - Serán de materiales incombustibles de clase "C" sin aislamiento.
 - Serán de acero sin aislamiento, por estar en contacto con el exterior.
 E: Regla 11.4.1. Las chapas del piso de los pasillos corrientes también serán de acero (regla 11.4.2).
+
+P: Según la regla II-2/9.2.2.6 del Convenio SOLAS, en los buques de pasaje construidos desde el 1-7-2008, los mamparos parciales no estructurales que separan balcones de camarote contiguos:
++ Podrá abrirlos la tripulación desde ambos lados para combatir incendios.
+- Serán de clase "A-60" y se mantendrán cerrados en todo momento.
+- Serán de clase "B-15", con una puerta de cierre automático en cada uno.
+- Se desmontarán cuando el buque navegue con pasajeros en esa zona.
+E: Regla 9.2.2.6, añadida por MSC.216(82) (en vigor el 1-7-2008).
+
+P: Según la regla II-2/5.3.4 del Convenio SOLAS, el mobiliario y los enseres de los balcones de camarote de los buques de pasaje pueden no ser de riesgo de incendio restringido si el balcón está protegido por:
++ Aspersión de agua a presión fija y detección y alarma fijas.
+- Un extintor portátil de espuma junto a la puerta del camarote.
+- Un sistema fijo de CO₂ por inundación total accionable desde el puente.
+- Detectores de humo conectados al puesto de control con dotación permanente.
+E: Regla 5.3.4, añadida por MSC.216(82) (en vigor el 1-7-2008); se remite a las reglas 7.10 y 10.6.1.3.
+
+P: Según la regla II-2/9 del Convenio SOLAS, en la redacción de MSC.269(85), las puertas de clase "A" aprobadas sin el umbral formando parte del marco e instaladas desde el 1-7-2010 se instalarán de modo que la holgura bajo la puerta no exceda de:
++ 12 mm, con umbral incombustible bajo la puerta.
+- 25 mm, sin necesidad de umbral bajo la puerta.
+- 6 mm, con umbral de acero soldado a la cubierta.
+- 20 mm, con burlete intumescente en el borde inferior.
+E: Regla 9.4 en la redacción de MSC.269(85). En las puertas de clase "B" la holgura máxima es de 25 mm.
+
+P: Según la regla II-2/4.2.1.6 del Convenio SOLAS (MSC.520(106), en vigor el 1-1-2026), la nota de entrega del combustible suministrado al buque indicará el punto de inflamación o una declaración de que se ha medido:
++ Igual o superior a 70 °C.
+- Igual o superior a 60 °C, en vaso abierto, por el propio buque.
+- Igual o superior a 43 °C, si es para los generadores de emergencia.
+- Inferior a 60 °C, con la autorización expresa de la Administración.
+E: Regla 4.2.1.6 (MSC.520(106), en vigor el 1-1-2026). Antes del suministro, el buque recibe además una declaración firmada y certificada por el representante del suministrador.
+
+P: Según la regla II-2/10.11 del Convenio SOLAS (MSC.532(107), en vigor el 1-1-2026), queda prohibido el uso y almacenamiento a bordo de agentes extintores que contengan:
++ PFOS.
+- Espuma de alta expansión, en los espacios de categoría especial.
+- Dióxido de carbono, en los espacios de alojamiento y de servicio.
+- Polvo químico seco, en las cocinas y los oficios con freidoras.
+E: Regla 10.11.2 (MSC.532(107)): ácido perfluorooctanosulfónico. Los buques construidos antes del 1-1-2026 cumplen a más tardar en el primer reconocimiento a partir de esa fecha (regla 1.2.10).

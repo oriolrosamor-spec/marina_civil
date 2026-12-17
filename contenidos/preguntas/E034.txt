@@ -501,11 +501,18 @@ P: Según la sección 6.1 del Código IDS, los frenos del chigre de un dispositi
 E: Párrafo 6.1.2.5. La prueba dinámica se hace a la velocidad máxima de arriado.
 
 P: De acuerdo con la sección 6.1 del Código IDS, la velocidad mínima de arriado de una embarcación totalmente cargada se obtiene con la fórmula:
-+ S = 0,4 + 0,02 H, siendo H la altura desde la cabeza del pescante a la flotación con calado mínimo.
-- S = 0,3 + 0,03 H, siendo H la altura desde la cubierta de embarco a la flotación de carga máxima.
-- S = 1 + 0,02 H, siendo H la altura desde la cabeza del pescante a la flotación de carga máxima.
-- S = 0,4 + 0,2 H, siendo H la altura desde la cubierta de embarco a la flotación con calado mínimo.
-E: Párrafo 6.1.2.8. Sin personas a bordo, al menos el 70 % de esa velocidad (párrafo 6.1.2.9).
++ S = 0,4 + 0,02 H, o 1,0 m/s si es menor, siendo H la altura desde la cabeza del pescante a la flotación con calado mínimo.
+- S = 0,3 + 0,03 H, o 1,3 m/s si es menor, siendo H la altura desde la cubierta de embarco a la flotación de carga máxima.
+- S = 1 + 0,02 H, o 1,5 m/s si es mayor, siendo H la altura desde la cabeza del pescante a la flotación de carga máxima.
+- S = 0,4 + 0,2 H, o 1,0 m/s si es mayor, siendo H la altura desde la cubierta de embarco a la flotación con calado mínimo.
+E: Párrafo 6.1.2.8 en la redacción de MSC.554(108), en vigor el 1-1-2026: la menor entre 0,4 + 0,02 H y 1,0 m/s (antes, solo la fórmula). Sin personas a bordo, al menos el 70 % de esa velocidad (párrafo 6.1.2.9).
+
+P: Según el párrafo 6.1.2.10 del Código IDS, en la redacción de MSC.554(108), en vigor desde el 1-1-2026, la velocidad máxima de arriado de una embarcación de supervivencia o bote de rescate totalmente cargado será, salvo que la Administración acepte otra:
++ 1,3 m/s.
+- 1,0 m/s, igual que la velocidad mínima exigida.
+- 0,8 m/s, como la de izada de un bote de rescate rápido.
+- 2,0 m/s, comprobada en la prueba dinámica del chigre.
+E: Párrafo 6.1.2.10 (MSC.554(108), en vigor el 1-1-2026). La Administración puede aceptar otra teniendo en cuenta el proyecto de la embarcación y la protección de sus ocupantes.
 
 P: Conforme a la sección 6.1 del Código IDS, el dispositivo de puesta a flote de un bote de rescate podrá izarlo desde el agua con su asignación completa a una velocidad mínima de:
 + 0,3 m/s.

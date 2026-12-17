@@ -604,3 +604,18 @@ P: Según la disposición final primera de la Orden FOM/2472/2006, todos los buq
 - Un registro de las actualizaciones de las cartas electrónicas recibidas.
 - Un ejemplar de la Orden y del Real Decreto 809/1999, de 14 de mayo.
 E: Disposición final primera.
+
+P: Según la regla V/19.2.12 del Convenio SOLAS (MSC.532(107), en vigor el 1-1-2026), deben llevar un inclinómetro electrónico u otro medio para determinar, presentar y registrar el balance los buques construidos desde el 1-1-2026 que sean:
++ Portacontenedores y graneleros de arqueo bruto igual o superior a 3 000.
+- Todos los buques de carga de arqueo bruto igual o superior a 500 en viajes internacionales.
+- Buques de pasaje de transbordo rodado de arqueo bruto igual o superior a 10 000.
+- Petroleros y quimiqueros de arqueo bruto igual o superior a 20 000 con carga a granel.
+E: Regla 19.2.12 (MSC.532(107), en vigor el 1-1-2026). La regla 2 define portacontenedor y granelero (este, por remisión a la regla XII/1.1).
+
+P: Según la regla V/31 del Convenio SOLAS (MSC.550(108), en vigor el 1-1-2026), el capitán de un buque que pierde contenedores en la mar comunicará los pormenores sin demora a los buques cercanos y:
++ Al Estado ribereño más próximo y al Estado de abanderamiento.
+- Solo al centro coordinador de salvamento más próximo, por LSD.
+- A la compañía, que decide si informa a las autoridades costeras.
+- Al puerto de destino, al llegar, en la declaración marítima de sanidad.
+E: Regla 31.2.1. El Estado de abanderamiento informa a la OMI (31.2.3); si el buque se abandona o el informe es incompleto, asume la obligación la compañía (31.2.2). Quien avista contenedores a la deriva lo comunica a los buques cercanos y al Estado ribereño más próximo (31.2.4).
+
