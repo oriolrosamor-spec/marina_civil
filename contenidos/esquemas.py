@@ -7,6 +7,7 @@ Formato de la fuente:
   ---
   titulo: ...
   subtitulo: normas de referencia
+  columnas: 4                       (opcional, para temas densos)
   ---
   ## Título del bloque              (un solo estilo: azul con raya ocre, como los resúmenes)
   > línea destacada (idea clave o flujo)
@@ -81,10 +82,11 @@ def pagina(codigo, meta, cuerpo):
         cajas.append(f'<section class="caja">'
                      f'<h2>{html.escape(titulo)}</h2>{a_html(resto)}</section>')
     e = html.escape
+    denso = ' style="column-count:4;column-gap:8px;font-size:7.6pt"' if meta.get("columnas") == "4" else ""
     return f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>{_fuentes()}{CSS}</style></head><body>
 <header><span class="cod">{codigo}</span><h1>{e(meta.get('titulo', ''))}</h1>
 <span class="sub">{e(meta.get('subtitulo', ''))}<span class="leyenda">★ año = pregunta de examen oficial de ese año</span></span></header>
-<div class="rejilla">{''.join(cajas)}</div>
+<div class="rejilla"{denso}>{''.join(cajas)}</div>
 <footer><span>Esquema de repaso</span><span>{codigo}</span></footer>
 </body></html>"""
 
