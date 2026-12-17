@@ -28,7 +28,7 @@ P: Conforme al artículo III del Convenio sobre el Trabajo Marítimo, 2006, ¿cu
 + La abolición efectiva del trabajo infantil
 - La jornada de 35 horas semanales para la gente de mar
 - La libre elección del puerto de repatriación
-- La gratuidad de los estudios náuticos
+- La gratuidad de los estudios náuticos y profesionales
 E: Art. III: libertad sindical, eliminación del trabajo forzoso, abolición del trabajo infantil y eliminación de la discriminación.
 
 P: Conforme al artículo V del Convenio sobre el Trabajo Marítimo, 2006, ¿qué documentos deben llevar los buques según lo dispuesto en el Convenio?
@@ -47,8 +47,8 @@ E: Art. V.7: cláusula de «trato no más favorable».
 
 P: Conforme al artículo VI del Convenio sobre el Trabajo Marítimo, 2006, ¿qué partes del Convenio son obligatorias?
 + El Reglamento y la parte A del Código
-- Únicamente los artículos del Convenio
-- El Reglamento y la parte B del Código
+- Únicamente los artículos del Convenio, sin el Código
+- El Reglamento y la parte B del Código, de orientación
 - Todo el Código, partes A y B incluidas
 E: Art. VI.1: la parte B del Código no es obligatoria.
 
@@ -147,7 +147,7 @@ P: Conforme a la norma A2.2 del Convenio sobre el Trabajo Marítimo, 2006, ¿con
 + A intervalos no superiores a un mes
 - A intervalos no superiores a dos meses
 - Al finalizar cada travesía del buque
-- Al término del acuerdo de empleo
+- Al término del acuerdo de empleo de la gente de mar
 E: Norma A2.2.1, con un estado de cuenta mensual (A2.2.2).
 
 P: Conforme a la norma A2.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál es el número mínimo de horas de descanso?
@@ -168,7 +168,7 @@ P: Conforme a la norma A2.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿có
 + En dos periodos como máximo, uno de al menos seis horas, con un intervalo no superior a 14 horas
 - En dos periodos como máximo, uno de al menos cuatro horas, con un intervalo no superior a 14 horas
 - En tres periodos como máximo, uno de al menos ocho horas, con un intervalo no superior a 12 horas
-- En dos periodos como máximo, uno de al menos ocho horas, con un intervalo no superior a 10 horas
+- En dos periodos como máximo, uno de al menos ocho horas, con un intervalo no superior a 10 horas seguidas
 E: Norma A2.3.6. Pregunta del Tribunal (2020).
 
 P: Conforme a la norma A2.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿en qué idiomas debe estar el cuadro de organización del trabajo a bordo?
@@ -189,7 +189,7 @@ P: Conforme a la norma A2.4 del Convenio sobre el Trabajo Marítimo, 2006, ¿có
 + 2,5 días civiles por mes de empleo
 - 2 días laborables por mes de empleo
 - 30 días naturales por año de empleo
-- 1,5 días civiles por mes de empleo
+- 1,5 días civiles por cada mes de empleo
 E: Norma A2.4.2. Se prohíbe renunciar a ellas salvo en los casos previstos por la autoridad competente.
 
 P: Conforme a la regla 2.5 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué deben exigir los Miembros a los buques de su pabellón para asegurar la repatriación de la gente de mar?
@@ -300,7 +300,7 @@ E: Norma A4.2.1.2. El mismo mínimo se aplica al pago del salario del desembarca
 P: Conforme a la norma A4.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿en qué buques deben crearse comités de seguridad?
 + En todo buque a bordo del cual haya por lo menos cinco marinos
 - En todo buque a bordo del cual haya por lo menos quince marinos
-- Solo en los buques de pasaje de arqueo superior a 500 GT
+- Solo en los buques de pasaje de arqueo bruto igual o superior a 500 GT
 - En todo buque que realice viajes internacionales de más de tres días
 E: Norma A4.3.2.d).
 
@@ -377,7 +377,7 @@ E: Art. 4.2.a): también edad mínima, acuerdos de empleo, colocación, alojamie
 P: Según el artículo 4 del Real Decreto 357/2015, ¿a quién corresponde comprobar los niveles de dotación del buque?
 + A la Dirección General de la Marina Mercante
 - A la Inspección de Trabajo y Seguridad Social
-- Al Instituto Social de la Marina
+- Al Instituto Social de la Marina de la provincia
 - A la Agencia Estatal de Seguridad Aérea y Marítima
 E: Art. 4.2.b): también cualificaciones y quejas a bordo.
 

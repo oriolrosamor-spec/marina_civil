@@ -33,7 +33,7 @@ E: Art. 251.4 TRLPEMM.
 
 P: De acuerdo con el artículo 251.5 del TRLPEMM, ¿qué supone la inscripción de un buque en el Registro de Buques y Empresas Navieras?
 + La baja simultánea, en su caso, en el Registro Especial de Buques y Empresas Navieras
-- La inscripción automática y simultánea del buque en el Registro Especial de Canarias
+- La inscripción automática y simultánea del buque en el Registro Especial de Canarias (REC)
 - La pérdida de los beneficios fiscales que el buque tuviera reconocidos en origen
 - La obligación de mantener también su inscripción en el registro de procedencia
 E: Art. 251.5 TRLPEMM (preguntado en 2025 y 2026). Y a la inversa, la inscripción en el Registro Especial supone la baja en el ordinario (DA 16.ª).
@@ -75,7 +75,7 @@ E: Art. 252.2 TRLPEMM.
 
 P: De acuerdo con el artículo 252.4 del TRLPEMM, ¿cuándo puede causar baja en el Registro un buque de menos de 18 años sujeto a inspección por el Estado rector del puerto?
 + Con tres detenciones en firme en los últimos 36 meses
-- Con dos detenciones en firme en los últimos 36 meses
+- Con solo dos detenciones en firme en los últimos 36 meses
 - Con cuatro detenciones en firme en los últimos 24 meses
 - Con una sola detención en firme en los últimos 12 meses
 E: Art. 252.4 TRLPEMM: tres detenciones en 36 meses, o dos si el buque tiene 18 o más años. Los mismos requisitos sirven para denegar el abanderamiento.
@@ -217,7 +217,7 @@ P: De acuerdo con el artículo 260.1 del TRLPEMM, ¿en qué navegaciones puede e
 + En los servicios regulares de navegación interior y de cabotaje
 - En los servicios regulares de navegación exterior y extranacional
 - En toda clase de navegación, regular o no, incluida la de recreo
-- Únicamente en las líneas de pasaje con las Islas Canarias
+- Únicamente en las líneas regulares de pasaje con las Islas Canarias
 E: Art. 260.1 TRLPEMM: a propuesta del Ministro y previo informe de la Comisión Delegada del Gobierno para Asuntos Económicos.
 
 P: De acuerdo con el artículo 260.1 del TRLPEMM, ¿cómo se define la compensación por obligaciones de servicio público?
@@ -244,7 +244,7 @@ E: Arts. 261 y 262 TRLPEMM, derogados por la disposición derogatoria única.h) 
 P: De acuerdo con el artículo 263 del TRLPEMM, ¿qué competencias sobre la flota civil quedan excluidas de las del Ministerio de Transportes?
 + Las relativas a la flota pesquera y la ordenación del sector pesquero
 - Las relativas a los buques de recreo y deportivos de menos de 24 metros
-- Las relativas a los buques de pasaje que operan en líneas regulares
+- Las relativas a los buques de pasaje que operan en líneas regulares de cabotaje
 - Las relativas a las plataformas fijas situadas en la plataforma continental
 E: Art. 263 TRLPEMM: corresponden al Ministerio competente en pesca.
 
@@ -273,7 +273,7 @@ P: De acuerdo con el artículo 264.1 del TRLPEMM, ¿en qué principio se basa la
 + En el principio de coordinación entre Administraciones
 - En el principio de subsidiariedad de la iniciativa privada
 - En el principio de exclusividad de la Administración estatal
-- En el principio de autofinanciación mediante tasas
+- En el principio de autofinanciación mediante tasas portuarias
 E: Art. 264.1 TRLPEMM, instrumentado a través de los planes y programas correspondientes.
 
 P: De acuerdo con el artículo 264.2 del TRLPEMM, ¿quién aprueba el Plan Nacional de Servicios Especiales de Salvamento de la vida humana en la mar y de la lucha contra la contaminación?
@@ -293,7 +293,7 @@ E: Art. 264.2 TRLPEMM: coordinar medios, implantar el control del tráfico y pot
 P: De acuerdo con el artículo 264.4 del TRLPEMM, ¿qué órgano coordina a las Administraciones competentes en la planificación del salvamento marítimo?
 + La Comisión Nacional de Salvamento Marítimo
 - El Consejo de Navegación y Puerto de cada puerto
-- El Consejo Rector de Puertos del Estado
+- El Consejo de Administración de Puertos del Estado
 - La Delegación del Gobierno en cada comunidad
 E: Art. 264.4 TRLPEMM.
 
@@ -329,7 +329,7 @@ P: De acuerdo con el artículo 266.3 del TRLPEMM, en los puertos donde no exista
 + Consejos de Navegación presididos por el Capitán Marítimo
 - Consejos de Navegación presididos por el alcalde del municipio
 - Comités de Servicios Portuarios presididos por el Director
-- Juntas de Puerto presididas por el Delegado del Gobierno
+- Juntas de Puerto presididas por el Delegado del Gobierno en la comunidad
 E: Art. 266.3 TRLPEMM (preguntado en 2020): órganos de asistencia, información y colaboración en asuntos marítimos.
 
 P: De acuerdo con el artículo 266.4.a) del TRLPEMM, ¿quién autoriza o prohíbe la entrada y salida de buques en aguas españolas y su despacho?

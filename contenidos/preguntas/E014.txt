@@ -97,7 +97,7 @@ E: Sección A-I/4.6; en los demás casos se limita a verificar títulos y refren
 P: De acuerdo con la sección A-I/6 del Código de Formación STCW, ¿qué debe haber adquirido quien efectúe una evaluación de la competencia con simuladores?
 + Experiencia práctica en el tipo de simulador, bajo un evaluador experimentado
 - Un título de capitán y diez años de mando en buques de más de 3.000 GT
-- Una certificación del fabricante del simulador como técnico de mantenimiento
+- Una certificación del fabricante del simulador como técnico de mantenimiento cualificado
 - Ninguna experiencia específica, basta con conocer la materia evaluada
 E: Sección A-I/6.6.5.
 
@@ -118,7 +118,7 @@ E: Sección A-I/9.1; también los criterios del párrafo 2 (audición, afeccione
 P: De acuerdo con la sección A-I/10 del Código de Formación STCW, ¿qué debe hacer la Administración que retire por razones disciplinarias un refrendo de reconocimiento?
 + Informar de las circunstancias a la Parte que expidió el título
 - Anular directamente el título original expedido por la otra Parte
-- Comunicarlo solo al marino afectado, sin informar a nadie más
+- Comunicarlo solo al marino afectado, sin informar a ninguna otra Parte
 - Publicar el nombre del marino en la lista de la OMI de sancionados
 E: Sección A-I/10.2.
 
@@ -139,7 +139,7 @@ E: Sección A-I/11.3.
 P: De acuerdo con la sección A-I/14 del Código de Formación STCW, ¿qué debe designar la compañía para la familiarización de la gente de mar recién empleada?
 + Un tripulante entendido que le facilite la información en un idioma que entienda
 - Un inspector externo que certifique la familiarización ante la Administración
-- Un centro de formación en tierra que imparta un curso de una semana de duración
+- Un centro de formación en tierra que imparta un curso de una semana de duración mínima
 - Un práctico del puerto que acompañe al marino durante su primera guardia
 E: Sección A-I/14.2.2; la compañía da además instrucciones escritas al capitán.
 
@@ -175,7 +175,7 @@ P: De acuerdo con la sección A-II/4 del Código de Formación STCW, ¿a qué ni
 + Nivel de apoyo
 - Nivel operacional
 - Nivel de gestión
-- Nivel auxiliar
+- Nivel auxiliar básico
 E: Sección A-II/4.1.
 
 P: De acuerdo con la sección A-II/4 del Código de Formación STCW, si no hay cuadros de competencia del nivel de apoyo para determinadas funciones, ¿quién establece los requisitos aplicables?
@@ -209,8 +209,8 @@ E: Sección A-III/1.10 (preguntas de 2020 y 2026): según se estime necesario y 
 P: Conforme al Código de Formación STCW, con las enmiendas de Manila de 2010, ¿en qué sección se establecen los requisitos mínimos aplicables a la titulación de oficial electrotécnico?
 + En la sección A-III/6
 - En la sección A-II/5 del Código
-- En la sección A-III/7
-- En la sección A-IV/2
+- En la sección A-III/7 del Código
+- En la sección A-IV/2 del Código
 E: Pregunta de 2017. A-III/7: marinero electrotécnico; A-II/5: marinero de primera de puente; A-IV/2: radiooperadores.
 
 P: De acuerdo con el cuadro A-III/6 del Código de Formación STCW, ¿cuál es la función principal en la que se exige competencia al oficial electrotécnico?
@@ -230,7 +230,7 @@ E: Sección A-III/6.1; además, formación a bordo anotada en un registro de for
 P: De acuerdo con la sección A-III/2 del Código de Formación STCW, ¿a qué nivel de responsabilidad desempeñan sus funciones el jefe y el primer oficial de máquinas de buques de 3.000 kW o más?
 + Nivel de gestión
 - Nivel operacional
-- Nivel de apoyo
+- Nivel de apoyo técnico
 - Nivel de dirección
 E: Sección A-III/2; lo mismo para los de 750 a 3.000 kW (A-III/3).
 
@@ -252,7 +252,7 @@ P: De acuerdo con la sección A-VI/1 del Código de Formación STCW, ¿qué debe
 + Actuar si una persona cae al mar, se detecta fuego o suena la alarma
 - Dirigir las operaciones de lucha contra incendios en la cámara de máquinas
 - Manejar los botes de rescate rápidos en condiciones meteorológicas adversas
-- Prestar cuidados médicos completos a los heridos graves de a bordo
+- Prestar cuidados médicos completos a los heridos graves que haya a bordo del buque
 E: Sección A-VI/1.1; también localizar y ponerse el chaleco salvavidas, identificar los puestos de reunión, etc.
 
 P: De acuerdo con la sección A-VI/1 del Código de Formación STCW, ¿cuál de estos elementos forma parte de la formación básica?
@@ -293,7 +293,7 @@ E: Sección A-VIII/1.2.2; con exenciones, no inferior a 70 horas (párrafo 9).
 P: De acuerdo con la sección A-VIII/1 del Código de Formación STCW, ¿en cuántos periodos pueden agruparse, como regla general, las horas de descanso?
 + En dos como máximo, uno de ellos de al menos seis horas
 - En tres como máximo, uno de ellos de al menos cuatro horas
-- En cuatro como máximo, sin duración mínima de ninguno
+- En cuatro como máximo, sin duración mínima para ninguno de ellos
 - En uno solo, que no podrá ser inferior a diez horas seguidas
 E: Sección A-VIII/1.3; el intervalo entre descansos consecutivos no excederá de 14 horas.
 
@@ -355,7 +355,7 @@ E: Sección A-VIII/2, párrafo 5: con cartas y publicaciones adecuadas, correcta
 
 P: De acuerdo con el Código de Formación STCW, en relación con la planificación del viaje, cuando es necesario desviarse de la derrota prevista durante el viaje en curso:
 + Se planificará una nueva derrota modificada antes de desviarse significativamente
-- Se anulará la derrota planificada y se trazará otra al llegar al siguiente puerto
+- Se anulará la derrota planificada y se trazará otra al llegar al siguiente puerto de escala
 - El capitán comunicará el cambio al Estado de abanderamiento con 72 horas de antelación
 - Cualquier variación, por mínima que sea, obliga a planificar una nueva derrota completa
 E: Sección A-VIII/2, párrafo 7 (pregunta de 2025).
@@ -420,5 +420,5 @@ P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, en un buq
 + Habrá siempre un oficial encargado de la guardia de máquinas
 - Podrá prescindirse del oficial de máquinas a criterio del capitán
 - La guardia de máquinas la hará un marinero de máquinas sin oficial
-- No será necesaria guardia de máquinas mientras esté atracado
+- No será necesaria guardia de máquinas mientras esté atracado en el muelle
 E: Parte 5, párrafo 95: por debajo de 3.000 kW el capitán puede prescindir de él, tras consultar al jefe de máquinas.

@@ -126,7 +126,7 @@ P: De acuerdo con el artículo 7 del Real Decreto 36/2014, ¿qué título acadé
 + Técnico en Navegación y Pesca de Litoral
 - Técnico Superior en Transporte Marítimo y Pesca de Altura
 - Técnico en Mantenimiento y Control de la Maquinaria de Buques
-- Grado en Náutica y Transporte Marítimo
+- Grado universitario en Náutica y Transporte Marítimo
 E: Art. 7.1.c), Real Decreto 1144/2012.
 
 P: De acuerdo con el artículo 7 del Real Decreto 36/2014, ¿cómo puede ejercer un patrón de litoral?
@@ -138,8 +138,8 @@ E: Art. 7.2.a): oficial de puente en cualquier pesquero. Pregunta del Tribunal (
 
 P: De acuerdo con el artículo 7 del Real Decreto 36/2014, ¿hasta qué eslora puede ejercer el patrón de litoral como primer oficial de puente?
 + Hasta 70 metros
-- Hasta 42 metros
-- Hasta 45 metros
+- Hasta 42 metros de eslora
+- Hasta 45 metros de eslora
 - Sin limitación de eslora
 E: Art. 7.2.a).
 
@@ -147,14 +147,14 @@ P: De acuerdo con el artículo 7 del Real Decreto 36/2014, ¿en qué zona puede 
 + Entre los paralelos 55° N y 5° N y los meridianos 35° O y 30° E
 - Dentro de las aguas limitadas, a menos de 100 millas de la costa
 - Entre los paralelos 60° N y 10° S y los meridianos 40° O y 20° E
-- Solo dentro de la zona económica exclusiva española
+- Solo dentro de la zona económica exclusiva española del Atlántico y Cantábrico
 E: Art. 7.2.b), con 12 meses como oficial de puente en pesqueros de ≥ 12 m.
 
 P: De acuerdo con el artículo 8 del Real Decreto 36/2014, ¿qué embarque en máquinas se exige para obtener el título de patrón costero polivalente?
 + Seis meses en el servicio de máquinas de un buque civil
 - Doce meses en el servicio de máquinas de un buque pesquero
-- Tres meses en el servicio de máquinas de un buque civil
-- No se exige ningún embarque en el servicio de máquinas
+- Tres meses en el servicio de máquinas de un buque civil cualquiera
+- No se exige ningún embarque previo en el servicio de máquinas
 E: Art. 8.1.e).
 
 P: De acuerdo con el artículo 8 del Real Decreto 36/2014, ¿qué embarque en puente se exige al patrón costero polivalente?
@@ -180,9 +180,9 @@ E: Art. 8.2.b).
 
 P: De acuerdo con el artículo 8 del Real Decreto 36/2014, ¿hasta qué potencia puede el patrón costero polivalente ejercer como jefe de máquinas?
 + Inferior a 750 kilovatios
-- Hasta 250 kilovatios
+- Hasta 250 kilovatios de potencia
 - Hasta 3.000 kilovatios de potencia
-- Hasta 1.400 kilovatios
+- Hasta 1.400 kilovatios de potencia
 E: Art. 8.2.d). También puede ser oficial de máquinas en cualquier pesquero (art. 8.2.e).
 
 P: De acuerdo con el artículo 8 del Real Decreto 36/2014, ¿en qué buques puede el patrón costero polivalente ser primer oficial u oficial de puente?
@@ -222,8 +222,8 @@ E: Art. 9.2.a).
 
 P: De acuerdo con el artículo 9 del Real Decreto 36/2014, ¿qué distancia puede alcanzar el patrón local de pesca en los desplazamientos entre islas de Baleares o Canarias?
 + Hasta 30 millas de las líneas de base rectas
-- Hasta 12 millas de las líneas de base rectas
-- Hasta 60 millas de las líneas de base rectas
+- Hasta 12 millas náuticas de las líneas de base rectas
+- Hasta 60 millas náuticas de las líneas de base rectas
 - Hasta 100 millas de las líneas de base rectas
 E: Art. 9.2.a), segundo inciso.
 
@@ -320,15 +320,15 @@ E: Art. 17.3.
 
 P: De acuerdo con el artículo 18 del Real Decreto 36/2014, ¿en qué idiomas se expiden como mínimo los títulos?
 + En castellano y en inglés
-- Solo en castellano
+- Solo en castellano, lengua oficial del Estado
 - En castellano y en francés
 - En la lengua de la comunidad autónoma
 E: Art. 18.2: las comunidades con otra lengua oficial pueden añadirla.
 
 P: De acuerdo con el artículo 19 del Real Decreto 36/2014, ¿con qué periodicidad se revalidan los títulos de capitán u oficial de pesqueros de navegación marítima?
 + Cada cinco años
-- Cada dos años
-- Cada diez años
+- Cada dos años naturales
+- Cada diez años naturales
 - Cada tres años, desde la expedición
 E: Art. 19.1.
 
@@ -342,15 +342,15 @@ E: Art. 19.1.a). Alternativa: prueba o curso (art. 19.1.b).
 P: De acuerdo con el artículo 19 del Real Decreto 36/2014, ¿a qué edad deben renovarse los títulos?
 + A los 50 años y desde entonces cada cinco años
 - A los 55 años de edad y desde entonces cada dos años
-- A los 60 años y desde entonces cada año
-- A los 45 años y desde entonces cada diez años
+- A los 60 años de edad y desde entonces cada año
+- A los 45 años de edad y desde entonces cada diez años
 E: Art. 19.3.
 
 P: De acuerdo con el artículo 20 del Real Decreto 36/2014, ¿a quién corresponde la expedición, renovación y revalidación de los títulos de pesca?
 + A las comunidades autónomas competentes
 - A la Dirección General de la Marina Mercante
 - A las Capitanías Marítimas de cada puerto
-- Al Instituto Social de la Marina
+- Al Instituto Social de la Marina de cada provincia
 E: Art. 20.1. Los de nacionales de terceros países no residentes, al Ministerio (art. 20.3).
 
 P: De acuerdo con el artículo 21 del Real Decreto 36/2014, ¿cuál es la vigencia máxima de una dispensa?

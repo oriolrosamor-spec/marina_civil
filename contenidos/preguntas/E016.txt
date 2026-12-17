@@ -54,7 +54,7 @@ E: Artículos 2.3 y 4.2.a); puede revalidarse transcurrido ese periodo.
 
 P: De acuerdo con el artículo 2 de la Orden de 21 de junio de 2001, en el refrendo internacional se determinarán las limitaciones de las atribuciones en función de:
 + Los periodos de embarco acreditados
-- La edad del titular de la tarjeta
+- La edad del titular de la tarjeta profesional
 - La nacionalidad del buque en que embarca
 - Las calificaciones del título académico
 E: Artículo 2.4.
@@ -68,7 +68,7 @@ E: Artículo 3.1.VII.
 
 P: De acuerdo con el artículo 3 de la Orden de 21 de junio de 2001, ¿cuántas fotografías tamaño pasaporte se aportan con la solicitud del título?
 + Dos fotografías
-- Una fotografía
+- Una fotografía reciente
 - Tres fotografías
 - Cuatro fotografías
 E: Artículo 3.1.II; también en la revalidación o renovación (art. 4.4.b).
@@ -89,7 +89,7 @@ E: Artículo 4.2: por caducidad del refrendo STCW o por ampliación de atribucio
 
 P: De acuerdo con el artículo 4 de la Orden de 21 de junio de 2001, la renovación de la tarjeta procede, entre otros casos, por:
 + Pérdida, deterioro o actualización de la fotografía o de los datos
-- Caducidad del refrendo internacional exigido por el Convenio STCW
+- Caducidad del refrendo internacional exigido por el Convenio STCW 78
 - Ampliación de las atribuciones por nuevos periodos de embarco
 - Cambio del departamento al que pertenece el título del interesado
 E: Artículo 4.3: no se usa para actualizar el refrendo internacional.
@@ -103,7 +103,7 @@ E: Artículo 4.3: es una transcripción o copia literal de los datos del Registr
 
 P: De acuerdo con el artículo 4 de la Orden de 21 de junio de 2001, ¿qué órganos realizan las revalidaciones y renovaciones de las tarjetas profesionales?
 + Las Capitanías Marítimas de primera categoría o la DGMM
-- Cualquier Distrito Marítimo o la Autoridad Portuaria
+- Cualquier Distrito Marítimo o la Autoridad Portuaria del puerto
 - El Instituto Social de la Marina o las comunidades autónomas
 - Las Delegaciones del Gobierno o la Dirección General de Empleo
 E: Artículo 4.5.
@@ -124,7 +124,7 @@ E: La Orden solo sigue vigente en lo que no se oponga al RD 269/2022 (DT 4.ª).
 
 P: Conforme a la Orden de 21 de junio de 2001 sobre tarjetas profesionales de la Marina Mercante, ¿qué documentación NO tiene validez a efectos de acreditar periodos de embarco?
 + Hoja de servicios
-- Libreta marítima
+- Libreta marítima original
 - Contrato de trabajo
 - Certificado de la empresa naviera
 E: Artículo 6, regla 5.ª (pregunta de 2017).
@@ -166,7 +166,7 @@ E: Artículo 6, regla 4.ª, letra b): firmado por el capitán o la naviera.
 
 P: De acuerdo con el artículo 7 de la Orden de 21 de junio de 2001, quien tenga una titulación en una sección y aspire a otra de diferente sección podrá computar del embarco previo:
 + El 50 % del periodo realizado en un nivel similar
-- El 25 % del periodo realizado en un nivel similar
+- El 25 % del periodo realizado en un nivel similar o equivalente
 - La totalidad del periodo realizado en cualquier nivel
 - Ningún periodo, porque las secciones son independientes
 E: Artículo 7.12.
@@ -224,7 +224,7 @@ P: De acuerdo con la disposición adicional primera de la Orden de 21 de junio d
 + El Instituto Social de la Marina
 - La Dirección General de la Marina Mercante
 - Las mutuas de accidentes de trabajo
-- Las Capitanías Marítimas
+- Las Capitanías Marítimas de cada puerto
 E: Disposición adicional primera.
 
 P: De acuerdo con la disposición adicional segunda de la Orden de 21 de junio de 2001, el reconocimiento de un título expedido por otro Estado de la Unión Europea se formaliza mediante:

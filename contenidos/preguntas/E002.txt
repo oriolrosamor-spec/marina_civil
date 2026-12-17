@@ -48,7 +48,7 @@ P: De acuerdo con el artículo 60.1 de la Ley 14/2014, de Navegación Marítima,
 + Bien mueble registrable
 - Bien inmueble por destino
 - Bien mueble no registrable
-- Bien de dominio público
+- Bien de dominio público portuario
 E: Art. 60.1 LNM: el buque es un bien mueble registrable, compuesto de partes integrantes y pertenencias.
 
 P: Según el artículo 60.2 de la Ley 14/2014, de Navegación Marítima, ¿qué son las partes integrantes del buque?
@@ -83,7 +83,7 @@ P: Según el artículo 60.5 de la Ley 14/2014, de Navegación Marítima, ¿cuál
 + El nombre del capitán
 - El número de identificación OMI
 - El pabellón que enarbola
-- El arqueo del buque
+- El arqueo bruto del buque
 E: Art. 60.5 LNM: el buque se identifica por su nombre, matrícula, número OMI, pabellón, arqueo y cualesquiera otros datos reglamentarios.
 
 P: De acuerdo con el artículo 62.1 de la Ley 14/2014, de Navegación Marítima, salvo pacto, ¿qué comprenden los negocios jurídicos sobre el buque?
@@ -110,7 +110,7 @@ E: Art. 63.2 LNM: tres años de posesión de buena fe continuada con justo títu
 P: Según el artículo 68.1 de la Ley 14/2014, de Navegación Marítima, ¿de qué ministerio depende la Sección de Buques del Registro de Bienes Muebles?
 + Del Ministerio de Justicia
 - Del Ministerio de Transportes
-- Del Ministerio de Hacienda
+- Del Ministerio de Hacienda y Función Pública
 - Del Ministerio de Industria
 E: Art. 68.1 LNM: se lleva bajo la dependencia del Ministerio de Justicia, a cargo de un Registrador de la Propiedad y Mercantil.
 
@@ -132,7 +132,7 @@ P: De acuerdo con el artículo 80 de la Ley 14/2014, de Navegación Marítima, �
 + La Patente de Navegación
 - El Certificado de Matrícula
 - El Rol de Despacho y Dotación
-- El Diario de Navegación
+- El Diario de Navegación del buque
 E: Art. 80 LNM: la Patente de Navegación acredita la nacionalidad española y la autorización para navegar con el pabellón nacional.
 
 P: Según el artículo 80 de la Ley 14/2014, de Navegación Marítima, además de la nacionalidad, ¿qué legitima la Patente de Navegación?
@@ -214,7 +214,7 @@ E: Art. 89 LNM: provisionalmente puede navegar con pasavante el tiempo necesario
 
 P: De acuerdo con el artículo 90 de la Ley 14/2014, de Navegación Marítima, ¿qué nacionalidad tienen los buques matriculados y abanderados en España?
 + La española, a todos los efectos
-- La del Estado de su propietario
+- La del Estado del que sea nacional su propietario
 - La del Estado en que se construyeron
 - La española, solo a efectos fiscales
 E: Art. 90 LNM: los buques matriculados y abanderados en España tendrán, a todos los efectos, la nacionalidad española.
@@ -243,7 +243,7 @@ E: Art. 94.1 LNM: los buques nacionales arrendados por un residente fuera de Esp
 P: De acuerdo con el artículo 98 de la Ley 14/2014, de Navegación Marítima, ¿a quién corresponde el control técnico de la seguridad de los buques?
 + A la Administración Marítima
 - A las sociedades de clasificación
-- A las Autoridades Portuarias
+- A las Autoridades Portuarias del puerto
 - Al armador, bajo el Código IGS
 E: Art. 98 LNM: el control técnico se realiza por los órganos competentes de la Administración Marítima mediante planes y programas de inspección.
 
@@ -341,7 +341,7 @@ E: Art. 150 LNM: copropiedad de un buque o embarcación cuando tenga como finali
 P: De acuerdo con el artículo 151 de la Ley 14/2014, de Navegación Marítima, ¿qué mayoría basta para administrar, disponer o gravar el buque en condominio naval?
 + La mayoría de las cuotas, que puede ostentar un solo condueño
 - La mayoría de los condueños por cabezas, sea cual sea su cuota
-- Dos tercios de las cuotas, con al menos dos condueños a favor
+- Dos tercios de las cuotas, con al menos dos de los condueños a favor
 - La unanimidad para disponer y la mayoría de cuotas para administrar
 E: Art. 151 LNM: basta el acuerdo de los condueños que representen la mayoría de las cuotas; un solo condueño puede ostentarla.
 
@@ -419,7 +419,7 @@ P: Según el artículo 178.1 de la Ley 14/2014, de Navegación Marítima, ¿qué
 + Las de un encargado del Registro Civil
 - Las de un notario, sin limitación alguna
 - Las de un juez de paz del puerto de matrícula
-- Ninguna, debe esperar al primer puerto
+- Ninguna, debe esperar a llegar al primer puerto
 E: Art. 178.1 LNM: el capitán ejerce a bordo los deberes y facultades de un encargado del Registro Civil; las actas se extienden en el Diario de Navegación (art. 178.2).
 
 P: De acuerdo con el artículo 182.2 de la Ley 14/2014, de Navegación Marítima, ¿cuándo debe el capitán asumir directamente el gobierno del buque?

@@ -33,7 +33,7 @@ E: Art. III.c) STCW.
 
 P: Según se establece en el Convenio STCW 1978, en su forma enmendada, ¿cuál de las siguientes afirmaciones es FALSA?
 + Todos los aspirantes a un título deberán haber cumplido 18 años
-- Está estructurado en articulado, anexo y Código de Formación
+- Está estructurado en articulado, anexo y Código de Formación (STCW)
 - No se aplica a la gente de mar de los buques de pesca de las Partes
 - Su Código consta de una parte A obligatoria y una parte B de orientación
 E: Regla I/9.4: la edad mínima general es de 16 años; algunos títulos exigen 18 (pregunta de 2018).
@@ -133,7 +133,7 @@ P: De acuerdo con el artículo XV del Convenio STCW 1978, ¿cuándo puede una Pa
 + Transcurridos cinco años desde su entrada en vigor para esa Parte
 - En cualquier momento, con efectos inmediatos desde la notificación
 - Solo tras diez años y con el acuerdo del Comité de Seguridad Marítima
-- Transcurrido un año, siempre que lo apruebe la Asamblea de la OMI
+- Transcurrido un año, siempre que lo apruebe previamente la Asamblea de la OMI
 E: Art. XV: surte efecto doce meses después de la recepción de la notificación por el Secretario General.
 
 P: De acuerdo con el artículo XVII del Convenio STCW 1978, ¿en qué idiomas son igualmente auténticos los textos del Convenio?
@@ -161,7 +161,7 @@ P: De acuerdo con la regla I/1 del anexo del Convenio STCW, ¿qué es un «certi
 + Un título distinto del de competencia que acredita formación, competencias o embarco
 - El título que faculta a capitanes y oficiales para el cargo del nivel de responsabilidad
 - El documento médico que acredita la aptitud física del marino para el servicio a bordo
-- El refrendo que expide un Estado para reconocer un título expedido por otra Parte
+- El refrendo que expide un Estado para reconocer un título expedido por otra Parte del Convenio
 E: Regla I/1.1.31. El título de competencia es el de capitanes, oficiales y radiooperadores del SMSSM (I/1.1.30).
 
 P: De acuerdo con la regla I/2 del anexo del Convenio STCW, tras verificarse la autenticidad y validez de las pruebas documentales, los títulos de competencia serán expedidos por:
@@ -224,7 +224,7 @@ P: De acuerdo con la regla I/9 del anexo del Convenio STCW, ¿cuál es el period
 + Dos años, o un año si el marino es menor de 18 años
 - Cinco años, o dos años si el marino es mayor de 50 años
 - Un año para todos los marinos, sin excepción por la edad
-- Tres años, o dieciocho meses si es menor de 18 años
+- Tres años, o dieciocho meses si el marino es menor de 18 años
 E: Regla I/9.5 STCW.
 
 P: De acuerdo con la regla I/9 del anexo del Convenio STCW, si el certificado médico caduca durante una travesía:
@@ -404,7 +404,7 @@ E: Regla VII/3.3.1: tampoco para rebajar el nivel profesional ni asignar a un so
 
 P: De acuerdo con la regla VIII/1 del anexo del Convenio STCW, ¿con qué finalidad establece cada Administración periodos de descanso para el personal de guardia?
 + Prevenir la fatiga
-- Reducir los costes
+- Reducir los costes de explotación
 - Fomentar la formación
 - Facilitar los relevos
 E: Regla VIII/1.1: también se adoptan medidas contra el uso indebido de drogas y alcohol (VIII/1.2).

@@ -22,7 +22,7 @@ P: De acuerdo con el artículo 267.1 del TRLPEMM, ¿conforme a qué ordenamiento
 + Conforme al ordenamiento jurídico privado, con las excepciones que prevé la ley
 - Conforme al Derecho administrativo en todas sus actuaciones, sin excepción
 - Conforme al Derecho mercantil, al tratarse de una sociedad anónima estatal
-- Conforme al Derecho laboral, salvo en materia presupuestaria y de contratación
+- Conforme al Derecho laboral, salvo en materia presupuestaria y de contratación pública
 E: Art. 267.1 TRLPEMM: excepto en la formación de la voluntad de sus órganos, el ejercicio de potestades administrativas y lo regulado en su normativa específica y presupuestaria.
 
 P: De acuerdo con el artículo 267.1 del TRLPEMM, ¿en qué ámbito NO se rige SASEMAR por el ordenamiento jurídico privado?
@@ -36,7 +36,7 @@ P: De acuerdo con el artículo 267.2 del TRLPEMM, ¿quién aprueba el plan anual
 + El Ministro del Departamento al que está adscrita
 - El Consejo de Administración de la Sociedad
 - El Director de la Sociedad de Salvamento
-- El Consejo de Ministros a propuesta del Ministro
+- El Consejo de Ministros, a propuesta del Ministro del ramo
 E: Art. 267.2.a) TRLPEMM. El Consejo de Administración lo propone (art. 270.2.f) y el Director lo presenta (art. 272.2.c).
 
 P: De acuerdo con el artículo 267.2 del TRLPEMM, ¿qué facultades ejerce en todo caso el Ministro respecto de SASEMAR?
@@ -90,7 +90,7 @@ E: Art. 268.4, párrafo segundo, TRLPEMM: cubre los gastos de la Sociedad y de t
 
 P: De acuerdo con el artículo 269 del TRLPEMM, ¿cuáles son los órganos de gobierno de la Sociedad de Salvamento y Seguridad Marítima?
 + El Consejo de Administración y el Presidente
-- El Consejo de Administración y el Director
+- El Consejo de Administración y el Director General
 - El Consejo Rector, el Presidente y el Director
 - El Presidente y la Comisión Nacional de Salvamento
 E: Art. 269.1 TRLPEMM.
@@ -99,7 +99,7 @@ P: De acuerdo con el artículo 269 del TRLPEMM, ¿qué órgano de SASEMAR tiene 
 + El Director de la Sociedad
 - El Presidente de la Sociedad
 - El Consejo de Administración
-- El Secretario del Consejo
+- El Secretario del Consejo de Administración
 E: Art. 269.2 TRLPEMM.
 
 P: De acuerdo con el artículo 270.1 del TRLPEMM, ¿cuántos miembros designados por el Ministro forman parte del Consejo de Administración de SASEMAR, además del Presidente y del Director?
@@ -125,7 +125,7 @@ E: Art. 270.2.d) TRLPEMM, sin perjuicio de la normativa laboral y presupuestaria
 
 P: De acuerdo con el artículo 270.2 del TRLPEMM, ¿qué hace el Consejo de Administración de SASEMAR con el plan anual de objetivos?
 + Lo propone para su aprobación por el titular del Departamento
-- Lo aprueba definitivamente y lo comunica al Ministro del ramo
+- Lo aprueba definitivamente y lo comunica al Ministro del ramo correspondiente
 - Lo informa y lo eleva al Consejo de Ministros para su aprobación
 - Lo ejecuta una vez aprobado por la Comisión Nacional de Salvamento
 E: Art. 270.2.f) TRLPEMM.
@@ -148,7 +148,7 @@ P: De acuerdo con el artículo 270.2 del TRLPEMM, ¿qué hace el Consejo de Admi
 + Los aprueba y los eleva al titular del Departamento
 - Los informa y los remite al Director para su aprobación
 - Los aprueba definitivamente sin intervención ministerial
-- Los propone al Presidente para que este los apruebe
+- Los propone al Presidente para que este los apruebe definitivamente
 E: Art. 270.2.e) TRLPEMM: junto con el programa de actuación, inversiones y financiación.
 
 P: De acuerdo con el artículo 270.2 del TRLPEMM, ¿qué corresponde al Consejo de Administración respecto de la participación de SASEMAR en sociedades mercantiles?
@@ -182,13 +182,13 @@ E: Art. 271.2.b) TRLPEMM.
 P: De acuerdo con el artículo 271.2 del TRLPEMM, ¿qué representación ostenta el Presidente de SASEMAR?
 + La representación permanente de la Sociedad y de su Consejo de Administración
 - La representación de la Sociedad solo ante los tribunales, en juicio y fuera de él
-- La representación del Ministerio ante la Organización Marítima Internacional
+- La representación del Ministerio ante la Organización Marítima Internacional en Londres
 - La representación de los trabajadores de la Sociedad ante el Consejo de Administración
 E: Art. 271.2.a) TRLPEMM, sin perjuicio de las facultades de apoderamiento del Consejo.
 
 P: De acuerdo con el artículo 271.3 del TRLPEMM, ¿en quién puede delegar funciones el Presidente de SASEMAR?
 + En los Consejeros y en el Director de la Sociedad
-- Solo en el Director de la Sociedad de Salvamento
+- Solo en el Director de la Sociedad de Salvamento Marítimo
 - En los Capitanes Marítimos de cada zona costera
 - En el Secretario del Consejo de Administración
 E: Art. 271.3 TRLPEMM.
@@ -209,7 +209,7 @@ E: Art. 272.2.a) TRLPEMM.
 
 P: De acuerdo con el artículo 272.2 del TRLPEMM, ¿cómo dirige y controla el Director de SASEMAR los servicios marítimos encomendados por la Administración marítima?
 + Bajo la dirección e instrucciones de la Administración marítima, a la que presta apoyo técnico
-- Con plena autonomía técnica, informando a la Administración una vez finalizados los servicios
+- Con plena autonomía técnica, informando a la Administración una vez finalizados todos los servicios
 - Bajo la dirección del Consejo de Administración, que fija las instrucciones de cada operación
 - Bajo la dirección de la Comunidad Autónoma en cuyas aguas se presten los servicios marítimos
 E: Art. 272.2.b) TRLPEMM.
@@ -253,12 +253,12 @@ P: De acuerdo con el artículo 274.3 del TRLPEMM, si SASEMAR recibe subvenciones
 + El Ministro de Hacienda
 - El Consejo de Administración
 - El Ministro de Transportes
-- El Consejo de Ministros
+- El Consejo de Ministros en pleno
 E: Art. 274.3.a) TRLPEMM: por encima del 5 %, el Gobierno.
 
 P: De acuerdo con el artículo 274 del TRLPEMM, ¿cuándo comienza el ejercicio social de la Sociedad de Salvamento y Seguridad Marítima?
 + El 1 de enero de cada año
-- El 1 de julio de cada año
+- El 1 de julio de cada año natural
 - El 1 de octubre de cada año
 - En la fecha que fije el Consejo
 E: Art. 274.4 TRLPEMM: se computa por periodos anuales.
@@ -281,7 +281,7 @@ P: De acuerdo con el artículo 275.2 del TRLPEMM, ¿qué medios cedidos por la D
 + Los medios materiales cedidos a la Cruz Roja
 - Los faros cedidos a las Autoridades Portuarias
 - Los remolcadores cedidos a la Armada Española
-- Los helicópteros cedidos a la Guardia Civil
+- Los helicópteros cedidos al Servicio Marítimo de la Guardia Civil
 E: Art. 275.2, párrafo segundo, TRLPEMM, con los correspondientes recursos presupuestarios.
 
 P: De acuerdo con el artículo 275.3 del TRLPEMM, ¿qué ingresos derivados de una tasa financian a SASEMAR?
@@ -307,7 +307,7 @@ E: Art. 276 TRLPEMM.
 
 P: De acuerdo con el artículo 277 del TRLPEMM, ¿qué órganos ejercen el control de las actividades económicas y financieras de SASEMAR?
 + La Intervención General de la Administración del Estado y el Tribunal de Cuentas
-- La Dirección General de la Marina Mercante y la Comisión Nacional de Salvamento
+- La Dirección General de la Marina Mercante y la Comisión Nacional de Salvamento Marítimo
 - El Consejo de Administración y una auditoría privada contratada por la Sociedad
 - El Ministerio de Hacienda y la Agencia Estatal de Administración Tributaria
 E: Art. 277.2 TRLPEMM, conforme al art. 140 de la Ley General Presupuestaria.
@@ -336,7 +336,7 @@ E: RD 175/2026, preámbulo y anexo A). El art. 17 se refiere a la seguridad púb
 P: De acuerdo con el Real Decreto 175/2026, ¿en el marco de qué convenio internacional se traspasan las funciones de salvamento marítimo al País Vasco?
 + El Convenio Internacional sobre Búsqueda y Salvamento Marítimos de 1979 (SAR)
 - El Convenio Internacional para la Seguridad de la Vida Humana en el Mar (SOLAS)
-- El Convenio Internacional sobre Salvamento Marítimo de 1989, hecho en Londres
+- El Convenio Internacional sobre Salvamento Marítimo de 1989, hecho en Londres el 28 de abril
 - El Convenio OPRC de 1990 sobre cooperación ante la contaminación por hidrocarburos
 E: RD 175/2026, anexo B).
 

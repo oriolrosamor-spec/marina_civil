@@ -68,7 +68,7 @@ E: Art. 4.1.f) y g), sin contar la tripulación.
 
 P: Según el artículo 4.2 del Real Decreto 1027/1989, los buques importados con abanderamiento provisional se registran:
 + En la lista especial complementaria de la lista que les corresponda.
-- En la Lista Novena hasta que obtengan su abanderamiento definitivo.
+- En la Lista Novena hasta que obtengan su abanderamiento definitivo en España.
 - En la lista que corresponda a su actividad, sin ninguna anotación especial.
 - En el Registro Central de la Dirección General, nunca en los distritos.
 E: Art. 4.2.
@@ -133,7 +133,7 @@ P: Según el artículo 10.3 del Real Decreto 1027/1989, en la sección tercera d
 + Los organismos públicos que sean propietarios o exploten buques o embarcaciones de la lista octava.
 - Las personas que sean propietarias o exploten buques de las listas tercera y cuarta de menos de 9 metros.
 - Las personas físicas propietarias de embarcaciones de recreo de la lista séptima de cualquier eslora.
-- Las empresas extranjeras que exploten buques españoles en régimen de arrendamiento a casco desnudo.
+- Las empresas extranjeras que exploten buques españoles en régimen de arrendamiento a casco desnudo temporal.
 E: Art. 10.3.
 
 P: De acuerdo con el artículo 11 del Real Decreto 1027/1989, las obligaciones de inscripción en el Registro de Empresas Marítimas deben cumplirse en el plazo de:
@@ -258,7 +258,7 @@ E: Art. 34.5 (preguntado en 2020).
 P: De acuerdo con el artículo 34 del Real Decreto 1027/1989, la solicitud de autorización para iniciar la construcción de un buque la presentan:
 + El astillero constructor y el titular contratante.
 - El titular contratante y la sociedad de clasificación.
-- El astillero constructor y el Registro Mercantil.
+- El astillero constructor y el Registro Mercantil provincial.
 - La sociedad de clasificación y la Capitanía Marítima.
 E: Art. 34.2. Con ella se inicia el expediente de abanderamiento.
 
@@ -285,7 +285,7 @@ E: Art. 38.
 
 P: Según el artículo 40 del Real Decreto 1027/1989, la solicitud de pruebas oficiales se dirige al Jefe provincial, y no a la Dirección General, cuando se trate de:
 + Buques de TRB inferior a 500 o buques de madera de cualquier tonelaje.
-- Buques de TRB inferior a 100 o buques de pesca de cualquier tonelaje.
+- Buques de TRB inferior a 100 o buques de pesca de cualquier tonelaje y eslora.
 - Buques de eslora inferior a 24 metros o buques de recreo de cualquier tipo.
 - Buques de TRB inferior a 1.000 o buques de construcción en serie de cualquier tipo.
 E: Art. 40.
@@ -299,7 +299,7 @@ E: Art. 42. Ambas comprobaciones pueden hacerse conjuntamente si hay acuerdo ent
 
 P: Según el artículo 45 del Real Decreto 1027/1989, la inscripción provisional de un buque tiene validez por:
 + Tres meses sucesivos, por campaña pesquera o por viaje redondo, según los casos.
-- Seis meses sucesivos, por campaña pesquera o por año natural, según los casos.
+- Seis meses sucesivos, por campaña pesquera completa o por año natural, según los casos.
 - Un mes, prorrogable una sola vez por otro mes a solicitud del astillero constructor.
 - Un año, o hasta que el buque se inscriba en el Registro Mercantil, si esto ocurre antes.
 E: Art. 45. La Dirección General puede prorrogarla por causa justificada (art. 47).
@@ -369,7 +369,7 @@ E: Art. 61. Resuelve el Jefe provincial, que lo comunica a la Dirección General
 
 P: Conforme al artículo 63 del Real Decreto 1027/1989, se requiere informe previo de otro organismo de la Administración en el caso de:
 + Baja de un buque de la lista tercera.
-- Baja de un buque de la lista segunda.
+- Baja definitiva de un buque de la lista segunda.
 - Cambio de nombre de un buque de la lista quinta.
 - Inscripción de un buque de la lista séptima.
 E: Art. 63 (preguntado en 2021): informe previo del Ministerio de Agricultura, Pesca y Alimentación para el cambio de lista, la inscripción y la baja de los pesqueros.
