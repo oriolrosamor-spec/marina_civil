@@ -430,5 +430,10 @@
   {"titulo": "Resolución A.862(20) de la OMI: Código BLU (en inglés)", "boe": "OMI A 20/Res.862", "alcance": "Resolución, secciones 1 a 6 y apéndices 1 a 5", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.862%2820%29.pdf"},
   {"titulo": "Resolución MSC.238(82): enmiendas al Código BLU (en inglés)", "boe": "OMI MSC.238(82)", "alcance": "Extensión al grano; prevalece el Código de Grano (efecto 1-1-2007)", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.238%2882%29.pdf"},
   {"titulo": "Resolución MSC.304(87): enmiendas al Código BLU (en inglés)", "boe": "OMI MSC.304(87)", "alcance": "Adaptación al Código IMSBC y definición de BCSN (efecto 1-1-2011)", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.304%2887%29.pdf"}
+ ],
+ "E068": [
+  {"titulo": "Instrumento de Ratificación de la Constitución y Convenio de la UIT (Ginebra, 1992)", "boe": "BOE-A-1996-12149", "alcance": "Constitución arts. 1–16 y 40–48 y Anexo (definiciones); Convenio art. 12 (Oficina de Radiocomunicaciones)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-12149"},
+  {"titulo": "Reglamento de Radiocomunicaciones (Ginebra, 1979), publicación en el BOE", "boe": "BOE-A-1987-11975", "alcance": "Art. 1 (definiciones de servicios, estaciones e interferencias) y art. 2 (nomenclatura de bandas)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-11975"},
+  {"titulo": "Orden TDF/732/2026, Cuadro Nacional de Atribución de Frecuencias (CNAF)", "boe": "BOE-A-2026-15661", "alcance": "Definiciones de servicios del RR, art. 5 (regiones, servicios primarios y secundarios) y notas marítimas (CMR-23)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-15661"}
  ]
 }
