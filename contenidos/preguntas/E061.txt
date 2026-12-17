@@ -1,0 +1,361 @@
+# E061 · Reglamento de buques y embarcaciones históricos y sus reproducciones singulares (Real Decreto 784/2021)
+# Fuentes: Real Decreto 784/2021, de 7 de septiembre, y Reglamento que aprueba, texto consolidado (BOE-A-2021-16031).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: puesta en seco de un buque histórico de madera (2024) y concepto de barco de época del art. 4 (2026).
+
+P: El Real Decreto 784/2021, por el que se aprueba el Reglamento de buques y embarcaciones históricos y sus reproducciones singulares, desarrolla la habilitación contenida en:
++ La disposición adicional octava de la Ley 14/2014, de Navegación Marítima.
+- El artículo 263 del TRLPEMM, sobre el Registro de Buques y Empresas Navieras.
+- La Ley 16/1985, del Patrimonio Histórico Español, en su título IV.
+- La disposición final primera de la Ley 45/2015, de Voluntariado.
+E: La DA 8.ª de la Ley 14/2014 habilitó al Gobierno para prever un registro especial de buques históricos y un régimen simplificado de certificación e inspección.
+
+P: Según su disposición final segunda, el Real Decreto 784/2021, sobre buques y embarcaciones históricos, entró en vigor el:
++ 1 de noviembre de 2021.
+- 7 de septiembre de 2021.
+- 1 de enero de 2022.
+- 1 de noviembre de 2022.
+E: Disposición final segunda: entrada en vigor el 1-11-2021. El RD se firmó el 7-9-2021.
+
+P: Según la disposición transitoria primera del RD 784/2021, hasta que se modifique el Reglamento sobre despacho de buques, los buques históricos con tripulación profesional se sujetarán al régimen de:
++ Despacho por tiempo.
+- Despacho por viaje.
+- Exención de despacho.
+- Despacho por zona.
+E: DT primera: despacho por tiempo, con un periodo de validez que se corresponde con el de los certificados obligatorios del buque.
+
+P: Según el art. 1 del Reglamento aprobado por el RD 784/2021, su objeto es adoptar medidas de protección y apoyo a la conservación de los buques históricos mediante la regulación de su registro, su documentación y:
++ Un régimen simplificado de certificación e inspección.
+- Un régimen de subvenciones directas a sus propietarios.
+- Un régimen especial de titulaciones para sus tripulantes.
+- Un régimen sancionador específico para su protección.
+E: Art. 1: regulación de su registro, su documentación y el establecimiento de un régimen simplificado de certificación e inspección.
+
+P: Según el art. 3 del Reglamento del RD 784/2021, un buque tiene valor histórico por su pertenencia al patrimonio histórico español cuando:
++ Está en el Inventario General de Bienes Muebles o es de interés cultural.
+- Tiene más de cincuenta años y su casco conserva toda la estructura original.
+- Ha sido propiedad de la Armada o de otro organismo público durante más de veinte años.
+- Está inscrito en la lista séptima del Registro de Buques durante más de diez años.
+E: Art. 3.a): pertenencia al patrimonio histórico español, determinada por su inclusión en el Inventario General de Bienes Muebles del Patrimonio Histórico Español o por haber sido declarado de interés cultural.
+
+P: Según el art. 3 del Reglamento del RD 784/2021, puede concurrir en un barco clásico, de época o tradicional singular, para tener valor histórico, la circunstancia de:
++ Haber intervenido en algún acontecimiento de trascendencia histórica.
+- Haber sido construido en un astillero de la Unión Europea en el siglo XX.
+- Tener una eslora superior a 24 metros y el casco construido en madera.
+- Estar asegurado en una mutua especializada en los buques tradicionales.
+E: Art. 3.b).4.º: por haber pertenecido o estar relacionado con alguna autoridad relevante o por haber intervenido en algún acontecimiento de trascendencia histórica.
+
+P: Según el art. 4 del Reglamento del RD 784/2021, se entiende por barco clásico aquel propulsado a vela o motor, destinado a la náutica de recreo y construido en madera o materiales metálicos:
++ Con anterioridad al año 1975.
+- Con anterioridad al año 1949.
+- Con anterioridad al año 1965.
+- Con anterioridad al año 1985.
+E: Art. 4.1: barco clásico, de recreo, construido en madera o materiales metálicos antes de 1975; también las réplicas posteriores según planos y materiales de esa época.
+
+P: Según el art. 4 del Reglamento del RD 784/2021, quedan excluidos de la consideración de barco clásico:
++ Los construidos en serie.
+- Los propulsados a motor.
+- Los de casco metálico.
+- Las réplicas posteriores.
+E: Art. 4.1: se consideran barcos clásicos las réplicas posteriores basadas en planos y materiales anteriores a 1975; se excluyen aquellos construidos en serie.
+
+P: Según el artículo 4 del Reglamento de buques y embarcaciones históricos (RD 784/2021), se entiende por barco de época aquel:
++ Construido en madera o metal y botado antes del 31-12-1949.
+- Construido en madera y botado antes del 31 de diciembre de 1975.
+- Construido en madera o metal y botado con anterioridad a 1975.
+- Construido en madera y botado antes del 31 de diciembre de 1955.
+E: Art. 4.2: barco de época, el construido en madera o metal y botado antes del 31 de diciembre de 1949 (pregunta de 2026).
+
+P: Según el art. 4 del Reglamento del RD 784/2021, el barco tradicional singular es aquel con una significación cultural especial en la historia marinera de España, construido:
++ Antes de 1975.
+- Antes de 1949.
+- Antes de 1900.
+- Antes de 1960.
+E: Art. 4.3: significación cultural especial, construido con anterioridad a 1975; deriva de que el barco suponga una manifestación de habilidades marineras y técnicas de construcción tradicionales.
+
+P: Según el art. 5 del Reglamento del RD 784/2021, la reproducción singular cuya finalidad principal es mostrar la forma en que operaba el original, con las mínimas adaptaciones necesarias, es la reproducción:
++ Operacional.
+- Tipo.
+- Digital.
+- Funcional.
+E: Art. 5.1: reproducción singular tipo (reproduce las características conocidas de un buque o tipo de buque) y reproducción singular operacional (muestra cómo operaba el original).
+
+P: Según el art. 5 del Reglamento del RD 784/2021, las reproducciones singulares de buques históricos desarrolladas por medios electrónicos o en soporte digital se regularán por:
++ La legislación en materia de propiedad intelectual.
+- El propio Reglamento de buques y embarcaciones históricos.
+- La Ley 16/1985, del Patrimonio Histórico Español.
+- La normativa de inscripción en el Registro de Bienes Muebles.
+E: Art. 5.3: las reproducciones desarrolladas por medios electrónicos o en soporte digital se regulan por la legislación de propiedad intelectual.
+
+P: Según el art. 6 del Reglamento del RD 784/2021, el Registro de buques y embarcaciones históricos y sus reproducciones singulares:
++ Se integra en el Registro de Buques y Empresas Navieras y depende de la DGMM.
+- Se integra en el Registro de Bienes Muebles y depende del Ministerio de Justicia.
+- Depende del Ministerio de Cultura y se integra en el Inventario General de Bienes.
+- Es un registro autonómico gestionado por las comunidades autónomas costeras.
+E: Art. 6.2: se integra en el Registro de Buques y Empresas Navieras y depende de la Dirección General de la Marina Mercante; es público y se constituye como base de datos informatizada.
+
+P: Según el art. 6 del Reglamento del RD 784/2021, la gestión del Registro de buques y embarcaciones históricos corresponde a:
++ La Subdirección General de Seguridad, Contaminación e Inspección de la DGMM.
+- La Subdirección General de Normativa y Cooperación Internacional de la DGMM.
+- La Capitanía Marítima del puerto de matrícula de cada buque histórico.
+- El Registro de Bienes Muebles de la provincia donde atraca el buque.
+E: Art. 6.3: la gestión corresponde a la Subdirección General de Seguridad, Contaminación e Inspección, responsable del Registro a efectos de protección de datos.
+
+P: Según el art. 7 del Reglamento del RD 784/2021, la solicitud de inscripción en el Registro de buques históricos podrá promoverla:
++ El propietario, el naviero o el armador.
+- Solo el propietario inscrito del buque histórico.
+- Cualquier asociación náutica o cultural.
+- El museo naval de la provincia de atraque.
+E: Art. 7.1: el propietario, el naviero o el armador, con formulario normalizado y a través de la sede electrónica del Ministerio.
+
+P: Según el art. 7 del Reglamento del RD 784/2021, en la solicitud se hará constar si es original, al menos, el siguiente porcentaje de la estructura del casco:
++ El 70 %.
+- El 50 %.
+- El 80 %.
+- El 90 %.
+E: Art. 7.2.f): estado de conservación, indicando si al menos el 70 % de la estructura del casco es original; si es inferior, se acredita la relevancia histórica (arts. 3 y 4).
+
+P: Según el art. 7 del Reglamento del RD 784/2021, los buques y embarcaciones que pertenezcan al patrimonio histórico español se inscribirán en el Registro:
++ De manera automática, una vez acreditado y aportada la información.
+- Tras un informe favorable del Ministerio de Cultura en seis meses.
+- Previa inspección del casco en seco por una organización reconocida.
+- Solo si conservan al menos el 70 % de la estructura original del casco.
+E: Art. 7.3: inscripción automática, acreditada esa circunstancia y aportada la información del apartado 2.
+
+P: Según el art. 7 del Reglamento del RD 784/2021, para inscribir una reproducción singular habrá que acreditar:
++ Su fidelidad al original y la investigación rigurosa del proyecto.
+- Que se construyó en un astillero español con madera autóctona.
+- Que el buque original sigue inscrito en el Registro de históricos.
+- Que se construyó antes de 1975 con técnicas artesanas tradicionales.
+E: Art. 7.4: grado de fidelidad al buque histórico que duplican y que el proyecto ha sido objeto de una investigación y análisis riguroso.
+
+P: Según el art. 8 del Reglamento del RD 784/2021, el plazo máximo para resolver y notificar la inscripción en el Registro de buques históricos es de:
++ Tres meses.
+- Seis meses.
+- Un mes.
+- Veinte días.
+E: Art. 8.1: tres meses desde la entrada de la solicitud en la DGMM o en la Capitanía o Distrito Marítimo. Para las solicitudes presentadas hasta el 1-11-2022 el plazo fue de 6 meses (DT segunda).
+
+P: Según el art. 8 del Reglamento del RD 784/2021, la inscripción en el Registro de una embarcación histórica de eslora (L) inferior a 24 m corresponde resolverla:
++ Al Distrito Marítimo o, en su defecto, a la Capitanía.
+- Al Director General de la Marina Mercante en persona.
+- Al Ministerio de Cultura y Deporte o al órgano autonómico.
+- A la Subdirección General gestora del Registro.
+E: Art. 8.1.b): Distrito Marítimo o, en su defecto, Capitanía Marítima si L < 24 m; si L ≥ 24 m, el órgano gestor del Registro (art. 8.1.a).
+
+P: Según el art. 8 del Reglamento del RD 784/2021, si transcurre el plazo máximo sin resolución expresa sobre la inscripción en el Registro, la solicitud se entenderá:
++ Estimada por silencio administrativo.
+- Desestimada por silencio administrativo.
+- Caducada, con archivo del expediente.
+- Remitida al Ministerio de Cultura.
+E: Art. 8.2: silencio positivo; contra la resolución que acuerde o deniegue la inscripción cabe recurso de alzada ante el Director General de la Marina Mercante.
+
+P: Según el art. 8 del Reglamento del RD 784/2021, la inscripción en el Registro de buques y embarcaciones históricos supondrá:
++ El abanderamiento en España y el régimen de certificación del reglamento.
+- La declaración automática del buque como bien de interés cultural.
+- La exención de cualquier inspección de la Administración marítima.
+- La inscripción en la lista sexta del Registro de Buques y Empresas Navieras.
+E: Art. 8.3: la inscripción supone el abanderamiento en España y la aplicación del régimen de certificación e inspección del reglamento.
+
+P: Según el art. 9 del Reglamento del RD 784/2021, el inspector que verifique el carácter histórico de un buque enviará su informe en un plazo máximo de:
++ 20 días.
+- 10 días.
+- 30 días.
+- 3 meses.
+E: Art. 9.1: informe en 20 días como máximo; si es satisfactorio, la inscripción se practica en un plazo máximo de veinte días desde el fin de la inspección.
+
+P: Según el art. 9 del Reglamento del RD 784/2021, cuando surjan dudas sobre el carácter histórico de un buque, se abrirá un periodo de prueba en el que podrá pedirse el criterio de:
++ Un especialista de los museos navales y marítimos españoles.
+- Una sociedad de clasificación miembro de la IACS.
+- La Real Academia de la Historia, mediante dictamen vinculante.
+- La Comisión Nacional de Buques Tradicionales de la UE.
+E: Art. 9.2: periodo de prueba (art. 77.2 de la Ley 39/2015); se podrá solicitar, entre otros, el criterio de un especialista de cualquiera de los museos navales y marítimos españoles.
+
+P: Según el art. 10 del Reglamento del RD 784/2021, la inscripción de un buque pesquero en el Registro de buques históricos implicará:
++ Su baja automática en el Censo de la Flota Pesquera Operativa.
+- Su inscripción simultánea en el Censo de la Flota Pesquera.
+- La obligación de mantener la licencia de pesca durante cinco años.
+- El reintegro de las ayudas públicas recibidas para su desguace.
+E: Art. 10: baja automática en el Censo de la Flota Pesquera Operativa, con los mismos efectos y beneficios que el desguace.
+
+P: Según el art. 11 del Reglamento del RD 784/2021, la información del Registro de buques históricos es pública, salvo:
++ Los documentos aportados para la inscripción, sin autorización de sus titulares.
+- Los datos técnicos del buque, que solo puede consultar la Administración marítima.
+- Los datos de la tripulación profesional, que son reservados por protección de datos.
+- El historial de inspecciones, que solo es accesible a las organizaciones reconocidas.
+E: Art. 11: es pública, a excepción de los documentos aportados para la inscripción, cuyo acceso requiere autorización expresa de sus titulares registrales.
+
+P: Según el art. 12 del Reglamento del RD 784/2021, es causa de baja en el Registro de buques históricos:
++ El cambio de pabellón.
+- El cambio de propietario.
+- El cambio de puerto base.
+- La venta a un extranjero residente.
+E: Art. 12.1: cambio de pabellón, pérdida total por accidente, inscripción en otro registro incompatible, solicitud del titular o de oficio previa audiencia.
+
+P: Según el art. 12 del Reglamento del RD 784/2021, si el procedimiento de baja en el Registro iniciado a solicitud del titular no se resuelve en plazo, la solicitud se entenderá:
++ Denegada.
+- Estimada.
+- Caducada.
+- Archivada.
+E: Art. 12.3: se entenderá denegada al transcurrir el plazo máximo (tres meses, art. 12.2) sin resolución expresa notificada.
+
+P: Según el art. 13 del Reglamento del RD 784/2021, la Dirección General de la Marina Mercante promoverá la colaboración con los museos navales y marítimos españoles para, entre otros fines:
++ Hacer consultas sobre el carácter histórico de un buque.
+- Expedir los certificados de cumplimiento de los buques históricos.
+- Gestionar la Sección de Buques del Registro de Bienes Muebles.
+- Fijar las tasas portuarias aplicables a los buques históricos.
+E: Art. 13.1: criterios de inscripción según estándares internacionales, consultas sobre el carácter histórico y difusión y conservación del patrimonio naval; también con asociaciones (art. 13.2).
+
+P: Según el art. 14 del Reglamento del RD 784/2021, los buques históricos deberán contar con patente de navegación cuando tengan un arqueo bruto (GT) igual o superior a:
++ 20.
+- 50.
+- 100.
+- 10.
+E: Art. 14.1.a): patente de navegación con 20 GT o más; rol de despacho y dotación si tienen tripulación profesional; y acreditación de seguros o garantías financieras.
+
+P: Según el art. 14 del Reglamento del RD 784/2021, el documento que deben tener en todo caso los buques y embarcaciones históricos y sus reproducciones singulares es:
++ El certificado de cumplimiento.
+- La patente de navegación.
+- El rol de despacho y dotación.
+- El certificado de navegabilidad.
+E: Art. 14.2: certificado de cumplimiento, aprobado por la Administración marítima, con las medidas de seguridad, operacionales y anticontaminantes exigibles según las características y la actividad del buque.
+
+P: Según el art. 14 del Reglamento del RD 784/2021, el certificado de cumplimiento de un buque histórico incluirá, entre otros extremos:
++ Las inspecciones a las que se ha de someter el buque.
+- Las titulaciones mínimas de los voluntarios a bordo.
+- Los beneficios fiscales que corresponden al titular.
+- El valor de tasación del buque a efectos de seguro.
+E: Art. 14.2: incluye la determinación de las inspecciones, la declaración de que respeta los requerimientos y los certificados de convenios internacionales aplicables.
+
+P: Según el art. 14 del Reglamento del RD 784/2021, los buques y embarcaciones históricos están sujetos al régimen de despacho simplificado, salvo:
++ Los que no tengan tripulación profesional, que están exentos.
+- Los de eslora superior a 24 m, que se despachan por viaje.
+- Los que naveguen al extranjero, que se despachan por tiempo.
+- Los del patrimonio histórico, que se despachan por Cultura.
+E: Art. 14.3: régimen de despacho simplificado; quedan exentos de esta obligación los buques o embarcaciones históricos que no tengan tripulación profesional.
+
+P: Según el art. 15 del Reglamento del RD 784/2021, el pabellón histórico que pueden usar los buques y embarcaciones históricos está formado por la bandera de España con la corona real y:
++ Un ancla inclinada de color azul marino en el ángulo superior al asta.
+- Un timón de color ocre en el centro de la franja amarilla central.
+- Una rosa de los vientos negra en el ángulo inferior junto al batiente.
+- Dos anclas cruzadas de color rojo sobre el escudo de la franja central.
+E: Art. 15.2: pabellón histórico: la bandera actual (RD 2335/1980) con la corona real en sus colores, a la que se incorpora un ancla inclinada azul marino en el ángulo superior al asta.
+
+P: Según el art. 15 del Reglamento del RD 784/2021, son elementos identificativos de los buques históricos, entre otros:
++ La placa del registro y el gallardete.
+- El escudo del armador y el lema del buque.
+- La bandera del club náutico de su puerto base.
+- El sello del museo naval que lo haya informado.
+E: Art. 15.1: nombre, matrícula, placa del registro, gallardete y número IMO, si lo tuviere; la placa y el gallardete indican la inscripción en el Registro.
+
+P: Según el art. 15 del Reglamento del RD 784/2021, cuando el buque histórico forme parte del Patrimonio Histórico, la posición, fijación y material de sus elementos identificativos los determinará finalmente:
++ El Ministerio de Cultura o el órgano autonómico competente.
+- La Capitanía Marítima del puerto de atraque habitual del buque.
+- La organización reconocida que inspecciona habitualmente el buque.
+- El titular registral, sin ninguna intervención de la Administración.
+E: Art. 15.3: el Ministerio de Cultura y Deporte o, en su caso, el órgano de cada comunidad autónoma a cargo de la protección del patrimonio histórico.
+
+P: Conforme al Reglamento de buques y embarcaciones históricos (RD 784/2021), un buque de madera registrado como histórico debe pasar inspecciones en seco de la obra viva en un plazo máximo de:
++ Tres años.
+- Cinco años.
+- Dos años y medio.
+- Un año.
+E: Art. 16.3: plazo general de cinco años para la puesta en seco; si el casco es de madera, tres años (pregunta de 2024).
+
+P: Según el art. 16 del Reglamento del RD 784/2021, el plazo para poner en seco un buque histórico de casco metálico e inspeccionar su obra viva es de:
++ Cinco años.
+- Tres años.
+- Dos años.
+- Cuatro años.
+E: Art. 16.3: cinco años con carácter general; tres años si el casco es de madera.
+
+P: Según el art. 16 del Reglamento del RD 784/2021, cuando un buque histórico sufra un accidente o avería que ponga en grave peligro la seguridad marítima, podrá fijar un plazo distinto para su puesta en seco:
++ El Director General de la Marina Mercante.
+- El Capitán Marítimo del puerto más próximo.
+- La organización reconocida del buque.
+- El Ministerio de Cultura y Deporte.
+E: Art. 16.3: en tales circunstancias el Director General de la Marina Mercante podrá dictar resolución con un plazo distinto para buques históricos concretos.
+
+P: Según el art. 17 del Reglamento del RD 784/2021, los buques históricos se inspeccionarán conforme a sus certificados de cumplimiento:
++ Sin que se les puedan exigir requisitos adicionales.
+- Con los requisitos adicionales que fije la Capitanía.
+- Y además según el Convenio SOLAS en su integridad.
+- Y con una inspección anual en seco de la obra viva.
+E: Art. 17: control técnico mediante planes y programas individualizados de inspección; se inspeccionan según sus certificados de cumplimiento, sin requisitos adicionales.
+
+P: Según el art. 18 del Reglamento del RD 784/2021, en un buque histórico extranjero, las Capitanías Marítimas pueden comprobar que sus equipos, incluidos los de la cámara de máquinas, cumplen los mínimos requisitos exigidos por:
++ Su ley nacional.
+- La ley española.
+- El Convenio SOLAS.
+- La Directiva 2009/45/CE.
+E: Art. 18.1: certificados en vigor y equipos conformes con los mínimos requisitos de su ley nacional; también puede comprobarse la capacitación de la tripulación (art. 18.3).
+
+P: Según el art. 18 del Reglamento del RD 784/2021, si las deficiencias de un buque histórico extranjero suponen un riesgo claro e inmediato para la seguridad, la salud o el medio ambiente, el servicio de inspección:
++ Prohibirá su salida de puerto hasta que se elimine el riesgo.
+- Ordenará su salida inmediata de las aguas españolas.
+- Impondrá una multa y le permitirá continuar viaje.
+- Retirará su certificado y le dará de baja en su registro.
+E: Art. 18.5: prohibirá la salida de puerto hasta que el riesgo sea eliminado, aplicando los principios del MOU de París, y notificará la detención al Estado de bandera.
+
+P: Según el art. 18 del Reglamento del RD 784/2021, los buques históricos extranjeros de Estados que no sean parte de los convenios o memorandos sobre buques tradicionales de los que España sea parte:
++ No recibirán un trato más favorable que los de los Estados parte.
+- Recibirán un trato más favorable para fomentar su adhesión.
+- No podrán navegar en ningún caso por las aguas españolas.
+- Quedarán exentos de los controles de las Capitanías Marítimas.
+E: Art. 18.2: la DGMM garantizará que no reciban un trato más favorable que el otorgado a los de Estados parte de los convenios o memorandos.
+
+P: Según el art. 19 del Reglamento del RD 784/2021, la realización de actuaciones materiales y la emisión o renovación de certificados de buques históricos podrá autorizarse a:
++ Organizaciones de clasificación de buques reconocidas.
+- Asociaciones de propietarios de buques tradicionales españoles.
+- Museos navales y marítimos de titularidad pública o privada.
+- Clubes náuticos que tengan escuela de vela tradicional.
+E: Art. 19.2: la DGMM autorizará a organizaciones de clasificación reconocidas, en los casos y condiciones previstos con carácter general.
+
+P: Según el art. 20 del Reglamento del RD 784/2021, una obra de mejora que altere los elementos de un buque histórico que forme parte del patrimonio histórico requiere, además de la aprobación de la Administración marítima:
++ La autorización previa de Cultura o del órgano autonómico competente.
+- El informe favorable de la organización reconocida del buque.
+- La conformidad de la asociación de propietarios de barcos clásicos.
+- La aprobación del astillero que construyó el buque histórico.
+E: Art. 20: aprobación y control de la Administración marítima y, si forma parte del patrimonio histórico, autorización previa y control del Ministerio de Cultura y Deporte o del órgano autonómico.
+
+P: Según el art. 22 del Reglamento del RD 784/2021, las actividades que se desarrollan a bordo de los buques históricos, cuando se ajusten a la Ley 45/2015, tendrán la consideración de:
++ Voluntariado cultural.
+- Relación laboral especial.
+- Actividad de formación.
+- Prestación de servicios.
+E: Art. 22: voluntariado cultural, cuando se ajusten a los arts. 3 y 6.1.d) de la Ley 45/2015, de Voluntariado.
+
+P: Según el art. 23 del Reglamento del RD 784/2021, los buques y embarcaciones históricos tendrán bonificaciones en las tasas portuarias y de la Marina Mercante y los beneficios fiscales que:
++ Se establezcan en las leyes.
+- Fije el propio reglamento.
+- Acuerde cada Autoridad Portuaria.
+- Apruebe la DGMM cada año.
+E: Art. 23: los beneficios fiscales que se establezcan en las leyes, por la reserva de ley en materia tributaria (exposición de motivos).
+
+P: Según el art. 24 del Reglamento del RD 784/2021, las inspecciones y auditorías de la Administración marítima en los buques históricos para el control de la seguridad y la contaminación:
++ No conllevarán el pago de ninguna contraprestación.
+- Se pagarán con la tasa general reducida a la mitad.
+- Se pagarán solo si las hace una organización reconocida.
+- Las pagará el Ministerio de Cultura en todos los casos.
+E: Art. 24: las inspecciones y auditorías no conllevarán el pago de ninguna contraprestación.
+
+P: Según el art. 25 del Reglamento del RD 784/2021, el titular de un buque histórico que vaya a salir de España para participar en un evento cultural en otro Estado informará a la Capitanía Marítima del puerto de salida con una antelación mínima de:
++ 15 días.
+- 30 días.
+- 7 días.
+- 48 horas.
+E: Art. 25.2: con al menos 15 días de antelación, indicando el Estado o Estados de destino, el evento o eventos y la fecha prevista de regreso.
+
+P: Según el art. 25 del Reglamento del RD 784/2021, la salida del territorio nacional de los buques históricos que formen parte del Patrimonio Histórico Español estará sometida a:
++ Las condiciones del art. 31 de la Ley 16/1985.
+- La autorización previa de la Capitanía Marítima.
+- Un aval a favor del Ministerio de Cultura.
+- Un despacho especial por viaje de la DGMM.
+E: Art. 25.1: condiciones y limitaciones del art. 31 de la Ley 16/1985, del Patrimonio Histórico Español.
+
+P: Según el art. 21 del Reglamento del RD 784/2021, las transmisiones de buques históricos incluidos en el Inventario General de Bienes Muebles deberán respetar las limitaciones de:
++ La Ley 16/1985, del Patrimonio Histórico Español.
+- La Ley 14/2014, de Navegación Marítima, en su título II.
+- El Código Civil sobre la compraventa de bienes muebles.
+- El TRLPEMM sobre el Registro de Buques y Empresas Navieras.
+E: Art. 21: art. 5 y títulos III y IV de la Ley 16/1985; los registradores de bienes muebles no inscriben la transmisión sin acreditar su cumplimiento.

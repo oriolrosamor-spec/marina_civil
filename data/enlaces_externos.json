@@ -392,5 +392,8 @@
   {"titulo": "Real Decreto 1032/1999, normas de seguridad de los buques pesqueros de eslora igual o superior a 24 metros", "boe": "BOE-A-1999-14521", "alcance": "Artículos 1 a 8 y anexos I a V", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-14521"},
   {"titulo": "Real Decreto 1216/1997, disposiciones mínimas de seguridad y salud en el trabajo a bordo de los buques de pesca", "boe": "BOE-A-1997-17825", "alcance": "Artículos 1 a 8 y anexos I a IV", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-17825"},
   {"titulo": "Reglamento (UE) 2017/1130, por el que se definen las características de los barcos de pesca", "boe": "DOUE-L-2017-81252", "alcance": "Artículos 1 a 9 y anexo I", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-81252"}
+ ],
+ "E061": [
+  {"titulo": "Real Decreto 784/2021, Reglamento de buques y embarcaciones históricos y sus reproducciones singulares", "boe": "BOE-A-2021-16031", "alcance": "Real decreto (disposiciones transitorias y finales) y Reglamento, artículos 1 a 25", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-16031"}
  ]
 }
