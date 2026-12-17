@@ -202,8 +202,8 @@ E: Párrafo 4.1.1.5.3.
 P: De acuerdo con la sección 4.1 del Código IDS, no se aprobará ninguna balsa salvavidas cuya capacidad de transporte sea inferior a:
 + Seis personas.
 - Cuatro personas.
-- Ocho personas como mínimo.
-- Diez personas como mínimo.
+- Ocho personas.
+- Diez personas.
 E: Párrafo 4.1.2.1.
 
 P: Conforme a la sección 4.1 del Código IDS, salvo que se ponga a flote con un dispositivo aprobado o no esté proyectada para ser trasladada de banda, la masa total de la balsa con su envoltura y equipo no excederá de:
@@ -306,9 +306,9 @@ E: Párrafo 4.2.8.1.1. A –30 °C, con las válvulas de alivio funcionando, 1,1
 
 P: De acuerdo con la sección 4.4 del Código IDS, no se aprobará ningún bote salvavidas destinado a llevar más de:
 + 150 personas.
-- 100 personas en total.
-- 200 personas en total.
-- 120 personas en total.
+- 100 personas.
+- 200 personas.
+- 120 personas.
 E: Párrafo 4.4.2.1.
 
 P: Conforme a la sección 4.4 del Código IDS (MSC.272(85)), la capacidad de un bote salvavidas arriado con tiras se calcula con personas de una masa media de:
@@ -544,9 +544,9 @@ E: Párrafo 6.2.2.1.1. Pregunta de los exámenes de 2018 y 2026.
 
 P: Según el apartado 6.2 del Código IDS, el sistema de evacuación marino permitirá trasladar a todas las personas para las que esté proyectado hasta las balsas infladas, desde la señal de abandono, en:
 + 30 minutos en un buque de pasaje y 10 minutos en un buque de carga.
-- 20 minutos en un buque de pasaje y 10 minutos en un buque de carga, en total.
-- 30 minutos en un buque de pasaje y 20 minutos en un buque de carga, en total.
-- 10 minutos en un buque de pasaje y 30 minutos en un buque de carga, en total.
+- 20 minutos en un buque de pasaje y 10 minutos en un buque de carga,.
+- 30 minutos en un buque de pasaje y 20 minutos en un buque de carga,.
+- 10 minutos en un buque de pasaje y 30 minutos en un buque de carga,.
 E: Párrafo 6.2.2.1.2. Pregunta de los exámenes de 2018, 2024 y 2026.
 
 P: De acuerdo con el apartado 6.2 del Código IDS y su corrección de erratas, el sistema de evacuación marino se podrá desplegar desde el buque:

@@ -131,9 +131,9 @@ E: Sección A 7.1.1 del Código de grano.
 
 P: Según la sección A 7.1 del Código de grano (MSC.23(59)), el área neta o residual entre las curvas de brazos escorantes y adrizantes no será inferior, en ninguna condición de carga, a:
 + 0,075 metros radián.
-- 0,055 metros radián como mínimo.
-- 0,090 metros radián como mínimo.
-- 0,030 metros radián como mínimo.
+- 0,055 metros radián.
+- 0,090 metros radián.
+- 0,030 metros radián.
 E: Sección A 7.1.2: hasta la máxima diferencia de ordenadas, 40 grados o el ángulo de inundación, el menor.
 
 P: Según la sección A 7.1 del Código de grano (MSC.23(59)), la altura metacéntrica inicial, corregida por superficies libres de los líquidos de los tanques, no será inferior a:

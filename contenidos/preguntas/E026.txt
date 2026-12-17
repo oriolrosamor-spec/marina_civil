@@ -320,15 +320,15 @@ E: Regla II-1/13.8.3 (preguntado en 2017). La prueba de estabilidad del buque ge
 
 P: Según la regla 13 del capítulo II-1 del SOLAS, las puertas estancas correderas de accionamiento a motor de un buque de pasaje podrán cerrarse simultáneamente desde la consola central de mando del puente, con el buque adrizado, en un tiempo no superior a:
 + 60 s.
-- 90 s como máximo.
-- 40 s como mínimo.
+- 90 s.
+- 40 s.
 - 120 s.
 E: Regla II-1/13.5.1.
 
 P: Conforme a la regla 13 del capítulo II-1 del SOLAS, el mecanismo individual de accionamiento manual de una puerta estanca de un buque de pasaje deberá cerrarla, con el buque adrizado, en un tiempo máximo de:
 + 90 s.
-- 60 s como máximo.
-- 40 s como mínimo.
+- 60 s.
+- 40 s.
 - 180 s.
 E: Regla II-1/13.7.1.4.
 

@@ -47,9 +47,9 @@ E: Principios generales. El personal encargado debe estar debidamente cualificad
 
 P: De acuerdo con el apartado 1.2 del Código ESC (Resolución A.714(17)), un recipiente intermedio para graneles (RIG) es un embalaje portátil rígido, semirrígido o flexible de una capacidad:
 + No superior a 3 m³ (3.000 litros).
-- No superior a 1 m³ (1.000 litros) en total.
-- No inferior a 3 m³ (3.000 litros) en total.
-- No superior a 6 m³ (6.000 litros) en total.
+- No superior a 1 m³ (1.000 litros).
+- No inferior a 3 m³ (3.000 litros).
+- No superior a 6 m³ (6.000 litros).
 E: Apartado 1.2. Está proyectado para la manipulación mecánica y probado frente a los esfuerzos de manipulación y transporte.
 
 P: Según el apartado 1.2 del Código ESC (Resolución A.714(17)), una cisterna portátil es una cisterna no fijada permanentemente a bordo, con una capacidad:

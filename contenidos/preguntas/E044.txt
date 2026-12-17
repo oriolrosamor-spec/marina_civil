@@ -341,9 +341,9 @@ E: Párrafo 14.1. La segunda opción describe los supuestos del certificado prov
 
 P: Según el párrafo 14.1 del Código IGS, el documento provisional de cumplimiento se expedirá por un período máximo de:
 + Doce meses.
-- Seis meses en total.
-- Tres meses en total.
-- Cinco años en total.
+- Seis meses.
+- Tres meses.
+- Cinco años.
 E: Párrafo 14.1.
 
 P: De acuerdo con el párrafo 14.2 del Código IGS, ¿en cuál de los siguientes casos puede expedirse un Certificado provisional de gestión de la seguridad?

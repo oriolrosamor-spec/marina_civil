@@ -82,9 +82,9 @@ E: Regla 29.1.
 
 P: Según la regla II-1/29.3.2 del Convenio SOLAS, navegando a la velocidad máxima de servicio en marcha avante y con su calado máximo en agua salada, el aparato de gobierno principal permitirá el cambio del timón desde 35° a cualquiera de ambas bandas hasta 30° a la banda opuesta en no más de:
 + 28 segundos.
-- 60 segundos como máximo.
-- 30 segundos como máximo.
-- 45 segundos como máximo.
+- 60 segundos.
+- 30 segundos.
+- 45 segundos.
 E: Regla 29.3.2. También debe poder llevar el timón de 35° a una banda a 35° a la otra.
 
 P: De acuerdo con la regla II-1/29.4.2 del Convenio SOLAS, el aparato de gobierno auxiliar permitirá el cambio del timón desde 15° a una banda hasta 15° a la banda opuesta sin que ello lleve más de:
@@ -313,8 +313,8 @@ E: Regla 41.6. Se iluminará automáticamente cuando el alumbrado normal del cam
 
 P: Según la regla II-1/41.4 del Convenio SOLAS, en los buques no regidos por el párrafo 5, las barras colectoras principales estarán subdivididas al menos en dos partes cuando la potencia total de los grupos electrógenos principales exceda de:
 + 3 MW.
-- 1 MW en total.
-- 5 MW en total.
+- 1 MW.
+- 5 MW.
 - 10 MW.
 E: Regla 41.4. En los buques construidos desde el 1-7-1998, la subdivisión se exige cuando la fuente principal sea necesaria para la propulsión (41.5).
 

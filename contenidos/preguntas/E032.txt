@@ -306,9 +306,9 @@ E: Regla 16.3.2.1. A continuación, la desgasificación podrá realizarse al niv
 
 P: De acuerdo con la regla II-2/16.3.2 del Convenio SOLAS, en un buque tanque sin gas inerte, si el vapor inflamable se descarga por orificios de salida situados al menos 2 m por encima de la cubierta de los tanques sin dispositivos parallamas, la velocidad de emanación vertical será de por lo menos:
 + 30 m/s.
-- 10 m/s como mínimo.
-- 20 m/s como mínimo.
-- 40 m/s como mínimo.
+- 10 m/s.
+- 20 m/s.
+- 40 m/s.
 E: Regla 16.3.2.2.2. Con dispositivos adecuados para impedir el paso de las llamas basta una velocidad de 20 m/s (regla 16.3.2.2.3).
 
 P: Conforme a la regla II-2/16.3.2 del Convenio SOLAS, durante la desgasificación de los tanques de carga, cuando la concentración de vapores inflamables en el orificio de salida haya quedado reducida al 30 % del límite inferior de inflamabilidad:
@@ -369,15 +369,15 @@ E: Regla 18.4. También habrá medios de acceso para el personal de lucha contra
 
 P: De acuerdo con la regla II-2/18.5 del Convenio SOLAS, en las inmediaciones de la helicubierta habrá al menos dos extintores de polvo seco con una capacidad total no inferior a:
 + 45 kg.
-- 18 kg en total.
-- 25 kg en total.
-- 90 kg en total.
+- 18 kg.
+- 25 kg.
+- 90 kg.
 E: Regla 18.5.1.1. Además, extintores de anhídrido carbónico con una capacidad total no inferior a 18 kg o su equivalente.
 
 P: Conforme a la tabla 18.1 de la regla II-2/18 del Convenio SOLAS, para un helicóptero de categoría H2 (de 15 m a 24 m exclusive de longitud total), el caudal de descarga de la solución de espuma será de:
 + 500 l/min.
-- 250 l/min como mínimo.
-- 800 l/min como mínimo.
+- 250 l/min.
+- 800 l/min.
 - 1 000 l/min.
 E: Tabla 18.1: H1, 250 l/min; H2, 500 l/min; H3, 800 l/min. El sistema podrá proporcionar ese caudal durante 5 minutos como mínimo.
 

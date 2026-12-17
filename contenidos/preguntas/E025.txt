@@ -173,9 +173,9 @@ E: Regla I/8 a) iii). Puede sustituir a uno de los reconocimientos anuales.
 
 P: De acuerdo con la regla 8 del capítulo I del Convenio SOLAS 74/88, el reconocimiento de renovación de los dispositivos de salvamento y otro equipo de los buques de carga se realizará a intervalos especificados por la Administración que no excedan de:
 + Cinco años.
-- Doce meses en total.
+- Doce meses.
 - Tres años y medio.
-- Diez años en total.
+- Diez años.
 E: Regla I/8 a) ii).
 
 P: Según la regla 10 del capítulo I del Convenio SOLAS 74/88, en los buques de carga, el reconocimiento intermedio de la estructura, las máquinas y el equipo se realizará:
@@ -271,16 +271,16 @@ E: Regla I/13. El certificado lleva una declaración de que se expidió a petici
 
 P: Conforme a la regla 14 del capítulo I del Convenio SOLAS 74/88, el Certificado de seguridad para buque de pasaje se expedirá para un periodo que no exceda de:
 + 12 meses.
-- 24 meses en total.
+- 24 meses.
 - Cinco años.
-- 18 meses en total.
+- 18 meses.
 E: Regla I/14 a).
 
 P: Según la regla 14 del capítulo I del Convenio SOLAS 74/88, los certificados de seguridad de construcción, de equipo y radioeléctrico para buque de carga se expedirán para un periodo especificado por la Administración que no excederá de:
 + Cinco años.
-- Doce meses en total.
+- Doce meses.
 - Tres años y medio.
-- Diez años en total.
+- Diez años.
 E: Regla I/14 a).
 
 P: De acuerdo con la regla 14 del capítulo I del Convenio SOLAS 74/88, cuando el reconocimiento de renovación de un buque de carga se efectúe dentro de los tres meses anteriores a la expiración del certificado existente, el nuevo certificado será válido:

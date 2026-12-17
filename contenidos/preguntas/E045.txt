@@ -131,9 +131,9 @@ E: Párrafo 1.4.12.2.
 
 P: De acuerdo con la definición de nave de categoría A del Código NGV 2000, el tiempo de rescate de todas las personas será el menor del necesario para evitar la hipotermia, el adecuado a la ruta y:
 + 4 horas.
-- 8 horas en total.
-- 2 horas en total.
-- 6 horas en total.
+- 8 horas.
+- 2 horas.
+- 6 horas.
 E: Párrafo 1.4.12.1.
 
 P: Según el Código NGV 2000, la nave de categoría B es la nave de pasaje que no es de categoría A y que:

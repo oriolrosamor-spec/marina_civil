@@ -446,9 +446,9 @@ E: Regla 21.3.1. En los viajes internacionales cortos con las normas especiales 
 
 P: De acuerdo con la regla III/22 del Convenio SOLAS, un buque de pasaje de eslora igual o superior a 120 m pero inferior a 180 m llevará, como mínimo:
 + 18 aros salvavidas.
-- 12 aros salvavidas en total.
-- 24 aros salvavidas en total.
-- 14 aros salvavidas en total.
+- 12 aros salvavidas.
+- 24 aros salvavidas.
+- 14 aros salvavidas.
 E: Regla 22.1. Escala: 8, 12, 18, 24 y 30 aros.
 
 P: Conforme a la regla III/22.2 del Convenio SOLAS, además de los chalecos prescritos, los buques de pasaje llevarán chalecos salvavidas para:
@@ -551,9 +551,9 @@ E: Regla 31.1.7. Pregunta del examen de 2020. Los que transporten cargas tóxica
 
 P: De acuerdo con la regla III/32 del Convenio SOLAS, un buque de carga de eslora igual o superior a 150 m pero inferior a 200 m llevará, como mínimo:
 + 12 aros salvavidas.
-- 10 aros salvavidas en total.
-- 14 aros salvavidas en total.
-- 18 aros salvavidas en total.
+- 10 aros salvavidas.
+- 14 aros salvavidas.
+- 18 aros salvavidas.
 E: Regla 32.1.1. Escala: 8, 10, 12 y 14 aros.
 
 P: Conforme a la regla III/32.3 del Convenio SOLAS (MSC.152(78)), en los buques de carga se proveerá un traje de inmersión de talla adecuada:

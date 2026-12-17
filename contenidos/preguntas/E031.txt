@@ -152,16 +152,16 @@ E: Capítulo 5, párrafo 2.1.2.5 (MSC.206(81)).
 
 P: Según el capítulo 5 del Código SSCI, las tuberías de un sistema fijo por gas pueden atravesar espacios de alojamiento si tienen espesor considerable, están unidas por soldadura y se han probado tras su instalación con una carga hidrostática de al menos:
 + 5 N/mm².
-- 2 N/mm² de prueba.
+- 2 N/mm².
 - 10 N/mm².
-- 1 N/mm² de prueba.
+- 1 N/mm².
 E: Capítulo 5, párrafo 2.1.3.1. Las tuberías no atravesarán espacios refrigerados.
 
 P: De acuerdo con el capítulo 5 del Código SSCI, la alarma previa a la descarga de un sistema fijo de extinción por gas sonará, en cualquier caso, antes de la descarga durante al menos:
 + 20 segundos.
-- 10 segundos como mínimo.
-- 30 segundos como mínimo.
-- 60 segundos como mínimo.
+- 10 segundos.
+- 30 segundos.
+- 60 segundos.
 E: Capítulo 5, párrafo 2.1.3.2: se activa automáticamente, por ejemplo al abrir la puerta del dispositivo de descarga, y suena el tiempo necesario para evacuar el espacio. Cuestión preguntada por el Tribunal en 2026.
 
 P: Según el capítulo 5 del Código SSCI, la alarma previa a la descarga de un sistema fijo por gas se activará:
@@ -306,9 +306,9 @@ E: Capítulo 8, párrafo 2.3.1.2: 6 con menos de 300 y 24 con más de 1 000.
 
 P: Según el capítulo 8 del Código SSCI, la bomba y las tuberías del sistema de rociadores asegurarán un suministro de agua para cubrir un área mínima de:
 + 280 m².
-- 200 m² como mínimo.
-- 300 m² como mínimo.
-- 500 m² como mínimo.
+- 200 m².
+- 300 m².
+- 500 m².
 E: Capítulo 8, párrafo 2.3.3.2, al régimen de aplicación de 5 l/m²/min.
 
 P: De acuerdo con el capítulo 8 del Código SSCI, cada sección de rociadores tendrá como máximo:
@@ -321,8 +321,8 @@ E: Capítulo 8, párrafo 2.4.2.1: en pasaje, ninguna sección servirá a más de
 P: Según el capítulo 8 del Código SSCI, el régimen medio de aplicación de los rociadores automáticos sobre el área nominal de la zona protegida será de al menos:
 + 5 l/m²/min.
 - 10 l/m²/min.
-- 3 l/m²/min en total.
-- 6 l/m²/min en total.
+- 3 l/m²/min.
+- 6 l/m²/min.
 E: Capítulo 8, párrafo 2.5.2.3.
 
 P: De acuerdo con el capítulo 9 del Código SSCI, en la redacción de MSC.311(88), una sección de detectores que dé servicio a un puesto de control, un espacio de servicio o un espacio de alojamiento:
@@ -376,9 +376,9 @@ E: Capítulo 9, párrafo 2.3.1.3. En espacios de secado pueden llegar a 130 °C 
 
 P: Según el capítulo 9 del Código SSCI, en las saunas la temperatura de funcionamiento de los detectores de calor podrá ser de hasta:
 + 140 °C.
-- 130 °C como máximo.
-- 120 °C como máximo.
-- 100 °C como máximo.
+- 130 °C.
+- 120 °C.
+- 100 °C.
 E: Capítulo 9, párrafo 2.3.1.4: en los espacios de secado y análogos, hasta 130 °C.
 
 P: De acuerdo con el cuadro 9.1 del Código SSCI, la superficie máxima de piso por detector de humo es de:

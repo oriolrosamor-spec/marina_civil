@@ -293,8 +293,8 @@ E: Regla 8.5.3. La telemandada se accionará desde el puesto de control de la to
 P: De acuerdo con el Código IGF, en las reglas aplicables a las funciones de seguridad del sistema de suministro de gas, las salidas y entradas de los tanques de almacenamiento de combustible estarán provistas de válvulas situadas:
 + Tan cerca del tanque como sea posible.
 - Tan lejos del tanque como sea posible.
-- A 0,75 m del tanque como mínimo.
-- A 0,15 m del tanque como máximo.
+- A 0,75 m del tanque.
+- A 0,15 m del tanque.
 E: Regla 9.4.1.
 
 P: Según la regla 9.4.2 del Código IGF, la «válvula maestra de combustible de gas» de accionamiento automático se instalará:
