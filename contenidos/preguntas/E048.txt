@@ -1,0 +1,438 @@
+# E048 · SOLAS capítulo XIII, Código III y Plan de auditorías de los Estados Miembros de la OMI
+# Fuentes: SOLAS capítulo XIII, Resolución MSC.366(93) (BOE-A-2016-5122); Código III, Resolución A.1070(28) (texto oficial OMI); Resolución A.1211(34) (texto oficial OMI).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: ciclo de auditorías (2020, actualizada a la A.1211(34)), actualización de los inspectores (2025) y supervisión de las OR (2026).
+
+P: El capítulo XIII del Convenio SOLAS, «Verificación del cumplimiento», fue adoptado mediante la resolución:
++ MSC.366(93).
+- MSC.386(94).
+- A.1070(28).
+- A.1067(28).
+E: Resolución MSC.366(93), de 22 de mayo de 2014 (BOE-A-2016-5122).
+
+P: Según la Resolución MSC.366(93), el capítulo XIII del Convenio SOLAS entró en vigor, de forma general y para España:
++ El 1 de enero de 2016.
+- El 1 de julio de 2015.
+- El 1 de enero de 2017.
+- El 1 de julio de 2014.
+E: Las enmiendas se consideraron aceptadas el 1 de julio de 2015 y entraron en vigor el 1 de enero de 2016.
+
+P: De acuerdo con la regla XIII/1 del Convenio SOLAS, la «norma de auditoría» es:
++ El Código de implantación.
+- El Código IGS de la compañía.
+- La norma ISO 9001 vigente.
+- El Código OR de la OMI.
+E: Regla XIII/1.4. El Código de implantación es el Código III, Resolución A.1070(28).
+
+P: Conforme a la regla XIII/1 del Convenio SOLAS, se entiende por «auditoría»:
++ Un proceso sistemático, independiente y documentado para obtener pruebas y evaluarlas objetivamente.
+- Una inspección del buque por el Estado rector del puerto para comprobar la validez de sus certificados.
+- Un reconocimiento del buque por una organización reconocida en nombre de la Administración.
+- Una evaluación voluntaria que el Estado de abanderamiento solicita al Secretario General de la OMI.
+E: Regla XIII/1.1: para determinar en qué medida se cumplen los criterios de auditoría.
+
+P: Según la regla XIII/3 del Convenio SOLAS, el responsable de la administración del Plan de auditorías es:
++ El Secretario General de la Organización.
+- El Comité de Seguridad Marítima de la OMI.
+- El Consejo de la Organización Marítima Internacional.
+- La Asamblea de la Organización Marítima Internacional.
+E: Regla XIII/3.2, basándose en las directrices elaboradas por la Organización.
+
+P: De acuerdo con la regla XIII/3 del Convenio SOLAS, todo Gobierno Contratante será responsable de:
++ Facilitar las auditorías e implantar un programa de medidas para abordar las conclusiones.
+- Elegir la organización reconocida que realizará la auditoría de su Administración marítima.
+- Auditar cada cinco años a los demás Gobiernos Contratantes de su misma región geográfica.
+- Publicar en su diario oficial el informe final completo de la auditoría en el plazo de un mes.
+E: Regla XIII/3.3.
+
+P: Conforme a la regla XIII/2 del Convenio SOLAS, los Gobiernos Contratantes, en el desempeño de sus funciones y responsabilidades del Convenio:
++ Utilizarán las disposiciones del Código de implantación.
+- Aplicarán las recomendaciones del Código IGS a su Administración.
+- Podrán aplicar voluntariamente las orientaciones del Código III.
+- Seguirán las directrices del Memorando de París sobre supervisión.
+E: Regla XIII/2.
+
+P: Según la Resolución MSC.366(93), la palabra «debería(n)», siempre que aparezca en el Código III, se interpretará con el sentido de «deberá(n)», excepto en los párrafos:
++ 29, 30, 31 y 32.
+- 1, 2, 3 y 4.
+- 18, 19, 20 y 21.
+- 40, 41, 42 y 43.
+E: Párrafo dispositivo 2 de la MSC.366(93). Esos párrafos tratan de la cualificación de los inspectores del Estado de abanderamiento.
+
+P: El Código para la implantación de los instrumentos de la OMI (Código III) fue adoptado por:
++ La Asamblea, mediante la Resolución A.1070(28), de 4 de diciembre de 2013.
+- El Comité de Seguridad Marítima, mediante la Resolución MSC.366(93), de 2014.
+- La Asamblea, mediante la Resolución A.1067(28), de 4 de diciembre de 2013.
+- El Consejo de la OMI, mediante la Resolución A.1054(27), aprobada en 2011.
+E: A.1070(28). La MSC.366(93) introdujo el capítulo XIII que hace obligatorio su uso.
+
+P: Según la Resolución A.1070(28), el Código III revoca:
++ La Resolución A.1054(27).
+- La Resolución A.1067(28).
+- La Resolución A.741(18).
+- La Resolución A.739(18).
+E: Párrafo dispositivo 3. La A.1054(27) era el Código para la implantación de los instrumentos obligatorios de la OMI, 2011.
+
+P: De acuerdo con el párrafo 1 del Código III, el objetivo del Código es:
++ Mejorar la seguridad marítima y la protección del medio marino y ayudar a los Estados a implantar los instrumentos.
+- Establecer el procedimiento de reconocimiento de las sociedades de clasificación por los Estados de abanderamiento.
+- Armonizar los reconocimientos y la expedición de certificados de los buques en viajes internacionales.
+- Fijar las sanciones que la Organización impondrá a los Estados que no cumplan sus instrumentos.
+E: Código III, párrafo 1.
+
+P: Conforme al párrafo 2 del Código III, los Estados quedarán obligados respecto de la implantación:
++ Solo de los instrumentos en que sean Gobiernos Contratantes o Partes.
+- De todos los instrumentos de la OMI, aunque no los hayan ratificado.
+- De los instrumentos que determine la Asamblea en cada periodo de sesiones.
+- Únicamente del SOLAS y del MARPOL, como convenios fundamentales.
+E: Código III, párrafo 2.
+
+P: Según el párrafo 3 del Código III, para cumplir el objetivo del Código se recomienda al Estado:
++ Elaborar una estrategia general, una metodología para vigilarla y examinarla continuamente.
+- Delegar en organizaciones reconocidas todas las funciones de inspección y certificación.
+- Someterse cada año a una auditoría voluntaria de una sociedad de clasificación miembro de IACS.
+- Crear un organismo independiente de investigación de siniestros en cada puerto de interés general.
+E: Código III, párrafo 3: como Estado de abanderamiento, rector del puerto y ribereño.
+
+P: De acuerdo con el párrafo 5 del Código III, al adoptar medidas para prevenir, reducir y controlar la contaminación del medio marino, los Estados actuarán de modo que:
++ No transfieran daños o riesgos de una zona a otra ni transformen un tipo de contaminación en otro.
+- Los costes de las medidas sean asumidos íntegramente por los armadores de los buques que contaminen.
+- Las medidas nacionales sean siempre más estrictas que las de los instrumentos internacionales.
+- Se dé prioridad a la protección de las zonas especiales del MARPOL frente a otras zonas marinas.
+E: Código III, párrafo 5.
+
+P: Según el párrafo 6 del Código III, ¿cuál de las siguientes materias NO figura en el alcance del Código?
++ Responsabilidad civil por daños debidos a la contaminación por hidrocarburos.
+- Normas de formación, titulación y guardia para la gente de mar.
+- Arqueo de buques y líneas de carga.
+- Reglamento para prevenir los abordajes en el mar.
+E: Código III, párrafo 6: seguridad de la vida humana, prevención de la contaminación, STCW, líneas de carga, arqueo y abordajes.
+
+P: Conforme al párrafo 7 del Código III, entre los ámbitos que deben considerarse al elaborar políticas, legislación y procedimientos figura:
++ La selección, autorización y supervisión de las organizaciones reconocidas y de los inspectores designados.
+- La fijación de las tarifas portuarias aplicables a los buques extranjeros que hagan escala.
+- La contratación de los seguros de responsabilidad civil de los buques del Estado.
+- La selección de los prácticos de puerto y de los remolcadores de cada puerto.
+E: Código III, párrafo 7.7.
+
+P: Según el párrafo 8 del Código III, cuando entre en vigor un instrumento nuevo o enmendado, el Gobierno del Estado deberá disponer, entre otras cosas, de:
++ Personal suficiente con conocimientos marítimos para promulgar las leyes y cumplir sus responsabilidades.
+- Un buque de inspección propio en cada zona marítima de su litoral para comprobar su cumplimiento.
+- Un tribunal marítimo especializado para conocer de las infracciones cometidas por los buques.
+- Un acuerdo con la OMI para la traducción del instrumento a su idioma oficial.
+E: Código III, párrafo 8.3. También capacidad legislativa y base jurídica para hacer cumplir sus leyes.
+
+P: De acuerdo con el párrafo 10 del Código III, para definir los controles necesarios de identificación, almacenamiento, protección, recuperación, conservación y disposición de los registros:
++ Se establecerá un procedimiento documentado.
+- Se contratará una empresa certificada conforme a ISO.
+- Se seguirán las instrucciones de la OMI.
+- Se nombrará a un responsable en cada buque.
+E: Código III, párrafo 10.
+
+P: Según el párrafo 13 del Código III, para eliminar la causa de las no conformidades y evitar que se repitan, el Estado adoptará medidas que incluyan:
++ El examen y análisis de las no conformidades, la acción correctiva y el examen de la acción adoptada.
+- La sanción del funcionario responsable y la notificación inmediata al Secretario General de la OMI.
+- La suspensión de los certificados de todos los buques afectados hasta la siguiente auditoría.
+- La contratación de una auditoría externa por una sociedad de clasificación miembro de IACS.
+E: Código III, párrafo 13. El párrafo 14 trata de las no conformidades potenciales.
+
+P: Conforme al párrafo 16 del Código III, el programa de seguridad y protección ambiental del Estado de abanderamiento debe incluir el cumplimiento mediante un programa de auditoría e inspección:
++ Independiente de los órganos que expiden los certificados.
+- Realizado por la propia organización reconocida que certifica.
+- Encomendado al Estado rector del puerto de escala habitual.
+- Dirigido por la compañía naviera a través de su persona designada.
+E: Código III, párrafo 16.2.
+
+P: Según el párrafo 17 del Código III, el Estado de abanderamiento debe asegurarse de que los buques que tienen derecho a enarbolar su pabellón:
++ Tienen una dotación suficiente y eficiente.
+- Cuentan con al menos un inspector a bordo.
+- Están clasificados por una sociedad miembro de IACS.
+- Navegan con un práctico en aguas restringidas.
+E: Código III, párrafo 17, teniendo en cuenta los Principios relativos a la dotación de seguridad.
+
+P: De acuerdo con el párrafo 18 del Código III, cuando el Estado de abanderamiento autorice a una organización reconocida, la autorización tendrá como base:
++ Un acuerdo oficial por escrito entre la Administración y la organización reconocida.
+- Un acuerdo verbal ratificado por el capitán marítimo del puerto de matrícula del buque.
+- Una comunicación de la organización reconocida a la OMI, sin necesidad de acuerdo con el Estado.
+- Un convenio entre la organización reconocida y el armador de cada buque inspeccionado.
+E: Código III, párrafo 18.2: con los elementos mínimos de los instrumentos de la OMI o arreglos jurídicos equivalentes, y puede basarse en el acuerdo modelo.
+
+P: Según el párrafo 18 del Código III, el Estado de abanderamiento que autorice a una organización reconocida le dará instrucciones específicas para el caso de que un buque:
++ No esté en condiciones de hacerse a la mar sin peligro o suponga una amenaza para el medio marino.
+- Cambie de propietario o de compañía gestora durante el periodo de validez de sus certificados.
+- Sea inspeccionado por el Estado rector del puerto en un puerto de un Estado no Parte en el SOLAS.
+- Solicite una dispensa de los reconocimientos anuales por estar amarrado durante más de tres meses.
+E: Código III, párrafo 18.3.
+
+P: Conforme al párrafo 19 del Código III, ningún Estado de abanderamiento debería exigir a sus organizaciones reconocidas que apliquen a buques que no tengan derecho a enarbolar su pabellón:
++ Requisitos que vayan más allá de los convenios y de los instrumentos obligatorios de la OMI.
+- Las prescripciones del Convenio SOLAS relativas a los reconocimientos de los buques de carga.
+- Los procedimientos de certificación del Código IGS para las compañías de otros Estados.
+- Las reglas de clasificación de la propia organización reconocida, en ningún caso.
+E: Código III, párrafo 19.
+
+P: Según el párrafo 20 del Código III, el Estado de abanderamiento establecerá o participará en un programa de supervisión de sus organizaciones reconocidas que incluya, entre otras medidas:
++ Realizar reconocimientos complementarios y contar con personal que conozca bien las reglas de las OR.
+- Sustituir a la organización reconocida cada tres años para garantizar la independencia de la inspección.
+- Exigir que la organización reconocida tenga su sede principal en el territorio del Estado de abanderamiento.
+- Delegar la supervisión de la organización reconocida en el Estado rector del puerto de escala.
+E: Código III, párrafo 20.
+
+P: Durante una auditoría de la OMI a un Estado Miembro se comprueba que la Administración no dispone de procedimientos documentados para supervisar a sus organizaciones reconocidas. Conforme al Código III, esta situación constituye:
++ Un incumplimiento del sistema de implantación de los instrumentos obligatorios.
+- Una cuestión que corresponde exclusivamente a la sociedad de clasificación.
+- Una infracción penal del Estado que se comunica a la Corte Internacional.
+- Una deficiencia operativa del capitán del buque elegido como muestra.
+E: Código III, párrafos 18 y 20 (supervisión de las OR) y párrafo 7.7. Cuestión preguntada en 2026.
+
+P: De acuerdo con el párrafo 22 del Código III, entre las medidas que debe adoptar el Estado de abanderamiento para asegurar el cumplimiento figura:
++ Prohibir que zarpen sus buques hasta que puedan hacerse a la mar cumpliendo las normas.
+- Prohibir que los buques extranjeros entren en sus puertos si su Estado no ha sido auditado.
+- Exigir a la tripulación de sus buques un examen anual de conocimientos ante la Administración.
+- Encomendar la inspección periódica de sus buques al Estado rector del puerto de escala.
+E: Código III, párrafo 22.1.
+
+P: Según el párrafo 22 del Código III, el Estado de abanderamiento entablará procedimientos, una vez realizada una investigación, contra los buques de su pabellón que hayan infringido las normas internacionales:
++ Con independencia del lugar en que se haya producido la infracción.
+- Solo si la infracción se ha cometido en su mar territorial.
+- Solo si así lo solicita el Estado ribereño afectado.
+- Solo si la infracción se ha cometido en alta mar.
+E: Código III, párrafo 22.6. Lo mismo para los titulados (22.8).
+
+P: Conforme al párrafo 25 del Código III, cuando un Estado de abanderamiento sea informado de que un Estado rector del puerto ha detenido un buque de su pabellón:
++ Supervisará que se adopten medidas correctivas para que cumpla inmediatamente.
+- Retirará de inmediato todos los certificados del buque y su inscripción.
+- Solicitará a la OMI que anule la detención del buque si la considera indebida.
+- Esperará a la siguiente auditoría de la OMI para analizar la detención.
+E: Código III, párrafo 25.
+
+P: De acuerdo con el párrafo 26 del Código III, el Estado de abanderamiento, o una organización reconocida en su nombre, solo expedirá o refrendará un certificado internacional a un buque:
++ Después de determinar que cumple todas las prescripciones aplicables.
+- Cuando el buque haya superado una inspección del Estado rector del puerto.
+- Cuando el armador haya pagado las tasas y presentado un seguro de responsabilidad.
+- Si el buque no ha sido detenido durante los tres años anteriores.
+E: Código III, párrafo 26.
+
+P: Según el párrafo 29 del Código III, el personal que realiza reconocimientos, inspecciones y auditorías de buques y compañías debería tener, como mínimo, alguna de las siguientes cualificaciones:
++ Título de oficial de nivel de gestión, título superior en ingeniería o ciencias, o acreditación formal.
+- Título de capitán de la marina mercante con diez años de mando, sin otras alternativas posibles.
+- Haber superado una oposición a los cuerpos de inspección de la Administración marítima.
+- Haber trabajado cinco años en una sociedad de clasificación miembro de IACS.
+E: Código III, párrafo 29.1, 29.2 y 29.3.
+
+P: Conforme al párrafo 30 del Código III, el personal cualificado por su titulación náutica debería haber prestado servicio en el mar como oficial de puente o de máquinas durante un periodo no inferior a:
++ Tres años.
+- Un año.
+- Cinco años.
+- Diez años.
+E: Código III, párrafo 30. El párrafo 31 exige tres años en un puesto pertinente al titulado superior.
+
+P: Según el párrafo 31 del Código III, el personal cualificado por un título de una institución de enseñanza superior en ingeniería o ciencias debería haber trabajado en un puesto pertinente durante:
++ Al menos tres años.
+- Al menos un año.
+- Al menos dos años.
+- Al menos cinco años.
+E: Código III, párrafo 31.
+
+P: De acuerdo con el Código III, en cuanto a los inspectores que realizan las inspecciones como Estado de abanderamiento respecto de los instrumentos obligatorios, indique la afirmación CORRECTA:
++ El Estado implantará un sistema documentado de cualificación y de actualización continua de sus conocimientos.
+- Deben haber asistido a una escuela internacional de inspectores acreditada por la OMI.
+- Es suficiente haber superado una oposición a los cuerpos de inspección de la Administración.
+- Deben superar un examen de la Organización Marítima Internacional cada dos años.
+E: Código III, párrafo 35. Cuestión preguntada en 2025.
+
+P: Según el párrafo 34 del Código III, si el personal no tiene experiencia previa en el ámbito de que se trate:
++ La Administración proporcionará formación práctica adecuada.
+- No podrá realizar reconocimientos en ningún caso.
+- Deberá trabajar cinco años en una organización reconocida.
+- Solo podrá inspeccionar buques de pesca y de recreo.
+E: Código III, párrafo 34.
+
+P: Conforme al párrafo 37 del Código III, el Estado de abanderamiento expedirá al inspector:
++ Un documento de identificación que llevará consigo en el desempeño de sus funciones.
+- Un certificado de competencia válido por cinco años, renovable tras un examen de la OMI.
+- Una credencial de la OMI que le permite inspeccionar buques de cualquier pabellón.
+- Un uniforme oficial y un distintivo que lo acrediten ante los capitanes de los buques.
+E: Código III, párrafo 37.
+
+P: De acuerdo con el párrafo 38 del Código III, las investigaciones de seguridad marítima serán realizadas por investigadores imparciales y objetivos, y el Estado de abanderamiento proporcionará investigadores cualificados:
++ Con independencia del lugar en que se haya producido el siniestro.
+- Solo si el siniestro se produce dentro de su mar territorial.
+- Solo si el Estado ribereño no realiza la investigación.
+- Solo si hay víctimas mortales entre la tripulación.
+E: Código III, párrafo 38, a reserva de los acuerdos sobre el Estado o Estados que investiguen.
+
+P: Según el párrafo 40 del Código III, se recomienda investigar todo accidente con lesiones personales que obligue a una ausencia del trabajo de:
++ Tres días o más.
+- Un día o más.
+- Siete días o más.
+- Quince días o más.
+E: Código III, párrafo 40: también las muertes por accidentes laborales y los siniestros de buques, haciendo públicos los resultados.
+
+P: Conforme al párrafo 43 del Código III, entre las medidas para evaluar la actuación del Estado de abanderamiento figuran:
++ Los índices de detención, los resultados de inspecciones y las estadísticas de siniestros y pérdidas anuales.
+- El número de buques abanderados cada año y el arqueo bruto total de la flota inscrita en el registro.
+- El número de inspectores contratados por las organizaciones reconocidas que actúan en su nombre.
+- La recaudación anual por tasas de inspección y certificación de los buques de su pabellón.
+E: Código III, párrafo 43: las pérdidas anuales excluyen las pérdidas totales constructivas.
+
+P: Según el párrafo 48 del Código III, ¿cuál de los siguientes NO figura entre los derechos, obligaciones y responsabilidades del Estado ribereño?
++ La supervisión por el Estado rector del puerto.
+- Los servicios de búsqueda y salvamento.
+- Los servicios de tráfico marítimo.
+- Los servicios hidrográficos.
+E: Código III, párrafo 48. La supervisión por el Estado rector del puerto corresponde a la Parte 4 (párrafo 56).
+
+P: De acuerdo con el párrafo 56 del Código III, entre los derechos, obligaciones y responsabilidades del Estado rector del puerto figura:
++ Mantener un registro de proveedores de fueloil.
+- Prestar los servicios meteorológicos y avisos.
+- Establecer los sistemas de notificación.
+- Prestar las ayudas a la navegación.
+E: Código III, párrafo 56: instalaciones de recepción, supervisión por el Estado rector del puerto y registro de proveedores de fueloil.
+
+P: Conforme al párrafo 59 del Código III, los Estados rectores del puerto deben dar a los buques de Estados que no son Partes en un convenio:
++ Un trato no más favorable que a los buques de los Estados Partes.
+- Un trato más favorable, ya que no están obligados por el convenio.
+- Un trato exento de inspecciones, salvo petición del Estado ribereño.
+- El trato que determine en cada caso el Secretario General de la OMI.
+E: Código III, párrafo 59.
+
+P: Según el párrafo 62 del Código III, los funcionarios encargados de la supervisión por el Estado rector del puerto:
++ No deben estar empleados por organizaciones reconocidas ni sociedades de clasificación, ni trabajar para ellas.
+- Deben pertenecer a una sociedad de clasificación miembro de IACS para garantizar su competencia técnica.
+- Pueden tener intereses comerciales en el puerto, siempre que lo comuniquen a la Administración.
+- Pueden ser empleados del armador del buque inspeccionado si no forman parte de su tripulación.
+E: Código III, párrafo 62: libres de presiones comerciales, financieras o de otro tipo.
+
+P: Según la Resolución A.1211(34), adoptada por la Asamblea de la OMI el 3 de diciembre de 2025, la Resolución A.1067(28) queda revocada:
++ Con efecto desde el 30 de junio de 2026.
+- Con efecto desde el 1 de enero de 2026.
+- Con efecto desde el 3 de diciembre de 2025.
+- Con efecto desde el 1 de enero de 2027.
+E: Párrafo dispositivo 4 de la A.1211(34).
+
+P: De acuerdo con el Marco del Plan de auditorías de los Estados Miembros de la OMI (Resolución A.1211(34)), la norma de auditoría es:
++ El Código III.
+- La norma ISO 19011.
+- El Código IGS.
+- El Código OR.
+E: Marco, sección 3.1, en coherencia con la regla XIII/1.4 del SOLAS.
+
+P: Según la Resolución A.1211(34), las auditorías de todos los Estados Miembros se realizarán a intervalos periódicos dentro de un ciclo de auditorías que no exceda de:
++ Nueve años.
+- Siete años.
+- Cinco años.
+- Tres años.
+E: Procedimientos, 4.2.1. La Resolución A.1067(28), revocada desde el 30-6-2026, fijaba siete años (cuestión de 2020).
+
+P: Conforme a la Resolución A.1211(34), el Secretario General notificará a cada Estado Miembro la fecha prevista de su auditoría lo antes posible, pero con una antelación no inferior a:
++ 18 meses.
+- 6 meses.
+- 12 meses.
+- 24 meses.
+E: Procedimientos, 4.2.1.3.
+
+P: Según la Resolución A.1211(34), toda solicitud de un Estado Miembro para aplazar, por circunstancias extraordinarias, una auditoría programada:
++ Se presentará por escrito al menos seis meses antes y la decidirá el Consejo.
+- Se presentará verbalmente al jefe del equipo auditor, que la decidirá en un mes.
+- Se presentará al menos dieciocho meses antes y la decidirá la Asamblea.
+- No es posible, ya que las auditorías tienen carácter obligatorio e inaplazable.
+E: Procedimientos, 4.2.1.4.
+
+P: De acuerdo con la Resolución A.1211(34), para planificar el ciclo de auditorías los Estados Miembros se agrupan, y cada grupo estará compuesto por un número de Estados que puedan ser auditados en un periodo de:
++ Dos años.
+- Un año.
+- Tres años.
+- Cuatro años.
+E: Procedimientos, 4.2.1.1: los grupos se forman según la fecha de inicio de su auditoría en el ciclo anterior.
+
+P: Conforme a la Resolución A.1211(34), dentro de cada grupo, se auditará en primer lugar a los Estados Miembros que tengan:
++ Un número elevado de Formularios C pendientes.
+- Una flota de mayor arqueo bruto total.
+- Más detenciones de buques en el último año.
+- Un número reducido de organizaciones reconocidas.
+E: Procedimientos, 4.2.1.2. A igualdad, decide la fecha de inicio de su auditoría en el ciclo anterior.
+
+P: Según la Resolución A.1211(34), un Estado Miembro podrá someterse a una auditoría limitada in situ (LOA) si la media de los indicadores del índice de verificación, del análisis de lagunas y del cuestionario (SAQ) es igual o superior al:
++ 70 %.
+- 50 %.
+- 80 %.
+- 90 %.
+E: Procedimientos, 4.3.2. Si no, se realiza una auditoría completa in situ (FOA).
+
+P: De acuerdo con la Resolución A.1211(34), en una auditoría limitada in situ (LOA), la Parte 1 (Ámbitos comunes) del Código III:
++ Se incluirá siempre.
+- Se excluirá siempre.
+- Se incluirá a petición del Estado.
+- Solo se incluirá si hay hallazgos.
+E: Procedimientos, 4.4.1: es esencial para auditar las demás partes del Código III.
+
+P: Conforme a la Resolución A.1211(34), la auditoría de un Estado Miembro no se llevará a cabo hasta que:
++ Se haya firmado e intercambiado un Memorando de cooperación con el Secretario General.
+- El Estado haya publicado en su diario oficial la autorización para difundir el informe.
+- El Consejo haya aprobado la composición del equipo auditor propuesto por el Estado.
+- El Estado haya superado una auditoría previa de una organización reconocida.
+E: Procedimientos, 4.5.2.
+
+P: Según los Procedimientos de la Resolución A.1211(34), se entiende por «hallazgo»:
++ La situación en que pruebas objetivas indican el incumplimiento de un requisito obligatorio.
+- El hecho, probado objetivamente, que se refiere a una disposición no obligatoria de la norma.
+- Toda recomendación del equipo auditor para mejorar la eficacia de la Administración marítima.
+- La acción adoptada por el Estado para eliminar la causa de un incumplimiento detectado.
+E: Procedimientos, 3.7. La segunda opción define la «observación» (3.10) y la cuarta, la «acción correctiva» (3.5).
+
+P: De acuerdo con los Procedimientos de la Resolución A.1211(34), una «observación» es:
++ Un hecho, probado objetivamente, relativo a una disposición no obligatoria de la norma de auditoría.
+- Un incumplimiento grave de un requisito obligatorio de un instrumento de la OMI aplicable.
+- Un comentario del Estado auditado sobre la actuación del equipo auditor durante la auditoría.
+- Una deficiencia detectada en un buque durante la inspección por el Estado rector del puerto.
+E: Procedimientos, 3.10.
+
+P: Conforme a la Resolución A.1211(34), el Estado Miembro presentará su plan de medidas correctivas al jefe del equipo auditor y al Secretario General en un plazo de:
++ 90 días naturales desde la recepción del informe provisional acordado.
+- 30 días naturales desde la reunión de clausura de la auditoría in situ.
+- Seis meses desde la publicación del informe final de la auditoría.
+- Un año desde la notificación de la fecha prevista de la auditoría.
+E: Procedimientos, 8.4. En casos excepcionales puede concederse una prórroga.
+
+P: Según el Marco de la Resolución A.1211(34), el programa de medidas del Estado Miembro para abordar los hallazgos no debería exceder de:
++ Tres años desde la conclusión de la auditoría.
+- Un año desde la conclusión de la auditoría in situ.
+- Nueve años, la duración del ciclo de auditorías.
+- Seis meses desde la recepción del informe final.
+E: Marco, 9.2.6.
+
+P: De acuerdo con la Resolución A.1211(34), el seguimiento de la auditoría se realizará, si procede, una vez completadas las medidas correctivas, pero:
++ No más tarde de tres a cuatro años después de la auditoría.
+- No más tarde de seis meses después de la auditoría.
+- Coincidiendo siempre con la auditoría del ciclo de auditoría siguiente.
+- No más tarde de un año después del informe final.
+E: Procedimientos, 9.1. Normalmente es documental (9.2).
+
+P: Según el Marco de la Resolución A.1211(34), el informe provisional de la auditoría y los registros de la auditoría:
++ Son confidenciales: solo los conocen el Estado auditado, el equipo auditor y el Secretario General.
+- Se publican en la plataforma web de la OMI para conocimiento de todos los Estados y del público.
+- Se remiten a todos los Estados Miembros y, con autorización del Estado, también al público.
+- Se envían al Estado rector del puerto para orientar sus inspecciones a los buques del pabellón.
+E: Marco, 6.3.2.
+
+P: Conforme a la Resolución A.1211(34), el informe final de la auditoría y el plan de medidas correctivas se difundirán al público:
++ Solo si el Estado lo ha autorizado antes de la auditoría.
+- Siempre, junto con el nombre y el cargo del jefe del equipo auditor.
+- Nunca, porque solo se difunden a los Estados Miembros.
+- Tras cinco años desde la conclusión de la auditoría.
+E: Marco, 6.3.4 y 6.3.5. A todos los Estados Miembros se difunden siempre.
+
+P: Según la Resolución A.1211(34), con los informes finales de auditoría la Secretaría preparará periódicamente:
++ Informes resumidos consolidados anónimos con las lecciones aprendidas.
+- Una clasificación pública de los Estados según el resultado de su auditoría.
+- Una lista negra de Estados de abanderamiento para el Memorando de París y otros.
+- Un informe nominativo de los hallazgos de cada Estado para el público.
+E: Marco, 6.3.7, y Procedimientos, 7.4.4 (CASR).
+
+P: De acuerdo con la Resolución A.1211(34), el mecanismo de seguimiento continuo del Plan de auditorías (ICMM) se basa en:
++ La información que los Estados aportan y actualizan en una plataforma web.
+- Las inspecciones de los buques realizadas por los Estados rectores del puerto.
+- Los informes anuales de las organizaciones reconocidas sobre la flota de cada Estado.
+- Las visitas anuales sin previo aviso de los auditores de la OMI a cada Administración.
+E: Procedimientos, 4.1.1 y 4.1.2.

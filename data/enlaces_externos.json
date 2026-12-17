@@ -307,5 +307,10 @@
  "E050": [
   {"titulo": "Enmiendas de 2022 al SOLAS: nuevo capítulo XV (Resolución MSC.521(106))", "boe": "BOE-A-2024-26110", "alcance": "Reglas XV/1 a XV/5: definiciones, generalidades, ámbito, otros capítulos y prescripciones", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-26110"},
   {"titulo": "Código internacional de seguridad para buques que transportan personal industrial, Código IP (Resolución MSC.527(106))", "boe": "BOE-A-2024-26251", "alcance": "Preámbulo, Partes I a V y modelo de certificado", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-26251"}
+ ],
+ "E048": [
+  {"titulo": "Enmiendas de 2014 al SOLAS: nuevo capítulo XIII, Verificación del cumplimiento (Resolución MSC.366(93))", "boe": "BOE-A-2016-5122", "alcance": "Reglas XIII/1 a XIII/3 y lectura de «debería» en el Código III", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-5122"},
+  {"titulo": "Código para la implantación de los instrumentos de la OMI, Código III (Resolución A.1070(28), texto oficial OMI en inglés)", "boe": "", "alcance": "Partes 1 a 4: ámbitos comunes, Estado de abanderamiento, ribereño y rector del puerto", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1070%2828%29.pdf"},
+  {"titulo": "Marco y Procedimientos del Plan de auditorías de los Estados Miembros de la OMI (Resolución A.1211(34), texto oficial OMI en inglés)", "boe": "", "alcance": "Ciclo de nueve años, LOA, memorando de cooperación, plan de medidas correctivas y seguimiento; revoca la A.1067(28) desde el 30-6-2026", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1211%2834%29.pdf"}
  ]
 }
