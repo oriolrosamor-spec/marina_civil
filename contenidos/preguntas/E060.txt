@@ -1,0 +1,466 @@
+# E060 · Seguridad de los buques pesqueros de eslora igual o superior a 24 metros (Acuerdo de Ciudad del Cabo de 2012 y RD 1032/1999), seguridad y salud a bordo de los buques de pesca (RD 1216/1997) y características de los barcos de pesca (Reglamento (UE) 2017/1130)
+# Fuentes: Acuerdo de Ciudad del Cabo de 2012, instrumento de adhesión de España (BOE-A-2026-10511); Real Decreto 1032/1999, texto consolidado (BOE-A-1999-14521); Real Decreto 1216/1997, texto consolidado (BOE-A-1997-17825); Reglamento (UE) 2017/1130 (DOUE-L-2017-81252).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Incluye las cuestiones preguntadas por el Tribunal: experiencia de estabilidad (2018), cuadro orgánico (2021), prórroga del certificado (2022, véase la duda del resumen), validez del certificado de conformidad (2024) y ejercicio de salvamento mensual (2026).
+
+P: El Acuerdo de Ciudad del Cabo de 2012 sobre la implantación del Protocolo de Torremolinos de 1993 se hizo en Ciudad del Cabo el:
++ 11 de octubre de 2012.
+- 2 de abril de 2012.
+- 11 de febrero de 2013.
+- 10 de febrero de 2014.
+E: Hecho en Ciudad del Cabo el 11-10-2012. Estuvo abierto a la firma en la sede de la OMI del 11-2-2013 al 10-2-2014 y después a la adhesión (art. 3).
+
+P: Según el art. 4 del Acuerdo de Ciudad del Cabo de 2012, este entrará en vigor 12 meses después de que hayan manifestado su consentimiento al menos:
++ 22 Estados con un mínimo de 3.600 pesqueros de eslora ≥ 24 m que operen en alta mar.
+- 15 Estados con un mínimo de 50 % del arqueo bruto de la flota pesquera mundial.
+- 25 Estados con un mínimo de 4.000 pesqueros de eslora ≥ 45 m que operen en alta mar.
+- 22 Estados con un mínimo de 3.600 pesqueros de eslora ≥ 12 m en cualquier zona.
+E: Art. 4.1: 12 meses después de que al menos 22 Estados que en total tengan como mínimo 3.600 buques pesqueros de eslora igual o superior a 24 m que operen en alta mar hayan manifestado su consentimiento.
+
+P: Según el BOE de 15 de mayo de 2026, el Acuerdo de Ciudad del Cabo de 2012 entrará en vigor, con carácter general y para España, el:
++ 24 de febrero de 2027.
+- 7 de febrero de 2019.
+- 24 de febrero de 2026.
+- 1 de enero de 2027.
+E: Instrumento de adhesión de España (BOE-A-2026-10511): entrará en vigor con carácter general y para España el 24-2-2027, conforme al art. 4.1. A fecha de diciembre de 2026 aún no está en vigor.
+
+P: España manifestó su consentimiento en obligarse por el Acuerdo de Ciudad del Cabo de 2012 mediante:
++ Un instrumento de adhesión de 11 de enero de 2019.
+- Una firma sin reserva de ratificación en 2013.
+- Un instrumento de ratificación de 11 de octubre de 2012.
+- La aceptación tácita prevista en el art. 3.4 del Acuerdo.
+E: Instrumento de adhesión firmado por el Rey el 11-1-2019 (depositado el 7-2-2019), con autorización de las Cortes Generales (art. 94.1 de la Constitución).
+
+P: Para un Estado que se adhiera al Acuerdo de Ciudad del Cabo de 2012 después de su entrada en vigor, el art. 4.3 dispone que el Acuerdo surtirá efecto:
++ Tres meses después del depósito del instrumento.
+- Doce meses después del depósito del instrumento.
+- El mismo día del depósito del instrumento.
+- Seis meses después del depósito del instrumento.
+E: Art. 4.3: el Acuerdo pasará a tener efecto tres meses después de la fecha en que fue depositado el instrumento.
+
+P: Según el art. 1 del Acuerdo de Ciudad del Cabo de 2012, los artículos del Acuerdo, ciertos artículos del Protocolo de 1993 y las reglas de los anexos del Protocolo y del Convenio de 1977 se leerán e interpretarán:
++ Como un instrumento único.
+- Como tres instrumentos separados con preferencia del Convenio.
+- Con preferencia del Protocolo de 1993 en caso de conflicto.
+- Como recomendaciones no obligatorias para las Partes.
+E: Art. 1.2: se leerán e interpretarán como un instrumento único, a reserva de las modificaciones del Acuerdo. El anexo es parte integrante del Acuerdo (art. 1.3).
+
+P: Según su art. 1, las Partes del Acuerdo de Ciudad del Cabo harán efectivo el Protocolo de Torremolinos de 1993 con la excepción, entre otros, de:
++ Los artículos 9 y 10 del Protocolo.
+- Los artículos 2 a 8 del Protocolo.
+- Las reglas del anexo del Protocolo.
+- Los artículos 11 a 14 del Protocolo.
+E: Art. 1.1.b): con la excepción del art. 1 (párrafos 1.a, 2 y 3), el art. 9 y el art. 10 del Protocolo. Los arts. 2 a 8 y 11 a 14 se aplican al Acuerdo (art. 2).
+
+P: Según la regla I/1.2 del anexo del Protocolo de Torremolinos modificada por el Acuerdo de Ciudad del Cabo, la Administración puede usar el arqueo bruto en lugar de la eslora y considerar equivalente a una eslora de 24 m un arqueo bruto de:
++ 300.
+- 500.
+- 950.
+- 150.
+E: Regla 1.2: 300 GT equivalen a 24 m; 950 GT a 45 m; 2.000 GT a 60 m; y 3.000 GT a 75 m.
+
+P: Según la regla I/1.2 modificada por el Acuerdo de Ciudad del Cabo, un arqueo bruto de 950 se considerará equivalente a una eslora (L) de:
++ 45 m.
+- 24 m.
+- 60 m.
+- 75 m.
+E: Regla 1.2.b): 950 GT equivalen a L = 45 m. Las Partes que usen esta opción comunican a la OMI sus razones (regla 1.3).
+
+P: Según la regla I/1.4 modificada por el Acuerdo de Ciudad del Cabo, la Parte que no pueda implantar de inmediato en los buques existentes las disposiciones del capítulo IX (radiocomunicaciones) podrá hacerlo progresivamente, según un plan, en un periodo de no más de:
++ 10 años.
+- 5 años.
+- 3 años.
+- 15 años.
+E: Regla 1.4: el capítulo IX en no más de 10 años y los capítulos VII, VIII y X en no más de cinco años, según un plan comunicado a la OMI.
+
+P: En la declaración que acompaña al instrumento de adhesión de España al Acuerdo de Ciudad del Cabo, España indica que no aplicará a sus pesqueros las exenciones de:
++ Los reconocimientos anuales y las de zona común de pesca o ZEE.
+- Las equivalencias de arqueo bruto en lugar de la eslora.
+- El refrendo del certificado tras el reconocimiento de renovación.
+- La implantación progresiva de los capítulos VII a X del anexo.
+E: Declaración de España: las exenciones de la regla I/1.6 (reconocimientos anuales) y de la regla I/3.3 (zona común de pesca o ZEE) no se aplicarán, en el marco del acuerdo regional de la UE (Directiva 97/70/CE).
+
+P: Según la regla I/9 modificada por el Acuerdo de Ciudad del Cabo, la obra viva del buque se inspeccionará como mínimo:
++ Dos veces cada cinco años, sin más de 36 meses entre dos inspecciones.
+- Una vez al año, coincidiendo con el reconocimiento anual del buque.
+- Una vez cada cinco años, en el reconocimiento de renovación.
+- Dos veces cada cuatro años, sin más de 30 meses entre inspecciones.
+E: Regla 9.1.e): dos inspecciones, como mínimo, de la obra viva durante cada periodo de cinco años; el intervalo entre dos de ellas no excederá de 36 meses.
+
+P: Según la regla I/9 modificada por el Acuerdo de Ciudad del Cabo, el reconocimiento intermedio de la estructura, las máquinas y el equipo se hará dentro de los tres meses anteriores o posteriores a:
++ La segunda o la tercera fecha de vencimiento anual del certificado.
+- Cada fecha de vencimiento anual del Certificado de seguridad.
+- La fecha de expiración del Certificado internacional de seguridad.
+- La primera fecha de vencimiento anual del Certificado de seguridad.
+E: Regla 9.1.c): reconocimiento intermedio en los tres meses anteriores o posteriores a la segunda o tercera fecha de vencimiento anual; sustituye a uno de los anuales.
+
+P: Según la regla I/2 modificada por el Acuerdo de Ciudad del Cabo, la «fecha de vencimiento anual» es:
++ El día y el mes de cada año que corresponden a la fecha de expiración del certificado.
+- La fecha en que finaliza el reconocimiento inicial del buque.
+- El 31 de diciembre de cada año natural de validez del certificado.
+- La fecha en que se expidió por primera vez el certificado del buque.
+E: Regla 2.23): «Fecha de vencimiento anual» es el día y el mes que correspondan, cada año, a la fecha de expiración del certificado de que se trate.
+
+P: Según la regla I/13 modificada por el Acuerdo de Ciudad del Cabo, el Certificado internacional de seguridad para buque pesquero se expedirá por un periodo que no excederá de:
++ Cinco años.
+- Cuatro años.
+- Dos años.
+- Un año.
+E: Regla 13.1: periodo estipulado por la Administración que no excederá de cinco años. El de exención no rebasa la validez del certificado al que vaya referido.
+
+P: Según la regla I/13.4 modificada por el Acuerdo de Ciudad del Cabo, si tras el reconocimiento de renovación no puede facilitarse el nuevo certificado antes de la expiración del existente, este puede refrendarse por un periodo adicional de no más de:
++ Cinco meses.
+- Tres meses.
+- Un mes.
+- Un año.
+E: Regla 13.4: el certificado existente refrendado se acepta como válido por un periodo adicional que no excederá de cinco meses contados desde la fecha de expiración.
+
+P: Según la regla I/13.5 del Acuerdo de Ciudad del Cabo (en vigor el 24-2-2027), si el buque no está en el puerto del reconocimiento al expirar su certificado, la prórroga para proseguir viaje hasta ese puerto no podrá superar:
++ Tres meses.
+- Cinco meses.
+- Un mes.
+- Seis meses.
+E: Regla 13.5: ningún certificado se prorrogará por un periodo superior a tres meses. El RD 1032/1999 remite aún a la regla I/11 del Protocolo de 1993 (véase la duda del resumen).
+
+P: Según la regla I/13.2 del Acuerdo de Ciudad del Cabo, si el reconocimiento de renovación se efectúa dentro de los tres meses anteriores a la expiración del certificado, el nuevo será válido hasta cinco años contados desde:
++ La fecha de expiración del certificado existente.
+- La fecha en que finalice el reconocimiento de renovación.
+- La fecha de expedición del primer certificado del buque.
+- La fecha en que se solicitó el reconocimiento de renovación.
+E: Regla 13.2.a). Si la renovación se hace con más de tres meses de antelación, los cinco años se cuentan desde la fecha de finalización del reconocimiento (regla 13.2.c).
+
+P: Según la regla I/13.8 modificada por el Acuerdo de Ciudad del Cabo, el certificado perderá su validez, entre otros casos:
++ Cuando el buque cambie su pabellón por el de otro Estado.
+- Cuando el buque cambie de armador sin cambiar de pabellón.
+- Cuando el buque cambie de puerto base dentro del mismo Estado.
+- Cuando el buque permanezca amarrado más de tres meses seguidos.
+E: Regla 13.8: pierde validez si no se hacen los reconocimientos en plazo, si no se refrenda o cuando el buque cambie su pabellón por el de otro Estado.
+
+P: Según la regla I/14 modificada por el Acuerdo de Ciudad del Cabo, si los certificados no se extienden en francés ni en inglés, el texto irá acompañado de:
++ Una traducción a uno de estos idiomas.
+- Una traducción al español y al ruso.
+- Una traducción a todos los idiomas OMI.
+- Un certificado de la sede de la OMI.
+E: Regla 14: si el idioma utilizado no es el francés ni el inglés, el texto irá acompañado de una traducción a uno de estos idiomas.
+
+P: Según la regla I/11 modificada por el Acuerdo de Ciudad del Cabo, cuando se conceda una exención a un buque pesquero (no exento por la regla 3.3), se le expedirá:
++ Un Certificado internacional de exención para buque pesquero.
+- Un Certificado de conformidad con el anexo V del RD 1032/1999.
+- Un Inventario del equipo como suplemento del certificado de arqueo.
+- Un Documento de cumplimiento expedido por el Estado rector del puerto.
+E: Regla 11.3: además del Certificado internacional de seguridad para buque pesquero (con su Inventario del equipo), se expide un Certificado internacional de exención.
+
+P: Según la regla V/1 modificada por el Acuerdo de Ciudad del Cabo, en el método IIIF de protección contra incendios la superficie de cualquier espacio de alojamiento limitado por divisiones de clase A o B no excederá, en principio, de:
++ 50 m².
+- 25 m².
+- 75 m².
+- 100 m².
+E: Regla V/1.2.c): método IIIF, detección automática y alarma; la superficie no excederá de 50 m², que la Administración puede aumentar para espacios públicos.
+
+P: Según el art. 1 del RD 1032/1999, sus normas de seguridad se aplican a los buques pesqueros de eslora igual o superior a:
++ 24 metros.
+- 12 metros.
+- 15 metros.
+- 45 metros.
+E: Art. 1.1: buques pesqueros de eslora igual o superior a 24 m, nuevos y existentes, abanderados en España, que faenen en aguas interiores o mar territorial español o que desembarquen sus capturas en puerto español.
+
+P: Según el art. 1 del RD 1032/1999, a un pesquero extranjero de 30 m de eslora le serán de aplicación sus normas de seguridad cuando:
++ Faene en aguas interiores o mar territorial español o desembarque capturas en puerto español.
+- Solicite el abanderamiento en España o su inscripción en el Registro Especial de Canarias.
+- Navegue por la zona económica exclusiva española en tránsito hacia otros caladeros.
+- Pertenezca a un armador con domicilio social en España aunque faene en alta mar.
+E: Art. 1.1: se aplica si el buque está abanderado en España, faena en aguas interiores o mar territorial español o desembarca sus capturas en puerto español.
+
+P: Según el art. 2 del RD 1032/1999, la eslora (L) es el 96 % de la eslora total en una flotación correspondiente al 85 % del puntal mínimo, o la distancia de la cara proel de la roda al eje de la mecha del timón en esa flotación:
++ Si esta segunda magnitud es mayor.
+- Si esta segunda magnitud es menor.
+- Si el buque tiene más de 45 m.
+- Si lo decide el armador del buque.
+E: Art. 2.6: se toma la eslora entre la roda y el eje de la mecha del timón si esa magnitud es mayor que el 96 % de la eslora total.
+
+P: Según el art. 3 del RD 1032/1999, las prescripciones de los capítulos IV, V, VII y IX del anexo del Protocolo de Torremolinos, previstas para buques de L ≥ 45 m, se aplicarán también a:
++ Los pesqueros nuevos de L ≥ 24 m abanderados en España.
+- Los pesqueros existentes de L ≥ 12 m abanderados en España.
+- Los pesqueros de cualquier eslora que faenen en el Atlántico.
+- Los pesqueros nuevos de L ≥ 15 m de cualquier pabellón.
+E: Art. 3.2: a los buques pesqueros nuevos de eslora igual o superior a 24 m abanderados en España, salvo lo dispuesto en el anexo II del RD.
+
+P: Según el art. 6 del Real Decreto 1032/1999, el certificado de conformidad de los buques pesqueros de eslora igual o superior a 24 metros lo expide:
++ La Dirección General de la Marina Mercante.
+- La Secretaría General de Pesca del Ministerio.
+- La organización reconocida que clasifica el buque.
+- La capitanía marítima del puerto de matrícula.
+E: Art. 6.1: la DGMM expide el certificado de conformidad, acompañado de un inventario del equipo y, si procede, de certificados de exención, tras el reconocimiento inicial.
+
+P: Según el art. 6.2 del Real Decreto 1032/1999, el certificado de conformidad de un pesquero de eslora igual o superior a 24 m tiene una validez máxima de:
++ Cuatro años, prorrogables por un año como máximo.
+- Cinco años, prorrogables por tres meses como máximo.
+- Dos años, prorrogables por seis meses como máximo.
+- Cuatro años, sin posibilidad de prórroga alguna.
+E: Art. 6.2: no podrá exceder de cuatro años, prorrogables por un año como máximo (regla I/11 del Protocolo). Pregunta de 2024: se renueva cada cuatro años.
+
+P: Según la regla I/6 del anexo I (parte B) del RD 1032/1999, los reconocimientos intermedios de la estructura y las máquinas de un pesquero de acero construido después del 1-1-2003 se harán:
++ Cada dos años, más o menos tres meses.
+- Cada año, más o menos tres meses.
+- Cada cuatro años, coincidiendo con la renovación.
+- A los intervalos que fije el armador.
+E: Parte B del anexo I: intervalos de dos años más/menos tres meses en buques de materiales distintos de la madera; en los de madera, a los intervalos que especifique la Administración.
+
+P: Según el anexo IV del Real Decreto 1032/1999, la experiencia de estabilidad de un buque pesquero de eslora igual o superior a 24 m se efectuará:
++ Al menos cada diez años.
+- Al menos cada cinco años.
+- Cada vez que se haga una reforma.
+- Solo al construir el buque.
+E: Anexo IV, regla III/9.4: la experiencia de estabilidad y la comprobación del peso en rosca se efectuarán al menos cada diez años (pregunta de 2018).
+
+P: Según el anexo I del RD 1032/1999 (regla III/9.2), un pesquero reformado deberá ser objeto de una nueva prueba de estabilidad si no puede demostrarse por cálculo que sigue cumpliendo los criterios y la variación del desplazamiento en rosca supera:
++ El 2 % del desplazamiento en rosca original.
+- El 1 % del desplazamiento en rosca original.
+- El 5 % del desplazamiento en rosca original.
+- El 10 % del desplazamiento en rosca original.
+E: Regla III/9.2 del anexo I: cuando la variación supere en un 2 % el desplazamiento en rosca original y sea imposible demostrar por cálculo que sigue cumpliendo, nueva prueba de estabilidad.
+
+P: Según el anexo I del Real Decreto 1032/1999, la altura metacéntrica inicial (GM) de un buque pesquero de una sola cubierta no será inferior a:
++ 350 mm.
+- 150 mm.
+- 200 mm.
+- 500 mm.
+E: Regla III/2.1.d): GM no inferior a 350 mm; en buques con superestructura completa puede reducirse con la conformidad de la Administración, pero nunca por debajo de 150 mm.
+
+P: Según el anexo I del RD 1032/1999, en los pesqueros de eslora inferior a 45 m, el lastre utilizado para cumplir los criterios de estabilidad:
++ Habrá de ser permanente, sólido y fijado al buque.
+- Podrá ser líquido y conectado al sistema de lastre.
+- Podrá retirarse libremente en cada marea de pesca.
+- Deberá ser siempre agua de mar en tanques llenos.
+E: Regla III/2.3: en buques de L < 45 m el lastre será permanente, sólido y fijado de manera segura; se puede aceptar lastre líquido en tanques llenos no conectados al bombeo.
+
+P: Según el anexo I del RD 1032/1999, en los cálculos de estabilidad de los buques que faenan con tangones se supondrá que estos forman con la horizontal un ángulo de hasta:
++ 45 grados.
+- 30 grados.
+- 60 grados.
+- 15 grados.
+E: Regla III/4 del anexo I: en los cálculos de estabilidad se supondrá que los tangones forman hasta un ángulo de 45° con la horizontal.
+
+P: Según el anexo I del RD 1032/1999, deberán poder permanecer a flote con estabilidad positiva tras la inundación de cualquier compartimiento los pesqueros de eslora igual o superior a 100 m que lleven a bordo:
++ 100 o más personas.
+- 50 o más personas.
+- 12 o más personas.
+- 200 o más personas.
+E: Regla III/14 del anexo I: buques de eslora igual o superior a 100 m con 100 o más personas a bordo.
+
+P: Según el anexo I del Real Decreto 1032/1999, en los buques pesqueros de eslora inferior a 45 m el mamparo de colisión distará de la perpendicular de proa:
++ No menos de 0,05 L ni más de 0,05 L más 1,35 m.
+- No menos de 0,10 L ni más de 0,10 L más 3 m.
+- No menos de 0,05 L ni más de 0,08 L.
+- No menos de 3 m ni más de 0,05 L más 3 m.
+E: Parte B del anexo I, regla I/2: no menos de 0,05 L ni más de 0,05 L más 1,35 m en los buques de eslora inferior a 45 m.
+
+P: Según el anexo I del Real Decreto 1032/1999, en el puente de los pesqueros cuyos tripulantes trabajan en cubierta con radiobaliza personal habrá un receptor de la señal de:
++ 121,5 MHz.
+- 406 MHz.
+- 156,8 MHz.
+- 9 GHz.
+E: Anexo I, capítulo de protección de la tripulación, regla 5: radiobaliza personal aprobada y receptor detector de la señal de 121,5 MHz en el puente.
+
+P: Según el anexo I del Real Decreto 1032/1999, además de un chaleco salvavidas por persona, los pesqueros llevarán chalecos de respeto a razón de:
++ Uno por cada 6 personas.
+- Uno por cada 10 personas.
+- Uno por cada 4 personas.
+- Dos por cada embarcación.
+E: Regla VII/8.3 del anexo I: chalecos de respeto a razón de uno por cada 6 personas; los tripulantes de cubierta llevan chaleco de inflado automático cuando lo aconsejen la mar o el viento.
+
+P: Según el anexo I del Real Decreto 1032/1999, los botes de rescate de los pesqueros tendrán, con carácter general, una eslora:
++ No inferior a 3,8 m ni superior a 8,5 m.
+- No inferior a 3,3 m ni superior a 7,0 m.
+- No inferior a 4,5 m ni superior a 10 m.
+- No inferior a 3,0 m ni superior a 8,5 m.
+E: Regla VII/23 del anexo I: entre 3,8 y 8,5 m; en buques de L < 45 m puede aceptarse uno menor, no inferior a 3,3 m.
+
+P: Según el anexo II del Real Decreto 1032/1999, los pesqueros nuevos de eslora inferior a 45 m llevarán embarcaciones de supervivencia arriables desde cualquier banda con capacidad conjunta, como mínimo, del:
++ 200 % de las personas a bordo.
+- 100 % de las personas a bordo.
+- 150 % de las personas a bordo.
+- 300 % de las personas a bordo.
+E: Regla VII/5.3 bis (anexo II): capacidad conjunta del 200 % del número total de personas a bordo y un bote de rescate, salvo que la Administración lo considere innecesario.
+
+P: Según el anexo II del Real Decreto 1032/1999, el número de aros salvavidas que llevarán los pesqueros nuevos de eslora inferior a 45 m es de:
++ 4 aros.
+- 6 aros.
+- 8 aros.
+- 2 aros.
+E: Regla VII/10.1.c) (anexo II): cuatro aros en buques de L < 45 m; seis en los de 45 a 75 m.
+
+P: Según el anexo II del RD 1032/1999, en los pesqueros nuevos de 24 a 60 m de eslora (parte C del capítulo V), se dispondrá como mínimo de:
++ Dos bombas contra incendios.
+- Una bomba contra incendios.
+- Tres bombas contra incendios.
+- Cuatro bombas contra incendios.
+E: Regla V/35 (anexo II): no obstante el apartado 1 de la regla 35, se dispondrá al menos de dos bombas contra incendios.
+
+P: Según el anexo IV del RD 1032/1999, las cubiertas de trabajo situadas dentro de una superestructura cerrada tendrán una altura libre para estar de pie no inferior a:
++ 2 metros en cualquier punto.
+- 1,8 metros en cualquier punto.
+- 2,2 metros en la zona central.
+- 1,9 metros en el 75 % de la superficie.
+E: Regla II/16 del anexo IV: altura libre de al menos 2 m, dos salidas en bandas opuestas y ventilación fija de al menos seis renovaciones de aire por hora.
+
+P: Según el anexo IV del Real Decreto 1032/1999, en los pesqueros de eslora igual o superior a 45 m la fuente de energía eléctrica de emergencia permitirá el funcionamiento de las instalaciones durante al menos:
++ 8 horas.
+- 3 horas.
+- 18 horas.
+- 36 horas.
+E: Regla IV/17 del anexo IV: no inferior a 8 horas para buques de L ≥ 45 m.
+
+P: Según el anexo III del RD 1032/1999, en la «zona sur» (Mediterráneo y 20 millas de las costas de España y Portugal), los pesqueros de eslora inferior a 45 m no necesitarán más de:
++ Dos trajes de inmersión.
+- Un traje de inmersión por persona.
+- Cuatro trajes de inmersión.
+- Seis trajes de inmersión.
+E: Anexo III, B), apartado 2: para los buques de eslora inferior a 45 m no se necesitarán más de dos trajes de inmersión.
+
+P: Según el art. 2 del Real Decreto 1216/1997, sobre seguridad y salud en el trabajo a bordo de los buques de pesca, es buque de pesca nuevo el que tiene una eslora entre perpendiculares igual o superior a:
++ 15 metros.
+- 18 metros.
+- 24 metros.
+- 12 metros.
+E: Art. 2.2: buque nuevo, Lpp ≥ 15 m y contrato desde el 23-11-1995; art. 2.3: existente, Lpp ≥ 18 m que no sea nuevo.
+
+P: Según el art. 2 del Real Decreto 1216/1997, a efectos de esta norma no se consideran trabajadores:
++ Los prácticos de puerto.
+- Los aprendices a bordo.
+- Las personas en formación.
+- Los patrones de pesca.
+E: Art. 2.5: se excluye al personal de tierra que trabaja a bordo de un buque atracado y a los prácticos de puerto; se incluyen las personas en formación y los aprendices.
+
+P: Según el art. 3 del Real Decreto 1216/1997, el informe detallado de los sucesos ocurridos en el mar que afecten o puedan afectar a la salud de los trabajadores lo transmitirá el armador a:
++ La autoridad laboral.
+- La capitanía marítima.
+- La autoridad sanitaria.
+- El Instituto Social de la Marina.
+E: Art. 3.1.b): el informe se transmite a la autoridad laboral y los sucesos se consignan en el cuaderno de bitácora; las autoridades laborales remiten copia a las sanitarias (disposición adicional única).
+
+P: Según el art. 4 del Real Decreto 1216/1997, los buques de pesca existentes deberán cumplir las disposiciones mínimas de seguridad y salud que figuran en:
++ El anexo II.
+- El anexo I.
+- El anexo III.
+- El anexo IV.
+E: Art. 4: buques nuevos y reformas importantes, anexo I; buques existentes, anexo II (como máximo el 23-11-2002, disposición transitoria única).
+
+P: Según el art. 7 del Real Decreto 1216/1997, la formación especializada que el armador debe garantizar a quien pueda mandar el buque incluye, entre otras materias:
++ La estabilidad del buque en las condiciones previsibles de carga y pesca.
+- La gestión económica de la empresa pesquera y la comercialización.
+- La legislación laboral sobre contratación de pescadores extranjeros.
+- La biología de las especies capturadas y las vedas del caladero.
+E: Art. 7: prevención de enfermedades profesionales y accidentes, incendios y salvamento, estabilidad del buque y procedimientos de navegación y radio.
+
+P: Según el anexo I del RD 1216/1997, la fuente de energía eléctrica de emergencia de un buque de pesca nuevo garantizará el funcionamiento simultáneo de los servicios esenciales durante un mínimo de:
++ Tres horas.
+- Una hora.
+- Seis horas.
+- Ocho horas.
+E: Anexo I, punto 2.2: comunicación interna, detectores y señales de emergencia, luces de navegación, iluminación de emergencia, radio y bomba de emergencia contraincendios durante al menos tres horas.
+
+P: Según el anexo I del RD 1216/1997, cuando la protección contra caídas por una escotilla o de una cubierta a otra se haga mediante una baranda, esta tendrá una altura mínima de:
++ Un metro.
+- 0,9 metros.
+- 1,2 metros.
+- 0,75 metros.
+E: Anexo I, punto 11.2: si la protección se realiza mediante una baranda, tendrá una altura mínima de un metro.
+
+P: Según el anexo I del RD 1216/1997, cuando el control de los motores se efectúe en la sala de máquinas, deberá hacerse desde:
++ Un local separado y aislado, accesible sin atravesar la sala.
+- Un pupitre situado en el centro de la propia sala de máquinas.
+- La caseta de gobierno exclusivamente, sin puesto en la sala.
+- Un local contiguo al que solo se accede desde la sala de máquinas.
+E: Anexo I, punto 12.2: local separado, aislado acústica y térmicamente y accesible sin atravesar la sala; el puente de gobierno se considera un local que cumple esos requisitos.
+
+P: Según el anexo I del Real Decreto 1216/1997, antes de cualquier salida del buque del puerto deberá comprobarse que se encuentran a bordo:
++ Los extintores y demás equipos portátiles contra incendios.
+- Los certificados médicos de todos los tripulantes del buque.
+- Las licencias de pesca y el diario electrónico de capturas.
+- Las provisiones de agua dulce para un mes de navegación.
+E: Anexo I, punto 5.2: antes de cualquier salida del buque del puerto deberá comprobarse que los extintores y demás equipos portátiles de lucha contra incendios se encuentran a bordo.
+
+P: Según el anexo III del RD 1216/1997, los buques de pesca deberán disponer, entre los medios de salvamento por radio, de:
++ Una radiobaliza de localización de siniestros con zafa hidrostática.
+- Un respondedor de radar en cada aro salvavidas y en cada balsa.
+- Un receptor NAVTEX y un equipo Inmarsat para todas las zonas.
+- Tres aparatos radiotelefónicos bidireccionales de ondas métricas.
+E: Anexo III, punto 1: medios para sacar a los trabajadores del agua y medios de salvamento por radio, en especial una radiobaliza de localización de siniestros con zafa hidrostática.
+
+P: Según el anexo III del Real Decreto 1216/1997, debe existir un cuadro orgánico con las instrucciones que cada trabajador debe seguir en caso de emergencia:
++ Si la eslora es superior a 45 m o la tripulación es de cinco trabajadores o más.
+- En todos los buques de pesca, sea cual sea su eslora y el número de tripulantes.
+- Si la eslora es igual o superior a 24 m o la tripulación es de diez o más trabajadores.
+- Solo en los buques de pesca nuevos de eslora entre perpendiculares de 15 m o más.
+E: Anexo III, punto 5: eslora superior a 45 m o tripulación de cinco trabajadores o más (pregunta de 2021).
+
+P: Según el apartado 6 del anexo III del RD 1216/1997, los trabajadores de un buque de pesca deberán ser convocados para realizar un ejercicio de salvamento, en puerto o en el mar:
++ Cada mes.
+- Cada semana.
+- Cada tres meses.
+- Cada seis meses.
+E: Anexo III, punto 6: cada mes se deberá convocar a los trabajadores en el puerto o en el mar para un ejercicio de salvamento (pregunta de 2026).
+
+P: Según el anexo IV del RD 1216/1997, los equipos de protección individual que se utilicen como prendas de vestir o por encima de ellas deberán ser:
++ De colores vivos, que contrasten con el medio marino y bien visibles.
+- De color azul marino o gris para no alterar el comportamiento del pescado.
+- De tejido ignífugo homologado, de color blanco y con bandas retrorreflectantes.
+- De color negro o verde oscuro para disimular la suciedad del trabajo pesquero.
+E: Anexo IV, punto 2: deberán ser de colores vivos, contrastar con el medio marino y ser bien visibles.
+
+P: Según el art. 2 del Reglamento (UE) 2017/1130, la eslora de un barco de pesca equivale a:
++ Su longitud máxima, medida en línea recta de proa a popa.
+- El 96 % de la eslora total en la flotación al 85 % del puntal.
+- La longitud entre la perpendicular de proa y la de popa.
+- La eslora de la flotación de máxima carga en agua salada.
+E: Art. 2.1: la longitud máxima, desde el extremo anterior de la proa hasta el extremo posterior de la popa; se mide en metros con dos decimales.
+
+P: Según el art. 2 del Reglamento (UE) 2017/1130, a efectos de medir la eslora de un barco de pesca, la popa no incluye:
++ Los timones y las plataformas sumergibles.
+- La empavesada y el peto de popa.
+- La estructura estanca del casco.
+- El alcázar y la barandilla de la traína.
+E: Art. 2.1.b): la popa incluye estructura estanca, peto, alcázar, barandilla de la traína y empavesada, excepto batayolas, arbotantes, motores de propulsión, timones, escalerillas y plataformas sumergibles.
+
+P: Según el art. 3 del Reglamento (UE) 2017/1130, la manga de un barco de pesca es su anchura máxima tal como se define en:
++ El anexo I del Convenio internacional sobre arqueo de buques de 1969.
+- El Convenio internacional sobre líneas de carga de 1966 y su Protocolo.
+- El Protocolo de Torremolinos de 1993 y el Acuerdo de Ciudad del Cabo.
+- La norma ISO 3046/1 y el Código de estabilidad sin avería de la OMI.
+E: Art. 3: anchura máxima según el anexo I del Convenio de arqueo de 1969, medida en metros con dos decimales.
+
+P: Según el art. 4 del Reglamento (UE) 2017/1130, el arqueo bruto de los barcos de pesca de eslora total inferior a 15 metros se medirá:
++ Con la fórmula del anexo I del propio Reglamento.
+- Según el anexo I del Convenio de arqueo de 1969.
+- Con la fórmula del RD 543/2007 para pesqueros.
+- Según el sistema Moorsom de toneladas Registro.
+E: Art. 4: los de eslora total ≥ 15 m, según el anexo I del Convenio de 1969; los de < 15 m, con la fórmula GT = K1 · V del anexo I del Reglamento.
+
+P: Según el art. 5 del Reglamento (UE) 2017/1130, la potencia del motor de un barco de pesca se expresará en:
++ Kilovatios (kW).
+- Caballos de vapor (CV).
+- Caballos ingleses (HP).
+- Kilopondímetros por segundo.
+E: Art. 5.1: total de la máxima potencia continua obtenible al volante de cada motor de propulsión, sin deducir la maquinaria auxiliar; unidad, el kilovatio (kW), según la norma ISO 3046/1.
+
+P: Según el art. 5 del Reglamento (UE) 2017/1130, si el motor del barco de pesca incluye un reductor integrado, la potencia se medirá:
++ En el elemento de salida del empalme del reductor.
+- En el volante del motor, antes del reductor integrado.
+- En la hélice, descontando las pérdidas de la línea de ejes.
+- En el alternador de cola acoplado al reductor integrado.
+E: Art. 5.1: en los casos en que el motor incluya un reductor integrado, la potencia se medirá en el elemento de salida del empalme del reductor.
+
+P: Según el art. 6 del Reglamento (UE) 2017/1130, la fecha de entrada en servicio de un barco de pesca será, con carácter general, la fecha de:
++ La primera expedición de un certificado oficial de seguridad.
+- La firma del contrato de construcción del barco de pesca.
+- La colocación de la quilla o fase equivalente de construcción.
+- La primera venta de capturas en una lonja de la Unión.
+E: Art. 6: la primera expedición de un certificado oficial de seguridad; si no se expidió, o el barco entró en servicio antes del 1-12-1986, la de la primera inscripción en un registro oficial.
+
+P: El Reglamento (UE) 2017/1130, por el que se definen las características de los barcos de pesca, derogó:
++ El Reglamento (CEE) n.º 2930/86.
+- La Directiva 97/70/CE del Consejo.
+- El Reglamento (CE) n.º 26/2004.
+- La Directiva 93/103/CE del Consejo.
+E: Art. 8: queda derogado el Reglamento (CEE) n.º 2930/86; las referencias a él se entienden hechas al nuevo Reglamento según la tabla de correspondencias del anexo III.
