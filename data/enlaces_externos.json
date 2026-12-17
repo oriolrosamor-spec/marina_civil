@@ -395,5 +395,10 @@
  ],
  "E061": [
   {"titulo": "Real Decreto 784/2021, Reglamento de buques y embarcaciones históricos y sus reproducciones singulares", "boe": "BOE-A-2021-16031", "alcance": "Real decreto (disposiciones transitorias y finales) y Reglamento, artículos 1 a 25", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-16031"}
+ ],
+ "E063": [
+  {"titulo": "Real Decreto 210/2004, sistema de seguimiento y de información sobre el tráfico marítimo (texto consolidado)", "boe": "BOE-A-2004-2752", "alcance": "Arts. 1 a 28, disposiciones y anexos I a IV", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2752"},
+  {"titulo": "Orden TRM/1376/2025, modifica el apartado 4 del anexo I del RD 210/2004", "boe": "BOE-A-2025-24551", "alcance": "Certificados de seguro y de responsabilidad civil en los sistemas de notificación", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-24551"},
+  {"titulo": "Directiva 2002/59/CE, sistema comunitario de seguimiento y de información sobre el tráfico marítimo", "boe": "CELEX 32002L0059", "alcance": "Contexto: directiva que transpone el RD 210/2004", "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32002L0059"}
  ]
 }
