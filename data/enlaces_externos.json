@@ -414,5 +414,9 @@
   {"titulo": "Convenio COLREG 1972, instrumento de adhesión de España (texto consolidado)", "boe": "BOE-A-1977-15605", "alcance": "Reglas 1 a 41 y anexos I a IV, con las enmiendas publicadas", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1977-15605"},
   {"titulo": "Enmiendas de 2007 al COLREG, Resolución A.1004(25)", "boe": "BOE-A-2010-4648", "alcance": "Anexo IV: señales de peligro (alerta LSD, Inmarsat, radiobalizas)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-4648"},
   {"titulo": "Enmiendas de 2013 al COLREG, Resolución A.1085(28)", "boe": "BOE-A-2017-377", "alcance": "Parte F: verificación del cumplimiento (reglas 39 a 41)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-377"}
+ ],
+ "E065": [
+  {"titulo": "Real Decreto 963/2013, tripulaciones mínimas de seguridad de los buques de pesca y auxiliares de pesca", "boe": "BOE-A-2013-13808", "alcance": "Arts. 1 a 21, disposiciones y anexos I (cuadro de tripulaciones) y II (documento)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-13808"},
+  {"titulo": "Resolución A.1047(27) de la OMI: Principios relativos a la dotación mínima de seguridad (en inglés)", "boe": "OMI A 27/Res.1047", "alcance": "Resolución y anexos 1 a 5 completos", "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1047%2827%29.pdf"}
  ]
 }
