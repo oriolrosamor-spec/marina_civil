@@ -590,5 +590,11 @@
   {"titulo": "Reglamento (CEE) 3577/92, cabotaje marítimo", "boe": "DOUE-L-1992-81998", "alcance": "Arts. 1 a 11", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-1992-81998"},
   {"titulo": "Real Decreto 1516/2007, líneas regulares de cabotaje y navegaciones de interés público", "boe": "BOE-A-2007-20272", "alcance": "Texto consolidado completo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20272"},
   {"titulo": "Texto refundido de la Ley de Puertos del Estado y de la Marina Mercante (RDL 2/2011)", "boe": "BOE-A-2011-16467", "alcance": "Arts. 8, 256 y 257", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467"}
+ ],
+ "E093": [
+  {"titulo": "Real Decreto 393/1996, Reglamento General de Practicaje", "boe": "BOE-A-1996-6171", "alcance": "Texto consolidado completo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-6171"},
+  {"titulo": "Orden FOM/2417/2007, capacitación profesional para el practicaje portuario", "boe": "BOE-A-2007-15087", "alcance": "Texto completo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-15087"},
+  {"titulo": "Orden FOM/1621/2002, exenciones al servicio portuario de practicaje", "boe": "BOE-A-2002-12891", "alcance": "Texto completo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-12891"},
+  {"titulo": "Texto refundido de la Ley de Puertos del Estado y de la Marina Mercante (RDL 2/2011)", "boe": "BOE-A-2011-16467", "alcance": "Arts. 126 y 279 a 281", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467"}
  ]
 }
