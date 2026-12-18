@@ -585,5 +585,10 @@
   {"titulo": "Orden FOM/1194/2011, procedimiento integrado de escala de buques", "boe": "BOE-A-2011-8339", "alcance": "Texto consolidado completo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-8339"},
   {"titulo": "Real Decreto 1334/2012, formalidades informativas de los buques mercantes", "boe": "BOE-A-2012-11895", "alcance": "Texto consolidado completo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-11895"},
   {"titulo": "Reglamento (UE) 2019/1239, entorno europeo de ventanilla única marítima", "boe": "DOUE-L-2019-81208", "alcance": "Arts. 1 a 26", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2019-81208"}
+ ],
+ "E092": [
+  {"titulo": "Reglamento (CEE) 3577/92, cabotaje marítimo", "boe": "DOUE-L-1992-81998", "alcance": "Arts. 1 a 11", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-1992-81998"},
+  {"titulo": "Real Decreto 1516/2007, líneas regulares de cabotaje y navegaciones de interés público", "boe": "BOE-A-2007-20272", "alcance": "Texto consolidado completo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20272"},
+  {"titulo": "Texto refundido de la Ley de Puertos del Estado y de la Marina Mercante (RDL 2/2011)", "boe": "BOE-A-2011-16467", "alcance": "Arts. 8, 256 y 257", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467"}
  ]
 }
