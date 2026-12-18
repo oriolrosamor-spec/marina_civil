@@ -556,5 +556,12 @@
   {"titulo": "Enmiendas MEPC.369(80) al Convenio BWM", "boe": "BOE-A-2024-27080", "alcance": "Nuevo Libro registro del agua de lastre; en vigor el 1-2-2025", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-27080"},
   {"titulo": "Convenio AFS, Londres 2001 (instrumento de adhesión)", "boe": "BOE-A-2007-19242", "alcance": "En vigor el 17-9-2008", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-19242"},
   {"titulo": "Enmiendas MEPC.331(76) al Convenio AFS", "boe": "BOE-A-2023-6187", "alcance": "Cibutrina; en vigor el 1-1-2023", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-6187"}
+ ],
+ "E087": [
+  {"titulo": "Reglamento (UE) 1257/2013, relativo al reciclado de buques", "boe": "DOUE-L-2013-82763", "alcance": "Texto del Reglamento (DOUE L 330 de 10-12-2013) y referencias posteriores", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2013-82763"},
+  {"titulo": "Reglamento (UE) 2024/1157, de traslados de residuos", "boe": "DOUE-L-2024-80606", "alcance": "Art. 82: modifica los arts. 3 y 6 del Reglamento 1257/2013; aplicable desde el 21-5-2026", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80606"},
+  {"titulo": "Convenio de Hong Kong 2009 (instrumento de adhesión de España)", "boe": "BOE-A-2024-10412", "alcance": "Texto del Convenio, anexo y apéndices; en vigor el 25-6-2025", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-10412"},
+  {"titulo": "Decisión de Ejecución (UE) 2016/2323, lista europea de instalaciones de reciclado", "boe": "DOUE-L-2016-82447", "alcance": "Primera lista europea (art. 16), actualizada después por la Comisión", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-82447"},
+  {"titulo": "Decisión de Ejecución (UE) 2016/2325, formato del certificado de inventario", "boe": "DOUE-L-2016-82449", "alcance": "Modelo del certificado de inventario de materiales peligrosos (art. 9)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-82449"}
  ]
 }
