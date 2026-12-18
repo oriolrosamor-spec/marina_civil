@@ -1,0 +1,424 @@
+# E098 · Abanderamiento y matriculación de embarcaciones de recreo, registro de motos náuticas, permiso temporal de navegación y seguro obligatorio
+# Fuentes: RD 1435/2010 (BOE-A-2010-17038); Orden de 16-12-1998 (BOE-A-1999-784); RD 685/2010 consolidado con el RD 186/2023 (BOE-A-2010-9713); RD 607/1999 (BOE-A-1999-9655).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: permiso temporal para exhibición (2017), documentación con tripulación profesional (2018), prórroga del permiso temporal (2020), régimen de las embarcaciones CE de hasta 12 m (2021 y 2025), solicitantes del permiso temporal (2022), validez del permiso (2024) y actos registrables (2026).
+
+P: Según el artículo 2 del Real Decreto 1435/2010, de abanderamiento y matriculación de embarcaciones de recreo, se considera embarcación de recreo la que tiene una eslora de casco comprendida entre:
++ 2,5 y 24 metros.
+- 3 y 24 metros.
+- 2,5 y 15 metros.
+- 5 y 24 metros.
+E: Art. 2.a): toda embarcación, con independencia de su propulsión, cuyo casco tenga una eslora entre 2,5 y 24 m, para fines deportivos o de ocio, aunque se utilice con ánimo de lucro o para entrenamiento.
+
+P: Según el artículo 2 del Real Decreto 1435/2010, una embarcación auxiliar es la destinada al servicio de la embarcación principal cuya eslora y potencia instalada no superan:
++ 4 metros y 8 kW.
+- 5 metros y 15 kW.
+- 3 metros y 5 kW.
+- 4 metros y 11 kW.
+E: Art. 2.b): eslora máxima no superior a 4 m y potencia instalada no superior a 8 kW, destinada exclusivamente al servicio de la principal; solo puede navegar en sus proximidades.
+
+P: Según el artículo 2 del Real Decreto 1435/2010, es un acto registrable:
++ El cambio de motor no fuera borda.
+- El cambio de motor fuera borda.
+- La revisión anual de la radiobaliza.
+- La sustitución de la balsa salvavidas.
+E: Art. 2.o): son actos registrables las transferencias de propiedad, las obras de reparación o transformación, las reformas o gran reparación, los cambios de motor no fuera borda, de matrícula, de nombre y de lista, la baja y la creación, modificación o extinción de gravámenes.
+
+P: Según el artículo 2 del Real Decreto 1435/2010, entre los artefactos flotantes o de playa se encuentran los patines provistos de motor con una potencia inferior a:
++ 3,5 kW de potencia.
+- 5 kW de potencia.
+- 7,5 kW de potencia.
+- 2,5 kW de potencia.
+E: Art. 2.q): artefactos flotantes o de playa: piraguas, kayaks y canoas sin motor; patines con pedales o con motor de menos de 3,5 kW; motos náuticas; tablas a vela; tablas deslizantes con motor; instalaciones flotantes fondeadas y similares.
+
+P: Según el artículo 2 del Real Decreto 1435/2010, a efectos de esta norma NO se consideran pasajeros:
++ Los niños menores de un año.
+- Los niños menores de cuatro años.
+- Los invitados del propietario.
+- Los usuarios autorizados.
+E: Art. 2.t): son pasajeros las personas a bordo excepto los niños menores de un año, el patrón y los tripulantes, y las personas empleadas a bordo en cometidos relacionados con las actividades de la embarcación.
+
+P: Según el artículo 3 del Real Decreto 1435/2010, quedan excluidas de su ámbito de aplicación:
++ Las de lista sexta con más de doce pasajeros.
+- Las de lista séptima con eslora superior a doce metros.
+- Las de lista sexta con tripulación profesional a bordo.
+- Las de lista séptima construidas por aficionados.
+E: Art. 3.2: están excluidas las embarcaciones con permiso temporal de navegación y las de lista sexta que transporten más de doce pasajeros; las históricas, las de regatas y los artefactos de playa no están obligados o tienen norma propia.
+
+P: Según el artículo 4 del Real Decreto 1435/2010, si una embarcación se adquiere mediante arrendamiento financiero con opción a compra, el procedimiento de abanderamiento puede iniciarlo:
++ La entidad financiera o el arrendatario.
+- La entidad financiera propietaria, en exclusiva por ser dueña.
+- El concesionario que vendió la embarcación.
+- El arrendatario que la usa, tras ejercer la opción.
+E: Art. 4.1: el procedimiento lo inicia el propietario o su representante ante el distrito marítimo del puerto de matrícula elegido; en el arrendamiento financiero con opción a compra, puede iniciarlo tanto la entidad financiera como el arrendatario.
+
+P: Según el artículo 4 del Real Decreto 1435/2010, la preinscripción de embarcaciones de recreo obligadas a su registro se hace por resolución del jefe de distrito a instancia de:
++ Una comercializadora o astillero español.
+- El futuro comprador de la embarcación.
+- Una entidad colaboradora de inspección.
+- La capitanía marítima de primera categoría.
+E: Art. 4.3: mediante resolución expresa del jefe de distrito y previa instancia de una empresa comercializadora o astillero español, aportando solicitud, declaraciones responsables, tasas, certificado de navegabilidad y, en su caso, la baja en el registro de procedencia.
+
+P: Según el artículo 4 del Real Decreto 1435/2010, si una embarcación preinscrita se vende, la resolución de preinscripción sirve como permiso provisional de navegación durante:
++ 6 meses desde la transmisión.
+- 3 meses desde la transmisión.
+- 1 año desde la transmisión.
+- 6 meses desde la preinscripción.
+E: Art. 4.3: servirá de permiso provisional de navegación durante 6 meses desde la transmisión, acompañado del documento de transmisión; solo en el mar territorial y dentro de su categoría de diseño. Si no se inscribe en ese plazo, caduca.
+
+P: Según el artículo 13 del Real Decreto 1435/2010, si el jefe de distrito marítimo no resuelve en plazo la solicitud de abanderamiento, esta se entiende:
++ Desestimada al cabo de un mes.
+- Estimada al cabo de un mes.
+- Desestimada al cabo de tres meses.
+- Estimada al cabo de quince días.
+E: Art. 13.1: la resolución se dicta en un mes desde la solicitud; transcurrido el plazo sin resolución expresa, se entiende desestimada. Cabe alzada ante el Director General de la Marina Mercante (art. 13.3).
+
+P: Según el artículo 12 del Real Decreto 1435/2010, para la inscripción en el registro de las embarcaciones sujetas a esta norma, la inscripción en el Registro de bienes muebles:
++ No será exigible en ningún caso.
+- Será exigible si están hipotecadas.
+- Será exigible para las de lista sexta.
+- Será exigible si superan doce metros.
+E: Art. 12: para la inscripción en el registro de estas embarcaciones no será exigible en ningún caso la inscripción en el Registro de bienes muebles.
+
+P: Según el artículo 6 del Real Decreto 1435/2010, a toda embarcación registrada y abanderada con tripulación no profesional se le expide:
++ El certificado de registro español-permiso de navegación.
+- El rol de despacho y dotación según el modelo oficial aprobado.
+- La patente de navegación.
+- El certificado de inscripción con número secuencial anualizado.
+E: Art. 6: a las embarcaciones con tripulación no profesional se les expide el certificado de registro español-permiso de navegación; las que tienen tripulación profesional llevan el modelo oficial de rol.
+
+P: Según el artículo 7 del Real Decreto 1435/2010, el nombre de la embarcación de recreo es obligatorio:
++ Si su eslora supera doce metros.
+- Si está inscrita en lista sexta.
+- Si su eslora supera ocho metros.
+- En todas las embarcaciones de recreo.
+E: Art. 7.1: el nombre es obligatorio para las de eslora superior a 12 m y potestativo para las iguales o inferiores; lo propone el interesado y lo asigna el distrito, en alfabeto latino.
+
+P: Según el artículo 7 del Real Decreto 1435/2010, el indicativo de matrícula de una embarcación de recreo se pinta o fija de forma permanente:
++ En ambas amuras, lo más alto posible.
+- En la popa, junto al puerto de matrícula.
+- En la amura de estribor y en la popa.
+- En las aletas, cerca de la flotación.
+E: Art. 7.4: en ambas amuras, a la máxima altura posible de la línea de flotación, de tamaño suficiente y de color claro sobre cascos oscuros y oscuro sobre cascos claros. El nombre puede ir en amuras, aletas o popa.
+
+P: Según el artículo 7 del Real Decreto 1435/2010, las embarcaciones auxiliares llevan:
++ El indicativo de la principal con la expresión «Aux».
+- Un indicativo propio asignado por el distrito marítimo.
+- El nombre de la principal seguido de un número.
+- Ninguna marca, por navegar cerca de la principal.
+E: Art. 7.5: llevan el mismo indicativo de matrícula de la principal, sin nombre, añadiendo entre paréntesis «Aux» y el indicativo de la principal; si hay varias, números correlativos.
+
+P: Según el artículo 8 del Real Decreto 1435/2010, las embarcaciones de recreo de eslora igual o inferior a 12 metros con marcado CE en la embarcación y en su equipo propulsor:
++ Están exentas de abanderamiento, matrícula y despacho.
+- Están exentas de seguro obligatorio y de despacho.
+- Se matriculan en la lista séptima del registro.
+- Deben abanderarse y llevar el certificado de navegabilidad.
+E: Art. 8.1: están exentas de la obligación de abanderamiento y matriculación, así como de despacho, siempre que la embarcación y su equipo propulsor tengan marcado CE; pueden abanderarse a petición expresa del titular.
+
+P: Según el artículo 8 del Real Decreto 1435/2010, antes de su entrada en servicio, las embarcaciones CE de hasta 12 metros acogidas al régimen especial obtienen del distrito marítimo:
++ Un certificado de inscripción en quince días.
+- Un permiso temporal de navegación en un mes.
+- Una patente de navegación en quince días.
+- Un certificado de registro en tres meses.
+E: Art. 8.1 y 8.6: deben obtener un certificado de inscripción, que el distrito expide en un plazo máximo de quince días a instancia del adquirente, con número secuencial anualizado.
+
+P: Según el artículo 8 del Real Decreto 1435/2010, el certificado de inscripción de las embarcaciones CE de hasta 12 metros sustituye, en estas embarcaciones, al:
++ Certificado de navegabilidad.
+- Seguro de responsabilidad civil.
+- Título del patrón de la embarcación.
+- Despacho de la Capitanía Marítima.
+E: Art. 8.7: el certificado de inscripción sustituye al certificado de navegabilidad del RD 1434/1999 y en él constan las inspecciones a que esté sujeta la embarcación.
+
+P: Según el artículo 8 del Real Decreto 1435/2010, las embarcaciones CE de hasta 12 metros acogidas al régimen especial solo pueden navegar:
++ En el mar territorial español, según su categoría de diseño.
+- En aguas interiores, sin alejarse más de cinco millas de la costa.
+- En cualquier zona, si llevan radiobaliza de 406 MHz.
+- Hasta 12 millas de la costa, sea cual sea su categoría de diseño.
+E: Art. 8.2: solo podrán navegar en el mar territorial español y no podrán sobrepasar las zonas de navegación de su categoría de diseño.
+
+P: Según el artículo 8 del Real Decreto 1435/2010, el indicativo de inscripción de las embarcaciones CE de hasta 12 metros se pinta en ambas amuras en color:
++ Blanco sobre casco oscuro y negro sobre casco claro.
+- Rojo sobre casco claro y blanco sobre casco oscuro.
+- Azul sobre casco claro y amarillo sobre casco oscuro.
+- Negro en cualquier caso, con borde blanco.
+E: Art. 8.4: indicativo de inscripción en ambas amuras, a la máxima altura posible, blanco sobre cascos oscuros y negro sobre cascos claros. El nombre es potestativo.
+
+P: Según el artículo 10 del Real Decreto 1435/2010, una embarcación procedente de otro Estado de la UE, sin marcado CE, puede registrarse sin presentar proyecto si tiene menos de 24 metros de eslora, figura en la base de datos de la DGMM y su antigüedad es inferior a:
++ 25 años de antigüedad.
+- 12 años de antigüedad.
+- 18 años de antigüedad.
+- 35 años de antigüedad.
+E: Art. 10.2: embarcaciones previamente registradas en otro Estado de la UE con menos de 25 años y eslora inferior a 24 m pueden registrarse sin proyecto si la marca y modelo figuran en la base de datos de embarcaciones homologadas por la DGMM.
+
+P: Según el artículo 11 del Real Decreto 1435/2010, una embarcación nueva construida por un aficionado puede abanderarse:
++ En la séptima, con proyecto de técnico competente.
+- En la lista sexta, con proyecto de técnico competente.
+- En cualquier lista, sin proyecto si mide menos de 6 m.
+- En la lista séptima, sin proyecto ni reconocimiento.
+E: Art. 11.1: en la lista séptima con un proyecto firmado por técnico competente y reconocimiento inicial. Para la lista sexta o para comercializarla necesita antes el marcado CE (art. 11.2).
+
+P: Según el artículo 14 del Real Decreto 1435/2010, si la resolución de abanderamiento no se pronuncia sobre la licencia de estación de barco, la embarcación:
++ Solo puede navegar por el mar territorial.
+- No puede salir de puerto hasta tener la licencia.
+- Puede navegar sin límites si lleva VHF portátil.
+- Puede navegar hasta 12 millas de la costa.
+E: Art. 14.1: en ese caso la resolución menciona la obligación de navegar únicamente por el mar territorial español y sin sobrepasar las zonas de su categoría de diseño.
+
+P: Según el artículo 17 del Real Decreto 1435/2010, el certificado de registro español-permiso de navegación se renueva cada:
++ Cinco años, pidiéndolo tres meses antes.
+- Diez años, pidiéndolo un mes antes.
+- Cinco años, pidiéndolo un mes después.
+- Tres años, pidiéndolo seis meses antes.
+E: Art. 17.1: se renueva cada cinco años y el propietario debe pedirlo tres meses antes de que termine su validez. Si caduca sin renovar, no se puede navegar.
+
+P: Según el artículo 17 del Real Decreto 1435/2010, la transferencia de titularidad de una embarcación de recreo debe comunicarla:
++ El vendedor, en tres meses, ante cualquier distrito.
+- El comprador, en un mes, ante el distrito de matrícula.
+- El vendedor, en un mes, ante el distrito de matrícula.
+- El comprador, en seis meses, ante la capitanía.
+E: Art. 17.3: la transferencia debe comunicarla el vendedor y, potestativamente, el comprador, en el plazo máximo de tres meses desde la fecha de la transferencia, ante cualquier distrito marítimo.
+
+P: Según el artículo 18 del Real Decreto 1435/2010, el nuevo certificado de registro-permiso de navegación expedido por canje por deterioro o ilegibilidad:
++ Conserva la caducidad del anterior.
+- Tiene una nueva validez de cinco años.
+- Tiene una validez provisional de un año.
+- Caduca a los tres meses desde el canje.
+E: Art. 18.1: el nuevo certificado conserva la misma fecha de caducidad del que se canjea, salvo que el canje se produzca en los tres meses anteriores a su caducidad. Solo se pagan las tasas de anotación y emisión.
+
+P: Según el artículo 16 del Real Decreto 1435/2010, llevar a bordo el certificado de registro, el de navegabilidad y, en su caso, la licencia de estación de barco es responsabilidad de:
++ Los propietarios y, en su caso, los usuarios.
+- El jefe del distrito marítimo donde está matriculada.
+- La entidad colaboradora de inspección que la reconoce.
+- La aseguradora que cubre la responsabilidad civil.
+E: Art. 16.1 y 16.2: los propietarios solicitan el registro y la baja y mantienen los documentos al día; propietarios y, en su caso, usuarios son responsables de llevarlos a bordo.
+
+P: Según el artículo 1 de la Orden de 16 de diciembre de 1998, el procedimiento abreviado de matrícula y registro se aplica a las motos náuticas de finalidad recreativa de personas españolas o extranjeras:
++ Residentes en España, en lista sexta o séptima.
+- No residentes en España, en la lista séptima.
+- Residentes en la Unión Europea, en la lista octava.
+- Residentes en España, en la lista séptima, si alquilan.
+E: Art. 1 de la Orden: motos con finalidad exclusivamente recreativa, de personas físicas o jurídicas españolas o extranjeras residentes en España, que deban matricularse en las listas sexta o séptima.
+
+P: Según el artículo 2 de la Orden de 16 de diciembre de 1998, las motos náuticas se inscriben en un folio electrónico exclusivo abierto en:
++ Las capitanías de primera categoría.
+- Cualquier distrito marítimo del litoral.
+- La Dirección General de la Marina Mercante.
+- Las Autoridades Portuarias del Estado.
+E: Art. 2: en todas las Capitanías de primera categoría se abre un folio separado y exclusivo de carácter electrónico secuencial, dentro de las listas sexta y séptima, para la inscripción de las motos náuticas.
+
+P: Según el artículo 2 de la Orden de 16 de diciembre de 1998, los caracteres de la señal identificativa de una moto náutica tendrán una altura no inferior a:
++ 10 centímetros.
+- 15 centímetros.
+- 20 centímetros.
+- 5 centímetros.
+E: Art. 2: la señal se pinta o fija de forma indeleble, blanca sobre cascos oscuros y negra sobre cascos claros, con una altura no inferior a 10 cm y anchura proporcional.
+
+P: Según el artículo 3 de la Orden de 16 de diciembre de 1998, la Capitanía Marítima asigna la señal identificativa de la moto náutica en un plazo máximo de quince días, mediante un documento que surte los efectos de:
++ Licencia de navegación.
+- Certificado de navegabilidad.
+- Patente de navegación.
+- Rol de despacho.
+E: Art. 3.2: la Capitanía asigna la señal en un plazo máximo de quince días mediante la entrega de un documento que surte los efectos de licencia de navegación, con los datos del titular y de la moto.
+
+P: Según el artículo 3 de la Orden de 16 de diciembre de 1998, si las autoridades requieren el documento de la moto náutica y no está a bordo, el interesado dispone para justificar su existencia de:
++ 5 días hábiles.
+- 10 días hábiles.
+- 48 horas.
+- 15 días naturales.
+E: Art. 3.3: el documento debe mantenerse a bordo cuando la moto navegue; si no se encuentra a bordo, los interesados disponen de cinco días hábiles para justificar su existencia.
+
+P: Según el artículo 5 de la Orden de 16 de diciembre de 1998, la navegación de motos náuticas sin señal identificativa en aguas españolas constituye:
++ Una infracción grave.
+- Una infracción leve.
+- Una infracción muy grave.
+- Un delito contra la seguridad.
+E: Art. 5.1: infracción administrativa grave (art. 115.3.b de la Ley 27/1992). También es grave no comunicar los cambios de titularidad (art. 5.2).
+
+P: Según el artículo 4 de la Orden de 16 de diciembre de 1998, el cambio de titularidad de una moto náutica inscrita debe comunicarlo a la Capitanía donde está inscrita:
++ El adquirente.
+- El vendedor.
+- La aseguradora.
+- El concesionario.
+E: Art. 4: los cambios de titularidad deben ser comunicados por el adquirente a la Capitanía Marítima donde está inscrita la moto, que toma razón del nuevo propietario y extiende la nueva licencia de navegación.
+
+P: Según el artículo 1 del Real Decreto 685/2010, el permiso temporal de navegación se otorga a embarcaciones de recreo:
++ Sin matricular, para su prueba antes de la compra.
+- Matriculadas en otro Estado de la Unión Europea, para su venta.
+- Matriculadas en la lista séptima, para alquilarlas.
+- No matriculadas, para el uso privado de su propietario.
+E: Art. 1.1: a embarcaciones no matriculadas exhibidas en salones náuticos, puertos o locales de importadores, constructores, concesionarios o distribuidores que, antes de su adquisición, se prueban en aguas interiores y mar territorial.
+
+P: Según el artículo 1 del Real Decreto 685/2010, cuando las embarcaciones con permiso temporal se desplazan por mar entre dos puertos españoles atravesando aguas internacionales, el permiso tiene la consideración de:
++ Pasavante provisional.
+- Patente provisional.
+- Despacho provisional.
+- Licencia de estación.
+E: Art. 1.3: en ese caso el permiso temporal tiene la consideración de pasavante provisional del art. 22 del RD 1027/1989.
+
+P: Según el artículo 2 del Real Decreto 685/2010, el procedimiento para obtener un permiso temporal de navegación se inicia a instancia de:
++ Importadores, constructores, concesionarios o distribuidores.
+- Cualquier particular interesado en comprar la embarcación expuesta.
+- Las capitanías marítimas, de oficio, cuando se anuncia la exhibición.
+- Los organizadores del salón náutico en el que se exhibe la embarcación.
+E: Art. 2.1: a instancia de las empresas importadoras, constructoras, concesionarias o distribuidoras, con un impreso de solicitud por cada embarcación.
+
+P: Según el artículo 3 del Real Decreto 685/2010, cuando la embarcación para la que se pide el permiso temporal es un prototipo sin marcado CE, la solicitud se acompaña de:
++ Cálculos de su categoría de diseño, estabilidad y francobordo.
+- Un certificado de navegabilidad de una entidad colaboradora.
+- Un informe favorable de la capitanía marítima del puerto.
+- Una prueba de mar ante un inspector de la DGMM.
+E: Art. 3.b): copia de la declaración de conformidad o marcado CE; si es un prototipo sin marcado CE, los cálculos que demuestren su categoría de diseño, estabilidad y francobordo.
+
+P: Según el artículo 5 del Real Decreto 685/2010, el plazo de validez del permiso temporal de navegación que conste en el permiso:
++ No podrá ser superior a seis meses.
+- No podrá ser superior a un año.
+- No podrá ser superior a tres meses.
+- No podrá ser superior a dos años.
+E: Art. 5.2: si la resolución es favorable, se expide el permiso con su plazo de validez, que en ningún caso podrá ser superior a seis meses. La DGMM resuelve en 15 días; el silencio es desestimatorio (art. 5.3).
+
+P: Según el artículo 6 del Real Decreto 685/2010, contra las resoluciones del Director General de la Marina Mercante sobre permisos temporales de navegación cabe recurso de alzada ante:
++ El Secretario General de Transportes, en un mes.
+- El Ministro de Transportes, en el plazo de tres meses.
+- El Subsecretario del Ministerio, en el plazo de un mes.
+- El capitán marítimo del puerto base, en quince días.
+E: Art. 6: recurso de alzada ante el Secretario General de Transportes en el plazo de un mes desde el día siguiente a la notificación. Se aplica también a las prórrogas (art. 10.5).
+
+P: Según el artículo 7 del Real Decreto 685/2010, la señal alfanumérica que se asigna en el permiso temporal a la embarcación coincide con:
++ Su número de identificación CIN.
+- Su número de bastidor del motor.
+- El número del permiso temporal.
+- El indicativo del distrito marítimo.
+E: Art. 7: se asigna una señal alfanumérica que coincidirá con el número de identificación (CIN), adherida o pintada en el casco con material indeleble.
+
+P: Según el artículo 8 del Real Decreto 685/2010, en las actividades de exhibición con permiso temporal, las embarcaciones no pueden alejarse:
++ Más de 5 millas del puerto base ni de 2 de la costa.
+- Más de 2 millas del puerto base ni de 1 de la costa.
+- Más de 12 millas del puerto base ni de 5 de la costa.
+- Más de 3 millas del puerto base ni de 3 de la costa.
+E: Art. 8.3: los permisos no habilitan para exhibiciones nocturnas, con condiciones meteorológicas adversas ni alejándose más de cinco millas del puerto base ni de dos de la línea de costa.
+
+P: Según el artículo 8 del Real Decreto 685/2010, durante las pruebas de exhibición con permiso temporal solo pueden ir a bordo:
++ Posibles compradores o personal de la empresa.
+- El personal de la empresa y sus familiares directos.
+- Hasta seis invitados por embarcación, sin otra limitación.
+- Las personas que autorice la capitanía marítima del puerto.
+E: Art. 8.3 y 8.4: en las exhibiciones, posibles adquirentes o personal de la empresa responsable, sin superar el máximo de la declaración de conformidad; en los desplazamientos entre puertos, solo personal de la empresa.
+
+P: Según el artículo 10 del Real Decreto 685/2010, si no se resuelve en plazo la solicitud de prórroga de un permiso temporal de navegación, el permiso:
++ Se prorroga automáticamente por periodos iguales.
+- Caduca en la fecha de vencimiento que figura en él.
+- Se prorroga tres meses de forma provisional y no renovable.
+- Se entiende denegada la prórroga por silencio administrativo.
+E: Art. 10.3 y 10.4 (RD 186/2023): la prórroga se resuelve en 15 días; transcurrido el plazo sin resolución, los permisos se prorrogan automáticamente por periodos iguales y sucesivos a los del permiso inicial.
+
+P: Según el artículo 10 del Real Decreto 685/2010, los permisos temporales y sus prórrogas sucesivas para una misma embarcación no pueden extenderse, desde la emisión del primer permiso, más de:
++ Cinco años en conjunto.
+- Dos años y medio en conjunto.
+- Tres años en conjunto.
+- Ocho años en conjunto.
+E: Art. 10.1: el conjunto no puede superar cinco años desde el primer permiso; a los dos años y medio, la embarcación debe superar un reconocimiento extraordinario con el alcance de los periódicos del RD 1434/1999.
+
+P: Según el artículo 12 del Real Decreto 685/2010, el seguimiento y control de los permisos temporales de navegación lo realiza la Dirección General de la Marina Mercante a través de:
++ Las capitanías y los distritos marítimos.
+- Las entidades colaboradoras de inspección.
+- Las Autoridades Portuarias del Estado.
+- Las federaciones de vela y motonáutica.
+E: Art. 12: otorgados los permisos o concedidas las prórrogas, su seguimiento y control lo realiza la DGMM a través de las capitanías marítimas y los distritos marítimos.
+
+P: Según el artículo 2 del Reglamento del seguro obligatorio de embarcaciones de recreo (RD 607/1999), tienen la consideración de embarcaciones de recreo o deportivas a estos efectos las propulsadas a motor, incluidas las motos náuticas, y las que carecen de motor si su eslora supera:
++ Seis metros.
+- Cinco metros.
+- Ocho metros.
+- Doce metros.
+E: Art. 2: los objetos flotantes destinados a la navegación de recreo y deportiva propulsados a motor, incluidas las motos náuticas, así como los que carezcan de motor y tengan una eslora superior a seis metros.
+
+P: Según el artículo 3 del Reglamento del seguro obligatorio de embarcaciones de recreo (RD 607/1999), para los riesgos derivados de participar en regatas, pruebas y competiciones y sus entrenamientos debe suscribirse:
++ Un seguro especial.
+- El seguro obligatorio ordinario.
+- Un aval bancario.
+- Una fianza federativa.
+E: Art. 3.2: debe suscribirse un seguro especial que cubra la responsabilidad civil de los intervinientes, al menos por los importes y alcance del seguro obligatorio; el ordinario excluye las regatas (art. 7.l).
+
+P: Según el artículo 4 del Reglamento del seguro obligatorio de embarcaciones de recreo (RD 607/1999), las embarcaciones extranjeras de recreo deben asegurar su responsabilidad civil cuando naveguen por aguas españolas:
++ Si entran o salen de un puerto español.
+- Si permanecen más de seis meses en aguas españolas.
+- Si su propietario tiene su residencia en España.
+- Si su eslora de casco supera los doce metros.
+E: Art. 4.1: los propietarios de embarcaciones extranjeras que naveguen por el mar territorial y las aguas interiores, siempre que tengan entrada o salida en un puerto español, deben asegurar su responsabilidad o acreditar un seguro equivalente.
+
+P: Según el artículo 5 del Reglamento del seguro obligatorio de embarcaciones de recreo (RD 607/1999), navegar con una embarcación sin el seguro obligatorio se considera:
++ Infracción grave.
+- Infracción leve.
+- Infracción muy grave.
+- Falta administrativa simple.
+E: Art. 5: la navegación de las embarcaciones que no estén aseguradas en la forma establecida será considerada infracción grave, según el capítulo III del título IV de la Ley 27/1992.
+
+P: Según el artículo 6 del Reglamento del seguro obligatorio de embarcaciones de recreo (RD 607/1999), el seguro obligatorio cubre, entre otros riesgos:
++ Los daños a buques por colisión o sin contacto.
+- Los daños sufridos por la embarcación asegurada.
+- La muerte o lesiones del patrón de la embarcación.
+- Las multas impuestas al patrón de la embarcación.
+E: Art. 6.1: muerte o lesiones de terceros, daños materiales a terceros, pérdidas económicas derivadas y daños a buques por colisión o sin contacto. Los daños a la propia embarcación, al patrón y las multas están excluidos (art. 7).
+
+P: Según el artículo 7 del Reglamento del seguro obligatorio de embarcaciones de recreo (RD 607/1999), NO están cubiertas por el seguro obligatorio:
++ Las lesiones de pasajeros que pagan el viaje.
+- Las lesiones de un bañista arrollado por la embarcación.
+- Los daños a otro buque por colisión.
+- Los daños materiales causados a un pantalán ajeno.
+E: Art. 7.b): la cobertura no comprende la muerte o lesiones sufridas por personas transportadas que efectúen pagos para el crucero o viaje. Los daños a terceros y a otros buques sí están cubiertos (art. 6).
+
+P: Según el artículo 8 del Reglamento del seguro obligatorio de embarcaciones de recreo (RD 607/1999), el límite de cobertura de los daños a personas, expresado en pesetas en el texto, es de:
++ 20 millones por víctima y 40 millones por siniestro.
+- 16 millones por víctima y 20 millones por siniestro.
+- 40 millones por víctima y 80 millones por siniestro.
+- 20 millones por víctima, sin límite por siniestro.
+E: Art. 8: daños a personas hasta 20.000.000 de pesetas por víctima, con un máximo de 40.000.000 por siniestro (unos 120.202 € y 240.405 €); daños materiales y pérdidas económicas hasta 16.000.000 por siniestro (unos 96.162 €).
+
+P: Según el artículo 9 del Reglamento del seguro obligatorio de embarcaciones de recreo (RD 607/1999), el seguro debe concertarlo:
++ El naviero o propietario registrado.
+- El patrón habitual de la embarcación.
+- La entidad que la tenga amarrada.
+- El usuario que la haya alquilado.
+E: Art. 9: lo concierta el naviero o propietario, la persona a cuyo nombre figura en el registro; también puede hacerlo cualquier otro interesado, expresando el concepto en el que contrata.
+
+P: Según el artículo 12 del Reglamento del seguro obligatorio de embarcaciones de recreo (RD 607/1999), si el documento que acredita la vigencia del seguro no está a bordo cuando lo requieren las autoridades, el tomador puede justificarla en:
++ 5 días hábiles.
+- 10 días hábiles.
+- 72 horas.
+- 1 mes.
+E: Art. 12: prueba la vigencia el justificante del pago de la prima en curso con la aseguradora, la embarcación, el periodo y la mención de seguro obligatorio; debe ir a bordo y, si no está, hay cinco días hábiles para justificarla.
+
+P: Según el artículo 1 del Reglamento del seguro obligatorio de embarcaciones de recreo (RD 607/1999), además del naviero o propietario y de quien patronea con su autorización, el seguro cubre la responsabilidad civil de:
++ Los esquiadores que pueda arrastrar la embarcación.
+- Los pasajeros que hayan alquilado la embarcación para el viaje.
+- La empresa que repara la embarcación.
+- Los socorristas que asisten a los bañistas en la zona de playa.
+E: Art. 1.1: cubre la responsabilidad civil extracontractual de navieros o propietarios, de las personas autorizadas que la patroneen, de quienes les secunden en su gobierno y de los esquiadores que pueda arrastrar.
+
+P: Según el artículo 17 del Real Decreto 1435/2010, superar la fecha de validez del certificado de registro español-permiso de navegación sin haberlo renovado implica:
++ Su caducidad y la prohibición de navegar.
+- Una prórroga automática de tres meses.
+- Una sanción leve sin efecto en la navegación.
+- Su renovación de oficio por el distrito.
+E: Art. 17.1: la superación de la fecha de validez sin renovar el certificado implica su caducidad y la prohibición de realizar navegación alguna.
+
+P: Según el artículo 18 del Real Decreto 1435/2010, el canje del certificado de registro-permiso de navegación por deterioro, cuando se produce en los tres meses anteriores a su caducidad, tiene la consideración de:
++ Una renovación.
+- Un duplicado.
+- Una nueva matrícula.
+- Un canje provisional.
+E: Art. 18.1: el nuevo certificado conserva la caducidad del canjeado, salvo que el canje se produzca en los tres meses anteriores a la caducidad, en cuyo caso se considera una renovación.
+
+P: Según el artículo 15 del Real Decreto 1435/2010, el pago de la tasa de inscripción en el registro de la embarcación de recreo se acredita:
++ Al solicitar el abanderamiento.
+- Al recoger el certificado de registro.
+- Antes de la primera salida.
+- Al renovar el certificado de registro.
+E: Art. 15.1: el pago de la tasa de inscripción en el registro se acredita al solicitar el abanderamiento; también se exige el pago previo de las tasas de cada acto registrable.
+
+P: Según el artículo 9 del Real Decreto 1435/2010, la solicitud de abanderamiento de una embarcación con marcado CE se acompaña, en su caso, del despacho de aduanas cuando procede de:
++ Países terceros.
+- Otros Estados de la UE.
+- Estados del EEE.
+- Cualquier país extranjero.
+E: Art. 9.1.d): despacho de aduanas, en su caso, para las embarcaciones procedentes de países terceros; además, declaración de conformidad, título de propiedad, representación y, en su caso, baja en el registro de procedencia.

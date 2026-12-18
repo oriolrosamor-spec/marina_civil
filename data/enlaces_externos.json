@@ -614,5 +614,11 @@
  "E097": [
   {"titulo": "Real Decreto 875/2014, titulaciones náuticas para el gobierno de las embarcaciones de recreo", "boe": "BOE-A-2014-10344", "alcance": "Texto consolidado, con el art. 10 en la redacción del RD 1188/2025", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10344"},
   {"titulo": "Real Decreto 1188/2025 (modifica el art. 10 del RD 875/2014 desde el 1-10-2026)", "boe": "BOE-A-2025-27010", "alcance": "Disposición modificadora", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-27010"}
+ ],
+ "E098": [
+  {"titulo": "Real Decreto 1435/2010, abanderamiento y matriculación de las embarcaciones de recreo en las listas sexta y séptima", "boe": "BOE-A-2010-17038", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-17038"},
+  {"titulo": "Orden de 16 de diciembre de 1998, procedimiento abreviado de registro y matrícula de las motos náuticas", "boe": "BOE-A-1999-784", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-784"},
+  {"titulo": "Real Decreto 685/2010, permiso temporal de navegación para determinadas embarcaciones de recreo", "boe": "BOE-A-2010-9713", "alcance": "Texto consolidado, con la redacción del RD 186/2023", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9713"},
+  {"titulo": "Real Decreto 607/1999, Reglamento del seguro obligatorio de responsabilidad civil de las embarcaciones de recreo o deportivas", "boe": "BOE-A-1999-9655", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-9655"}
  ]
 }
