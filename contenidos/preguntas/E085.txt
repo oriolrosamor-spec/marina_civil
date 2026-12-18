@@ -1,0 +1,606 @@
+# E085 · Convenio de Intervención de 1969 y Protocolo de 1973; Convenio OPRC de 1990 y Protocolo OPRC-HNS de 2000
+# Fuentes: Convenio de Intervención (BOE-A-1976-4404); Protocolo de 1973 (BOE-A-1994-10571); listas MEPC.72(38) (BOE-A-1998-12557) y MEPC.100(48) (BOE-A-2005-13818); Convenio OPRC (BOE-A-1995-13531); Protocolo OPRC-HNS (BOE-A-2006-15049).
+# Estilo examen: se cita la norma y el artículo en el enunciado y las opciones tienen longitud parecida.
+# Cubre con otro enfoque las oficiales de 2017 (medidas en caso de urgencia), 2018, 2024 y 2025 (definición de hidrocarburos del art. II.3).
+
+# --- Convenio de Intervención de 1969: ámbito y definiciones ---
+
+P: Según el artículo I.1 del Convenio de Intervención de 1969, las Partes pueden tomar medidas en alta mar frente a peligros que sean:
++ Graves e inminentes para sus costas o intereses conexos.
+- Potenciales o remotos para cualquier zona marítima bajo su soberanía.
+- Leves pero continuados para su mar territorial y zona contigua.
+- Futuros e inciertos para la navegación internacional en la zona.
+E: El art. I.1 permite prevenir, atenuar o eliminar los peligros graves e inminentes para las costas o intereses conexos derivados de un accidente de mar.
+
+P: Según el artículo I.1 del Convenio de Intervención de 1969, la contaminación que justifica la intervención debe derivar de:
++ Un accidente de mar u otros actos relacionados con tal accidente.
+- Las descargas operacionales habituales de los buques en tránsito.
+- La actividad de las instalaciones de exploración de los fondos marinos.
+- Los vertidos deliberados de desechos realizados desde aeronaves.
+E: El art. I.1 se refiere a la contaminación por hidrocarburos «a consecuencia de un accidente de mar u otros actos relacionados con tal accidente».
+
+P: Según el artículo I.2 del Convenio de Intervención de 1969, no se tomará ninguna medida contra:
++ Los buques de guerra y los de Estado en servicio gubernamental no comercial.
+- Los buques tanque que naveguen sin carga en el momento del accidente.
+- Los buques con pabellón de un Estado que no sea Parte en el Convenio de 1969.
+- Los buques de pesca que faenen fuera de la zona económica exclusiva.
+E: El art. I.2 excluye a los buques de guerra y a los buques del Estado afectados a un servicio gubernamental no comercial.
+
+P: Según el artículo II.1 del Convenio de Intervención de 1969, el «accidente de mar» comprende:
++ Un abordaje, varada u otro incidente con daños materiales o su amenaza inmediata.
+- Toda descarga de hidrocarburos producida durante las operaciones de carga en puerto.
+- La pérdida de un contenedor sin consecuencias para el buque ni su cargamento.
+- Cualquier avería de máquinas que obligue al buque a solicitar remolque.
+E: El art. II.1 define el accidente de mar como abordaje, varada u otro incidente de navegación o acontecimiento a bordo o fuera del buque con daños materiales o amenaza inmediata de ellos al buque o su cargamento.
+
+P: Según el artículo II.2 del Convenio de Intervención de 1969, NO se considera «buque»:
++ Una instalación para la explotación de los recursos del subsuelo marino.
+- Un artefacto flotante destinado al transporte de mercancías.
+- Una embarcación de mar de cualquier tipo.
+- Un buque tanque que navega en lastre.
+E: El art. II.2 incluye toda embarcación de mar y todo artefacto flotante, excepto las instalaciones para la exploración o explotación de los fondos marinos y su subsuelo.
+
+P: Según el artículo II.3 del Convenio de Intervención de 1969, ¿cuál de los siguientes productos SÍ es un «hidrocarburo» a efectos del Convenio?
++ El aceite lubricante.
+- El queroseno de aviación.
+- El asfalto o betún.
+- La nafta ligera.
+E: El art. II.3 define hidrocarburos como el petróleo crudo, el fuel-oil, el aceite diésel y el aceite lubricante.
+
+P: Según el artículo II.3 del Convenio de Intervención de 1969, la definición de «hidrocarburos» comprende:
++ Crudo, fuel-oil, aceite diésel y aceite lubricante.
+- Crudo, fuel-oil, gasolina de automoción y queroseno de aviación.
+- Crudo, fuel-oil, aceite diésel, aceite lubricante y bitumen.
+- El petróleo en todas sus manifestaciones, incluidos los refinados.
+E: La lista del art. II.3 es cerrada y la forman cuatro productos. La definición amplia («el petróleo en todas sus manifestaciones») es la del art. 2.1 del OPRC.
+
+P: Un buque cargado de gasolina sufre una varada en alta mar. La gasolina no figura en el artículo II.3 del Convenio de Intervención de 1969. La posible intervención del Estado ribereño se regiría por:
++ El Protocolo de 1973, que cubre los hidrocarburos de la lista no incluidos en el Convenio.
+- El artículo II.3 del Convenio, que se aplica por analogía a todos los productos refinados.
+- El Convenio OPRC de 1990, que regula el derecho de intervención en alta mar.
+- El Protocolo OPRC-HNS de 2000, que regula las sustancias nocivas transportadas a granel.
+E: La lista del Protocolo de 1973 (MEPC.100(48)) incluye los hidrocarburos del anexo I del MARPOL a granel, excluidos el crudo, el fueloil, el aceite diésel y el aceite lubricante, que ya cubre el Convenio de 1969.
+
+P: Según el artículo II.4 del Convenio de Intervención de 1969, entre los «intereses conexos» del Estado ribereño figura:
++ El atractivo turístico de la región considerada.
+- La rentabilidad de las empresas navieras con sede en ese Estado.
+- El valor del cargamento del buque accidentado.
+- La seguridad de las rutas aéreas sobre la zona.
+E: El art. II.4 enumera las actividades costeras, portuarias o de estuarios (incluida la pesca), el atractivo turístico y la salud y bienestar de la región.
+
+P: Según el artículo II.4.a) del Convenio de Intervención de 1969, las actividades pesqueras forman parte de los intereses conexos cuando:
++ Constituyen un medio de subsistencia esencial para los interesados.
+- Se realizan con buques de más de 24 metros de eslora y con licencia del Estado.
+- Están autorizadas por una organización regional de pesca.
+- Se desarrollan fuera de las aguas interiores del Estado.
+E: El art. II.4.a) incluye las actividades de pesquerías que constituyen un medio de subsistencia esencial para los interesados.
+
+P: Según el artículo II.4.c) del Convenio de Intervención de 1969, los intereses conexos incluyen la salud de las poblaciones ribereñas y el bienestar de la región, incluida:
++ La conservación de los recursos biológicos marinos.
+- La protección del patrimonio cultural subacuático.
+- La explotación de los recursos minerales del lecho.
+- La continuidad del tráfico marítimo de pasaje.
+E: El art. II.4.c) menciona la salud de las poblaciones ribereñas y el bienestar de la región, incluida la conservación de los recursos biológicos marinos de la fauna y de la flora.
+
+P: Según el artículo II.5 del Convenio de Intervención de 1969, la «Organización» es:
++ La OCMI, hoy Organización Marítima Internacional.
+- La Organización de Aviación Civil Internacional.
+- El Programa de las Naciones Unidas para el Medio Ambiente.
+- La Organización Internacional del Trabajo.
+E: El art. II.5 se refiere a la Organización Intergubernamental Consultiva de la Navegación Marítima (OCMI), denominación anterior de la OMI.
+
+# --- Condiciones de la intervención (art. III) ---
+
+P: Según el artículo III.a) del Convenio de Intervención de 1969, antes de tomar alguna medida el Estado ribereño consultará a los otros Estados afectados por el accidente y, en particular, a:
++ El Estado o los Estados del pabellón.
+- El Estado del puerto de destino del buque.
+- El Estado donde tenga su sede la sociedad de clasificación.
+- El Estado de nacionalidad del capitán.
+E: El art. III.a) exige consultar a los otros Estados interesados por causa del accidente, en particular al Estado o Estados del pabellón.
+
+P: Según el artículo III.b) del Convenio de Intervención de 1969, el Estado ribereño notificará sin demora las medidas proyectadas a:
++ Las personas físicas o jurídicas interesadas que puedan quedar afectadas, y tendrá en cuenta sus pareceres.
+- El Consejo de Seguridad de las Naciones Unidas, que deberá autorizarlas en un plazo máximo de 48 horas desde la notificación.
+- La sociedad de clasificación del buque, cuya conformidad previa es necesaria para actuar.
+- Los aseguradores del cargamento, que podrán vetar las medidas que superen el valor asegurado.
+E: El art. III.b) obliga a notificar las medidas proyectadas a las personas físicas o jurídicas interesadas que se conozcan y a tener en cuenta sus pareceres.
+
+P: Según el artículo III.c) del Convenio de Intervención de 1969, antes de tomar medidas, el Estado ribereño:
++ Podrá consultar a expertos independientes de una lista que lleva la Organización.
+- Deberá obtener el dictamen favorable de un tribunal arbitral constituido al efecto.
+- Deberá recabar la autorización del Secretario General de la Organización.
+- Podrá delegar la decisión en el Estado del pabellón del buque accidentado.
+E: El art. III.c) permite (no obliga a) consultar a expertos independientes elegidos de una lista puesta al día por la Organización.
+
+P: Según el artículo III.d) del Convenio de Intervención de 1969, si la urgencia requiere medidas inmediatas, el Estado ribereño:
++ Puede actuar sin notificar ni consultar antes, o sin seguir las consultas iniciadas.
+- Debe suspender toda medida hasta concluir las consultas con el Estado del pabellón del buque.
+- Puede actuar tras recibir la conformidad del armador o del capitán del buque.
+- Debe someter la decisión a la comisión de conciliación prevista en el anexo.
+E: El art. III.d) dispensa, en caso de urgencia que requiera medidas inmediatas, de la notificación y las consultas previas, o de seguir las ya iniciadas.
+
+P: Según el artículo III.e) del Convenio de Intervención de 1969, antes de tomar las medidas y durante su ejecución, el Estado ribereño:
++ Hará cuanto pueda para evitar riesgos a las vidas humanas y facilitar la repatriación de las tripulaciones.
+- Detendrá a la tripulación del buque hasta que se determine la responsabilidad penal derivada del accidente.
+- Exigirá al armador una garantía financiera por el coste previsto de las operaciones.
+- Comunicará la intervención al Estado del pabellón con un preaviso de 72 horas.
+E: El art. III.e) obliga a evitar todo riesgo a las vidas humanas, ayudar a las personas necesitadas y no estorbar y facilitar la repatriación de las tripulaciones.
+
+P: Según el artículo III.f) del Convenio de Intervención de 1969, las medidas tomadas deberán notificarse sin demora a los Estados y personas afectadas conocidas y también a:
++ El Secretario General de la Organización.
+- El Tribunal Internacional del Derecho del Mar.
+- La Comisión Europea y la Agencia Europea de Seguridad Marítima.
+- El Comité Marítimo Internacional.
+E: El art. III.f) incluye al Secretario General de la Organización entre los destinatarios de la notificación de las medidas tomadas.
+
+P: Según el artículo IV.2 del Convenio de Intervención de 1969, los expertos de la lista prevista en el artículo III:
++ Son retribuidos por los Estados que recurren a ellos.
+- Son retribuidos a partes iguales por todas las Partes del Convenio.
+- Son retribuidos por el armador del buque accidentado.
+- Prestan sus servicios a título gratuito como funcionarios de la Organización.
+E: El art. IV.2 dispone que los expertos serán retribuidos por los Estados que hayan recurrido a ellos en función de los servicios prestados.
+
+P: Según el artículo IV.1 del Convenio de Intervención de 1969, la lista de expertos se establece y lleva al día:
++ Bajo el control de la Organización.
+- Por cada Estado ribereño en su propia zona.
+- Por el Estado del pabellón de cada buque.
+- Por la comisión de conciliación del anexo.
+E: El art. IV.1 dispone que la lista se establece y lleva al día bajo el control de la Organización, que dicta sus reglas y fija las calificaciones exigibles.
+
+# --- Proporcionalidad, indemnización y controversias ---
+
+P: Según el artículo V.1 del Convenio de Intervención de 1969, las medidas de intervención deberán ser:
++ Proporcionadas a los daños sufridos o amenazados.
+- Adoptadas de forma conjunta con el Estado del pabellón.
+- Financiadas con cargo al fondo internacional de 1971.
+- Aprobadas previamente por el Comité Jurídico de la OMI.
+E: El art. V.1 exige que las medidas sean proporcionadas a los daños que efectivamente se hayan sufrido o con que se esté amenazado.
+
+P: Según el artículo V.2 del Convenio de Intervención de 1969, las medidas de intervención deberán cesar:
++ En cuanto se alcance el objetivo del artículo I.
+- Al cumplirse treinta días desde su inicio, salvo prórroga.
+- Cuando lo solicite cualquier persona afectada por ellas.
+- Una vez que el buque haya salido del mar territorial.
+E: El art. V.2 dispone que las medidas no deberán ir más allá de lo razonablemente necesario y deberán cesar tan pronto como se alcance el objetivo.
+
+P: Según el artículo V.3 del Convenio de Intervención de 1969, ¿cuál de los siguientes criterios NO figura entre los que sirven para apreciar la proporcionalidad de las medidas?
++ El valor comercial del buque y de su cargamento.
+- La extensión y la probabilidad de los daños inminentes si no se actúa.
+- La eficacia probable de las medidas.
+- La extensión de los daños que pueden causar las propias medidas.
+E: El art. V.3 tiene en cuenta la extensión y probabilidad de los daños inminentes, la eficacia probable de las medidas y la extensión de los daños que estas pueden causar.
+
+P: Según el artículo VI del Convenio de Intervención de 1969, la Parte que haya tomado medidas contraviniendo el Convenio y cause un perjuicio:
++ Indemnizará el daño de las medidas que sobrepasen lo razonablemente necesario.
+- Quedará exenta de responsabilidad si actuó en caso de urgencia.
+- Responderá ante el Estado del pabellón con el límite del valor del buque.
+- Será responsable frente a terceros de la totalidad de los daños del accidente de mar.
+E: El art. VI obliga a indemnizar el daño producido al aplicar medidas que sobrepasen lo razonablemente necesario para los fines del art. I.
+
+P: Según el artículo VIII del Convenio de Intervención de 1969, una diferencia sobre si las medidas contravienen el Convenio que no se resuelva por negociación se somete:
++ A conciliación y, si esta fracasa, a arbitraje.
+- Directamente a la Corte Internacional de Justicia.
+- Al Consejo de la Organización, que decide por mayoría.
+- A los tribunales del Estado del pabellón del buque.
+E: El art. VIII prevé la conciliación a petición de una Parte y, en caso de fracaso, el arbitraje, conforme al anexo del Convenio.
+
+P: Según el artículo VIII del Convenio de Intervención de 1969, la Parte que tomó las medidas NO puede rechazar la conciliación o el arbitraje por el motivo de que:
++ No se han agotado los recursos ante sus propios tribunales.
+- La diferencia afecta a personas físicas o jurídicas extranjeras.
+- La otra Parte no ha consultado previamente a la Organización.
+- El importe reclamado supera el límite de responsabilidad del buque.
+E: El art. VIII, párrafo segundo, impide rechazar la conciliación o el arbitraje por el solo motivo de no haberse agotado los recursos internos.
+
+P: Según el artículo 3 del anexo del Convenio de Intervención de 1969, la Comisión de Conciliación está compuesta por:
++ Tres miembros.
+- Cinco miembros.
+- Siete miembros.
+- Un único conciliador.
+E: La Comisión tiene tres miembros: uno del Estado ribereño que intervino, otro del Estado del que dependan las personas o bienes afectados y un presidente designado de común acuerdo.
+
+P: Según el artículo 3.4 del anexo del Convenio de Intervención de 1969, el presidente de la Comisión de Conciliación:
++ No puede tener ni haber tenido la nacionalidad de una de las Partes del procedimiento.
+- Es designado por el Estado del pabellón del buque objeto de las medidas.
+- Es el Secretario General de la Organización o la persona en quien este delegue la función.
+- Debe tener la nacionalidad del Estado ribereño que tomó las medidas.
+E: El art. 3.4 del anexo dispone que, en ningún caso, el presidente podrá tener o haber tenido la nacionalidad de una de las Partes del procedimiento.
+
+P: Según el artículo 4.1 del anexo del Convenio de Intervención de 1969, para la lista de conciliadores cada Parte puede designar:
++ Cuatro personas, por periodos de seis años renovables.
+- Dos personas, por periodos de cuatro años no renovables.
+- Seis personas, por periodos de cinco años renovables.
+- Una persona, por un periodo de diez años renovable.
+E: Cada Parte puede designar cuatro personas, que no es necesario que sean de su nacionalidad, por periodos de seis años renovables.
+
+P: Según el artículo 8 del anexo del Convenio de Intervención de 1969, tras recibir la recomendación de la Comisión de Conciliación las Partes disponen, para comunicar si la aceptan o rechazan, de un plazo no superior a:
++ Noventa días.
+- Treinta días.
+- Seis meses.
+- Un año.
+E: La Comisión notifica su recomendación y concede un plazo no superior a noventa días para que las Partes la acepten o rechacen.
+
+P: Según el artículo 10 del anexo del Convenio de Intervención de 1969, la conciliación se considera fracasada, entre otros casos, si la Comisión no dicta su recomendación en un plazo de:
++ Un año desde la designación de su presidente.
+- Seis meses desde la petición de conciliación.
+- Noventa días desde su primera reunión.
+- Dos años desde el accidente de mar.
+E: La conciliación fracasa si en noventa días desde la notificación nadie acepta la recomendación, o si la Comisión no la dicta en un año desde la designación del presidente.
+
+P: Según el artículo 13.2 del anexo del Convenio de Intervención de 1969, en caso de fracaso de la conciliación, la petición de arbitraje deberá presentarse en un plazo de:
++ 180 días.
+- Treinta días.
+- Noventa días.
+- Un año y medio.
+E: El art. 13.2 del anexo fija en ciento ochenta días el plazo para pedir el arbitraje tras el fracaso de la conciliación.
+
+P: Según el artículo 15 del anexo del Convenio de Intervención de 1969, si en sesenta días desde la designación del segundo árbitro no se designa al presidente del Tribunal arbitral, lo designa:
++ El Secretario General de la Organización, a petición de la Parte más diligente.
+- El Presidente de la Corte Internacional de Justicia, de oficio.
+- El Estado del pabellón, oído el Estado ribereño.
+- El árbitro de mayor edad, entre los expertos de la lista.
+E: El Secretario General de la Organización lo designa, en un nuevo plazo de sesenta días, de una lista de personas cualificadas distinta de la de conciliadores.
+
+P: Según los artículos 18 y 19 del anexo del Convenio de Intervención de 1969, sobre las decisiones del Tribunal arbitral es correcto que:
++ Se toman por mayoría, el voto del presidente es de calidad y la sentencia es definitiva y sin recurso.
+- Se toman por unanimidad y la sentencia puede recurrirse en apelación ante la Corte Internacional de Justicia.
+- Se toman por mayoría de dos tercios y la sentencia tiene valor de recomendación para las Partes.
+- Se toman por mayoría y la sentencia debe ser ratificada por el Consejo de la Organización.
+E: El art. 18 prevé la mayoría con voto de calidad del presidente en caso de empate; el art. 19, que la sentencia es motivada, definitiva y sin recurso.
+
+# --- Cláusulas finales del Convenio de 1969 ---
+
+P: Según el artículo XI.1 del Convenio de Intervención de 1969, el Convenio entraría en vigor:
++ A los noventa días de que quince Estados lo hubieran firmado sin reserva o depositado su instrumento.
+- A los doce meses de que quince Estados hubieran depositado su instrumento de ratificación o de adhesión.
+- A los seis meses de que diez Estados con la mitad del tonelaje mundial lo hubieran ratificado.
+- Al año de que veinticinco Estados lo hubieran firmado sin reserva de ratificación.
+E: El art. XI.1 fija la entrada en vigor noventa días después de que los Gobiernos de quince Estados lo hayan firmado sin reserva o depositado su instrumento. Entró en vigor el 6-5-1975.
+
+P: Según el artículo XII del Convenio de Intervención de 1969, una Parte puede denunciar el Convenio:
++ En cualquier momento desde su entrada en vigor para ella, con efecto al año del depósito.
+- Tras cinco años desde su entrada en vigor para ella, con efecto a los doce meses.
+- Tras diez años desde su entrada en vigor general, con efecto a los seis meses.
+- Durante una conferencia de revisión convocada al efecto por la Organización.
+E: El art. XII permite la denuncia en cualquier momento a contar de la entrada en vigor para ese Estado; tiene efectos un año después del depósito del instrumento.
+
+P: Según el artículo XIV.2 del Convenio de Intervención de 1969, la Organización convocará una conferencia de revisión a petición de:
++ Un tercio de las Partes.
+- La mitad de las Partes.
+- Dos tercios de las Partes.
+- Cinco Partes del Convenio.
+E: El art. XIV.2 obliga a la Organización a convocar la conferencia de revisión o enmienda a petición de un tercio al menos de las Partes.
+
+# --- Protocolo de 1973 ---
+
+P: Según el artículo 1 del Protocolo de 1973 relativo a la intervención en alta mar, este instrumento extiende el derecho de intervención a la contaminación por:
++ Sustancias distintas de los hidrocarburos.
+- Hidrocarburos procedentes de plataformas fijas.
+- Aguas sucias y basuras de los buques.
+- Emisiones atmosféricas de los buques.
+E: El Protocolo de 1973 permite intervenir en alta mar frente a la contaminación por sustancias distintas de los hidrocarburos resultante de un siniestro marítimo.
+
+P: Según el artículo 1.2.a) y el artículo 3.1 del Protocolo de 1973, la lista de sustancias distintas de los hidrocarburos la mantiene:
++ El órgano competente que designe la Organización.
+- El Secretario General de las Naciones Unidas.
+- Cada Parte para las sustancias que transporten sus buques.
+- La conferencia de revisión del Convenio de 1969.
+E: El órgano competente que designe la Organización mantiene la lista; las enmiendas se adoptan en el MEPC.
+
+P: Según el artículo 1.3 del Protocolo de 1973, cuando una Parte interviene por una sustancia que NO figura en la lista anexa:
++ Le corresponde demostrar que era razonable suponer un peligro grave e inminente análogo al de las sustancias de la lista.
+- Debe obtener previamente la conformidad del Estado del pabellón y de los propietarios de la carga.
+- Queda dispensada de las consultas previas del artículo III del Convenio de 1969.
+- La carga de la prueba recae sobre el armador, que debe acreditar la inocuidad de la sustancia transportada en el momento del siniestro.
+E: El art. 1.3 hace recaer en la Parte que interviene la obligación de demostrar que era razonable suponer un peligro grave e inminente análogo al de las sustancias de la lista.
+
+P: Según el artículo 2.2 del Protocolo de 1973, la lista de expertos prevista en el Convenio de 1969:
++ Se amplía con expertos cualificados en sustancias distintas de los hidrocarburos.
+- Se sustituye por una lista nueva que lleva el Programa de las Naciones Unidas.
+- Deja de aplicarse a los casos de intervención por sustancias químicas.
+- Pasa a llevarla cada Estado ribereño para su propia zona.
+E: El art. 2.2 amplía la lista de expertos de los arts. III.c) y IV del Convenio para que incluya expertos en sustancias distintas de los hidrocarburos.
+
+P: Según el artículo 3.6 del Protocolo de 1973, una enmienda a la lista de sustancias se considera aceptada:
++ A los seis meses de comunicarse, salvo objeción de un tercio de las Partes.
+- Cuando la acepten expresamente dos tercios de las Partes en el Protocolo.
+- A los tres meses de su adopción, salvo objeción de la mitad de las Partes.
+- Cuando la ratifiquen quince Estados que representen la mitad del tonelaje.
+E: La enmienda se considera aceptada a los seis meses de comunicarse, salvo objeción de al menos un tercio de las Partes; entra en vigor tres meses después de su aceptación.
+
+P: Según el artículo 4.4 del Protocolo de 1973, solo pueden ser Partes en el Protocolo:
++ Los Estados que sean Partes en el Convenio de Intervención de 1969.
+- Los Estados miembros de la Organización con litoral marítimo.
+- Los Estados que hayan ratificado el Convenio MARPOL 73/78.
+- Los Estados que hayan firmado el Protocolo antes de su entrada en vigor.
+E: El art. 4.4 limita la ratificación, aceptación, aprobación o adhesión a los Estados que lo sean del Convenio de 1969.
+
+P: Según el artículo 7.4 del Protocolo de 1973, la denuncia del Convenio de Intervención de 1969 por una Parte:
++ Se considera también denuncia del Protocolo, con efecto el mismo día.
+- No afecta al Protocolo, que sigue en vigor para esa Parte.
+- Obliga a esa Parte a ratificar de nuevo el Protocolo en un año.
+- Suspende el Protocolo hasta que se convoque una conferencia.
+E: El art. 7.4 considera la denuncia del Convenio también como denuncia del Protocolo, con efecto el mismo día que la del Convenio.
+
+P: Según la lista anexa al Protocolo de 1973, en su versión de la resolución MEPC.100(48), los hidrocarburos del anexo I del MARPOL a granel que NO están en la lista porque ya los cubre el Convenio de 1969 son:
++ El crudo, el fueloil, el aceite diésel y el aceite lubricante.
+- La gasolina, el queroseno, la nafta y el gasóleo de calefacción.
+- Los fangos, los residuos y las aguas oleosas de sentinas.
+- El bitumen, los asfaltos y los aceites minerales pesados.
+E: El punto 1 de la lista incluye los hidrocarburos del anexo I del MARPOL a granel, excluidos los crudos, el fueloil, el aceite diésel y el aceite lubricante, incluidos en el Convenio de 1969.
+
+P: Según la lista anexa al Protocolo de 1973 (MEPC.100(48)), las sustancias perjudiciales transportadas en bultos incluidas son las identificadas en el Código IMDG como:
++ Contaminantes fuertes del mar (PP).
+- Mercancías de la clase 3 (líquidos inflamables).
+- Sustancias de la categoría Z del anexo II.
+- Cargas sólidas a granel del Código IMSBC.
+E: El punto 3 de la lista se refiere a las sustancias del anexo III del MARPOL identificadas como contaminantes fuertes del mar (PP) en el Código IMDG.
+
+P: Según la lista anexa al Protocolo de 1973 (MEPC.100(48)), los materiales radiactivos incluidos son los de la clase 7 del Código IMDG transportados:
++ En bultos del tipo B o C, como fisionables o con arreglo a disposiciones especiales.
+- En bultos exceptuados de pequeñas cantidades destinados a uso médico.
+- En cualquier tipo de bulto cuando superen las cien toneladas.
+- A granel en buques dedicados al transporte de combustible nuclear.
+E: El punto 4 de la lista incluye materiales radiactivos en bultos de los tipos B o C, como materiales fisionables o con arreglo a disposiciones especiales.
+
+P: Según la lista anexa al Protocolo de 1973 (MEPC.100(48)), los gases licuados incluidos son los indicados en:
++ El capítulo 19 del Código CIG.
+- El capítulo 17 del Código CIQ de quimiqueros.
+- El apéndice I del anexo I del MARPOL.
+- La parte A del Código IMSBC de cargas sólidas.
+E: El punto 5 de la lista se refiere a los gases licuados del capítulo 19 del Código CIG cuando se transportan a granel.
+
+P: Según la lista anexa al Protocolo de 1973 (MEPC.100(48)), las sustancias nocivas líquidas transportadas a granel incluidas en la lista son, entre otras, las identificadas en el capítulo 17 del Código CIQ como:
++ Categorías A o B de contaminación.
+- Categorías C o D de contaminación.
+- Sustancias no peligrosas.
+- Cargas de la clase 9.
+E: El punto 2 de la lista incluye las sustancias nocivas líquidas del anexo II del MARPOL identificadas como categorías A o B en el capítulo 17 del Código CIQ o en las listas 1 a 4 de las circulares MEPC.2.
+
+P: La lista de sustancias anexa al Protocolo de 1973 relativo a la intervención en alta mar vigente para España es la aprobada por la resolución:
++ MEPC.100(48), en vigor desde el 22 de junio de 2004.
+- MEPC.72(38), en vigor desde el 19 de diciembre de 1997.
+- La lista original de 1973, sin enmiendas posteriores.
+- La resolución A.296(VIII) de la Asamblea de la OMI.
+E: La MEPC.100(48), de 11-10-2002, sustituyó a la lista de la MEPC.72(38) y entró en vigor de forma general y para España el 22-6-2004 (BOE-A-2005-13818).
+
+# --- Convenio OPRC de 1990 ---
+
+P: Según el artículo 2.1 del Convenio OPRC de 1990, el término «hidrocarburos» significa:
++ El petróleo en todas sus manifestaciones, incluidos crudos, fueloil, fangos, residuos y refinados.
+- El petróleo crudo, el fuel-oil, el aceite diésel y el aceite lubricante transportados a granel como carga.
+- Los productos del anexo I del MARPOL transportados como carga en buques tanque.
+- Toda sustancia distinta de las sustancias nocivas líquidas del anexo II del MARPOL.
+E: El art. 2.1 del OPRC adopta una definición amplia. La lista cerrada de cuatro productos es la del art. II.3 del Convenio de Intervención de 1969.
+
+P: Según el artículo 2.2 del Convenio OPRC de 1990, un «suceso de contaminación por hidrocarburos» es un acaecimiento o serie de acaecimientos:
++ Del mismo origen que dé o pueda dar lugar a una descarga y exija una respuesta inmediata.
+- De distinto origen que produzca descargas superiores a cien toneladas en aguas territoriales.
+- Que cause un daño efectivo al litoral, una vez evaluado por la autoridad competente.
+- Ocurrido en alta mar que afecte a dos o más Estados ribereños a la vez.
+E: El art. 2.2 exige el mismo origen, una descarga real o posible que amenace el medio marino, el litoral o los intereses conexos, y la necesidad de medidas de emergencia u otra respuesta inmediata.
+
+P: Según el artículo 2.3 del Convenio OPRC de 1990, el término «buque» incluye:
++ Los aliscafos, aerodeslizadores, sumergibles y artefactos flotantes.
+- Los buques de arqueo bruto igual o superior a 400 toneladas.
+- Las embarcaciones de recreo que naveguen en aguas interiores.
+- Los buques en construcción antes de su botadura.
+E: El art. 2.3 define el buque como toda nave que opere en el medio marino, incluidos aliscafos, aerodeslizadores, sumergibles y artefactos flotantes de cualquier tipo.
+
+P: Según el artículo 2.4 del Convenio OPRC de 1990, una «unidad mar adentro» es una instalación o estructura:
++ Fija o flotante, dedicada a la exploración, explotación o producción de gas o hidrocarburos, o a su carga o descarga.
+- Flotante, dedicada a la pesca o a la acuicultura intensiva situada fuera de las aguas interiores del Estado ribereño.
+- Fija, situada a más de doce millas de la costa y dedicada a la producción de energía eólica marina.
+- Fija o flotante, dedicada a la investigación oceanográfica de carácter científico o militar.
+E: El art. 2.4 define la unidad mar adentro como toda instalación o estructura mar adentro, fija o flotante, dedicada a actividades de exploración, explotación o producción de gas o hidrocarburos, o a la carga o descarga de hidrocarburos.
+
+P: Según el artículo 3.1 del Convenio OPRC de 1990, los buques que deban llevar a bordo un plan de emergencia en caso de contaminación por hidrocarburos, cuando se hallen en un puerto o terminal mar adentro bajo la jurisdicción de otra Parte:
++ Quedan sujetos a inspección por los funcionarios autorizados de esa Parte.
+- Deben presentar el plan a la Organización antes de iniciar las operaciones.
+- Deben sustituir su plan por el plan nacional del Estado del puerto.
+- Quedan exentos de inspección si el plan está aprobado por su pabellón.
+E: El art. 3.1.b) somete esos buques a inspección por los funcionarios debidamente autorizados de la Parte en cuyo puerto o terminal se encuentren.
+
+P: Según el artículo 3.2 del Convenio OPRC de 1990, los planes de emergencia de las unidades mar adentro deben estar:
++ Coordinados con el sistema nacional y aprobados por la autoridad nacional competente.
+- Aprobados por la Organización y registrados en su base de datos mundial.
+- Certificados por la sociedad de clasificación de la unidad cada cinco años.
+- Integrados en el plan de emergencia del buque que abastezca la unidad.
+E: El art. 3.2 exige planes coordinados con los sistemas nacionales del art. 6 y aprobados con arreglo a los procedimientos de la autoridad nacional competente.
+
+P: Según el artículo 4.1.a) del Convenio OPRC de 1990, el capitán de un buque notificará sin demora todo evento en su buque que haya producido o sea probable que produzca una descarga de hidrocarburos:
++ Al Estado ribereño más próximo.
+- Al Estado del pabellón del buque.
+- A la Organización Marítima Internacional.
+- Al puerto de destino previsto del buque.
+E: El art. 4.1.a).i) dispone que, en el caso de un buque, la notificación se hace al Estado ribereño más próximo.
+
+P: Según el artículo 4.1.a).ii) del Convenio OPRC de 1990, los responsables de una unidad mar adentro notificarán los eventos que produzcan una descarga de hidrocarburos:
++ Al Estado ribereño bajo cuya jurisdicción esté la unidad.
+- Al Estado ribereño más próximo a la mancha observada.
+- Al Estado del pabellón del buque que abastece la unidad.
+- A la empresa explotadora de la unidad, que informa a la OMI.
+E: Para las unidades mar adentro, la notificación se dirige al Estado ribereño bajo cuya jurisdicción esté la unidad.
+
+P: Según el artículo 4.1.c) del Convenio OPRC de 1990, las personas a cargo de puertos marítimos e instalaciones de manipulación de hidrocarburos notificarán sin demora los eventos con descarga o presencia de hidrocarburos a:
++ La autoridad nacional competente.
+- El Estado ribereño más próximo al puerto.
+- El Secretario General de la OMI en Londres.
+- El Estado del pabellón del buque implicado.
+E: El art. 4.1.c) dirige la notificación de puertos e instalaciones a la autoridad nacional competente.
+
+P: Según el artículo 4.1.e) del Convenio OPRC de 1990, respecto de los pilotos de las aeronaves civiles que observen en el mar una descarga de hidrocarburos, cada Parte:
++ Les pedirá que lo notifiquen sin demora al Estado ribereño más próximo.
+- Les exigirá que desvíen su ruta para documentar la mancha con fotografías.
+- Les impondrá la obligación de notificarlo a la Organización de Aviación Civil.
+- Les eximirá de notificar, ya que esa función corresponde a los buques.
+E: El art. 4.1.e) dice que la Parte «pedirá» a los pilotos de aeronaves civiles que notifiquen sin demora al Estado ribereño más próximo.
+
+P: Según el artículo 5.1 del Convenio OPRC de 1990, cuando una Parte reciba una notificación de contaminación por hidrocarburos, lo primero que hará es:
++ Evaluar el evento para determinar si se trata de un suceso de contaminación.
+- Solicitar asistencia a la Organización para financiar la respuesta.
+- Ordenar la detención del buque en el puerto más próximo.
+- Convocar a las Partes del Convenio a una reunión de urgencia.
+E: El art. 5.1 prevé evaluar si es un suceso de contaminación, evaluar su naturaleza, magnitud y consecuencias, e informar sin demora a los Estados afectados.
+
+P: Según el artículo 6.1 del Convenio OPRC de 1990, ¿cuál de los siguientes elementos NO forma parte del contenido mínimo del sistema nacional de preparación y lucha?
++ Un fondo nacional de indemnización de daños por contaminación.
+- La designación de la autoridad nacional competente.
+- La designación del punto nacional de contacto.
+- Un plan nacional de preparación y lucha para contingencias.
+E: El art. 6.1 incluye la autoridad nacional competente, el punto nacional de contacto, la autoridad facultada para pedir o prestar asistencia y el plan nacional para contingencias.
+
+P: Según el artículo 6.1.a).iii) del Convenio OPRC de 1990, el sistema nacional debe designar una autoridad facultada por el Estado para:
++ Solicitar asistencia o decidir prestarla.
+- Imponer sanciones a los buques infractores.
+- Certificar los planes de los buques extranjeros.
+- Intervenir en alta mar contra el buque accidentado.
+E: El art. 6.1.a).iii) exige designar una autoridad facultada por el Estado para solicitar asistencia o decidir prestarla.
+
+P: Según el artículo 6.2 del Convenio OPRC de 1990, cada Parte establecerá, con arreglo a sus posibilidades, planes pormenorizados y medios de comunicación para hacer frente a un suceso de contaminación, que estarán disponibles:
++ De forma permanente.
+- En horario laboral.
+- Durante la temporada turística.
+- Previa petición a la OMI.
+E: El art. 6.2.c) dispone que tales medios estarán disponibles de forma permanente.
+
+P: Según el artículo 6.2.a) del Convenio OPRC de 1990, el nivel mínimo de equipo preemplazado de lucha contra los derrames se establece:
++ En función de los riesgos previstos.
+- En proporción al número de puertos del Estado.
+- Según el tonelaje de la flota nacional.
+- Conforme a una tabla fijada por la OMI.
+E: El art. 6.2.a) prevé un nivel mínimo de equipo preemplazado en función de los riesgos previstos, y programas para su utilización.
+
+P: Según el artículo 7.2 del Convenio OPRC de 1990, la Parte que haya solicitado asistencia en un suceso de contaminación podrá pedir a la Organización que:
++ Ayude a determinar fuentes de financiación provisional de los gastos.
+- Asuma directamente la dirección de las operaciones de lucha en el mar.
+- Abone con su presupuesto la totalidad de los gastos de la asistencia.
+- Imponga a la Parte que presta asistencia la renuncia a cobrar los gastos.
+E: El art. 7.2 permite pedir a la Organización que ayude a determinar fuentes de financiación provisional.
+
+P: Según el artículo 10 del Convenio OPRC de 1990, de los acuerdos bilaterales y multilaterales que celebren las Partes para la preparación y la lucha contra la contaminación:
++ Se enviarán copias a la Organización, que las pondrá a disposición de las Partes que lo soliciten.
+- Se exigirá la aprobación previa del Comité de Protección del Medio Marino antes de su firma.
+- Se informará a los Estados ribereños vecinos que no sean Partes en el acuerdo.
+- Se publicará el texto íntegro en el Diario Oficial de la Unión Europea.
+E: El art. 10 dispone que se enviarán copias a la Organización, que las pondrá a disposición de todas las Partes que lo soliciten.
+
+P: Según el anexo del Convenio OPRC de 1990, salvo acuerdo previo, si una Parte adopta medidas de lucha a petición expresa de otra Parte, los gastos:
++ Los reembolsa la Parte peticionaria a la Parte que prestó asistencia.
+- Los asume la Parte que presta la asistencia con cargo a su presupuesto.
+- Se reparten a partes iguales entre las dos Partes interesadas.
+- Los abona la Organización con cargo a su programa de cooperación.
+E: El apartado 1.a).i) del anexo dispone que la Parte peticionaria reembolsará los gastos a la Parte que prestó asistencia.
+
+P: Según el anexo del Convenio OPRC de 1990, salvo acuerdo, si una Parte adopta medidas de lucha por iniciativa propia:
++ Esa Parte sufraga sus gastos.
+- Reembolsa la Parte más afectada.
+- Paga el Estado del pabellón.
+- Se cubren por la Organización.
+E: El apartado 1.a).ii) del anexo dispone que, si las medidas se adoptan por iniciativa propia de una Parte, esta sufragará sus gastos.
+
+P: Según el anexo del Convenio OPRC de 1990, si la Parte peticionaria anula su petición de asistencia:
++ Sufragará los gastos ya realizados o comprometidos por la Parte que prestó asistencia.
+- Quedará liberada de todo gasto si la anulación se produce dentro de las primeras 24 horas.
+- Deberá abonar una penalización fijada por la Organización además de los gastos.
+- Los gastos pasarán a ser sufragados por el Fondo internacional de indemnización de 1971.
+E: El apartado 1.a).i) del anexo permite anular la petición en cualquier momento, pero la Parte peticionaria sufraga los gastos ya realizados o comprometidos.
+
+P: Según el anexo del Convenio OPRC de 1990, salvo otro acuerdo, los gastos de las medidas adoptadas por una Parte a petición de otra se calculan equitativamente con arreglo a:
++ La legislación y la práctica de la Parte que presta asistencia.
+- La legislación de la Parte que solicita la asistencia.
+- Las tarifas que publica anualmente la Organización.
+- El derecho del Estado del pabellón del buque causante.
+E: El apartado 2 del anexo remite a la legislación y la práctica vigentes de la Parte que preste asistencia.
+
+P: Según el artículo 14.2 del Convenio OPRC de 1990, las enmiendas propuestas por una Parte que se examinan en la Organización son remitidas para su examen a:
++ El Comité de Protección del Medio Marino.
+- El Comité de Seguridad Marítima de la Organización.
+- El Comité Jurídico, previo informe del Consejo.
+- La Asamblea de la Organización en sesión ordinaria.
+E: El art. 14.2.b) remite las enmiendas al Comité de Protección del Medio Marino (MEPC), en cuyas deliberaciones pueden participar todas las Partes.
+
+P: Según el artículo 14.2.g).i) del Convenio OPRC de 1990, una enmienda a un artículo o al anexo, una vez aceptada por dos tercios de las Partes, entra en vigor seis meses después:
++ Respecto de las Partes que hayan notificado su aceptación.
+- Respecto de todas las Partes, salvo las que hayan objetado.
+- Respecto de todos los Estados miembros de la Organización.
+- Respecto de las Partes con mayor capacidad de lucha.
+E: Las enmiendas a artículos o al anexo rigen para quienes las aceptan; el sistema de aceptación tácita, salvo objeción, se reserva para los apéndices.
+
+P: Según el artículo 16.1 del Convenio OPRC de 1990, el Convenio entraría en vigor:
++ Doce meses después de que al menos quince Estados lo hubieran firmado sin reserva o ratificado.
+- Noventa días después de que quince Estados hubieran depositado su instrumento de ratificación.
+- Seis meses después de que lo hubieran ratificado los Estados con la mitad del tonelaje mundial.
+- Tres meses después de que lo hubieran ratificado veinticinco Estados miembros de la Organización.
+E: El art. 16.1 fija la entrada en vigor doce meses después de quince Estados. Entró en vigor de forma general y para España el 13-5-1995.
+
+P: Según el artículo 17 del Convenio OPRC de 1990, una Parte puede denunciar el Convenio:
++ Tras cinco años desde su entrada en vigor para ella; surte efecto a los doce meses.
+- En cualquier momento desde su entrada en vigor para ella; surte efecto al mes.
+- Tras diez años desde su entrada en vigor general; surte efecto a los seis meses.
+- Tras tres años desde su entrada en vigor para ella; surte efecto a los noventa días.
+E: El art. 17 permite denunciar tras cinco años desde la entrada en vigor para esa Parte; la denuncia surte efecto doce meses después de recibirse la notificación.
+
+# --- Protocolo OPRC-HNS de 2000 ---
+
+P: Según el artículo 2.2 del Protocolo OPRC-HNS de 2000, las «sustancias nocivas y potencialmente peligrosas» son:
++ Toda sustancia distinta de los hidrocarburos que pueda dañar la salud humana, los recursos vivos u otros usos del mar.
+- Las sustancias de las clases 1 a 9 del Código IMDG, incluidos los hidrocarburos envasados en bultos o en contenedores cisterna.
+- Los hidrocarburos refinados y los gases licuados transportados a granel en buques de más de 500 GT.
+- Las sustancias nocivas líquidas de la categoría X, con exclusión de las mercancías en bultos.
+E: El art. 2.2 define las SNPP como toda sustancia distinta de hidrocarburos cuya introducción en el mar pueda ocasionar riesgos para la salud humana, dañar los recursos vivos, menoscabar los alicientes recreativos o entorpecer otros usos legítimos.
+
+P: Según el artículo 2.1 del Protocolo OPRC-HNS de 2000, a diferencia de la definición del Convenio OPRC, el «suceso de contaminación» menciona expresamente:
++ Un incendio o una explosión.
+- Una varada o un abordaje con otro buque.
+- Una pérdida de estabilidad o escora.
+- Una avería de la máquina propulsora.
+E: El art. 2.1 del Protocolo incluye expresamente «un incendio o una explosión» y abarca la descarga, escape o emisión de SNPP.
+
+P: Según el artículo 13.1 del Protocolo OPRC-HNS de 2000, pueden constituirse en Partes del Protocolo:
++ Los Estados Partes en el Convenio OPRC de 1990.
+- Los Estados Partes en el Convenio SNP de 1996.
+- Los Estados Partes en el Convenio de Intervención de 1969.
+- Los Estados miembros de la Organización con flota quimiquera.
+E: El art. 13.1 abre el Protocolo a los Estados Partes en el Convenio de Cooperación (OPRC de 1990).
+
+P: Según el artículo 3.1 del Protocolo OPRC-HNS de 2000, los planes de emergencia de a bordo para sucesos de contaminación de las unidades mar adentro, incluidas las instalaciones flotantes de producción, almacenamiento y descarga:
++ Quedan excluidos del artículo y se resuelven en disposiciones nacionales o en los sistemas de gestión ambiental.
+- Deben ser aprobados por la Organización antes de que la unidad comience sus operaciones de producción en el yacimiento.
+- Se rigen por el mismo plan que los buques del pabellón y se inspeccionan en cada puerto de escala.
+- Deben integrarse en el plan nacional del Estado ribereño más próximo a la unidad.
+E: El art. 3.1 dice que esa cuestión debería quedar resuelta en las disposiciones nacionales o en los sistemas de gestión ambiental de las compañías, y la excluye del artículo.
+
+P: Según el artículo 3.3 del Protocolo OPRC-HNS de 2000, cuando las autoridades competentes de una Parte se enteren de un suceso de contaminación:
++ Lo notificarán a los otros Estados cuyos intereses puedan verse afectados.
+- Lo comunicarán al Estado del pabellón para que este decida sobre la respuesta.
+- Esperarán a evaluar los daños antes de informar a cualquier otro Estado.
+- Solicitarán autorización a la Organización para iniciar la lucha.
+E: El art. 3.3 obliga a notificarlo a otros Estados cuyos intereses puedan verse afectados por el suceso.
+
+P: Según el artículo 16.4 del Protocolo OPRC-HNS de 2000, una Parte que denuncie el Convenio OPRC de 1990:
++ Denunciará también automáticamente el Protocolo.
+- Seguirá vinculada por el Protocolo durante cinco años.
+- Deberá denunciar el Protocolo en un instrumento separado.
+- Mantendrá el Protocolo salvo declaración en contrario.
+E: El art. 16.4 dispone que toda Parte que denuncie el Convenio de Cooperación denunciará también automáticamente el Protocolo.
+
+P: Según el artículo 15 del Protocolo OPRC-HNS de 2000 y los datos de su publicación en el BOE, el Protocolo entró en vigor de forma general y para España el:
++ 14 de junio de 2007.
+- 13 de mayo de 1995.
+- 30 de marzo de 1983.
+- 22 de junio de 2004.
+E: El Protocolo entró en vigor doce meses después de quince Estados, el 14-6-2007, también para España, que se había adherido el 27-1-2005 (BOE-A-2006-15049).
+
+P: Según el anexo del Protocolo OPRC-HNS de 2000, cuando la Parte que pidió asistencia solicite que se renuncie al cobro de los gastos no cubiertos o que se reduzcan, la Parte que prestó asistencia tendrá debidamente en cuenta:
++ Las necesidades de los países en desarrollo.
+- El valor del cargamento perdido en el suceso.
+- La opinión del Estado del pabellón del buque.
+- El dictamen previo de la comisión de conciliación.
+E: El apartado 3 del anexo dispone que, al considerar tales peticiones, se tendrán en cuenta las necesidades de los países en desarrollo; también puede pedirse el aplazamiento del cobro.
+
+P: Según el artículo 14 del Protocolo OPRC-HNS de 2000, un Estado con dos o más unidades territoriales con regímenes jurídicos distintos podrá declarar:
++ A cuáles de ellas se aplica el Protocolo, y sustituir después esa declaración.
+- Que el Protocolo se aplica a sus aguas interiores y no al resto.
+- Que formula reservas a los artículos sobre notificación.
+- Que aplazará la aplicación del Protocolo durante diez años.
+E: El art. 14 permite declarar que el Protocolo se aplica a todas sus unidades territoriales o a una o varias de ellas, y sustituir esa declaración en cualquier momento.
