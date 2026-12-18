@@ -518,5 +518,17 @@
   {"titulo": "Enmiendas LP.6(17): retirada de los fangos cloacales", "boe": "BOE-A-2025-11067", "alcance": "Anexos 1 y 2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-11067"},
   {"titulo": "Aplicación provisional de la enmienda de 2009 al artículo 6", "boe": "BOE-A-2025-13659", "alcance": "Artículo 6 (exportación de CO2)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-13659"},
   {"titulo": "Ley 41/2010, de protección del medio marino", "boe": "BOE-A-2010-20050", "alcance": "Arts. 1, 2, 6 y Título IV (arts. 31 a 35)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-20050"}
+ ],
+ "E083": [
+  {"titulo": "Convenio de Barcelona y Protocolos de vertidos y emergencias, 1976", "boe": "BOE-A-1978-4979", "alcance": "Texto original del Convenio y de los dos primeros Protocolos", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-4979"},
+  {"titulo": "Enmiendas de 1995 al Convenio de Barcelona", "boe": "BOE-A-2004-13412", "alcance": "Nuevo título, principios y renumeración de artículos", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-13412"},
+  {"titulo": "Protocolo de 2002 sobre prevención y situaciones de emergencia", "boe": "BOE-A-2007-14321", "alcance": "Sustituye al Protocolo de emergencias de 1976", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-14321"},
+  {"titulo": "Protocolo de Atenas de 1980 sobre contaminación de origen terrestre", "boe": "BOE-A-1984-14336", "alcance": "Texto original", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1984-14336"},
+  {"titulo": "Enmiendas de Siracusa de 1996 al Protocolo de origen terrestre", "boe": "BOE-A-2008-8723", "alcance": "Fuentes y actividades situadas en tierra", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-8723"},
+  {"titulo": "Decisión IG.25/5: anexos I, II y IV del Protocolo de fuentes terrestres", "boe": "BOE-A-2024-10761", "alcance": "En vigor el 21-1-2023", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-10761"},
+  {"titulo": "Protocolo ZEPIM de 1995", "boe": "BOE-A-1999-24061", "alcance": "Zonas especialmente protegidas y diversidad biológica", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-24061"},
+  {"titulo": "Decisión IG.26/4: anexos II y III del Protocolo ZEPIM", "boe": "BOE-A-2024-23054", "alcance": "En vigor el 24-7-2024", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-23054"},
+  {"titulo": "Decisión IG.27/7: anexos II y III del Protocolo ZEPIM", "boe": "BOE-A-2026-13756", "alcance": "En vigor el 4-5-2026", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13756"},
+  {"titulo": "Protocolo de gestión integrada de las zonas costeras, Madrid 2008", "boe": "BOE-A-2011-5294", "alcance": "En vigor el 24-3-2011", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-5294"}
  ]
 }
