@@ -2,7 +2,7 @@
 # Fuentes: Reglamento (CEE) 3577/92 (DOUE-L-1992-81998); RD 1516/2007 (BOE-A-2007-20272, consolidado con el RD 1188/2025); TRLPEMM (BOE-A-2011-16467), arts. 8, 256 y 257.
 # Estilo examen: se cita la norma y el artículo en el enunciado y las opciones tienen longitud parecida.
 # Cubre con otro enfoque las oficiales de 2017 (reserva del cabotaje), 2018 (comunicación de una línea regular), 2020 (navegación entre España y otro Estado miembro), 2021 (excepción del art. 257), 2022 (modificación de tráficos) y 2024 (líneas con OSP).
-# El Reglamento (CEE) 4055/86 no se pregunta: su texto no está en las fuentes abiertas consultables.
+# Reglamento (CEE) 4055/86: texto original (DO L 378 de 31-12-1986) facilitado por el usuario; no se pregunta por las remisiones al Código de conducta de las conferencias ni al Reglamento 954/79.
 
 # --- Reglamento (CEE) 3577/92 ---
 
@@ -408,3 +408,60 @@ P: Según el artículo 13 del Real Decreto 1516/2007, el adjudicatario de un con
 - Subcontratar el servicio sin autorización.
 - Ser el único operador de la línea durante el contrato.
 E: Art. 13.3: el adjudicatario tiene derecho a percibir de los particulares las tarifas que resulten de aplicación y de la AGE las compensaciones económicas del contrato. Debe aplicar las tarifas aprobadas por la DGMM (art. 13.4.e).
+
+P: Según el artículo 1 del Reglamento (CEE) 4055/86, la libre prestación de servicios de transporte marítimo se aplica a los nacionales de los Estados miembros establecidos:
++ En un Estado miembro distinto del destinatario del servicio.
+- En el mismo Estado miembro que el destinatario del servicio.
+- En cualquier Estado parte del Convenio SOLAS.
+- En un Estado miembro con registro especial de buques.
+E: Art. 1.1 del Reglamento (CEE) 4055/86: se aplica a los nacionales de los Estados miembros establecidos en un Estado miembro distinto del Estado al que pertenezca la persona a la que van dirigidos los servicios.
+
+P: Según el artículo 1.2 del Reglamento (CEE) 4055/86, sus disposiciones se aplican también a las navieras establecidas fuera de la Comunidad y controladas por nacionales de un Estado miembro, siempre que:
++ Sus buques estén registrados en ese Estado miembro.
+- Tengan una sucursal abierta en ese Estado miembro.
+- Sus tripulaciones sean nacionales de la Comunidad.
+- Lo autorice expresamente la Comisión Europea.
+E: Art. 1.2: también se aplica a los nacionales establecidos fuera de la Comunidad y a las navieras establecidas fuera y controladas por nacionales de un Estado miembro, siempre que sus buques estén registrados en ese Estado miembro con arreglo a su legislación.
+
+P: Según el artículo 1.4 del Reglamento (CEE) 4055/86, el transporte de pasajeros entre un puerto de un Estado miembro y una instalación situada en la plataforma continental de otro Estado miembro es:
++ Transporte marítimo intracomunitario.
+- Cabotaje marítimo continental.
+- Tráfico con países terceros.
+- Cabotaje de servicios a plataformas.
+E: Art. 1.4.a): son servicios de transporte marítimo intracomunitario los de pasajeros o productos entre cualquier puerto de un Estado miembro y cualquier puerto o instalación de la plataforma continental de otro Estado miembro, prestados normalmente a cambio de una remuneración.
+
+P: Según el artículo 2 del Reglamento (CEE) 4055/86, las reservas de carga a favor de la bandera nacional en el transporte entre Estados miembros realizado por buques con bandera de otro Estado miembro debían eliminarse, a más tardar, el:
++ 31 de diciembre de 1989.
+- 31 de diciembre de 1991.
+- 1 de enero de 1993.
+- 1 de julio de 1986.
+E: Art. 2: entre Estados miembros, con buques de otro Estado miembro, el 31-12-1989; entre Estados miembros y terceros países, con buques de un Estado miembro, el 31-12-1991; con otros buques, el 1-1-1993. Se trata de las limitaciones existentes antes del 1-7-1986.
+
+P: Según el artículo 5 del Reglamento (CEE) 4055/86, los nuevos acuerdos de reparto de cargamentos con países terceros:
++ Solo caben en circunstancias excepcionales.
+- Se permiten si los aprueba el Estado miembro.
+- Se permiten para los graneles líquidos y secos.
+- Se permiten con un plazo máximo de cinco años.
+E: Art. 5.1: no se permite concertar en el futuro acuerdos de reparto de cargamentos con países terceros, salvo en circunstancias excepcionales en que las navieras comunitarias de líneas regulares no tendrían, de otra manera, oportunidad efectiva de operar con ese país.
+
+P: Según el artículo 6 del Reglamento (CEE) 4055/86, si el Consejo no se pronuncia sobre la acción necesaria después de que un Estado miembro informe de que sus navieras no tienen acceso efectivo a un tráfico regular con un país tercero, el Estado puede actuar por sí mismo pasado un plazo de:
++ Seis meses.
+- Tres meses.
+- Un año.
+- Dos meses.
+E: Art. 6.3: si el Consejo no se pronuncia en seis meses desde que el Estado miembro le dio la información, ese Estado puede adoptar las acciones necesarias para que sus navieras tengan una oportunidad efectiva de tráfico regular, de acuerdo con el art. 5.
+
+P: Según el artículo 9 del Reglamento (CEE) 4055/86, mientras no se hayan abolido las limitaciones a la libre prestación de servicios, cada Estado miembro las aplicará:
++ Sin distinciones por nacionalidad o residencia.
+- Solo a los prestadores de países terceros.
+- Con preferencia para sus propios nacionales.
+- Previa autorización de la Comisión Europea.
+E: Art. 9: las limitaciones se aplican sin distinciones debidas a la nacionalidad o la residencia de quienes presten los servicios con arreglo al art. 1.1 y 1.2. Según el art. 8, el prestador puede ejercer temporalmente en ese Estado en las mismas condiciones que sus nacionales.
+
+P: Según el artículo 7 del Reglamento (CEE) 4055/86, el Consejo puede extender sus disposiciones a los nacionales de un país tercero que presten servicios de transporte marítimo y:
++ Estén establecidos en la Comunidad.
+- Naveguen con bandera de un Estado miembro.
+- Tengan tripulación comunitaria.
+- Operen líneas regulares con la Comunidad.
+E: Art. 7: el Consejo, conforme al Tratado, puede extender el Reglamento a los nacionales de un país tercero que presten servicios de transporte marítimo y estén establecidos en la Comunidad.
+
