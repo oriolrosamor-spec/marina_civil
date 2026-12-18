@@ -1,0 +1,442 @@
+# E095 · Buques de recreo que transporten hasta doce pasajeros (RD 804/2014)
+# Fuente: Real Decreto 804/2014, de 19 de septiembre (BOE-A-2014-10572), articulado y anexo.
+# Estilo examen: se cita la norma y el artículo en el enunciado y las opciones tienen longitud parecida.
+# Cubre con otro enfoque las oficiales de 2018 (peso en rosca cada diez años), 2020 (máquina desatendida, parte E de SOLAS II-1) y 2025 (variación del 2 % y nuevo Libro de Estabilidad).
+
+# --- Régimen jurídico: ámbito, definiciones y exclusiones ---
+
+P: Según el artículo 3 del RD 804/2014, se considera buque de recreo el que tiene una eslora de casco superior a 24 metros, un arqueo bruto inferior a:
++ 3.000 GT y capacidad para hasta 12 pasajeros sin contar la tripulación.
+- 500 GT y capacidad para hasta 12 pasajeros sin contar la tripulación.
+- 3.000 GT y capacidad para hasta 12 personas, incluida la tripulación.
+- 1.000 GT y capacidad para hasta 36 pasajeros sin contar la tripulación.
+E: Art. 3.1: eslora de casco (Lh) superior a 24 m, arqueo bruto inferior a 3.000 GT y capacidad para hasta 12 pasajeros sin contar la tripulación.
+
+P: Conforme al artículo 4 del RD 804/2014, los buques de recreo de arqueo bruto igual o superior a 3.000 GT:
++ Tienen la consideración de buques mercantes.
+- Se rigen por el RD 1434/1999 de recreo.
+- Se rigen por este Real Decreto sin limitación.
+- Necesitan autorización anual de la DGMM.
+E: Art. 4.a): quedan excluidos del Real Decreto y tienen la consideración de buques mercantes.
+
+P: De acuerdo con el artículo 3 del RD 804/2014, la eslora de casco (Lh) de los buques y embarcaciones de recreo se mide conforme a:
++ La norma UNE-EN ISO 8666.
+- El Convenio de Arqueo de 1969.
+- El Convenio de Líneas de Carga.
+- La regla 2 del capítulo II-1 de SOLAS.
+E: Art. 3.2 y 3.13: la eslora de casco es la definida por la norma UNE-EN ISO 8666.
+
+P: Según el artículo 3.3 del RD 804/2014, a falta de contrato de construcción, es buque de recreo nuevo aquel cuya quilla se coloca a partir de:
++ Los seis meses siguientes a la entrada en vigor.
+- La fecha de publicación del Real Decreto en el Boletín Oficial.
+- Los tres años siguientes a la entrada en vigor del Real Decreto.
+- El año siguiente a la publicación del Real Decreto en el BOE.
+E: Art. 3.3.b): quilla colocada o fase equivalente desde los seis meses siguientes a la entrada en vigor. También es nuevo el entregado desde los tres años posteriores (art. 3.3.c).
+
+P: Conforme al artículo 3 del RD 804/2014, el certificado provisional de navegación que autoriza a un buque de recreo en proceso de abanderamiento a navegar por aguas españolas lo expide:
++ La Dirección General de la Marina Mercante.
+- La Capitanía Marítima del puerto de llegada.
+- Una organización reconocida y autorizada.
+- El consulado de España en el país de origen.
+E: Art. 3.9: documento expedido por la DGMM que autoriza la navegación por aguas españolas y entre la Península, Baleares, Canarias, Ceuta y Melilla.
+
+P: Según el artículo 4 del RD 804/2014, quedan excluidos de su ámbito los buques originales y las reproducciones singulares de buques históricos proyectados antes de:
++ 1965.
+- 1950.
+- 1975.
+- 1939.
+E: Art. 4.d): proyectados antes de 1965 y construidos con materiales y técnicas de la época. En el RD 98/2016 la fecha de referencia para las embarcaciones históricas es 1950.
+
+P: De acuerdo con el artículo 4 del RD 804/2014, ¿cuál de estos buques de más de 24 metros está excluido de su ámbito de aplicación?
++ Un buque de recreo sustentado por hidroalas.
+- Un velero de recreo de casco de acero y 30 m.
+- Un yate a motor de uso comercial de 2.500 GT.
+- Un catamarán de recreo de uso privado de 26 m.
+E: Art. 4.e): excluidos los sustentados por colchón de aire o por hidroalas; también los de casco de madera y construcción primitiva, los históricos y los experimentales, entre otros.
+
+P: Conforme al artículo 2.2 del RD 804/2014, a los buques de recreo nuevos no se les aplica:
++ La Orden de 10 de junio de 1983, normas complementarias del SOLAS.
+- El Reglamento de inspección y certificación del RD 1837/2000.
+- El Real Decreto 1027/1989 sobre abanderamiento y matriculación.
+- El Reglamento de Radiocomunicaciones Marítimas del RD 1185/2006.
+E: Art. 2.2: no se les aplica la Orden de 10-6-1983 sobre normas complementarias del SOLAS. El RD 1837/2000 se aplica en defecto del propio régimen (art. 24).
+
+# --- Régimen jurídico: existentes, otros registros, equivalencias ---
+
+P: Según el artículo 5.4 del RD 804/2014, un buque de recreo existente que solicita su abanderamiento en España se considera buque nuevo en lo relativo a:
++ El equipo de salvamento y las instalaciones radioeléctricas.
+- Los materiales, la disposición del casco y la maquinaria.
+- Las instalaciones fijas contra incendios y los aislamientos.
+- La estructura, las superestructuras y los mamparos estancos.
+E: Art. 5.4: en estructura, materiales, maquinaria e instalaciones fijas contraincendios, como existente nacional; en radio, salvamento, contraincendios no fijo y equipo de seguridad, como nuevo.
+
+P: Conforme al artículo 5.5 del RD 804/2014, si un buque de recreo procedente de otro registro no puede acreditar su fecha de construcción:
++ Se le trata a todos los efectos como buque de recreo nuevo.
+- Se le trata a todos los efectos como buque de recreo existente.
+- Se fija como fecha la de su primera matriculación en origen.
+- Se deniega su abanderamiento hasta que pueda acreditarla.
+E: Art. 5.5.a): se le trata como nuevo. Si lo que no puede acreditar es el uso, se le trata como de uso privado (art. 5.5.b).
+
+P: De acuerdo con el artículo 5.6 del RD 804/2014, un buque de recreo existente de uso privado en su país de registro que va a tener uso lucrativo en España:
++ Se trata a todos los efectos como buque nuevo.
+- Mantiene la consideración de buque existente a todos los efectos.
+- Debe inscribirse primero como buque mercante en la lista tercera.
+- Queda excluido del ámbito del Real Decreto mientras tenga ese uso.
+E: Art. 5.6: será tratado a todos los efectos como buque de recreo nuevo.
+
+P: Según el artículo 6 del RD 804/2014, la solicitud de equivalencia o exención de las normas técnicas del anexo, si no se resuelve en el plazo de tres meses:
++ Se entiende desestimada.
+- Se entiende estimada por silencio.
+- Se eleva al Ministro para resolver.
+- Se prorroga otros tres meses.
+E: Art. 6.4: la DGMM resuelve en tres meses por resolución motivada; el silencio tiene carácter negativo. Cabe alzada ante el Secretario General de Transporte.
+
+P: Conforme al artículo 36.3 del RD 804/2014, cuando a un buque de recreo se le concede una exención del artículo 6, se le expide:
++ Un certificado de exención, además del de conformidad.
+- Un nuevo certificado de conformidad con la exención anotada.
+- Un certificado provisional de navegación de un año de validez.
+- Un anexo al Libro de Estabilidad firmado por la Capitanía.
+E: Art. 36.3: se expide un «Certificado de exención», además del certificado de conformidad; su validez la fija la DGMM sin superar la de este (art. 37.2).
+
+# --- Tripulaciones y navegación ---
+
+P: Según el artículo 7 del RD 804/2014, un buque de recreo de uso privado puede estar bajo el mando de:
++ Un Capitán de Yate.
+- Un Patrón de Yate.
+- Un Patrón de Embarcaciones de Recreo.
+- El propietario del buque.
+E: Art. 7.3: los de uso privado pueden estar al mando de un Capitán de Yate. Los de uso comercial, de un capitán con título profesional según el RD 973/2009 (art. 7.2).
+
+P: De acuerdo con el artículo 8 del RD 804/2014, la escucha y operación del servicio de radiocomunicaciones de un buque de recreo que navega por la zona A3 la realiza el tripulante con:
++ Certificado de operador general (COG).
+- Certificado de operador restringido (COR).
+- Título de capitán de la marina mercante.
+- Certificado de radiotelefonista de VHF.
+E: Art. 8.3: COG si navega por las zonas A2, A3 o A4; COR si solo navega por la zona A1.
+
+P: Conforme al artículo 8.1 del RD 804/2014, mientras el buque de recreo se encuentre en la mar debe mantener una escucha permanente en:
++ El canal 16 de VHF.
+- El canal 70 de VHF.
+- La frecuencia de 2.182 kHz.
+- El canal 13 de VHF.
+E: Art. 8.1: escucha continua en las frecuencias de socorro de los equipos de LSD o satélite obligatorios y, en la mar, escucha permanente en el canal 16 de VHF.
+
+P: Según el artículo 9 del RD 804/2014, el número mínimo de tripulantes de un buque de recreo lo fija:
++ La Dirección General de la Marina Mercante.
+- La Capitanía Marítima del puerto de matrícula.
+- El propietario, bajo su responsabilidad.
+- Una organización reconocida y autorizada.
+E: Art. 9: la DGMM, según tipo y características, arqueo, desplazamiento, potencia propulsora y grado de automatización de la maquinaria.
+
+P: De acuerdo con el artículo 11.1 del RD 804/2014, la DGMM puede limitar la navegación de buques de recreo, por sus características estructurales o de equipamiento, a una distancia inferior a 60 millas de un puerto o abrigo y con viento que no supere:
++ Fuerza 4 de la escala de Beaufort.
+- Fuerza 6 de la escala de Beaufort.
+- Fuerza 5 de la escala de Beaufort.
+- Fuerza 3 de la escala de Beaufort.
+E: Art. 11.1: menos de 60 millas de un puerto o lugar de abrigo, con viento que no supere fuerza 4 Beaufort, mediante resolución motivada singular o general.
+
+P: Conforme al artículo 11.2 del RD 804/2014, por circunstancias climáticas u operativas estacionales, la DGMM puede limitar la operación de buques de recreo a determinadas rutas hasta una distancia del puerto cabecera de:
++ 90 millas, previo informe de su capitán marítimo.
+- 60 millas, previo informe de la Autoridad Portuaria.
+- 120 millas, previo informe de una organización autorizada.
+- 45 millas, previo informe de Salvamento Marítimo.
+E: Art. 11.2: hasta 90 millas del puerto cabecera de la ruta, previo informe del capitán marítimo de este.
+
+P: Según el artículo 11 del RD 804/2014, las resoluciones de carácter general que limitan la navegación de clases o tipos de buques de recreo:
++ Se exponen en las capitanías y en la web del Ministerio.
+- Se publican en el BOE y en el diario oficial autonómico.
+- Se notifican a cada propietario por correo certificado.
+- Se anotan en el certificado de conformidad de cada buque.
+E: Art. 11.3 y 11.4: las singulares deben estar siempre a bordo; las generales se exponen en las capitanías marítimas y en la página web del Ministerio.
+
+P: De acuerdo con el artículo 12 del RD 804/2014, un buque de recreo puede ser autorizado a navegar con más de 12 pasajeros en eventos institucionales, culturales o deportivos siempre que no se aleje de la costa más próxima más de:
++ 20 millas.
+- 12 millas.
+- 60 millas.
+- 5 millas.
+E: Art. 12.1: no más de 20 millas de la costa más próxima o entre islas de los archipiélagos de Baleares y Canarias.
+
+P: Conforme al artículo 12.3 del RD 804/2014, la solicitud para navegar con más de 12 pasajeros en un evento debe presentarse ante el capitán marítimo con una antelación mínima de:
++ Treinta días.
+- Quince días naturales.
+- Diez días hábiles.
+- Dos meses naturales.
+E: Art. 12.3.a): treinta días. El capitán marítimo puede pedir ampliación de datos en diez días y resuelve en quince desde la presentación; el silencio es negativo.
+
+P: Según el artículo 12.3.d) del RD 804/2014, contra la resolución del capitán marítimo sobre la navegación con más de 12 pasajeros cabe recurso de alzada ante:
++ El Director General de la Marina Mercante.
+- El Secretario General de Transporte.
+- El Delegado del Gobierno en la región.
+- El Ministro de Transportes.
+E: Art. 12.3.d): alzada ante el DGMM. En cambio, contra las resoluciones de la DGMM de los arts. 6 y 11 la alzada es ante el Secretario General de Transporte.
+
+# --- Propietarios y pasaje ---
+
+P: De acuerdo con el artículo 13.3 del RD 804/2014, el propietario de un buque de recreo que se encuentra a bordo tiene la consideración de:
++ Pasajero, salvo que tenga título profesional para gobernarlo.
+- Tripulante, por ser el responsable de la seguridad del buque.
+- Capitán, si el buque es de uso privado y no hay otro a bordo.
+- Armador presente, con autoridad sobre el capitán del buque.
+E: Art. 13.3: se le considera pasajero, salvo que esté en posesión de un título profesional, nacional o de terceros países, que le faculte para el gobierno del buque.
+
+P: Conforme al artículo 14 del RD 804/2014, el pasaje de un buque de recreo debe observar en materia de seguridad las órdenes impartidas por:
++ El capitán del buque.
+- El propietario del buque.
+- El fletador del buque.
+- El consignatario del buque.
+E: Art. 14: el pasaje observará las órdenes del capitán sobre seguridad del buque, de la navegación, de la vida humana y prevención de la contaminación.
+
+# --- Abanderamiento, matrícula y marcas ---
+
+P: Según el artículo 17 del RD 804/2014, la solicitud de abanderamiento de un buque de recreo procedente de otro registro debe incluir, además del historial y los certificados:
++ Propuestas de cuadro de obligaciones y de tripulación mínima.
+- Un informe favorable de la Capitanía del puerto de llegada.
+- El certificado de baja del registro de origen ya expedido.
+- Un seguro de responsabilidad civil por un millón de euros.
+E: Art. 17.3: una propuesta de cuadro de obligaciones e instrucciones para casos de emergencia y una propuesta razonada de tripulación mínima de seguridad.
+
+P: De acuerdo con el artículo 18 del RD 804/2014, un buque de recreo de otro registro construido según una reglamentación técnica equivalente se somete, para su abanderamiento, a un reconocimiento:
++ No programado a flote.
+- De renovación en seco.
+- Inicial completo.
+- Intermedio en seco.
+E: Art. 18.2: reconocimiento no programado a flote, que puede hacer una organización reconocida y autorizada. Los demás pasan un reconocimiento de renovación (art. 18.1).
+
+P: Conforme a la disposición adicional segunda del RD 804/2014, se considera reglamentación técnica equivalente a la de su anexo:
++ El Large Commercial Yacht Code (LY3) de la MCA británica.
+- El Código de seguridad para naves de gran velocidad.
+- La Directiva 2013/53/UE sobre embarcaciones de recreo.
+- El Código internacional de dispositivos de salvamento.
+E: DA 2ª: The Large Commercial Yacht Code (LY3) de la Maritime and Coastguard Agency del Reino Unido, o las normas que lo sustituyan.
+
+P: Según el artículo 20 del RD 804/2014, la altura mínima de las letras y números de la matrícula en el espejo de popa de un buque de recreo es de:
++ 15 cm, con un trazo de al menos 2 cm.
+- 10 cm, con un trazo de al menos 1 cm.
+- 20 cm, con un trazo de al menos 3 cm.
+- 25 cm, con un trazo de al menos 2 cm.
+E: Art. 20.2: al menos 15 cm de altura y 2 cm de anchura de trazo, en blanco sobre oscuro o negro sobre claro.
+
+P: De acuerdo con el artículo 21 del RD 804/2014, las marcas de francobordo de un buque de recreo pueden consistir en:
++ Una única línea para todas las estaciones y otra para agua dulce.
+- Las líneas de verano, invierno y trópico, sin la de agua dulce.
+- Una línea de verano y otra de invierno en el Atlántico Norte.
+- Una sola línea pintada en el costado de babor, en la maestra.
+E: Art. 21.1: en el centro del buque, en ambos costados; una única línea de carga para todas las estaciones más otra para agua dulce, según la regla 5 del anejo I del Convenio de Líneas de Carga.
+
+P: Conforme al artículo 21.6 del RD 804/2014, la posición de las marcas de francobordo, de calados y de advertencia de elementos sumergidos viene detallada en:
++ El Libro de Estabilidad.
+- El certificado de arqueo.
+- El certificado de conformidad.
+- La hoja de asiento registral.
+E: Art. 21.6: se verifican en el reconocimiento inicial, de renovación o no programado a flote, y su posición se detalla en el Libro de Estabilidad.
+
+P: Según el artículo 22 del RD 804/2014, los equipos radioeléctricos de los buques de recreo autorizados a navegar por las zonas A3 y A4 se mantienen combinando como mínimo:
++ Dos métodos, como duplicación, mantenimiento en tierra o en la mar.
+- Tres métodos, incluida necesariamente la duplicación de los equipos.
+- Un método, a elección del propietario, comunicado a la Capitanía.
+- Dos métodos, uno de los cuales debe ser el mantenimiento en tierra.
+E: Art. 22: combinación de dos métodos como mínimo, tales como la duplicación del equipo, el mantenimiento en tierra o el mantenimiento electrónico en la mar.
+
+# --- Reconocimientos ---
+
+P: De acuerdo con el artículo 26.4 del RD 804/2014, las balsas salvavidas inflables y los chalecos inflables de un buque de recreo deben revisarse en una estación aprobada:
++ Anualmente, ampliable a diecisiete meses si no es viable.
+- Cada dos años, ampliable a treinta meses si no es viable.
+- Anualmente, sin posibilidad de ampliar el plazo.
+- Cada dieciocho meses, ampliable a veinticuatro.
+E: Art. 26.4: a intervalos anuales en una estación de servicio aprobada; si no resulta viable, la Administración puede ampliarlo a diecisiete meses.
+
+P: Conforme al artículo 26.4 del RD 804/2014, los botes salvavidas, de rescate y sus medios de puesta a flote, además de su mantenimiento, se someten a un examen y prueba por una entidad reconocida:
++ Al menos una vez cada cinco años.
+- Al menos una vez cada dos años naturales.
+- En cada uno de los reconocimientos anuales.
+- Al menos una vez cada diez años, en seco.
+E: Art. 26.4, segundo párrafo: mantenimiento según el fabricante y, al menos una vez cada cinco años, examen y prueba por una entidad reconocida.
+
+P: Según el artículo 28 del RD 804/2014, el reconocimiento intermedio de un buque de recreo se realiza:
++ En el segundo o tercer año, dentro de los tres meses anteriores o posteriores a la fecha de vencimiento anual.
+- En el tercer año, dentro del mes anterior o posterior a la fecha de vencimiento anual del certificado.
+- En el segundo año, dentro de los seis meses anteriores a la fecha de vencimiento anual del certificado.
+- Entre el primer y el cuarto año, en la fecha que fije la organización autorizada que lo realice.
+E: Art. 28.1: en el segundo o tercer año, dentro de los tres meses anteriores o posteriores a la fecha de vencimiento anual; puede sustituir a uno de los anuales.
+
+P: De acuerdo con el artículo 30 del RD 804/2014, durante los cinco años de validez del certificado de conformidad se realizan como mínimo dos inspecciones de la obra viva, sin que el intervalo entre ellas exceda de:
++ Treinta y seis meses.
+- Veinticuatro meses.
+- Treinta meses.
+- Cuarenta y ocho meses.
+E: Art. 30.2: como mínimo dos inspecciones de la obra viva en el periodo de cinco años, con un intervalo máximo de treinta y seis meses.
+
+P: Conforme al artículo 31 del RD 804/2014, los buques de recreo con hélices y ejes de cola con bocinas refrigeradas por aceite deben realizar una inspección del sistema propulsivo:
++ Cada cinco años, o un reconocimiento completo cada diez con inspecciones sin sacar los ejes.
+- Cada tres años, o un reconocimiento completo cada seis con inspecciones sin sacar los ejes.
+- Cada dos años y medio, sin posibilidad de sustituirla por otro régimen alternativo distinto.
+- Cada cinco años, salvo que el buque haya navegado menos de mil horas en ese periodo.
+E: Art. 31.2: inspección cada cinco años, o reconocimiento completo cada diez si cada cinco se hace una inspección sin sacar los ejes; los clasificados pueden seguir los intervalos de su organización reconocida.
+
+P: Según el artículo 31.3 del RD 804/2014, los buques de recreo con propulsores acimutales, cicloidales o de chorro de agua realizan los reconocimientos del sistema propulsivo:
++ En los intervalos del plan de mantenimiento del fabricante.
+- Cada cinco años, igual que los de bocina refrigerada por aceite.
+- En cada reconocimiento anual, con el buque en seco.
+- En los intervalos que fije la Capitanía de matrícula.
+E: Art. 31.3: los sistemas de propulsión no convencionales siguen los intervalos que dicte el plan de mantenimiento recomendado por el fabricante.
+
+P: De acuerdo con el artículo 32 del RD 804/2014, ¿qué equipo radioeléctrico de un buque de recreo puede instalarse sin intervención de una empresa instaladora autorizada?
++ Un respondedor radar portátil.
+- Una radiobaliza de zafa hidrostática.
+- Un equipo de LSD de VHF fijo.
+- Un receptor NAVTEX de consola.
+E: Art. 32.2: salvo los equipos portátiles, respondedores radar o radiobalizas manuales, la instalación, el desmontaje y la programación de radiobalizas y LSD los hace una empresa instaladora autorizada.
+
+P: Según el artículo 33 del RD 804/2014, el reconocimiento decenal del peso en rosca de un buque de recreo determina el peso en rosca y:
++ La posición longitudinal del centro de gravedad.
+- La altura del centro de gravedad sobre la quilla.
+- La posición transversal del centro de carena.
+- El desplazamiento máximo a la máxima carga.
+E: Art. 33.1: cada diez años se determina el peso en rosca y la posición longitudinal del centro de gravedad, además de tras alteraciones o grandes reparaciones que le afecten.
+
+P: Conforme al artículo 33.2 del RD 804/2014, ¿quién puede eximir a un buque de recreo del reconocimiento decenal del peso en rosca?
++ La DGMM, a la vista del historial del buque.
+- La organización autorizada que lo clasifica.
+- La Capitanía del puerto de matrícula.
+- El propietario, mediante declaración responsable.
+E: Art. 33.2: la DGMM, cuando del historial del buque y de sus reconocimientos se desprenda que no hay riesgo para la seguridad ni de contaminación.
+
+P: De acuerdo con el artículo 33.3 del RD 804/2014, da lugar a un nuevo Libro de Estabilidad una variación de la posición longitudinal del centro de gravedad que exceda de:
++ El 1 % de la eslora en la flotación.
+- El 2 % de la eslora en la flotación.
+- El 0,5 % de la eslora de casco.
+- El 5 % de la manga en la flotación.
+E: Art. 33.3: variación del desplazamiento en rosca de más del 2 % o del c.d.g. longitudinal de más del 1 % de la eslora en la flotación; el nuevo Libro lo aprueba la DGMM.
+
+P: Según el artículo 34 del RD 804/2014, los reconocimientos e inspecciones no programados de los buques de recreo se rigen por:
++ El artículo 37 del RD 1837/2000.
+- El artículo 10 del RD 1434/1999.
+- La regla I/11 del Convenio SOLAS.
+- El artículo 313 del TRLPEMM.
+E: Art. 34: por el art. 37 del Reglamento de inspección y certificación de buques civiles (RD 1837/2000).
+
+# --- Certificados ---
+
+P: Conforme al artículo 36 del RD 804/2014, el certificado de conformidad de buque de recreo lleva como anejo:
++ Un inventario de equipo de seguridad y otro de radio y radionavegación.
+- El Libro de Estabilidad y el cuadro de obligaciones para emergencias.
+- La resolución de tripulación mínima y la Licencia de Estación de Barco.
+- El certificado de arqueo y el cuaderno de asignación de francobordo.
+E: Art. 36.1: se expide tras el reconocimiento inicial o de renovación y lleva como anejo un inventario de equipo de seguridad y otro de instalaciones radioeléctricas y de radionavegación.
+
+P: Según el artículo 37.3 del RD 804/2014, si el reconocimiento de renovación se efectúa dentro de los tres meses anteriores a la expiración del certificado, el nuevo certificado es válido por un periodo que no excede de cinco años a partir de:
++ La fecha de expiración del certificado existente.
+- La fecha en que finalice el reconocimiento.
+- La fecha de expedición del nuevo certificado.
+- El día siguiente a la solicitud del propietario.
+E: Art. 37.3.a): cinco años desde la expiración del certificado existente. Si se hace con más de tres meses de antelación, cinco años desde que finaliza el reconocimiento (art. 37.3.b).
+
+P: De acuerdo con el artículo 38.2 del RD 804/2014, si tras una renovación satisfactoria no ha sido posible expedir el nuevo certificado antes de la expiración del existente, este puede prorrogarse mediante refrendo por un máximo de:
++ Cinco meses.
+- Tres meses naturales.
+- Seis meses naturales.
+- Un mes natural.
+E: Art. 38.2: la DGMM o una organización autorizada pueden prorrogarlo mediante refrendo por un periodo adicional que no exceda de cinco meses desde la expiración.
+
+P: Conforme al artículo 39 del RD 804/2014, la prórroga concedida para que un buque de recreo pueda llegar al puerto donde ha de ser reconocido no puede superar:
++ Tres meses desde la caducidad del certificado.
+- Cinco meses desde la caducidad del certificado.
+- Un mes desde la caducidad del certificado.
+- Seis meses desde la caducidad del certificado.
+E: Art. 39.2: no más de tres meses; el buque no puede salir de ese puerto sin un nuevo certificado.
+
+P: Según el artículo 42 del RD 804/2014, el certificado de un buque de recreo pierde su validez, entre otros casos:
++ Cuando el buque cambia su pabellón por el de otro Estado.
+- Cuando el buque cambia de propietario dentro de España.
+- Cuando el buque cambia de puerto de matrícula en España.
+- Cuando el buque pasa de uso privado a uso comercial.
+E: Art. 42: si los reconocimientos no se hacen en plazo, si no se refrenda o cuando el buque cambia de pabellón.
+
+P: De acuerdo con el artículo 44.1 del RD 804/2014, la zona de operación declarada de un buque de recreo y cualquier condición que restrinja su uso deben figurar en:
++ El certificado de líneas de carga.
+- El certificado de conformidad de buque de recreo.
+- La Licencia de Estación de Barco del buque.
+- El rol de despacho y dotación del buque.
+E: Art. 44.1: deben figurar en el certificado de líneas de carga.
+
+P: Conforme al artículo 45 del RD 804/2014, la Licencia de Estación de Barco que debe llevar a bordo un buque de recreo tiene una validez de:
++ Cinco años.
+- Un año natural.
+- Diez años naturales.
+- Tres años y medio.
+E: Art. 45.b): la expide la DGMM, vale cinco años y debe renovarse cuando varíe cualquier dato incluido en ella.
+
+P: Según el artículo 45 del RD 804/2014, deben llevar a bordo un diario de navegación los buques de recreo de navegación ilimitada y todos los de arqueo bruto superior a:
++ 500 GT.
+- 400 GT.
+- 2.000 GT.
+- 200 GT.
+E: Art. 45.h): diario de navegación para los de navegación ilimitada y los de más de 500 GT. El diario del servicio radioeléctrico, en los de 300 GT o más (art. 45.i).
+
+P: De acuerdo con el artículo 45.d) del RD 804/2014, los buques de recreo a vela llevarán a bordo, fácilmente disponible para el personal de guardia, una copia de:
++ Las curvas de máximos ángulos de escora constante.
+- El plano vélico aprobado por el fabricante.
+- Las tablas de velocidad máxima por fuerza del viento.
+- Las curvas de brazos adrizantes con avería.
+E: Art. 45.d): curvas de máximos ángulos de escora constante para prevenir la inundación por ráfagas (en multicascos, valores de máxima velocidad media aparente), copiadas del Libro de Estabilidad.
+
+# --- Régimen sancionador y disposiciones ---
+
+P: Conforme al artículo 47 del RD 804/2014, las infracciones darán lugar, además de la sanción, a la adopción cuando proceda de las medidas no sancionadoras previstas en:
++ El artículo 313 del TRLPEMM.
+- El artículo 316 del TRLPEMM.
+- El artículo 37 del RD 1837/2000.
+- El artículo 10 del RD 1434/1999.
+E: Art. 47: medidas del art. 313 TRLPEMM. Las indemnizaciones por daños se rigen por el art. 316 (art. 48).
+
+P: Según la disposición adicional primera del RD 804/2014, la DGMM puede aceptar el uso de equipos conformes con las normas UNE-ISO para embarcaciones de recreo en buques de recreo con un arqueo menor de:
++ 250 GT.
+- 500 GT.
+- 150 GT.
+- 1.000 GT.
+E: DA 1ª.2: en buques de menos de 250 GT, siempre que quede garantizada la seguridad y la protección del medio marino.
+
+P: De acuerdo con la disposición final sexta del RD 804/2014, ¿quién notifica a la OMI las reglas españolas aplicables a los grandes yates?
++ La DGMM.
+- El Ministerio de Asuntos Exteriores.
+- La Representación Permanente ante la UE.
+- La Secretaría General de Transporte.
+E: DF 6ª: la DGMM, en cumplimiento del art. 8 del Convenio de Líneas de Carga y de la regla I/5 del SOLAS.
+
+# --- Anexo: normas técnicas ---
+
+P: Conforme al capítulo 3 del anexo del RD 804/2014, la maquinaria de un buque de recreo de menos de 500 GT que opere con cámara de máquinas desatendida cumplirá la parte E del capítulo II-1 de SOLAS:
++ En tanto en cuanto sea razonable y posible.
+- En su integridad y sin excepciones.
+- Solo si realiza navegación ilimitada.
+- Solo si supera los 40 metros de eslora.
+E: Anexo, 3A1.1: en tanto en cuanto sea razonable y posible. Para los de 500 GT o más, el 3B.1 exige las partes C y E del capítulo II-1 de SOLAS.
+
+P: Según el capítulo 1 del anexo del RD 804/2014, las puertas estancas de los buques de recreo se probarán antes de comenzar la navegación y:
++ Al menos una vez a la semana.
+- Al menos una vez al mes.
+- En cada reconocimiento anual.
+- Al menos una vez al día.
+E: Anexo, 1.3.6: los procedimientos de operación los aprueba la Administración; las puertas estancas se prueban antes de navegar y al menos una vez a la semana.
+
+P: De acuerdo con el capítulo 1 del anexo del RD 804/2014, en un buque de recreo de menos de 500 GT las puertas estancas pueden ser de bisagra sin cierre por telemando siempre que:
++ Haya alarmas audibles y visuales de apertura en el puente.
+- Se mantengan abiertas solo en puerto y con buen tiempo.
+- El buque no navegue a más de 20 millas de la costa.
+- Exista un tripulante de guardia junto a cada puerta.
+E: Anexo, 1.3.5: con alarmas audibles y visuales en el puente que indiquen su apertura; deben permanecer cerradas durante la navegación, con letreros que lo indiquen.
+
+P: Conforme al capítulo 7 del anexo del RD 804/2014, en un buque de recreo monocasco a motor de navegación ilimitada, la altura metacéntrica inicial corregida por superficies libres no será menor de:
++ 0,15 m.
+- 0,50 m.
+- 0,10 m.
+- 0,30 m.
+E: Anexo, 7.2.1.1.e): GM no menor de 0,15 m. Además, GZ de al menos 0,20 m a 30º o más y áreas de 0,055 m·rad hasta 30º y 0,09 hasta 40º.
+
+P: Según el capítulo 7 del anexo del RD 804/2014, el lastre fijo de un buque de recreo no se quitará ni se variará su posición salvo autorización de:
++ La Dirección General de la Marina Mercante.
+- La organización reconocida que lo clasifica.
+- El capitán, anotándolo en el diario de navegación.
+- La Capitanía del puerto donde se encuentre.
+E: Anexo, 7.1.3: salvo autorización de la DGMM; la información sobre el lastre se registra en el Libro de Estabilidad (7.1.4).
