@@ -563,5 +563,11 @@
   {"titulo": "Convenio de Hong Kong 2009 (instrumento de adhesión de España)", "boe": "BOE-A-2024-10412", "alcance": "Texto del Convenio, anexo y apéndices; en vigor el 25-6-2025", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-10412"},
   {"titulo": "Decisión de Ejecución (UE) 2016/2323, lista europea de instalaciones de reciclado", "boe": "DOUE-L-2016-82447", "alcance": "Primera lista europea (art. 16), actualizada después por la Comisión", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-82447"},
   {"titulo": "Decisión de Ejecución (UE) 2016/2325, formato del certificado de inventario", "boe": "DOUE-L-2016-82449", "alcance": "Modelo del certificado de inventario de materiales peligrosos (art. 9)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-82449"}
+ ],
+ "E088": [
+  {"titulo": "Real Decreto 128/2022, sobre instalaciones portuarias receptoras de desechos de buques", "boe": "BOE-A-2022-2465", "alcance": "Texto consolidado; deroga el RD 1381/2002 y la Orden FOM/1392/2004", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-2465"},
+  {"titulo": "Corrección de errores del Real Decreto 128/2022", "boe": "BOE-A-2022-2622", "alcance": "Modelos del anexo III (recibo de entrega y recibo complementario)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-2622"},
+  {"titulo": "Directiva (UE) 2019/883, de instalaciones portuarias receptoras", "boe": "DOUE-L-2019-81000", "alcance": "Directiva que incorpora el RD 128/2022", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2019-81000"},
+  {"titulo": "Texto refundido de la Ley de Puertos del Estado y de la Marina Mercante (RDL 2/2011)", "boe": "BOE-A-2011-16467", "alcance": "Arts. 63 (recepción de desechos y residuos) y 132 (servicio portuario y tarifa fija)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467#a132"}
  ]
 }

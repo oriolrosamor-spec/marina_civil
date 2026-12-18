@@ -1,0 +1,568 @@
+# E088 · RD 128/2022, de instalaciones portuarias receptoras de desechos de buques, y TRLPEMM (arts. 63 y 132)
+# Fuentes: Real Decreto 128/2022 (BOE-A-2022-2465, texto consolidado); Real Decreto Legislativo 2/2011, arts. 63 y 132 (BOE-A-2011-16467, texto consolidado).
+# Estilo examen: se cita la norma y el artículo en el enunciado y las opciones tienen longitud parecida.
+# Cubre con otro enfoque las oficiales vigentes de 2018 (quién garantiza el servicio), 2020 (plan del art. 63 TRLPEMM), 2021 (validez de la exención), 2022 y 2024 (notificación previa) y 2026 (ámbito). Se descartan la de 2020 sobre tipos A, B y C del anexo I (RD 1381/2002, derogado).
+
+# --- RD 128/2022: objeto, definiciones y ámbito ---
+
+P: Según la disposición final tercera del Real Decreto 128/2022, este real decreto incorpora al Derecho español:
++ La Directiva (UE) 2019/883.
+- La Directiva 2000/59/CE.
+- La Directiva 2009/16/CE.
+- La Directiva 2005/35/CE.
+E: La Directiva (UE) 2019/883 deroga la Directiva 2000/59/CE, que incorporaba el RD 1381/2002.
+
+P: Conforme a la disposición derogatoria única del Real Decreto 128/2022, quedan derogados expresamente:
++ El Real Decreto 1381/2002 y la Orden FOM/1392/2004.
+- El Real Decreto 1334/2012 y la Orden FOM/1194/2011.
+- El Real Decreto 210/2004 y el Real Decreto 1737/2010.
+- El Real Decreto 1837/2000 y la Orden FOM/1392/2004.
+E: El RD 1334/2012 solo se modifica (DF 1.ª); los RD 210/2004, 1737/2010 y 1837/2000 siguen vigentes.
+
+P: Según el artículo 2 del Real Decreto 128/2022, los «desechos de buques» comprenden:
++ Los desechos generados por buques, los residuos de carga y los desechos pescados de manera no intencionada.
+- Los desechos generados por buques de los anexos I, IV, V y VI del MARPOL, sin los residuos de carga.
+- Los residuos de carga de los anexos I, II y V del MARPOL y las aguas de lastre de los buques.
+- Los desechos de los anexos I a VI del MARPOL, salvo los desechos pescados de manera no intencionada.
+E: Art. 2.i.
+
+P: Conforme al artículo 2 del Real Decreto 128/2022, los «desechos generados por buques» son los producidos durante el servicio del buque, distintos de los residuos de carga, contemplados en los anexos del MARPOL:
++ I, IV, V y VI.
+- I, II, V y VI.
+- I, II, IV y V.
+- II, III, IV y VI.
+E: Art. 2.j; los residuos de carga son los de los anexos I, II y V (art. 2.s).
+
+P: Según el artículo 2 del Real Decreto 128/2022, los «residuos de carga» son los contemplados en los anexos del MARPOL:
++ I, II y V.
+- I, IV y V.
+- II, III y V.
+- I, II y VI.
+E: Art. 2.s; se excluye el polvo de carga que quede en cubierta tras el barrido.
+
+P: A efectos del Real Decreto 128/2022 (artículo 2), es «buque de recreo» el proyectado para fines recreativos o deportivos con capacidad hasta 12 pasajeros y:
++ Eslora superior a 24 metros y arqueo bruto inferior a 3.000.
+- Eslora superior a 15 metros y arqueo bruto inferior a 500.
+- Eslora entre 2,5 y 24 metros y arqueo bruto inferior a 300.
+- Eslora superior a 45 metros y arqueo bruto inferior a 3.000.
+E: Art. 2.e; la «embarcación de recreo» tiene eslora entre 2,5 y 24 metros (art. 2.l).
+
+P: Conforme al artículo 2 del Real Decreto 128/2022, se entiende por «escalas frecuentes» las escalas de un buque en el mismo puerto:
++ Al menos una vez por quincena.
+- Al menos una vez por semana natural.
+- Al menos dos veces en cada mes natural.
+- Al menos una vez en cada mes natural.
+E: Art. 2.ñ.
+
+P: Según el artículo 2 del Real Decreto 128/2022, la «capacidad de almacenamiento suficiente» es la necesaria para almacenar los desechos a bordo:
++ Desde la salida del puerto hasta el siguiente puerto de escala.
+- Durante siete días de navegación, con un margen del 25 %.
+- Hasta el puerto donde el buque tenga un acuerdo de entrega.
+- Durante todo el viaje redondo hasta el puerto de origen.
+E: Art. 2.g: incluye los desechos que probablemente se generen durante el viaje.
+
+P: De acuerdo con el artículo 2 del Real Decreto 128/2022, la «tarifa indirecta o fija» se abona por los buques:
++ Por la puesta a disposición del servicio, haya o no entrega efectiva de desechos.
+- Por las cantidades de desechos efectivamente entregadas a la instalación receptora.
+- Cuando entregan desechos fuera del horario normal de funcionamiento del puerto.
+- Cuando el buque supera la capacidad máxima de almacenamiento que ha notificado.
+E: Art. 2.u; la tarifa directa es la que se paga por las cantidades efectivas no cubiertas (art. 2.t).
+
+P: Según el artículo 2 del Real Decreto 128/2022, una «instalación portuaria receptora» es toda instalación capaz de prestar el servicio de recepción de desechos de buques que sea:
++ Fija, flotante o móvil.
+- Fija y situada en la zona de servicio.
+- Flotante y autorizada por la capitanía.
+- Fija o móvil, pero no flotante.
+E: Art. 2.q.
+
+P: Conforme al artículo 2 del Real Decreto 128/2022, la «entidad gestora del puerto» engloba:
++ Las autoridades portuarias y las autoridades autonómicas competentes en sus puertos.
+- Las capitanías marítimas y las autoridades portuarias de interés general.
+- Puertos del Estado y la Dirección General de la Marina Mercante.
+- Los gestores de las instalaciones portuarias receptoras autorizadas.
+E: Art. 2.m.
+
+P: Según el artículo 3 del Real Decreto 128/2022, sus disposiciones se aplican a los buques de cualquier pabellón que hagan escala u operen en un puerto español, excepto:
++ Los buques afectos a servicios portuarios y los buques de Estado.
+- Los buques pesqueros y las embarcaciones de recreo.
+- Los buques de menos de 300 GT y los buques de Estado.
+- Los buques en tráfico regular con escalas frecuentes.
+E: Art. 3.1.a.
+
+P: Conforme al artículo 3 del Real Decreto 128/2022, las obligaciones de entrega y de pago de la tarifa indirecta no se aplican a los fondeaderos si no hay operaciones comerciales y la escala en fondeadero es inferior a:
++ Siete días.
+- Tres días.
+- Quince días.
+- Cuarenta y ocho horas.
+E: Art. 3.2, siempre que no concurran las circunstancias del art. 17.6.
+
+P: Según la disposición adicional primera del Real Decreto 128/2022, respecto de los buques afectos a la prestación de servicios portuarios:
++ Las entidades gestoras adoptarán medidas para que descarguen sus desechos de forma compatible con el real decreto.
+- Quedan sujetos a la notificación previa de desechos si su arqueo bruto es igual o superior a 300.
+- La capitanía marítima les expedirá un certificado de exención con validez de dos años.
+- Abonarán la tarifa indirecta en cada escala, con independencia de la entrega de desechos.
+E: DA 1.ª.2; están excluidos del ámbito del art. 3, pero deben descargar de forma compatible.
+
+# --- Instalaciones receptoras ---
+
+P: Conforme al artículo 4 del Real Decreto 128/2022, la puesta a disposición del servicio mediante instalaciones adecuadas la garantizan:
++ Las entidades gestoras de los puertos.
+- Las capitanías marítimas de cada puerto.
+- Los concesionarios de los muelles del puerto.
+- Las comunidades autónomas litorales afectadas.
+E: Art. 4.2: mediante empresas autorizadas o por gestión directa o indirecta.
+
+P: Según el artículo 4 del Real Decreto 128/2022, cualquier parte implicada en la entrega o recepción de desechos podrá exigir una indemnización por los daños causados por:
++ Una demora injustificada.
+- Una inspección del Estado rector del puerto.
+- Una tarifa superior a la publicada.
+- La denegación de una exención.
+E: Art. 4.4.
+
+P: De acuerdo con el artículo 5 del Real Decreto 128/2022, para determinar las necesidades de recepción, la entidad gestora del puerto solicitará informe preceptivo:
++ A la capitanía marítima, vinculante en la capacidad de recepción y en la seguridad.
+- A Puertos del Estado, vinculante en la estructura tarifaria del servicio.
+- A la comunidad autónoma, vinculante en la gestión de residuos.
+- A la DGMM, vinculante en la clasificación de las instalaciones.
+E: Art. 5.2.
+
+P: Conforme al artículo 6 del Real Decreto 128/2022, las instalaciones portuarias receptoras tendrán capacidad para recoger por separado las fracciones de desechos conforme a:
++ Las categorías definidas en el Convenio MARPOL.
+- Los códigos de la Lista Europea de Residuos.
+- Las clases del Código IMDG de mercancías peligrosas.
+- Los tipos A, B y C de la normativa nacional.
+E: Art. 6, párrafo segundo.
+
+P: Según el artículo 7 del Real Decreto 128/2022, el certificado de aptitud de los medios flotantes de las instalaciones portuarias receptoras lo expide:
++ El Capitán Marítimo correspondiente.
+- El Director General de la Marina Mercante.
+- El presidente de la Autoridad Portuaria.
+- El órgano ambiental de la comunidad autónoma.
+E: Art. 7.1; modelo del anexo VI.
+
+P: Conforme al artículo 7 del Real Decreto 128/2022, la solicitud del certificado de aptitud de medios flotantes se resolverá en un plazo máximo de:
++ Tres meses, con silencio desestimatorio y recurso de alzada ante el Director General de la Marina Mercante.
+- Un mes, con silencio estimatorio y recurso de reposición ante el Capitán Marítimo.
+- Seis meses, con silencio desestimatorio y recurso de alzada ante el Secretario General de Transportes.
+- Dos meses, con silencio estimatorio y recurso de alzada ante el Director General de la Marina Mercante.
+E: Art. 7.2.
+
+P: Según el artículo 7 del Real Decreto 128/2022, el certificado de aptitud de medios flotantes se mantendrá vigente:
++ Mientras no se modifiquen las características de los medios flotantes.
+- Durante cinco años desde su expedición, renovable por iguales períodos.
+- Durante dos años, sin superar la validez de la licencia del servicio.
+- Hasta la aprobación del siguiente plan de recepción del puerto.
+E: Art. 7.3, sujeto al resultado de las inspecciones de la capitanía.
+
+P: Conforme al artículo 8 del Real Decreto 128/2022, una instalación portuaria receptora que recibe aguas sucias de los buques se clasifica como:
++ Convenio MARPOL anexo IV.
+- Convenio MARPOL anexo II.
+- Convenio MARPOL anexo V.
+- Convenio MARPOL anexo VI.
+E: Art. 8.c.
+
+P: Según el artículo 8 del Real Decreto 128/2022, se clasifican como «Convenio MARPOL anexo VI» las instalaciones que reciben:
++ Sustancias que agotan la capa de ozono, sus equipos y residuos de limpieza de gases de escape.
+- Residuos de carga de sustancias nocivas líquidas y aguas de lavado de los tanques.
+- Desechos oleosos de las sentinas de la cámara de máquinas y lodos de depuración.
+- Basuras y residuos de carga sólidos a granel, incluidos los restos de embalajes.
+E: Art. 8.e.
+
+P: De acuerdo con el artículo 9 del Real Decreto 128/2022, la información del registro de servicios de recepción de desechos estará disponible para consulta de las autoridades durante:
++ Cinco años.
+- Dieciocho meses.
+- Cuatro años.
+- Treinta meses.
+E: Art. 9.3.
+
+P: Según el artículo 9 del Real Decreto 128/2022, en los puertos exceptuados de la obligación de expedir el recibo de entrega de desechos, el registro recogerá:
++ Las cantidades globales recogidas y las incidencias del servicio.
+- Los datos completos de cada buque y la hora de inicio de cada servicio.
+- El número OMI de los buques y el destino de los desechos.
+- Las tarifas cobradas y los recibos complementarios expedidos.
+E: Art. 9.1, último párrafo.
+
+P: Conforme al artículo 10 del Real Decreto 128/2022, el capitán de un buque español que vaya a notificar supuestas deficiencias de una instalación receptora de un puerto extranjero dirigirá el formulario de la OMI a:
++ La Dirección General de la Marina Mercante.
+- La autoridad portuaria del puerto extranjero.
+- Puertos del Estado, como punto de contacto.
+- La Agencia Europea de Seguridad Marítima.
+E: Art. 10.1; la DGMM lo notifica al Estado rector del puerto y a la OMI.
+
+P: Según el artículo 10 del Real Decreto 128/2022, en las supuestas deficiencias de instalaciones receptoras comunicadas a España como Estado rector del puerto, actúa como punto de contacto nacional:
++ Puertos del Estado.
+- La DGMM.
+- La capitanía marítima.
+- La SASEMAR.
+E: Art. 10.3.
+
+# --- Planes de recepción y manipulación ---
+
+P: Conforme al artículo 11 del Real Decreto 128/2022, el plan de recepción y manipulación de desechos lo aprueba y aplica:
++ La entidad gestora del puerto.
+- La capitanía marítima del puerto.
+- Puertos del Estado para todos los puertos.
+- El gestor de la instalación receptora.
+E: Art. 11.1, previa consulta a las partes interesadas.
+
+P: Según el artículo 11 del Real Decreto 128/2022, la entidad gestora del puerto aprobará un nuevo plan de recepción y manipulación de desechos de buques:
++ Cada cinco años y cuando haya cambios significativos.
+- Cada tres años, sin que baste la validación del anterior.
+- Cada dos años y cuando cambie el gestor del servicio.
+- Cada cuatro años, coincidiendo con el plan de empresa.
+E: Art. 11.2: al menos cada cinco años; sin cambios significativos basta validar el plan existente.
+
+P: Conforme al artículo 11 del Real Decreto 128/2022, el informe preceptivo de las administraciones territoriales competentes en gestión de residuos sobre el plan de recepción y manipulación se emitirá en el plazo de:
++ Un mes.
+- Diez días.
+- Dos meses.
+- Tres meses.
+E: Art. 11.3; si no se remite, pueden proseguir las actuaciones.
+
+P: Según el artículo 11 del Real Decreto 128/2022, en los puertos de titularidad estatal, antes de aprobar el plan de recepción y manipulación de desechos, las autoridades portuarias solicitarán informe preceptivo a:
++ Puertos del Estado.
+- La DGMM.
+- La comunidad autónoma.
+- El Ministerio para la Transición Ecológica.
+E: Art. 11.3, último párrafo.
+
+P: Conforme al artículo 12 del Real Decreto 128/2022, las Guías de Usuario de los planes de recepción y manipulación de desechos estarán disponibles:
++ Al menos en castellano y en inglés.
+- En castellano y en las lenguas cooficiales.
+- En inglés, como lengua de trabajo de la OMI.
+- En las lenguas de los Estados de la ruta.
+E: Art. 12.2; se publican en SafeSeaNet y en la web de la entidad gestora (art. 12.3).
+
+P: Según el artículo 13 del Real Decreto 128/2022, los planes conjuntos de recepción y manipulación de desechos podrán elaborarlos:
++ Dos o más puertos vecinos de la misma región geográfica.
+- Los puertos de una misma comunidad autónoma.
+- Los puertos que compartan un mismo gestor del servicio.
+- Los puertos de interés general de una misma fachada marítima.
+E: Art. 13, cuando lo aconsejen razones de eficiencia.
+
+P: Conforme al artículo 14 del Real Decreto 128/2022, pueden quedar eximidos del plan de recepción y manipulación los puertos pequeños no comerciales con tráfico raro o escaso de embarcaciones y buques de recreo, si sus instalaciones están integradas en:
++ El sistema municipal de gestión de residuos.
+- El plan de recepción del puerto comercial más próximo.
+- El sistema autonómico de gestión de residuos peligrosos.
+- La red de puntos limpios de las marinas deportivas.
+E: Art. 14.1; con informe vinculante de la capitanía sobre la caracterización del tráfico.
+
+# --- Notificación previa ---
+
+P: Según el artículo 16 del Real Decreto 128/2022, la notificación previa de desechos se aplica, con carácter general, a los buques de arqueo bruto igual o superior a:
++ 300.
+- 400.
+- 500.
+- 150.
+E: Art. 16.1.
+
+P: Conforme al artículo 16 del Real Decreto 128/2022, están exceptuados de la notificación previa de desechos los buques pesqueros, los buques tradicionales y los buques y embarcaciones de recreo de eslora inferior a:
++ 45 metros.
+- 36 metros.
+- 48 metros.
+- 55 metros.
+E: Art. 16.1; los pesqueros de 24 a 45 m tienen el régimen de la DA 2.ª.
+
+P: De acuerdo con el artículo 16 del Real Decreto 128/2022, está obligado a presentar la notificación previa de desechos al dirigirse a un puerto español:
++ Un buque de carga de 1.200 GT.
+- Un buque de Estado de 2.000 GT.
+- Un remolcador del puerto de 400 GT.
+- Un buque de recreo de 40 m y 400 GT.
+E: El remolcador portuario y el buque de Estado están fuera del ámbito (art. 3.1.a) y el buque de recreo de menos de 45 m está exceptuado (art. 16.1).
+
+P: Según el artículo 16 del Real Decreto 128/2022, no está obligado a presentar la notificación previa de desechos:
++ Un buque tradicional de 40 metros de eslora y 350 GT.
+- Un buque de pasaje de 40 metros de eslora y 350 GT.
+- Un buque tanque de 60 metros de eslora y 900 GT.
+- Un buque pesquero de 50 metros de eslora y 600 GT.
+E: Art. 16.1: los buques tradicionales de eslora inferior a 45 m están exceptuados.
+
+P: Conforme al artículo 16 del Real Decreto 128/2022, si se conoce el puerto de escala, la notificación previa de desechos se comunicará:
++ Al menos veinticuatro horas antes de la llegada prevista.
+- Al menos cuarenta y ocho horas antes de la llegada prevista.
+- Al menos doce horas antes de la llegada prevista.
+- Al menos setenta y dos horas antes de la llegada prevista.
+E: Art. 16.2.a.
+
+P: Según el artículo 16 del Real Decreto 128/2022, si la duración del viaje es inferior a veinticuatro horas, la notificación previa de desechos se realizará:
++ A más tardar al salir del último puerto.
+- A más tardar una hora antes de la llegada.
+- En el momento de solicitar el atraque.
+- Antes de iniciar la entrega de los desechos.
+E: Art. 16.2.c.
+
+P: Conforme al artículo 16 del Real Decreto 128/2022, la información de la notificación previa de desechos estará disponible a bordo:
++ Al menos hasta el siguiente puerto de escala.
+- Durante los dos años siguientes a la escala.
+- Hasta la siguiente inspección de la capitanía.
+- Durante los cinco años siguientes a la escala.
+E: Art. 16.3; el recibo de entrega se conserva al menos dos años (art. 17.4).
+
+P: Según la disposición adicional segunda del Real Decreto 128/2022, el buque pesquero de eslora entre 24 y 45 metros no tiene que presentar la notificación previa de desechos cuando procede de puerto extranjero y la navegación dura menos de:
++ Cuatro días.
+- Dos días.
+- Siete días.
+- Veinticuatro horas.
+E: DA 2.ª.2; tampoco si procede de caladero o puerto nacional.
+
+# --- Entrega, recibos y salida sin entrega ---
+
+P: Conforme al artículo 17 del Real Decreto 128/2022, como regla general el capitán de un buque que haga escala en un puerto español entregará en una instalación receptora, antes de abandonar el puerto:
++ Todos los desechos de buques que lleve a bordo.
+- Los desechos que excedan del 50 % de su capacidad.
+- Los desechos de los anexos I y V del MARPOL.
+- Los desechos notificados como destinados a entrega.
+E: Art. 17.1.
+
+P: Según el artículo 17 del Real Decreto 128/2022, cuando los desechos del anexo V entregados contengan subproductos animales no destinados al consumo humano (SANDACH) o artes de pesca con plástico, el gestor expedirá:
++ Además, un recibo complementario de entrega de desechos.
+- Un certificado de entrega dirigido a la autoridad sanitaria.
+- Un único recibo, anotando la incidencia en el registro.
+- Un recibo visado previamente por la capitanía marítima.
+E: Art. 17.3.
+
+P: Conforme al artículo 17 del Real Decreto 128/2022, la información del recibo de entrega de desechos estará disponible a bordo durante:
++ Al menos dos años.
+- Al menos un año.
+- Al menos tres años.
+- Al menos cinco años.
+E: Art. 17.4, junto con los libros de registro o el plan de gestión de basuras.
+
+P: Según el artículo 17 del Real Decreto 128/2022, la expedición del recibo de entrega de desechos no se exige en:
++ Las instalaciones sin dotación de personal de los puertos pequeños o remotos que lo prevean en su plan.
+- Los puertos de titularidad autonómica que no tengan tráfico de pasajeros internacional.
+- Las instalaciones flotantes que dispongan de certificado de aptitud expedido por la capitanía.
+- Los fondeaderos en los que la escala del buque sea inferior a siete días.
+E: Art. 17.2, siempre que se haya comunicado por SafeSeaNet; puede aplicarse parcialmente.
+
+P: Conforme al artículo 17 del Real Decreto 128/2022, un buque obligado a notificar podrá salir del puerto sin entregar sus desechos si tiene capacidad específica de almacenamiento suficiente hasta el siguiente puerto de escala y:
++ Lo autoriza expresamente la capitanía marítima.
+- Lo comunica a la entidad gestora del puerto.
+- Abona la tarifa directa de los desechos no entregados.
+- El siguiente puerto es un puerto de la Unión Europea.
+E: Art. 17.5.a.
+
+P: Según el artículo 17 del Real Decreto 128/2022, la capitanía marítima exigirá la entrega de todos los desechos antes de salir de puerto, entre otros casos:
++ Cuando se desconozca el siguiente puerto de escala.
+- Cuando el buque haga escala por primera vez en el puerto.
+- Cuando el buque opere en tráfico regular con escalas frecuentes.
+- Cuando el buque tenga un acuerdo de entrega en otro puerto.
+E: Art. 17.6; también si no consta que el siguiente puerto tenga instalaciones adecuadas o si se incumplió la notificación previa.
+
+# --- Costes y tarifas ---
+
+P: Conforme al artículo 18 del Real Decreto 128/2022, la tarifa indirecta cubrirá los costes administrativos indirectos y una proporción de los costes directos de la entrega efectiva del año anterior que representará:
++ Al menos el 30 %.
+- Al menos el 50 %.
+- Al menos el 20 %.
+- Al menos el 75 %.
+E: Art. 18.2.b.2.º.
+
+P: Según el artículo 18 del Real Decreto 128/2022, no se cobrará ninguna tarifa directa, salvo excepciones, sobre los desechos:
++ Del anexo V del MARPOL distintos de los residuos de carga.
+- Del anexo I del MARPOL, si se entregan en la Zona I.
+- Del anexo IV del MARPOL entregados por los buques de pasaje.
+- De los sistemas de limpieza de los gases de escape.
+E: Art. 18.2.c; los desechos de limpieza de gases de escape quedan fuera de la tarifa indirecta (art. 18.2.g).
+
+P: Conforme al artículo 18 del Real Decreto 128/2022, la tarifa indirecta no incluirá:
++ Los desechos de los sistemas de limpieza de gases de escape.
+- Los desechos pescados de manera no intencionada.
+- Las basuras del anexo V del Convenio MARPOL distintas de la carga.
+- Los costes administrativos indirectos del puerto.
+E: Art. 18.2.g: se cubren en función de los tipos y cantidades entregados.
+
+P: Según el artículo 18 del Real Decreto 128/2022, las tarifas se reducirán, entre otros casos:
++ Cuando el buque genere cantidades limitadas de desechos y los gestione de forma sostenible.
+- Cuando el buque haga escala fuera del horario normal de funcionamiento del puerto.
+- Cuando los desechos entregados tengan naturaleza peligrosa según la Ley 22/2011.
+- Cuando el buque supere la capacidad máxima de almacenamiento que ha notificado.
+E: Art. 18.5.b, con los criterios del Reglamento de Ejecución (UE) 2022/91; las otras opciones permiten tarifas diferenciadas o directas.
+
+P: Conforme al artículo 20 del Real Decreto 128/2022, las entidades gestoras comunicarán anualmente los datos de seguimiento de los desechos pescados de manera no intencionada a:
++ La Dirección General de la Costa y el Mar.
+- La Dirección General de la Marina Mercante.
+- La Secretaría General de Pesca.
+- La Agencia Europea de Seguridad Marítima.
+E: Art. 20.1; esta los transmite a la Comisión y a los Convenios Marinos Regionales.
+
+# --- Exenciones ---
+
+P: Según el artículo 21 del Real Decreto 128/2022, puede eximir de las obligaciones de notificación previa y de entrega de desechos a los buques en tráfico regular con escalas frecuentes y regulares:
++ La Dirección General de la Marina Mercante.
+- La capitanía marítima del puerto de entrega.
+- La autoridad portuaria de cada puerto de escala.
+- Puertos del Estado, previo informe de la capitanía.
+E: Art. 21.1; la solicitud se presenta ante la capitanía de cualquiera de los puertos de escala (art. 21.2).
+
+P: Conforme al artículo 21 del Real Decreto 128/2022, el acuerdo de entrega y pago que permite la exención debe estar acreditado por:
++ Un contrato con el gestor de una instalación receptora y por recibos de entrega.
+- Una declaración responsable del capitán presentada en la capitanía marítima.
+- Un aval bancario que cubra las tarifas de todos los puertos de la ruta.
+- Un informe favorable de la sociedad de clasificación del buque.
+E: Art. 21.1.a.
+
+P: Según el artículo 21 del Real Decreto 128/2022, el certificado de exención tiene una validez:
++ No superior a la del acuerdo de entrega y pago, con un máximo de dos años.
+- De un año desde su expedición, renovable por la capitanía marítima.
+- De cinco años, mientras el buque no cambie de pabellón ni de nombre.
+- Indefinida mientras el buque mantenga la misma ruta y el mismo armador.
+E: Art. 21.3.
+
+P: Conforme al artículo 21 del Real Decreto 128/2022, la exención concedida a un buque queda sin efecto:
++ Si el buque varía su ruta.
+- Si el buque cambia de capitán.
+- Si cambia el consignatario.
+- Si el buque cambia de nombre.
+E: Art. 21.4; también si sufre modificaciones significativas en sus sistemas de gestión de desechos o estos quedan fuera de servicio.
+
+P: Según el artículo 21 del Real Decreto 128/2022, contra la desestimación de la solicitud de exención podrá interponerse recurso de alzada ante:
++ La Secretaría General de Transportes y Movilidad.
+- El Director General de la Marina Mercante.
+- El Ministerio para la Transición Ecológica y el Reto Demográfico.
+- El presidente de Puertos del Estado.
+E: Art. 21.3; en el certificado de aptitud de medios flotantes la alzada es ante el Director General de la Marina Mercante (art. 7.2).
+
+# --- Control de cumplimiento ---
+
+P: Conforme al artículo 22 del Real Decreto 128/2022, las capitanías marítimas inspeccionarán anualmente un porcentaje del promedio anual de buques individuales que han hecho escala en puertos españoles en los tres últimos años, que será:
++ Al menos el 15 %.
+- Al menos el 25 %.
+- Al menos el 10 %.
+- Al menos el 5 %.
+E: Art. 22.2, según lo registrado en SafeSeaNet.
+
+P: Según el artículo 23 del Real Decreto 128/2022, si una inspección acredita el incumplimiento de la entrega de desechos, la capitanía marítima:
++ Prohibirá la salida del buque hasta que entregue sus desechos.
+- Impondrá una multa y autorizará la salida al siguiente puerto.
+- Comunicará el hecho al Estado de pabellón para que actúe.
+- Retirará el certificado IOPP del buque durante seis meses.
+E: Art. 23.1, como medida provisional y sin perjuicio del procedimiento sancionador.
+
+P: Conforme al artículo 26 del Real Decreto 128/2022, los incumplimientos se sancionan de acuerdo, entre otros, con:
++ El TRLPEMM y la Ley 22/2011.
+- El Código Penal y la Ley 41/2010.
+- La Ley 26/2007 y la Ley 22/1988.
+- El RD 1837/2000 y el RD 1737/2010.
+E: Art. 26: título IV del libro tercero del TRLPEMM y capítulo II del título VII de la Ley 22/2011.
+
+# --- TRLPEMM: artículos 63 y 132 ---
+
+P: Según el artículo 63 del TRLPEMM (Real Decreto Legislativo 2/2011), en su redacción vigente, las Autoridades Portuarias aprobarán un Plan de Recepción de Residuos con la periodicidad siguiente, previo informe de Puertos del Estado:
++ Cada tres años.
+- Cada cuatro años.
+- Cada año natural.
+- Cada diez años.
+E: Art. 63.1, que aún remite al RD 1381/2002; el RD 128/2022 (art. 11.2) exige un nuevo plan al menos cada cinco años.
+
+P: Conforme al artículo 63 del TRLPEMM, los astilleros e instalaciones de reparación naval o de desguace deberán disponer de instalaciones para recibir:
++ Las sustancias que agotan la capa de ozono y los equipos que las contienen.
+- Las aguas sucias y las basuras de todos los buques que atraquen en el puerto.
+- Los residuos de carga de los graneleros que operen en el muelle de reparaciones.
+- Los desechos pescados de manera no intencionada de la flota local.
+E: Art. 63.3, conforme al anexo VI del MARPOL.
+
+P: Según el artículo 63 del TRLPEMM, los titulares de terminales de hidrocarburos y de instalaciones químicas comunicarán a la Autoridad Portuaria la relación de servicios de recogida realizados:
++ Trimestralmente.
+- Cada mes natural.
+- Cada semestre natural.
+- Cada año natural.
+E: Art. 63.4; además expiden a cada buque un recibo MARPOL.
+
+P: Conforme al artículo 63 del TRLPEMM, si el buque no tiene como destino una de esas instalaciones especiales, la recepción de los residuos de carga la garantizan:
++ Las empresas que efectúen la carga o descarga del buque.
+- Los prestadores del servicio portuario del artículo 132.
+- La Autoridad Portuaria con sus medios propios.
+- El consignatario del buque por cuenta del armador.
+E: Art. 63.5.
+
+P: Según el artículo 132 del TRLPEMM, el servicio portuario de recepción de desechos generados por buques no incluye la recogida de:
++ Los residuos de carga y las sustancias que agotan la capa de ozono.
+- Los desechos relacionados con la carga, como embalajes y trincas.
+- Las aguas sucias del anexo IV y los desechos del anexo VI.
+- Los desechos oleosos procedentes de la cámara de máquinas.
+E: Art. 132.4, que remite a lo previsto en el art. 63.
+
+P: Conforme al artículo 132 del TRLPEMM, solo pueden prestar el servicio de recepción de desechos las empresas con licencia de la Autoridad Portuaria que además:
++ Estén autorizadas por el órgano medioambiental y acrediten un compromiso de aceptación del gestor.
+- Hayan obtenido de la capitanía marítima el certificado de aptitud de todos sus medios terrestres.
+- Estén inscritas en el registro de Puertos del Estado y depositen una garantía ante la DGMM.
+- Dispongan de una instalación de tratamiento final propia en la zona de servicio del puerto.
+E: Art. 132.5.
+
+P: Según el artículo 132 del TRLPEMM, la tarifa fija da derecho a descargar sin coste adicional, por medios de recogida terrestre en la Zona I del puerto, los desechos de los anexos I y V del MARPOL durante:
++ Los siete primeros días de la escala.
+- Las primeras setenta y dos horas.
+- Los quince primeros días de la escala.
+- Toda la escala, cualquiera que sea su duración.
+E: Art. 132.8.
+
+P: Conforme al artículo 132 del TRLPEMM, si la recogida de desechos se realiza por medios marinos o en la Zona II del puerto, la tarifa fija será:
++ Un 25 % superior a la de la Zona I.
+- Un 50 % superior a la de la Zona I.
+- Igual a la de la Zona I.
+- Un 20 % inferior a la de la Zona I.
+E: Art. 132.8, párrafo segundo.
+
+P: Según el artículo 132 del TRLPEMM, las descargas de desechos de los anexos IV y VI del MARPOL:
++ Se abonan directamente al prestador del servicio.
+- Están incluidas en la tarifa fija durante siete días.
+- Se cobran con un recargo del 25 % sobre la tarifa fija.
+- Están exentas de tarifa si el buque es de pasaje.
+E: Art. 132.8, párrafo tercero; igual que las descargas posteriores al séptimo día.
+
+P: Conforme al artículo 132 del TRLPEMM, la tarifa fija de recepción de desechos se determina en función de:
++ El arqueo bruto del buque y, en buques de pasaje, las personas a bordo.
+- La eslora del buque y el tipo de desechos declarados en la notificación.
+- El volumen de desechos efectivamente entregado en cada escala del buque.
+- El tiempo de permanencia del buque en el puerto y la zona de atraque.
+E: Art. 132.8; computan tanto los pasajeros como la tripulación.
+
+P: Según el artículo 132 del TRLPEMM, el pago de la tarifa fija es obligatorio para todos los buques en cada escala que realicen en el puerto:
++ Con un máximo de una vez cada siete días.
+- Con un máximo de una vez al mes.
+- Con un máximo de dos veces por semana.
+- Con un máximo de una vez cada quince días.
+E: Art. 132.9, salvo bonificaciones y exenciones.
+
+P: Conforme al artículo 132 del TRLPEMM, el buque que acredite, mediante certificado de la Administración Marítima, que por su gestión medioambiental genera cantidades reducidas de desechos tiene en la tarifa fija una bonificación del:
++ 20 %.
+- 50 %.
+- 30 %.
+- 25 %.
+E: Art. 132.10.a.
+
+P: Según el artículo 132 del TRLPEMM, el buque que no descargue desechos del anexo I y acredite su entrega y pago en el último puerto de escala tiene en la tarifa fija una bonificación del:
++ 50 %.
+- 20 %.
+- 25 %.
+- 100 %.
+E: Art. 132.10.b; en buques de pasaje, solo sobre la parte asociada a R1.
+
+P: Conforme al artículo 132 del TRLPEMM, cuando el buque en tráfico regular tiene un plan que solo asegura la entrega de desechos sólidos del anexo V, la bonificación es:
++ La tercera parte de la que le correspondería.
+- Las dos terceras partes de la que le correspondería.
+- La mitad de la que le correspondería.
+- La cuarta parte de la que le correspondería.
+E: Art. 132.10, tras la letra c); si solo asegura los líquidos del anexo I, son las dos terceras partes.
+
+P: Según el artículo 132 del TRLPEMM, están exentas del pago de la tarifa fija de recepción de desechos, entre otras:
++ Las embarcaciones de recreo autorizadas para un máximo de 12 pasajeros.
+- Los buques de pasaje en líneas regulares de corta distancia.
+- Los buques tanque que descarguen en terminales propias.
+- Los buques de cualquier pabellón que permanezcan fondeados.
+E: Art. 132.11.d, con convenio con los operadores de las dársenas; pagan al prestador lo que entreguen.
+
+P: Conforme al artículo 132 del TRLPEMM, para la exención de la tarifa fija de los buques de pesca fresca, la Autoridad Portuaria suscribirá un convenio con:
++ Las cofradías de pescadores.
+- La capitanía marítima del puerto.
+- Los armadores de la flota pesquera.
+- La consejería de pesca autonómica.
+E: Art. 132.11.c; las entregas se justifican trimestralmente.
+
+P: Según el artículo 132 del TRLPEMM, a efectos de bonificaciones y exenciones, no se tendrán en consideración los planes en que intervengan instalaciones receptoras situadas en:
++ Puertos extracomunitarios que no figuren en los listados de la OMI.
+- Puertos de titularidad autonómica sin plan de recepción aprobado.
+- Puertos de otro Estado miembro sin acuerdo con Puertos del Estado.
+- Puertos donde el buque no haya hecho escala en los últimos siete días.
+E: Art. 132.12.
