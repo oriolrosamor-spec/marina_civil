@@ -1,0 +1,501 @@
+# E082 · Convenio de Londres de 1972, Protocolo de 1996 y Ley 41/2010 (Título IV, vertidos en el mar)
+# Fuentes: Convenio de 1972 (BOE-A-1975-23054); Protocolo de 1996 (BOE-A-2006-5804); enmiendas LP.1(1) (BOE-A-2023-26101), LP.6(17) (BOE-A-2025-11067) y aplicación provisional de LP.3(4) (BOE-A-2025-13659); Ley 41/2010 (BOE-A-2010-20050, texto consolidado).
+# Estilo examen: se cita la norma y el artículo en el enunciado y las opciones tienen longitud parecida.
+# Cubre con otro enfoque las oficiales de 2017 (prohibición salvo anexo 1), 2018 (autorización de vertidos de dragado en puerto), 2020 (lo que no es vertido), 2021 y 2024 (incineración) y 2022, 2025 y 2026 (colocación sobre el fondo marino).
+
+P: Según el artículo 4.1 del Protocolo de 1996 relativo al Convenio de Londres, las Partes Contratantes prohibirán el vertimiento:
++ De cualquier desecho u otra materia, salvo los enumerados en el anexo 1.
+- De los desechos enumerados en el anexo 1, salvo permiso especial previo.
+- De los desechos radiactivos y de los hidrocarburos cargados para verterlos.
+- De los desechos que no tengan un permiso general expedido por la OMI.
+E: Art. 4.1.1: se prohíbe el vertimiento de cualesquiera desechos u otras materias, con excepción de los del anexo 1, que requieren permiso conforme al anexo 2.
+
+P: Según el artículo 4.1 del Protocolo de 1996 relativo al Convenio de Londres, el vertimiento de los desechos u otras materias enumerados en el anexo 1:
++ Requiere un permiso conforme al anexo 2.
+- Queda libre de permiso si se hace fuera del mar territorial.
+- Requiere autorización previa del Secretario General de la OMI.
+- Está prohibido salvo en casos de fuerza mayor por mal tiempo.
+E: Art. 4.1.2: para el vertimiento de lo enumerado en el anexo 1 será necesario un permiso, cuyas condiciones cumplen el anexo 2.
+
+P: Según el artículo 4.2 del Protocolo de 1996 relativo al Convenio de Londres, una Parte Contratante que decida prohibir también el vertimiento de los desechos del anexo 1:
++ Puede hacerlo y lo notificará a la Organización.
+- No puede hacerlo sin una enmienda del anexo 1 adoptada por las Partes.
+- Necesita el consentimiento de dos tercios de las Partes Contratantes.
+- Puede hacerlo respecto de sus aguas interiores, no del mar territorial.
+E: Art. 4.2: nada impide que una Parte prohíba el vertimiento de los desechos del anexo 1; notificará tales medidas a la Organización.
+
+P: Según el artículo 5 del Protocolo de 1996 relativo al Convenio de Londres, respecto de la incineración en el mar de desechos u otras materias, las Partes Contratantes:
++ La prohibirán.
+- La autorizarán con permiso especial.
+- La permitirán fuera de las 12 millas.
+- La someterán a los criterios del anexo 2.
+E: Art. 5: las Partes prohibirán la incineración en el mar de cualesquiera desechos u otras materias.
+
+P: Según el artículo 6 del Protocolo de 1996 relativo al Convenio de Londres, en su redacción original, las Partes Contratantes no permitirán:
++ La exportación de desechos a otros países para su vertimiento o incineración en el mar.
+- El tránsito por su mar territorial de buques cargados con desechos de cualquier clase.
+- La importación de desechos de otros países para su tratamiento o reciclaje en tierra.
+- La carga de desechos en sus puertos por buques de un Estado que no sea Parte.
+E: Art. 6: no se permite la exportación de desechos u otras materias a otros países para su vertimiento o incineración en el mar.
+
+P: Según la resolución LP.5(14) y el BOE de 4 de julio de 2025, España aplica provisionalmente la enmienda de 2009 al artículo 6 del Protocolo de Londres, que permite exportar flujos de dióxido de carbono para su almacenamiento en formaciones geológicas del subfondo marino, desde el:
++ 25 de junio de 2025.
+- 15 de enero de 2025.
+- 10 de febrero de 2007.
+- 24 de marzo de 2006.
+E: Aplicación provisional por España desde el 25-6-2025, fecha del depósito de la declaración ante la OMI.
+
+P: Según el artículo 1.4 del Protocolo de 1996 relativo al Convenio de Londres, se considera «vertimiento»:
++ El almacenamiento de desechos en el lecho del mar o en su subsuelo desde buques.
+- La colocación de cables y tuberías para un fin distinto de su mera evacuación.
+- La evacuación de desechos resultante de las operaciones normales de los buques.
+- La evacuación de desechos de la explotación mar adentro de recursos minerales.
+E: Art. 1.4.1: evacuación deliberada, hundimiento deliberado, almacenamiento en el lecho o subsuelo y abandono o derribo in situ de plataformas con el único objeto de deshacerse de ellas.
+
+P: Según el artículo 1.4 del Protocolo de 1996 relativo al Convenio de Londres, el abandono o derribo in situ de plataformas u otras construcciones en el mar es vertimiento cuando se hace:
++ Con el único objeto de deshacerse deliberadamente de ellas.
+- Sin el permiso previo del Estado ribereño en cuya ZEE están.
+- Tras más de cinco años sin actividad en la plataforma.
+- Por razones de seguridad de la vida humana en el mar.
+E: Art. 1.4.1.4: todo abandono o derribo in situ con el único objeto de deshacerse deliberadamente de ellas.
+
+P: Según el artículo 1.4 del Protocolo de 1996 relativo al Convenio de Londres, NO se considera vertimiento el abandono en el mar de:
++ Cables, tuberías y dispositivos de investigación colocados para otro fin.
+- Buques y plataformas cuya vida útil haya concluido definitivamente.
+- Objetos voluminosos de hierro, acero u hormigón ya inservibles.
+- Materiales de dragado extraídos de los canales de acceso a puerto.
+E: Art. 1.4.2.3: no es vertimiento el abandono de materias (por ejemplo, cables, tuberías y dispositivos de investigación marina) colocadas para un fin distinto del de su mera evacuación.
+
+P: Según el artículo 1.4 del Protocolo de 1996 relativo al Convenio de Londres, sus disposiciones no se aplican a la evacuación o almacenamiento de desechos que resulten directamente de:
++ La exploración y explotación mar adentro de recursos minerales del lecho.
+- El dragado de los puertos y de sus canales de acceso a los muelles.
+- La elaboración del pescado a bordo de los buques factoría y congeladores.
+- El desguace de buques en instalaciones de reciclaje autorizadas.
+E: Art. 1.4.3: no se aplica a los desechos de la exploración, explotación y tratamiento mar adentro de los recursos minerales del lecho del mar.
+
+P: Según el artículo 1.5 del Protocolo de 1996 relativo al Convenio de Londres, la «incineración en el mar» NO incluye:
++ La de desechos generados durante la explotación normal del propio buque.
+- La quema a bordo de un buque para la eliminación deliberada de desechos.
+- La quema de desechos en una plataforma por destrucción térmica deliberada.
+- La de desechos cargados en puerto con el fin de destruirlos en alta mar.
+E: Art. 1.5.2: no incluye la incineración a bordo de desechos generados durante la explotación normal de dicho buque, plataforma o construcción.
+
+P: Según el artículo 1.7 del Protocolo de 1996 relativo al Convenio de Londres, por «mar» se entiende:
++ Las aguas marinas salvo las interiores, con su lecho y su subsuelo.
+- Las aguas marinas, incluidas las interiores, sin lecho ni subsuelo.
+- El mar territorial y la ZEE de las Partes, sin las aguas interiores.
+- Las aguas situadas más allá de las 12 millas de la línea de base.
+E: Art. 1.7: todas las aguas marinas que no sean aguas interiores, así como el lecho y el subsuelo; no incluye depósitos del subsuelo accesibles solo desde tierra.
+
+P: Según el artículo 1.8 del Protocolo de 1996 relativo al Convenio de Londres, por «desechos u otras materias» se entiende:
++ Los materiales y sustancias de cualquier clase, forma o naturaleza.
+- Los residuos sólidos o líquidos generados por las actividades industriales.
+- Las sustancias enumeradas en los anexos del Protocolo y del Convenio.
+- Los materiales cuyo vertimiento perjudique a los recursos vivos del mar.
+E: Art. 1.8: materiales y sustancias de cualquier clase, forma o naturaleza.
+
+P: Según el artículo 1.6 del Protocolo de 1996 relativo al Convenio de Londres, la expresión «buques y aeronaves» incluye:
++ Los vehículos de colchón de aire y los flotantes, autopropulsados o no.
+- Los buques mercantes de arqueo bruto igual o superior a 400 toneladas.
+- Los buques y aeronaves, salvo los que no sean autopropulsados.
+- Los buques de pabellón de una Parte, excluidas las aeronaves.
+E: Art. 1.6: vehículos que se mueven por el agua o por el aire, de cualquier tipo, incluidos los de colchón de aire y los flotantes, sean o no autopropulsados.
+
+P: Según el artículo 3.1 del Protocolo de 1996 relativo al Convenio de Londres, el planteamiento preventivo obliga a adoptar medidas preventivas cuando haya motivos para creer que los desechos pueden ocasionar daños:
++ Aunque no haya pruebas definitivas de una relación causal.
+- Cuando un estudio científico lo haya demostrado antes.
+- Si la Organización lo recomienda tras consultar a las Partes.
+- Una vez comprobado el daño por la autoridad del Estado ribereño.
+E: Art. 3.1: se adoptan medidas preventivas aun cuando no haya pruebas definitivas que demuestren una relación causal entre los aportes y sus efectos.
+
+P: Según el artículo 3.2 del Protocolo de 1996 relativo al Convenio de Londres, conforme al planteamiento de que quien contamina paga, los costes de prevención y control de las actividades autorizadas los sufragan:
++ Quienes han sido autorizados a verter o incinerar en el mar.
+- Las Partes Contratantes que expiden los permisos de vertimiento.
+- El fondo común gestionado por la Organización Marítima Internacional.
+- Los Estados ribereños más próximos al lugar de vertimiento.
+E: Art. 3.2: cada Parte fomenta que quienes haya autorizado a verter o incinerar sufraguen los costes de cumplir las prescripciones de prevención y control.
+
+P: Según el artículo 3.3 del Protocolo de 1996 relativo al Convenio de Londres, al implantar el Protocolo las Partes actuarán de modo que:
++ No transfieran el daño a otra parte del medio ni cambien un tipo de contaminación por otro.
+- Prioricen la evacuación en tierra sobre cualquier otra opción de gestión de los desechos.
+- Repartan la carga de los vertimientos autorizados entre los Estados de la misma región.
+- Apliquen los mismos criterios que el Convenio MARPOL para las descargas de los buques.
+E: Art. 3.3: no transferirán, directa o indirectamente, los daños de una parte del medio ambiente a otra ni transformarán un tipo de contaminación en otro.
+
+P: Según el artículo 7 del Protocolo de 1996 relativo al Convenio de Londres, respecto de las aguas marinas interiores cada Parte Contratante:
++ Aplicará, a su discreción, el Protocolo u otras medidas efectivas de permisos.
+- Aplicará el Protocolo en los mismos términos que en el mar territorial.
+- Queda excluida de toda obligación, por tratarse de aguas bajo su soberanía.
+- Podrá autorizar vertimientos de materiales de dragado sin permiso.
+E: Art. 7.2: cada Parte, a discreción suya, aplica el Protocolo o adopta otras medidas efectivas de permisos y reglamentación.
+
+P: Según el artículo 8.1 del Protocolo de 1996 relativo al Convenio de Londres, el vertimiento hecho para salvaguardar la seguridad de la vida humana o de los buques en caso de fuerza mayor se pondrá inmediatamente en conocimiento de:
++ La Organización.
+- El Estado del pabellón.
+- El Estado ribereño más próximo.
+- El Secretario General de las Naciones Unidas.
+E: Art. 8.1: el vertimiento o la incineración se llevan a cabo reduciendo al mínimo los daños y se ponen inmediatamente en conocimiento de la Organización.
+
+P: Según el artículo 8.2 del Protocolo de 1996 relativo al Convenio de Londres, antes de expedir un permiso excepcional en un caso de emergencia, la Parte Contratante:
++ Consultará a los países que puedan verse afectados y a la Organización.
+- Obtendrá la autorización expresa del Secretario General de la Organización.
+- Recabará el voto favorable de dos tercios de las Partes Contratantes.
+- Notificará el permiso a la Organización en los treinta días siguientes.
+E: Art. 8.2: la Parte consulta con los países que pudieran verse afectados y con la Organización, que recomienda sin demora los procedimientos más adecuados.
+
+P: Según el artículo 8.3 del Protocolo de 1996 relativo al Convenio de Londres, el derecho a expedir permisos excepcionales en casos de emergencia:
++ Es renunciable al ratificar o adherirse al Protocolo, o después.
+- Es irrenunciable, por ser una garantía para el Estado ribereño.
+- Se reconoce a las Partes que también lo son del Convenio.
+- Se extingue a los cinco años de la entrada en vigor del Protocolo.
+E: Art. 8.3: cualquier Parte podrá renunciar a ese derecho al ratificar el Protocolo o adherirse a él, o en cualquier momento ulterior.
+
+P: Según el artículo 9.2 del Protocolo de 1996 relativo al Convenio de Londres, la autoridad competente de una Parte expide permisos respecto de los desechos que se carguen en su territorio y de los que:
++ Se carguen en un buque de su pabellón en el territorio de un Estado no Parte.
+- Se viertan en su zona económica exclusiva, cualquiera que sea el buque.
+- Se descarguen en sus puertos tras haber sido tratados en otro Estado Parte.
+- Se transporten en tránsito por su mar territorial hacia otro Estado Parte.
+E: Art. 9.2: desechos que se carguen en su territorio y los que se carguen en un buque o aeronave de su pabellón cuando la carga tenga lugar en un Estado no Parte.
+
+P: Según el artículo 9.4 del Protocolo de 1996 relativo al Convenio de Londres, la información sobre los registros de lo vertido y la vigilancia del estado del mar se facilita a la Organización:
++ Anualmente.
+- Cada dos años.
+- Cada cinco años.
+- A petición de la Organización.
+E: Art. 9.4: la información de los apartados 1.2 y 1.3 se facilita anualmente; la de las medidas y su eficacia, con regularidad.
+
+P: Según el artículo 10.4 del Protocolo de 1996 relativo al Convenio de Londres, el Protocolo no se aplica a:
++ Los buques y aeronaves con derecho a inmunidad soberana.
+- Los buques de pabellón de un Estado que no sea Parte del Protocolo.
+- Los buques de pesca y las embarcaciones de recreo de cualquier tamaño.
+- Las plataformas fijas situadas en la plataforma continental de una Parte.
+E: Art. 10.4: no se aplica a buques y aeronaves con inmunidad soberana, aunque cada Parte procura que operen de forma compatible.
+
+P: Según el artículo 16 del Protocolo de 1996 relativo al Convenio de Londres, si una controversia no se ha resuelto por medios pacíficos doce meses después de notificarse, se resolverá a petición de una de las partes mediante:
++ El procedimiento arbitral del anexo 3.
+- El Tribunal Internacional de Justicia.
+- La Reunión de las Partes Contratantes.
+- La mediación del Secretario General de la OMI.
+E: Art. 16.2: arbitraje del anexo 3, salvo que se acuerde uno de los procedimientos del art. 287.1 de la CONVEMAR; el plazo puede prorrogarse otros doce meses.
+
+P: Según el artículo 19 del Protocolo de 1996 relativo al Convenio de Londres, las funciones de Secretaría del Protocolo las ejerce:
++ La Organización Marítima Internacional.
+- El Programa de las Naciones Unidas para el Medio Ambiente.
+- El Gobierno del Reino Unido como depositario del Convenio.
+- La Comisión del Convenio OSPAR con sede en Londres.
+E: Art. 19.1: la Organización (OMI) tiene a cargo las funciones de Secretaría.
+
+P: Según el artículo 19.2 del Protocolo de 1996 relativo al Convenio de Londres, salvo decisión distinta de las Partes, la Organización convoca las Reuniones de las Partes Contratantes:
++ Una vez al año.
+- Cada dos años.
+- Cada tres años.
+- Dos veces al año.
+E: Art. 19.2.1: una vez al año, y Reuniones especiales cuando lo soliciten dos tercios de las Partes.
+
+P: Según el artículo 22.4 del Protocolo de 1996 relativo al Convenio de Londres, las enmiendas de los anexos (salvo el anexo 3) entran en vigor para cada Parte al notificar su aceptación o, si es posterior, a los siguientes días desde su aprobación:
++ 100 días.
+- 60 días.
+- 30 días.
+- 180 días.
+E: Art. 22.4: inmediatamente después de notificar su aceptación o 100 días después de su aprobación, si es posterior, salvo declaración de no aceptación.
+
+P: Según el artículo 21.3 del Protocolo de 1996 relativo al Convenio de Londres, las enmiendas de los artículos entran en vigor para las Partes que las acepten el sexagésimo día después de que hayan depositado su aceptación:
++ Dos tercios de las Partes Contratantes.
+- La mitad más una de las Partes Contratantes.
+- Quince Partes Contratantes del Convenio de 1972.
+- Veintiséis Estados, de los que quince sean Partes.
+E: Art. 21.3: el sexagésimo día después de que dos tercios de las Partes hayan depositado la aceptación.
+
+P: Según el artículo 23 del Protocolo de 1996 relativo al Convenio de Londres, respecto de las Partes del Protocolo que también son Partes del Convenio de 1972, el Protocolo:
++ Deroga el Convenio.
+- Se aplica junto al Convenio, que prevalece en caso de conflicto.
+- Modifica los anexos del Convenio, pero no su articulado.
+- Se aplica en las aguas interiores y el Convenio en el mar.
+E: Art. 23: el Protocolo deroga el Convenio para las Partes del Protocolo que también son Partes en el Convenio.
+
+P: Según el artículo 25 del Protocolo de 1996 relativo al Convenio de Londres, el Protocolo entraba en vigor el trigésimo día después de que hubieran consentido en obligarse:
++ 26 Estados, entre ellos al menos 15 Partes del Convenio.
+- 15 Estados, entre ellos al menos 10 Partes del Convenio.
+- 26 Estados que representasen el 50 % del tonelaje mundial.
+- Dos tercios de las Partes Contratantes del Convenio de 1972.
+E: Art. 25.1: al menos 26 Estados, que incluyan al menos 15 Partes Contratantes del Convenio.
+
+P: Según el Instrumento de ratificación publicado en el BOE de 31 de marzo de 2006, el Protocolo de 1996 relativo al Convenio de Londres entró en vigor de forma general y para España el:
++ 24 de marzo de 2006.
+- 30 de agosto de 1975.
+- 10 de febrero de 2007.
+- 7 de noviembre de 1996.
+E: El Protocolo entró en vigor de forma general y para España el 24-3-2006, conforme a su art. 25.
+
+P: Según el artículo 26.2 del Protocolo de 1996 relativo al Convenio de Londres, la notificación de un período de transición no afecta a las obligaciones relativas a:
++ La incineración en el mar y el vertimiento de desechos radiactivos.
+- La expedición de permisos y la notificación anual a la Organización.
+- El vertimiento de materiales de dragado y de desechos de pescado.
+- La exportación de flujos de dióxido de carbono para su secuestro.
+E: Art. 26.2: ninguna notificación afecta a las obligaciones sobre incineración en el mar o vertimiento de desechos radiactivos.
+
+P: Según el artículo 27 del Protocolo de 1996 relativo al Convenio de Londres, el retiro de una Parte surte efecto, salvo que el instrumento fije un plazo más largo:
++ Un año después de recibirse el instrumento de retiro.
+- Seis meses después de recibirse el instrumento de retiro.
+- Dos años después de recibirse el instrumento de retiro.
+- El día en que se deposita el instrumento de retiro.
+E: Art. 27: cabe retirarse pasados dos años de la entrada en vigor para la Parte; el retiro surte efecto un año después de recibirse el instrumento.
+
+P: Según el anexo 1 del Protocolo de 1996 relativo al Convenio de Londres, en su redacción vigente, ¿cuál de los siguientes desechos puede considerarse para su vertimiento con permiso?
++ Los materiales geológicos inorgánicos inertes.
+- Los fangos cloacales de las depuradoras urbanas.
+- Los plásticos persistentes y las redes.
+- Los desechos de bajo nivel radiactivo de hospitales.
+E: Anexo 1: dragado, pescado, buques y plataformas, materiales geológicos inertes, materiales orgánicos naturales, objetos voluminosos y flujos de CO2. Los fangos cloacales se retiraron por la LP.6(17).
+
+P: Según la resolución LP.6(17) de 2022, que modificó el anexo 1 del Protocolo de 1996 relativo al Convenio de Londres, se retiraron de la lista de desechos cuyo vertimiento podrá considerarse:
++ Los fangos cloacales.
+- Los materiales de dragado.
+- Los desechos de pescado.
+- Los objetos voluminosos.
+E: LP.6(17): se suprime el apartado 1.2, fangos cloacales; en vigor con carácter general y para España el 15-1-2025.
+
+P: Según la resolución LP.6(17) de 2022, las Partes Contratantes con permisos de vertimiento de fangos cloacales ya expedidos y en vigor pueden mantenerlos hasta su fecha de expiración y, a más tardar, hasta el:
++ 31 de mayo de 2027.
+- 15 de enero de 2025.
+- 31 de diciembre de 2025.
+- 7 de octubre de 2032.
+E: LP.6(17): no se expiden nuevos permisos; los vigentes duran hasta su expiración y como límite el 31-5-2027.
+
+P: Según la resolución LP.1(1), que modificó el anexo 1 del Protocolo de 1996 relativo al Convenio de Londres, los flujos de dióxido de carbono de los procesos de captura para su secuestro solo podrán verterse:
++ En una formación geológica del subfondo marino.
+- En la columna de agua a más de 3 000 metros.
+- En fosas oceánicas fuera de toda jurisdicción.
+- En el lecho del mar, mezclados con otros desechos.
+E: LP.1(1), anexo 1, apartado 4: en una formación geológica del subfondo marino, flujos principalmente de CO2 y sin añadir otros desechos para eliminarlos.
+
+P: Según el BOE de 23 de diciembre de 2023, la enmienda al anexo 1 del Protocolo de Londres que incluyó el secuestro de CO2 en las formaciones geológicas del subfondo marino entró en vigor para España el:
++ 10 de febrero de 2007.
+- 24 de marzo de 2006.
+- 15 de enero de 2025.
+- 2 de noviembre de 2006.
+E: La enmienda LP.1(1), adoptada el 2-11-2006, entró en vigor con carácter general y para España el 10-2-2007.
+
+P: Según el anexo 1 del Protocolo de 1996 relativo al Convenio de Londres, el vertimiento de objetos voluminosos de hierro, acero u hormigón solo podrá considerarse cuando:
++ No haya otra opción práctica, por ejemplo, en islas pequeñas aisladas.
+- Se hayan retirado del lugar los materiales radiactivos que contengan.
+- Lo autorice la Organización tras consultar a los Estados ribereños.
+- Su volumen no supere las 10 000 toneladas por año natural.
+E: Anexo 1.1.7: solo cuando se produzcan en lugares, como islas pequeñas con comunidades aisladas, sin acceso práctico a otras opciones de evacuación.
+
+P: Según el anexo 1 del Protocolo de 1996 relativo al Convenio de Londres, no se considerará aceptable el vertimiento de los materiales del anexo que contengan niveles de radiactividad superiores a:
++ Las concentraciones de minimis definidas por el OIEA.
+- Los límites fijados por cada Parte en su legislación.
+- La décima parte de los límites para alimentos del OIEA.
+- Los valores aprobados por la Reunión anual de las Partes.
+E: Anexo 1.3: no se vierte lo que contenga niveles de radiactividad mayores que las concentraciones de minimis (exentas) definidas por el OIEA.
+
+P: Según el anexo 2 del Protocolo de 1996 relativo al Convenio de Londres, en la jerarquía de opciones de gestión de desechos, de impacto ambiental creciente, la última opción es:
++ La evacuación en tierra, en la atmósfera y en el mar.
+- La destrucción de los componentes peligrosos de los desechos.
+- El reciclaje ex situ de los desechos.
+- La reutilización de los desechos.
+E: Anexo 2.5: reutilización, reciclaje ex situ, destrucción de componentes peligrosos, tratamiento y evacuación en tierra, atmósfera y mar.
+
+P: Según el anexo 2 del Protocolo de 1996 relativo al Convenio de Londres, cuando la caracterización de los desechos sea tan insuficiente que no pueda evaluarse su posible impacto:
++ Los desechos no deberán verterse.
+- Se aplicará el límite inferior de la lista de criterios de actuación.
+- El permiso se expedirá con un programa de vigilancia reforzado.
+- Se pedirá dictamen al Grupo científico del Protocolo de Londres.
+E: Anexo 2.7: si la caracterización es insuficiente para evaluar el impacto sobre la salud y el medio ambiente, los desechos no deberán verterse.
+
+P: Según el anexo 2 del Protocolo de 1996 relativo al Convenio de Londres, los desechos que superen el límite superior de la lista nacional de criterios de actuación:
++ No se verterán, salvo que sean aceptables tras técnicas de gestión.
+- Se considerarán de escasa incidencia ambiental para su vertimiento.
+- Requerirán una evaluación más detallada antes de decidir el permiso.
+- Se podrán verter con un permiso general sin más evaluación previa.
+E: Anexo 2.10: por encima del límite superior no se vierten salvo que resulten aceptables tras técnicas de gestión; entre ambos límites, evaluación más detallada; bajo el inferior, escasa incidencia.
+
+P: Según el artículo III del Convenio de Londres de 1972, en su texto publicado en el BOE, el «vertimiento» comprendía:
++ La evacuación y el hundimiento deliberados desde buques, aeronaves y plataformas.
+- La evacuación, el almacenamiento y el abandono in situ de plataformas en el mar.
+- Toda descarga de desechos desde buques, incluidas las operaciones normales.
+- La incineración en el mar y la evacuación deliberada de desechos desde tierra.
+E: Art. III.1.a): toda evacuación deliberada y todo hundimiento deliberado; el almacenamiento y el abandono in situ los añadió el Protocolo de 1996.
+
+P: Según el artículo IV del Convenio de Londres de 1972, en su texto original, para el vertimiento de los desechos enumerados en el anexo II se requería:
++ Un permiso especial previo.
+- Un permiso general previo.
+- La autorización de la Organización.
+- Nada; su vertimiento estaba prohibido.
+E: Art. IV.1: anexo I, prohibido; anexo II, permiso especial previo; resto, permiso general previo.
+
+P: Según el anexo I del Convenio de Londres de 1972, en su texto original publicado en el BOE, estaba prohibido el vertimiento de:
++ Mercurio, cadmio y sus compuestos.
+- Arsénico, plomo, cobre y cinc.
+- Contenedores y chatarra voluminosa.
+- Materiales de dragado sin tratar.
+E: Anexo I del Convenio: compuestos orgánicos halogenados, mercurio, cadmio, plásticos persistentes, hidrocarburos cargados para verterlos, alto nivel radiactivo, guerra química y biológica. El arsénico, plomo, cobre y cinc estaban en el anexo II.
+
+P: Según el artículo XXI del Convenio de Londres de 1972, una Parte Contratante puede denunciar el Convenio mediante notificación escrita a un Depositario con una antelación de:
++ Seis meses.
+- Un año.
+- Tres meses.
+- Dos años.
+E: Art. XXI: denuncia con seis meses de antelación.
+
+P: Según el artículo 31 de la Ley 41/2010, de protección del medio marino, los vertidos desde tierra al mar se regulan por:
++ Su normativa específica y los convenios marinos regionales aplicables.
+- El Título IV de la propia Ley 41/2010 y el Protocolo de Londres de 1996.
+- El texto refundido de la Ley de Puertos del Estado y de la Marina Mercante.
+- Las ordenanzas de vertidos aprobadas por cada Autoridad Portuaria.
+E: Art. 31: normativa específica y convenios marinos regionales aplicables según su ubicación, sin perjuicio de las normas adicionales de las comunidades autónomas.
+
+P: Según el artículo 32.1 de la Ley 41/2010, de protección del medio marino, se entiende por «vertido», entre otros supuestos:
++ El abandono in situ de plataformas con el único objeto de deshacerse de ellas.
+- La evacuación de desechos resultante de las operaciones normales del buque.
+- El depósito de materias para un fin distinto a su mera evacuación en el mar.
+- La colocación de embarcaciones autorizadas para formar arrecifes artificiales.
+E: Art. 32.1: evacuación deliberada, hundimiento deliberado, almacenamiento en el lecho o subsuelo y abandono o derribo in situ de plataformas con el único objeto de deshacerse de ellas.
+
+P: Según el artículo 32.2 de la Ley 41/2010, de protección del medio marino, el término «vertido» no incluye la evacuación en el mar de desechos resultante de las operaciones normales de los buques, salvo:
++ Los desechos transportados en buques destinados a su evacuación.
+- Los desechos que contengan hidrocarburos en cualquier proporción.
+- Los desechos de los buques de pabellón de un Estado no comunitario.
+- Los desechos generados dentro de la zona de servicio de un puerto.
+E: Art. 32.2.a): salvo los desechos que se transporten en buques destinados a su evacuación, se transborden a ellos o resulten de su tratamiento a bordo.
+
+P: Según el artículo 32.3 de la Ley 41/2010, de protección del medio marino, ¿cuál de los siguientes materiales puede verterse en el mar con autorización?
++ Desechos de pescado o de su elaboración.
+- Fangos cloacales de estaciones depuradoras.
+- Buques y aeronaves al final de su vida útil.
+- Materiales orgánicos de origen natural.
+E: Art. 32.3: se exceptúan de la prohibición general los materiales de dragado, los desechos de pescado, los materiales geológicos inorgánicos inertes y los flujos de CO2 para su secuestro.
+
+P: Según el artículo 32.3 de la Ley 41/2010, de protección del medio marino, se definen los materiales geológicos inorgánicos inertes como:
++ Material geológico sólido, no elaborado químicamente, que no es probable que libere sus componentes.
+- Escombros de obra y demolición de origen mineral, triturados y clasificados por tamaños homogéneos.
+- Material de dragado de puertos con contaminantes por debajo del límite inferior de la lista nacional.
+- Rocas y arenas procedentes de canteras terrestres autorizadas para la regeneración de las playas.
+E: Art. 32.3.c): material geológico sólido, no elaborado químicamente, cuyos componentes químicos no es probable que se liberen en el medio marino.
+
+P: Según el artículo 32.5 de la Ley 41/2010, de protección del medio marino, el vertido de flujos de dióxido de carbono para su secuestro exige, entre otras condiciones, que:
++ Lo permitan expresamente los convenios marinos regionales de la zona.
+- Lo autorice el Consejo de Ministros a propuesta de la autoridad marítima.
+- La formación geológica esté a más de 200 millas de la línea de base.
+- El flujo de CO2 se mezcle con otros desechos para su estabilización.
+E: Art. 32.5: formación geológica del subsuelo marino, flujos casi en exclusividad de CO2, sin añadir desechos y actividades expresamente permitidas por los convenios marinos regionales.
+
+P: Según el artículo 32.6 de la Ley 41/2010, de protección del medio marino, la autorización para verter materiales de dragado en un lugar situado fuera del dominio público portuario la otorga:
++ La autoridad marítima.
+- La Autoridad Portuaria.
+- La comunidad autónoma.
+- El Consejo de Ministros.
+E: Art. 32.6: la Autoridad Portuaria si el vertido se realiza en dominio público portuario, o la autoridad marítima si se realiza fuera del mismo.
+
+P: Según el artículo 32.6 de la Ley 41/2010, de protección del medio marino, el criterio para determinar qué autoridad otorga la autorización de vertido es:
++ La ubicación del lugar donde se va a verter.
+- La naturaleza del material que se vierte.
+- El pabellón del buque que hace el vertido.
+- El volumen anual del material que se vierte.
+E: Art. 32.6: la autorización la otorga la autoridad competente en función de la ubicación geográfica del lugar de vertido.
+
+P: Según el artículo 32.7 de la Ley 41/2010, de protección del medio marino, las autorizaciones de vertido requieren informe previo favorable del Ministerio de Medio Ambiente a efectos de determinar:
++ Su compatibilidad con la estrategia marina correspondiente.
+- La cuantía de la fianza que debe depositar el solicitante.
+- La procedencia de una evaluación de impacto ambiental ordinaria.
+- El lugar de vertimiento entre los designados por la OMI.
+E: Art. 32.7: informe previo favorable a efectos de determinar su compatibilidad con la estrategia marina correspondiente.
+
+P: Según el artículo 32.9 de la Ley 41/2010, de protección del medio marino, la primera opción de la jerarquía de gestión de desechos, de menor impacto ambiental, es:
++ La reducción.
+- La reutilización.
+- El reciclaje ex situ.
+- El tratamiento.
+E: Art. 32.9: reducción, reutilización, reciclaje ex situ, destrucción de componentes peligrosos, tratamiento y evacuación en tierra, atmósfera y mar.
+
+P: Según el artículo 33 de la Ley 41/2010, de protección del medio marino, se entiende por incineración en el mar la quema de desechos u otras materias a bordo de un buque, plataforma u otra construcción:
++ Para su eliminación deliberada por destrucción térmica.
+- Cuando se haga fuera de las aguas interiores españolas.
+- Con un incinerador no homologado conforme al Anexo VI del MARPOL.
+- Cuando los desechos procedan de tierra y se hayan cargado en puerto.
+E: Art. 33: quema para su eliminación deliberada por destrucción térmica, salvo la de los desechos resultantes de las operaciones normales.
+
+P: Según el artículo 33 de la Ley 41/2010, de protección del medio marino, la quema a bordo de una plataforma de los desechos resultantes de sus operaciones normales:
++ No se considera incineración en el mar.
+- Requiere autorización de la autoridad marítima.
+- Está prohibida con carácter general.
+- Se rige por el Anexo V del Convenio MARPOL.
+E: Art. 33: la incineración en el mar excluye la de los desechos resultantes, directa o indirectamente, de las operaciones normales del buque o plataforma.
+
+P: Según el artículo 34 de la Ley 41/2010, de protección del medio marino, un vertido o incineración realizado por fuerza mayor para salvaguardar la vida humana se pondrá inmediatamente en conocimiento de:
++ La Administración ambiental y la Autoridad marítima o portuaria competentes.
+- La Organización Marítima Internacional y el Estado del pabellón del buque.
+- La Comisión Europea y la Agencia Europea de Seguridad Marítima.
+- El Ministerio del Interior y la Delegación del Gobierno de la provincia.
+E: Art. 34: se comunica de inmediato a la Administración ambiental y a la Autoridad marítima o portuaria; si son de la misma administración, basta comunicarlo a una, que lo traslada de oficio.
+
+P: Según el artículo 34 de la Ley 41/2010, de protección del medio marino, la excepción por fuerza mayor solo ampara el vertido o la incineración si parecen el único medio para evitar la amenaza y si:
++ Los daños resultantes probablemente serán menores que los de otro modo.
+- Se hacen a más de doce millas de la costa más próxima.
+- El capitán obtiene antes la conformidad de la Capitanía Marítima.
+- Los desechos figuran en la lista de materias autorizadas.
+E: Art. 34: si parecen el único medio y existe toda probabilidad de que los daños resultantes sean menores que los que ocurrirían de otro modo.
+
+P: Según el artículo 35.1 de la Ley 41/2010, de protección del medio marino, el depósito de materias u otros objetos sobre el fondo marino cuya finalidad sea su mera evacuación y/o abandono:
++ Está prohibido con carácter general.
+- Requiere informe de la Capitanía Marítima.
+- Está permitido con proyecto autorizado.
+- Se rige por el Anexo V del MARPOL.
+E: Art. 35.1: queda prohibido, con carácter general, cuando tenga por objeto su mera evacuación y/o abandono.
+
+P: Según el artículo 35.2 de la Ley 41/2010, de protección del medio marino, se exceptúan de la prohibición general de colocar embarcaciones sobre el fondo marino:
++ Las autorizadas para arrecifes artificiales y las plataformas de gas o petróleo en desuso.
+- Las de madera y las de eslora inferior a doce metros, por su menor impacto ambiental.
+- Las hundidas por accidente y las que la Armada utilice para ejercicios de tiro.
+- Las abandonadas en el dominio público portuario con declaración de abandono firme.
+E: Art. 35.2: se prohíbe con carácter general, excepto las destinadas a arrecifes artificiales autorizadas y las plataformas para la extracción de gas o petróleo en desuso o sus restos.
+
+P: Según el artículo 35.3 de la Ley 41/2010, de protección del medio marino, la colocación o depósito de materias sobre el fondo marino o su subsuelo requiere un proyecto autorizado por:
++ La Administración competente, previo informe favorable del Ministerio de Medio Ambiente.
+- La Dirección General de la Marina Mercante, previo informe del Capitán Marítimo.
+- La Secretaría General de Pesca, previo informe del Instituto Español de Oceanografía.
+- El Consejo de Ministros, previo dictamen del Consejo de Estado y de la comunidad autónoma.
+E: Art. 35.3: proyecto autorizado por la Administración competente previo informe favorable del Ministerio de Medio Ambiente, Medio Rural y Marino sobre su compatibilidad con la estrategia marina.
+
+P: Según el artículo 35.3 de la Ley 41/2010, de protección del medio marino, el proyecto para colocar materias sobre el fondo marino debe incluir:
++ Una evaluación del fondo marino y de los efectos de la actuación.
+- Un seguro de responsabilidad civil por un importe fijado por la ley.
+- La conformidad previa de las cofradías de pescadores de la zona.
+- Un estudio de navegabilidad aprobado por Salvamento Marítimo.
+E: Art. 35.3: el proyecto incluye una evaluación del fondo marino y de los efectos en el medio marino y en las actividades humanas en el mar.
+
+P: Según el artículo 35.5 de la Ley 41/2010, de protección del medio marino, si las materias depositadas sobre el fondo marino provocan impactos no previstos, el órgano que autorizó su colocación:
++ Fijará medidas correctoras o podrá ordenar su retirada.
+- Impondrá una sanción conforme al título V de la propia ley.
+- Revocará la autorización sin posibilidad de medidas correctoras.
+- Dará cuenta a la OMI para que recomiende el procedimiento.
+E: Art. 35.5: determinará las medidas correctoras o, en su caso, podrá ordenar su retirada.
+
+P: Según el artículo 35.4 de la Ley 41/2010, de protección del medio marino, el proyecto de colocación de materias para instalar arrecifes artificiales tendrá en cuenta:
++ Los criterios que se establezcan reglamentariamente.
+- Las directrices del Protocolo de Londres para buques.
+- La autorización previa de la autoridad marítima.
+- El informe vinculante de la comunidad autónoma.
+E: Art. 35.4: el proyecto deberá tener en cuenta los criterios que reglamentariamente se establezcan.
+
+P: Según el artículo 36 de la Ley 41/2010, de protección del medio marino, los incumplimientos de las autorizaciones reguladas en la ley se sancionan:
++ De conformidad con la legislación sectorial correspondiente.
+- Con multas de hasta 3 millones de euros fijadas en la ley.
+- Por el Consejo de Ministros, a propuesta del ministerio.
+- Conforme al régimen sancionador del Protocolo de Londres.
+E: Art. 36: se sancionan de conformidad con la legislación sectorial correspondiente.
+
+P: Según el artículo 6 de la Ley 41/2010, de protección del medio marino, ¿cuál de las siguientes es una de las demarcaciones marinas españolas?
++ La demarcación levantino-balear.
+- La demarcación cantábrica.
+- La demarcación del golfo de Cádiz.
+- La demarcación tirrénica.
+E: Art. 6.2: noratlántica, sudatlántica, Estrecho y Alborán, levantino-balear y canaria.
+
+P: Según el artículo 2.4 de la Ley 41/2010, de protección del medio marino, la ley no se aplica a:
++ Las actividades cuyo único propósito sea la defensa o la seguridad nacional.
+- Las aguas interiores de los puertos de interés general del Estado.
+- Los vertidos de materiales de dragado en dominio público portuario.
+- La zona económica exclusiva situada frente a las islas Canarias.
+E: Art. 2.4: no se aplica a las actividades cuyo único propósito sea la defensa o la seguridad nacional.

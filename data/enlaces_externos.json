@@ -510,5 +510,13 @@
   {"titulo": "Real Decreto 61/2006, texto consolidado", "boe": "BOE-A-2006-2779", "alcance": "Arts. 1 a 12, disposición adicional 3.ª y anexos X y XI", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-2779"},
   {"titulo": "Decisión de Ejecución (UE) 2015/253 (muestreo e informes del azufre)", "boe": "DOUE-L-2015-80276", "alcance": "Arts. 1 a 9", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2015-80276"},
   {"titulo": "Real Decreto 611/2026 (modifica el RD 61/2006)", "boe": "BOE-A-2026-16011", "alcance": "Disposición final cuarta", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-16011"}
+ ],
+ "E082": [
+  {"titulo": "Convenio de Londres de 1972 sobre vertimiento", "boe": "BOE-A-1975-23054", "alcance": "Arts. I a XXII y anexos I a III (texto original)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1975-23054"},
+  {"titulo": "Protocolo de 1996 relativo al Convenio de Londres", "boe": "BOE-A-2006-5804", "alcance": "Arts. 1 a 29 y anexos 1 a 3", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-5804"},
+  {"titulo": "Enmienda LP.1(1): secuestro de CO2 en el anexo 1", "boe": "BOE-A-2023-26101", "alcance": "Anexo 1, apartados 1.8 y 4", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-26101"},
+  {"titulo": "Enmiendas LP.6(17): retirada de los fangos cloacales", "boe": "BOE-A-2025-11067", "alcance": "Anexos 1 y 2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-11067"},
+  {"titulo": "Aplicación provisional de la enmienda de 2009 al artículo 6", "boe": "BOE-A-2025-13659", "alcance": "Artículo 6 (exportación de CO2)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-13659"},
+  {"titulo": "Ley 41/2010, de protección del medio marino", "boe": "BOE-A-2010-20050", "alcance": "Arts. 1, 2, 6 y Título IV (arts. 31 a 35)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-20050"}
  ]
 }
