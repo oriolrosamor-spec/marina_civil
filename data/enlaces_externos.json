@@ -580,5 +580,10 @@
   {"titulo": "Real Decreto 1188/2025, modificación de normas de marina mercante", "boe": "BOE-A-2025-27010", "alcance": "Art. 6 (modificación del RONM)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-27010"},
   {"titulo": "Sentencia del Tribunal Supremo de 8 de septiembre de 2026 (anula el art. 10.b del RONM)", "boe": "BOE-A-2026-23386", "alcance": "Fallo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23386"},
   {"titulo": "Real Decreto 587/2024 (DF 1.ª: aplaza los capítulos II-IV del RONM al 15-8-2025)", "boe": "BOE-A-2024-12861", "alcance": "Disposición final primera", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-12861"}
+ ],
+ "E091": [
+  {"titulo": "Orden FOM/1194/2011, procedimiento integrado de escala de buques", "boe": "BOE-A-2011-8339", "alcance": "Texto consolidado completo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-8339"},
+  {"titulo": "Real Decreto 1334/2012, formalidades informativas de los buques mercantes", "boe": "BOE-A-2012-11895", "alcance": "Texto consolidado completo", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-11895"},
+  {"titulo": "Reglamento (UE) 2019/1239, entorno europeo de ventanilla única marítima", "boe": "DOUE-L-2019-81208", "alcance": "Arts. 1 a 26", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2019-81208"}
  ]
 }

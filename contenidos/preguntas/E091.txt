@@ -1,0 +1,472 @@
+# E091 · Procedimiento integrado de escala (Orden FOM/1194/2011), formalidades informativas (RD 1334/2012) y EMSWe (Reglamento (UE) 2019/1239)
+# Fuentes: Orden FOM/1194/2011 (BOE-A-2011-8339, consolidada con la Orden FOM/1498/2014); RD 1334/2012 (BOE-A-2012-11895, consolidado con RD 724/2019 y RD 128/2022); Reglamento (UE) 2019/1239 (DOUE-L-2019-81208).
+# Estilo examen: se cita la norma y el artículo en el enunciado y las opciones tienen longitud parecida.
+# Cubre con otro enfoque las oficiales de 2017 (presentación del DUE), 2020 (autorización de entrada en aguas españolas), 2021 (72 horas para inspección ampliada), 2026 (ventanilla única, art. 4) y 2026 (SafeSeaNet, art. 2 del RD 1334/2012).
+
+# --- Orden FOM/1194/2011 ---
+
+P: Según el artículo 1 de la Orden FOM/1194/2011, por la que se regula el procedimiento integrado de escala de buques, la orden integra los procedimientos de solicitud de escala, asignación de atraque y:
++ Despacho de buques.
+- Practicaje y remolque.
+- Inspección por el Estado del puerto.
+- Recepción de desechos.
+E: Art. 1: integrar los procedimientos de solicitud de escala, asignación de atraque y despacho de buques en los puertos españoles de interés general, y regular la gestión del documento único de escala (DUE).
+
+P: Según el artículo 2 de la Orden FOM/1194/2011, el procedimiento integrado de escala se aplica a las escalas de buques civiles en:
++ Los puertos españoles de interés general.
+- Todos los puertos españoles, estatales o autonómicos.
+- Los puertos autonómicos con tráfico internacional.
+- Los puertos de la Unión que use un buque español.
+E: Art. 2.1: la orden se aplica a las escalas de buques civiles en los puertos españoles de interés general. Para los puertos autonómicos, la disposición adicional única prevé el envío de información a Puertos del Estado.
+
+P: Según el artículo 2 de la Orden FOM/1194/2011, ¿cuál de estos buques queda incluido en el procedimiento integrado de escala?
++ Un pesquero nacional que faena en caladeros lejanos.
+- Un buque de tráfico interior entre puertos españoles.
+- Un buque de la Guardia Civil con base en el puerto.
+- Un buque de salvamento afecto a SASEMAR.
+E: Art. 2.2: quedan fuera los buques de tráfico interior, los de la Guardia Civil, los exentos de despacho, los de recreo, los de SASEMAR, los de la AGE o de las CC. AA. inscritos en la lista 8.ª y los pesqueros nacionales y auxiliares, excepto los que faenan en caladeros lejanos.
+
+P: Según el artículo 2 de la Orden FOM/1194/2011, la obligación de que los buques excluidos usen el procedimiento, a efectos de solicitud de escala y asignación de atraque, la puede establecer:
++ La autoridad portuaria, por acuerdo de su consejo.
+- El capitán marítimo, por resolución motivada y publicada.
+- Puertos del Estado, mediante circular para todos los puertos.
+- La DGMM, a propuesta de la capitanía marítima del puerto.
+E: Art. 2.2, párrafo segundo: las autoridades portuarias, mediante acuerdo de su consejo de administración, pueden hacerlo obligatorio para esos buques, solo a efectos de solicitud de escala y asignación de atraque.
+
+P: Según el artículo 3 de la Orden FOM/1194/2011, la «Administración marítima» está formada por:
++ La DGMM, las capitanías marítimas y SASEMAR.
+- Puertos del Estado y las autoridades portuarias.
+- La DGMM y las autoridades portuarias.
+- Las capitanías marítimas y Puertos del Estado.
+E: Art. 3.b): Administración marítima, la DGMM, las capitanías marítimas y la Sociedad de Salvamento y Seguridad Marítima. La Administración portuaria (art. 3.a) es Puertos del Estado y las autoridades portuarias.
+
+P: Según el artículo 3 de la Orden FOM/1194/2011, el sistema SafeSeaNet es el sistema comunitario de intercambio de información marítima administrado por:
++ EMSA.
+- Puertos del Estado.
+- La Comisión Europea.
+- La DGMM.
+E: Art. 3.e): sistema SafeSeaNet, sistema comunitario de intercambio de información marítima administrado por EMSA (Agencia Europea de Seguridad Marítima, Reglamento (CE) 1406/2002).
+
+P: Según el artículo 4 de la Orden FOM/1194/2011, el documento único de escala (DUE) se presenta ante la autoridad portuaria:
++ Por procedimientos de transmisión electrónica de datos.
+- En papel o por fax, a elección del propio declarante.
+- Por cualquier medio que asegure su recepción.
+- En formato papel, con firma del capitán.
+E: Art. 4.1: la autoridad portuaria queda constituida como ventanilla única, ante la cual el declarante presenta, por procedimientos de transmisión electrónica de datos, la declaración única de escala.
+
+P: Según el artículo 4 de la Orden FOM/1194/2011, la veracidad y exactitud de la información del DUE es responsabilidad:
++ Del declarante.
+- De la autoridad portuaria como ventanilla única.
+- De Puertos del Estado como enlace de comunicación.
+- De la capitanía marítima del puerto de escala.
+E: Art. 4.1, párrafo segundo: la autoridad portuaria facilita la recepción y distribución de los datos; la veracidad y exactitud de la información es responsabilidad del declarante.
+
+P: Según el artículo 4 de la Orden FOM/1194/2011, el enlace de comunicación e intercambio de información entre la Administración marítima, las autoridades portuarias y otros organismos competentes es:
++ El organismo público Puertos del Estado.
+- La autoridad portuaria del puerto de escala.
+- La Dirección General de la Marina Mercante.
+- La Agencia Europea de Seguridad Marítima.
+E: Art. 4.2: el enlace será Puertos del Estado, sin perjuicio de que cada entidad sea responsable de sus propias bases de datos y de la confidencialidad de la información.
+
+P: Según el artículo 6 de la Orden FOM/1194/2011, está obligado a presentar el DUE y tiene la condición de declarante:
++ El consignatario; en su defecto, la naviera o el capitán.
+- El capitán; en su defecto, el consignatario o el práctico.
+- La naviera; en su defecto, el capitán o la autoridad portuaria.
+- El armador; en su defecto, el consignatario o el fletador.
+E: Art. 6.1: el agente consignatario del buque o, en su defecto, la compañía naviera o el capitán del buque son los obligados a presentar el DUE y tienen la condición de declarante.
+
+P: Según el artículo 6 de la Orden FOM/1194/2011, si la información del DUE se aporta de forma incompleta, incorrecta o falsa, además del régimen sancionador del TRLPEMM:
++ Puede denegarse la escala, la entrada, el atraque o la salida.
+- Se suspende la licencia del consignatario durante un año entero.
+- El buque queda retenido hasta que la DGMM lo autorice.
+- Se anula de oficio el número de escala ya asignado.
+E: Art. 6.3: se aplica el régimen sancionador del TRLPEMM y, además, se podrá ordenar la denegación de la solicitud de escala, de entrada, de atraque o de salida del buque, según la naturaleza de la información afectada.
+
+P: Según el artículo 7 de la Orden FOM/1194/2011, el código de identificación que la autoridad portuaria asigna al declarante, usado en la transmisión electrónica del DUE, produce:
++ Los mismos efectos jurídicos que su firma manuscrita.
+- Efectos solo frente a la autoridad portuaria.
+- Efectos provisionales hasta que firme el capitán.
+- Efectos solo para la solicitud de atraque.
+E: Art. 7.2: la utilización de este código en la transmisión electrónica del DUE produce los mismos efectos jurídicos que la firma manuscrita del declarante.
+
+P: Según el artículo 7 de la Orden FOM/1194/2011, cuando por razones excepcionales debidamente acreditadas no sea posible presentar el DUE por vía electrónica:
++ Se siguen las instrucciones de la autoridad portuaria del puerto.
+- Se presenta en papel ante la capitanía marítima.
+- Se entiende presentado por silencio administrativo.
+- El capitán lo comunica por VHF al centro de salvamento.
+E: Art. 7.5: en esos supuestos se seguirán las instrucciones que dicte la autoridad portuaria correspondiente al puerto de escala.
+
+P: Según el artículo 7 de la Orden FOM/1194/2011, los mensajes estructurados para presentar el DUE y las correspondientes guías de usuario los define y publica:
++ Puertos del Estado.
+- Cada autoridad portuaria.
+- La DGMM, con la Agencia Tributaria.
+- EMSA, para toda la Unión.
+E: Art. 7.1: todos los mensajes serán definidos por Puertos del Estado, que publicará las guías de usuario. El art. 7.6 le autoriza además a actualizar el modo de transmisión.
+
+P: Según el artículo 8 de la Orden FOM/1194/2011, la declaración única de escala se estructura en datos básicos, datos complementarios y:
++ Un tercer conjunto de datos personalizable por la autoridad portuaria.
+- Un conjunto de datos para la inspección por el Estado del puerto.
+- Los datos de practicaje que fije la capitanía marítima.
+- Un anexo de datos aduaneros de la Agencia Tributaria.
+E: Art. 8.1 y 8.5: datos básicos, datos complementarios y un tercer conjunto personalizable por las autoridades portuarias para solicitar los servicios portuarios y actividades ofertados.
+
+P: Según el artículo 8 de la Orden FOM/1194/2011, los buques acogidos al despacho por tiempo no tienen que cumplimentar, salvo que lo pidan otras autoridades:
++ La declaración del capitán y la lista de tripulantes.
+- La ficha técnica del buque y los certificados.
+- La notificación de desechos y residuos.
+- Los datos de protección del buque.
+E: Art. 8.2: no tendrán que cumplimentar los datos relativos a la declaración del capitán y la lista de tripulantes, siempre que no los requieran otras autoridades.
+
+P: Según el artículo 8 de la Orden FOM/1194/2011, si el buque declara mercancías peligrosas en tránsito o para descargar, la autorización de atraque:
++ Queda supeditada a recibir su documentación específica.
+- Se concede, y la documentación se presenta tras atracar.
+- Requiere informe previo favorable de la capitanía.
+- Solo puede darse en un muelle de inflamables.
+E: Art. 8.3.b): para el tránsito y la descarga, la autorización de atraque quedará supeditada a la recepción de la documentación específica sobre esas mercancías del Reglamento de mercancías peligrosas en los puertos (RD 145/1989).
+
+P: Según el artículo 8 de la Orden FOM/1194/2011, ¿cuál de estos datos forma parte de los datos complementarios del DUE?
++ La declaración marítima de sanidad.
+- La asignación del número de escala.
+- El documento de despacho (Ship's Clearance).
+- La autorización de entrada en aguas españolas.
+E: Art. 8.4: son complementarios la ficha técnica, las listas de tripulantes y pasajeros, la notificación de desechos, los datos de protección, las mercancías peligrosas y la declaración marítima de sanidad (art. 8.4.g).
+
+P: Según el artículo 9 de la Orden FOM/1194/2011, el DUE de un buque de pabellón extranjero que pueda ser objeto de una inspección ampliada del MOU se presenta al menos con una antelación de:
++ 72 horas a la llegada a aguas portuarias.
+- 24 horas a la llegada a aguas portuarias.
+- 72 horas a la entrada en el mar territorial.
+- 48 horas a la llegada al puerto de escala.
+E: Art. 9.1.a): al menos 72 horas antes de la hora prevista de llegada a aguas portuarias, o antes de abandonar el puerto de origen si el viaje durará menos de 72 horas.
+
+P: Según el artículo 9 de la Orden FOM/1194/2011, fuera del caso de los buques que pueden ser objeto de inspección ampliada, el DUE se presenta, salvo emergencia o circunstancias excepcionales motivadas, con una antelación mínima de:
++ 24 horas.
+- 12 horas.
+- 48 horas.
+- 72 horas.
+E: Art. 9.1.b): en el resto de casos, al menos 24 horas antes de la hora prevista de llegada a aguas portuarias, salvo emergencia u otras circunstancias excepcionales debidamente motivadas.
+
+P: Según el artículo 9 de la Orden FOM/1194/2011, los buques en despacho por tiempo:
++ Lo presentan solo para la escala, el atraque y las formalidades.
+- Quedan exentos de presentar el DUE en todas sus escalas.
+- Lo presentan una sola vez al año ante la capitanía marítima.
+- Lo presentan completo, con la lista de tripulantes incluida.
+E: Art. 9.2: deberán presentar la DUE a los solos efectos de solicitud de escala y asignación de atraque o fondeo, y para comunicar las formalidades del RD 1334/2012.
+
+P: Según el artículo 9 de la Orden FOM/1194/2011, cuando la cesión de consignación se tramita por medio del DUE, la fecha y la hora de la cesión:
++ Deben coincidir para el cedente y el cesionario.
+- Las fija la autoridad portuaria al recibir la cesión.
+- Son las de la aceptación del cesionario.
+- Son las de la notificación del cedente.
+E: Art. 9.4: se deja constancia de la aceptación del cesionario y de la previa notificación del cedente, señalando la fecha y hora de la cesión, que deberá ser coincidente para ambos.
+
+P: Según el artículo 9 de la Orden FOM/1194/2011, la presentación del DUE implica que el capitán ha declarado que los certificados exigibles están a bordo y en vigor, con una validez que llega, como poco:
++ Hasta la llegada al próximo puerto de destino.
+- Hasta la salida del puerto de escala.
+- Hasta el siguiente reconocimiento anual del buque.
+- Durante los seis meses siguientes.
+E: Art. 9.7: el capitán declara que los certificados y documentos están a bordo y en vigor y que su validez se extiende, como mínimo, hasta la fecha de llegada al próximo puerto de destino. Por eso se exime de presentar una declaración firmada.
+
+P: Según el artículo 10 de la Orden FOM/1194/2011, el número de escala que asigna la autoridad portuaria es:
++ Secuencial por puerto y para cada periodo anual.
+- Único para cada buque durante toda su vida.
+- Secuencial a nivel nacional y por cada año.
+- Asignado por Puertos del Estado para todos los puertos.
+E: Art. 10.1: el número de escala será secuencial por puerto y para cada periodo anual. Con escalas frecuentes y periódicas puede otorgarse por periodos temporales (art. 10.2).
+
+P: Según el artículo 10 de la Orden FOM/1194/2011, la asignación del número de escala:
++ No supone autorización de atraque ni de entrada en aguas españolas.
+- Equivale ya a la autorización de entrada en aguas españolas.
+- Supone la autorización de atraque por silencio positivo.
+- Equivale al despacho de entrada por la capitanía.
+E: Art. 10.3: la asignación de número de escala no supone la autorización de atraque, ni la de entrada en aguas en las que España ejerce soberanía, derechos soberanos o jurisdicción, ni autorización alguna de la Administración.
+
+P: Según el artículo 11 de la Orden FOM/1194/2011, la entrada de un buque en aguas en las que España ejerce soberanía, derechos soberanos o jurisdicción la autoriza o deniega:
++ El capitán marítimo.
+- La autoridad portuaria.
+- Puertos del Estado.
+- El Delegado del Gobierno.
+E: Art. 11.1: entre la asignación de número de escala y la asignación o denegación de atraque, el capitán marítimo autorizará o denegará la entrada, dentro de su ámbito de competencias.
+
+P: Según el artículo 11 de la Orden FOM/1194/2011, la denegación de la autorización de entrada en aguas españolas:
++ Ha de ser expresa y motivada.
+- Puede ser tácita, por el transcurso del plazo.
+- Se comunica verbalmente al capitán por VHF.
+- La acuerda la autoridad portuaria a propuesta de la capitanía.
+E: Art. 11.1: en caso de denegación de la autorización de entrada en aguas españolas, ésta habrá de ser expresa y motivada.
+
+P: Según el artículo 11 de la Orden FOM/1194/2011, el plazo tras el cual la entrada en aguas españolas se entiende autorizada por silencio administrativo lo fijan:
++ La autoridad portuaria y la capitanía marítima, de acuerdo.
+- La DGMM, con carácter general para todos los puertos.
+- Puertos del Estado, en la guía de usuario del DUE.
+- El capitán marítimo, mediante resolución publicada en el BOE.
+E: Art. 11.2: la autoridad portuaria y la capitanía marítima de cada puerto acordarán ese plazo; finalizado sin denegación expresa, se entiende otorgada la autorización.
+
+P: Según el artículo 12 de la Orden FOM/1194/2011, la asignación de atraque o fondeo por la autoridad portuaria supone que:
++ Se han otorgado las autorizaciones de entrada en puerto y en aguas españolas.
+- El buque ya está despachado de salida por la capitanía.
+- La capitanía todavía debe decidir sobre la entrada en aguas españolas.
+- Se ha completado la inspección del Estado del puerto.
+E: Art. 12.2: la asignación de atraque o fondeo supone que se han otorgado las autorizaciones de entrada en puerto y en aguas españolas, otorgadas por las autoridades portuaria y marítima respectivamente.
+
+P: Según el artículo 12 de la Orden FOM/1194/2011, no se asigna atraque o fondeo si no se dispone de la información mínima con una antelación, sobre la ETA indicada en la solicitud de escala, de al menos:
++ 24 horas.
+- 12 horas.
+- 36 horas.
+- 48 horas.
+E: Art. 12.3: no se asigna atraque o fondeo sin la información mínima con al menos 24 horas de antelación sobre la ETA. El plazo puede ser menor si la travesía dura menos de 24 horas; y la autoridad portuaria puede fijar uno mayor.
+
+P: Según el artículo 12 de la Orden FOM/1194/2011, si un buque pide entrar en puerto sin haber solicitado la escala con 24 horas de antelación, la autoridad portuaria:
++ Pide justificación y asigna atraque si la estima suficiente.
+- Deniega el atraque hasta que hayan transcurrido las 24 horas.
+- Remite la decisión a la capitanía marítima, que resuelve sola.
+- Le asigna fondeo exterior hasta que se tramite todo el DUE.
+E: Art. 12.4: recabará la justificación antes de designar atraque o fondeo y los asignará si la estima suficiente, o motivará la denegación; en ambos casos, informará a la capitanía marítima.
+
+P: Según el artículo 13 de la Orden FOM/1194/2011, la fecha y hora reales de llegada y salida del buque se envían a Puertos del Estado, después de la entrada o salida, como máximo en:
++ 3 horas.
+- 1 hora.
+- 6 horas.
+- 24 horas.
+E: Art. 13.1: las autoridades portuarias las enviarán como máximo tres horas después de la entrada y de la salida. Puertos del Estado las remite a la DGMM y a EMSA por SafeSeaNet.
+
+P: Según el artículo 14 de la Orden FOM/1194/2011, antes de la llegada del buque el declarante puede pedir modificaciones de la escala, excepto en:
++ Los datos de identificación del buque.
+- Las fechas previstas de llegada y salida.
+- El atraque o fondeo asignado.
+- Las operaciones previstas en la escala.
+E: Art. 14.1: el declarante podrá solicitar modificaciones a la escala solicitada, autorizada o con atraque o fondeo asignado, excepto en los datos de la identificación del buque.
+
+P: Según el artículo 15 de la Orden FOM/1194/2011, la petición de cancelación de una escala se acepta:
++ Siempre, salvo que se presente una vez iniciado algún servicio.
+- Solo si se presenta con 24 horas de antelación a la ETA.
+- Solo si la autoriza expresamente la capitanía marítima.
+- Siempre, aunque ya se haya prestado algún servicio.
+E: Art. 15.2: la petición de cancelación se aceptará en todo caso, salvo que se presente una vez iniciado algún servicio; se consideran anuladas todas las autorizaciones.
+
+P: Según el artículo 16 de la Orden FOM/1194/2011, para el despacho de salida del buque:
++ No hace falta una solicitud expresa: va incluida en la de escala.
+- Debe presentarse una solicitud expresa a la capitanía marítima.
+- Debe presentarse un segundo DUE de salida.
+- El capitán pide la salida a la autoridad portuaria.
+E: Art. 16.1: no será necesario realizar expresamente una solicitud de salida, ya que queda incluida en la solicitud de escala.
+
+P: Según el artículo 16 de la Orden FOM/1194/2011, si falta la información mínima para emitir el Ship's Clearance y la capitanía marítima no deniega expresamente la salida, se produce:
++ Un autodespacho, condicionado a remitir después la información.
+- La retención del buque hasta completar la información.
+- Una salida provisional por un plazo máximo de 24 horas.
+- Un despacho por tiempo de oficio hasta el siguiente puerto.
+E: Art. 16.3: la no denegación expresa implica una autorización especial («autodespacho»), condicionada a una posterior remisión de esa información a través de la ventanilla única.
+
+P: Según el artículo 16 de la Orden FOM/1194/2011, para obtener el documento de despacho de salida (Ship's Clearance) en papel con sello y firma originales, el declarante:
++ Debe retirarlo personalmente en la capitanía marítima.
+- Lo solicita a la autoridad portuaria como ventanilla única.
+- Lo recibe por correo de Puertos del Estado.
+- Lo descarga de la sede electrónica de la DGMM.
+E: Art. 16.4: el declarante puede imprimir el Ship's Clearance con reproducción de firma y sello; para el documento en papel con sello y firma originales, debe acudir a la capitanía marítima a retirarlo personalmente.
+
+P: Según la disposición adicional única de la Orden FOM/1194/2011, en las escalas en puertos de titularidad autonómica la información del buque se envía:
++ A Puertos del Estado.
+- A la capitanía marítima.
+- A la comunidad autónoma.
+- A la autoridad portuaria más próxima.
+E: DA única: el consignatario, el capitán o la naviera envían la información por medios electrónicos a Puertos del Estado, con los mismos plazos de 72 y 24 horas; Puertos del Estado la transmite a la DGMM y a EMSA.
+
+# --- RD 1334/2012 ---
+
+P: Según el artículo 1 del Real Decreto 1334/2012, sobre formalidades informativas, sus disposiciones se aplican a los buques mercantes que:
++ Llegan de puertos extranjeros o salen hacia puertos extranjeros.
+- Hacen escala en cualquier puerto español, nacional o no.
+- Navegan por el mar territorial español sin hacer escala.
+- Llegan a puertos de interés general desde otro puerto español.
+E: Art. 1.2: se aplica a las formalidades informativas de los buques mercantes que lleguen a puertos españoles procedentes de puertos extranjeros o que salgan de puertos españoles con destino a puertos extranjeros.
+
+P: Según el artículo 2 del Real Decreto 1334/2012, el Convenio FAL es el Convenio de la Organización Marítima Internacional para facilitar el tráfico marítimo internacional, adoptado el:
++ 9 de abril de 1965.
+- 1 de noviembre de 1974.
+- 2 de noviembre de 1973.
+- 27 de abril de 1979.
+E: Art. 2.b): «Convenio FAL», el Convenio de la OMI para facilitar el tráfico marítimo internacional, adoptado el 9 de abril de 1965, en su versión enmendada.
+
+P: Según el artículo 2 del Real Decreto 1334/2012, SafeSeaNet es el sistema de intercambio de información marítima de la Unión Europea definido en:
++ El Real Decreto 210/2004.
+- El Real Decreto 1737/2010.
+- La Orden FOM/1194/2011.
+- El Real Decreto 186/2023.
+E: Art. 2.e): «SafeSeaNet», el sistema de intercambio de información marítima de la Unión Europea definido en el RD 210/2004, por el que se establece un sistema de seguimiento y de información sobre el tráfico marítimo.
+
+P: Según el artículo 3 del Real Decreto 1334/2012, el capitán comunica los datos de las formalidades informativas a la autoridad portuaria, con carácter general, con una antelación a la llegada a un puerto de interés general de al menos:
++ 24 horas.
+- 48 horas.
+- 72 horas.
+- 12 horas.
+E: Art. 3.1: al menos 24 horas antes, o al abandonar el puerto de procedencia si el viaje dura menos de 24 horas, o en cuanto se disponga de la información si se desconoce el puerto de escala o cambia durante el viaje.
+
+P: Según el artículo 3 del Real Decreto 1334/2012, antes de autorizar o denegar la entrada del buque en aguas españolas, se cerciora de que se ha cumplido la notificación previa:
++ La capitanía marítima.
+- La autoridad portuaria.
+- Puertos del Estado.
+- La Agencia Tributaria.
+E: Art. 3.2: la capitanía marítima competente, a efectos de autorizar o denegar la entrada del buque en aguas en las que España ejerce soberanía, derechos soberanos o jurisdicción, se cerciorará del cumplimiento de la notificación previa.
+
+P: Según el artículo 4 del Real Decreto 1334/2012, el formato electrónico en el que se cumplimentan las formalidades informativas ante la ventanilla única es:
++ El establecido en el Convenio FAL.
+- El que fije cada autoridad portuaria.
+- El del código aduanero de la Unión.
+- El que apruebe la capitanía marítima.
+E: Art. 4.2: el formato electrónico será el establecido en el Convenio FAL. La ventanilla única es la autoridad portuaria de los puertos de interés general (art. 4.1).
+
+P: Según el artículo 4 del Real Decreto 1334/2012, la autoridad portuaria debe cerciorarse siempre de que llegan a las Fuerzas y Cuerpos de Seguridad, a efectos del control de fronteras:
++ Los formularios FAL 5 y FAL 6.
+- Los formularios FAL 1 y FAL 2.
+- Los formularios FAL 3 y FAL 4.
+- El formulario FAL 7.
+E: Art. 4.5: para aplicar el Código de fronteras Schengen, la autoridad portuaria se cerciorará de la correcta transmisión de los formularios 5 y 6 FAL (lista de tripulación y de pasajeros).
+
+P: Según el artículo 6 del Real Decreto 1334/2012, los datos aduaneros y fiscales comunicados a la ventanilla única:
++ No pueden almacenarse en sus sistemas informáticos.
+- Se guardan cinco años en el SafeSeaNet español.
+- Se ceden a la capitanía marítima para el despacho.
+- Se publican en la sede electrónica del puerto.
+E: Art. 6.3: tienen carácter reservado, por lo que no podrán almacenarse en los sistemas informáticos de la ventanilla única ni utilizarse o cederse a órganos distintos de los aduaneros, salvo convenio entre Puertos del Estado y la AEAT.
+
+P: Según el artículo 7 del Real Decreto 1334/2012, quedan exentos de transmitir la información de los formularios FAL los buques que operan:
++ Entre puertos del territorio aduanero de la Unión sin venir de fuera de él.
+- En tráfico de cabotaje insular con pasajeros.
+- Con despacho por tiempo concedido por la capitanía.
+- Entre puertos de interés general de la misma autoridad portuaria.
+E: Art. 7: los buques que operen entre puertos situados en el territorio aduanero de la UE y no procedan de un puerto de fuera ni de una zona franca de control tipo I quedan exentos, sin perjuicio de que se les pida por razones de seguridad, aduanas, inmigración o sanidad.
+
+P: Según el anexo del Real Decreto 1334/2012, el formulario FAL n.º 2 corresponde a:
++ La declaración de carga.
+- La declaración general.
+- La lista de tripulación.
+- La declaración de provisiones.
+E: Anexo, letra B: FAL 1, declaración general; FAL 2, declaración de carga; FAL 3, provisiones; FAL 4, efectos de la tripulación; FAL 5, lista de tripulación; FAL 6, lista de pasajeros; FAL 7, manifiesto de mercancías peligrosas.
+
+P: Según el anexo del Real Decreto 1334/2012, el manifiesto de mercancías peligrosas es el formulario:
++ FAL n.º 7.
+- FAL n.º 3.
+- FAL n.º 5.
+- FAL n.º 1.
+E: Anexo, letra B.7: formulario FAL n.º 7, manifiesto de mercancías peligrosas. La declaración marítima de sanidad figura como formalidad 8 de la letra B.
+
+P: Según el anexo del Real Decreto 1334/2012, en la versión modificada por el RD 128/2022, la notificación de desechos de buques se rige por:
++ Los artículos 16, 17 y 21 del RD 128/2022.
+- El artículo 6 del Reglamento (CE) 725/2004.
+- El artículo 13 del RD 210/2004.
+- Los artículos 4 y 6 del RD 665/1999.
+E: Anexo, letra A.4, modificado por la disposición final 1.ª del RD 128/2022: notificación de desechos de buques, arts. 16, 17 y 21 del RD 128/2022. La protección va por el Reglamento (CE) 725/2004 y las mercancías peligrosas por el art. 13 del RD 210/2004.
+
+P: Según la disposición final tercera del Real Decreto 1334/2012, este real decreto incorporó al Derecho español:
++ La Directiva 2010/65/UE.
+- La Directiva 2002/59/CE.
+- La Directiva 2009/16/CE.
+- La Directiva 2000/59/CE.
+E: DF 3.ª: incorpora la Directiva 2010/65/UE, sobre formalidades informativas exigibles a los buques a su llegada o salida de los puertos. Esa Directiva la deroga el Reglamento (UE) 2019/1239 desde el 15-8-2025.
+
+# --- Reglamento (UE) 2019/1239 ---
+
+P: Según el artículo 26 del Reglamento (UE) 2019/1239, por el que se establece un entorno europeo de ventanilla única marítima, el Reglamento es aplicable a partir del:
++ 15 de agosto de 2025.
+- 15 de agosto de 2021.
+- 1 de enero de 2025.
+- 14 de agosto de 2019.
+E: Art. 26.2: aplicable a partir del 15 de agosto de 2025. Entró en vigor a los veinte días de su publicación (art. 26.1).
+
+P: Según el artículo 25 del Reglamento (UE) 2019/1239, a partir del 15 de agosto de 2025 queda derogada:
++ La Directiva 2010/65/UE.
+- La Directiva 2002/59/CE.
+- La Directiva 2005/65/CE.
+- La Directiva 98/41/CE.
+E: Art. 25: queda derogada la Directiva 2010/65/UE a partir del 15 de agosto de 2025; las referencias a ella se entenderán hechas al Reglamento.
+
+P: Según el artículo 1 del Reglamento (UE) 2019/1239, el entorno europeo de ventanilla única marítima (EMSWe) se caracteriza por ser:
++ Tecnológicamente neutro e interoperable, con interfaces armonizadas.
+- Una plataforma única de la Comisión que sustituye a las nacionales.
+- Un sistema voluntario gestionado por cada autoridad portuaria.
+- Una base de datos de EMSA para uso de las autoridades aduaneras.
+E: Art. 1: el Reglamento establece el marco para un EMSWe tecnológicamente neutro e interoperable y con interfaces armonizadas, para facilitar la transmisión electrónica de la información de los buques que entren, permanezcan y salgan de un puerto de la Unión.
+
+P: Según el artículo 2 del Reglamento (UE) 2019/1239, la «escala portuaria» comprende:
++ La llegada, la estancia y la salida del buque.
+- Solo la llegada del buque al puerto.
+- La entrada en el mar territorial del Estado.
+- El tiempo de atraque en un muelle.
+E: Art. 2.6: «escala portuaria», la llegada de un buque a un puerto marítimo de un Estado miembro, su estancia en dicho puerto y su salida de él.
+
+P: Según el artículo 4 del Reglamento (UE) 2019/1239, un Estado miembro puede establecer nuevas obligaciones de información:
++ Solo si la Comisión lo aprueba y se incorporan al conjunto EMSWe.
+- Libremente, si lo notifica a EMSA con un mes de antelación.
+- Por ley nacional, sin necesidad de ninguna intervención de la Unión.
+- Si lo acuerdan las autoridades portuarias del Estado.
+E: Art. 4.2: ningún Estado establecerá nuevas obligaciones de información salvo que lo haya aprobado la Comisión por el procedimiento del art. 3 y se hayan incorporado al conjunto de datos EMSWe y a las interfaces armonizadas.
+
+P: Según el artículo 4 del Reglamento (UE) 2019/1239, en circunstancias excepcionales un Estado miembro puede pedir a los declarantes elementos de datos adicionales sin aprobación de la Comisión durante un periodo:
++ Inferior a tres meses.
+- Inferior a un mes.
+- De hasta seis meses.
+- De hasta un año.
+E: Art. 4.4: durante un período inferior a tres meses, notificándolo sin demora a la Comisión; si persisten las circunstancias, la Comisión puede permitirlo por otros dos períodos de tres meses.
+
+P: Según el artículo 5 del Reglamento (UE) 2019/1239, están exentos de crear una ventanilla única marítima nacional:
++ Los Estados miembros sin puertos marítimos.
+- Los Estados con menos de diez puertos.
+- Los Estados que usen la ventanilla de EMSA.
+- Ningún Estado miembro está exento.
+E: Art. 5.2: los Estados miembros que carecen de puertos marítimos están exentos de la obligación de crear y gestionar una ventanilla única marítima nacional. Los demás pueden incluso compartirla con otros Estados (art. 5.1).
+
+P: Según el artículo 5 del Reglamento (UE) 2019/1239, los Estados miembros ponen a disposición pública las horas estimadas y reales de llegada y salida de los buques, salvo:
++ Buques con cargas sensibles, si su publicación es un riesgo.
+- Buques de pasaje en líneas regulares de cabotaje insular.
+- Buques de Estado y de guerra de otros Estados miembros.
+- Buques de menos de 300 GT en tráfico nacional o local.
+E: Art. 5.8: esa obligación no se aplica a los buques que transporten cargas sensibles si la publicación pudiera suponer un riesgo para la seguridad.
+
+P: Según el artículo 8 del Reglamento (UE) 2019/1239, conforme al principio «una sola vez», los datos facilitados a la salida de un puerto de la Unión quedan disponibles para la llegada al siguiente puerto de la Unión siempre que el buque:
++ No haya hecho escala fuera de la Unión durante el viaje.
+- Mantenga el mismo consignatario en los dos puertos de la Unión.
+- Navegue entre puertos del mismo Estado miembro.
+- Tenga concedido despacho por tiempo.
+E: Art. 8.3: siempre que el buque no haya hecho escala en un puerto situado fuera de la Unión durante el viaje. No se aplica a la información aduanera, salvo que lo prevea el Reglamento (UE) 952/2013.
+
+P: Según el artículo 9 del Reglamento (UE) 2019/1239, la responsabilidad de presentar los elementos de datos y de actualizar la información que haya cambiado corresponde:
++ Al declarante.
+- A la ventanilla única marítima nacional.
+- Al coordinador nacional EMSWe.
+- Al proveedor de servicios de datos.
+E: Art. 9: el declarante será responsable de garantizar la presentación de los elementos de datos y de la actualización de cualquier información que haya cambiado tras la presentación.
+
+P: Según el artículo 15 del Reglamento (UE) 2019/1239, la base de datos común de ubicación contiene los códigos de ubicación y los códigos de instalaciones portuarias registrados en:
++ La base de datos GISIS de la OMI.
+- El sistema SafeSeaNet de EMSA.
+- La base MAR-CIS de EMSA.
+- El registro THETIS del MOU de París.
+E: Art. 15.1: lista de referencia de los códigos de ubicación (Código de Localidades de las Naciones Unidas) y de los códigos de instalaciones portuarias registrados en la base de datos GISIS de la OMI. La base de materiales peligrosos se vincula a MAR-CIS (art. 16.3).
+
+P: Según el artículo 17 del Reglamento (UE) 2019/1239, en la base de datos común de higiene de buques, que recibe datos de las declaraciones marítimas de sanidad:
++ No se almacenan datos personales de enfermos a bordo.
+- Se guardan los datos médicos de toda la tripulación.
+- Solo acceden las autoridades portuarias.
+- Se registran los certificados de sanidad del buque.
+E: Art. 17.1: la base recibe y almacena datos de las declaraciones marítimas de sanidad (art. 37 del RSI 2005); no se almacenan en ella los datos personales de personas enfermas a bordo. Acceden las autoridades sanitarias.
+
+P: Según el artículo 18 del Reglamento (UE) 2019/1239, cada Estado miembro designa una autoridad nacional como coordinador nacional del EMSWe, que actúa, entre otras funciones, como:
++ Punto de contacto nacional con los usuarios y la Comisión.
+- Ventanilla única ante la que se presentan las declaraciones.
+- Órgano sancionador de los declarantes que incumplan.
+- Proveedor obligatorio de servicios de datos.
+E: Art. 18.a): el coordinador nacional es el punto de contacto nacional para los usuarios y la Comisión; además coordina la aplicación del Reglamento y la distribución de datos a las autoridades competentes.
+
+P: Según el artículo 19 del Reglamento (UE) 2019/1239, el plan plurianual de aplicación del EMSWe lo adopta y lo revisa anualmente:
++ La Comisión.
+- Cada Estado miembro.
+- EMSA.
+- El coordinador nacional.
+E: Art. 19: la Comisión, tras consultar a los expertos de los Estados miembros, adoptará y revisará anualmente un plan plurianual de aplicación.
+
+P: Según el artículo 7 del Reglamento (UE) 2019/1239, la comunicación de información a la ventanilla única marítima nacional a través de proveedores de servicios de datos es:
++ Voluntaria para los declarantes.
+- Obligatoria para buques de más de 500 GT.
+- Reservada a las navieras de la Unión.
+- Obligatoria cuando falla la interfaz.
+E: Art. 7.1: los Estados permitirán que los declarantes proporcionen la información, de forma voluntaria, a través de proveedores de servicios de datos que cumplan los requisitos del módulo de interfaz armonizada.
