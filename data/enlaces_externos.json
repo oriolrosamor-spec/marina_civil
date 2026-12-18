@@ -573,5 +573,12 @@
  "E089": [
   {"titulo": "Real Decreto 1695/2012, Sistema Nacional de Respuesta ante la contaminación marina", "boe": "BOE-A-2013-408", "alcance": "Texto consolidado: subsistemas, planes, situaciones 0 a 3 y coordinación", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-408"},
   {"titulo": "Orden FOM/1793/2014, Plan Marítimo Nacional de respuesta ante la contaminación del medio marino", "boe": "BOE-A-2014-10063", "alcance": "Texto consolidado: áreas vulnerables, notificación, dirección y Comisión de Seguimiento", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10063"}
+ ],
+ "E090": [
+  {"titulo": "Real Decreto 186/2023, Reglamento de Ordenación de la Navegación Marítima", "boe": "BOE-A-2023-7410", "alcance": "Real decreto y reglamento completos (texto consolidado)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7410"},
+  {"titulo": "Real Decreto 131/2019, obligación de consignación de buques", "boe": "BOE-A-2019-4248", "alcance": "Arts. 1 a 10 y disposiciones", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-4248"},
+  {"titulo": "Real Decreto 1188/2025, modificación de normas de marina mercante", "boe": "BOE-A-2025-27010", "alcance": "Art. 6 (modificación del RONM)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-27010"},
+  {"titulo": "Sentencia del Tribunal Supremo de 8 de septiembre de 2026 (anula el art. 10.b del RONM)", "boe": "BOE-A-2026-23386", "alcance": "Fallo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-23386"},
+  {"titulo": "Real Decreto 587/2024 (DF 1.ª: aplaza los capítulos II-IV del RONM al 15-8-2025)", "boe": "BOE-A-2024-12861", "alcance": "Disposición final primera", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-12861"}
  ]
 }

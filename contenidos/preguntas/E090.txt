@@ -1,0 +1,748 @@
+# E090 · Reglamento de Ordenación de la Navegación Marítima (RD 186/2023) y consignatarios de buques (RD 131/2019)
+# Fuentes: RD 186/2023 (BOE-A-2023-7410, texto consolidado con RD 587/2024, RD 1188/2025 y STS de 8-9-2026) y RD 131/2019 (BOE-A-2019-4248), textos del BOE.
+# Estilo examen: se cita la norma y el artículo en el enunciado y las opciones tienen longitud parecida.
+# Cubre con otro enfoque las oficiales de 2025 (despacho simplificado) y 2026 (modalidades del art. 6). Las de 2018 y 2022 citan el Reglamento sobre Despacho de Buques (Orden de 18-1-2000), derogado por el RD 186/2023; se tratan con la norma vigente (vigencia del despacho, art. 6.2; requisitos del enrolamiento, art. 21; seguro de personas ajenas, art. 26).
+
+# --- RD 186/2023: real decreto ---
+
+P: Según la disposición final sexta del Real Decreto 186/2023, los capítulos del Reglamento de Ordenación de la Navegación Marítima sobre despacho, rol y enrolamiento entraron en vigor:
++ El 15 de agosto de 2025, según la redacción dada por el Real Decreto 587/2024.
+- A los veinte días de la publicación del real decreto en el Boletín Oficial del Estado.
+- El 1 de enero de 2024, según la redacción original de la disposición final sexta.
+- Al día siguiente de la publicación del Real Decreto 1188/2025 en el Boletín Oficial.
+E: La DF 6.ª.2 exceptúa los capítulos II, III y IV de la entrada en vigor general a los veinte días. El RD 587/2024 fijó la fecha del 15 de agosto de 2025.
+
+P: Según la disposición final sexta del Real Decreto 186/2023, entraron en vigor a los veinte días de su publicación, pese a pertenecer a los capítulos de despacho y enrolamiento, los artículos:
++ 10 y 22, sobre salvamento privado y enrolamientos múltiples.
+- 6 y 15, sobre modalidades de despacho y despacho simplificado.
+- 13 y 14, sobre autodespacho y autodespacho de buques de Estado.
+- 19 y 26, sobre rol de despacho y personas ajenas a la tripulación.
+E: La DF 6.ª.2 adelanta los arts. 10 (despacho de buques privados de búsqueda y salvamento) y 22 (enrolamientos múltiples y simultáneos) a la entrada en vigor general.
+
+P: Según la disposición transitoria primera del Real Decreto 186/2023, los buques despachados por tiempo antes del nuevo régimen comienzan a cumplir el reglamento:
++ Cuando venza el plazo fijado en su resolución de despacho.
+- Al finalizar el viaje en curso en el puerto de destino del buque.
+- Al cumplirse un año desde la entrada en vigor del reglamento.
+- En su primer reconocimiento periódico tras la entrada en vigor.
+E: La DT 1.ª distingue: los despachados para un viaje cumplen al finalizar el viaje en el puerto de destino; los despachados por tiempo, cuando vence el plazo de su resolución de despacho.
+
+P: Según la disposición transitoria segunda del Real Decreto 186/2023, hasta que se modifique el TRLPEMM, el seguro de las personas ajenas a la tripulación y al pasaje se exige con arreglo a:
++ El artículo 33.c) de la Orden de 18 de enero de 2000.
+- El artículo 26 del Reglamento de Ordenación de la Navegación Marítima.
+- La Orden de 26 de enero de 1988 sobre embarque de personal ajeno.
+- El Reglamento del seguro obligatorio de responsabilidad civil de recreo.
+E: La DT 2.ª mantiene, como excepción a la derogación de la Orden de 18-1-2000 (Reglamento sobre Despacho de Buques), la letra c) de su art. 33.
+
+P: Según la disposición derogatoria única del Real Decreto 186/2023, queda derogado:
++ El Real Decreto 394/2007, sobre buques en tránsito con descargas contaminantes.
+- El Real Decreto 210/2004, sobre seguimiento e información del tráfico marítimo.
+- El Real Decreto 1737/2010, sobre inspección de buques extranjeros en puertos.
+- El Real Decreto 638/2007, sobre Capitanías Marítimas y Distritos Marítimos.
+E: Se derogan los RD 1119/1989 (alta velocidad) y 394/2007, y varias órdenes, entre ellas la de 18-1-2000 (Reglamento sobre Despacho de Buques) y la de 17-4-1991 (fondeo de buques tanque).
+
+P: Según la disposición derogatoria única del Real Decreto 186/2023, NO se deroga:
++ El Real Decreto 1027/1989, sobre abanderamiento y registro marítimo, que se modifica.
+- La Orden de 17 de abril de 1991, sobre fondeo de buques tanque en aguas españolas.
+- La Orden de 4 de diciembre de 1985, de alquiler de embarcaciones de recreo.
+- El Real Decreto 1119/1989, sobre embarcaciones especiales de alta velocidad.
+E: El RD 1027/1989 no se deroga: la DF 1.ª lo modifica (por ejemplo, la lista quinta del art. 4.1.e). Las otras tres normas sí se derogan.
+
+P: Según la disposición final cuarta del Real Decreto 186/2023, el Reglamento de Ordenación de la Navegación Marítima incorpora al Derecho español:
++ La Directiva 2005/35/CE, sobre contaminación procedente de buques y sanciones.
+- La Directiva 2002/59/CE, sobre seguimiento e información del tráfico marítimo.
+- La Directiva 2009/16/CE, sobre el control de los buques por el Estado rector.
+- La Directiva (UE) 2019/883, sobre instalaciones portuarias receptoras.
+E: La Directiva 2005/35/CE se había traspuesto antes por el RD 394/2007, que el RD 186/2023 deroga.
+
+P: Según la disposición final primera del Real Decreto 186/2023, que modifica el Real Decreto 1027/1989, en la lista quinta del Registro de Buques se registran:
++ Los remolcadores y artefactos dedicados a servicios de puertos, radas y bahías.
+- Las embarcaciones de recreo dedicadas a la explotación comercial por arrendamiento.
+- Los buques de pesca dedicados a la captura y extracción con fines comerciales.
+- Los buques de Estado afectos a servicios oficiales de carácter no comercial.
+E: La nueva redacción del art. 4.1.e) del RD 1027/1989 sitúa en la lista quinta los remolcadores, embarcaciones y artefactos navales de servicios de puertos comerciales, radas y bahías.
+
+# --- Reglamento: disposiciones generales ---
+
+P: Según el artículo 2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el reglamento NO se aplica a:
++ Los buques y embarcaciones del Servicio de Vigilancia Aduanera.
+- Los buques civiles extranjeros en el mar territorial español.
+- Los buques de pesca abanderados en España en aguas interiores.
+- Los buques de Estado de pabellón extranjero en la zona económica.
+E: El art. 2.2 excluye los buques de guerra y de Estado afectos a la Defensa Nacional, los de las Fuerzas y Cuerpos de Seguridad del Estado y los del Servicio de Vigilancia Aduanera.
+
+P: Según el artículo 2.3 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), las normas de despacho, rol y enrolamiento NO se aplican a:
++ Los buques históricos de pabellón español sin tripulación profesional.
+- Los buques de recreo de pabellón español con tripulación profesional.
+- Las embarcaciones de recreo destinadas al arrendamiento náutico comercial.
+- Los buques de pesca que regresan a su puerto en las veinticuatro horas.
+E: El art. 2.3 excluye las embarcaciones de recreo de uso privado sin tripulación profesional (y las de remo, motos náuticas y artefactos flotantes), salvo el art. 9, y los buques históricos españoles sin tripulación profesional.
+
+P: Según el artículo 3 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), despacha los buques de titularidad privada abanderados en España que se destinen a la búsqueda y salvamento marítimo:
++ El Director General de la Marina Mercante.
+- El capitán marítimo del puerto de su base habitual.
+- El jefe del Distrito Marítimo donde estén fondeados.
+- La Sociedad de Salvamento y Seguridad Marítima.
+E: El art. 3.1 lo atribuye al Director General de la Marina Mercante; el art. 10 lo configura como autorización expresa suya.
+
+P: Según el artículo 3.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), la autorización de entrada de un buque que solicita asistencia o refugio corresponde:
++ Al Director General de la Marina Mercante.
+- Al capitán marítimo del puerto más próximo.
+- Al Centro de Coordinación de Salvamento.
+- Al presidente de la Autoridad Portuaria.
+E: Es la excepción a la competencia general del capitán marítimo sobre la entrada y estancia de buques (art. 3.2.a y art. 28.d).
+
+P: Según el artículo 4 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el sistema informático de la Administración marítima atiende, entre otras cuestiones:
++ A los petroleros de casco sencillo y a los rechazados por el MOU de París.
+- A la liquidación de las tasas portuarias de los buques que hacen escala en puerto.
+- A la asignación de los atraques y fondeaderos en las zonas de servicio portuarias.
+- Al cálculo de las primas de los seguros obligatorios de los buques despachados.
+E: El art. 4.1 cita la caducidad de certificados y de notas de deficiencias, los buques rechazados por el MOU de París, los petroleros de casco sencillo, los incidentes, las titulaciones y la tripulación mínima.
+
+# --- Despacho: concepto y modalidades ---
+
+P: Según el artículo 5 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el despacho de un buque es:
++ La autorización de la Administración marítima para navegar.
+- La declaración del capitán de que el buque está listo para hacerse a la mar.
+- El documento que acredita la composición de la tripulación del buque.
+- La autorización portuaria para utilizar los atraques de la zona de servicio.
+E: Se otorga para la actividad a la que se va a dedicar el buque, una vez cumplidas las formalidades del capítulo II.
+
+P: Según el artículo 6.1 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), las modalidades de acreditación del cumplimiento de los requisitos de seguridad para hacerse a la mar son:
++ Régimen general, autorización expresa, despacho simplificado y autodespacho.
+- Régimen general, despacho por tiempo, despacho por viaje y despacho provisional.
+- Despacho ordinario, despacho urgente, despacho simplificado y autodespacho.
+- Régimen general, autorización tácita, autorización expresa y despacho simplificado.
+E: Son cuatro: régimen general mediante declaración responsable, autorización expresa, despacho simplificado y autodespacho. La autorización tácita se refiere a la entrada en espacios marítimos (art. 27).
+
+P: Según el artículo 6.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), la vigencia del despacho en régimen general o simplificado:
++ No puede superar un año desde la presentación de la declaración responsable.
+- Se extiende mientras estén en vigor los certificados obligatorios del buque.
+- Es de seis meses, prorrogables por otros seis con una nueva declaración.
+- Se limita a un viaje o a un periodo no superior a tres meses según la actividad.
+E: Redacción del RD 1188/2025. Expirado el año, debe presentarse una nueva declaración responsable. El plazo de un viaje o tres meses es el de la autorización expresa.
+
+P: Según el artículo 6.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), la resolución de autorización expresa de despacho tiene una vigencia:
++ Por viaje o por un periodo no superior a tres meses.
+- Por un periodo no superior a un año desde la solicitud.
+- Por viaje o por un periodo no superior a seis meses.
+- Mientras se mantengan las circunstancias que la motivaron.
+E: Depende de la actividad del buque. Para el régimen general y el simplificado, el límite es un año desde la declaración responsable.
+
+P: Según el artículo 6.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el despacho de un buque de pabellón español pierde su eficacia:
++ Si pierde validez cualquiera de sus certificados obligatorios.
+- Si cambia de armador durante el periodo de vigencia del despacho.
+- Si hace escala en un puerto distinto del declarado en la solicitud.
+- Si se modifica la lista de pasajeros después de la salida del buque.
+E: La regla rige cualquiera que sea la modalidad de despacho. También se aplica a buques UE en línea regular y a los de terceros países autorizados para el cabotaje que escalen en puertos españoles.
+
+P: Según el artículo 6.4 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), las solicitudes de despacho se presentan:
++ Por la ventanilla única, si su normativa lo prevé, o por la sede electrónica.
+- En papel ante la Capitanía Marítima del puerto de salida, con copia a la Autoridad Portuaria.
+- Ante el consignatario del buque, que las traslada al Distrito Marítimo correspondiente.
+- Por correo electrónico dirigido a la Dirección General de la Marina Mercante.
+E: En la sede electrónica asociada del ministerio están los modelos de declaración responsable del capítulo II.
+
+P: Según el artículo 6.5 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el Director General de la Marina Mercante puede exigir autorización expresa previa para salir a la mar:
++ Por tiempo limitado y de forma motivada, en general o para tipos de buques.
+- Por tiempo indefinido, a los buques de un pabellón que se considere de riesgo.
+- Mediante orden ministerial, a todos los buques de un puerto determinado.
+- Previo informe vinculante de Puertos del Estado, a los buques de pasaje.
+E: Procede cuando sea imprescindible para la seguridad marítima y el medio ambiente marino, o en situaciones excepcionales.
+
+# --- Autorización expresa ---
+
+P: Según el artículo 7.1 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), requiere autorización expresa de despacho:
++ Un buque de bandera española cuyo destino sea un puerto extranjero.
+- Un pesquero que regresa al puerto de partida en veinticuatro horas.
+- Un buque de recreo de pabellón español con tripulación profesional.
+- Un remolcador que presta servicio en las aguas de un puerto comercial.
+E: Es la letra o) del art. 7.1. Los otros tres pueden acogerse al despacho simplificado (art. 15.2).
+
+P: Según el artículo 7.1.h) del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), los buques con deficiencias pendientes requieren autorización expresa, salvo cuando estas debían rectificarse:
++ Dentro de los catorce días siguientes a su partida.
+- Dentro de las setenta y dos horas siguientes a su partida.
+- Dentro del mes siguiente a la fecha de su inspección.
+- Antes de su llegada al siguiente puerto de escala.
+E: Conforme a la normativa sobre inspecciones de buques extranjeros en puertos españoles.
+
+P: Según el artículo 7.1.ñ) del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), tras el levantamiento de una inmovilización se exceptúa de la autorización expresa:
++ El pesquero cuya inmovilización impuso y levantó la autoridad pesquera.
+- El buque cuya inmovilización duró menos de cuarenta y ocho horas.
+- El buque de pasaje que opera en una línea regular de cabotaje insular.
+- El buque cuya inmovilización acordó un órgano judicial y ya fue levantada.
+E: Redacción del RD 1188/2025: la autorización expresa es necesaria tras levantar una medida provisional de inmovilización, salvo esa excepción pesquera.
+
+P: Según el artículo 7.1 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), tras su modificación por el Real Decreto 1188/2025, requieren autorización expresa de despacho:
++ Los buques autónomos y los mercantes no comunitarios en cabotaje mercantil.
+- Los buques de recreo de pabellón español y los pesqueros de litoral.
+- Los buques de línea regular y los de cabotaje con itinerarios repetitivos.
+- Los buques de Estado y los adscritos a Salvamento Marítimo.
+E: Son las letras q) y r) añadidas por el RD 1188/2025.
+
+P: Según el artículo 7 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), requiere autorización expresa:
++ La prueba de un buque que todavía no cuenta con certificados de seguridad.
+- La salida de un buque de pesca con su licencia de pesca en vigor.
+- El remolque de un buque dentro de las aguas de servicio portuarias.
+- El primer viaje de un buque de recreo privado sin tripulación profesional.
+E: El art. 7.2 lo exige para pruebas particulares u oficiales. Los remolques dentro de aguas de servicio portuarias están exceptuados (art. 7.1.p).
+
+P: Según el artículo 8 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), un buque se encuentra al final de su vida útil cuando:
++ Vaya a reciclarse o tenga la consideración de residuo.
+- Supere los treinta años desde la fecha de colocación de su quilla.
+- Haya permanecido inactivo en puerto durante más de dos años seguidos.
+- Se le haya retirado la clase por la sociedad de clasificación.
+E: En ese caso necesita autorización expresa de despacho y se comprueban los requisitos de la normativa de reciclado o de residuos. La inactividad y la retirada de clase son supuestos del art. 8.2.
+
+P: Según el artículo 8.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), la Administración marítima comunica a la Administración ambiental la salida de un buque de destino desconocido que haya estado inactivo:
++ Más de dos años.
+- Más de seis meses.
+- Más de un año.
+- Más de cinco años.
+E: Otros supuestos: abandonado, pérdida total, sin clase o certificados, sin pabellón o en situación análoga. Si en diez días la Administración ambiental no exige requisitos, puede autorizarse el despacho.
+
+P: Según el artículo 8.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), si la Administración ambiental no comunica requisitos específicos sobre un buque al final de su vida útil, puede autorizarse el despacho una vez transcurridos:
++ Diez días.
+- Treinta días.
+- Quince días.
+- Dos meses.
+E: Siempre que se cumplan las demás condiciones del reglamento.
+
+P: Según el artículo 9 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el cambio temporal de uso privado a comercial de un buque de recreo puede autorizarse:
++ Por un plazo no superior a tres meses consecutivos en el año natural.
+- Por un plazo no superior a seis meses, prorrogable una vez en el año.
+- Durante la temporada estival que fije cada Capitanía Marítima.
+- Por un plazo no superior a un año desde la declaración responsable.
+E: Redacción del RD 1188/2025. Requiere autorización expresa de despacho.
+
+P: Según el artículo 9.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), para el cambio temporal de uso privado a comercial, el buque de recreo debe:
++ Estar matriculado en la lista séptima y tener los certificados en vigor.
+- Estar matriculado en la lista sexta y contar con tripulación profesional.
+- Estar matriculado en la lista quinta y tener un consignatario designado.
+- Tener menos de veinticuatro metros de eslora y estar en la lista octava.
+E: Durante el uso comercial se somete al régimen de reconocimientos de la lista sexta, con seguro de accidentes y gestión por una empresa de arrendamiento náutico.
+
+P: Según el artículo 9.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), durante el periodo de cambio temporal de uso privado a comercial de un buque de recreo:
++ El propietario no puede servir a bordo, salvo dotación profesional permanente.
+- El propietario puede gobernar la embarcación si posee la titulación náutica de recreo suficiente.
+- El buque puede dedicarse a cualquier actividad comercial compatible con su categoría de diseño.
+- La gestión del despacho corresponde al propietario, que la puede delegar en el consignatario.
+E: Tampoco puede usarse para una actividad distinta del arrendamiento náutico, y la gestión del despacho corresponde a la empresa de arrendamiento.
+
+P: Según el artículo 9.3 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), NO se autoriza el cambio temporal de uso privado a comercial:
++ A las motos náuticas.
+- A los veleros de recreo.
+- A los yates de lista séptima.
+- A las embarcaciones neumáticas.
+E: Es la única exclusión expresa del art. 9.3.
+
+P: Según el artículo 10 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), tras la Sentencia del Tribunal Supremo de 8 de septiembre de 2026, para los buques privados de salvamento:
++ Se anuló la exigencia de autorización de las autoridades SAR de destino.
+- Se anuló la competencia del Director General para su despacho.
+- Se declaró nula la obligación de presentar la documentación del art. 11.
+- Se anuló el régimen de autorización expresa y pasaron al régimen general.
+E: La sentencia declaró nula la letra b), que exigía autorización expresa de las autoridades de las regiones SAR de destino para navegar fuera de los espacios españoles. Las letras a) y c) siguen vigentes.
+
+# --- Formalidades y denegación ---
+
+P: Según el artículo 11.1 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), en el régimen general el despacho se entiende concedido:
++ Con la presentación de la declaración responsable, salvo que el buque esté inmovilizado.
+- Cuando la Capitanía Marítima resuelve expresamente, en el plazo de cuarenta y ocho horas.
+- A las veinticuatro horas de presentar la solicitud si no hay resolución denegatoria.
+- Cuando el consignatario recibe el sello electrónico de la Autoridad Portuaria.
+E: La presentación se acredita por su entrada en el registro electrónico, conforme al art. 69 de la Ley 39/2015.
+
+P: Según el artículo 11.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), cuando se requiere autorización expresa, la solicitud de despacho se presenta:
++ Al menos cuarenta y ocho horas antes de la hora estimada de salida.
+- Con veinticuatro horas de antelación a la salida del buque de puerto.
+- Con una antelación mínima de setenta y dos horas a la llegada a puerto.
+- En cualquier momento antes de que el buque largue sus amarras.
+E: Si falta documentación hay diez días para subsanar; cuando la solicitud es completa se resuelve en cuarenta y ocho horas.
+
+P: Según el artículo 11.4 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), los documentos de despacho en régimen general se redactan:
++ Con los formularios normalizados FAL de la OMI, de tamaño A4.
+- Con los modelos aprobados por cada Autoridad Portuaria.
+- En el formato del certificado de registro del buque.
+- Con los formularios del Memorándum de París, tamaño A3.
+E: Son la declaración general del capitán, la lista de tripulantes, la lista de pasajeros si procede y la demás documentación de seguridad exigible.
+
+P: Según el artículo 11.5 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el seguro de accidentes de las personas embarcadas en un buque de recreo con autorización expresa debe prever indemnizaciones:
++ No inferiores a las del seguro obligatorio de viajeros.
+- Iguales a las del seguro de responsabilidad civil de recreo.
+- Fijadas por la Capitanía Marítima en la autorización.
+- No inferiores a las del convenio de Atenas sobre pasajeros.
+E: El tomador es el propietario o armador, y la cobertura debe abarcar todo el periodo de navegación de las personas embarcadas.
+
+P: Según el artículo 12 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), si no se resuelve y notifica la autorización de despacho en cuarenta y ocho horas:
++ La solicitud se entiende denegada.
+- El despacho se entiende concedido.
+- El capitán puede autodespacharse.
+- Se amplía el plazo a diez días.
+E: La denegación se acuerda por resolución motivada del jefe de Distrito o del capitán marítimo y cabe recurso de alzada ante el Director General de la Marina Mercante.
+
+P: Según el artículo 12.3 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), contra la denegación del despacho cabe:
++ Recurso de alzada ante el Director General de la Marina Mercante.
+- Recurso de reposición ante el mismo capitán marítimo que lo denegó.
+- Reclamación ante el presidente de la Autoridad Portuaria del puerto.
+- Recurso de alzada ante el Ministro de Transportes y Movilidad Sostenible.
+E: La denegación impide al buque abandonar el puerto o terminal.
+
+# --- Autodespacho ---
+
+P: Según el artículo 13 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), cuando el capitán realiza autodespacho, la documentación se remite a la Administración marítima:
++ A la mayor brevedad y en un plazo inferior a setenta y dos horas.
+- Antes de salir del puerto, con veinticuatro horas de antelación.
+- En el plazo de diez días desde la salida del buque a la mar.
+- Al llegar al siguiente puerto español en el que haga escala.
+E: Se hará constar la causa que impidió presentar la solicitud de despacho, que no puede ser atribuible al buque o a su tripulación.
+
+P: Según el artículo 13.3 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), NO es posible el autodespacho cuando el buque:
++ Requiera autorización expresa o tenga pendientes condiciones impuestas.
+- Navegue con tripulación profesional y pasaje de más de doce personas.
+- Esté acogido a un régimen de despacho por tiempo superior a tres meses.
+- Haya presentado su declaración responsable con menos de 48 horas.
+E: Entre las condiciones pendientes está la constitución de garantías o avales.
+
+P: Según el artículo 14 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), se sujetan al régimen de autodespacho:
++ Los buques de Estado y de organismos públicos, incluidos los de SASEMAR.
+- Los buques de recreo de pabellón extranjero con tripulación profesional.
+- Los buques autónomos de Estado dedicados a la investigación oceanográfica.
+- Los buques privados destinados a la búsqueda y salvamento marítimo.
+E: El capitán elabora la declaración general y la lista de tripulantes bajo supervisión de la DGMM. El RD 1188/2025 excluye de este artículo a los buques autónomos.
+
+# --- Despacho simplificado ---
+
+P: Según el artículo 15.1 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el despacho simplificado:
++ Lo formalizan los interesados con declaración responsable, sin entregar documentos.
+- Lo otorga la Capitanía Marítima por un año tras examinar la documentación de salida.
+- Lo realiza el capitán cuando no pudo presentar la documentación por causa ajena al buque.
+- Lo autoriza el Distrito Marítimo para buques sin certificados que vayan a realizar pruebas.
+E: Tampoco exime de proporcionar la información que exijan otras Administraciones.
+
+P: Según el artículo 15.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), puede acogerse al despacho simplificado:
++ Un buque que regresa al puerto de partida en veinticuatro horas, aun haciendo escalas.
+- Un buque de bandera española que se dirige a un puerto de otro Estado miembro.
+- Un buque que se ha visto envuelto en un abordaje cuando se dirigía al puerto.
+- Un buque de recreo de tercer país en su primer despacho para arrendamiento.
+E: Letra f) del art. 15.2. El destino a puerto extranjero y el abordaje exigen autorización expresa (art. 7), igual que el primer despacho de un recreo extranjero para chárter (art. 9.1.c).
+
+P: Según el artículo 15.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), NO figura entre los buques que pueden acogerse al despacho simplificado:
++ Un buque mercante de pabellón no comunitario en navegación de cabotaje.
+- Un buque o embarcación de pesca de pabellón español.
+- Un buque histórico de pabellón español con tripulación profesional.
+- Un buque de línea regular con un itinerario fijo y repetitivo.
+E: Los mercantes no comunitarios en cabotaje requieren autorización expresa (art. 7.1.q). Los otros tres figuran en el art. 15.2.
+
+P: Según el artículo 15.3 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), un buque de tercer país que quiera operar en aguas españolas puede acogerse al despacho simplificado:
++ Si al inicio despachó con autorización expresa conforme al artículo 9.
+- Si su Estado de pabellón ha suscrito un convenio bilateral con España.
+- Si navega con tripulación profesional española y tiene seguro de accidentes.
+- Si está clasificado por una organización reconocida por la Unión Europea.
+E: Redacción del RD 1188/2025, que extiende la regla a buques de tercer país independientemente de su actividad.
+
+P: Según el artículo 15.4 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), en el despacho simplificado el buque puede iniciar su actividad:
++ Desde la presentación de la documentación.
+- A las cuarenta y ocho horas de presentarla.
+- Cuando la Capitanía notifique su conformidad.
+- Al día siguiente de inscribirse en el rol.
+E: La documentación se presenta en la Capitanía de su base habitual o del primer puerto español al que arribe.
+
+P: Según el artículo 16 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), en el despacho simplificado de un pesquero, la declaración responsable:
++ Tiene la consideración de declaración general del capitán.
+- Sustituye a la licencia, autorización o permiso de pesca.
+- Se acompaña del certificado de arqueo y del rol del buque.
+- Debe renovarse en cada marea con la lista de tripulantes.
+E: Redacción del RD 1188/2025 para recreo y pesca. El pesquero debe tener a disposición su licencia, autorización o permiso de pesca.
+
+P: Según el artículo 17.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el régimen de despacho simplificado queda sin efecto:
++ Transcurrido un año desde la presentación de la declaración responsable.
+- Cuando el buque haga escala en un puerto distinto de su base habitual.
+- Cuando el buque cambie de patrón dentro de la misma empresa armadora.
+- Transcurridos seis meses sin que el buque haya realizado ninguna salida.
+E: La letra e) la añadió el RD 1188/2025. También decae por no comunicar cambios, por falta de licencia de pesca, por actividades distintas o por incumplir tripulación mínima y certificados.
+
+P: Según el artículo 18.3 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), la Administración marítima deniega el despacho de un buque inmovilizado por:
++ Un órgano judicial, las Fuerzas y Cuerpos de Seguridad u otros órganos administrativos.
+- La sociedad de clasificación, por suspensión de la clase durante una inspección.
+- El armador, para realizar trabajos de mantenimiento en la zona de servicio del puerto.
+- El práctico del puerto, por anomalías detectadas durante la maniobra de atraque.
+E: Incluye los supuestos de medidas restrictivas impuestas por la Unión Europea u otras sanciones internacionales.
+
+# --- Rol de despacho y dotación ---
+
+P: Según el artículo 19 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el rol de despacho y dotación es:
++ El documento de los buques españoles que acredita el viaje y su despacho previo.
+- El registro de entradas y salidas de un puerto que lleva la Autoridad Portuaria.
+- La lista de tripulantes en formulario FAL que exige el Estado rector del puerto.
+- El certificado que fija la tripulación mínima de seguridad del buque.
+E: Los buques llevan a bordo copia actualizada, impresa o electrónica.
+
+P: Según el artículo 19.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el rol de despacho y dotación contiene, entre otros datos:
++ El número de identificación del buque (NIB) y el número OMI.
+- Las tasas portuarias abonadas en el último puerto de escala.
+- Las cartas náuticas y publicaciones de navegación a bordo.
+- La póliza del seguro de responsabilidad civil del armador.
+E: También la fotografía, nombre, matrícula, características, inactividad, datos de la tripulación y del personal ajeno, viaje en curso y observaciones.
+
+P: Según el artículo 20 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), si el buque está en la mar, las modificaciones de la información del rol se comunican:
++ En el plazo máximo de veinticuatro horas.
+- En el plazo máximo de cuarenta y ocho horas.
+- Al llegar al siguiente puerto de escala.
+- En el plazo máximo de setenta y dos horas.
+E: Si está en puerto, antes de la salida a la mar. La comunicación se hace por la sede electrónica del ministerio.
+
+# --- Enrolamiento ---
+
+P: Según el artículo 21.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), al enrolar tripulantes, el armador y el capitán velan porque:
++ Se cumpla la tripulación mínima y haya titulación y certificado médico.
+- Los tripulantes acrediten una póliza de seguro de accidentes contratada a su nombre.
+- La tripulación esté inscrita en el Registro de Consignatarios del puerto de salida.
+- Cada tripulante tenga un contrato de embarque visado por la Capitanía Marítima.
+E: También el documento de identidad del marino y los certificados de suficiencia. El seguro de muerte o accidente se exige a las personas ajenas a la tripulación y al pasaje (art. 26), no a los tripulantes.
+
+P: Según el artículo 21.3 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), antes de enrolarlos, los tripulantes extranjeros deben:
++ Inscribirse en una base de datos de la Dirección General de la Marina Mercante.
+- Obtener un visado de trabajo de la Capitanía Marítima del puerto de embarque.
+- Registrarse en el Registro de Consignatarios a través de la ventanilla única.
+- Superar un examen de idioma español ante el Distrito Marítimo competente.
+E: Apartado añadido por el RD 1188/2025, para acreditar los requisitos del art. 158 del TRLPEMM y del art. 165 de la Ley de Navegación Marítima.
+
+P: Según el artículo 22 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), a efectos de enrolamientos múltiples se entiende por puertos cercanos:
++ Los que están dentro del ámbito de una misma Capitanía Marítima.
+- Los situados a menos de veinte millas náuticas entre sí.
+- Los gestionados por una misma Autoridad Portuaria.
+- Los de una misma comunidad autónoma litoral.
+E: Si los puertos están en Capitanías adyacentes, se resuelve con informe favorable de la otra Capitanía.
+
+P: Según el artículo 22.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), se autoriza directamente el enrolamiento múltiple de tripulantes en embarcaciones que:
++ Presten con carácter exclusivo servicios públicos de carácter no comercial.
+- Se dediquen a la pesca local o de litoral en puertos de la misma Capitanía.
+- Pertenezcan a la misma empresa naviera y naveguen en aguas interiores.
+- Realicen navegaciones de línea regular entre puertos de la misma provincia.
+E: Se autoriza con independencia de los puertos en que naveguen. Los casos de pesca local o navegación interior requieren resolución motivada del jefe de Distrito o del capitán marítimo.
+
+P: Según el artículo 23 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), acredita la formalización del enrolamiento o desenrolamiento:
++ El documento con el sello electrónico del ministerio que obtiene el armador.
+- La firma del capitán en la libreta de navegación marítima del tripulante.
+- El visado del jefe del Distrito Marítimo en el rol de despacho y dotación.
+- La copia del contrato de embarque registrada en la Capitanía Marítima.
+E: La comunicación se efectúa antes de la salida o, en la mar, en veinticuatro horas, por la sede electrónica.
+
+P: Según el artículo 25 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), puede retenerse un buque por riesgo para la seguridad cuando:
++ Un tripulante enrolado no se encuentre a bordo.
+- El buque no haya pagado las tasas de su escala.
+- El capitán no haya firmado el diario de navegación.
+- Un pasajero carezca de documento de identidad.
+E: También cuando un tripulante no cumpla la titulación exigida o carezca de libreta de navegación o documento de identidad del marino en vigor.
+
+P: Según el artículo 25 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), cuando el desembarque de oficio de un tripulante hace que el buque incumpla la tripulación mínima:
++ Se suspende el despacho hasta que se presente una nueva lista de tripulantes.
+- Se anula el despacho y el buque debe solicitar una autorización expresa.
+- Se impone al armador una multa coercitiva diaria hasta completar la dotación.
+- El capitán puede autodespacharse con la tripulación disponible a bordo.
+E: La resolución es recurrible en alzada ante el DGMM en el plazo de un mes.
+
+P: Según el artículo 26 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el embarque de personas ajenas a la tripulación y al pasaje lo autoriza:
++ El capitán, si es compatible con el número máximo de personas de los certificados.
+- La Capitanía Marítima, previa solicitud del armador con cuarenta y ocho horas.
+- El jefe del Distrito Marítimo, a propuesta del consignatario del buque.
+- El armador, mediante comunicación a la Autoridad Portuaria correspondiente.
+E: El capitán se cerciora de que tienen seguro de muerte o accidente y documento de identificación válido.
+
+P: Según el artículo 26.2 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el seguro de las personas ajenas a la tripulación y al pasaje:
++ Puede contratarlo el armador o la entidad de la que dependan esas personas.
+- Debe contratarlo cada persona embarcada antes de presentarse a bordo.
+- Lo contrata la Capitanía Marítima con cargo a la tasa de despacho.
+- Puede sustituirse por una declaración responsable del capitán.
+E: Las indemnizaciones no pueden ser inferiores a las del seguro obligatorio de viajeros. El personal de las Administraciones públicas en ejercicio de sus funciones queda exento (art. 26.7).
+
+# --- Entrada y estancia ---
+
+P: Según el artículo 27 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), la entrada de un buque que se dirige a puerto se entiende autorizada tácitamente:
++ Tras cumplimentar el procedimiento integrado de escala.
+- Cuando el práctico embarca a bordo y comunica la llegada a la Capitanía Marítima.
+- Cuando el consignatario presenta la declaración responsable de despacho de salida.
+- Si la Autoridad Portuaria asigna atraque en las veinticuatro horas siguientes.
+E: También hay autorización tácita en paso inocente lateral y donde exista libertad de navegación, salvo los casos del art. 28.
+
+P: Según el artículo 28 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), requiere autorización expresa de entrada:
++ Un buque que transporte productos de la clase 5.1 a base de nitrato amónico.
+- Un buque de pasaje de línea regular entre puertos de la Unión Europea.
+- Un buque de pesca de otro Estado miembro con licencia comunitaria.
+- Un buque de carga general que ejerza el paso inocente en navegación lateral.
+E: Junto con sustancias radiactivas y explosivos del Código IMDG. Se puede exceptuar si ya existe control del transporte comunicado a instituciones internacionales o de la UE.
+
+P: Según el artículo 28.b) del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), la entrada de un petrolero de casco único puede autorizarse si:
++ Está en dificultades y busca refugio, o va sin carga a un puerto para reparar.
+- Su Estado de pabellón garantiza su seguridad mediante un certificado especial.
+- Ha superado una inspección ampliada en el último puerto comunitario de escala.
+- Transporta menos de cinco mil toneladas de hidrocarburos pesados como carga.
+E: Los define el Reglamento (UE) 530/2012 sobre la introducción acelerada del doble casco.
+
+P: Según el artículo 28 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), tras el Real Decreto 1188/2025 requieren autorización expresa de entrada:
++ Los buques y embarcaciones autónomos extranjeros.
+- Los buques y embarcaciones de recreo extranjeros.
+- Los buques de pasaje de bandera no comunitaria.
+- Los buques de pesca de bandera no comunitaria.
+E: Letra h) del art. 28.
+
+P: Según el artículo 29 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), cuando sea necesaria, la autorización de entrada se solicita con una antelación mínima de:
++ 48 horas a la llegada a los espacios marítimos españoles.
+- 24 horas a la llegada al puerto español de destino.
+- 72 horas a la salida del último puerto extranjero.
+- 12 horas a la entrada en el mar territorial español.
+E: La Capitanía evalúa los riesgos y puede visitar, inspeccionar, condicionar el fondeo, ordenar la entrada en puerto o expulsar al buque.
+
+P: Según el artículo 30 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), la prohibición de entrada en un puerto o en los espacios marítimos españoles la acuerdan, respectivamente:
++ La Autoridad Portuaria y la Administración marítima.
+- La Capitanía Marítima y la Delegación del Gobierno.
+- La Administración marítima y la Armada española.
+- Puertos del Estado y la Dirección General de la Marina Mercante.
+E: Se prohíbe en general la entrada a buques con sanción internacional. Se puede pedir el auxilio de la Armada, la Guardia Civil y Vigilancia Aduanera.
+
+# --- Operaciones fuera de límites ---
+
+P: Según el artículo 31 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), una operación fuera de límites se realiza:
++ En aguas interiores o mar territorial, fuera de la zona de servicio portuaria y sin fondeo.
+- En la zona económica exclusiva, fondeado en una zona designada por la Capitanía Marítima.
+- Dentro de la zona de servicio portuaria, en las aguas de la zona II o exteriores del puerto.
+- En alta mar, entre buques del mismo armador, con autorización del Estado de pabellón.
+E: El buque recibe servicios de otros buques, helicópteros o drones: avituallamiento, piezas, trasbordo de personas, fumigación y toma de muestras.
+
+P: Según el artículo 31 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), es un servicio propio de una operación fuera de límites:
++ El trasbordo de tripulantes y de personas ajenas a la tripulación.
+- La transferencia o el suministro de combustible entre buques.
+- El trasbordo de parte de la carga a otro buque del mismo armador.
+- La reparación mayor de la maquinaria propulsora del buque.
+E: El suministro de combustible, el trasbordo de carga y las reparaciones mayores están excluidos expresamente (art. 32).
+
+P: Según el artículo 33 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), NO pueden realizar operaciones fuera de límites:
++ Los buques objeto de sanción internacional.
+- Los buques de pasaje de bandera extranjera.
+- Los buques con más de veinte años de edad.
+- Los buques que no tengan consignatario fijo.
+E: Tampoco los que transportan radiactivos o mercancías de especial peligrosidad, los que tienen denegado el acceso y los de riesgo potencial según el RD 210/2004.
+
+P: Según el artículo 34 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), en una operación fuera de límites deben llevar sistema de identificación automática (AIS) operativo:
++ Tanto los buques receptores como los que prestan el servicio.
+- Los buques receptores de más de 500 de arqueo bruto.
+- Los buques que prestan el servicio con pasajeros a bordo.
+- El buque receptor, mientras navega hacia la zona autorizada.
+E: Debe estar en funcionamiento en todo momento. Participar sin AIS o no mantenerlo en funcionamiento es infracción grave (art. 55).
+
+P: Según el artículo 35 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), la autorización de una operación fuera de límites la solicita a la Capitanía Marítima:
++ El agente consignatario, al menos cuarenta y ocho horas antes del inicio.
+- El capitán del buque receptor, con veinticuatro horas de antelación.
+- El buque que presta el servicio, una hora antes de la operación.
+- El Centro de Coordinación de Salvamento, con setenta y dos horas.
+E: El consignatario envía con igual antelación el formulario al Centro de Coordinación de Salvamento. Una resolución general de la Capitanía puede prever que se entienda concedida salvo denegación expresa en 48 horas.
+
+P: Según el artículo 37 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el buque receptor comunica al Centro de Coordinación de Salvamento sus previsiones de inicio y fin de la operación fuera de límites:
++ Con al menos una hora de antelación al inicio.
+- Con al menos seis horas de antelación al inicio.
+- Con veinticuatro horas de antelación al inicio.
+- En el momento en que comienza la operación.
+E: El CCS valora tráfico, meteorología y estado de la mar, y puede proponer a la Capitanía prohibir, suspender, aplazar o trasladar la operación.
+
+P: Según el artículo 38 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), se suspende el inicio de una operación fuera de límites:
++ Cuando se desarrolle con visibilidad reducida.
+- Cuando el buque receptor sea de pabellón extranjero.
+- Cuando se realice entre la puesta y la salida del sol.
+- Cuando el viento supere fuerza 4 en la escala Beaufort.
+E: También si hay en la zona un buque sin gobierno o si un buque de la operación deja de emitir AIS o no responde al CCS.
+
+# --- Descargas contaminantes de buques en tránsito ---
+
+P: Según el artículo 40 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), a efectos de las descargas de buques en tránsito, se consideran sustancias contaminantes:
++ Las de los anexos I y II del Convenio MARPOL.
+- Las de los anexos IV y V del Convenio MARPOL.
+- Las de la clase 9 del Código IMDG.
+- Las del anexo VI del Convenio MARPOL.
+E: Hidrocarburos (anexo I) y sustancias nocivas líquidas a granel (anexo II).
+
+P: Según el artículo 41 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), cuando la siguiente escala del buque autor de una descarga sea en un Estado no comunitario, la Administración española:
++ Remite la información al Estado rector de ese puerto y le pide que actúe.
+- Ordena al buque regresar al puerto español más próximo para inspeccionarlo.
+- Lo comunica a la Agencia Europea de Seguridad Marítima para que sancione.
+- Archiva el expediente, porque carece de jurisdicción sobre el buque.
+E: En todo caso se informa también al Estado del pabellón. Si la siguiente escala es en la UE, se coopera en las inspecciones y medidas de policía.
+
+P: Según el artículo 42 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), las medidas de policía por una descarga en la zona económica exclusiva proceden cuando:
++ Hay pruebas concluyentes de un perjuicio considerable, actual o potencial.
+- El buque reconoce la descarga en su diario de registro de hidrocarburos.
+- Lo solicita el Estado del pabellón a través de los cauces diplomáticos.
+- Lo detecta un avión de vigilancia de la Agencia Europea de Seguridad Marítima.
+E: Pueden incluir la detención del buque, conforme a la parte XII, sección 7, de la CNUDM.
+
+# --- Fondeo y navegación ---
+
+P: Según el artículo 43 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), un buque mercante puede fondear en el mar territorial fuera de las zonas portuarias y de fondeo designadas:
++ Por avería, por fuerza mayor o con autorización expresa de la Administración marítima.
+- Cuando espera turno de atraque y lo comunica al Centro de Coordinación de Salvamento.
+- Durante un máximo de veinticuatro horas sin necesidad de autorización ni comunicación.
+- Cuando así lo decida su capitán para realizar operaciones de avituallamiento.
+E: Si fondea por avería o fuerza mayor, el capitán lo notifica de inmediato a la Capitanía y al CCS más próximo.
+
+P: Según el artículo 43.3 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), cuando el fondeo por avería vaya a superar veinticuatro horas, se exige al capitán:
++ Designar consignatario y asegurar la disponibilidad de un remolcador.
+- Desembarcar a la tripulación no necesaria y al pasaje del buque.
+- Constituir una garantía financiera por el importe que fije la Capitanía.
+- Solicitar una nueva autorización de despacho por la sede electrónica.
+E: Y adoptar las medidas precisas para garantizar la seguridad marítima y prevenir la contaminación. Lo mismo si la gravedad de la situación lo justifica.
+
+P: Según el artículo 44 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), los buques tanque sin destino en España que quieran fondear fuera del mar territorial en espera de órdenes comunican la hora estimada de llegada al fondeadero:
++ A las 72, 48, 24, 12 y 6 horas antes de la llegada.
+- A las 96, 72, 48 y 24 horas antes de la llegada.
+- A las 48 y 24 horas antes y a la llegada al fondeadero.
+- A las 24, 12, 6 y 2 horas antes de la llegada.
+E: Necesitan autorización expresa de la Capitanía Marítima correspondiente.
+
+P: Según el artículo 45 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), un buque tanque fondeado con autorización informa al Centro de Coordinación de Salvamento de su posición exacta:
++ Cada cuatro horas.
+- Cada hora.
+- Cada doce horas.
+- Cada guardia.
+E: La registra en el diario de navegación cada hora. Debe contratar un remolcador con medios anticontaminación permanentemente operativo.
+
+P: Según el artículo 46 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), no estorbarán el tránsito en las aguas de servicio de los puertos comerciales:
++ Las embarcaciones de recreo de menos de 20 metros y los artefactos flotantes de recreo.
+- Los buques de pesca de menos de 24 metros y las embarcaciones de servicio portuario.
+- Las embarcaciones de recreo de menos de 12 metros y las motos náuticas de alquiler.
+- Los veleros de cualquier eslora que naveguen sin motor y las embarcaciones de remo.
+E: Estorbar el tránsito en esas aguas es infracción grave castigada con multa de 3.000 a 15.000 euros (art. 49.2.c).
+
+# --- Infracciones y sanciones ---
+
+P: Según el artículo 49 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), realizar operaciones fuera de límites sin autorización constituye:
++ Infracción grave, con multa de hasta 180.000 euros para buques de 45 metros o más.
+- Infracción leve, con multa de hasta 6.000 euros para buques de 45 metros o más.
+- Infracción muy grave, con multa de hasta 1.200.000 euros por buque.
+- Infracción grave, con multa de hasta 60.000 euros para buques de 45 metros o más.
+E: Las letras b) a f), h) y j) del art. 49.1 se sancionan con multas de 2.000-10.000 € (embarcaciones), 10.001-60.000 € (buques hasta 45 m) y 60.001-180.000 € (desde 45 m).
+
+P: Según el artículo 53 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), hacerse a la mar sin el correspondiente despacho con un buque de más de 45 metros se sanciona con multa de:
++ 30.001 a 120.000 euros.
+- 60.001 a 180.000 euros.
+- 15.001 a 60.000 euros.
+- 6.001 a 30.000 euros.
+E: Es infracción grave del art. 307.3.g del TRLPEMM; para buques de hasta 45 m la multa es de 6.001 a 30.000 euros, y para embarcaciones de 2.000 a 6.000 euros.
+
+P: Según el artículo 52 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), hacerse a la mar sin llevar a bordo el rol de despacho y dotación es:
++ Infracción grave, con multa de 500 a 1.000 euros para embarcaciones.
+- Infracción leve, con apercibimiento o multa de hasta 300 euros.
+- Infracción muy grave, con multa de 1.000 a 6.000 euros para embarcaciones.
+- Infracción grave, con multa de 2.000 a 6.000 euros para embarcaciones.
+E: Para buques de hasta 45 m la multa es de 1.001 a 3.000 euros, y desde 45 m, de 3.001 a 10.000 euros.
+
+P: Según el artículo 47 del Reglamento de Ordenación de la Navegación Marítima (RD 186/2023), el cuadro de infracciones del reglamento completa el establecido en:
++ El Texto Refundido de la Ley de Puertos del Estado y de la Marina Mercante.
+- La Ley 14/2014, de Navegación Marítima, en su título preliminar.
+- La Ley 39/2015, del Procedimiento Administrativo Común.
+- El Real Decreto 1772/1994, sobre adecuación de procedimientos.
+E: En concreto, el capítulo I del título IV del libro tercero del TRLPEMM; las sanciones completan el art. 312.
+
+# --- RD 131/2019: consignatarios ---
+
+P: Según el artículo 2 del Real Decreto 131/2019, el consignatario de buques es la persona natural o jurídica que:
++ Por cuenta y en nombre del armador, gestiona el despacho y atenciones al buque en puerto.
+- Por cuenta propia, explota el buque y asume la responsabilidad de su navegación frente a terceros.
+- Por cuenta del cargador, organiza el transporte de la mercancía y emite el conocimiento de embarque.
+- Por cuenta de la Autoridad Portuaria, presta el servicio de amarre y desamarre de los buques en puerto.
+E: Actúa en nombre y representación del armador o naviero en las gestiones materiales y jurídicas necesarias.
+
+P: Según el artículo 1 del Real Decreto 131/2019, sus normas sobre el ejercicio de la actividad del consignatario se aplican:
++ Con independencia de la titularidad estatal o autonómica del puerto.
+- En los puertos de interés general integrados en Puertos del Estado.
+- En los puertos de titularidad autonómica que lo acuerden por convenio.
+- En los puertos con tráfico internacional de mercancías y pasajeros.
+E: El preámbulo aclara que se refiere a las Autoridades Portuarias de puertos estatales y autonómicos.
+
+P: Según el artículo 3 del Real Decreto 131/2019, los buques abanderados en España deben contar con consignatario en un puerto español:
++ Cuando el armador no tenga consignatario dentro de su propia organización.
+- Cuando superen las 500 GT y transporten mercancías peligrosas o pasajeros.
+- Cuando procedan de un puerto extranjero situado fuera de la Unión Europea.
+- Cuando lo exija el pliego de condiciones del servicio de practicaje del puerto.
+E: Se exceptúan de esta obligación las embarcaciones de pesca y de recreo.
+
+P: Según el artículo 3 del Real Decreto 131/2019, quedan exceptuadas de la obligación de consignación de los buques nacionales:
++ Las embarcaciones de pesca y de recreo.
+- Las embarcaciones de recreo y los buques de Estado.
+- Los buques de pasaje y las embarcaciones de pesca.
+- Los remolcadores y las embarcaciones de recreo.
+E: Para los buques extranjeros solo se exceptúan las embarcaciones de recreo (art. 4).
+
+P: Según el artículo 4 del Real Decreto 131/2019, las embarcaciones de recreo extranjeras que llegan a un puerto español:
++ Pueden ser representadas directamente por su propietario o capitán.
+- Deben tener un consignatario inscrito en el Registro de Consignatarios.
+- Deben designar consignatario si superan los veinticuatro metros de eslora.
+- Necesitan un consignatario autorizado por la Autoridad Portuaria del puerto.
+E: Todo buque extranjero debe tener consignatario en los puertos nacionales, salvo estas embarcaciones.
+
+P: Según el artículo 6 del Real Decreto 131/2019, en caso de sustitución del consignatario de un buque, el cambio surte efecto:
++ Desde que el nuevo consignatario comunica su aceptación, tras la renuncia del anterior.
+- Desde que el armador comunica el cambio a la Capitanía Marítima por escrito.
+- Desde que la Autoridad Portuaria autoriza la cesión de la consignación.
+- Desde la inscripción del nuevo consignatario en el Registro de Consignatarios.
+E: El consignatario que cesa lo comunica por la ventanilla única y paga las deudas pendientes con la Capitanía y la Autoridad Portuaria hasta ese momento.
+
+P: Según el artículo 6.2 del Real Decreto 131/2019, el consignatario que deja de ejercer su función debe:
++ Satisfacer las deudas con la Capitanía y la Autoridad Portuaria hasta su comunicación.
+- Mantener sus garantías durante seis meses tras la llegada del nuevo consignatario.
+- Presentar un informe final de la estancia del buque ante la Capitanía Marítima.
+- Obtener la conformidad del armador y del nuevo consignatario ante notario.
+E: Y comunicar el cese a las Autoridades Marítimas y Portuarias por la ventanilla única nacional.
+
+P: Según el artículo 7 del Real Decreto 131/2019, para ejercer su actividad en un puerto el consignatario debe:
++ Cumplir las condiciones de la Autoridad Portuaria y contar con su autorización.
+- Obtener una licencia de la Dirección General de la Marina Mercante.
+- Estar inscrito en el Registro Mercantil de la provincia del puerto.
+- Constituir un aval ante Puertos del Estado por cada buque que atienda.
+E: También debe prestar atención continua al buque y mantener contacto permanente con las Autoridades Marítimas y Portuarias.
+
+P: Según el artículo 8 del Real Decreto 131/2019, el Registro de Consignatarios:
++ Es público y administrativo, accesible en la web del ministerio.
+- Es privado, gestionado por las asociaciones de consignatarios bajo tutela de Puertos del Estado.
+- Lo lleva cada Autoridad Portuaria para los consignatarios autorizados en su puerto.
+- Se integra en el Registro de Buques y Empresas Navieras de la Dirección General.
+E: Su finalidad es facilitar a armadores y navieros el acceso a los servicios de consignación y controlar el cumplimiento de los requisitos.
+
+P: Según el artículo 8.4 del Real Decreto 131/2019, la inscripción en el Registro de Consignatarios la lleva a cabo:
++ La Subdirección General de Seguridad, Contaminación e Inspección Marítima.
+- El Organismo Público Puertos del Estado, a propuesta de la Autoridad Portuaria.
+- La Capitanía Marítima del puerto donde el consignatario tenga su domicilio.
+- La Subdirección General de Normativa Marítima y Cooperación Internacional.
+E: En el plazo de dos meses, con diez días para subsanar; la inscripción se comunica en diez días.
+
+P: Según el artículo 8.4 del Real Decreto 131/2019, la inscripción en el Registro de Consignatarios se practica en el plazo de:
++ Dos meses desde la solicitud.
+- Tres meses desde la solicitud.
+- Un mes desde la solicitud.
+- Seis meses desde la solicitud.
+E: Contra la denegación cabe recurso de alzada ante el Director General de la Marina Mercante.
+
+P: Según el artículo 8.7 del Real Decreto 131/2019, es causa de baja en el Registro de Consignatarios:
++ La pérdida de todas las autorizaciones portuarias para ejercer su función.
+- La pérdida de la autorización en uno de los puertos en que ejerce su función.
+- La falta de actualización anual de los datos de contacto del consignatario.
+- El impago de una tasa portuaria por uno de los buques que tenga consignados.
+E: También el cese de actividad o la inhabilitación acordada por autoridad competente.
+
+P: Según el artículo 10 del Real Decreto 131/2019, en relación con la estadía de los buques en puerto corresponde a los consignatarios:
++ Asegurar el cumplimiento de las reglas de estadía de las Administraciones.
+- Autorizar la permanencia del buque en los atraques asignados por la Autoridad Portuaria.
+- Fijar las tarifas de los servicios portuarios prestados al buque durante su estancia.
+- Inspeccionar el estado de seguridad del buque antes de la salida del puerto.
+E: El art. 9 añade que deben contar con los recursos y medios que prevean los pliegos del servicio comercial de consignación.
+
+P: Según la disposición final tercera del Real Decreto 131/2019, el real decreto entró en vigor:
++ El 1 de julio de 2019.
+- El 1 de enero de 2020.
+- A los veinte días de su publicación.
+- Al día siguiente de su publicación.
+E: Fue aprobado el 8 de marzo de 2019, a propuesta del Ministro de Fomento.
+
+P: Según el preámbulo del Real Decreto 131/2019, que cita el artículo 320 de la Ley de Navegación Marítima, las relaciones continuadas o estables entre el consignatario y el armador se rigen por:
++ El régimen jurídico del contrato de agencia.
+- El régimen del contrato de comisión mercantil.
+- El régimen del contrato de arrendamiento de servicios.
+- El régimen del contrato de mandato civil.
+E: Las consignaciones ocasionales se rigen por la comisión mercantil; en las continuadas cabe pactar la exclusividad.
