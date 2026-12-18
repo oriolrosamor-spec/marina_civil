@@ -1,0 +1,565 @@
+# E089 · Sistema Nacional de Respuesta (RD 1695/2012) y Plan Marítimo Nacional (Orden FOM/1793/2014)
+# Fuentes: Real Decreto 1695/2012 (BOE-A-2013-408) y Orden FOM/1793/2014 (BOE-A-2014-10063), textos consolidados del BOE.
+# Estilo examen: se cita la norma y el artículo en el enunciado y las opciones tienen longitud parecida.
+# Cubre con otro enfoque las oficiales de 2017 (subsistemas), 2018 (áreas vulnerables, 5 millas), 2021 (número de situaciones) y 2024 (informe vinculante de la capitanía). Las de 2020 (RD 394/2007), 2021 (Orden FOM/93/2008) y 2025 (RD 1339/2018) se refieren a normas ajenas a este tema.
+
+# --- RD 1695/2012: articulado y disposiciones ---
+
+P: Según el artículo único del Real Decreto 1695/2012, el Sistema Nacional de Respuesta se aplica a los casos de contaminación marina:
++ Accidental o deliberada, de cualquier origen o naturaleza.
+- Accidental, cuando proceda de buques o plataformas marinas.
+- Deliberada, cuando sea constitutiva de infracción administrativa.
+- Por hidrocarburos, cualquiera que sea la causa que la produzca.
+E: Artículo único; afecte o pueda afectar a las aguas en que España ejerce soberanía, derechos soberanos o jurisdicción o a las costas españolas.
+
+P: Conforme a la disposición adicional primera del Real Decreto 1695/2012, las autoridades de la Administración General del Estado y las entidades privadas obligadas debían disponer de su plan de contingencias antes de:
++ 12 meses desde la entrada en vigor.
+- 6 meses desde la entrada en vigor.
+- 18 meses desde la entrada en vigor.
+- 24 meses desde la entrada en vigor.
+E: DA 1.ª.
+
+P: Según la disposición adicional tercera del Real Decreto 1695/2012, la zona de «mar adentro» a efectos del Sistema Nacional de Respuesta la fija:
++ El Ministro de Fomento.
+- La Dirección General de la Marina Mercante.
+- El Consejo de Ministros.
+- El Ministro de Defensa.
+E: DA 3.ª, conforme al Protocolo de 1992 del Convenio de Responsabilidad Civil de 1969 y previo informe del Ministerio de Agricultura, Alimentación y Medio Ambiente.
+
+P: Conforme a la disposición adicional cuarta del Real Decreto 1695/2012, aprobarán sus planes interiores marítimos según este real decreto las instalaciones que manejan en el ámbito marítimo y portuario:
++ Sustancias a granel nocivas y potencialmente peligrosas distintas de los hidrocarburos.
+- Hidrocarburos a granel en cantidades superiores a las del Real Decreto 253/2004.
+- Mercancías peligrosas en bultos con riesgo de contaminación del medio marino.
+- Sustancias radiactivas y nucleares de cualquier clase y en cualquier cantidad.
+E: DA 4.ª; las de hidrocarburos tenían su plan conforme al RD 253/2004 (DT única).
+
+P: Según la disposición transitoria única del Real Decreto 1695/2012, los planes interiores de contingencias de las instalaciones que manejan hidrocarburos regulados en el Real Decreto 253/2004:
++ Se consideran planes interiores marítimos y siguen vigentes sin modificarse.
+- Quedaron derogados y debieron sustituirse en el plazo de doce meses.
+- Se integraron en los planes territoriales de las comunidades autónomas.
+- Pasaron a formar parte del Plan Marítimo Nacional como anexos técnicos.
+E: DT única.1; para modificaciones que requieran nueva aprobación se aplica el art. 4 del Sistema.
+
+P: Conforme a la disposición transitoria única del Real Decreto 1695/2012, hasta la entrada en vigor del Plan Marítimo Nacional siguió en vigor:
++ El Plan Nacional de Contingencias por Contaminación Marina Accidental.
+- El Plan Nacional de Salvamento Marítimo y Lucha contra la Contaminación.
+- El Plan Estatal de Protección de la Ribera del Mar contra la Contaminación.
+- El Plan Territorial de Contingencias de cada comunidad autónoma litoral.
+E: DT única.3.
+
+# --- Sistema Nacional de Respuesta: objeto, definiciones y subsistemas ---
+
+P: Según el artículo 1 del Sistema Nacional de Respuesta (Real Decreto 1695/2012), sus líneas generales de actuación se definen de acuerdo con los requerimientos, entre otros, de:
++ El Convenio OPRC 90 y su Protocolo OPRC-HNS 2000.
+- El Convenio MARPOL 73/78 y su Protocolo de 1997.
+- El Convenio de Intervención de 1969 y su Protocolo.
+- El Convenio SAR 79 y el Manual IAMSAR de la OMI.
+E: Art. 1.1.a del Sistema.
+
+P: Conforme al artículo 2 del Sistema Nacional de Respuesta, en las instalaciones o terminales el ámbito de aplicación de los planes es el espacio de agua que bordea la instalación con una anchura igual al doble de la eslora del mayor buque que pueda operar, con un radio:
++ No inferior a 100 metros.
+- No inferior a 50 metros.
+- No inferior a 200 metros.
+- No inferior a 500 metros.
+E: Art. 2.f; en las plataformas petrolíferas el radio es de una milla.
+
+P: Según el artículo 2 del Sistema Nacional de Respuesta, en las plataformas petrolíferas el ámbito de aplicación de los planes de contingencias tiene un radio de:
++ Una milla.
+- Dos millas.
+- Media milla.
+- Cinco millas.
+E: Art. 2.f.
+
+P: Conforme al artículo 2 del Sistema Nacional de Respuesta, en los puertos de interés general el ámbito de aplicación de los planes de contingencias queda definido por:
++ La zona I o interior de las aguas portuarias.
+- La zona II o exterior de las aguas portuarias.
+- La zona de servicio terrestre y marítima.
+- El canal de acceso y los fondeaderos.
+E: Art. 2.f; en los puertos autonómicos, la zona interior delimitada por sus diques de abrigo o elemento geográfico equivalente.
+
+P: Según el artículo 2 del Sistema Nacional de Respuesta, una «zona especialmente vulnerable» es la que así se clasifica:
++ En el plan territorial de la comunidad autónoma o en el Plan Estatal de Protección de la Ribera del Mar.
+- En el Plan Marítimo Nacional o en el plan interior marítimo del puerto más próximo.
+- Por la Organización Marítima Internacional como zona marina especialmente sensible.
+- Por el capitán marítimo en el momento de activar el plan interior marítimo.
+E: Art. 2.i.
+
+P: Conforme al artículo 3 del Sistema Nacional de Respuesta, este contempla dos subsistemas:
++ Marítimo y costero.
+- Marítimo y portuario.
+- Estatal y autonómico.
+- Costero y territorial.
+E: Art. 3: sus ámbitos de actuación son las aguas marítimas y la costa.
+
+P: Según el artículo 3 del Sistema Nacional de Respuesta, el subsistema marítimo está integrado por:
++ El Plan Marítimo Nacional y los planes interiores marítimos.
+- El Plan Marítimo Nacional y los planes territoriales.
+- Los planes interiores marítimos y los planes locales.
+- El Plan Estatal de la Ribera del Mar y los planes interiores.
+E: Art. 3.1.
+
+P: Conforme al artículo 3 del Sistema Nacional de Respuesta, forma parte del subsistema costero:
++ El Plan Estatal de Protección de la Ribera del Mar contra la Contaminación.
+- El plan interior marítimo de los puertos de titularidad de una comunidad autónoma.
+- El Plan Marítimo Nacional de respuesta ante la contaminación del medio marino.
+- El plan interior marítimo de las plataformas marinas de explotación de recursos.
+E: Art. 3.2: Plan Estatal, planes territoriales y planes locales.
+
+# --- Elaboración y aprobación de planes ---
+
+P: Según el artículo 4 del Sistema Nacional de Respuesta, el Plan Marítimo Nacional lo elabora y aprueba:
++ El Ministerio de Fomento.
+- El Ministerio del Interior.
+- El Consejo de Ministros.
+- La Comisión Nacional de Protección Civil.
+E: Art. 4.1, con el apoyo técnico del Ministerio de Agricultura, Alimentación y Medio Ambiente.
+
+P: Conforme al artículo 4 del Sistema Nacional de Respuesta, los planes territoriales de las comunidades autónomas litorales son homologados por:
++ La Comisión Nacional de Protección Civil.
+- El Ministerio de Fomento.
+- La Delegación del Gobierno.
+- La Dirección General de la Marina Mercante.
+E: Art. 4.3, según la Ley 2/1985 de Protección Civil.
+
+P: Según el artículo 4 del Sistema Nacional de Respuesta, el plan interior marítimo de una instalación marítima situada mar adentro lo aprueba:
++ La Dirección General de la Marina Mercante.
+- La capitanía marítima de la zona.
+- La comunidad autónoma litoral más próxima.
+- La Delegación del Gobierno en la comunidad.
+E: Art. 4.4; se da conocimiento a los Ministerios de Medio Ambiente, Interior y Defensa y, en su caso, a las comunidades autónomas.
+
+P: Conforme al artículo 4 del Sistema Nacional de Respuesta, en los planes interiores marítimos de los puertos que no son de titularidad estatal, la capitanía marítima:
++ Emite un informe vinculante previo a su aprobación por la comunidad autónoma.
+- Aprueba el plan, previo informe vinculante de la comunidad autónoma.
+- Elabora el plan en colaboración con las autoridades del puerto.
+- Homologa el plan una vez aprobado por la Delegación del Gobierno.
+E: Art. 4.5.
+
+P: Según el artículo 4 del Sistema Nacional de Respuesta, los planes interiores marítimos de las instalaciones situadas en el ámbito portuario de titularidad estatal los aprueba:
++ La capitanía marítima.
+- La autoridad portuaria.
+- La DGMM.
+- La comunidad autónoma.
+E: Art. 4.6, previo informe vinculante de la comunidad autónoma en lo costero y de la autoridad portuaria.
+
+P: Conforme al artículo 4 del Sistema Nacional de Respuesta, el plan interior marítimo de un puerto de titularidad estatal lo elabora:
++ La autoridad portuaria y lo aprueba la DGMM.
+- La capitanía marítima y lo aprueba la DGMM.
+- La autoridad portuaria y lo aprueba la capitanía.
+- Puertos del Estado y lo aprueba el Ministerio.
+E: Art. 4.7, previo informe de la capitanía marítima y de la comunidad autónoma (vinculante en la parte costera).
+
+P: Según el artículo 4 del Sistema Nacional de Respuesta, los planes locales de protección de la ribera del mar los homologa:
++ La comunidad autónoma.
+- La Delegación del Gobierno.
+- La capitanía marítima.
+- La Comisión Nacional de Protección Civil.
+E: Art. 4.8; los elabora y aprueba la Administración local competente.
+
+# --- Contenido y órganos ---
+
+P: Conforme al artículo 5 del Sistema Nacional de Respuesta, el análisis de riesgos de los planes identificará las áreas más vulnerables a proteger mediante:
++ Los mapas de sensibilidad de la zona.
+- Las cartas náuticas oficiales del IHM.
+- Los planos de la zona de servicio.
+- Las fotografías aéreas de SASEMAR.
+E: Art. 5.1.b.
+
+P: Según el artículo 5 del Sistema Nacional de Respuesta, el contenido mínimo de los planes de contingencias se fija de acuerdo con las recomendaciones de:
++ La Organización Marítima Internacional.
+- La Agencia Europea de Seguridad Marítima.
+- El Consejo de Seguridad Nuclear.
+- La Comisión Nacional de Protección Civil.
+E: Art. 5.1, para contar con terminología e indicadores homogéneos.
+
+P: Conforme al artículo 6 del Sistema Nacional de Respuesta, el órgano que activa o desactiva el plan y establece las líneas generales de actuación es:
++ El Director de la Emergencia.
+- El Coordinador de Operaciones.
+- El Comité Técnico Asesor.
+- El Grupo de Apoyo Logístico.
+E: Art. 6.1.a.
+
+P: Según el artículo 6 del Sistema Nacional de Respuesta, el Coordinador de Operaciones:
++ Dirige los grupos de respuesta en la zona, con sujeción a las directrices del director de la emergencia.
+- Activa el plan y mantiene las relaciones institucionales con las administraciones públicas competentes.
+- Asesora al director de la emergencia en materias científicas, técnicas, jurídicas y económicas.
+- Se relaciona con los medios de comunicación y difunde los comunicados de la emergencia.
+E: Art. 6.1.c.
+
+P: Conforme al artículo 6 del Sistema Nacional de Respuesta, la estructura de respuesta de un plan de contingencias:
++ Solo funciona mientras el plan permanece activado.
+- Funciona de forma permanente desde que se aprueba el plan.
+- Se constituye cada año para los ejercicios de simulación.
+- Se mantiene durante los doce meses siguientes al suceso.
+E: Art. 6.2: está limitada en el tiempo.
+
+# --- Fases y situaciones de emergencia (SNR) ---
+
+P: Según el artículo 7 del Sistema Nacional de Respuesta, la fase de emergencia comprende:
++ Cuatro situaciones, de la 0 a la 3.
+- Tres situaciones, numeradas de la 1 a la 3.
+- Cinco situaciones, numeradas de la 0 a la 4.
+- Dos situaciones: la de alerta y la de emergencia.
+E: Art. 7.2.II: situaciones 0, 1, 2 y 3.
+
+P: Conforme al artículo 7 del Sistema Nacional de Respuesta, la fase de alerta implica:
++ La puesta en disposición de actuar de los medios y recursos movilizables.
+- La movilización efectiva de los medios de uno o varios planes del Sistema.
+- La declaración de la emergencia de interés nacional por el Ministro del Interior.
+- La activación automática del Plan Marítimo Nacional por la autoridad marítima.
+E: Art. 7.2.I.
+
+P: Según el artículo 7 del Sistema Nacional de Respuesta, se produce la situación 0 cuando, entre otras circunstancias, la contaminación:
++ Afecta o puede afectar de forma limitada al frente costero de una entidad local.
+- Afecta o puede afectar al tramo de costa de varios municipios limítrofes.
+- Se produce fuera del ámbito de aplicación de los planes interiores marítimos.
+- Afecta o puede afectar a una zona clasificada como especialmente vulnerable.
+E: Art. 7.2.II.a.iii; las demás opciones corresponden a las situaciones 1 y 2.
+
+P: Conforme al artículo 7 del Sistema Nacional de Respuesta, la contaminación que afecta o puede afectar al tramo de costa de varios municipios limítrofes da lugar a la:
++ Situación 1.
+- Situación 0.
+- Situación 2.
+- Situación 3.
+E: Art. 7.2.II.b.iv.
+
+P: Según el artículo 7 del Sistema Nacional de Respuesta, se produce la situación 2 cuando, entre otras circunstancias:
++ La zona afectada o amenazada es especialmente vulnerable.
+- La contaminación afecta a la costa de varias comunidades.
+- La contaminación está dentro del ámbito de un plan interior.
+- La emergencia se declara de interés nacional.
+E: Art. 7.2.II.c.ii; también si los medios de la situación 1 son insuficientes.
+
+P: Conforme al artículo 7 del Sistema Nacional de Respuesta, la contaminación que puede afectar a la costa de varias comunidades autónomas da lugar a la:
++ Situación 3.
+- Situación 2.
+- Situación 1.
+- Fase de alerta.
+E: Art. 7.2.II.d.i.
+
+P: Según el artículo 7 del Sistema Nacional de Respuesta, en la situación 3 la emergencia puede ser declarada de interés nacional, cuando está en peligro la seguridad de personas y bienes, por:
++ El Ministro del Interior.
+- El Ministro de Fomento.
+- El Presidente del Gobierno.
+- El Consejo de Seguridad Nacional.
+E: Art. 7.2.II.d.iv, según la Norma Básica de Protección Civil (RD 407/1992).
+
+P: Conforme al artículo 7 del Sistema Nacional de Respuesta, en la situación 3 se activarán:
++ El Plan Marítimo Nacional y el Plan Estatal de Protección de la Ribera del Mar.
+- El plan interior marítimo y el plan local del municipio afectado.
+- Los planes territoriales de las comunidades afectadas, sin los planes estatales.
+- El Plan Marítimo Nacional, sin el Plan Estatal de Protección de la Ribera.
+E: Art. 7.2.II.d, además de los planes territoriales afectados y, en su caso, los PIM y locales.
+
+# --- Activación, comunicación y coordinación (SNR) ---
+
+P: Según el artículo 8 del Sistema Nacional de Respuesta, la activación de un plan interior marítimo en fase de emergencia implica:
++ La fase de alerta del Plan Marítimo Nacional y del plan territorial.
+- La activación del Plan Marítimo Nacional en situación 1.
+- La fase de emergencia del Plan Estatal de la Ribera del Mar.
+- La declaración de la situación 2 por la capitanía marítima.
+E: Art. 8.1.b.
+
+P: Conforme al artículo 8 del Sistema Nacional de Respuesta, el Plan Marítimo Nacional lo activa:
++ La autoridad marítima.
+- La autoridad portuaria.
+- La comunidad autónoma.
+- La Delegación del Gobierno.
+E: Art. 8.1.c.
+
+P: Según el artículo 8 del Sistema Nacional de Respuesta, la activación de un plan territorial supone:
++ La fase de alerta del Plan Estatal de Protección de la Ribera del Mar.
+- La activación del Plan Marítimo Nacional en la situación 2.
+- La fase de alerta de los planes interiores marítimos de la zona.
+- La movilización de los medios del Plan Estatal en la situación 1.
+E: Art. 8.2.b; la activación de un plan local supone la fase de alerta del plan territorial.
+
+P: Conforme al artículo 8 del Sistema Nacional de Respuesta, el Plan Estatal de Protección de la Ribera del Mar contra la Contaminación lo activa:
++ El Ministerio de Agricultura, Alimentación y Medio Ambiente.
+- El Ministerio de Fomento a través de la DGMM.
+- El Ministerio del Interior a través de Protección Civil.
+- La comunidad autónoma afectada por la contaminación.
+E: Art. 8.2.c; sus medios se movilizan en las situaciones 2 y 3.
+
+P: Según el artículo 9 del Sistema Nacional de Respuesta, cuando la autoridad marítima acuerde la activación del Plan Marítimo Nacional, lo comunicará inmediatamente, entre otros, a:
++ El Departamento de Seguridad Nacional.
+- La Agencia Europea de Seguridad Marítima.
+- El Centro Regional REMPEC de Malta.
+- El Consejo de Seguridad Nuclear.
+E: Art. 9.3: también a Protección Civil, al Ministerio de Medio Ambiente y a la Delegación del Gobierno.
+
+P: Conforme al artículo 11 del Sistema Nacional de Respuesta, cuando la coordinación la asume una autoridad designada por la comunidad autónoma, se incorporará a los órganos rectores un representante de la DGMM, que será normalmente:
++ El capitán marítimo competente por razón del lugar.
+- El jefe del centro de coordinación de SASEMAR.
+- El Subdirector General de Seguridad y Contaminación.
+- El jefe del distrito marítimo más próximo.
+E: Art. 11.3; también un representante de SASEMAR, de la Delegación del Gobierno y de Costas.
+
+P: Según el artículo 12 del Sistema Nacional de Respuesta, cuando se activan planes interiores marítimos junto al Plan Marítimo Nacional, la coordinación corresponde:
++ Al órgano de dirección del Plan Marítimo Nacional.
+- Al director del plan interior marítimo que se haya activado.
+- A la comunidad autónoma en cuyo litoral se produce el suceso.
+- A la Delegación del Gobierno en la comunidad autónoma.
+E: Art. 12.1.
+
+P: Conforme al artículo 12 del Sistema Nacional de Respuesta, en caso de activación conjunta de un plan territorial y del Plan Marítimo Nacional, el órgano de coordinación incluye, además de un representante de la Delegación del Gobierno, del capitán marítimo y del jefe de la demarcación de costas:
++ Tres representantes de la comunidad autónoma.
+- Dos representantes de la comunidad autónoma.
+- Un representante de cada municipio afectado.
+- Un representante de SASEMAR y otro de Puertos.
+E: Art. 12.3.
+
+P: Según el artículo 13 del Sistema Nacional de Respuesta, en la situación 3 la coordinación general corresponde, con carácter general, a:
++ El Ministro de Fomento.
+- El Ministro del Interior.
+- El Presidente del Gobierno.
+- El Ministro de Defensa.
+E: Art. 13.1; al de Agricultura y Medio Ambiente si no hay planes marítimos activados y al de Interior si la emergencia es de interés nacional.
+
+P: Conforme al artículo 14 del Sistema Nacional de Respuesta, en la situación 3 forma parte del Consejo de Dirección:
++ El Almirante Segundo Jefe del Estado Mayor de la Armada.
+- El Presidente del Consejo Superior de Investigaciones Científicas.
+- El Director del Instituto Español de Oceanografía.
+- El Abogado del Estado Jefe del departamento del coordinador.
+E: Art. 14.a; los demás forman parte del Consejo Técnico Asesor (art. 14.b).
+
+# --- Plan Marítimo Nacional: ámbito, riesgos y áreas vulnerables ---
+
+P: Según el artículo 2 de la Orden FOM/1793/2014, el Plan Marítimo Nacional se aplica también a las actuaciones en aguas de Estados limítrofes:
++ Con sujeción a los convenios bilaterales o protocolos de los Estados solicitantes.
+- Cuando la contaminación proceda de un buque de pabellón español.
+- Cuando lo autorice el Consejo de Ministros a propuesta del Ministro de Fomento.
+- Dentro del marco del Acuerdo de Lisboa y del Convenio de Barcelona.
+E: Art. 2.b.
+
+P: Conforme al artículo 5 de la Orden FOM/1793/2014, entre los riesgos en razón de las características técnicas del buque se considera:
++ La edad del buque.
+- El pabellón del buque.
+- La nacionalidad de la tripulación.
+- El nombre del armador.
+E: Art. 5.2.d; también el desplazamiento, la propulsión, la estructura, la carga y las averías.
+
+P: Según el artículo 6 de la Orden FOM/1793/2014, con carácter general, la evaluación de los riesgos en situaciones de emergencia de grado 1 corresponde a:
++ El capitán marítimo competente por razón del área.
+- El Director General de la Marina Mercante.
+- El jefe del centro de coordinación de SASEMAR.
+- La autoridad portuaria del puerto más próximo.
+E: Art. 6.1; en situaciones 2 o 3 corresponde al Director General de la Marina Mercante.
+
+P: Conforme al artículo 6 de la Orden FOM/1793/2014, en la contaminación por sustancias nucleares, radiológicas, bacteriológicas o químicas en aguas españolas, la evaluación de los riesgos corresponde a:
++ El Director General de la Marina Mercante, con la colaboración del Consejo de Seguridad Nuclear.
+- El capitán marítimo de la zona, previo informe preceptivo del Consejo de Seguridad Nuclear.
+- El Consejo de Seguridad Nuclear, con la colaboración de la capitanía marítima de la zona.
+- El Ministro del Interior, a través de la Dirección General de Protección Civil y Emergencias.
+E: Art. 6.2.
+
+P: Según el artículo 7 de la Orden FOM/1793/2014, son áreas vulnerables los dispositivos de separación del tráfico y las aguas adyacentes hasta una distancia, contada desde los bordes exteriores de las vías de circulación, de:
++ Seis millas náuticas.
+- Cinco millas náuticas.
+- Diez millas náuticas.
+- Tres millas náuticas.
+E: Art. 7.a.
+
+P: Conforme al artículo 7 de la Orden FOM/1793/2014, en los puertos autonómicos sin zona II, la extensión del área vulnerable adyacente a sus accesos se cuenta desde:
++ La bocana del puerto.
+- La línea de costa.
+- El dique de abrigo.
+- La línea de base recta.
+E: Art. 7.b; en los puertos de interés general se cuentan cinco millas desde el límite exterior de la zona II.
+
+P: Según el artículo 7 de la Orden FOM/1793/2014, son áreas vulnerables las aguas adyacentes a los parques eólicos en un círculo, contado desde el punto central del parque, de:
++ Cinco millas náuticas.
+- Dos millas náuticas.
+- Una milla náutica.
+- Quince millas náuticas.
+E: Art. 7.c; la regla se aplica también a las instalaciones de exploración o explotación de recursos del subsuelo marino.
+
+P: Conforme al artículo 8 de la Orden FOM/1793/2014, los mapas de sensibilidad:
++ Los elabora el Ministerio de Fomento y hay copia de libre consulta en cada capitanía.
+- Los elabora cada comunidad autónoma y los publica la Delegación del Gobierno.
+- Los elabora SASEMAR y los consultan las autoridades del Plan.
+- Los elabora la autoridad portuaria y se incorporan al plan interior marítimo.
+E: Art. 8.2 y 8.3; debían publicarse en un año (DF 1.ª).
+
+# --- Plan Marítimo Nacional: situaciones y activación ---
+
+P: Según el artículo 11 de la Orden FOM/1793/2014, la contaminación por hidrocarburos procedentes del combustible o de la carga de los buques da lugar en todo caso a:
++ La declaración de la situación 2 y la activación del Plan Marítimo Nacional.
+- La declaración de la situación 1 y la activación del plan interior marítimo.
+- La declaración de la situación 3 y la activación del Plan Estatal de la Ribera.
+- La fase de alerta del Plan Marítimo Nacional y del plan territorial afectado.
+E: Art. 11.3, por remisión al art. 5.1.a y b (también la nuclear, bacteriológica, química o radiactiva).
+
+P: Conforme al artículo 11 de la Orden FOM/1793/2014, en la situación 1 se activará, además del plan interior marítimo, el Plan Marítimo Nacional:
++ Cuando el origen de la contaminación se encuentre en las aguas marítimas.
+- Cuando lo solicite el órgano de dirección del plan territorial activado.
+- Cuando la contaminación afecte a la costa de varias comunidades autónomas.
+- Cuando el Ministro del Interior declare la emergencia de interés nacional.
+E: Art. 11.2.
+
+P: Según el artículo 14 de la Orden FOM/1793/2014, deberá existir una copia del Plan Marítimo Nacional y de los planes interiores marítimos:
++ En la DGMM y en cada capitanía marítima.
+- En cada autoridad portuaria y en SASEMAR.
+- En la Delegación del Gobierno y en Costas.
+- En cada centro de coordinación de salvamento.
+E: Art. 14.
+
+# --- Plan Marítimo Nacional: notificación ---
+
+P: Conforme al artículo 15 de la Orden FOM/1793/2014, todo capitán, patrón o persona a cargo del gobierno de un buque que tenga conocimiento de un suceso de contaminación debe notificarlo a:
++ El CCS-LCC.
+- La autoridad portuaria.
+- La Delegación del Gobierno.
+- La Guardia Civil.
+E: Art. 15.1.c; también los comandantes o pilotos de aeronaves (art. 15.1.d).
+
+P: Según el artículo 16 de la Orden FOM/1793/2014, cuando se active el plan interior marítimo de un puerto, la autoridad competente del puerto comunicará al CCS-LCC las circunstancias de la activación:
++ Por vía telefónica o por radiocomunicación y por escrito.
+- Por correo electrónico en las veinticuatro horas siguientes.
+- Mediante el mensaje «ALERT POLLUTION» de la EMSA.
+- Por escrito, una vez finalizadas las operaciones de respuesta.
+E: Art. 16.1: hora, origen y causa, naturaleza del contaminante, extensión y efectos previsibles.
+
+P: Conforme al artículo 18 de la Orden FOM/1793/2014, el capitán de un buque que observe un suceso de contaminación en la mar lo notificará inicialmente:
++ Por medios radioeléctricos y después con el POLREP de la OMI.
+- Por escrito mediante el modelo del anexo de la orden.
+- Mediante el formulario de notificación previa de desechos.
+- A través de la ventanilla única nacional, por medios electrónicos.
+E: Art. 18.
+
+P: Según el artículo 19 de la Orden FOM/1793/2014, el CCS-LCC cumplimenta el modelo de información inicial del anexo y lo remite urgentemente a:
++ El Centro Nacional de Coordinación de Salvamento.
+- La Dirección General de Protección Civil y Emergencias.
+- El Departamento de Seguridad Nacional de Presidencia.
+- La Agencia Europea de Seguridad Marítima (EMSA) en Lisboa.
+E: Art. 19.2.
+
+P: Conforme al artículo 19 de la Orden FOM/1793/2014, si el suceso se produce en el Mediterráneo y el director de la emergencia lo considera necesario, además del mensaje «ALERT POLLUTION» a la EMSA, se informará a:
++ El REMPEC de Naciones Unidas en Malta.
+- El MRCC de Roma y el CROSS de La Garde en Toulon.
+- La Comisión de Helsinki, con sede en Finlandia.
+- La Secretaría del Convenio OSPAR en Londres.
+E: Art. 19.5.b.
+
+# --- Plan Marítimo Nacional: dirección y estructuras ---
+
+P: Según el artículo 20 de la Orden FOM/1793/2014, en la situación 0 la activación de los planes y la dirección de la emergencia corresponden a:
++ Las autoridades portuarias o las empresas a cargo.
+- Los capitanes marítimos de la zona marítima afectada.
+- El Director General de la Marina Mercante.
+- El director adjunto de operaciones de SASEMAR.
+E: Art. 20.1.a.
+
+P: Conforme al artículo 20 de la Orden FOM/1793/2014, en la situación de emergencia 2 la dirección corresponde a:
++ El DGMM o, por delegación, vacante o ausencia, el Subdirector General de Seguridad, Contaminación e Inspección Marítima.
+- El capitán marítimo competente o, por delegación, el coordinador de seguridad marítima de la capitanía.
+- El Ministro de Fomento o, cuando no hay planes marítimos activados, el de Agricultura y Medio Ambiente.
+- El director de SASEMAR o, por delegación, vacante o ausencia, el director adjunto de operaciones.
+E: Art. 20.1.c.
+
+P: Según el artículo 22 de la Orden FOM/1793/2014, en situaciones de emergencia de grado 1, el coordinador de operaciones es:
++ El jefe del CCS.
+- El capitán marítimo.
+- El jefe de puerto.
+- El práctico mayor.
+E: Art. 22.1, bajo la dirección del capitán marítimo.
+
+P: Conforme al artículo 22 de la Orden FOM/1793/2014, en situaciones de grado 1 el grupo de apoyo logístico lo asume:
++ El jefe de asuntos generales de la capitanía marítima.
+- El Subdirector General de Coordinación y Gestión de la DGMM.
+- El Director Adjunto de Administración y Recursos de SASEMAR.
+- El jefe de la demarcación de costas de la provincia afectada.
+E: Art. 22.4; los otros dos primeros cargos integran el grupo de apoyo logístico en la situación 2 (art. 23.4).
+
+P: Según el artículo 23 de la Orden FOM/1793/2014, en la situación de emergencia 2 el coordinador de operaciones es:
++ El director adjunto de operaciones de SASEMAR.
+- El jefe del centro de coordinación de salvamento.
+- El capitán marítimo de la zona afectada.
+- El Subdirector General de Seguridad Marítima.
+E: Art. 23.1; en la situación 3, el director de operaciones es también el director adjunto de operaciones de SASEMAR (art. 24.1).
+
+P: Conforme al artículo 23 de la Orden FOM/1793/2014, en la situación 2 el comité técnico asesor incorporará en todo caso, si la contaminación es de carácter nuclear o radiactivo:
++ Al Director Técnico de Protección Radiológica.
+- Al presidente del Consejo de Seguridad Nuclear.
+- Al jefe de la Unidad Militar de Emergencias.
+- Al Director del Instituto Español de Oceanografía.
+E: Art. 23.2.g.
+
+P: Según el artículo 24 de la Orden FOM/1793/2014, en la situación de emergencia 3 forma parte del consejo técnico asesor:
++ Un representante del Instituto Hidrográfico de la Marina.
+- El Director General de Política de Defensa del Ministerio.
+- El segundo Jefe del Estado Mayor de la Armada del Ministerio de Defensa.
+- El Director General de Protección Civil y de Emergencias.
+E: Art. 24.3.j; los demás son miembros del consejo de dirección (art. 24.2).
+
+# --- Plan Marítimo Nacional: actuación, fin, medios y revisión ---
+
+P: Conforme al artículo 25 de la Orden FOM/1793/2014, la activación de los medios materiales y humanos adscritos al plan se realizará:
++ De forma escalonada, empezando por los medios más próximos geográficamente.
+- De una sola vez, con todos los medios de SASEMAR disponibles en el territorio.
+- Por orden de antigüedad de los convenios de colaboración suscritos con SASEMAR.
+- Según el orden que fije la autoridad portuaria del puerto más próximo al suceso.
+E: Art. 25.4.
+
+P: Según el artículo 25 de la Orden FOM/1793/2014, la incorporación de medios privados ajenos y la solicitud de ayuda internacional las decide:
++ El director de la emergencia.
+- El coordinador de operaciones.
+- El consejo técnico asesor.
+- El Ministro de Asuntos Exteriores.
+E: Art. 25.5; si solo está activada la situación 1, la ayuda exterior se tramita a través de la DGMM.
+
+P: Conforme al artículo 25 de la Orden FOM/1793/2014, las modificaciones del plan operativo que afecten exclusivamente a aspectos técnicos de las operaciones en curso las adopta:
++ El coordinador de las operaciones, que las comunicará después al director de la emergencia.
+- El director de la emergencia, previo informe del consejo técnico asesor y del consejo económico.
+- El consejo de dirección, a propuesta del coordinador general y oídos los directores de los planes.
+- El jefe del grupo de respuesta afectado, con el visto bueno del capitán marítimo de la zona.
+E: Art. 25.6.a; las que afectan a prioridades o al traslado de efectivos las adopta el director (art. 25.6.b).
+
+P: Según el artículo 25 de la Orden FOM/1793/2014, el acceso directo de los medios de comunicación a las zonas de operaciones marítimas requiere:
++ La autorización expresa del director de la emergencia.
+- La acreditación previa ante el gabinete de prensa del Ministerio.
+- El permiso del capitán marítimo y del jefe del centro de coordinación.
+- La comunicación previa a la Delegación del Gobierno de la comunidad.
+E: Art. 25.11.
+
+P: Conforme al artículo 27 de la Orden FOM/1793/2014, cuando solo está activado el Plan Marítimo Nacional o este junto con un plan interior marítimo coordinado, el fin de la emergencia lo decreta:
++ El director de la emergencia, con los informes del consejo técnico asesor y oído el consejo de dirección.
+- El coordinador de operaciones, una vez recuperado el producto derramado y limpiadas las aguas.
+- El órgano coordinador del Plan Marítimo Nacional y del plan territorial de la comunidad afectada.
+- El Ministro de Fomento, a propuesta de la Comisión de Seguimiento del Plan Marítimo Nacional.
+E: Art. 27.1; si también hay un plan costero activado, lo decreta el órgano coordinador de ambos (art. 27.2).
+
+P: Según el artículo 28 de la Orden FOM/1793/2014, la base de datos del inventario de medios se actualizará con cada alta o baja de un medio en un plazo no superior a:
++ 15 días.
+- 30 días.
+- 10 días.
+- 48 horas.
+E: Art. 28.3; además, se revisa cada seis meses (art. 28.5).
+
+P: Conforme al artículo 28 de la Orden FOM/1793/2014, SASEMAR notificará a la DGMM cualquier modificación del inventario de los medios adscritos a SASEMAR:
++ Semestralmente.
+- Trimestralmente.
+- Mensualmente.
+- Anualmente.
+E: Art. 28.1; los inventarios de los medios de terceros con convenio se actualizan anualmente.
+
+P: Según el artículo 31 de la Orden FOM/1793/2014, el Plan Marítimo Nacional será objeto de revisión, con independencia de que dé lugar o no a modificaciones:
++ Cada tres años.
+- Cada cinco años.
+- Cada dos años.
+- Cada cuatro años.
+E: Art. 31.2.
+
+P: Conforme al artículo 32 de la Orden FOM/1793/2014, la Comisión de Seguimiento del Plan Marítimo Nacional:
++ La preside el DGMM y tiene dos vocales de la DGMM y dos de SASEMAR.
+- La preside el director de SASEMAR y tiene tres vocales de la DGMM.
+- La preside el Ministro de Fomento y tiene un vocal por comunidad.
+- La preside el capitán marítimo y tiene dos vocales de Costas.
+E: Art. 32.2; se reúne al menos dos veces al año y elabora un informe-memoria anual.
+
+P: Según la disposición adicional única de la Orden FOM/1793/2014, el Director General de la Marina Mercante está facultado, entre otras cosas, para:
++ Publicar el POLREP debidamente aprobado y vigente en cada momento.
+- Modificar las situaciones de emergencia definidas en el Plan Marítimo.
+- Aprobar los planes territoriales de las comunidades autónomas litorales.
+- Declarar la emergencia de interés nacional en la situación 3.
+E: DA única.

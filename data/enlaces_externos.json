@@ -569,5 +569,9 @@
   {"titulo": "Corrección de errores del Real Decreto 128/2022", "boe": "BOE-A-2022-2622", "alcance": "Modelos del anexo III (recibo de entrega y recibo complementario)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-2622"},
   {"titulo": "Directiva (UE) 2019/883, de instalaciones portuarias receptoras", "boe": "DOUE-L-2019-81000", "alcance": "Directiva que incorpora el RD 128/2022", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2019-81000"},
   {"titulo": "Texto refundido de la Ley de Puertos del Estado y de la Marina Mercante (RDL 2/2011)", "boe": "BOE-A-2011-16467", "alcance": "Arts. 63 (recepción de desechos y residuos) y 132 (servicio portuario y tarifa fija)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467#a132"}
+ ],
+ "E089": [
+  {"titulo": "Real Decreto 1695/2012, Sistema Nacional de Respuesta ante la contaminación marina", "boe": "BOE-A-2013-408", "alcance": "Texto consolidado: subsistemas, planes, situaciones 0 a 3 y coordinación", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-408"},
+  {"titulo": "Orden FOM/1793/2014, Plan Marítimo Nacional de respuesta ante la contaminación del medio marino", "boe": "BOE-A-2014-10063", "alcance": "Texto consolidado: áreas vulnerables, notificación, dirección y Comisión de Seguimiento", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10063"}
  ]
 }
