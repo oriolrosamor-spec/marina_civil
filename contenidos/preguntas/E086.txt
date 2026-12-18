@@ -1,0 +1,543 @@
+# E086 · Convenio BWM 2004 y Código BWMS; Convenio AFS 2001
+# Fuentes: Convenio BWM (BOE-A-2016-10960) y enmiendas MEPC.296(72), MEPC.297(72), MEPC.299(72) (BOE-A-2020-11689 a 11691), MEPC.325(75) (BOE-A-2023-6186) y MEPC.369(80) (BOE-A-2024-27080); Código BWMS, MEPC.300(72) (BOE-A-2020-11692 e índice de resoluciones de la OMI); Convenio AFS (BOE-A-2007-19242) y MEPC.331(76) (BOE-A-2023-6187).
+# Estilo examen: se cita la norma y el artículo o la regla en el enunciado y las opciones tienen longitud parecida.
+# Cubre con otro enfoque las oficiales de 2017 (cambio de lastre, regla B-4), 2018 (aplicación y plan), 2020 (refrendo del certificado BWM), 2021 (inspección pormenorizada), 2022 (Declaración AFS), 2024 (reconocimiento al cambiar el sistema AFS) y 2026 (ámbito del AFS).
+
+# --- Convenio BWM: articulado ---
+
+P: Según el artículo 1 del Convenio BWM 2004, el agua de lastre es el agua, con las materias en suspensión que contenga, cargada a bordo de un buque para controlar:
++ El asiento, la escora, el calado, la estabilidad y los esfuerzos.
+- El francobordo, la flotabilidad y la estanqueidad del casco.
+- La velocidad, el gobierno y el consumo de combustible.
+- La temperatura y la salinidad de los tanques de carga.
+E: Art. 1.2 del Convenio BWM: agua, con las materias en suspensión que contenga, cargada a bordo de un buque para controlar el asiento, la escora, el calado, la estabilidad y los esfuerzos del buque.
+
+P: Según el artículo 1 del Convenio BWM 2004, la gestión del agua de lastre comprende procedimientos:
++ Mecánicos, físicos, químicos o biológicos.
+- Físicos o químicos aprobados por la OMI.
+- De cambio del agua de lastre en alta mar.
+- Biológicos certificados por el Estado ribereño.
+E: Art. 1.3: procedimientos mecánicos, físicos, químicos o biológicos, solos o combinados, para extraer o neutralizar los organismos acuáticos perjudiciales y agentes patógenos, o evitar su toma o descarga.
+
+P: Según el artículo 1 del Convenio BWM 2004, los sedimentos son:
++ Las materias que se depositan en el buque procedentes del agua de lastre.
+- Los residuos de la carga que quedan en las bodegas tras la descarga.
+- Los lodos que se generan al tratar el agua de las sentinas de máquinas.
+- Las incrustaciones biológicas adheridas a la obra viva del casco.
+E: Art. 1.11: «sedimentos», las materias que se depositen en el buque procedentes del agua de lastre.
+
+P: Según el artículo 1 del Convenio BWM 2004, respecto de una unidad flotante de producción, almacenamiento y descarga (FPAD) que explota el lecho marino de la plataforma de un Estado ribereño, la Administración es:
++ El Gobierno del Estado ribereño.
+- El Gobierno del Estado de su pabellón.
+- La Organización Marítima Internacional.
+- El Estado del puerto de su base logística.
+E: Art. 1.1: respecto de las plataformas flotantes dedicadas a la exploración y explotación del lecho marino, incluidas las UFA y las unidades FPAD, la Administración es el Gobierno del Estado ribereño.
+
+P: Según el artículo 3 del Convenio BWM 2004, el Convenio NO se aplica:
++ Al agua de lastre permanente en tanques precintados que no se descarga.
+- A los buques que operen bajo la autoridad de una Parte sin su pabellón.
+- A las plataformas flotantes, las UFA y las unidades FPAD de una Parte.
+- A los buques de Estados no Partes que entren en puertos de una Parte.
+E: Art. 3.2.f): no se aplica al agua de lastre permanente en tanques precintados que no se descarga. A los buques de Estados no Partes se les aplica lo necesario para que no reciban trato más favorable (art. 3.3).
+
+P: Según el artículo 3 del Convenio BWM 2004, a los buques de una Parte que operan únicamente en aguas bajo la jurisdicción de esa Parte, el Convenio:
++ No se aplica, salvo que la Parte determine que su descarga dañaría el medio ambiente.
+- Se aplica con independencia de la capacidad de agua de lastre que tengan.
+- Se aplica si su arqueo bruto es igual o superior a 400 y llevan pasajeros.
+- No se aplica, salvo que lo solicite el Estado adyacente ante la Organización.
+E: Art. 3.2.b): no se aplica a los buques de una Parte que operen únicamente en aguas bajo su jurisdicción, salvo que esa Parte determine que la descarga de su agua de lastre dañaría o deterioraría el medio ambiente, la salud, los bienes o los recursos.
+
+P: Según el artículo 3 del Convenio BWM 2004, respecto de los buques de Estados que no son Partes, las Partes aplicarán las prescripciones del Convenio:
++ Según sea necesario para que no reciban un trato más favorable.
+- Cuando lo solicite el Estado del pabellón de esos buques.
+- Si el buque descarga agua de lastre en sus aguas.
+- Previa autorización expresa del Comité de Protección del Medio Marino.
+E: Art. 3.3: las Partes aplicarán las prescripciones del Convenio según sea necesario para garantizar que no se dé un trato más favorable a tales buques.
+
+P: Según el artículo 5 del Convenio BWM 2004, cada Parte garantizará instalaciones adecuadas para la recepción de sedimentos en los puertos y terminales designados en los que se efectúen:
++ Trabajos de reparación o limpieza de tanques de lastre.
+- Operaciones de carga o descarga de graneles líquidos.
+- Escalas de buques procedentes de puertos extranjeros.
+- Cambios de agua de lastre de buques de pasaje.
+E: Art. 5.1: en los puertos y terminales designados en los que se efectúen trabajos de reparación o de limpieza de tanques de lastre, funcionando sin demoras innecesarias.
+
+P: Según el artículo 8 del Convenio BWM 2004, si una Administración a la que se ha notificado una infracción no ha tomado ninguna medida, informará de ello a la Parte notificante en el plazo de:
++ Un año.
+- Seis meses.
+- Dos años.
+- Tres meses.
+E: Art. 8.1: si la Administración no ha tomado ninguna medida en el plazo de un año, informará al respecto a la Parte que le haya notificado la presunta infracción.
+
+P: Según el artículo 9 del Convenio BWM 2004, salvo que proceda una inspección pormenorizada, la inspección de un buque en un puerto de otra Parte se limita a verificar el Certificado, inspeccionar el Libro registro del agua de lastre y/o:
++ Realizar un muestreo del agua de lastre.
+- Comprobar el plan de protección del buque.
+- Revisar el sistema de gestión de la seguridad.
+- Inspeccionar los tanques de lastre por dentro.
+E: Art. 9.1: verificar que existe a bordo un Certificado válido, inspeccionar el Libro registro y/o realizar un muestreo del agua de lastre según las directrices de la OMI; el tiempo de análisis no justificará retrasos innecesarios.
+
+P: Según el artículo 9 del Convenio BWM 2004, podrá efectuarse una inspección pormenorizada si existen motivos fundados para pensar que:
++ El buque o el equipo no se corresponden con el Certificado.
+- El Certificado internacional de gestión del agua de lastre caduca en dos meses.
+- El buque procede de un puerto de un Estado que no es Parte en el Convenio.
+- El buque ha cambiado el agua de lastre a menos de 200 millas de la costa.
+E: Art. 9.2: cuando no hay Certificado válido o hay motivos fundados de que el estado del buque o del equipo no corresponde con el Certificado, o de que el capitán o la tripulación no conocen o no han implantado los procedimientos fundamentales.
+
+P: Según el artículo 10 del Convenio BWM 2004, la Parte en cuyo puerto está el buque que ha infringido el Convenio puede permitirle salir para:
++ Descargar el lastre o ir al astillero más próximo.
+- Completar su carga y continuar el viaje programado.
+- Regresar al puerto del Estado de su pabellón.
+- Esperar fuera de puerto la llegada de un inspector.
+E: Art. 10.2: puede conceder permiso para salir con el fin de descargar agua de lastre o de dirigirse al astillero de reparaciones o a la instalación de recepción más próximos, si ello no representa un riesgo.
+
+P: Según el artículo 12 del Convenio BWM 2004, el buque que haya sufrido una detención o demora innecesaria a causa de las medidas de control tendrá derecho a:
++ Una indemnización por todo daño o perjuicio sufrido.
+- Una exención de inspecciones durante el año siguiente.
+- La renovación gratuita de su Certificado internacional.
+- Un trato preferente en el siguiente puerto de escala.
+E: Art. 12.2: cuando un buque haya sufrido una detención o demora innecesaria a causa de las medidas adoptadas conforme a los arts. 7.2, 8, 9 o 10, tendrá derecho a una indemnización por todo daño o perjuicio.
+
+P: Según el instrumento de ratificación publicado en el BOE, el Convenio BWM 2004 entró en vigor de forma general y para España el:
++ 8 de septiembre de 2017.
+- 13 de octubre de 2019.
+- 17 de septiembre de 2008.
+- 1 de enero de 2016.
+E: BOE-A-2016-10960: el Convenio entró en vigor de forma general y para España el 8 de septiembre de 2017, conforme a su art. 18.1. El 13-10-2019 entraron en vigor las enmiendas MEPC.296(72) a MEPC.299(72).
+
+P: Según el artículo 18 del Convenio BWM 2004, el Convenio entraría en vigor doce meses después de que lo ratificasen al menos:
++ 30 Estados con no menos del 35 % del tonelaje mundial.
+- 25 Estados con no menos del 25 % del tonelaje mundial.
+- 15 Estados con no menos del 50 % del tonelaje mundial.
+- 35 Estados con no menos del 30 % del tonelaje mundial.
+E: Art. 18.1 del Convenio BWM: treinta Estados cuyas flotas combinadas representen no menos del 35 % del tonelaje bruto mundial. El Convenio AFS exigía 25 Estados y el 25 %.
+
+# --- Convenio BWM: sección A ---
+
+P: Según la regla A-1 del anexo del Convenio BWM 2004, se considera transformación importante la que modifica la capacidad de transporte de agua de lastre en un porcentaje igual o superior al:
++ 15 %.
+- 10 %.
+- 25 %.
+- 5 %.
+E: Regla A-1.5.1: transformación que modifica su capacidad de transporte de agua de lastre en un 15 % o más. También el cambio de tipo de buque o la que prolongue su vida 10 años o más.
+
+P: Según la regla A-3 del anexo del Convenio BWM 2004, la regla B-3 NO se aplica a:
++ La toma y posterior descarga en alta mar de la misma agua de lastre.
+- La descarga de agua de lastre en un puerto distinto del de la toma.
+- La descarga por avería causada de forma temeraria por el oficial.
+- La toma de agua de lastre en zonas con floraciones de algas tóxicas.
+E: Regla A-3.4: no se aplica a la toma y posterior descarga en alta mar de la misma agua de lastre y sedimentos. La descarga accidental por avería no está exceptuada si fue intencionada o temeraria (A-3.2.2).
+
+P: Según la regla A-4 del anexo del Convenio BWM 2004, las exenciones que una Parte conceda en aguas bajo su jurisdicción serán efectivas por un periodo:
++ No superior a cinco años, con un examen intermedio.
+- No superior a dos años, sin posibilidad de renovación.
+- Indefinido, mientras el buque mantenga la misma ruta.
+- No superior a un año, prorrogable por la Organización.
+E: Regla A-4.1.2: efectivas por un periodo no superior a cinco años, a reserva de un examen intermedio. Se conceden para viajes entre puertos o lugares específicos y se anotan en el Libro registro.
+
+P: Según la regla A-4 del anexo del Convenio BWM 2004, las exenciones concedidas por una Parte no serán efectivas hasta que:
++ Se comuniquen a la Organización y se informe a las Partes.
+- Las apruebe el Comité de Protección del Medio Marino.
+- Las acepten todos los Estados adyacentes a la Parte.
+- Se anoten en el Certificado internacional del buque.
+E: Regla A-4.2: no serán efectivas hasta después de haberlas comunicado a la Organización y haberse distribuido la información pertinente a las Partes.
+
+P: Según la regla A-5 del anexo del Convenio BWM 2004, el cumplimiento equivalente lo determina la Administración para las embarcaciones de recreo o de búsqueda y salvamento de eslora total inferior a 50 m y con una capacidad máxima de agua de lastre de:
++ Ocho metros cúbicos.
+- Cincuenta metros cúbicos.
+- Quince metros cúbicos.
+- Veinte metros cúbicos.
+E: Regla A-5: embarcaciones de recreo o de búsqueda y salvamento de eslora total inferior a 50 m y capacidad máxima de lastre de 8 m³; la Administración determina el cumplimiento equivalente según las directrices de la OMI.
+
+# --- Convenio BWM: sección B ---
+
+P: Según la regla B-1 del anexo del Convenio BWM 2004, el plan de gestión del agua de lastre:
++ Lo aprueba la Administración y es específico de cada buque.
+- Lo aprueba el Estado rector del puerto en la primera escala.
+- Es un modelo común para todos los buques de la Compañía.
+- Lo elabora y aprueba el capitán bajo su responsabilidad.
+E: Regla B-1: cada buque llevará y aplicará un plan aprobado por la Administración, teniendo en cuenta las directrices de la OMI; será específico de cada buque.
+
+P: Según la regla B-1 del anexo del Convenio BWM 2004, si el plan de gestión del agua de lastre está redactado en un idioma de trabajo distinto del español, el francés o el inglés:
++ Incluirá una traducción a uno de esos tres idiomas.
+- Deberá redactarse de nuevo íntegramente en inglés.
+- Lo traducirá el Estado rector del puerto si lo pide.
+- No podrá ser aprobado por la Administración.
+E: Regla B-1.7: estará redactado en el idioma de trabajo del buque; si no es el español, el francés ni el inglés, se incluirá una traducción a uno de esos idiomas.
+
+P: Según la regla B-1 del anexo del Convenio BWM 2004, entre otros contenidos, el plan de gestión del agua de lastre indicará los procedimientos para la evacuación de los sedimentos:
++ En el mar y en tierra.
+- En instalaciones de recepción.
+- En zonas designadas por la OMI.
+- En alta mar a más de 200 millas.
+E: Regla B-1.3: indicará de forma detallada los procedimientos para la evacuación de los sedimentos en el mar y en tierra. También el nombre del oficial encargado de velar por su aplicación (B-1.5).
+
+P: Según la regla B-2 del anexo del Convenio BWM 2004, los asientos del Libro registro del agua de lastre se mantendrán a bordo durante al menos dos años después del último asiento y, posteriormente, en poder de la Compañía durante un plazo mínimo de:
++ Tres años más.
+- Dos años más.
+- Cinco años más.
+- Un año más.
+E: Regla B-2.2: a bordo dos años, como mínimo, después de efectuado el último asiento, y posteriormente en poder de la Compañía por un plazo mínimo de tres años.
+
+P: Según la regla B-2 del anexo del Convenio BWM 2004, cada asiento del Libro registro del agua de lastre lo firma el oficial a cargo de la operación y cada página cumplimentada la refrenda:
++ El capitán.
+- El jefe de máquinas.
+- El primer oficial.
+- La Compañía.
+E: Regla B-2.5: cada asiento será firmado por el oficial u oficiales a cargo de la operación y cada página debidamente cumplimentada será refrendada por el capitán.
+
+P: Según la regla B-2 del anexo del Convenio BWM 2004, en el caso de un buque sin dotación que esté siendo remolcado, el Libro registro del agua de lastre:
++ Podrá conservarse a bordo del remolcador.
+- Lo conservará la Compañía en sus oficinas.
+- Se depositará en la autoridad portuaria de salida.
+- No es exigible mientras dure el remolque.
+E: Regla B-2.4: se guardará de forma que sea posible su inspección en cualquier momento razonable y, en el caso de un buque sin dotación que esté siendo remolcado, podrá conservarse a bordo del remolcador.
+
+P: Según la regla B-3 del anexo del Convenio BWM 2004, en la redacción de la Resolución MEPC.297(72), los buques construidos el 8 de septiembre de 2017 o posteriormente deben cumplir como mínimo:
++ La norma de la regla D-2.
+- La norma de la regla D-1.
+- La regla D-1 o la regla D-2.
+- La regla D-1 hasta 2024.
+E: Regla B-3.5 (MEPC.297(72), en vigor el 13-10-2019): los buques construidos el 8-9-2017 o posteriormente cumplirán como mínimo la norma D-2 (eficacia de la gestión).
+
+P: Según la regla B-3 del anexo del Convenio BWM 2004 (MEPC.297(72)), los buques construidos antes del 8 de septiembre de 2017 a los que no se aplica el reconocimiento de renovación de la regla B-3.10 deben cumplir la norma D-2 a partir de la fecha que decida la Administración y, a más tardar, el:
++ 8 de septiembre de 2024.
+- 8 de septiembre de 2019.
+- 13 de octubre de 2022.
+- 1 de enero de 2026.
+E: Regla B-3.8: a partir de la fecha decidida por la Administración y a más tardar el 8 de septiembre de 2024. Hasta entonces pueden cumplir la D-1 o la D-2 (B-3.9).
+
+P: Según la regla B-3 del anexo del Convenio BWM 2004 (MEPC.297(72)), las prescripciones de esta regla no son aplicables a los buques que:
++ Descarguen el agua de lastre en instalaciones de recepción.
+- Naveguen dentro de zonas marítimas especiales.
+- Tengan una capacidad de agua de lastre inferior a 1 500 m³.
+- Hayan sido construidos con anterioridad al año 2009.
+E: Regla B-3.6: no son aplicables a los buques que descarguen el agua de lastre en instalaciones de recepción proyectadas según las directrices de la Organización.
+
+P: Según la regla B-4 del anexo del Convenio BWM 2004, cuando un buque no pueda efectuar el cambio del agua de lastre a 200 millas de la tierra más próxima, lo efectuará tan lejos como sea posible y, en todos los casos, por lo menos a:
++ 50 millas marinas y en aguas de 200 metros de profundidad.
+- 100 millas marinas y en aguas de 100 metros de profundidad.
+- 12 millas marinas y en aguas de 50 metros de profundidad.
+- 25 millas marinas y en aguas de 200 metros de profundidad.
+E: Regla B-4.1.2: tan lejos como sea posible de la tierra más próxima y en todos los casos por lo menos a 50 millas marinas y en aguas de 200 m de profundidad como mínimo. Lo preferente son 200 millas y 200 m (B-4.1.1).
+
+P: Según la regla B-4 del anexo del Convenio BWM 2004, en las zonas marítimas donde la distancia a tierra o la profundidad no cumplan los parámetros del cambio del agua de lastre, las zonas en las que se permite el cambio las puede designar:
++ El Estado rector del puerto.
+- La Organización Marítima Internacional.
+- La Administración del buque.
+- El capitán del buque.
+E: Regla B-4.2: el Estado rector del puerto, en consulta con los Estados adyacentes o con otros Estados, podrá designar zonas en las que se permita el cambio del agua de lastre.
+
+P: Según la regla B-4 del anexo del Convenio BWM 2004, un buque que deba efectuar el cambio del agua de lastre no tendrá que cumplir los parámetros de distancia y profundidad si el capitán decide razonablemente que el cambio podría poner en peligro:
++ La seguridad o la estabilidad del buque.
+- El cumplimiento del horario del viaje.
+- La calidad de la carga transportada.
+- El consumo previsto de combustible.
+E: Regla B-4.4: si el capitán decide razonablemente que el cambio podría poner en peligro la seguridad o estabilidad del buque, la tripulación o los pasajeros (mal tiempo, proyecto, esfuerzos, fallo del equipo u otra circunstancia extraordinaria). Las razones se anotan en el Libro registro (B-4.5).
+
+P: Según la regla B-4 del anexo del Convenio BWM 2004, para cumplir una prescripción de distancia o profundidad del cambio del agua de lastre:
++ No se exigirá que el buque se desvíe de su viaje o lo retrase.
+- El buque deberá desviarse hasta 50 millas de su ruta prevista.
+- Se exigirá un retraso máximo de 24 horas en la llegada a puerto.
+- El buque solicitará autorización al Estado ribereño más próximo.
+E: Regla B-4.3: no se exigirá a un buque que se desvíe de su viaje previsto, o lo retrase, con el fin de cumplir una determinada prescripción del párrafo 1.
+
+# --- Convenio BWM: secciones C y D ---
+
+P: Según la regla C-1 del anexo del Convenio BWM 2004, la Parte que quiera introducir medidas adicionales lo comunicará a la Organización, salvo en situaciones de emergencia o de epidemia, al menos:
++ Seis meses antes de su implantación.
+- Tres meses antes de su implantación.
+- Un año antes de su implantación.
+- Treinta días antes de su implantación.
+E: Regla C-1.3.2: comunicarán la intención a la Organización al menos seis meses antes de la fecha prevista de implantación, salvo en situaciones de emergencia o de epidemia.
+
+P: Según la regla C-2 del anexo del Convenio BWM 2004, las Partes se esforzarán por notificar a los navegantes las zonas en las que los buques no deberían tomar agua de lastre, por ejemplo, aquellas:
++ En cuyas cercanías haya desagües de aguas residuales.
+- En las que existan dispositivos de separación del tráfico.
+- Situadas a menos de 200 millas de la tierra más próxima.
+- Declaradas zonas especiales en el Anexo I del MARPOL.
+E: Regla C-2.1: zonas con brotes de infección u organismos perjudiciales (p. ej., algas tóxicas), en cuyas cercanías haya desagües de aguas residuales o con dispersión mareal deficiente.
+
+P: Según la regla D-1 del anexo del Convenio BWM 2004, los buques que efectúen el cambio del agua de lastre lo harán con una eficacia de cambio volumétrico de, como mínimo:
++ El 95 %.
+- El 90 %.
+- El 99 %.
+- El 85 %.
+E: Regla D-1.1: con una eficacia del 95 %, como mínimo, de cambio volumétrico. Con el método de flujo continuo, el bombeo de tres veces el volumen de cada tanque se considera conforme (D-1.2).
+
+P: Según la regla D-1 del anexo del Convenio BWM 2004, en el método de flujo continuo, se considera conforme con la norma de cambio el bombeo de un volumen igual a:
++ Tres veces el de cada tanque de agua de lastre.
+- Dos veces el de cada tanque de agua de lastre.
+- Una vez y media el de cada tanque de lastre.
+- Cuatro veces el de cada tanque de lastre.
+E: Regla D-1.2: el bombeo de tres veces el volumen de cada tanque se considera conforme; se puede aceptar menos si el buque demuestra que se ha alcanzado el 95 % de cambio volumétrico.
+
+P: Según la regla D-2 del anexo del Convenio BWM 2004, los buques que cumplan la norma de eficacia descargarán, de organismos viables de tamaño mínimo igual o superior a 50 micras:
++ Menos de 10 por metro cúbico.
+- Menos de 10 por mililitro.
+- Menos de 100 por metro cúbico.
+- Menos de 1 por litro.
+E: Regla D-2.1: menos de 10 organismos viables por metro cúbico de tamaño igual o superior a 50 micras, y menos de 10 por mililitro de tamaño entre 10 y 50 micras.
+
+P: Según la regla D-2 del anexo del Convenio BWM 2004, la descarga de Escherichia coli no excederá de:
++ 250 ufc por 100 ml.
+- 100 ufc por 100 ml.
+- 1 ufc por 100 ml.
+- 500 ufc por 100 ml.
+E: Regla D-2.2: Vibrio cholerae toxicógeno (O1 y O139), menos de 1 ufc por 100 ml; Escherichia coli, menos de 250 ufc por 100 ml; enterococos intestinales, menos de 100 ufc por 100 ml.
+
+P: Según la regla D-3 del anexo del Convenio BWM 2004, los sistemas de gestión del agua de lastre que utilicen sustancias activas deberán ser aprobados por:
++ La Organización.
+- La Administración.
+- El Estado rector del puerto.
+- Una organización reconocida.
+E: Regla D-3.2: los que usen sustancias activas o preparados con ellas deben ser aprobados por la Organización. Si se revoca la aprobación, su uso queda prohibido en el plazo de un año. Los demás los aprueba la Administración (D-3.1).
+
+P: Según la regla D-3 del anexo del Convenio BWM 2004, en la redacción de la Resolución MEPC.296(72), los sistemas de gestión del agua de lastre instalados el 28 de octubre de 2020 o posteriormente se aprobarán de conformidad con:
++ El Código BWMS.
+- Las Directrices (G8) de 2008.
+- Las normas nacionales de cada Parte.
+- Las Directrices (G8) o el Código BWMS.
+E: Regla D-3.1.1 (MEPC.296(72)): los instalados el 28-10-2020 o posteriormente, conforme al Código BWMS; los instalados antes, conforme a las directrices de la Organización o al Código BWMS.
+
+P: Según la regla D-4 del anexo del Convenio BWM 2004, a un buque que participe en un programa aprobado para probar tecnologías de tratamiento prometedoras se le deja de aplicar la norma D-2 durante:
++ Cinco años.
+- Tres años.
+- Dos años.
+- Diez años.
+E: Regla D-4.1 y 2: la norma D-2 no se aplica hasta transcurridos cinco años (o durante cinco años desde la instalación, si la participación es posterior a la entrada en vigor de la D-2 para el buque).
+
+# --- Convenio BWM: sección E ---
+
+P: Según la regla E-1 del anexo del Convenio BWM 2004, están sujetos a los reconocimientos del Convenio los buques de arqueo bruto igual o superior a 400, excluidos:
++ Las plataformas flotantes, las UFA y las unidades FPAD.
+- Los buques de pasaje y los buques de carga rodada.
+- Los buques construidos con anterioridad al año 2009.
+- Los buques que no efectúen viajes internacionales.
+E: Regla E-1.1: buques de 400 GT o más a los que se aplique el Convenio, excluidas las plataformas flotantes, las UFA y las unidades FPAD. Para los demás, la Administración dicta las medidas apropiadas (E-1.2).
+
+P: Según la regla E-1 del anexo del Convenio BWM 2004, el reconocimiento intermedio se efectúa dentro de los tres meses anteriores o posteriores a:
++ La segunda o la tercera fecha de vencimiento anual.
+- La primera o la cuarta fecha de vencimiento anual.
+- La mitad del periodo de validez del Certificado.
+- La fecha de la última varada del buque en dique.
+E: Regla E-1.1.3: dentro de los tres meses anteriores o posteriores a la segunda o a la tercera fecha de vencimiento anual del Certificado; sustituye a uno de los reconocimientos anuales.
+
+P: Según la regla E-1 del anexo del Convenio BWM 2004, el reconocimiento anual se efectúa dentro de los tres meses anteriores o posteriores a la fecha de vencimiento anual del Certificado y:
++ Se refrenda en el Certificado.
+- Da lugar a un nuevo Certificado.
+- Lo realiza la Organización.
+- Sustituye al de renovación.
+E: Regla E-1.1.4: reconocimiento anual, incluida una inspección general, que se refrendará en el Certificado expedido según las reglas E-2 o E-3.
+
+P: Según la regla E-1 del anexo del Convenio BWM 2004, en la redacción de la Resolución MEPC.325(75), en el reconocimiento inicial se confirmará que se ha llevado a cabo una prueba de puesta en servicio para validar:
++ La instalación del sistema de gestión del agua de lastre.
+- La estanqueidad de todos los tanques de agua de lastre.
+- El funcionamiento de las bombas de lastre de emergencia.
+- La formación del oficial encargado del plan de gestión.
+E: Regla E-1.1.1 (MEPC.325(75), en vigor el 1-6-2022): se confirmará una prueba de puesta en servicio para validar la instalación de todo sistema de gestión del agua de lastre y demostrar la buena marcha de sus procesos.
+
+P: Según la regla E-1 del anexo del Convenio BWM 2004, los reconocimientos para hacer cumplir el Convenio los realizan funcionarios de la Administración, que podrá confiarlos a:
++ Inspectores designados u organizaciones reconocidas.
+- Las autoridades del Estado rector del puerto de escala.
+- Los fabricantes de los sistemas de gestión del lastre.
+- Las sociedades de salvamento del Estado ribereño.
+E: Regla E-1.3: los reconocimientos serán realizados por funcionarios de la Administración; no obstante, podrá confiarlos a inspectores designados al efecto o a organizaciones reconocidas por ella.
+
+P: Según la regla E-3 del anexo del Convenio BWM 2004, a petición de la Administración, otra Parte podrá expedir un Certificado a un buque, pero nunca a los buques que tengan derecho a enarbolar el pabellón de:
++ Un Estado que no sea Parte.
+- Un Estado miembro de la UE.
+- Un Estado sin litoral.
+- Un Estado de matrícula abierta.
+E: Regla E-3.4: no se expedirá un Certificado a los buques que tengan derecho a enarbolar el pabellón de un Estado que no sea Parte.
+
+P: Según la regla E-5 del anexo del Convenio BWM 2004, el Certificado internacional de gestión del agua de lastre se expedirá para un periodo especificado por la Administración que no excederá de:
++ Cinco años.
+- Tres años.
+- Dos años.
+- Diez años.
+E: Regla E-5.1: el Certificado se expedirá para un periodo especificado por la Administración que no excederá de cinco años.
+
+P: Según la regla E-5 del anexo del Convenio BWM 2004, la prórroga que se concede a un buque que no está en el puerto en el que debe ser reconocido, solo para que llegue a él, no será superior a:
++ Tres meses.
+- Un mes.
+- Cinco meses.
+- Seis meses.
+E: Regla E-5.5: no se prorrogará ningún Certificado por un periodo superior a tres meses. A los buques dedicados a viajes cortos se les puede dar un mes de gracia (E-5.6).
+
+P: Según la regla E-5 del anexo del Convenio BWM 2004, el Certificado pierde su validez, entre otros casos:
++ Si el buque cambia su pabellón por el de otro Estado.
+- Si el buque cambia de propietario sin cambiar de pabellón.
+- Si el buque permanece más de un año sin tomar agua de lastre.
+- Si se nombra a otro oficial encargado del plan de gestión.
+E: Regla E-5.9 (renumerada por la MEPC.299(72)): pierde validez si el buque cambia de pabellón, si los reconocimientos no se concluyen en plazo o si no se refrenda conforme a la regla E-1.1.
+
+P: Según la regla E-5 del anexo del Convenio BWM 2004, cuando un buque cambia el pabellón de una Parte por el de otra, la Parte anterior remitirá a la nueva Administración copias de los Certificados del buque si se le solicitan dentro de los:
++ Tres meses siguientes al cambio.
+- Seis meses siguientes al cambio.
+- Treinta días siguientes al cambio.
+- Doce meses siguientes al cambio.
+E: Regla E-5.9: si se solicita en los tres meses siguientes al cambio, la Parte anterior remitirá lo antes posible copias de los Certificados y, si es posible, de los informes de reconocimiento.
+
+P: Según la regla E-4 del anexo del Convenio BWM 2004, el Certificado se extiende en el idioma oficial de la Parte que lo expida y, si este no es el español, el francés ni el inglés:
++ Irá acompañado de una traducción a uno de esos idiomas.
+- Se expedirá además un duplicado íntegro en inglés.
+- Lo traducirá la Organización a petición del buque.
+- Deberá redactarse en los seis idiomas de la OMI.
+E: Regla E-4: el Certificado se ajustará al modelo del apéndice I; si el idioma no es el español, el francés ni el inglés, el texto irá acompañado de una traducción a uno de esos idiomas.
+
+# --- Código BWMS ---
+
+P: Según la Resolución MEPC.300(72), por la que se adopta el Código para la aprobación de los sistemas de gestión del agua de lastre (Código BWMS), este Código surtió efecto el:
++ 13 de octubre de 2019.
+- 8 de septiembre de 2017.
+- 28 de octubre de 2020.
+- 1 de junio de 2022.
+E: MEPC.300(72), párr. 2, y nota del BOE-A-2020-11692: el Código surtió efecto el 13-10-2019, con la entrada en vigor de las enmiendas MEPC.296(72) a las reglas A-1 y D-3, que lo hacen obligatorio.
+
+P: Según la Resolución MEPC.300(72) (Código BWMS), a efectos de los plazos transitorios, el término «instalado» se refiere a:
++ La fecha contractual de entrega del sistema al buque.
+- La fecha de la prueba de puesta en servicio a bordo.
+- La fecha de expedición del certificado de homologación.
+- La fecha del reconocimiento inicial de la Administración.
+E: MEPC.300(72), párr. 5: «instalado» significa la fecha contractual de entrega del sistema al buque; a falta de ella, la fecha real de entrega.
+
+P: Según el Código BWMS (MEPC.300(72)), el certificado de homologación de un sistema de gestión del agua de lastre lo expide:
++ La Administración.
+- La Organización Marítima Internacional.
+- El laboratorio que realiza las pruebas.
+- El fabricante del sistema.
+E: Código BWMS, sección 6: el sistema que cumpla el Código puede ser aprobado por la Administración, que expide el certificado de homologación con los límites de proyecto del sistema (SDL).
+
+P: Según el Código BWMS (MEPC.300(72)), las pruebas a bordo de un sistema de gestión del agua de lastre abarcarán un periodo de no menos de:
++ Seis meses.
+- Tres meses.
+- Un año.
+- Dos meses.
+E: Código BWMS, anexo, parte 2, 2.8.7 y 2.8.8: los ciclos de prueba a bordo abarcan no menos de seis meses, con tres ciclos consecutivos que cumplan la regla D-2.
+
+P: Según el Código BWMS (MEPC.300(72)), si un sistema cumple el Código pero no se ha probado a todas las temperaturas y salinidades previstas, solo puede aprobarse si el certificado de homologación recoge:
++ Sus condiciones limitativas.
+- Una validez máxima de dos años.
+- La aprobación expresa de la OMI.
+- Una garantía escrita del fabricante.
+E: Código BWMS, 6.2: solo se aprobará si las correspondientes condiciones operacionales limitativas se indican claramente en el certificado de homologación, con la descripción «Limiting Operating Conditions».
+
+# --- Convenio AFS ---
+
+P: Según el artículo 2 del Convenio AFS 2001, un sistema antiincrustante es todo revestimiento, pintura, tratamiento superficial, superficie o dispositivo que se utilice en un buque para:
++ Controlar o impedir la adhesión de organismos no deseados.
+- Reducir la resistencia al avance y el consumo de combustible.
+- Proteger el casco contra la corrosión del agua del mar.
+- Eliminar los organismos presentes en el agua de lastre.
+E: Art. 2.2 del Convenio AFS: todo revestimiento, pintura, tratamiento superficial, superficie o dispositivo que se utilice en un buque para controlar o impedir la adhesión de organismos no deseados.
+
+P: Según el artículo 3 del Convenio AFS 2001, además de a los buques de una Parte o que operen bajo su autoridad, el Convenio se aplica a:
++ Los demás buques que entren en un puerto, astillero o terminal de una Parte.
+- Los buques de guerra y auxiliares de la armada que efectúen viajes internacionales.
+- Los buques de Estado que presten servicios gubernamentales de carácter no comercial.
+- Los buques de Estados no Partes cuando naveguen por las aguas territoriales.
+E: Art. 3.1.c): los buques no comprendidos en los apartados a) o b) que entren en un puerto, astillero o terminal mar adentro de una Parte. No se aplica a buques de guerra ni de Estado no comerciales (art. 3.2).
+
+P: Según el artículo 4 del Convenio AFS 2001, un buque que lleve un sistema antiincrustante sujeto a una medida de control introducida por una enmienda posterior podrá conservarlo hasta la próxima renovación, pero en ningún caso más de:
++ 60 meses después de su aplicación.
+- 36 meses después de su aplicación.
+- 24 meses después de la enmienda.
+- 12 meses después de la enmienda.
+E: Art. 4.2: hasta la próxima renovación prevista del sistema, pero en ningún caso por un periodo superior a 60 meses después de la aplicación, salvo que el Comité decida implantarlo antes.
+
+P: Según el anexo 1 del Convenio AFS 2001, desde el 1 de enero de 2008 los buques no llevarán compuestos organoestánnicos que actúen como biocidas en el casco o superficies externas o, en su caso:
++ Llevarán un revestimiento que forme una barrera contra su lixiviación.
+- Llevarán un certificado de exención expedido por la Organización.
+- Limitarán su contenido a menos de 2 500 mg de estaño por kilo.
+- Los sustituirán en la siguiente varada, sin plazo máximo.
+E: Anexo 1: desde el 1-1-2003, no se aplican ni reaplican; desde el 1-1-2008, los buques no los llevarán en el casco ni en las superficies externas o llevarán un revestimiento que forme una barrera que impida su lixiviación.
+
+P: Según el anexo 1 del Convenio AFS 2001, enmendado por la Resolución MEPC.331(76), la prohibición de aplicar o reaplicar a los buques sistemas antiincrustantes que contengan cibutrina rige desde el:
++ 1 de enero de 2023.
+- 1 de enero de 2008.
+- 17 de septiembre de 2008.
+- 1 de julio de 2022.
+E: MEPC.331(76) (BOE-A-2023-6187): la cibutrina (CAS 28159-98-0) no se aplicará ni reaplicará a los buques desde el 1-1-2023; las enmiendas entraron en vigor el 1-1-2023.
+
+P: Según el anexo 1 del Convenio AFS 2001 (MEPC.331(76)), los buques que el 1 de enero de 2023 lleven cibutrina en la capa externa deben retirar el sistema o cubrirlo con un revestimiento barrera en la siguiente renovación programada y, a más tardar:
++ 60 meses después de su última aplicación.
+- 24 meses después del 1 de enero de 2023.
+- En la siguiente varada en dique seco.
+- 12 meses después de la última inspección.
+E: MEPC.331(76): en la siguiente renovación programada del sistema después del 1-1-2023, pero a más tardar 60 meses después de la última aplicación de un sistema con cibutrina.
+
+P: Según el anexo 1 del Convenio AFS 2001 (MEPC.331(76)), la obligación de retirar o cubrir la cibutrina de la capa externa NO se aplica, entre otros, a:
++ Los buques que no efectúen viajes internacionales.
+- Los buques de pasaje de más de 400 GT.
+- Los buques que efectúen viajes internacionales.
+- Los buques construidos a partir de 2023.
+E: MEPC.331(76): exceptúa a los buques que no efectúen viajes internacionales, a los de menos de 400 GT en viajes internacionales si los aceptan los Estados ribereños y a ciertas plataformas, UFA y FPAD anteriores a 2023.
+
+P: Según el artículo 6 del Convenio AFS 2001, cuando el Comité considere que hay peligro de daño grave o irreversible, la falta de certeza científica absoluta:
++ No impedirá seguir evaluando la propuesta.
+- Obligará a archivar la propuesta hasta disponer de más estudios.
+- Exigirá que la propuesta sea aprobada por unanimidad de las Partes.
+- Trasladará la decisión a la Asamblea de la Organización Marítima.
+E: Art. 6.3: la falta de certeza científica absoluta no se utilizará como razón para decidir no seguir evaluando la propuesta. La evalúa un grupo técnico (art. 7).
+
+P: Según el artículo 11 del Convenio AFS 2001, salvo que existan indicios claros de infracción, la inspección de un buque en un puerto de una Parte se limita a verificar el Certificado o la Declaración y/o:
++ Un muestreo sucinto del sistema.
+- Raspar una zona del casco en dique seco.
+- Analizar el agua de lastre de los tanques.
+- Revisar el diario de navegación del buque.
+E: Art. 11.1: verificar que existe a bordo un Certificado válido o una Declaración, y/o realizar un muestreo sucinto que no afecte a la integridad, estructura o funcionamiento del sistema.
+
+P: Según el artículo 11 del Convenio AFS 2001, si se comprueba que el buque infringe el Convenio, la Parte que efectúa la inspección podrá:
++ Amonestar, detener, expulsar o excluir al buque.
+- Retirar el Certificado y expedir uno provisional de seis meses.
+- Imponer directamente la sanción prevista en la ley de su pabellón.
+- Exigir el pintado inmediato del casco en un astillero del Estado.
+E: Art. 11.3: podrá tomar medidas para amonestar, detener, expulsar o excluir de sus puertos al buque, e informará inmediatamente a su Administración.
+
+P: Según la regla 1 del anexo 4 del Convenio AFS 2001, están obligados a someterse a reconocimiento los buques de una Parte que efectúen viajes internacionales y tengan un arqueo bruto igual o superior a:
++ 400.
+- 300.
+- 500.
+- 150.
+E: Anexo 4, regla 1.1: buques de arqueo bruto igual o superior a 400 que efectúen viajes internacionales, excluidas las plataformas fijas o flotantes, las UFA y las unidades FPAD.
+
+P: Según la regla 1 del anexo 4 del Convenio AFS 2001, los reconocimientos que se exigen a los buques de 400 GT o más en viajes internacionales son:
++ El inicial y el que se hace al cambiar o reemplazar el sistema.
+- El inicial, los anuales, el intermedio y el de renovación.
+- El inicial y uno de renovación cada cinco años.
+- El inicial, antes de la entrada en servicio del buque.
+E: Anexo 4, regla 1.1: reconocimiento inicial y reconocimiento cuando se cambie o reemplace el sistema, que se refrendará en el Certificado. El AFS no prevé reconocimientos anuales ni de renovación.
+
+P: Según la regla 4 del anexo 4 del Convenio AFS 2001, cuando un buque cambia al pabellón de otra Parte, el nuevo Certificado podrá expedirse:
++ Tras un nuevo reconocimiento o con base en el anterior.
+- Después de retirar y volver a aplicar el sistema antiincrustante.
+- Por la Parte del pabellón anterior, a petición de la nueva Administración.
+- Tras una inspección del Estado rector del puerto de destino.
+E: Anexo 4, regla 4.2: podrá hacerse tras un nuevo reconocimiento o sobre la base del Certificado expedido por la Parte cuyo pabellón tenía derecho a enarbolar el buque anteriormente.
+
+P: Según la regla 2 del anexo 4 del Convenio AFS 2001, para los buques que lleven un sistema sujeto a una medida de control que se aplicó antes de su entrada en vigor, la Administración expedirá el Certificado a más tardar:
++ Dos años después de la entrada en vigor de la medida.
+- Un año después de la entrada en vigor de la medida.
+- Seis meses después de la entrada en vigor de la medida.
+- Cinco años después de la entrada en vigor de la medida.
+E: Anexo 4, regla 2.3 (redacción de la MEPC.331(76)): a más tardar dos años después de la entrada en vigor de dicha medida.
+
+P: Según la regla 2 del anexo 4 del Convenio AFS 2001, si el Certificado internacional relativo al sistema antiincrustante se redacta también en un idioma oficial del Estado expedidor, en caso de discrepancia:
++ Prevalecerá ese idioma oficial.
+- Prevalecerá el texto en inglés.
+- Decidirá la Organización.
+- Prevalecerá el texto francés.
+E: Anexo 4, regla 2.4: se redactará por lo menos en español, francés o inglés; si se utiliza también un idioma oficial del Estado expedidor, este prevalecerá en caso de controversia o discrepancia.
+
+P: Según la regla 5 del anexo 4 del Convenio AFS 2001, la Declaración relativa al sistema antiincrustante que deben llevar los buques de 24 metros o más de eslora y menos de 400 GT en viajes internacionales la firma:
++ El propietario o su agente autorizado.
+- Un inspector de la Administración.
+- Una organización reconocida.
+- El astillero que aplicó la pintura.
+E: Anexo 4, regla 5.1: Declaración firmada por el propietario o su agente autorizado, con documentación adjunta (por ejemplo, un recibo de pintura o una factura de un contratista) o con el refrendo correspondiente.
+
+P: Según el instrumento de adhesión publicado en el BOE, el Convenio AFS 2001 entró en vigor de forma general y para España el:
++ 17 de septiembre de 2008.
+- 8 de septiembre de 2017.
+- 1 de enero de 2003.
+- 5 de octubre de 2001.
+E: BOE-A-2007-19242: el Convenio entró en vigor de forma general y para España el 17 de septiembre de 2008, conforme a su art. 18. España se adhirió por instrumento de 30-1-2004.

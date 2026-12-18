@@ -1381,6 +1381,48 @@
    "fuente": "BOE-A-2026-13756",
    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13756",
    "id": 93
+  },
+  {
+   "temas": [
+    "E086"
+   ],
+   "instrumento": "Convenio BWM 2004",
+   "ambito": "Regla E-1 y apéndice I (reconocimientos y modelo de Certificado)",
+   "resolucion": "MEPC.325(75)",
+   "adopcion": "2020-11-20",
+   "vigor": "2022-06-01",
+   "resumen": "El reconocimiento inicial y el adicional por instalación de un sistema de gestión del agua de lastre deben confirmar que se ha hecho una prueba de puesta en servicio que valide la instalación y demuestre la buena marcha de sus procesos.",
+   "fuente": "BOE-A-2023-6186",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-6186",
+   "id": 94
+  },
+  {
+   "temas": [
+    "E086"
+   ],
+   "instrumento": "Convenio BWM 2004",
+   "ambito": "Apéndice II (modelo de Libro registro del agua de lastre)",
+   "resolucion": "MEPC.369(80)",
+   "adopcion": "2023-07-07",
+   "vigor": "2025-02-01",
+   "resumen": "Sustituye el modelo de Libro registro del agua de lastre: registro de cada operación, incluidas las descargas en el mar y en instalaciones de recepción, con distancia y profundidad del cambio o la zona designada de la regla B-4.2.",
+   "fuente": "BOE-A-2024-27080",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-27080",
+   "id": 95
+  },
+  {
+   "temas": [
+    "E086"
+   ],
+   "instrumento": "Convenio AFS 2001",
+   "ambito": "Anexos 1 y 4 (cibutrina y modelo de Certificado)",
+   "resolucion": "MEPC.331(76)",
+   "adopcion": "2021-06-17",
+   "vigor": "2023-01-01",
+   "resumen": "Prohíbe aplicar o reaplicar sistemas antiincrustantes con cibutrina desde el 1-1-2023; los buques que la lleven en la capa externa deben retirarla o cubrirla con un revestimiento barrera, a más tardar 60 meses después de su última aplicación.",
+   "fuente": "BOE-A-2023-6187",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-6187",
+   "id": 96
   }
  ]
 }

@@ -545,5 +545,16 @@
   {"titulo": "Lista enmendada del Protocolo de 1973, resolución MEPC.100(48)", "boe": "BOE-A-2005-13818", "alcance": "Lista vigente; en vigor el 22-6-2004", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2005-13818"},
   {"titulo": "Convenio OPRC, Londres 1990", "boe": "BOE-A-1995-13531", "alcance": "Cooperación, preparación y lucha contra la contaminación por hidrocarburos; en vigor el 13-5-1995", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1995-13531"},
   {"titulo": "Protocolo OPRC-HNS, Londres 2000", "boe": "BOE-A-2006-15049", "alcance": "Sustancias nocivas y potencialmente peligrosas; en vigor el 14-6-2007", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2006-15049"}
+ ],
+ "E086": [
+  {"titulo": "Convenio BWM, Londres 2004 (instrumento de ratificación)", "boe": "BOE-A-2016-10960", "alcance": "Texto del Convenio y anexo; en vigor el 8-9-2017", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2016-10960"},
+  {"titulo": "Enmiendas MEPC.296(72) a las reglas A-1 y D-3 del Convenio BWM", "boe": "BOE-A-2020-11689", "alcance": "Código BWMS obligatorio; en vigor el 13-10-2019", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-11689"},
+  {"titulo": "Enmiendas MEPC.297(72) a la regla B-3 del Convenio BWM", "boe": "BOE-A-2020-11690", "alcance": "Calendario de implantación de la norma D-2", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-11690"},
+  {"titulo": "Enmiendas MEPC.299(72) a las reglas E-1 y E-5 del Convenio BWM", "boe": "BOE-A-2020-11691", "alcance": "Refrendos de reconocimientos y validez del Certificado", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-11691"},
+  {"titulo": "Código BWMS, resolución MEPC.300(72)", "boe": "BOE-A-2020-11692", "alcance": "Aprobación de sistemas de gestión del agua de lastre (texto en imagen)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-11692"},
+  {"titulo": "Enmiendas MEPC.325(75) al Convenio BWM", "boe": "BOE-A-2023-6186", "alcance": "Prueba de puesta en servicio; en vigor el 1-6-2022", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-6186"},
+  {"titulo": "Enmiendas MEPC.369(80) al Convenio BWM", "boe": "BOE-A-2024-27080", "alcance": "Nuevo Libro registro del agua de lastre; en vigor el 1-2-2025", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-27080"},
+  {"titulo": "Convenio AFS, Londres 2001 (instrumento de adhesión)", "boe": "BOE-A-2007-19242", "alcance": "En vigor el 17-9-2008", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-19242"},
+  {"titulo": "Enmiendas MEPC.331(76) al Convenio AFS", "boe": "BOE-A-2023-6187", "alcance": "Cibutrina; en vigor el 1-1-2023", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-6187"}
  ]
 }
