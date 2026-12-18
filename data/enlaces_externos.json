@@ -604,5 +604,10 @@
  ],
  "E095": [
   {"titulo": "Real Decreto 804/2014, buques de recreo que transporten hasta doce pasajeros", "boe": "BOE-A-2014-10572", "alcance": "Texto consolidado completo, con el anexo de normas técnicas", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10572"}
+ ],
+ "E096": [
+  {"titulo": "Real Decreto 259/2002, seguridad en la utilización de las motos náuticas", "boe": "BOE-A-2002-4919", "alcance": "Texto consolidado, con la reforma del RD 238/2019", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-4919"},
+  {"titulo": "Real Decreto 1043/2003, artefactos náuticos de recreo autopropulsados", "boe": "BOE-A-2003-15477", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-15477"},
+  {"titulo": "Real Decreto 62/2008, Reglamento de concentraciones náuticas y pruebas náutico-deportivas", "boe": "BOE-A-2008-2112", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2112"}
  ]
 }

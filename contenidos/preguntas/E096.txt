@@ -1,0 +1,460 @@
+# E096 · Motos náuticas, artefactos náuticos de recreo autopropulsados y concentraciones náuticas y pruebas náutico-deportivas
+# Fuentes: RD 259/2002 consolidado con el RD 238/2019 (BOE-A-2002-4919); RD 1043/2003 (BOE-A-2003-15477); RD 62/2008 (BOE-A-2008-2112).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: titulación en el alquiler en circuito (2022), lista de matrícula de las motos de salvamento (2024), plazo del capitán marítimo para autorizar (2025) y obligaciones del coordinador de seguridad (2026).
+
+P: Según el artículo 2 del Real Decreto 259/2002, de motos náuticas, las motos náuticas dedicadas permanentemente a actividades de auxilio y salvamento marítimo irán pintadas de color:
++ Naranja.
+- Amarillo.
+- Rojo.
+- Blanco.
+E: Art. 2.3 del RD 259/2002 (redacción del RD 238/2019): las motos dedicadas permanentemente al auxilio y salvamento marítimo irán pintadas de color naranja.
+
+P: Según el artículo 2 del Real Decreto 259/2002, de motos náuticas, las motos náuticas usadas por instituciones u organismos públicos solo podrán emplearse en:
++ Vigilancia, funciones policiales y auxilio y salvamento.
+- Vigilancia aduanera y control de la pesca marítima.
+- Formación de su personal y exhibiciones públicas.
+- Cualquier servicio público que tengan atribuido.
+E: Art. 2.3: solo podrán usarse en tareas de vigilancia y demás funciones policiales, así como para el auxilio y el salvamento marítimo de vidas humanas y bienes.
+
+P: Según el artículo 2 del Real Decreto 259/2002, de motos náuticas, en el alquiler por horas o fracción en circuito, si el usuario que gobierna la moto tiene el título correspondiente, la modalidad:
++ Se asimila al arrendamiento por días.
+- Se asimila al uso particular del propietario.
+- Pasa a ser una excursión colectiva con monitor.
+- No varía y sigue limitada al circuito balizado.
+E: Art. 2.2.a): la zona del alquiler por horas se ajusta como máximo al circuito, salvo que el usuario tenga el título correspondiente, en cuyo caso se asimila al arrendamiento por días.
+
+P: Según el artículo 2 del Real Decreto 259/2002, de motos náuticas, el arrendamiento por días lo realizan empresas que operan desde instalaciones:
++ No situadas en la mar.
+- Situadas en puertos deportivos.
+- Flotantes autorizadas por la Capitanía.
+- Situadas en la zona de servicio portuaria.
+E: Art. 2.2.c): arrendamiento por días, por empresas que se dedican a dicha actividad desde instalaciones no situadas en la mar; su zona de navegación es la del uso particular.
+
+P: Según el artículo 2 del Real Decreto 259/2002, de motos náuticas, la modalidad de alquiler por horas o fracción en la que el monitor con titulación patronea la moto y el usuario va de pasajero corresponde a:
++ La excursión individual con monitor.
+- El alquiler por horas en circuito balizado.
+- El arrendamiento por días sin título.
+- El uso particular por persona autorizada.
+E: Art. 2.2.b): alquiler por horas o fracción para excursiones colectivas en navegación y excursiones individuales con el monitor con titulación de motonáutica patroneando la moto y el usuario de pasajero.
+
+P: Según el artículo 3 del Real Decreto 259/2002, de motos náuticas, las motos náuticas de organismos públicos dedicados a la vigilancia se matriculan y registran:
++ En la lista octava del Registro de Matrícula de Buques.
+- En la lista sexta del Registro de Matrícula de Buques.
+- En la lista séptima del Registro de Matrícula de Buques.
+- En un registro especial de la Dirección General de la Guardia Civil.
+E: Art. 3.2: las motos de organismos públicos en tareas de vigilancia, o de instituciones de salvamento marítimo, se matriculan y registran en la lista octava, por el procedimiento de la Orden de 16-12-1998.
+
+P: Según el artículo 7 del Real Decreto 259/2002, de motos náuticas, para que puedan ser alquiladas por los usuarios, las motos náuticas de las empresas de alquiler por horas estarán matriculadas en la lista:
++ Sexta.
+- Séptima.
+- Octava.
+- Quinta.
+E: Art. 7.2.f): las motos, para que puedan ser alquiladas, estarán registradas y matriculadas en la lista sexta, conforme a la Orden de 16-12-1998.
+
+P: Según el artículo 3 del Real Decreto 259/2002, de motos náuticas, las motos náuticas destinadas a cualquiera de las modalidades de alquiler deben contar, además del seguro de responsabilidad civil obligatorio, con:
++ Un seguro de accidentes.
+- Un aval bancario de la empresa.
+- Un seguro de daños propios.
+- Una fianza ante la Capitanía.
+E: Art. 3.3: además del seguro del RD 607/1999, las motos de alquiler deben contar con un seguro de accidentes, cuya cuantía se fija supletoriamente con el anexo del Reglamento del Seguro Obligatorio de Viajeros (RD 1575/1989).
+
+P: Según el artículo 4 del Real Decreto 259/2002, de motos náuticas, un menor que haya cumplido dieciséis años podrá gobernar una moto náutica:
++ Con consentimiento escrito de sus padres o tutores.
+- En la modalidad de alquiler en circuito balizado.
+- Si va acompañado de un monitor titulado a bordo.
+- Con autorización expresa de la Capitanía Marítima.
+E: Art. 4: la edad exigida es 18 años; los mayores de 16 pueden manejarlas con el consentimiento de padres o tutores en documento firmado, con copia del DNI o pasaporte de quien lo presta, que el menor debe poder exhibir en todo momento.
+
+P: Según el artículo 5 del Real Decreto 259/2002, de motos náuticas, en la modalidad de uso particular el usuario debe estar en posesión de:
++ Un título de recreo del Real Decreto 875/2014 o su licencia.
+- El título de patrón de moto náutica «A» o «B» en vigor.
+- Un certificado de la empresa de alquiler sobre el curso.
+- Cualquier título profesional de la marina mercante.
+E: Art. 5.1 y 5.2: título de patrón para la navegación básica, patrón de embarcaciones de recreo, patrón de yate o capitán de yate (RD 875/2014), o la licencia del art. 11 del RD 875/2014, sin limitación de potencia.
+
+P: Según el artículo 5 del Real Decreto 259/2002, de motos náuticas, NO es precisa titulación alguna para gobernar una moto náutica en:
++ El alquiler por horas en una excursión colectiva.
+- El arrendamiento por días desde tierra.
+- El uso particular por persona autorizada.
+- El uso de una moto propia sin potencia limitada.
+E: Art. 5.4: en las modalidades de alquiler de las letras a) y b) del art. 2.2 no se exige titulación cuando las motos se usan en circuito o en excursiones colectivas. En el arrendamiento por días sí se exige (art. 5.3).
+
+P: Según el artículo 5 del Real Decreto 259/2002, de motos náuticas, en el arrendamiento de motos náuticas por días los datos de la tarjeta acreditativa del título del usuario deben figurar:
++ En el contrato de arrendamiento.
+- En el despacho de la moto náutica.
+- En el registro de la Capitanía Marítima.
+- En la placa de normas básicas de la moto.
+E: Art. 5.3: se requiere el título correspondiente; en todo caso, los datos de la tarjeta acreditativa exhibida por los usuarios deberán figurar en el contrato de arrendamiento.
+
+P: Según la disposición adicional única del Real Decreto 259/2002, el personal de la Guardia Civil que haya superado el curso de su Servicio Marítimo, con programa aprobado por la DGMM:
++ Las gobierna sin título náutico-deportivo.
+- Debe obtener además el título de patrón de yate.
+- Puede gobernarlas en compañía de un monitor.
+- Necesita además una autorización de la Capitanía.
+E: DA única: el personal de la Guardia Civil que haya superado el curso teórico y práctico del Servicio Marítimo, con programa aprobado por la DGMM, está autorizado para el gobierno de motos náuticas sin necesidad de los títulos náutico-deportivos.
+
+P: Según la disposición transitoria única del Real Decreto 259/2002, los títulos de patrón de moto náutica «A», «B» y «C» emitidos antes del 1 de julio de 2019:
++ Conservan su validez y pueden renovarse.
+- Caducan a su próxima fecha de renovación.
+- Se convierten en licencias de navegación.
+- Valen para motos de alquiler en circuito.
+E: DT única (RD 238/2019): los títulos de patrón de moto náutica «A», «B» y «C» emitidos antes del 1-7-2019 conservarán su validez, pudiendo ser renovados.
+
+P: Según el artículo 6 del Real Decreto 259/2002, de motos náuticas, cuando una moto náutica de uso particular remolca un artefacto flotante recreativo, el número total de personas a bordo de la moto y remolcadas:
++ No podrá superar las plazas autorizadas de la moto.
+- No podrá superar el doble de las plazas de la moto.
+- Lo fija el fabricante del artefacto remolcado.
+- Lo autoriza la Capitanía para cada actividad.
+E: Art. 6.2.a): en ningún momento el número total de personas a bordo de la moto y remolcadas podrá superar el de las plazas autorizadas de la moto náutica. Además, el trayecto será fuera de las zonas de baño y todos llevarán chaleco.
+
+P: Según el artículo 6 del Real Decreto 259/2002, de motos náuticas, el uso particular de la moto náutica:
++ No faculta para el transporte comercial de pasajeros o mercancías, salvo excepciones.
+- Faculta para transportar hasta dos pasajeros en régimen comercial.
+- Faculta para el transporte comercial dentro de las aguas protegidas.
+- Faculta para el transporte de mercancías si no superan cincuenta kilos.
+E: Art. 6.1: el uso particular no faculta para el transporte de pasajeros o mercancías en régimen comercial, salvo las excepciones del art. 35.4 del RD 875/2014.
+
+P: Según el artículo 7 del Real Decreto 259/2002, de motos náuticas, las empresas que se dediquen al alquiler de motos náuticas por horas o fracción presentan ante la Capitanía Marítima del lugar de la base:
++ Una declaración responsable.
+- Una solicitud de autorización previa.
+- Un proyecto técnico de instalaciones.
+- Una comunicación anual de actividad.
+E: Art. 7.1 y 7.2: presentan una declaración responsable ante la Capitanía Marítima correspondiente al lugar de la base; la Capitanía verifica con posterioridad que la empresa cuenta con la infraestructura mínima.
+
+P: Según el artículo 7 del Real Decreto 259/2002, de motos náuticas, la potencia máxima de las motos de alquiler utilizadas en circuito o en excursiones colectivas está limitada a:
++ 60 CV.
+- 90 CV.
+- 110 CV.
+- 45 CV.
+E: Art. 7.2.g): la potencia máxima de las motos de alquiler utilizadas en las modalidades de circuito o excursiones colectivas en navegación estará limitada a 60 CV.
+
+P: Según el artículo 7 del Real Decreto 259/2002, de motos náuticas, cada monitor-controlador de una empresa de alquiler por horas supervisará un máximo de:
++ Cuatro motos, con dos usuarios como máximo en cada una.
+- Seis motos, con un usuario como máximo en cada una.
+- Cinco motos, con dos usuarios como máximo en cada una.
+- Cuatro motos, con tres usuarios como máximo en cada una.
+E: Art. 7.2.i): dotación mínima de dos monitores; cada monitor-controlador supervisa un máximo de cuatro motos, cada una con dos usuarios como máximo (uno si la especificación técnica lo limita).
+
+P: Según el artículo 7 del Real Decreto 259/2002, de motos náuticas, el abastecimiento de combustible de las motos de una empresa de alquiler por horas:
++ Se hará en puerto o en un lugar preparado, nunca en la playa.
+- Se podrá hacer en la playa con un extintor de reserva a mano.
+- Lo podrá hacer el propio usuario tras recibir la clase teórica.
+- Se hará desde la embarcación de salvamento de la empresa.
+E: Art. 7.2.a): el abastecimiento se efectúa exclusivamente en puerto o en un lugar especialmente preparado, por personal técnico de la empresa; queda prohibido el abastecimiento en las playas y a motos ajenas a la empresa.
+
+P: Según el artículo 7 del Real Decreto 259/2002, de motos náuticas, el circuito de una empresa de alquiler por horas estará delimitado por:
++ Al menos cuatro balizas.
+- Al menos tres boyas amarillas.
+- Al menos seis balizas luminosas.
+- Al menos dos boyas y un cabo flotante.
+E: Art. 7.3.a): circuito delimitado por, al menos, cuatro balizas, cuyas medidas, posición y distancia a tierra las establece la Capitanía Marítima según la costa, tiempos, corrientes y seguridad.
+
+P: Según el artículo 7 del Real Decreto 259/2002, de motos náuticas, si en una misma zona hay más de una empresa de alquiler, sus circuitos deberán estar separados al menos:
++ Una milla.
+- Media milla.
+- 500 metros.
+- 200 metros.
+E: Art. 7.3.c): en caso de que en una misma zona esté presente más de una empresa de alquiler, sus circuitos deberán estar alejados unos de otros al menos una milla.
+
+P: Según el artículo 7 del Real Decreto 259/2002, de motos náuticas, en las excursiones colectivas la separación entre las motos que siguen al monitor en flecha será como mínimo de:
++ 25 metros, según el estado de la mar.
+- 50 metros, según el estado de la mar.
+- 10 metros, según la potencia de las motos.
+- 100 metros, según la velocidad del grupo.
+E: Art. 7.4.a): un monitor al frente de cuatro motos en flecha de dos en dos; separación mínima de 25 metros, dependiendo del estado de la mar, y es el monitor quien decide esta distancia; no hay adelantamientos.
+
+P: Según el artículo 7 del Real Decreto 259/2002, de motos náuticas, la base flotante o embarcación desde la que el monitor controla el circuito:
++ Se sitúa por fuera del circuito.
+- Se sitúa en el centro del circuito.
+- Se sitúa junto a la baliza de salida.
+- Se sitúa en la orilla, frente al circuito.
+E: Art. 7.3.b): su posición deberá estar siempre en la parte exterior del circuito, para supervisar su uso; se instala después del orto y se retira antes del ocaso, salvo autorización del capitán marítimo para dejarla fondeada.
+
+P: Según el artículo 8 del Real Decreto 259/2002, de motos náuticas, los registros de las empresas de alquiler, a disposición de la Capitanía Marítima, deben recoger:
++ La identidad y titulación de monitores y usuarios, las motos y los periodos de alquiler.
+- Los accidentes e incidentes ocurridos durante la temporada de alquiler.
+- Las horas de funcionamiento de cada moto y sus revisiones técnicas.
+- Los datos de los seguros y la facturación de cada contrato de alquiler.
+E: Art. 8: registros con la identidad y la titulación náutica de los monitores y de todos los usuarios a bordo, la identificación de las motos alquiladas y los periodos de alquiler.
+
+P: Según el artículo 9 del Real Decreto 259/2002, de motos náuticas, el chaleco salvavidas que deben llevar puesto los usuarios tendrá una flotabilidad mínima de:
++ 100 N, con silbato.
+- 150 N, con silbato.
+- 50 N, con luz.
+- 275 N, con luz.
+E: Art. 9.1: cualquier usuario, a su gobierno o de pasajero, lleva puesto un chaleco homologado (o con marcado CE) de 100 N como mínimo, con un silbato para llamar la atención.
+
+P: Según el artículo 9 del Real Decreto 259/2002, de motos náuticas, se podrá usar una ayuda a la flotación de 50 N:
++ En el alquiler en circuito y en aguas protegidas.
+- En cualquier modalidad durante la temporada de verano.
+- En el uso particular con título de capitán de yate.
+- En las excursiones colectivas en mar abierto.
+E: Art. 9.2: excepcionalmente, en el alquiler por horas en circuito, en el auxilio y salvamento por organismos públicos y, en el resto, cuando se navegue en aguas costeras protegidas, puertos, radas, rías y bahías abrigadas.
+
+P: Según el artículo 10 del Real Decreto 259/2002, de motos náuticas, la distancia mínima entre las motos que circulan por el interior del circuito de alquiler será de:
++ 50 metros.
+- 25 metros.
+- 100 metros.
+- 200 metros.
+E: Art. 10.2: las motos de alquiler por horas sin título circulan exclusivamente por el interior de las cuatro balizas, siempre en el mismo sentido de giro y a una distancia mínima entre ellas de 50 metros.
+
+P: Según el artículo 10 del Real Decreto 259/2002, de motos náuticas, en los tramos de costa sin zona de baño balizada queda prohibida la navegación de motos en la franja contigua a la costa de una anchura de:
++ 200 metros.
+- 120 metros.
+- 250 metros.
+- 400 metros.
+E: Art. 10.6: prohibida la navegación en la franja de 200 m contigua a la costa, salvo para varar o salir, con trayectoria perpendicular a la costa y a velocidad no superior a 3 nudos.
+
+P: Según el artículo 10 del Real Decreto 259/2002, de motos náuticas, para ir desde la playa al área permitida de navegación por los canales de lanzamiento y varada, la velocidad no superará:
++ 3 nudos.
+- 5 nudos.
+- 2 nudos.
+- 6 nudos.
+E: Art. 10.5: cualquier moto que deba ir desde la playa hasta el área permitida, o al revés, lo hará por los canales balizados y a velocidad que no superará los 3 nudos.
+
+P: Según el artículo 10 del Real Decreto 259/2002, de motos náuticas, las motos solo pueden navegar durante las horas de luz diurna, que el Real Decreto define como el periodo comprendido entre:
++ Una hora después del orto y una hora antes del ocaso.
+- El orto y el ocaso, con buena visibilidad.
+- Media hora antes del orto y media hora después del ocaso.
+- Las 9:00 y las 20:00 horas, hora oficial.
+E: Art. 10.7: solo se permite la navegación de motos y artefactos de playa durante las horas de luz diurna, entre una hora posterior al orto y una hora anterior al ocaso, con buena visibilidad y buen tiempo.
+
+P: Según el artículo 10 del Real Decreto 259/2002, de motos náuticas, puede modificar los periodos y zonas de navegación de las motos náuticas, e incluso prohibirla temporalmente:
++ El capitán marítimo.
+- El Director General de la Marina Mercante.
+- La Autoridad Portuaria correspondiente.
+- El Delegado del Gobierno.
+E: Art. 10.8: el capitán marítimo puede modificar los periodos y zonas de navegación e incluso prohibirla temporalmente cuando las condiciones meteorológicas u otras circunstancias de seguridad lo aconsejen.
+
+P: Según el artículo 11 del Real Decreto 259/2002, la placa de normas básicas de seguridad que toda moto náutica lleva adherida prohíbe acercarse a otra moto, artefacto, buque o embarcación a menos de:
++ 50 metros.
+- 25 metros.
+- 100 metros.
+- 200 metros.
+E: Art. 11.E.b): prohibición de acercarse a menos de 50 metros de otra moto, artefacto flotante, buques o embarcaciones, evitando la zona de buques fondeados.
+
+P: Según el artículo 11 del Real Decreto 259/2002, la placa de normas básicas de seguridad de las motos náuticas prohíbe navegar dentro de los recintos portuarios:
++ Salvo en los puertos deportivos.
+- Ni siquiera en puertos deportivos.
+- Salvo con autorización portuaria.
+- Salvo para repostar combustible.
+E: Art. 11.E.d): prohibición de navegación dentro de los recintos portuarios, salvo puertos deportivos. En los canales y puertos deportivos rige la velocidad máxima de 3 nudos.
+
+P: Según el artículo 13 del Real Decreto 259/2002, la utilización de nuevas técnicas o dispositivos en los que se haga uso de motos náuticas está sujeta a autorización:
++ De la Capitanía Marítima, previo informe de la DGMM.
+- De la DGMM, previo informe de la Capitanía.
+- De la Autoridad Portuaria, previo informe de la Capitanía.
+- Del Ministerio, previo informe de la federación deportiva.
+E: Art. 13 (añadido por el RD 238/2019): el uso de nuevas técnicas o dispositivos con motos náuticas está sujeto a la autorización de la Capitanía Marítima, previo informe de la Dirección General de la Marina Mercante.
+
+P: Según el artículo 2 del Real Decreto 1043/2003, este se aplica a los artefactos náuticos de recreo propulsados a motor, distintos de las motos náuticas, cuya potencia les permita superar una velocidad de:
++ 10 nudos.
+- 6 nudos.
+- 12 nudos.
+- 25 nudos.
+E: Art. 2 del RD 1043/2003: se aplica a los artefactos náuticos de recreo propulsados a motor, distintos de las motos náuticas, y cuya potencia les permita desarrollar una velocidad superior a 10 nudos.
+
+P: Según el artículo 3 del Real Decreto 1043/2003, de artefactos náuticos de recreo autopropulsados, la edad para su utilización es de:
++ 18 años, o 16 con consentimiento de padres o tutores.
+- 16 años, o 14 con consentimiento de padres o tutores.
+- 18 años, sin dispensa por consentimiento paterno.
+- 16 años, sin necesidad de consentimiento alguno.
+E: Art. 3: será necesario haber cumplido 18 años; los mayores de 16 pueden manejarlos con consentimiento escrito de sus padres o tutores, que deberán poder exhibir en todo momento.
+
+P: Según el artículo 4 del Real Decreto 1043/2003, de artefactos náuticos de recreo autopropulsados, la responsabilidad civil de los artefactos de uso particular se cubre con el seguro obligatorio de recreo o, alternativamente, con:
++ Un aval a primer requerimiento.
+- Un depósito en la Capitanía.
+- Un seguro de accidentes.
+- Una póliza de la federación.
+E: Art. 4: seguro del RD 607/1999 o, alternativamente, aval a primer requerimiento y sin beneficio de excusión. Si se alquilan, además deben contar con un seguro de accidentes.
+
+P: Según el artículo 5 del Real Decreto 1043/2003, además del chaleco salvavidas de 100 N con silbato, los usuarios de estos artefactos náuticos deben llevar puestos:
++ Un casco que flote y unas gafas protectoras.
+- Un traje de neopreno y un cuchillo de seguridad.
+- Una luz de destellos y un espejo de señales.
+- Unos guantes y un dispositivo de localización.
+E: Art. 5.4: chaleco salvavidas de 100 N como mínimo con silbato, casco protector que mantenga su flotabilidad en todo momento y gafas protectoras.
+
+P: Según el artículo 5 del Real Decreto 1043/2003, los artefactos náuticos de recreo autopropulsados deben contar con:
++ Parada automática del motor si el usuario cae al agua.
+- Limitador de velocidad a 20 nudos en aguas costeras.
+- Radiobaliza personal de 406 MHz para su usuario.
+- Equipo VHF portátil con LSD a bordo del artefacto.
+E: Art. 5.1: dispositivo de seguridad con parada automática del motor en caso de que su usuario caiga al agua.
+
+P: Según el artículo 5 del Real Decreto 1043/2003, los artefactos náuticos de recreo autopropulsados podrán remolcar o arrastrar otros artefactos u objetos flotantes:
++ Solo en caso de salvamento o emergencia.
+- Si el remolcado lleva chaleco salvavidas.
+- Fuera de la franja de 200 metros.
+- Con autorización de la Capitanía.
+E: Art. 5.2: no podrán ser utilizados para remolque o arrastre de otros artefactos u objetos flotantes, salvo en caso de salvamento o emergencia. Tampoco se permiten carreras o persecuciones lúdicas.
+
+P: Según el artículo 6 del Real Decreto 1043/2003, la navegación de los artefactos náuticos de recreo autopropulsados dentro de los recintos portuarios:
++ Está prohibida, incluidos los puertos deportivos.
+- Está permitida en puertos deportivos a 3 nudos.
+- Requiere autorización de la Autoridad Portuaria.
+- Está permitida por los canales balizados de acceso.
+E: Art. 6.5.ª: prohibida la navegación dentro de los recintos portuarios, incluidos los puertos deportivos, y acercarse a menos de 50 m de otros artefactos, motos, buques o embarcaciones. A diferencia de las motos, no hay excepción para los puertos deportivos.
+
+P: Según el artículo 2 del Reglamento aprobado por el Real Decreto 62/2008, las concentraciones náuticas de carácter conmemorativo se caracterizan por la navegación en grupo de embarcaciones normalmente inscritas en:
++ Las listas tercera a séptima, así como extranjeras.
+- Las listas sexta y séptima.
+- Las listas primera a cuarta, así como extranjeras.
+- La lista séptima y las de la federación deportiva.
+E: Art. 2.a): actos colectivos marítimos por una efeméride o de carácter cultural o lúdico, con navegación en grupo de embarcaciones normalmente inscritas en las listas tercera, cuarta, quinta, sexta y séptima, así como extranjeras.
+
+P: Según el artículo 2 del Reglamento aprobado por el Real Decreto 62/2008, en las pruebas náutico-deportivas puede tener la consideración de coordinador de seguridad, cuando así lo regule su legislación sectorial:
++ El comité de regatas.
+- El capitán marítimo.
+- El club organizador.
+- El patrón más antiguo.
+E: Art. 2.e): el coordinador de seguridad lo designa la entidad organizadora; en las pruebas náutico-deportivas tiene esa consideración el comité de regatas, cuando así se regule en la legislación sectorial.
+
+P: Según el artículo 2 del Reglamento aprobado por el Real Decreto 62/2008, las regatas de altura son las pruebas náutico-deportivas de carácter colectivo que tienen lugar:
++ En el mar territorial, la zona contigua, la ZEE y alta mar.
+- Dentro de la zona de servicio de los puertos españoles.
+- En circuitos balizados a más de tres millas de la costa.
+- Entre puertos de una misma capitanía marítima.
+E: Art. 2.c): regatas de altura son las pruebas colectivas en el mar territorial, zona contigua, zona económica exclusiva y alta mar. Las de circuito usan un itinerario señalizado o campo balizado cerca de la costa.
+
+P: Según el artículo 5 del Reglamento aprobado por el Real Decreto 62/2008, si el capitán marítimo aprecia deficiencias en la solicitud de una concentración náutica, requerirá a la entidad organizadora para que las subsane en el plazo, desde la recepción de la solicitud, de:
++ Diez días.
+- Cinco días.
+- Quince días.
+- Un mes.
+E: Art. 5.1: el requerimiento se hace en diez días desde la recepción de la solicitud; si la entidad no subsana en diez días desde la notificación, el capitán marítimo prohíbe el evento. El otorgamiento se notifica en diez días como máximo.
+
+P: Según el artículo 5 del Reglamento aprobado por el Real Decreto 62/2008, las resoluciones del capitán marítimo sobre concentraciones náuticas y pruebas náutico-deportivas son recurribles en alzada ante:
++ El Director General de la Marina Mercante.
+- El Delegado del Gobierno en la comunidad.
+- El Ministro de Transportes.
+- El Presidente de Puertos del Estado.
+E: Art. 5.7: las resoluciones del capitán marítimo son susceptibles de recurso de alzada ante el Director General de la Marina Mercante, cuya resolución pone fin a la vía administrativa.
+
+P: Según el artículo 5 del Reglamento aprobado por el Real Decreto 62/2008, cuando el capitán marítimo suspende un evento ya iniciado, la resolución correspondiente se notificará en un plazo no superior a:
++ 24 horas desde la suspensión.
+- 48 horas desde la suspensión.
+- 10 días desde la suspensión.
+- 72 horas desde la suspensión.
+E: Art. 5.6: la suspensión se comunica por el medio más rápido compatible con la seguridad, sin perjuicio de notificar la resolución en un plazo no superior a 24 horas desde la suspensión.
+
+P: Según el artículo 5 del Reglamento aprobado por el Real Decreto 62/2008, si la importancia del evento lo justifica, el capitán marítimo remite la documentación de seguridad a la Delegación o Subdelegación del Gobierno para que:
++ Coordine con protección civil los apoyos para emergencias.
+- Autorice la ocupación del dominio público portuario.
+- Designe al coordinador de seguridad del evento.
+- Fije las restricciones al tráfico marítimo de la zona.
+E: Art. 5.8: la Delegación o Subdelegación, en coordinación con los órganos de protección civil autonómicos o locales, puede disponer los apoyos necesarios para atender las emergencias.
+
+P: Según el artículo 6 del Reglamento aprobado por el Real Decreto 62/2008, la comprobación de que todos los propietarios de las embarcaciones participantes tienen asegurada su responsabilidad civil, como requisito previo para participar, corresponde a:
++ Las entidades organizadoras.
+- La capitanía marítima.
+- Los propios patrones.
+- El centro de salvamento.
+E: Art. 6: las entidades organizadoras comprobarán que todos los propietarios tienen asegurada la responsabilidad (RD 607/1999), o garantizada con aval a primer requerimiento o con seguro exigido por federaciones.
+
+P: Según el artículo 7 del Reglamento aprobado por el Real Decreto 62/2008, la entidad organizadora comunica por escrito la celebración de una concentración náutica a la capitanía marítima con una antelación mínima de:
++ Treinta días.
+- Quince días.
+- Diez días.
+- Dos meses.
+E: Art. 7.1: al menos con treinta días de antelación, indicando fecha y hora de inicio y final y adjuntando, entre otros, los datos del coordinador de seguridad, las zonas e itinerarios y las pólizas de seguro.
+
+P: Según el artículo 8 del Reglamento aprobado por el Real Decreto 62/2008, el número de embarcaciones de rescate que dispone el coordinador de seguridad de una concentración náutica no será inferior a:
++ Una por cada veinte participantes.
+- Una por cada diez participantes.
+- Dos por cada cincuenta participantes.
+- Una por cada treinta participantes.
+E: Art. 8.3: nunca inferior a una embarcación de rescate por cada veinte participantes, de francobordo bajo, con motor de al menos 25 CV, tripulada por al menos tres personas y a la escucha en el canal de seguridad.
+
+P: Según el artículo 8 del Reglamento aprobado por el Real Decreto 62/2008, el número final de buques y embarcaciones participantes se comunica al centro de coordinación de salvamento marítimo:
++ Al menos dos horas antes del inicio.
+- Al menos veinticuatro horas antes.
+- Al terminar la propia concentración.
+- Al menos diez días antes del evento.
+E: Art. 8.4: el coordinador comunica al centro de salvamento la fecha, horario y zona y, al menos dos horas antes del inicio, el número final de participantes; informa en tiempo real de incidentes y del final del evento.
+
+P: Según el artículo 8 del Reglamento aprobado por el Real Decreto 62/2008, entre las instrucciones que el coordinador de seguridad da a los patrones de una concentración figura la disposición de:
++ Un canal VHF de seguridad, además de la escucha en el canal 16.
+- Un canal VHF de seguridad que sustituye a la escucha del 16.
+- Un teléfono móvil por embarcación, en lugar del VHF.
+- Una frecuencia de onda media para todas las embarcaciones.
+E: Art. 8.5.c): un canal de VHF banda marina como canal de seguridad en el que estarán a la escucha todas las embarcaciones, además de la escucha en el canal 16.
+
+P: Según el artículo 9 del Reglamento aprobado por el Real Decreto 62/2008, toda embarcación participante en una concentración náutica dispondrá como mínimo de:
++ Dos aros salvavidas y uno más por cada veinte personas.
+- Un aro salvavidas y uno más por cada diez personas.
+- Cuatro aros salvavidas, sea cual sea el pasaje.
+- Dos aros salvavidas y uno más por cada cincuenta personas.
+E: Art. 9.2.d) y e): al menos dos aros salvavidas guarnidos con cabo y chalecos para todos; el número de aros aumenta como mínimo en uno por cada veinte personas embarcadas.
+
+P: Según el artículo 9 del Reglamento aprobado por el Real Decreto 62/2008, si la embarcación participante no dispone de amuradas o barandillas fijas, se instalará un barandillado provisional de al menos:
++ 90 centímetros.
+- 60 centímetros.
+- 1 metro.
+- 1,20 metros.
+E: Art. 9.2.b): si la embarcación no dispone de amuradas o barandillas fijas de al menos 90 cm, se dispondrá un barandillado provisional de al menos dicha altura que evite la caída de personas al agua.
+
+P: Según el artículo 9 del Reglamento aprobado por el Real Decreto 62/2008, las embarcaciones que en una concentración porten más personas que las indicadas en sus certificados de seguridad:
++ Solo navegan entre el orto y una hora antes del ocaso, nunca en solitario.
+- Necesitan un despacho específico de la capitanía para cada salida.
+- Pueden navegar de noche si llevan a bordo un tripulante adicional.
+- Quedan excluidas de la concentración por el coordinador de seguridad.
+E: Art. 9.2.h): deberán restringir sus navegaciones al periodo entre el orto y una hora antes del ocaso, y no podrán navegar en solitario, saliendo del puerto con el resto y con los medios de seguridad.
+
+P: Según el artículo 11 del Reglamento aprobado por el Real Decreto 62/2008, en la relación de medios navales de salvamento de una prueba náutico-deportiva, los organizadores:
++ No deben incluir los medios públicos de salvamento.
+- Pueden incluir los medios públicos de salvamento.
+- Deben incluir una unidad de Salvamento Marítimo.
+- Deben incluir los medios de la Guardia Civil del Mar.
+E: Art. 11.1.h): los medios navales deben garantizar por sí mismos la cobertura total de la prueba; los organizadores no deben incluir los medios públicos de salvamento marítimo, sin perjuicio de pedir su ayuda en emergencia.
+
+P: Según el artículo 14 del Reglamento aprobado por el Real Decreto 62/2008, si un requisito de seguridad del Reglamento fuese de imposible cumplimiento para un evento, la entidad organizadora puede solicitar su sustitución con una antelación mínima de:
++ Diez días.
+- Treinta días.
+- Quince días.
+- Cinco días.
+E: Art. 14.2: con al menos diez días de anticipación, la entidad puede solicitar la supresión del requisito y su sustitución por otros acordes con el evento, garantizando la seguridad; el capitán marítimo resuelve motivadamente.
+
+P: Según el artículo 15 del Reglamento aprobado por el Real Decreto 62/2008, en las pruebas de remo, vela infantil, optimist o vela ligera, la relación de embarcaciones de apoyo no debe bajar de:
++ Una por cada diez participantes.
+- Una por cada veinte participantes.
+- Una por cada cinco participantes.
+- Una por cada quince participantes.
+E: Art. 15.5: además de las medidas generales, una embarcación de apoyo por cada diez participantes. La regla general de rescate (arts. 8 y 12) es una por cada veinte.
+
+P: Según el artículo 15 del Reglamento aprobado por el Real Decreto 62/2008, si una prueba de circuito se celebra en aguas de la zona de servicio de un puerto, la autoriza la Autoridad Portuaria previo:
++ Informe vinculante del capitán marítimo.
+- Informe no vinculante de la DGMM.
+- Acuerdo de la federación deportiva.
+- Informe del centro de salvamento.
+E: Art. 15.1 y 15.2: la entidad pide autorización a la Autoridad Portuaria, que requiere informe vinculante del capitán marítimo; la autorización se adjunta a la solicitud ante la capitanía.
+
+P: Según el artículo 15 del Reglamento aprobado por el Real Decreto 62/2008, las regatas de navegantes solitarios que se celebren en aguas españolas solo podrán autorizarse:
++ En la modalidad de circuito.
+- Si son regatas internacionales.
+- Con embarcación de escolta propia.
+- Entre puertos de una capitanía.
+E: Art. 15.7: respecto de las regatas de navegantes solitarios en aguas españolas, solamente podrán autorizarse las que se realicen bajo la modalidad de circuito.
+
+P: Según el artículo 16 del Reglamento aprobado por el Real Decreto 62/2008, si una regata de altura entre puertos españoles afecta a las aguas de varias capitanías marítimas, los criterios de seguridad los establece:
++ El capitán marítimo del puerto de origen, coordinado con los demás.
+- El Director General de la Marina Mercante, oídas las capitanías.
+- Cada capitán marítimo en sus aguas, sin coordinación previa.
+- El capitán marítimo del puerto de llegada de la regata.
+E: Art. 16: el capitán marítimo competente por razón del puerto de origen establece los criterios, en coordinación con los demás capitanes afectados, que conservan sus funciones en su ámbito.
+
+P: Según el artículo 17 del Reglamento aprobado por el Real Decreto 62/2008, los organizadores de una regata internacional que parte de un puerto español informan a los capitanes marítimos de salida o escala con una antelación mínima de:
++ 15 días.
+- 30 días.
+- 10 días.
+- 2 meses.
+E: Art. 17: a las regatas internacionales se les aplican sus propias normas, pero los organizadores informan con al menos 15 días de antelación y los capitanes comprueban la equivalencia de sus medidas de seguridad.
+
+P: Según el artículo 8 del Reglamento aprobado por el Real Decreto 62/2008, antes de la celebración de una concentración náutica, asegurarse de que todas las embarcaciones participantes están cubiertas por sus pólizas de seguro o garantías corresponde:
++ Al coordinador de seguridad.
+- Al capitán marítimo.
+- Al centro de salvamento.
+- A la Autoridad Portuaria.
+E: Art. 8.5.e): entre las actuaciones del coordinador de seguridad figura asegurarse, antes del evento, de que todas las embarcaciones participantes están cubiertas por las pólizas o garantías. La entidad organizadora, por su parte, comprueba los seguros (art. 6) y comunica el evento con 30 días de antelación (art. 7).
+
