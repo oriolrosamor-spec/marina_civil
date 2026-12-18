@@ -1,0 +1,410 @@
+# E097 · Titulaciones náuticas para el gobierno de las embarcaciones de recreo (RD 875/2014)
+# Fuentes: RD 875/2014 consolidado (BOE-A-2014-10344), con el art. 10 en la redacción del RD 1188/2025 (aplicable desde el 1-10-2026).
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: habilitaciones anejas del PER y del patrón de yate (2020 y 2026), lista octava con títulos de recreo (2021), eslora de las embarcaciones de prácticas (2022) y vela ligera en las prácticas (2024).
+
+P: Según el artículo 4 del Real Decreto 875/2014, de titulaciones náuticas de recreo, los títulos regulados en él:
++ No habilitan para gobernar buques de recreo.
+- Habilitan para gobernar buques de recreo de hasta 3.000 GT.
+- Habilitan para buques de recreo con habilitación aneja.
+- Habilitan para buques de recreo sin pasajeros a bordo.
+E: Art. 4.2: en ningún caso los títulos de este real decreto habilitan para el gobierno de buques de recreo (art. 3.2), ni para actividades profesionales marítimas a bordo de ellos.
+
+P: Según el artículo 6 del Real Decreto 875/2014, de titulaciones náuticas de recreo, para obtener el título de patrón de yate es necesario:
++ Tener el título inmediatamente inferior.
+- Haber navegado dos años con el PER.
+- Tener cumplidos veintiún años de edad.
+- Tener el título de patrón para la navegación básica.
+E: Art. 6.2: la licencia de navegación, el PNB y el PER pueden obtenerse de forma directa; para patrón de yate y capitán de yate es necesario estar en posesión del título inmediatamente inferior.
+
+P: Según el artículo 7 del Real Decreto 875/2014, de titulaciones náuticas de recreo, los títulos confieren atribuciones de carácter básico, atribuciones de carácter complementario y:
++ Habilitaciones anejas.
+- Atribuciones profesionales.
+- Licencias federativas de recreo.
+- Certificados de especialidad.
+E: Art. 7: atribuciones básicas, inherentes al título; complementarias, con los requisitos de los anexos V o VI; y habilitaciones anejas, con los requisitos del capítulo VII.
+
+P: Según el artículo 8 del Real Decreto 875/2014, de titulaciones náuticas de recreo, las atribuciones básicas del patrón de yate permiten gobernar embarcaciones a motor de hasta 24 metros de eslora en la zona comprendida entre la costa y una línea paralela trazada a:
++ 150 millas.
+- 60 millas.
+- 200 millas.
+- 100 millas.
+E: Art. 8.b): patrón de yate, embarcaciones de recreo a motor de hasta 24 m, entre la costa y una paralela a 150 millas. El capitán de yate navega sin límites geográficos.
+
+P: Según el artículo 8 del Real Decreto 875/2014, de titulaciones náuticas de recreo, las atribuciones básicas del patrón de embarcaciones de recreo comprenden el gobierno de embarcaciones a motor de hasta:
++ 15 m, a 12 millas de la costa y entre islas de Baleares y Canarias.
+- 12 m, a 12 millas de la costa y entre la Península y Baleares.
+- 15 m, a 25 millas de la costa, sin navegación entre islas.
+- 24 m, a 12 millas de la costa y entre islas de Baleares y Canarias.
+E: Art. 8.c): PER, motor hasta 15 m entre la costa y una paralela a 12 millas, y entre islas de los archipiélagos balear y canario. Los 24 m y la travesía Península–Baleares son atribuciones complementarias (art. 9.c).
+
+P: Según el artículo 8 del Real Decreto 875/2014, de titulaciones náuticas de recreo, el patrón para la navegación básica puede gobernar embarcaciones de recreo a motor de hasta 8 metros de eslora siempre que no se alejen de un puerto, marina o lugar de abrigo más de:
++ 5 millas.
+- 3 millas.
+- 12 millas.
+- 2 millas.
+E: Art. 8.d): PNB, motor hasta 8 m, siempre que la embarcación no se aleje más de 5 millas en cualquier dirección de un puerto, marina o lugar de abrigo. La vela hasta 8 m es su atribución complementaria.
+
+P: Según el artículo 9 del Real Decreto 875/2014, de titulaciones náuticas de recreo, el patrón de embarcaciones de recreo con atribuciones complementarias puede gobernar embarcaciones a motor de hasta 24 metros para navegar:
++ Entre la Península Ibérica y las Islas Baleares.
+- Entre la Península Ibérica y las Islas Canarias.
+- Hasta 60 millas de la costa peninsular.
+- Hasta 150 millas de la costa peninsular.
+E: Art. 9.c).5.º: motor hasta 24 m entre la Península y las Baleares, incluidas las islas intermedias; además, hasta 24 m a 12 millas y entre islas de los archipiélagos balear y canario.
+
+P: Según el artículo 9 del Real Decreto 875/2014, de titulaciones náuticas de recreo, las atribuciones complementarias del capitán de yate le permiten gobernar:
++ Embarcaciones a vela de hasta 24 metros, sin límites geográficos.
+- Embarcaciones a motor de más de 24 metros, sin límites geográficos.
+- Buques de recreo de hasta 500 GT dedicados al chárter.
+- Embarcaciones a vela de hasta 24 metros, hasta 150 millas.
+E: Art. 9.a): capitán de yate, embarcaciones de recreo a vela de hasta 24 m, sin límites geográficos. El patrón de yate tiene la misma atribución hasta 150 millas (art. 9.b).
+
+P: Según el artículo 10 del Real Decreto 875/2014, en la redacción del RD 1188/2025, NO se precisa título para el uso privado de embarcaciones a motor de hasta 5 metros de eslora y con una potencia nominal máxima de:
++ 15 CV, sin dispositivo reductor de potencia.
+- 20 CV, con o sin dispositivo reductor.
+- 11,26 kW, con dispositivo reductor.
+- 25 CV, sin dispositivo reductor de potencia.
+E: Art. 10.1.a) (RD 1188/2025, aplicable desde el 1-10-2026): uso privado de embarcaciones a motor de hasta 5 m y 15 CV de potencia nominal máxima, sin dispositivo reductor. La redacción anterior hablaba de 11,26 kW.
+
+P: Según el artículo 10 del Real Decreto 875/2014, en la redacción del RD 1188/2025, en los supuestos en que no se exige titulación, las embarcaciones o artefactos no pueden alejarse del puerto, marina o playa de salida más de:
++ 2 millas, en navegación diurna.
+- 3 millas, de día o de noche.
+- 5 millas, en navegación diurna.
+- 1 milla, en navegación diurna.
+E: Art. 10.1, último párrafo: no se permite alejarse más de 2 millas del puerto, marina o playa de salida, y la actividad se realiza en navegación diurna. Hace falta tener 18 años.
+
+P: Según el artículo 10 del Real Decreto 875/2014, en la redacción del RD 1188/2025, quedan fuera del régimen de excepción de titulación:
++ Las motos náuticas.
+- Los artefactos de playa.
+- Los veleros de 6 metros.
+- Las neumáticas de 4 metros.
+E: Art. 10.2: se exceptúan de este régimen las motos náuticas, que necesitan título o licencia. Sí están incluidos los artefactos flotantes o de playa y la vela deportiva hasta 6 m.
+
+P: Según el artículo 10 del Real Decreto 875/2014, para la preparación y participación en competiciones marítimo-deportivas oficiales:
++ No se exigen los requisitos de edad ni de titulación.
+- Se exige el título de PNB a partir de los 16 años.
+- Se exige la licencia federativa de navegación.
+- Se exige autorización previa de la Capitanía.
+E: Art. 10.4: no es necesario cumplir con los requisitos de edad ni de titulación del real decreto para la preparación y participación en competiciones marítimo-deportivas oficiales.
+
+P: Según el artículo 11 del Real Decreto 875/2014, la licencia de navegación expedida por las federaciones de vela y motonáutica o por las escuelas náuticas habilita para el gobierno de embarcaciones de recreo de hasta:
++ 6 metros y de motos náuticas, de día y a 2 millas.
+- 8 metros y de motos náuticas, de día y a 5 millas.
+- 6 metros, sin motos náuticas, de día y a 2 millas.
+- 5 metros y de motos náuticas, de día y a 3 millas.
+E: Art. 11.1: motos náuticas y embarcaciones de recreo de hasta 6 m con potencia adecuada según el fabricante, en navegación diurna y a no más de 2 millas de un puerto, marina o lugar de abrigo.
+
+P: Según el artículo 11 del Real Decreto 875/2014, una vez expedida la licencia de navegación, la federación o escuela debe comunicarlo a la administración competente por medios telemáticos en un plazo máximo de:
++ 5 días hábiles.
+- 10 días hábiles.
+- 15 días naturales.
+- 1 mes natural.
+E: Art. 11.5: plazo máximo de 5 días hábiles desde el otorgamiento. Si no comunica, se le apercibe de la posible suspensión, que se hace efectiva si no comunica en 3 meses (art. 11.6).
+
+P: Según el artículo 13 del Real Decreto 875/2014, los menores que hayan cumplido 16 años, con el consentimiento escrito de sus padres o tutores, pueden obtener:
++ La licencia de navegación y el PNB.
+- El PNB y el PER con limitación de potencia.
+- La licencia, sin poder obtener el PNB.
+- Cualquier título, salvo el capitán de yate.
+E: Art. 13: la edad general es 18 años al hacer las pruebas; con 16 años y consentimiento escrito, se pueden obtener la licencia de navegación y el título de patrón para la navegación básica.
+
+P: Según el artículo 15 del Real Decreto 875/2014, el número máximo de alumnos que pueden participar conjuntamente en cada práctica o curso de formación, salvo excepciones de los anexos, es de:
++ 8 alumnos.
+- 5 alumnos.
+- 10 alumnos.
+- 4 alumnos por instructor.
+E: Art. 15.8: máximo de 8 personas, salvo excepciones; el instructor puede aumentar el número por razones operativas sin superar nunca las personas del certificado de navegabilidad. En radio, 2 alumnos por puesto y 4 puestos por simulador.
+
+P: Según el artículo 15 del Real Decreto 875/2014, pueden realizarse en aguas interiores:
++ Las prácticas de la licencia, del PNB y las complementarias de vela.
+- Las prácticas de seguridad y navegación de todos los títulos.
+- Las prácticas del PER y del patrón de yate con buen tiempo.
+- Las prácticas de radiocomunicaciones y las de navegación.
+E: Art. 15.4: salvo las prácticas de seguridad y navegación de la licencia y del PNB, y las complementarias de vela, que pueden hacerse en aguas interiores, las prácticas reglamentarias se hacen en aguas marítimas.
+
+P: Según el artículo 15 del Real Decreto 875/2014, al finalizar cada una de las prácticas en las que se usen embarcaciones, la escuela o federación debe:
++ Descargar los datos del AIS y guardar un registro digital.
+- Remitir el diario de navegación a la Capitanía Marítima.
+- Comunicar la práctica a Salvamento Marítimo por VHF.
+- Archivar la grabación del registrador de datos de la travesía.
+E: Art. 15.10: finalizada cada práctica, se descargan los datos del equipo AIS que deben llevar las embarcaciones y se mantiene un registro digital. Además, se lleva el registro del art. 15.11.
+
+P: Según el artículo 15 del Real Decreto 875/2014, las federaciones de vela y motonáutica que cumplan los requisitos de las escuelas pueden impartir las prácticas y cursos de formación relacionados con:
++ El PNB y la licencia de navegación.
+- El PER y el patrón de yate.
+- Todos los títulos de recreo.
+- La licencia y el PER.
+E: Art. 15.3: las federaciones pueden impartir las prácticas básicas, complementarias y cursos relacionados con el título de patrón para la navegación básica y la licencia de navegación, si cumplen los requisitos del capítulo VI.
+
+P: Según el artículo 21 del Real Decreto 875/2014, la vigencia del informe de aptitud psicofísica que se aporta al solicitar la tarjeta es de:
++ Dos años desde su expedición.
+- Un año y medio desde su expedición.
+- Cinco años desde su expedición.
+- Seis meses desde su expedición.
+E: Art. 21.2: el informe de aptitud psicofísica debe estar en vigor al solicitar la tarjeta; su vigencia es de dos años desde su expedición.
+
+P: Según el artículo 21 del Real Decreto 875/2014, si el informe de aptitud psicofísica implica la inaptitud para el gobierno de las embarcaciones de recreo:
++ Se produce la caducidad del título.
+- Se suspende el título durante un año entero.
+- Se limitan las atribuciones al PNB.
+- Se exige un nuevo examen práctico.
+E: Art. 21.4: la inaptitud produce la caducidad del título. Si el informe es de apto con condiciones, la administración mantiene el título o limita sus atribuciones (art. 21.5).
+
+P: Según el artículo 22 del Real Decreto 875/2014, la aptitud psicofísica para el manejo de embarcaciones de recreo la acreditan:
++ Los Centros de Reconocimiento de Conductores.
+- Los servicios médicos de las capitanías marítimas.
+- Los médicos del Instituto Social de la Marina, en exclusiva.
+- Los centros de salud del sistema público autonómico.
+E: Art. 22.1 y 22.3: los CRC, de forma análoga a los permisos de conducir no profesionales. También vale el certificado médico de embarque marítimo del ISM en vigor o, para militares, el de médicos militares.
+
+P: Según el artículo 22 del Real Decreto 875/2014, quien acredite que obtuvo o renovó su permiso de conducir hace menos de dos años no necesita un nuevo reconocimiento psicofísico, pero sí:
++ Una revisión de la visión de colores en un CRC.
+- Un electrocardiograma en un centro autorizado.
+- Una prueba de audición en el Instituto Social de la Marina.
+- Una declaración médica firmada por su médico de familia.
+E: Art. 22.7 y 22.8: no hace falta nuevo reconocimiento, pero sí una revisión de la visión ocular para diferenciar los colores, especialmente verde y rojo, en un CRC.
+
+P: Según el artículo 23 del Real Decreto 875/2014, la tarjeta del título debe solicitarse, desde la publicación de las notas definitivas o la superación de prácticas o curso de radio, en un plazo máximo de:
++ 24 meses.
+- 18 meses.
+- 30 meses.
+- 48 meses.
+E: Art. 23.3: plazo máximo de 24 meses; superarlo supone el decaimiento de los derechos y la necesidad de aprobar de nuevo el examen teórico y superar las prácticas y el curso de radio.
+
+P: Según el artículo 25 del Real Decreto 875/2014, mientras se tramita la expedición de la tarjeta, el solicitante puede gobernar embarcaciones de recreo dentro de sus atribuciones:
++ Hasta 3 meses, en aguas territoriales, con copia de la solicitud.
+- Hasta 6 meses, en cualquier aguas, con copia de la solicitud.
+- Hasta 1 mes, en aguas interiores, con el certificado de prácticas.
+- Hasta 3 meses, en cualquier aguas, con el certificado de examen.
+E: Art. 25: durante un periodo máximo de 3 meses desde la solicitud, limitando la navegación a aguas territoriales españolas y llevando a bordo copia cotejada de la solicitud.
+
+P: Según el artículo 26 del Real Decreto 875/2014, los títulos de recreo:
++ No caducan; al obtener uno superior, los inferiores quedan anulados.
+- Caducan a los diez años y deben revalidarse con nuevas prácticas.
+- No caducan, y el titular conserva válidos todos los inferiores.
+- Caducan si no se renueva la tarjeta en el plazo de dos años.
+E: Art. 26.1: los títulos no están sujetos a caducidad, sin perjuicio de que, al poseer cualquiera de ellos, los de inferior rango queden anulados. Lo que se renueva es la tarjeta.
+
+P: Según el artículo 26 del Real Decreto 875/2014, las tarjetas tienen una validez de 10 años, pero cuando el titular ha cumplido 70 años la renovación se solicita cada:
++ 5 años.
+- 3 años y medio.
+- 2 años y medio.
+- 4 años y medio.
+E: Art. 26.2: tarjetas válidas 10 años; cumplidos los 70, la renovación se pide cada 5 años. También se renuevan por pérdida, deterioro, robo, cambio de datos o de atribuciones.
+
+P: Según el artículo 26 del Real Decreto 875/2014, la solicitud de renovación de una tarjeta de recreo se presenta ante:
++ La administración que expidió el título original.
+- La capitanía marítima del domicilio del titular.
+- Cualquier escuela náutica de recreo autorizada.
+- La administración del lugar donde esté la embarcación.
+E: Art. 26.6: la solicitud de renovación se efectuará ante la administración que expidió el título original.
+
+P: Según el artículo 33 del Real Decreto 875/2014, la eslora mínima de las embarcaciones de las escuelas dedicadas a las prácticas para el PNB y el PER es de:
++ 6 metros.
+- 4,5 metros.
+- 8,5 metros.
+- 7,5 metros.
+E: Art. 33.1: 6 m para las prácticas de PNB y PER, y 11,50 m para patrón y capitán de yate; las semirrígidas, solo para la licencia de navegación y con 4,5 m como mínimo.
+
+P: Según el artículo 33 del Real Decreto 875/2014, las embarcaciones semirrígidas de las escuelas, con una eslora mínima de 4,5 metros, solo pueden usarse para las prácticas de:
++ La licencia de navegación.
+- El patrón para navegación básica.
+- Las atribuciones complementarias de vela.
+- El curso de radiooperador.
+E: Art. 33.1: no se pueden usar embarcaciones de vela ligera ni neumáticas; las semirrígidas, con un mínimo de 4,5 m, se pueden usar únicamente para las prácticas de la licencia de navegación.
+
+P: Según el artículo 33 del Real Decreto 875/2014, las embarcaciones de prácticas para los títulos de patrón de yate y capitán de yate deben ir equipadas, como poco, con lo exigido para la zona de navegación:
++ Zona 2.
+- Zona 3, como para el PER.
+- Zona 4, como para el PNB.
+- Zona 5, como para la licencia.
+E: Art. 33.2: licencia, zona 5; PNB y PER, zona 4; patrón y capitán de yate y prácticas reglamentarias de navegación, zona 2. Todas llevan además AIS tipo B con exportación de datos y las banderas A, C y N.
+
+P: Según el artículo 33 del Real Decreto 875/2014, además del equipo de su zona, todas las embarcaciones de prácticas de las escuelas llevan a bordo:
++ Un AIS tipo B con exportación de datos y las banderas A, C y N.
+- Un radar, un GPS cartográfico y la bandera nacional de popa.
+- Un AIS tipo A, una radiobaliza y las banderas N y C.
+- Un equipo de radio de onda media y las banderas A y B.
+E: Art. 33.2: AIS tipo «B» con capacidad de extracción y exportación de datos, sonda y las banderas «A», «C» y «N» del Código Internacional de Señales; según el título, además corredera, radar, ancla de capa y arneses.
+
+P: Según el artículo 34 del Real Decreto 875/2014, la habilitación aneja para prestar servicios de transporte de suministros a otras embarcaciones o buques de recreo permite navegar desde el puerto, marina o playa de salida hasta una distancia máxima de:
++ 5 millas.
+- 3 millas.
+- 12 millas.
+- 2 millas.
+E: Art. 34.1.a): transporte de suministros dentro de las aguas interiores y del mar territorial españoles, hasta 5 millas del puerto, puerto deportivo, marina o playa de salida, con embarcaciones de recreo y motos.
+
+P: Según el artículo 34 del Real Decreto 875/2014, la habilitación aneja para patronear embarcaciones de recreo con hasta seis pasajeros en excursiones turísticas y pesca de recreo puede obtenerse por:
++ El capitán de yate y el patrón de yate.
+- El PER, el patrón de yate y el capitán de yate.
+- Cualquier titulado de recreo con formación básica.
+- El capitán de yate y el PER con complementarias.
+E: Art. 34.2: solo los poseedores de los títulos de capitán de yate y patrón de yate pueden patronear embarcaciones de recreo con hasta 6 pasajeros para excursiones turísticas y pesca de recreo, en el ámbito de 5 millas del art. 34.1.a).
+
+P: Según el artículo 34 del Real Decreto 875/2014, entre las habilitaciones anejas que pueden obtener los titulados de PER, patrón de yate y capitán de yate figura:
++ El gobierno de embarcaciones para socorrismo en playas.
+- El transporte de seis pasajeros en excursiones turísticas.
+- El gobierno de buques de recreo de más de 24 metros.
+- La enseñanza de prácticas en escuelas náuticas.
+E: Art. 34.1: suministros, atraque, fondeo, remolque y traslado, pruebas de mar y socorrismo en playas. El transporte de hasta 6 pasajeros es solo para patrón y capitán de yate (art. 34.2).
+
+P: Según el artículo 35 del Real Decreto 875/2014, para obtener las habilitaciones anejas es necesario disponer de las atribuciones complementarias del título y haber efectuado:
++ El curso de formación básica en seguridad del STCW.
+- El curso de radiooperador de largo alcance.
+- Seis meses de navegación con el título.
+- Un curso de primeros auxilios sanitarios.
+E: Art. 35: atribuciones complementarias y curso de formación básica en seguridad de la sección A-VI/1 del Código de Formación STCW, en un centro homologado por la DGMM.
+
+P: Según el artículo 35 del Real Decreto 875/2014, cuando las actividades de las habilitaciones anejas se realizan en motos náuticas, la carga transportada no puede superar:
++ 50 kilos.
+- 150 kilos.
+- 120 kilos.
+- 80 kilos.
+E: Art. 35.4: en motos, a no más de 5 millas del puerto, marina o playa, sin más pasajeros que los indicados por el fabricante y con una carga no superior a 50 kilos.
+
+P: Según el artículo 36 del Real Decreto 875/2014, la habilitación aneja de un titulado de recreo es válida:
++ Mientras estén en vigor el título y el certificado de formación básica.
+- Durante cinco años, renovables con nuevas prácticas complementarias.
+- Mientras esté en vigor el título, con independencia de otros requisitos.
+- Durante diez años, igual que la tarjeta del título de recreo.
+E: Art. 36.2: la habilitación es válida siempre que estén en vigor el título para el gobierno de embarcaciones de recreo y el certificado de formación básica en seguridad. La solicitud se dirige al Director General de la Marina Mercante.
+
+P: Según la disposición adicional primera del Real Decreto 875/2014, el gobierno por titulados de recreo de embarcaciones de lista octava adscritas a entidades sin ánimo de lucro con fines humanitarios o de salvamento requiere:
++ Autorización de la DGMM, a través de la capitanía marítima.
+- Una habilitación aneja de salvamento expedida por la escuela.
+- El título de capitán de yate y un curso de salvamento.
+- Inscribir la embarcación en la lista séptima de recreo.
+E: DA 1.ª.1: la DGMM, a través de las capitanías marítimas, puede autorizar a los titulados de recreo para gobernar embarcaciones de lista 8.ª adscritas a organismos, entidades públicas u organizaciones humanitarias sin ánimo de lucro con fines humanitarios, científicos o de salvamento.
+
+P: Según la disposición adicional primera del Real Decreto 875/2014, la solicitud para gobernar una embarcación de lista octava con título de recreo se resuelve en un plazo de:
++ 15 días hábiles, con silencio positivo.
+- 1 mes, con silencio negativo.
+- 3 meses, con silencio positivo.
+- 10 días hábiles, con silencio negativo.
+E: DA 1.ª.3 y 4: si falta documentación se dan 10 días para subsanar; el plazo de resolución es de 15 días hábiles y el silencio es positivo. Contra la resolución cabe alzada ante el Director General.
+
+P: Según la disposición adicional primera del Real Decreto 875/2014, la autorización a un titulado de recreo para gobernar embarcaciones de lista octava tiene validez:
++ Mientras preste servicios con la entidad.
+- Durante un año, renovable ante la capitanía.
+- Durante cinco años desde la resolución.
+- Mientras esté en vigor el despacho del buque.
+E: DA 1.ª.5: las autorizaciones tienen validez por el periodo en el que el solicitante preste servicios con la entidad para la que realice sus actividades.
+
+P: Según la disposición adicional segunda del Real Decreto 875/2014, una embarcación adaptada a la discapacidad de quien la gobierna mediante obras realizadas por un taller distinto del fabricante se somete a:
++ Un reconocimiento adicional de una entidad colaboradora.
+- Una inspección inicial de la Dirección General de la Marina Mercante.
+- Una nueva evaluación de conformidad para el marcado CE.
+- Una prueba de mar ante la capitanía marítima del puerto.
+E: DA 2.ª.3: si las obras de adaptación las hace un taller distinto del fabricante, reconocimiento adicional de una entidad colaboradora. Si la adapta el propio fabricante, inspección inicial de la DGMM (DA 2.ª.2).
+
+P: Según la disposición adicional tercera del Real Decreto 875/2014, una embarcación de recreo española puede alquilarse a una persona física con título o certificado habilitante expedido por el país de su nacionalidad o residencia, si ese país:
++ Pertenece al EEE o figura en el anexo IX.
+- Ha ratificado el Convenio STCW de 1978.
+- Es miembro de la OMI y de la Unión Europea a la vez.
+- Tiene convenio bilateral firmado con España.
+E: DA 3.ª.1: el título o certificado debe estar expedido por el país de su nacionalidad o residencia, siempre que pertenezca al Espacio Económico Europeo o esté recogido en el anexo IX.
+
+P: Según el artículo 5 del Real Decreto 875/2014, los titulados profesionales de la sección de puente de la marina mercante y del sector pesquero pueden gobernar embarcaciones de recreo:
++ Según las atribuciones de su título profesional.
+- Si obtienen además el título de patrón de yate.
+- Si han convalidado su título por uno de recreo.
+- Hasta 12 millas, con independencia de su título profesional.
+E: Art. 5.1 a 5.3: pueden gobernar embarcaciones de recreo de acuerdo con las atribuciones de su título profesional, llevando a bordo su tarjeta profesional en vigor.
+
+P: Según el artículo 31 del Real Decreto 875/2014, para impartir el curso de formación en radiocomunicaciones del patrón para la navegación básica, el instructor puede ser oficial radioelectrónico o tener un título de puente junto con el certificado de:
++ Operador restringido del SMSSM.
+- Operador general del SMSSM.
+- Radiotelefonista de VHF.
+- Operador de radio de largo alcance.
+E: Art. 31.2.b): oficial radioelectrónico de primera o segunda, o el título de operador restringido del SMSSM junto a un título de puente. Para los cursos de corto y largo alcance se exige operador general (art. 31.2.a).
+
+P: Según el artículo 37 del Real Decreto 875/2014, si se comprueba que una escuela náutica incumple los requisitos, la Dirección General de la Marina Mercante:
++ Suspende provisionalmente su actividad hasta que subsane.
+- Revoca de inmediato y sin más trámite su declaración responsable.
+- Anula los títulos obtenidos por sus alumnos en ese año.
+- Comunica el hecho a la comunidad autónoma para que actúe ella.
+E: Art. 37.2 y 37.3: la DGMM suspende provisionalmente la actividad hasta la subsanación e incoa, en su caso, el procedimiento sancionador; la suspensión pasa a definitiva si se impone como sanción accesoria o si no se subsana.
+
+P: Según el artículo 6 del Real Decreto 875/2014, los poseedores de las tarjetas y de la licencia de navegación deben llevar estos documentos a bordo:
++ Siempre que se hagan a la mar.
+- Cuando naveguen fuera de 12 millas.
+- Cuando lleven pasajeros a bordo.
+- Si se lo requiere la capitanía.
+E: Art. 6.4: los poseedores de las tarjetas y de la licencia deberán llevar a bordo dichos documentos siempre que se hagan a la mar. El art. 23.2 lo reitera para el patrón.
+
+P: Según el artículo 21 del Real Decreto 875/2014, si se modifican las condiciones psicofísicas del titular de forma que puedan afectar al gobierno de las embarcaciones, debe aportar un nuevo informe de aptitud en el plazo de:
++ 3 meses.
+- 1 mes y medio.
+- 6 meses.
+- 45 días.
+E: Art. 21.3: el interesado, por sí mismo o a instancia de la administración, debe hacer un nuevo reconocimiento y aportar el nuevo informe de aptitud en el plazo de 3 meses.
+
+P: Según el artículo 24 del Real Decreto 875/2014, la solicitud de las tarjetas expedidas por la Dirección General de la Marina Mercante va dirigida a:
++ El Director General de la Marina Mercante.
+- El capitán marítimo del domicilio del interesado.
+- La escuela náutica que impartió las prácticas.
+- La Delegación del Gobierno de la comunidad.
+E: Art. 24: la solicitud se presenta preferentemente por medios telemáticos, dirigida al Director General de la Marina Mercante, con las tasas, los certificados de prácticas y cursos y el informe de aptitud psicofísica.
+
+P: Según el artículo 15 del Real Decreto 875/2014, en los cursos de formación de radiooperador de corto y largo alcance se permite un máximo de:
++ 2 alumnos por puesto y 4 puestos por simulador.
+- 4 alumnos por puesto y 2 puestos por simulador.
+- 1 alumno por puesto y 8 puestos por simulador.
+- 3 alumnos por puesto y 3 puestos por simulador.
+E: Art. 15.8, segundo párrafo: en los cursos de radiocomunicaciones se permiten 2 alumnos por puesto de simulador homologado y un máximo de 4 puestos por simulador.
+
+P: Según el artículo 23 del Real Decreto 875/2014, la anotación de las atribuciones complementarias obtenidas tras las prácticas correspondientes debe solicitarse a la administración competente en un plazo máximo de:
++ Dos años desde su realización.
+- Seis meses desde su realización.
+- Un año desde su realización.
+- Tres meses desde su realización.
+E: Art. 23.4: a estas prácticas no se aplica el plazo general de 24 meses, pero la solicitud de anotación debe hacerse en dos años desde su realización, perdiendo su validez en otro caso.
+
+P: Según el artículo 22 del Real Decreto 875/2014, una discrepancia entre dos Centros de Reconocimiento de Conductores sobre la aptitud de un aspirante se dirime por la autoridad sanitaria provincial o por:
++ Un tercer centro designado por la DGMM.
+- El médico del Instituto Social de la Marina.
+- La capitanía marítima de su domicilio.
+- Un tribunal médico de la comunidad autónoma.
+E: Art. 22.5: la discrepancia se dirime de forma análoga a la de los conductores, por la autoridad sanitaria provincial o mediante un tercer centro designado al efecto por la Dirección General de la Marina Mercante.
+
+P: Según el artículo 34 del Real Decreto 875/2014, la habilitación aneja para realizar actividades de atraque, fondeo, remolque o desplazamiento de embarcaciones de recreo permite su traslado a otro puerto siempre que la navegación no se aleje de la costa más de:
++ 5 millas.
+- 12 millas.
+- 3 millas.
+- 10 millas.
+E: Art. 34.1.b): atraque, fondeo, remolque o desplazamiento dentro de puertos, marinas o playas, y traslado a otro puerto o lugar si la navegación no tiene lugar a más de cinco millas de la costa.
+
+P: Según el artículo 35 del Real Decreto 875/2014, en el ejercicio de las habilitaciones anejas el número de pasajeros transportados:
++ No puede superar 6 personas.
+- No puede superar 12 personas.
+- Lo fija el certificado de navegabilidad.
+- No puede superar 10 personas.
+E: Art. 35.3: no se puede trasladar más pasajeros o carga de aquellos para los que esté diseñada la embarcación, y en ningún caso más de 6 pasajeros.
+
+P: Según el artículo 35 del Real Decreto 875/2014, la habilitación aneja faculta para las actividades de prestación de servicio en las embarcaciones de recreo cuyo gobierno permita el título:
++ Incluidas las de la lista sexta.
+- Salvo las de la lista sexta.
+- Incluidas las de la lista octava.
+- Salvo las de la lista séptima.
+E: Art. 35.2: la habilitación faculta para esas actividades en embarcaciones de recreo para las que tengan facultado el gobierno, incluidas las matriculadas en la lista 6.ª, con respeto a las condiciones de seguridad exigibles.
+
+P: Según el artículo 26 del Real Decreto 875/2014, para los residentes en el extranjero que renuevan su tarjeta de recreo, el informe de aptitud psicofísica:
++ Puede expedirlo un facultativo del país de residencia.
+- Debe expedirlo un Centro de Reconocimiento español.
+- Debe expedirlo el consulado español del país.
+- No se exige mientras residan en el extranjero.
+E: Art. 26.5: para los residentes en el extranjero, el informe de aptitud psicofísica de la renovación podrá ser expedido por un facultativo del país de residencia.
+
+P: Según la disposición adicional primera del Real Decreto 875/2014, contra la resolución del capitán marítimo sobre la autorización para gobernar embarcaciones de lista octava con título de recreo cabe:
++ Recurso de alzada ante el Director General.
+- Recurso de reposición ante el propio capitán.
+- Recurso contencioso directo ante la Audiencia.
+- Reclamación ante el Delegado del Gobierno.
+E: DA 1.ª.6: contra la resolución del capitán marítimo se podrá interponer recurso de alzada ante el Director General de la Marina Mercante.
+
+P: Según el artículo 33 del Real Decreto 875/2014, las embarcaciones dedicadas a las prácticas de la licencia de navegación deben ir equipadas, como poco, con lo exigido para la zona de navegación:
++ Zona 5.
+- Zona 4, como para el PNB.
+- Zona 3, como para el PER.
+- Zona 2, como para el patrón de yate.
+E: Art. 33.2.1.º: licencia de navegación, zona 5, con AIS tipo B, sonda y banderas A, C y N; PNB y PER, zona 4; patrón y capitán de yate, zona 2.

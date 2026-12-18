@@ -610,5 +610,9 @@
   {"titulo": "Real Decreto 259/2002, seguridad en la utilización de las motos náuticas", "boe": "BOE-A-2002-4919", "alcance": "Texto consolidado, con la reforma del RD 238/2019", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-4919"},
   {"titulo": "Real Decreto 1043/2003, artefactos náuticos de recreo autopropulsados", "boe": "BOE-A-2003-15477", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-15477"},
   {"titulo": "Real Decreto 62/2008, Reglamento de concentraciones náuticas y pruebas náutico-deportivas", "boe": "BOE-A-2008-2112", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2112"}
+ ],
+ "E097": [
+  {"titulo": "Real Decreto 875/2014, titulaciones náuticas para el gobierno de las embarcaciones de recreo", "boe": "BOE-A-2014-10344", "alcance": "Texto consolidado, con el art. 10 en la redacción del RD 1188/2025", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10344"},
+  {"titulo": "Real Decreto 1188/2025 (modifica el art. 10 del RD 875/2014 desde el 1-10-2026)", "boe": "BOE-A-2025-27010", "alcance": "Disposición modificadora", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-27010"}
  ]
 }
