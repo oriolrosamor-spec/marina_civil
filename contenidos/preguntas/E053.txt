@@ -54,7 +54,7 @@ E: Código OR, parte 1, sección 5.
 
 P: Según el Código OR y la regla I/6 del SOLAS, cuando una organización reconocida expide un certificado reglamentario a un buque, la responsabilidad principal corresponde:
 + Al Estado de abanderamiento, sin perjuicio de la responsabilidad de la OR en su delegación.
-- A la organización reconocida en todo caso, que responde en exclusiva frente a terceros perjudicados.
+- A la organización reconocida, que responde en exclusiva frente a terceros perjudicados.
 - Al Estado rector del puerto en el que el buque haga escala tras la expedición del certificado.
 - Al armador o a la compañía, sin intervención de ninguna autoridad marítima del Estado.
 E: SOLAS I/6 (la Administración garantiza incondicionalmente la integridad y eficacia del reconocimiento) y Código OR, parte 1, sección 4. Es la cuestión de 2026.
@@ -154,7 +154,7 @@ P: Conforme a la parte 2 del Código OR, el personal de una OR que efectúa la c
 + Dos años, o titulación náutica con experiencia de oficial, y dominio del inglés.
 - Cuatro años, sin que se admita la titulación náutica como alternativa.
 - Un año, completado con un periodo de prácticas en la propia OR.
-- Cinco años, y una experiencia de mando de al menos dos años.
+- Cinco años, y una experiencia de mando de dos años.
 E: Código OR, parte 2, 4.2.5.
 
 P: Según la parte 2 del Código OR, cuando una OR subcontrata un servicio que afecta a la conformidad, a efectos de su responsabilidad ante el Estado de abanderamiento:
@@ -257,7 +257,7 @@ E: RD 877/2011, artículo 3.4.
 
 P: Conforme al artículo 4 del Real Decreto 877/2011, la Administración marítima podrá presentar a la Comisión solicitudes especiales de reconocimiento limitado a:
 + Ciertos tipos, tamaños o usos de buques.
-- Las organizaciones con sede en España, para buques de pesca exclusivamente.
+- Las organizaciones con sede en España, para buques de pesca.
 - Un periodo máximo de dos años, renovable por iguales periodos.
 - Las funciones de arqueo, excluidas las demás funciones de certificación.
 E: RD 877/2011, artículo 4.
@@ -265,7 +265,7 @@ E: RD 877/2011, artículo 4.
 P: Según el artículo 6 del Real Decreto 877/2011, para ser autorizadas a actuar en nombre de la DGMM, las organizaciones reconocidas deben tener:
 + Un centro de carácter permanente en España.
 - Su sede social en un Estado miembro.
-- Al menos cien buques españoles clasificados.
+- Cien buques españoles clasificados.
 - Un capital social mínimo fijado por orden.
 E: RD 877/2011, artículo 6.1: reconocidas en un Estado miembro o en otro con reciprocidad.
 
@@ -278,7 +278,7 @@ E: RD 877/2011, artículo 6.1, supuestos a) a h) (redacción del RD 927/2020). L
 
 P: Según el artículo 6 del Real Decreto 877/2011, en su redacción vigente, las organizaciones autorizadas pueden actuar en nombre de la DGMM cuando un buque español recale en puerto español:
 + En días inhábiles o fuera del horario de trabajo, o si la Capitanía no puede prestar el servicio.
-- Únicamente cuando el capitán marítimo lo autorice por escrito en cada caso concreto.
+- Cuando el armador lo solicite, aunque la Capitanía pueda prestar el servicio.
 - Solo si el buque tiene más de 30 años y debe renovar su certificado de seguridad.
 - En ningún caso, porque en puerto español solo actúa la Inspección Marítima.
 E: RD 877/2011, artículo 6.1.e).
@@ -350,7 +350,7 @@ P: Según el artículo 8 del Real Decreto 877/2011, si un tribunal declara respo
 + La Administración podrá exigir una indemnización a la organización.
 - La Administración responderá sola, sin poder repetir contra la organización.
 - La organización responderá solo si el buque estaba en puerto español.
-- La responsabilidad se repartirá por mitades entre ambas en todo caso.
+- La responsabilidad se repartirá por mitades entre ambas.
 E: RD 877/2011, artículo 8, en la medida en que los daños hayan sido causados por la organización.
 
 P: Conforme al artículo 9 del Real Decreto 877/2011, la competencia para otorgar o denegar la autorización a una organización reconocida corresponde:

@@ -27,7 +27,7 @@ E: Entró en vigor al día siguiente de su publicación (BOE de 21-12-2019), es 
 P: Según el art. 1 del Real Decreto 733/2019, este se aplica a los buques ro-ro de pasaje y naves de pasaje de gran velocidad que, con independencia de su pabellón:
 + Realicen travesías nacionales en línea regular en zonas donde puedan operar buques de clase A.
 - Hagan escala en puertos españoles en cualquier tipo de navegación, regular o no regular.
-- Realicen cruceros turísticos con escala en al menos dos puertos españoles en el mismo viaje.
+- Realicen cruceros turísticos con escala en dos puertos españoles en el mismo viaje.
 - Estén incluidos en el ámbito del Reglamento de inspecciones de buques extranjeros (RD 1737/2010).
 E: Se aplica a los de pabellón español en línea regular con puertos extranjeros y, sea cual sea el pabellón, a los que hagan travesías nacionales en línea regular en zonas de buques de clase A. Excluye los del ámbito del RD 1737/2010.
 
@@ -54,7 +54,7 @@ E: Remite a los criterios mínimos del anexo XI del RD 1737/2010.
 
 P: Según el art. 3 del Real Decreto 733/2019, antes de que un buque ro-ro de pasaje entre en servicio en una línea regular, se realiza una inspección preliminar que comprende:
 + La comprobación de los requisitos del anexo I y una inspección conforme al anexo II.
-- Únicamente una inspección durante la navegación conforme al anexo III del real decreto.
+- Una inspección durante la navegación conforme al anexo III del real decreto.
 - Un reconocimiento de renovación de todos los certificados SOLAS del buque o nave.
 - Una inspección ampliada conforme al Reglamento (UE) 428/2010 de la Comisión.
 E: La inspección preliminar comprueba el anexo I (requisitos para la línea regular) e incluye una inspección conforme al anexo II.
@@ -82,7 +82,7 @@ E: Puede entrar en servicio si la inspección visual y la verificación de docum
 
 P: Según el art. 4 del Real Decreto 733/2019, cuando un buque va a adscribirse a otra línea regular, la Administración marítima:
 + Puede tener en cuenta las inspecciones hechas en la línea anterior si son concluyentes y pertinentes.
-- Debe repetir siempre la inspección preliminar completa antes de que preste el nuevo servicio.
+- Debe repetir la inspección preliminar completa antes de que preste el nuevo servicio.
 - Debe hacer una inspección ampliada conforme al anexo VII del Real Decreto 1737/2010.
 - Solo puede autorizar el cambio si han pasado menos de tres meses desde la última inspección.
 E: Puede tener en cuenta las inspecciones y reconocimientos anteriores si los considera concluyentes y pertinentes. A petición de la compañía, puede confirmarlo por adelantado.
@@ -110,8 +110,8 @@ E: Los elementos del anexo III y, según el criterio profesional del inspector, 
 
 P: Según el art. 5 del Real Decreto 733/2019, la inspección cada doce meses conforme al anexo II:
 + Puede hacerse junto con el reconocimiento anual si se siguen el SARC u otros procedimientos equivalentes.
-- Debe hacerse siempre por separado del reconocimiento anual y en un puerto distinto del habitual.
-- Sustituye en todo caso al reconocimiento anual de los certificados del buque o nave.
+- Debe hacerse por separado del reconocimiento anual y en un puerto distinto del habitual.
+- Sustituye al reconocimiento anual de los certificados del buque o nave.
 - Solo puede hacerla una organización reconocida autorizada por la Comisión Europea.
 E: Puede llevarse a cabo junto con el reconocimiento anual, siempre que se siga el SARC u otros procedimientos con el mismo objetivo.
 
@@ -154,7 +154,7 @@ P: Según el art. 8 del Real Decreto 733/2019, contra la prohibición de salida 
 + Recurso de alzada ante la DGMM, que no suspende la inmovilización.
 - Recurso de reposición ante la Capitanía Marítima, que la suspende.
 - Recurso de alzada ante el Ministro, que suspende la inmovilización.
-- Únicamente recurso contencioso-administrativo ante la Audiencia Nacional.
+- Recurso contencioso-administrativo ante la Audiencia Nacional.
 E: Alzada ante la Dirección General de la Marina Mercante a través de la Capitanía Marítima. El recurso no suspende la inmovilización, salvo lo dispuesto en el art. 117.2 de la Ley 39/2015.
 
 P: Según el art. 9 del Real Decreto 733/2019, cuando las inspecciones justifican una prohibición de salida:
@@ -461,7 +461,7 @@ E: Se habilitarán áreas de rescate asistido, con las mismas características q
 P: Según el anexo II del Real Decreto 1544/2007, en relación con las personas con discapacidad a bordo, conforme al Real Decreto 665/1999:
 + Se toma su filiación con su ubicación exacta y la lista se facilita a la tripulación.
 - Se comunica su identidad a la Capitanía Marítima antes de cada salida del buque.
-- Deben viajar siempre acompañadas de una persona mayor de edad sin discapacidad.
+- Deben viajar acompañadas de una persona mayor de edad sin discapacidad.
 - Solo se registran si viajan en camarote y no si viajan en butaca o en cubierta.
 E: Se toma la filiación de todas las personas con discapacidad a bordo con su ubicación exacta, en una lista que se facilita a la tripulación para atenderlas y localizarlas.
 

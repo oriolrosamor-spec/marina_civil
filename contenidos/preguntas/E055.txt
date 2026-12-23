@@ -154,7 +154,7 @@ P: Según el punto 4.6 de las Directrices SARC 2025 (A.1207(34)), una de las dos
 + En o después del cuarto anual, junto con la renovación del certificado de construcción.
 - En el primer reconocimiento anual, junto con el reconocimiento intermedio del buque.
 - En el segundo o tercer anual, en sustitución del reconocimiento intermedio de construcción.
-- Siempre a flote, junto con el reconocimiento periódico del certificado de equipo.
+- A flote, junto con el reconocimiento periódico del certificado de equipo.
 E: Una de ellas se hace en o después del cuarto reconocimiento anual, junto con la renovación del certificado de construcción o del de seguridad para buque de carga.
 
 P: Según el punto 4.6 de las Directrices SARC 2025 (A.1207(34)), la inspección de la obra viva de los graneleros y petroleros de 15 años o más:
@@ -201,7 +201,7 @@ E: En el certificado de radio, el periódico se hace ±3 meses de cada vencimien
 
 P: Según el punto 1.4 de las Directrices SARC 2025 (A.1207(34)), los intervalos entre reconocimientos periódicos del equipo del certificado de seguridad del equipo para buque de carga son:
 + Alternativamente de dos y de tres años, en lugar de cada dos años.
-- De un año, coincidiendo siempre con cada reconocimiento anual.
+- De un año, coincidiendo con cada reconocimiento anual.
 - Alternativamente de uno y de dos años, en lugar de cada año.
 - De cinco años, coincidiendo con el reconocimiento de renovación.
 E: El 1.4 indica que pasan a ser alternativamente de dos y tres años, en lugar de dos.
@@ -216,7 +216,7 @@ E: Puede iniciarse en el cuarto anual y avanzar durante el año siguiente hasta 
 P: Según el punto 4.7 de las Directrices SARC 2025 (A.1207(34)), cuando un buque sufre un accidente o se descubre un defecto que afecta a su seguridad:
 + El capitán o el propietario deben informar cuanto antes a la Administración, al inspector designado o a la OR.
 - La OR debe retirar de inmediato todos los certificados del buque hasta el siguiente reconocimiento anual.
-- El Estado rector del puerto debe efectuar en todo caso un reconocimiento de renovación de los certificados.
+- El Estado rector del puerto debe efectuar un reconocimiento de renovación de los certificados.
 - El capitán debe solicitar un reconocimiento inicial completo antes de volver a hacerse a la mar.
 E: El capitán o el propietario informan cuanto antes. La Administración, el inspector designado o la OR investigan si hace falta un reconocimiento adicional, general o parcial según las circunstancias.
 
@@ -265,7 +265,7 @@ E: El certificado deja de ser válido. Se restablece haciendo el reconocimiento 
 P: Según el punto 5.8 de las Directrices SARC 2025 (A.1207(34)), cuando un buque cambia al pabellón de otro Estado:
 + Los certificados caducan y el nuevo Estado puede expedir otros con la misma fecha de expiración.
 - Los certificados siguen siendo válidos hasta su fecha de expiración, salvo que el nuevo Estado los retire.
-- El nuevo Estado debe efectuar siempre reconocimientos iniciales completos antes de expedir certificados.
+- El nuevo Estado debe efectuar reconocimientos iniciales completos antes de expedir certificados.
 - El Estado anterior refrenda los certificados durante un periodo transitorio máximo de tres meses.
 E: Los certificados caducan. Si el nuevo Estado está convencido de que el buque está bien mantenido, puede reconocer los reconocimientos anteriores y expedir certificados con la misma fecha de expiración.
 
@@ -370,7 +370,7 @@ E: En circunstancias normales, los iniciales y de renovación no se hacen a dist
 P: Según el punto 5.15 de las Directrices SARC 2025 (A.1207(34)), el uso de reconocimientos a distancia en circunstancias extraordinarias (catástrofe natural, guerra, pandemia, huelga) requiere:
 + Una evaluación caso por caso aprobada por la Administración del pabellón.
 - Una autorización previa del Comité de Seguridad Marítima de la OMI.
-- Únicamente la conformidad del capitán y del primer oficial del buque.
+- La conformidad del capitán y del primer oficial del buque.
 - Una autorización general del Estado rector del puerto de la escala.
 E: Requiere una evaluación caso por caso aprobada por la Administración del pabellón, con verificación posterior en una inspección presencial.
 
@@ -441,7 +441,7 @@ P: Según el art. 3-02 del Reglamento aprobado por el Decreto 3384/1971, los rec
 + Cada cuatro años, pudiendo iniciarse de cuatro meses antes a cuatro meses después.
 - Cada cinco años, pudiendo iniciarse de tres meses antes a tres meses después.
 - Cada dos años, pudiendo iniciarse de un mes antes a un mes después del plazo.
-- Cada cuatro años, sin tolerancia y siempre con el buque en dique seco.
+- Cada cuatro años, sin tolerancia y con el buque en dique seco.
 E: Cada cuatro años, con un nuevo Certificado de Navegabilidad. Pueden iniciarse desde cuatro meses antes hasta cuatro meses después y hacerse por etapas.
 
 P: Según el art. 3-02 del Reglamento aprobado por el Decreto 3384/1971, en el reconocimiento continuo de casco y máquinas:
