@@ -1,6 +1,7 @@
 # C015 · El régimen jurídico del empleo público
 # Fuentes: arts. 23.2 y 103.3 CE, TREBEP (RDLeg. 5/2015, BOE-A-2015-11719) y Ley 53/1984 (BOE-A-1985-151) consolidados, y resumen C015.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2017, 2018 (3), 2020, 2021 (2), 2022 (2), 2024, 2025 (2) y 2026 (2); descartadas: ninguna.
 
 P: ¿Qué artículo de la Constitución Española reconoce el derecho a acceder en condiciones de igualdad a las funciones y cargos públicos?
 + El artículo 23.2
@@ -49,14 +50,14 @@ P: De acuerdo con el artículo 8.2 del TREBEP, ¿cuál de estas NO es una clase 
 - El funcionario interino
 - El personal laboral
 - El personal eventual
-E: Art. 8.2 TREBEP: funcionarios de carrera, interinos, personal laboral (fijo, indefinido o temporal) y personal eventual.
+E: Art. 8.2 TREBEP: funcionarios de carrera, interinos, personal laboral (fijo, indefinido o temporal) y personal eventual. Los altos cargos no figuran entre las clases de empleados públicos (preguntado en 2017 y 2026).
 
 P: De acuerdo con el artículo 9.1 del TREBEP, ¿qué relación vincula al funcionario de carrera con la Administración?
 + Una relación estatutaria administrativa
 - Un contrato de trabajo de duración indefinida
 - Un contrato administrativo de servicios
 - Una relación mercantil de arrendamiento
-E: Art. 9.1 TREBEP: para servicios profesionales retribuidos de carácter permanente.
+E: Art. 9.1 TREBEP: para servicios profesionales retribuidos de carácter permanente (preguntado en 2018).
 
 P: De acuerdo con el artículo 9.2 del TREBEP, ¿a quién corresponden en exclusiva las funciones que implican participación en las potestades públicas?
 + A los funcionarios públicos
@@ -119,7 +120,7 @@ P: De acuerdo con el artículo 13.2 del TREBEP, ¿qué principios rigen la desig
 - Libre designación política, sin ninguna publicidad
 - Antigüedad en el servicio, de forma exclusiva
 - Sorteo entre los funcionarios del Subgrupo A1
-E: Art. 13.2 TREBEP.
+E: Art. 13.2 TREBEP (preguntado en 2025).
 
 P: De acuerdo con el artículo 76 del TREBEP, ¿qué título se exige para acceder a los cuerpos del Grupo A?
 + Título universitario de Grado
@@ -231,7 +232,7 @@ P: De acuerdo con el artículo 61.6 del TREBEP, ¿cuáles son los sistemas selec
 - Concurso y libre designación
 - Entrevista y sorteo público
 - Oposición y libre designación
-E: Art. 61.6 TREBEP: solo por ley y excepcionalmente, concurso de méritos.
+E: Art. 61.6 TREBEP: solo por ley y excepcionalmente, concurso de méritos. Excepcionalmente, solo en virtud de ley, cabe el concurso, que consiste en la valoración de méritos (preguntado en 2026).
 
 P: De acuerdo con el artículo 61.7 del TREBEP, ¿cuál de estos es un sistema selectivo del personal laboral fijo?
 + El concurso de valoración de méritos
@@ -415,25 +416,60 @@ P: De acuerdo con el artículo 15 del TREBEP, ¿qué tipo de derecho es la liber
 - Un derecho de las organizaciones, no de las personas
 - Un derecho individual de ejercicio personal
 - Un derecho reservado a los funcionarios
-E: Art. 15 TREBEP: libertad sindical, negociación colectiva, huelga, planteamiento de conflictos colectivos y reunión.
+E: Art. 15 TREBEP: libertad sindical, negociación colectiva, huelga, planteamiento de conflictos colectivos y reunión (preguntado en 2025).
 
 P: De acuerdo con el artículo 15.c) del TREBEP, ¿con qué garantía se ejerce el derecho de huelga de los empleados públicos?
 + Con el mantenimiento de los servicios esenciales de la comunidad
 - Con la autorización previa del Ministerio para la Función Pública
 - Con un preaviso mínimo de dos meses a la Administración
 - Con la aprobación de la Mesa General de Negociación
-E: Art. 15.c) TREBEP, en relación con el art. 28.2 CE.
+E: Art. 15.c) TREBEP, en relación con el art. 28.2 CE (preguntado en 2022).
 
 P: De acuerdo con el artículo 14.a) del TREBEP, ¿qué derecho individual corresponde a los funcionarios de carrera?
 + La inamovilidad en la condición de funcionario de carrera
 - La inamovilidad en el puesto de trabajo que desempeñen
 - La permanencia en la misma localidad durante toda su carrera
 - El ascenso automático de grado por antigüedad
-E: Art. 14.a) TREBEP: la inamovilidad se refiere a la condición de funcionario de carrera, no al puesto concreto.
+E: Art. 14.a) TREBEP: la inamovilidad se refiere a la condición de funcionario de carrera, no al puesto concreto (preguntado en 2018).
 
 P: De acuerdo con el artículo 87.1.b) del TREBEP, ¿en qué situación queda un funcionario autorizado a realizar una misión de un año en la Organización Marítima Internacional?
 + En servicios especiales
 - En servicio activo
 - En excedencia voluntaria por interés particular
 - En servicios en otras Administraciones Públicas
-E: Art. 87.1.b) TREBEP: misión por periodo determinado superior a seis meses en organismos internacionales, gobiernos o entidades públicas extranjeras o en programas de cooperación internacional.
+E: Art. 87.1.b) TREBEP: misión por periodo determinado superior a seis meses en organismos internacionales, gobiernos o entidades públicas extranjeras o en programas de cooperación internacional (preguntado en 2024).
+
+P: Según el artículo 23 del TREBEP, ¿cuál de los siguientes conceptos forma parte de las retribuciones básicas?
++ Los trienios.
+- El complemento de destino.
+- El complemento específico.
+- La productividad.
+E: Art. 23 del TREBEP: las retribuciones básicas, fijadas en la Ley de Presupuestos Generales del Estado, son el sueldo del Subgrupo o Grupo y los trienios, una cantidad igual por cada tres años de servicio. Los complementos y la productividad son retribuciones complementarias, cuya cuantía y estructura fija cada Administración (art. 24) (preguntado en 2020).
+
+P: Según el artículo 14.m) del TREBEP, el derecho a las vacaciones, descansos, permisos y licencias corresponde:
++ A todos los empleados públicos, como derecho individual.
+- A los funcionarios de carrera, pero no al personal laboral.
+- Al personal funcionario y laboral fijo, no al temporal.
+- A los empleados públicos con más de un año de servicio.
+E: Art. 14.m) del TREBEP: los empleados públicos tienen derecho individual a las vacaciones, descansos, permisos y licencias. Para los funcionarios, las vacaciones son de veintidós días hábiles por año natural (art. 50.1) (preguntado en 2021).
+
+P: Según el artículo 2.1 del TREBEP, ¿a cuál de las siguientes Administraciones se aplica el Estatuto respecto de su personal funcionario?
++ A las Universidades Públicas.
+- A las Cortes Generales.
+- Al Tribunal Constitucional.
+- Al Consejo General del Poder Judicial.
+E: Art. 2.1 del TREBEP: se aplica al personal funcionario y, en lo que proceda, al laboral de la AGE, las comunidades autónomas y Ceuta y Melilla, las entidades locales, los organismos públicos vinculados y las Universidades Públicas. Al personal funcionario de las Cortes Generales y de los demás órganos constitucionales el Estatuto solo se aplica directamente cuando así lo disponga su legislación específica (art. 4) (preguntado en 2021).
+
+P: Según el artículo 48.l) del TREBEP, ¿qué permiso corresponde al funcionario por matrimonio o por la constitución formalizada de una pareja de hecho?
++ Quince días.
+- Diez días hábiles.
+- Veintidós días hábiles.
+- Cinco días naturales.
+E: Art. 48.l) del TREBEP: por matrimonio o registro o constitución formalizada por documento público de pareja de hecho, quince días (preguntado en 2022).
+
+P: Según el artículo 49.d) del TREBEP, el permiso por razón de violencia de género o de violencia sexual tiene como titular:
++ A la funcionaria víctima de esa violencia.
+- Al funcionario cuyo cónyuge o pareja sea víctima.
+- A cualquier empleado público víctima de violencia en el ámbito familiar.
+- Al empleado público que acredite una orden judicial de protección.
+E: Art. 49.d) del TREBEP: permiso por razón de violencia de género o de violencia sexual sobre la mujer funcionaria; sus faltas de asistencia se consideran justificadas por el tiempo y en las condiciones que determinen los servicios sociales de atención o de salud (preguntado en 2018).

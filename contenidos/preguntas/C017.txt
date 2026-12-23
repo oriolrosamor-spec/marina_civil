@@ -1,6 +1,7 @@
 # C017 · Políticas de igualdad, contra la violencia de género, discapacidad y dependencia
 # Fuentes: CE, LO 3/2007 (BOE-A-2007-6115), LO 1/2004 (BOE-A-2004-21760), Ley 15/2022 (BOE-A-2022-11589), RDLeg. 1/2013 (BOE-A-2013-12632) y Ley 39/2006 (BOE-A-2006-21990) consolidados, y resumen C017.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2021, 2022, 2024 (2) y 2025; descartadas 2020 n20 (año de aprobación del II Plan de igualdad en la AGE) y 2021 n19 (contenido del III Plan de igualdad en la AGE): planes ya sustituidos.
 
 P: ¿Qué artículo de la Constitución Española consagra la igualdad ante la ley y prohíbe la discriminación?
 + El artículo 14
@@ -315,7 +316,7 @@ P: De acuerdo con el artículo 2.2 de la Ley 39/2006, ¿qué es la situación de
 - Cualquier enfermedad de carácter temporal o transitorio
 - La situación legal de desempleo de larga duración
 - La situación jurídica de minoría de edad
-E: Art. 2.2 Ley 39/2006: por edad, enfermedad o discapacidad.
+E: Art. 2.2 Ley 39/2006: por edad, enfermedad o discapacidad (preguntado en 2022).
 
 P: De acuerdo con el artículo 26.1.a) de la Ley 39/2006, ¿qué grado corresponde a la dependencia moderada?
 + Grado I
@@ -366,25 +367,25 @@ P: De acuerdo con el artículo 17 de la Ley Orgánica 3/2007, ¿quién aprueba p
 - El Congreso de los Diputados, a propuesta del Gobierno
 - El Instituto de las Mujeres, previo informe de las CCAA
 - La Comisión Interministerial de Igualdad, por mayoría
-E: Art. 17 de la Ley Orgánica 3/2007: lo aprueba el Gobierno (Consejo de Ministros) e incluye medidas para alcanzar la igualdad y eliminar la discriminación.
+E: Art. 17 de la Ley Orgánica 3/2007: lo aprueba el Gobierno (Consejo de Ministros) e incluye medidas para alcanzar la igualdad y eliminar la discriminación (preguntado en 2021).
 
 P: De acuerdo con el artículo 64 de la Ley Orgánica 3/2007, ¿cuándo aprueba el Gobierno el Plan para la Igualdad en la AGE y sus organismos públicos?
 + Al inicio de cada legislatura
 - Cada año, con los Presupuestos
 - Cada cinco años, tras evaluarse
 - Cuando lo solicite el Parlamento
-E: Art. 64 de la Ley Orgánica 3/2007: el Plan establece los objetivos, las estrategias y las medidas para promover la igualdad.
+E: Art. 64 de la Ley Orgánica 3/2007: el Plan establece los objetivos, las estrategias y las medidas para promover la igualdad (preguntado en 2024).
 
 P: De acuerdo con el artículo 33 de la Ley Orgánica 3/2007, ¿pueden las Administraciones establecer condiciones especiales en la ejecución de los contratos para promover la igualdad entre mujeres y hombres?
 + Sí, de acuerdo con la legislación de contratos del sector público
 - No, porque vulneraría el principio de libre concurrencia
 - Solo en los contratos de servicios sociales y sanitarios
 - Solo si lo autoriza previamente el Consejo de Ministros
-E: Art. 33 de la Ley Orgánica 3/2007.
+E: Art. 33 de la Ley Orgánica 3/2007 (preguntado en 2025).
 
 P: De acuerdo con el artículo 7 de la Ley 39/2006, ¿cuántos niveles de protección tiene el Sistema para la Autonomía y Atención a la Dependencia?
 + Tres: mínimo de la AGE, acordado AGE-CCAA y adicional de cada CCAA
 - Dos: uno básico estatal y otro complementario de cada CCAA
 - Tres: estatal, autonómico y local, cada uno con su financiación
 - Cuatro: mínimo, acordado, adicional y uno municipal voluntario
-E: Art. 7 de la Ley 39/2006.
+E: Art. 7 de la Ley 39/2006 (preguntado en 2024).
