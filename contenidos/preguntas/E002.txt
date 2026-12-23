@@ -1,6 +1,7 @@
 # E002 · Ley de Navegación Marítima (2): vehículos y sujetos de la navegación
 # Fuente: Ley 14/2014, de Navegación Marítima (BOE-A-2014-7877) consolidada, arts. 56-107 y 145-187.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2017, 2018, 2020, 2021, 2022 (2), 2024 (2), 2025 y 2026; descartadas: ninguna.
 
 P: De acuerdo con el artículo 56 de la Ley 14/2014, de Navegación Marítima, ¿qué eslora mínima debe tener un buque?
 + Igual o superior a veinticuatro metros
@@ -35,7 +36,7 @@ P: De acuerdo con el artículo 58.2 de la Ley 14/2014, de Navegación Marítima,
 - Al perder sus certificados de seguridad durante más de un año seguido
 - Al quedar inmovilizado por una inspección hasta subsanar sus defectos
 - Al ser dado de baja en el Registro para su desguace en el extranjero
-E: Art. 58.2 LNM: el buque que ha perdido su condición por quedar amarrado, varado o fondeado en un lugar fijo, y destinado con carácter permanente a actividades distintas de la navegación, es artefacto naval.
+E: Art. 58.2 LNM: el buque que ha perdido su condición por quedar amarrado, varado o fondeado en un lugar fijo, y destinado con carácter permanente a actividades distintas de la navegación, es artefacto naval (preguntado en 2024).
 
 P: Según el artículo 59.2 de la Ley 14/2014, de Navegación Marítima, ¿qué naturaleza jurídica tiene la plataforma fija?
 + Bien inmueble
@@ -133,7 +134,7 @@ P: De acuerdo con el artículo 80 de la Ley 14/2014, de Navegación Marítima, �
 - La inscripción del buque en el Registro de Bienes Muebles y su titularidad
 - El viaje que realiza el buque y el despacho previo de salida del puerto
 - La composición de la dotación y el cumplimiento de la dotación mínima
-E: Art. 80 LNM: la Patente de Navegación acredita la nacionalidad española y la autorización para navegar con el pabellón nacional.
+E: Art. 80 LNM: la Patente de Navegación acredita la nacionalidad española y la autorización para navegar con el pabellón nacional (preguntado en 2018, 2024 y 2026).
 
 P: Según el artículo 80 de la Ley 14/2014, de Navegación Marítima, además de la nacionalidad, ¿qué legitima la Patente de Navegación?
 + La identidad del capitán o de quien tenga el mando
@@ -147,7 +148,7 @@ P: De acuerdo con el artículo 81.1 de la Ley 14/2014, de Navegación Marítima,
 - La nacionalidad española del buque y su derecho a enarbolar el pabellón
 - El contenido literal del asiento del buque en su hoja registral
 - La dotación mínima de seguridad que la Administración fija al buque
-E: Art. 81.1 LNM: acredita el viaje que está realizando el buque y que lo emprendió previo cumplimiento de todos los requisitos legales y reglamentarios para su despacho.
+E: Art. 81.1 LNM: acredita el viaje que está realizando el buque y que lo emprendió previo cumplimiento de todos los requisitos legales y reglamentarios para su despacho (preguntado en 2021).
 
 P: Según el artículo 79 de la Ley 14/2014, de Navegación Marítima, ¿qué documento refleja literalmente el asiento del buque en su hoja registral?
 + El Certificado de Matrícula
@@ -371,7 +372,7 @@ P: De acuerdo con el artículo 160 de la Ley 14/2014, de Navegación Marítima, 
 - Mandos, técnicos y personal auxiliar
 - Puente, máquinas y fonda
 - Capitán, pilotos y marineros
-E: Art. 160 LNM: las categorías básicas son capitán, oficiales y subalternos.
+E: Art. 160 LNM: las categorías básicas son capitán, oficiales y subalternos (preguntado en 2020).
 
 P: Según el artículo 161.2 de la Ley 14/2014, de Navegación Marítima, ¿quién establece la dotación mínima de seguridad de cada buque nacional?
 + La Administración Marítima
@@ -449,3 +450,24 @@ P: Según el artículo 186.1 de la Ley 14/2014, de Navegación Marítima, ¿a qu
 - A la Comisión de Investigación de Accidentes, a la llegada a puerto
 - Al Registro de Bienes Muebles, al anotar la avería en la hoja registral
 E: Art. 186.1 LNM: deberá comunicarlo de inmediato y por el medio más rápido posible a la Capitanía Marítima o autoridad consular más cercana.
+
+P: Según el artículo 115 de la Ley 14/2014, de Navegación Marítima, las acciones nacidas de la falta de pago del precio de la construcción de un buque prescriben, salvo otra fecha prevista en el contrato:
++ A los tres años desde la entrega del buque.
+- Al año desde la entrega del buque.
+- A los cinco años desde la firma del contrato.
+- A los dos años desde la botadura del buque.
+E: Art. 115 LNM: las acciones por incumplimiento del contrato de construcción por el constructor prescriben a los tres años de la entrega del buque; las de falta de pago del precio, a los tres años desde la fecha prevista en el contrato o, en su defecto, desde la entrega (preguntado en 2017).
+
+P: Según el artículo 156 de la Ley 14/2014, de Navegación Marítima, ¿cuál de las siguientes personas NO forma parte de la dotación del buque?
++ Quien no participa en su actividad cotidiana ni tiene en él su lugar principal de trabajo.
+- El personal de hostelería contratado por un tercero y empleado a bordo.
+- El personal de máquinas contratado directamente por el armador.
+- Los subalternos de cubierta contratados por una empresa de dotación.
+E: Art. 156 LNM: la dotación comprende el conjunto de personas empleadas a bordo en cualquiera de sus departamentos o servicios, contratadas directamente por el armador o por terceros; no incluye a quienes no forman parte de la actividad cotidiana del buque ni tienen en él su lugar de trabajo principal (preguntado en 2022 y 2025).
+
+P: Según el artículo 187 de la Ley 14/2014, de Navegación Marítima, la protesta de mar:
++ Puede levantarla el capitán cuando ocurran hechos de los que pudiera deducirse su responsabilidad.
+- Debe levantarla el armador ante el cónsul en las veinticuatro horas siguientes al accidente.
+- Debe levantarla el capitán ante el Juzgado de lo Mercantil del primer puerto de escala.
+- Puede levantarla cualquier tripulante cuando discrepe de una orden del capitán.
+E: Art. 187 LNM: el capitán podrá levantar una protesta de mar cuando hayan ocurrido hechos de los que pudiera deducirse su responsabilidad, mediante un acta con los hechos tal como constan en el Diario de Navegación; el acta se conserva con el Diario y se entrega copia compulsada a los interesados (preguntado en 2022).

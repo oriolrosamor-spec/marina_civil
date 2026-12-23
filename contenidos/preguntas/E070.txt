@@ -3,20 +3,21 @@
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: zona A1 (2017), orden de prioridad de la A.1001(25) (2018, 2022 y 2025), ubicación de la RLS (2020), órganos de la IMSO (2022), código de las RLS en la base de la DGMM (2022), SART con botes de caída libre (2022) y terminal móvil marítimo (2024).
 # Cambio de pabellón (2018): cubierto con la COMSAR.1/Circ.32/Rev.3 (13-12-2024), facilitada por el usuario como fuente.
+# Oficiales: cubiertas las indicadas en la línea anterior (2017, 2018 (2), 2020, 2022 (4), 2024 y 2025); 2021 n79 (definición de LIG del Manual SafetyNET) se cubre en E071; sin cubrir 2021 n77 (parámetros de cobertura NAVTEX de los anexos de la Resolución A.801(19): el índice de resoluciones de la OMI solo publica su parte dispositiva y no hay fuente permitida para verificarlos); descartadas: ninguna.
 
 P: Según la regla IV/2 del Convenio SOLAS, en la redacción de la Resolución MSC.496(105), la extensión de las zonas marítimas A1 y A2 la delimita:
 + El Gobierno Contratante interesado.
 - La Organización Marítima Internacional.
 - La Unión Internacional de Telecomunicaciones.
 - El Subcomité COMSAR de la OMI.
-E: Regla IV/2.1.15 y .16: las zonas A1 y A2 se definen por la cobertura de estaciones costeras de ondas métricas y hectométricas con alerta de LSD continuo, «cuya extensión está delimitada por el Gobierno Contratante interesado».
+E: Regla IV/2.1.15 y .16: las zonas A1 y A2 se definen por la cobertura de estaciones costeras de ondas métricas y hectométricas con alerta de LSD continuo, «cuya extensión está delimitada por el Gobierno Contratante interesado» (preguntado en 2017).
 
 P: Según la regla IV/2 del Convenio SOLAS (MSC.496(105)), la zona marítima A2 es la zona, excluida la A1, comprendida en la cobertura radiotelefónica de al menos una estación costera:
 + De ondas hectométricas con alerta de LSD continuo.
 - De ondas métricas con alerta de LSD continuo.
 - De ondas decamétricas con alerta de LSD continuo.
 - De ondas hectométricas con escucha en 2182 kHz.
-E: Regla IV/2.1.16: zona A2, cobertura radiotelefónica de al menos una estación costera de ondas hectométricas (MF) en la que se dispondrá continuamente del alerta de LSD. La A1 es la de ondas métricas (VHF).
+E: Regla IV/2.1.16: zona A2, cobertura radiotelefónica de al menos una estación costera de ondas hectométricas (MF) en la que se dispondrá continuamente del alerta de LSD. La A1 es la de ondas métricas (VHF) (preguntado en 2017).
 
 P: Según la regla IV/2 del Convenio SOLAS, en la redacción de la MSC.496(105) en vigor desde el 1 de enero de 2024, la zona marítima A3 se define por la cobertura de:
 + Un servicio móvil por satélite reconocido, con alerta continuo.
@@ -514,4 +515,3 @@ P: Según el apartado 1.1 de las Directrices de la Circular COMSAR.1/Circ.32/Rev
 - No le son de aplicación en ningún caso.
 - Solo se aplican a su radiobaliza de 406 MHz.
 E: COMSAR.1/Circ.32/Rev.3, 1.1.5: estos buques no están, por regla general, cubiertos por el SOLAS, pero si llevan equipo SMSSM de forma voluntaria u obligatoria por norma nacional, se siguen las Directrices en la medida de lo posible.
-

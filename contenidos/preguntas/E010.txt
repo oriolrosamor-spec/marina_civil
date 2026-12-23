@@ -3,6 +3,7 @@
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # Incluye las cuestiones preguntadas por el Tribunal: art. 271 (2017, 2018 y 2021) y art. 269 (2020). No repite las preguntas de E005 sobre los arts. 264, 267.1, 271.1, 273 y 275.2.
 # Plan Nacional de Servicios Especiales de Salvamento 2025-2027: texto del Ministerio de Transportes y Movilidad Sostenible (septiembre de 2024).
+# Oficiales: cubiertas 2020 y 2021; 2017 y 2018 (presidencia de SASEMAR, art. 271.1) se cubren en E005; descartada 2022 n32 (objetivos del Plan Nacional de Servicios Especiales de Salvamento 2021-2024, sustituido por el Plan 2025-2027; se pregunta en su lugar por los objetivos del plan vigente).
 
 P: De acuerdo con el artículo 264.2 del TRLPEMM, ¿qué deben hacer los planes de salvamento marítimo que aprueben las Comunidades Autónomas competentes?
 + Acomodarse a las directrices sobre movilización y coordinación de recursos del Plan Nacional
@@ -93,7 +94,7 @@ P: De acuerdo con el artículo 269 del TRLPEMM, ¿cuáles son los órganos de go
 - El Consejo de Administración y el Director General
 - El Consejo Rector, el Presidente y el Director
 - El Presidente y la Comisión Nacional de Salvamento
-E: Art. 269.1 TRLPEMM.
+E: Art. 269.1 TRLPEMM (preguntado en 2020).
 
 P: De acuerdo con el artículo 269 del TRLPEMM, ¿qué órgano de SASEMAR tiene la consideración de órgano de gestión?
 + El Director de la Sociedad
@@ -170,7 +171,7 @@ P: De acuerdo con el artículo 271.2 del TRLPEMM, ¿cuál de estas funciones cor
 - Dirigir los servicios de la Sociedad y controlar su actividad
 - Aprobar la plantilla de personal y los criterios de selección
 - Presentar al Consejo el anteproyecto de presupuestos anual
-E: Art. 271.2.c) TRLPEMM: también por la ejecución de los acuerdos del Consejo.
+E: Art. 271.2.c) TRLPEMM: también por la ejecución de los acuerdos del Consejo (preguntado en 2021).
 
 P: De acuerdo con el artículo 271.2 del TRLPEMM, ¿cómo se resuelven los empates en las votaciones del Consejo de Administración de SASEMAR?
 + Con el voto de calidad del Presidente
@@ -508,3 +509,9 @@ P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-20
 - La Comisión Delegada para Asuntos Económicos
 E: Plan 2025-2027, capítulo 8, y RD 1217/2002: el Comité de Dirección le informa del seguimiento.
 
+P: De acuerdo con el Plan Nacional de Servicios Especiales de Salvamento 2025-2027, ¿cuál de los siguientes NO figura entre sus seis objetivos estratégicos?
++ Reforzar el régimen sancionador de las infracciones por contaminación desde buques.
+- Contribuir a la conservación de los mares y océanos.
+- Reforzar la lucha contra el cambio climático.
+- Impulsar nuevas capacidades mediante tecnologías y procedimientos innovadores.
+E: Plan 2025-2027: fortalecer el sistema de respuesta a incidentes y accidentes marítimos; impulsar nuevas capacidades con tecnologías y procedimientos innovadores; reforzar la lucha contra el cambio climático; contribuir a la conservación de mares y océanos; optimizar la coordinación con todos los actores; y promover la conciencia de seguridad y la prevención de la contaminación. El régimen sancionador no es un objetivo del Plan (en 2022 se preguntó por los objetivos del Plan 2021-2024).

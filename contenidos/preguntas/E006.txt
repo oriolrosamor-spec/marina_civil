@@ -2,6 +2,7 @@
 # Fuente: RDLeg 2/2011 (BOE-A-2011-16467), texto consolidado.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # Incluye las cuestiones preguntadas por el Tribunal: art. 298 (2022 y 2025), art. 299 (2021, 2024 y 2026), art. 302 (2020), arts. 307 y 308 (2021 y 2022) y art. 312.12 (2020).
+# Oficiales: cubiertas 2020 (2), 2021 (2), 2022 (2), 2024, 2025 y 2026; descartadas 2017 n100 y 2018 n100 (Reglamento del procedimiento sancionador de la Marina Civil, anexo II del RD 1772/1994: desarrolla la derogada Ley 27/1992 y se remite al RD 1398/1993 y a la Ley 30/1992, también derogados; su régimen ha sido sustituido por las Leyes 39/2015 y 40/2015 y el título IV del libro III del TRLPEMM).
 
 P: De acuerdo con el artículo 295.1 del TRLPEMM, ¿quién elabora el Reglamento de Explotación y Policía de los puertos de titularidad estatal?
 + Puertos del Estado, con audiencia de las Autoridades Portuarias

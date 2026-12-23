@@ -2,6 +2,7 @@
 # Fuente: Ley 14/2014, de Navegación Marítima (BOE-A-2014-7877) consolidada, arts. 1-55.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # Incluye las cuestiones preguntadas por el Tribunal: art. 7 (2025 y 2026), art. 16 (2024) y art. 22 (2022).
+# Oficiales: cubiertas 2017, 2020, 2021, 2022, 2024 (2), 2025 y 2026; descartadas: ninguna.
 
 P: De acuerdo con el artículo 1.2 de la Ley 14/2014, de Navegación Marítima, ¿hasta dónde se considera navegación marítima la que se realiza por ríos accesibles desde el mar?
 + Hasta donde se haga sensible el efecto de las mareas
@@ -120,7 +121,7 @@ P: De acuerdo con el artículo 8.1 de la Ley 14/2014, de Navegación Marítima, 
 - A la Capitanía Marítima, previo informe de la Autoridad Portuaria
 - A Puertos del Estado, a propuesta de la Capitanía Marítima
 - A la Dirección General de la Marina Mercante, de oficio
-E: Art. 8.1 LNM: corresponde a la Autoridad Portuaria ordenar el cierre temporal de puertos y terminales, previo informe de la Capitanía Marítima, y darle publicidad internacional.
+E: Art. 8.1 LNM: corresponde a la Autoridad Portuaria ordenar el cierre temporal de puertos y terminales, previo informe de la Capitanía Marítima, y darle publicidad internacional (preguntado en 2017).
 
 P: Según el artículo 8.2 de la Ley 14/2014, de Navegación Marítima, ¿qué puede hacer la Administración Marítima cuando lo aconsejen las condiciones meteorológicas?
 + Proponer provisionalmente la prohibición de la navegación en el puerto
@@ -218,7 +219,7 @@ P: De acuerdo con el artículo 16.1 de la Ley 14/2014, de Navegación Marítima,
 - La Capitanía Marítima
 - El ente público Puertos del Estado
 - Salvamento Marítimo
-E: Art. 16.1 LNM: la Autoridad Portuaria autoriza el atraque, amarre o fondeo temporal de buques inactivos, en las condiciones de seguridad que determine la Administración Marítima.
+E: Art. 16.1 LNM: la Autoridad Portuaria autoriza el atraque, amarre o fondeo temporal de buques inactivos, en las condiciones de seguridad que determine la Administración Marítima (preguntado en 2020).
 
 P: Según el artículo 16.2 de la Ley 14/2014, de Navegación Marítima, ¿quién autoriza el atraque, amarre y fondeo temporal de buques inactivos fuera de las aguas portuarias?
 + La Capitanía Marítima correspondiente
@@ -428,7 +429,7 @@ P: De acuerdo con el artículo 43.1 de la Ley 14/2014, de Navegación Marítima,
 - Sí, con orden judicial
 - Sí, si lo pide el cónsul
 - Solo si es buque de Estado
-E: Art. 43.1 LNM: no podrán ser detenidos o desviados para ejercer la jurisdicción civil respecto a las personas a bordo; cabe adoptar medidas si se detuvieron voluntariamente o salen de aguas interiores (art. 43.2).
+E: Art. 43.1 LNM: no podrán ser detenidos o desviados para ejercer la jurisdicción civil respecto a las personas a bordo; cabe adoptar medidas si se detuvieron voluntariamente o salen de aguas interiores (art. 43.2) (preguntado en 2021).
 
 P: Según el artículo 45 de la Ley 14/2014, de Navegación Marítima, ¿a petición de quién pueden los jueces españoles investigar delitos cometidos a bordo de un buque extranjero?
 + Del capitán o de un diplomático o cónsul del Estado del pabellón
@@ -478,3 +479,10 @@ P: Según el artículo 54.1 de la Ley 14/2014, de Navegación Marítima, ¿quié
 - La Guardia Civil del Mar
 - El Ministerio del Interior
 E: Art. 54.1 LNM: serán requeridos por la Armada para que depongan su actitud y, en su caso, abandonen sin demora tales aguas.
+
+P: Según el artículo 43.2 de la Ley 14/2014, de Navegación Marítima, un buque extranjero que navega por el mar territorial tras abandonar las aguas interiores marítimas españolas:
++ Puede ser objeto de medidas cautelares o ejecutivas.
+- No puede ser detenido mientras ejerza el paso inocente.
+- Puede ser objeto de medidas solo por obligaciones contraídas durante el paso.
+- Queda sujeto a la jurisdicción civil de su Estado de pabellón.
+E: Art. 43.2 LNM: pueden adoptarse medidas cautelares o ejecutivas respecto de los buques que se hayan detenido o fondeado voluntariamente durante el paso y de los que naveguen por el mar territorial después de abandonar las aguas interiores. Para los buques en paso lateral, solo por obligaciones y responsabilidades contraídas durante el paso (art. 43.3) (preguntado en 2021).

@@ -2,6 +2,7 @@
 # Fuente: RDLeg 2/2011 (BOE-A-2011-16467) consolidado: título preliminar; libro I, títulos I, IV, V y VI. Reglamento (UE) 2017/352.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # Incluye las cuestiones preguntadas por el Tribunal: art. 6.2 (2024), art. 62.3 (2025 y 2026), art. 64 (2022 y 2024), art. 108 (2022), art. 126.2 (2021 y 2024) y Reglamento (UE) 2017/352 (2018 y 2025).
+# Oficiales: cubiertas 2017, 2018, 2021, 2022 (2), 2024 (3), 2025 (2) y 2026; 2020 n26 (Consejos de Navegación del art. 266.3) se cubre en E005; descartadas: ninguna.
 
 P: ¿Qué norma aprobó el Texto Refundido de la Ley de Puertos del Estado y de la Marina Mercante (TRLPEMM)?
 + El Real Decreto Legislativo 2/2011, de 5 de septiembre
@@ -92,7 +93,7 @@ P: De acuerdo con el artículo 6.2 del TRLPEMM, ¿qué NO se considera Marina Me
 - La ordenación y el control de la flota civil española
 - La seguridad de la navegación y de la vida humana en la mar española
 - La inspección técnica y operativa de buques y tripulaciones
-E: Art. 6.2 TRLPEMM: tampoco la actividad inspectora en los ámbitos propios de la pesca.
+E: Art. 6.2 TRLPEMM: tampoco la actividad inspectora en los ámbitos propios de la pesca (preguntado en 2024).
 
 P: De acuerdo con el artículo 6.1.d) del TRLPEMM, ¿qué se incluye dentro de la seguridad marítima como ámbito de la Marina Mercante?
 + La habilitación para el practicaje y la determinación de los servicios necesarios de remolque
@@ -330,7 +331,7 @@ P: De acuerdo con el artículo 62.3 del TRLPEMM, ¿qué organismo es competente 
 - La Capitanía Marítima
 - Salvamento Marítimo
 - La comunidad autónoma
-E: Art. 62.3 TRLPEMM, también de la limpieza y control de las contaminaciones que se produzcan (redacción dada por la Ley 14/2014).
+E: Art. 62.3 TRLPEMM, también de la limpieza y control de las contaminaciones que se produzcan (redacción dada por la Ley 14/2014) (preguntado en 2025 y 2026).
 
 P: De acuerdo con el artículo 62.2 del TRLPEMM, ¿de qué forma parte el Plan Interior de Contingencias del Puerto?
 + De las Ordenanzas del Puerto
@@ -351,7 +352,7 @@ P: De acuerdo con el artículo 64.1 del TRLPEMM, ¿quién autoriza la ejecución
 - La Capitanía Marítima
 - Puertos del Estado
 - La demarcación de costas
-E: Art. 64.1 TRLPEMM: sobre la base del correspondiente proyecto.
+E: Art. 64.1 TRLPEMM: sobre la base del correspondiente proyecto (preguntado en 2024).
 
 P: De acuerdo con el artículo 64.1 del TRLPEMM, ¿qué se exige cuando un dragado puede afectar a la seguridad de la navegación en la zona portuaria?
 + Informe previo y favorable de la Administración marítima
@@ -365,7 +366,7 @@ P: De acuerdo con el artículo 64.3 del TRLPEMM, ¿qué estudio debe incorporars
 - Un estudio de la rentabilidad económica de la obra de dragado
 - Un estudio de impacto sobre el tráfico de cruceros del puerto
 - Un estudio de la estabilidad de los buques que usarán el canal
-E: Art. 64.3 TRLPEMM; los proyectos incluyen además un estudio de la gestión de los productos de dragado.
+E: Art. 64.3 TRLPEMM; los proyectos incluyen además un estudio de la gestión de los productos de dragado (preguntado en 2022).
 
 P: De acuerdo con el artículo 64.2 del TRLPEMM, ¿quién autoriza el vertido fuera de las aguas de la zona de servicio de los productos de dragados portuarios?
 + La Administración marítima, previo informe de costas
@@ -512,7 +513,7 @@ P: De acuerdo con el artículo 108.2.a) del TRLPEMM, ¿cuáles son los servicios
 - Practicaje, señalización marítima y dragado
 - Remolque portuario, salvamento y amarre
 - Practicaje, avituallamiento y suministro de combustible
-E: Art. 108.2.a) TRLPEMM.
+E: Art. 108.2.a) TRLPEMM (preguntado en 2022).
 
 P: De acuerdo con el artículo 108.2 del TRLPEMM, ¿cuál de estos NO es un servicio portuario?
 + El servicio de suministro de combustible
@@ -561,7 +562,7 @@ P: De acuerdo con el artículo 126.2 del TRLPEMM, ¿cuándo es obligatorio el se
 - Cuando así lo acuerde la Autoridad Portuaria
 - Cuando lo proponga la corporación de prácticos
 - En todos los puertos de interés general, sin excepción
-E: Art. 126.2 TRLPEMM. La Administración marítima puede establecer exenciones, previo informe de la Autoridad Portuaria.
+E: Art. 126.2 TRLPEMM. La Administración marítima puede establecer exenciones, previo informe de la Autoridad Portuaria (preguntado en 2021 y 2024).
 
 P: De acuerdo con el artículo 126.2 del TRLPEMM, ¿en qué criterios se basan las exenciones a la obligatoriedad del practicaje?
 + Experiencia local del capitán, características del buque y naturaleza de la carga
@@ -589,11 +590,18 @@ P: De acuerdo con el artículo 1.2 del Reglamento (UE) 2017/352, sobre la presta
 - El suministro de combustible
 - La recogida de desechos de buques
 - Los servicios a pasajeros
-E: Art. 1.2 del Reglamento (UE) 2017/352: suministro de combustible, manipulación de carga, amarre, servicios a pasajeros, recogida de desechos y residuos de carga, practicaje y remolque.
+E: Art. 1.2 del Reglamento (UE) 2017/352: suministro de combustible, manipulación de carga, amarre, servicios a pasajeros, recogida de desechos y residuos de carga, practicaje y remolque (preguntado en 2018).
 
 P: De acuerdo con el artículo 2 del Reglamento (UE) 2017/352, ¿qué se entiende por practicaje?
 + La guía de un buque por un práctico para su entrada o salida seguras en la vía de acceso del puerto
 - El asesoramiento desde tierra a los capitanes sobre el estado de la mar en las proximidades del puerto
 - El remolque de un buque por un práctico hasta su puesto de atraque en la dársena del puerto
 - La inspección técnica de un buque por un práctico antes de autorizar su entrada en puerto
-E: Art. 2 del Reglamento (UE) 2017/352: guía por un práctico o una estación de practicaje para la entrada o salida seguras en la vía navegable de acceso o la navegación segura en el río.
+E: Art. 2 del Reglamento (UE) 2017/352: guía por un práctico o una estación de practicaje para la entrada o salida seguras en la vía navegable de acceso o la navegación segura en el río (preguntado en 2025).
+
+P: Según el artículo 132.10 del TRLPEMM, ¿en qué supuesto se aplica una bonificación del 20 por ciento a la tarifa fija de recepción de desechos generados por buques?
++ Cuando un certificado de la Administración Marítima acredita que el buque genera cantidades reducidas de desechos.
+- Cuando el buque opera en tráfico regular con un plan de entrega de los desechos de los anexos I y V.
+- Cuando la recogida de los desechos se realiza por medios marinos o en la Zona II del puerto.
+- Cuando el buque acredita la entrega de los desechos del anexo I en el último puerto de escala.
+E: Art. 132.10.a) TRLPEMM: bonificación del 20 por ciento si un certificado de la Administración Marítima acredita que, por la gestión medioambiental del buque, su diseño, equipos o condiciones de explotación, genera cantidades reducidas de desechos. La recogida por medios marinos o en Zona II no se bonifica: la tarifa fija es un 25 por ciento superior (art. 132.8) (preguntado en 2017).

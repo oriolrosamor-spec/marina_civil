@@ -1,6 +1,7 @@
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # E003 · LNM (3): contratos de utilización del buque, contratos auxiliares y accidentes de la navegación
 # Fuente: Ley 14/2014 (BOE-A-2014-7877) consolidada, arts. 188-391.
+# Oficiales: cubiertas 2017 (2), 2018 (2), 2020 (3), 2021, 2022, 2024 (2), 2025 (2) y 2026; descartadas: ninguna.
 
 P: De acuerdo con el artículo 188 de la Ley 14/2014, de Navegación Marítima, ¿qué se obliga a entregar el arrendador en el contrato de arrendamiento de buque?
 + Un buque determinado, para su uso temporal por un precio cierto
@@ -301,14 +302,14 @@ P: De acuerdo con el artículo 325 de la Ley 14/2014, de Navegación Marítima, 
 - Asumir el mando del buque durante su estancia en aguas portuarias
 - Remolcar el buque hasta el atraque asignado por la Autoridad Portuaria
 - Inspeccionar los certificados del buque antes de autorizar su entrada
-E: Art. 325 LNM.
+E: Art. 325 LNM (preguntado en 2018).
 
 P: Según el artículo 327 de la Ley 14/2014, de Navegación Marítima, ¿sustituye la presencia del práctico a bordo la autoridad del capitán?
 + No, el capitán conserva la superior autoridad náutica
 - Sí, mientras el buque navegue en aguas portuarias
 - Sí, cuando el práctico ejecuta él mismo la maniobra
 - Solo en el caso de buques de pabellón extranjero
-E: Art. 327 LNM.
+E: Art. 327 LNM (preguntado en 2017).
 
 P: De acuerdo con el artículo 328.3 de la Ley 14/2014, de Navegación Marítima, en caso de culpa compartida en el practicaje, ¿quiénes responden solidariamente además del práctico?
 + El capitán y el armador
@@ -399,7 +400,7 @@ P: De acuerdo con el artículo 362.1 de la Ley 14/2014, de Navegación Marítima
 - El doble del valor del buque salvado
 - El valor del buque salvador y su carga
 - No tiene límite, lo fija el tribunal
-E: Art. 362.1 LNM: requiere resultado útil y no puede exceder del valor de lo salvado.
+E: Art. 362.1 LNM: requiere resultado útil y no puede exceder del valor de lo salvado (preguntado en 2018, 2022, 2025 y 2026).
 
 P: Según el artículo 363.1 de la Ley 14/2014, de Navegación Marítima, salvo pacto, ¿cómo se reparte el premio de salvamento entre armador y dotación del buque salvador?
 + Un tercio para el armador y dos tercios para la dotación
@@ -413,7 +414,7 @@ P: De acuerdo con el artículo 368.1 de la Ley 14/2014, de Navegación Marítima
 - A la Autoridad Portuaria del puerto de destino
 - Al Registro de Bienes Muebles del puerto de llegada
 - Al consulado del pabellón del buque salvado
-E: Art. 368.1 LNM.
+E: Art. 368.1 LNM (preguntado en 2017).
 
 P: Según el artículo 373.1 de la Ley 14/2014, de Navegación Marítima, ¿pierde el propietario la propiedad de un buque por el solo hecho de su naufragio?
 + No, solo hay abandono por voluntad expresa del titular
@@ -427,7 +428,7 @@ P: De acuerdo con el artículo 374.1 de la Ley 14/2014, de Navegación Marítima
 - Al año del naufragio
 - A los diez años del naufragio
 - Nunca, sigue siendo del armador
-E: Art. 374.1 LNM.
+E: Art. 374.1 LNM (preguntado en 2020).
 
 P: Según el artículo 377 de la Ley 14/2014, de Navegación Marítima, ¿quién autoriza la extracción de buques hundidos en aguas interiores o mar territorial?
 + La Armada
@@ -483,7 +484,7 @@ P: De acuerdo con el artículo 327 de la Ley 14/2014, de Navegación Marítima, 
 - No exime al oficial encargado de la guardia de sus deberes de seguridad de la navegación
 - El asesoramiento del práctico puede manifestarse mediante instrucciones directas de maniobra
 - El práctico puede ejecutar la maniobra por sí mismo con consentimiento expreso o tácito del capitán
-E: Art. 327 LNM: la presencia de práctico no exime al oficial de guardia ni sustituye la autoridad del capitán, pero el asesoramiento puede darse con instrucciones directas de maniobra o incluso ejecutando el práctico la maniobra con consentimiento expreso o tácito del capitán. Es falso que deba ejecutarla siempre el capitán (examen 2025).
+E: Art. 327 LNM: la presencia de práctico no exime al oficial de guardia ni sustituye la autoridad del capitán, pero el asesoramiento puede darse con instrucciones directas de maniobra o incluso ejecutando el práctico la maniobra con consentimiento expreso o tácito del capitán. Es falso que deba ejecutarla siempre el capitán (examen 2025) (preguntado en 2021).
 
 P: De acuerdo con el artículo 246.1 de la Ley 14/2014, de Navegación Marítima, una vez que las mercancías estén a bordo, ¿a quién deben entregar el conocimiento de embarque el porteador, el capitán o el agente del porteador?
 + Al cargador, para documentar su derecho a la restitución en destino
