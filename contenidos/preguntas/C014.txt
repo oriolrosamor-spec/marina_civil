@@ -32,7 +32,7 @@ E: Art. 2.1 LGS: afectada a un objetivo y destinada al fomento de una actividad 
 
 P: De acuerdo con el artículo 2.1.a) de la Ley 38/2003, General de Subvenciones, ¿cuál de estos es un requisito de la subvención?
 + Que no haya contraprestación directa
-- Que el beneficiario sea siempre público
+- Que el beneficiario sea público
 - Que la entrega se haga en especie
 - Que se devuelva con sus intereses
 E: Art. 2.1.a) LGS.
@@ -130,7 +130,7 @@ E: Art. 12.1 LGS: actúa en nombre y por cuenta del órgano concedente o colabor
 
 P: De acuerdo con el artículo 14.1.b) de la Ley 38/2003, General de Subvenciones, ¿cuál de estas es una obligación del beneficiario?
 + Justificar la realización de la actividad
-- Devolver siempre la subvención con intereses
+- Devolver la subvención con intereses
 - Publicar la convocatoria en el BOE
 - Constituir una garantía definitiva del 5 %
 E: Art. 14.1.b) LGS: y el cumplimiento de requisitos, condiciones y finalidad.
@@ -165,7 +165,7 @@ E: Art. 23.1 y 2 LGS: convocatoria aprobada por el órgano competente.
 
 P: De acuerdo con el artículo 24.1 de la Ley 38/2003, General de Subvenciones, ¿qué órgano instruye el procedimiento de concesión?
 + El designado en la convocatoria
-- Siempre el propio Ministro
+- El propio Ministro
 - El Consejo de Ministros
 - La Intervención Delegada
 E: Art. 24.1 LGS.
@@ -222,13 +222,13 @@ E: Art. 25.5 LGS: silencio desestimatorio.
 P: De acuerdo con el artículo 22.2.a) de la Ley 38/2003, General de Subvenciones, ¿cuál de estas subvenciones puede concederse de forma directa?
 + Las nominativas de los Presupuestos
 - Las convocadas en concurrencia competitiva
-- Las de más de 12 millones, en todo caso
-- Ninguna; siempre debe haber concurrencia
+- Las de más de 12 millones
+- Ninguna; debe haber concurrencia
 E: Art. 22.2.a) LGS.
 
 P: De acuerdo con el artículo 22.2.a) de la Ley 38/2003, General de Subvenciones, ¿qué es una subvención nominativa?
 + La que tiene dotación y beneficiario fijados en el Presupuesto
-- La que se concede únicamente a una persona física concreta
+- La que se concede a una persona física concreta
 - La que lleva el nombre del Ministro que la ha propuesto
 - La que se concede mediante sorteo público entre solicitantes
 E: Art. 22.2.a) LGS: en los estados de gasto del Presupuesto.
@@ -270,7 +270,7 @@ E: Art. 29.2 LGS: del importe de la actividad subvencionada.
 
 P: De acuerdo con el artículo 29.3 de la Ley 38/2003, General de Subvenciones, ¿cuándo se exige contrato escrito y autorización previa para subcontratar?
 + Si excede del 20 % y de 60.000 euros
-- Siempre, cualquiera que sea el importe
+- Cualquiera que sea el importe
 - Si excede del 50 % de la subvención
 - Si supera los 15.000 euros sin IVA
 E: Art. 29.3 LGS: del importe de la subvención.
@@ -299,7 +299,7 @@ E: Art. 30.1 LGS.
 P: De acuerdo con el artículo 31.1 de la Ley 38/2003, General de Subvenciones, ¿qué gastos son subvencionables?
 + Los propios de la actividad y hechos en plazo
 - Todos los gastos del beneficiario durante el ejercicio
-- Exclusivamente los gastos de personal del beneficiario
+- Los intereses, recargos y sanciones administrativas
 - Los intereses deudores de sus cuentas bancarias
 E: Art. 31.1 LGS: que respondan de manera indubitada a la naturaleza de la actividad.
 

@@ -18,7 +18,7 @@ E: Art. 1.2 CC: expresión del principio de jerarquía normativa.
 
 P: De acuerdo con el artículo 1.3 del Código Civil, ¿cuándo rige la costumbre?
 + En defecto de ley aplicable, si no es contraria a la moral o al orden público
-- Siempre, con preferencia sobre la ley si consta probada su existencia
+- Con preferencia sobre la ley si consta probada su existencia
 - En defecto de ley y de principios generales del Derecho aplicables
 - Solo cuando la reconozca una sentencia firme del Tribunal Supremo
 E: Art. 1.3 CC: además, debe resultar probada. Los usos jurídicos interpretativos de una declaración de voluntad tienen la consideración de costumbre.
@@ -151,7 +151,7 @@ E: Art. 97 CE: el Gobierno ejerce la función ejecutiva y la potestad reglamenta
 
 P: De acuerdo con el artículo 128.1 de la Ley 39/2015, ¿a quién corresponde el ejercicio de la potestad reglamentaria?
 + Al Gobierno de la Nación y a los órganos de gobierno autonómicos y locales
-- Exclusivamente al Gobierno de la Nación y a sus Comisiones Delegadas
+- Al Gobierno de la Nación y a las Cortes Generales
 - Al Gobierno de la Nación y a las Mesas de las Cortes Generales
 - A cualquier órgano administrativo con rango igual o superior a Director general
 E: Art. 128.1 de la Ley 39/2015, de acuerdo con la Constitución, los Estatutos de Autonomía y la normativa de régimen local.
@@ -361,7 +361,7 @@ E: Art. 288 TFUE. Exige transposición en el plazo fijado.
 
 P: Según la jurisprudencia del Tribunal de Justicia, ¿cuándo puede tener efecto directo vertical una directiva no transpuesta?
 + Vencido el plazo, si es clara, precisa e incondicional
-- Nunca, porque siempre exige transposición nacional
+- Nunca, porque exige transposición nacional
 - Desde su publicación, cualquiera que sea su contenido
 - Solo si así lo declara el Consejo de Estado español
 E: El efecto vertical permite invocarla frente al Estado, no frente a otros particulares.
@@ -369,8 +369,8 @@ E: El efecto vertical permite invocarla frente al Estado, no frente a otros part
 P: De acuerdo con el artículo 288 del TFUE, ¿qué característica tiene la decisión?
 + Obliga en todos sus elementos; si designa destinatarios, solo a ellos
 - No es vinculante y solo expresa una orientación de la institución
-- Obliga únicamente en cuanto al resultado que debe conseguirse
-- Exige siempre transposición por los Estados miembros destinatarios
+- Obliga en cuanto al resultado que debe conseguirse
+- Exige transposición por los Estados miembros destinatarios
 E: Art. 288 TFUE.
 
 P: De acuerdo con el artículo 288 del TFUE, ¿qué actos de la Unión no son vinculantes?

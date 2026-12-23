@@ -61,13 +61,13 @@ E: Art. 6.1 RGPD: consentimiento, contrato, obligación legal, intereses vitales
 P: De acuerdo con el artículo 6.1.e) del Reglamento (UE) 2016/679, ¿cuál es la base de legitimación habitual de las Administraciones?
 + Una misión de interés público o poderes públicos
 - El interés legítimo del responsable del tratamiento
-- El consentimiento del interesado, en todo caso
+- El consentimiento del interesado
 - La ejecución de un contrato privado con el interesado
 E: Art. 6.1.e) RGPD.
 
 P: De acuerdo con el artículo 6.1 del Reglamento (UE) 2016/679, ¿pueden las autoridades públicas invocar el interés legítimo en el ejercicio de sus funciones?
 + No
-- Sí, siempre
+- Sí
 - Solo con permiso de la AEPD
 - Solo para datos de salud
 E: Art. 6.1, párrafo segundo, RGPD.
@@ -130,7 +130,7 @@ E: Art. 4.8 RGPD.
 
 P: De acuerdo con el artículo 33.1 del Reglamento (UE) 2016/679, ¿en qué plazo debe notificarse una violación de seguridad a la autoridad de control?
 + En 72 horas, si es posible
-- En 24 horas, en todo caso
+- En 24 horas
 - En un mes desde que se produce
 - En diez días hábiles
 E: Art. 33.1 RGPD: sin dilación indebida y, de ser posible, a más tardar 72 horas después de tener constancia.
@@ -138,7 +138,7 @@ E: Art. 33.1 RGPD: sin dilación indebida y, de ser posible, a más tardar 72 ho
 P: De acuerdo con el artículo 35.1 del Reglamento (UE) 2016/679, ¿cuándo es obligatoria una evaluación de impacto?
 + Si es probable un alto riesgo para los derechos
 - En todo tratamiento, cualquiera que sea su riesgo
-- Nunca; es siempre una medida voluntaria
+- Nunca; es una medida voluntaria
 - Solo en los tratamientos realizados en papel
 E: Art. 35.1 RGPD: alto riesgo para los derechos y libertades de las personas.
 
@@ -242,7 +242,7 @@ E: Art. 13 Ley 19/2013: elaborados o adquiridos en el ejercicio de sus funciones
 
 P: De acuerdo con el artículo 17.3 de la Ley 19/2013, ¿debe el solicitante motivar su solicitud de acceso?
 + No está obligado a hacerlo
-- Sí, en todo caso
+- Sí
 - Sí, si la información es extensa
 - Solo si es una persona jurídica
 E: Art. 17.3 Ley 19/2013: aunque puede exponer los motivos.

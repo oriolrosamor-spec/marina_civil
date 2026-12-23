@@ -62,7 +62,7 @@ P: De acuerdo con el artículo 11.1 de la Ley Orgánica 3/2007, ¿qué son las a
 + Medidas para corregir desigualdades de hecho
 - Sanciones a quienes discriminan por sexo
 - Campañas publicitarias institucionales
-- Ayudas reservadas exclusivamente a hombres
+- Ayudas reservadas a hombres
 E: Art. 11.1 LOIEMH: razonables y proporcionadas, mientras subsistan las situaciones de desigualdad.
 
 P: De acuerdo con el artículo 11.2 de la Ley Orgánica 3/2007, ¿pueden las personas privadas adoptar acciones positivas?
@@ -89,7 +89,7 @@ E: Art. 19 LOIEMH.
 P: De acuerdo con la disposición adicional primera de la Ley Orgánica 3/2007, ¿qué se entiende por composición equilibrada?
 + Ningún sexo por encima del 60 % ni por debajo del 40 %
 - Exactamente el mismo número de personas de cada sexo
-- Al menos un 20 % de personas de cada uno de los sexos
+- Un 20 % de personas de cada uno de los sexos
 - Una mayoría de mujeres en todos los órganos colegiados
 E: DA 1.ª LOIEMH.
 
@@ -144,7 +144,7 @@ E: Art. 24 LO 1/2004: reducción o reordenación del tiempo de trabajo, movilida
 
 P: De acuerdo con el artículo 21.1 de la Ley Orgánica 1/2004, ¿qué derechos laborales tiene la trabajadora víctima de violencia de género?
 + Reordenación del tiempo, movilidad o suspensión
-- Indemnización a cargo de la empresa en todo caso
+- Indemnización a cargo de la empresa
 - Doble salario durante un año a cargo del Estado
 - Despido disciplinario automático del agresor
 E: Art. 21.1 LO 1/2004: también cambio de centro de trabajo.
@@ -207,7 +207,7 @@ E: Art. 6.1.a) Ley 15/2022.
 
 P: De acuerdo con el artículo 30.1 de la Ley 15/2022, si se aportan indicios fundados de discriminación, ¿a quién corresponde la prueba?
 + A la parte demandada, que debe justificar su conducta
-- Siempre al demandante, que debe probar la discriminación
+- Al demandante, que debe probar la discriminación
 - Al juez, que debe investigar de oficio los hechos
 - A nadie; en estos casos no se admite prueba
 E: Art. 30.1 Ley 15/2022: inversión de la carga de la prueba; justificación objetiva y razonable.
@@ -243,7 +243,7 @@ E: RDLeg. 1/2013, de 29 de noviembre: refundió la LISMI, la LIONDAU (Ley 51/200
 P: De acuerdo con el artículo 2.a) del Real Decreto Legislativo 1/2013, ¿qué es la discapacidad?
 + La interacción entre deficiencias permanentes y barreras
 - Una enfermedad incurable diagnosticada médicamente
-- Una situación de naturaleza exclusivamente médica
+- Una situación de naturaleza médica
 - La incapacidad permanente para trabajar
 E: Art. 2.a) RDLeg. 1/2013: deficiencias previsiblemente permanentes y barreras que limitan la participación (modelo social).
 
@@ -354,7 +354,7 @@ E: Art. 27.1 Ley 39/2006: emiten dictamen sobre el grado.
 
 P: De acuerdo con el artículo 14.2 de la Ley 39/2006, ¿qué enfoque deben tener las prestaciones de dependencia?
 + Comunitario y centrado en la persona
-- Exclusivamente institucional y residencial
+- Institucional y residencial
 - Centrado en lograr el menor coste posible
 - Decidido sin participación del afectado
 E: Art. 14.2 Ley 39/2006: con enfoque de derechos, acorde a la voluntad y preferencias de la persona.

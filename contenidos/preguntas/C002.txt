@@ -173,7 +173,7 @@ E: Art. 6 TFUE: salud humana, industria, cultura, turismo, educación, protecci�
 P: De acuerdo con el artículo 2.2 del Tratado de Funcionamiento de la Unión Europea, en las competencias compartidas, ¿cuándo pueden legislar los Estados miembros?
 + En la medida en que la Unión no haya ejercido su competencia
 - Solo cuando la Comisión les autorice expresamente a hacerlo
-- Siempre, y sus normas prevalecen sobre las de la Unión
+- Libremente, y sus normas prevalecen sobre las de la Unión
 - Solo cuando el Consejo lo acuerde por unanimidad
 E: Art. 2.2 TFUE: también cuando la Unión haya decidido dejar de ejercerla.
 
@@ -300,7 +300,7 @@ P: De acuerdo con el artículo 19.1 del Tratado de la Unión Europea, ¿qué ór
 + El Tribunal de Justicia, el Tribunal General y los tribunales especializados
 - El Tribunal de Justicia, el Tribunal General y el Tribunal de Cuentas
 - El Tribunal de Justicia, el Tribunal General y el Tribunal de Derechos Humanos
-- El Tribunal de Justicia y el Tribunal General, exclusivamente
+- El Tribunal de Justicia, el Tribunal de Cuentas y el Tribunal General
 E: Art. 19.1 TUE. No hay ahora tribunales especializados en funcionamiento.
 
 P: De acuerdo con el artículo 253 del Tratado de Funcionamiento de la Unión Europea, ¿cuál es el mandato de los jueces del Tribunal de Justicia?

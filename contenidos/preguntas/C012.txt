@@ -54,7 +54,7 @@ E: Art. 119.2.b) LCSP: salvo excepciones como el plazo de quince días hábiles 
 P: De acuerdo con el artículo 119.1 de la Ley 9/2017, ¿qué justifica la tramitación urgente?
 + Una necesidad inaplazable o razones de interés público
 - La conveniencia del contratista para empezar antes
-- El cierre del ejercicio presupuestario en todo caso
+- El cierre del ejercicio presupuestario
 - La existencia de un único licitador en el mercado
 E: Art. 119.1 LCSP: contratos cuya adjudicación sea preciso acelerar por razones de interés público.
 
@@ -116,7 +116,7 @@ E: Art. 145.1 LCSP: pluralidad de criterios.
 
 P: De acuerdo con el artículo 145.5 de la Ley 9/2017, ¿qué requisito deben cumplir los criterios de adjudicación?
 + Estar vinculados al objeto del contrato
-- Ser siempre de carácter subjetivo
+- Ser de carácter subjetivo
 - Referirse a la nacionalidad del licitador
 - Ser secretos hasta la adjudicación
 E: Art. 145.5 LCSP: formularse objetivamente y garantizar la competencia efectiva.
@@ -319,8 +319,8 @@ E: Art. 193.2 LCSP.
 
 P: De acuerdo con el artículo 193.3 de la Ley 9/2017, ¿qué puede hacer la Administración ante la demora del contratista?
 + Resolver el contrato o imponer penalidades diarias
-- Únicamente resolver el contrato por incumplimiento
-- Únicamente ampliar el plazo de ejecución
+- Suspender el contrato sin indemnización
+- Ampliar el plazo de ejecución
 - Nada hasta que termine el plazo de garantía
 E: Art. 193.3 LCSP: puede optar indistintamente.
 
@@ -341,7 +341,7 @@ E: Art. 205.2 LCSP: aislada o conjuntamente.
 P: De acuerdo con el artículo 214.2.a) de la Ley 9/2017, ¿qué se exige para la cesión del contrato?
 + Autorización previa y expresa del órgano
 - Solo una comunicación posterior al órgano
-- Acuerdo del Consejo de Ministros en todo caso
+- Acuerdo del Consejo de Ministros
 - Ningún requisito, si el cesionario es solvente
 E: Art. 214.2.a) LCSP, entre otros requisitos.
 
@@ -349,7 +349,7 @@ P: De acuerdo con el artículo 215.1 de la Ley 9/2017, ¿cuál es la regla gener
 + Cabe la subcontratación parcial según los pliegos
 - Está prohibida en todos los contratos públicos
 - Solo cabe con autorización expresa del Ministro
-- Debe subcontratarse al menos la mitad del objeto
+- Debe subcontratarse la mitad del objeto
 E: Art. 215.1 LCSP.
 
 P: De acuerdo con el artículo 210.1 de la Ley 9/2017, ¿cuándo se entiende cumplido el contrato?

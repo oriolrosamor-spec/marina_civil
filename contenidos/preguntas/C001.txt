@@ -69,7 +69,7 @@ P: Según los artículos 6 y 7 de la Constitución, ¿qué se exige a partidos p
 + Que su estructura interna y funcionamiento sean democráticos
 - Que se inscriban en un registro público con carácter constitutivo
 - Que su creación sea autorizada previamente por el Ministerio del Interior
-- Que su financiación sea exclusivamente pública y fiscalizada por las Cortes
+- Que su financiación sea pública y fiscalizada por las Cortes
 E: Arts. 6 y 7 CE: creación y actividad libres dentro del respeto a la Constitución y a la ley, y estructura y funcionamiento democráticos.
 
 P: Según el artículo 8.2 de la Constitución, ¿qué norma regula las bases de la organización militar?
@@ -102,7 +102,7 @@ E: Art. 167.1 CE. Si no hay acuerdo, tras una Comisión paritaria, el Congreso p
 
 P: Según el artículo 167.3 de la Constitución, ¿cuándo se somete a referéndum una reforma tramitada por el procedimiento ordinario?
 + Si lo solicita una décima parte de los miembros de cualquiera de las Cámaras en quince días
-- Siempre, una vez aprobada por las Cortes, en el plazo de treinta días
+- Una vez aprobada por las Cortes, en el plazo de treinta días
 - Si lo solicita la quinta parte de los Diputados en el plazo de quince días
 - Si lo pide el Gobierno o la mayoría de las Asambleas autonómicas
 E: Art. 167.3 CE: referéndum facultativo a solicitud de una décima parte de los miembros de cualquiera de las Cámaras dentro de los quince días siguientes.
@@ -118,13 +118,13 @@ P: Según el artículo 169 de la Constitución, ¿cuándo no puede iniciarse una
 + En tiempo de guerra o de vigencia de los estados de alarma, excepción o sitio
 - Durante la tramitación de una moción de censura o de una cuestión de confianza
 - En tiempo de guerra o durante los seis meses previos a unas elecciones generales
-- Únicamente durante la vigencia de los estados de excepción y de sitio
+- Durante la tramitación de una moción de censura o de una cuestión de confianza
 E: Art. 169 CE.
 
 P: Según el artículo 10.2 de la Constitución, las normas sobre derechos fundamentales se interpretarán de conformidad con:
 + La Declaración Universal de Derechos Humanos y los tratados sobre esas materias ratificados por España
 - La jurisprudencia del Tribunal Supremo y las leyes orgánicas que desarrollen dichos derechos
-- El Convenio Europeo de Derechos Humanos exclusivamente, por ser el único tratado vinculante
+- El Convenio Europeo de Derechos Humanos, por ser el único tratado vinculante
 - Los principios generales del Derecho y la costumbre internacional reconocida por España
 E: Art. 10.2 CE.
 
@@ -188,7 +188,7 @@ P: Según el artículo 18.2 de la Constitución, ¿en qué casos cabe la entrada
 + Con consentimiento del titular, con resolución judicial o en caso de flagrante delito
 - Con consentimiento del titular, con resolución judicial o con orden del Ministerio Fiscal
 - Con resolución judicial, en caso de flagrante delito o con orden del Delegado del Gobierno
-- Únicamente con resolución judicial motivada, incluso en caso de flagrante delito
+- Con resolución judicial motivada, incluso en caso de flagrante delito
 E: Art. 18.2 CE.
 
 P: Según el artículo 18.3 de la Constitución, ¿qué excepción admite el secreto de las comunicaciones?
@@ -370,7 +370,7 @@ P: Según el artículo 55.2 de la Constitución, ¿qué produce la utilización 
 + Responsabilidad penal
 - Responsabilidad disciplinaria
 - Responsabilidad patrimonial del Estado
-- La nulidad de las actuaciones exclusivamente
+- La nulidad de las actuaciones
 E: Art. 55.2 CE, último párrafo.
 
 P: Según el artículo 81.1 de la Constitución, ¿qué norma desarrolla los derechos fundamentales y las libertades públicas?
@@ -608,7 +608,7 @@ P: Según el artículo 119 de la Constitución, la justicia será gratuita:
 + Cuando así lo disponga la ley y, en todo caso, para quienes acrediten insuficiencia de recursos
 - En todos los procesos penales y, en los demás órdenes, cuando así lo disponga la ley
 - Para todos los españoles en cualquier orden jurisdiccional y en todas las instancias
-- Solo para quienes acrediten insuficiencia de recursos y únicamente en el orden penal
+- Solo para quienes acrediten insuficiencia de recursos y en el orden penal
 E: Art. 119 CE. El art. 118 obliga a cumplir las sentencias firmes.
 
 P: Según el artículo 120 de la Constitución, ¿cómo son las sentencias?

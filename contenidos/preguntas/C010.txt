@@ -33,7 +33,7 @@ E: Art. 1 LEF: las delimitaciones generales del contenido del derecho no son ind
 P: De acuerdo con el artículo 2.1 de la Ley de Expropiación Forzosa, ¿quién puede acordar la expropiación?
 + El Estado, la Provincia o el Municipio
 - Cualquier persona física o jurídica
-- Únicamente el Consejo de Ministros
+- Las empresas concesionarias de servicios públicos
 - Solo los Juzgados y Tribunales
 E: Art. 2.1 LEF (hoy también las Comunidades Autónomas, en su ámbito).
 
@@ -48,7 +48,7 @@ P: De acuerdo con el artículo 2.3 de la Ley de Expropiación Forzosa, ¿quién 
 + Cualquier persona que cumpla la ley especial
 - Solo las entidades públicas empresariales del Estado
 - Solo los concesionarios de servicios públicos locales
-- Únicamente los Municipios y las Diputaciones provinciales
+- Las entidades públicas empresariales del Estado
 E: Art. 2.3 LEF: cualquier persona natural o jurídica.
 
 P: De acuerdo con el artículo 9 de la Ley de Expropiación Forzosa, ¿cuál es el requisito indispensable previo a la expropiación?
@@ -88,8 +88,8 @@ E: Art. 18.1 LEF.
 
 P: De acuerdo con el artículo 18.2 de la Ley de Expropiación Forzosa, en las expropiaciones del Estado, ¿dónde se publica la relación de bienes?
 + En el BOE, el boletín provincial y un diario provincial
-- Únicamente en el tablón de anuncios del Ayuntamiento afectado
-- Únicamente en el Boletín Oficial del Estado, sin más difusión
+- En el Diario Oficial de la Unión Europea
+- En el Boletín Oficial del Estado, sin más difusión
 - En el Diario Oficial de la Unión Europea y también en el BOE
 E: Art. 18.2 LEF: en uno de los diarios de mayor circulación de la provincia, comunicándose además a los Ayuntamientos.
 
@@ -250,13 +250,13 @@ E: Art. 35.2 LEF: la resolución ultima la vía gubernativa. Hoy cabe también, 
 P: De acuerdo con el artículo 35.1 de la Ley de Expropiación Forzosa, ¿qué requisito formal debe cumplir la resolución del Jurado?
 + Ser motivada, razonando los criterios de valoración
 - Estar firmada también por el propietario expropiado y el beneficiario
-- Publicarse en el Boletín Oficial del Estado en todo caso
+- Publicarse en el Boletín Oficial del Estado
 - Ser ratificada por el Consejo de Estado antes de notificarse
 E: Art. 35.1 LEF.
 
 P: En las expropiaciones actuales, ¿por qué norma se rige la valoración del suelo?
 + Por el Texto Refundido de la Ley de Suelo de 2015
-- Exclusivamente por los artículos 38 a 41 de la LEF
+- Por los artículos 38 a 41 de la LEF
 - Por el Código Civil, como norma supletoria general
 - Por la Ley General Tributaria y su normativa catastral
 E: Las valoraciones de suelo se rigen por el Real Decreto Legislativo 7/2015 (TRLSRU), aplicándose la LEF en lo demás.

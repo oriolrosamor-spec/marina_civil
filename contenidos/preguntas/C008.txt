@@ -53,7 +53,7 @@ E: Art. 48.1: son anulables los actos que incurran en cualquier infracción del 
 
 P: De acuerdo con el artículo 48.2 de la Ley 39/2015, ¿cuándo determina el defecto de forma la anulabilidad?
 + Si falta un requisito indispensable o causa indefensión
-- Siempre, cualquiera que sea el defecto cometido
+- Cualquiera que sea el defecto cometido
 - Nunca, porque es una irregularidad no invalidante
 - Solo si el acto tiene carácter sancionador
 E: Art. 48.2: cuando el acto carezca de los requisitos formales indispensables para alcanzar su fin o dé lugar a indefensión.
@@ -67,7 +67,7 @@ E: Art. 48.3 de la Ley 39/2015.
 
 P: De acuerdo con el artículo 49.1 de la Ley 39/2015, ¿implica la nulidad de un acto la de los sucesivos en el procedimiento?
 + No, si son independientes del primero
-- Sí, en todo caso y sin excepciones
+- Sí, sin excepciones
 - Solo si los sucesivos son de trámite
 - Solo si así lo decide el interesado
 E: Art. 49.1 de la Ley 39/2015.
@@ -200,7 +200,7 @@ E: Art. 115.2 de la Ley 39/2015.
 
 P: De acuerdo con el artículo 117.1 de la Ley 39/2015, ¿suspende la interposición de un recurso la ejecución del acto impugnado?
 + No, salvo disposición en contrario
-- Sí, en todo caso y automáticamente
+- Sí, automáticamente
 - Sí, si el acto impugnado es favorable
 - Sí, durante el primer mes del recurso
 E: Art. 117.1. El órgano puede suspenderla si la ejecución causa perjuicios de imposible o difícil reparación o el recurso se funda en una causa de nulidad.
@@ -375,7 +375,7 @@ E: Arts. 114 a 122 LJCA, que desarrollan el art. 53.2 CE.
 
 P: De acuerdo con el artículo 123.1 de la Ley 39/2015, ¿puede recurrirse directamente en vía contenciosa un acto que pone fin a la vía administrativa?
 + Sí, porque la reposición es potestativa
-- No, la reposición es siempre obligatoria
+- No, la reposición es obligatoria
 - Solo en materia de personal funcionario
 - Solo si el acto es nulo de pleno derecho
 E: Art. 123.1 de la Ley 39/2015.

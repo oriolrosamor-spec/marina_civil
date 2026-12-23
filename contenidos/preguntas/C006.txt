@@ -12,7 +12,7 @@ E: Art. 34.1: los actos se producen por el órgano competente, ajustándose a lo
 P: De acuerdo con el artículo 34.2 de la Ley 39/2015, ¿cómo debe ser el contenido de los actos administrativos?
 + Ajustado al ordenamiento, determinado y adecuado a sus fines
 - Libremente fijado por el órgano que los dicta en cada caso
-- Coincidente en todo caso con lo solicitado por el interesado
+- Coincidente con lo solicitado por el interesado
 - Limitado a lo previsto en el reglamento orgánico del Ministerio
 E: Art. 34.2 de la Ley 39/2015.
 
@@ -88,7 +88,7 @@ E: Art. 36.2: debe expresarse en la comunicación la autoridad de la que procede
 
 P: De acuerdo con el artículo 36.3 de la Ley 39/2015, ¿pueden refundirse en un único acto varios actos de la misma naturaleza, como nombramientos o licencias?
 + Sí, individualizando los efectos para cada interesado
-- No, cada acto debe dictarse siempre por separado
+- No, cada acto debe dictarse por separado
 - Solo con autorización del Consejo de Ministros
 - Solo si los interesados lo solicitan conjuntamente
 E: Art. 36.3 de la Ley 39/2015: se especifican las personas u otras circunstancias que individualicen los efectos.
@@ -123,9 +123,9 @@ E: Art. 39.1 de la Ley 39/2015.
 
 P: De acuerdo con el artículo 39.2 de la Ley 39/2015, ¿cuándo queda demorada la eficacia de un acto?
 + Cuando lo exija su contenido o dependa de su notificación o publicación
-- Siempre, hasta que transcurra el plazo para interponer el recurso que proceda
+- Hasta que transcurra el plazo para interponer el recurso que proceda
 - Cuando el interesado lo solicite por escrito antes de que se le notifique el acto
-- Nunca, porque los actos administrativos son siempre eficaces desde que se dictan
+- Nunca, porque los actos administrativos son eficaces desde que se dictan
 E: Art. 39.2 de la Ley 39/2015.
 
 P: De acuerdo con el artículo 39.3 de la Ley 39/2015, ¿cuándo puede otorgarse eficacia retroactiva a un acto?
@@ -215,7 +215,7 @@ E: Art. 43.2 de la Ley 39/2015: diez días naturales desde su puesta a disposici
 P: De acuerdo con el artículo 44 de la Ley 39/2015, ¿cómo se notifica cuando el interesado es desconocido o no se pudo practicar la notificación?
 + Mediante anuncio en el Boletín Oficial del Estado
 - Mediante anuncio en un diario de difusión nacional
-- Por edicto en el tablón del Ministerio, exclusivamente
+- Por edicto en el tablón del Ministerio
 - Mediante requerimiento a las Fuerzas de Seguridad
 E: Art. 44 de la Ley 39/2015. Previamente y con carácter facultativo, puede publicarse en otros boletines o tablones.
 
@@ -237,7 +237,7 @@ P: De acuerdo con los artículos 38 y 98 de la Ley 39/2015, ¿qué significa que
 + Que obligan desde que se dictan, sin intervención judicial
 - Que solo pueden ejecutarse tras una sentencia firme
 - Que solo se ejecutan si el interesado los consiente
-- Que se ejecutan exclusivamente por la Policía
+- Que se ejecutan por la Policía
 E: Arts. 38 y 98 de la Ley 39/2015.
 
 P: De acuerdo con el artículo 98.1.b) de la Ley 39/2015, ¿qué supuesto impide que un acto sea inmediatamente ejecutivo?
@@ -279,7 +279,7 @@ P: De acuerdo con el artículo 101.1 de la Ley 39/2015, ¿qué medio de ejecuci�
 + El apremio sobre el patrimonio
 - La ejecución subsidiaria
 - La compulsión sobre las personas
-- La multa coercitiva
+- La ocupación temporal de los bienes del obligado
 E: Art. 101.1 de la Ley 39/2015: se sigue el procedimiento de apremio.
 
 P: De acuerdo con el artículo 101.2 de la Ley 39/2015, ¿puede imponerse una obligación pecuniaria no establecida por norma de rango legal?
@@ -375,7 +375,7 @@ E: Por haber transcurrido los plazos o haberse agotado los recursos. Contra ello
 
 P: En la clasificación de los actos administrativos, ¿qué distingue a los actos favorables de los de gravamen?
 + Unos amplían la esfera jurídica del destinatario y otros la restringen
-- Los favorables son siempre reglados y los de gravamen siempre discrecionales
+- Los favorables son reglados y los de gravamen discrecionales
 - Los favorables no requieren notificación y los de gravamen sí la requieren
 - Los de gravamen no pueden recurrirse y los favorables sí pueden recurrirse
 E: La distinción importa, por ejemplo, para la motivación (art. 35.1.a) y la retroactividad (art. 39.3).

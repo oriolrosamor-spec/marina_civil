@@ -145,13 +145,13 @@ E: Es la cláusula residual del art. 149.3 CE.
 P: De acuerdo con el artículo 149.3 de la Constitución Española, en caso de conflicto, ¿qué normas prevalecen?
 + Las del Estado, en lo no atribuido a la competencia exclusiva de las Comunidades
 - Las de las Comunidades, en lo no atribuido a la competencia exclusiva del Estado
-- Las del Estado, en todo caso y sobre cualquier materia
+- Las del Estado, sobre cualquier materia y con independencia de su rango
 - La posterior en el tiempo, sea estatal o autonómica
 E: Es la cláusula de prevalencia del art. 149.3 CE.
 
 P: De acuerdo con el artículo 149.3 de la Constitución Española, ¿qué carácter tiene el Derecho estatal respecto del autonómico?
 + Es en todo caso supletorio
-- Es siempre de aplicación preferente
+- Es de aplicación preferente
 - Es supletorio solo en materia civil
 - Es inaplicable en la Comunidad
 E: Art. 149.3 CE, cláusula de supletoriedad.
@@ -184,11 +184,11 @@ P: ¿Qué órgano NO figura en el artículo 153 de la Constitución Española co
 - El Tribunal de Cuentas
 E: Art. 153 CE: Tribunal Constitucional, Gobierno (previo dictamen del Consejo de Estado, en funciones delegadas), jurisdicción contencioso-administrativa y Tribunal de Cuentas.
 
-P: De acuerdo con el artículo 154 de la Constitución Española, ¿quién dirige la Administración del Estado en el territorio de una Comunidad Autónoma?
-+ El Delegado del Gobierno
-- El Presidente de la Comunidad
-- El Subdelegado del Gobierno
-- El Ministro de Política Territorial
+P: De acuerdo con el artículo 154 de la Constitución Española, ¿qué función corresponde al Delegado del Gobierno en una Comunidad Autónoma?
++ Dirigir la Administración del Estado en el territorio autonómico
+- Presidir el Consejo de Gobierno autonómico y nombrar consejeros
+- Representar a la Comunidad ante los órganos centrales del Estado
+- Dirigir la Administración autonómica por delegación de su Presidente
 E: Art. 154 CE: la dirige y la coordina, cuando proceda, con la Administración autonómica.
 
 P: De acuerdo con el artículo 155 de la Constitución Española, ¿qué se exige para obligar a una Comunidad Autónoma al cumplimiento forzoso de sus obligaciones?
@@ -293,7 +293,7 @@ P: De acuerdo con el artículo 7 de la Ley 7/1985, de Bases del Régimen Local, 
 + Propias, delegadas y, con requisitos, distintas de las propias y de las delegadas
 - Propias, delegadas y compartidas con el Estado y las Comunidades Autónomas
 - Exclusivas, compartidas y de ejecución de la legislación autonómica
-- Propias y delegadas, exclusivamente
+- Propias, delegadas y las que les atribuya cada Diputación
 E: Art. 7 LBRL. Las propias solo pueden determinarse por ley.
 
 P: De acuerdo con el artículo 26.1.a) de la Ley 7/1985, ¿cuál de estos servicios deben prestar todos los municipios?

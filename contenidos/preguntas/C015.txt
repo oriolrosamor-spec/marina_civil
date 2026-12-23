@@ -109,7 +109,7 @@ E: Art. 12.3 TREBEP: su nombramiento y cese son libres.
 
 P: De acuerdo con el artículo 12.4 del TREBEP, ¿puede la condición de personal eventual constituir mérito para el acceso a la función pública?
 + No
-- Sí, en todo caso
+- Sí
 - Sí, en la fase de concurso
 - Solo en la promoción interna
 E: Art. 12.4 TREBEP: tampoco para la promoción interna.
@@ -404,7 +404,7 @@ E: Art. 19.a) Ley 53/1984.
 P: De acuerdo con el artículo 20.1 de la Ley 53/1984, ¿cómo se sanciona el incumplimiento del régimen de incompatibilidades?
 + Conforme al régimen disciplinario
 - Con una multa de carácter tributario
-- Mediante sanción penal en todo caso
+- Mediante sanción penal
 - No se sanciona; solo se advierte
 E: Art. 20.1 Ley 53/1984.
 
@@ -412,7 +412,7 @@ E: Art. 20.1 Ley 53/1984.
 
 P: De acuerdo con el artículo 15 del TREBEP, ¿qué tipo de derecho es la libertad sindical de los empleados públicos?
 + Un derecho individual ejercido colectivamente
-- Un derecho exclusivamente colectivo
+- Un derecho de las organizaciones, no de las personas
 - Un derecho individual de ejercicio personal
 - Un derecho reservado a los funcionarios
 E: Art. 15 TREBEP: libertad sindical, negociación colectiva, huelga, planteamiento de conflictos colectivos y reunión.

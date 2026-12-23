@@ -26,7 +26,7 @@ E: Art. 29.1 de la Ley 40/2015 y art. 25.3 CE para la Administración civil.
 P: De acuerdo con el artículo 26.2 de la Ley 40/2015, ¿cuándo tienen efecto retroactivo las disposiciones sancionadoras?
 + Cuando favorecen al infractor
 - Nunca, en ningún supuesto
-- Siempre, en todos los casos
+- En todos los casos
 - Cuando lo prevea un reglamento
 E: Art. 26.2: también en cuanto a la tipificación, la sanción y los plazos de prescripción, incluso respecto de las sanciones pendientes de cumplimiento.
 
@@ -76,7 +76,7 @@ P: De acuerdo con el artículo 29.2 de la Ley 40/2015, ¿qué exige la proporcio
 + Que infringir no salga más rentable que cumplir
 - Que nunca superen los 3.000 euros en ningún caso
 - Que sean idénticas para todos los infractores
-- Que se impongan siempre en su grado máximo
+- Que se impongan en su grado máximo
 E: Art. 29.2 de la Ley 40/2015.
 
 P: De acuerdo con el artículo 29.3 de la Ley 40/2015, ¿cuál de estos NO es un criterio de graduación de la sanción?
@@ -249,7 +249,7 @@ E: Art. 32.1 de la Ley 40/2015.
 
 P: De acuerdo con el artículo 34.1 de la Ley 40/2015, ¿son indemnizables los daños que no se pudieron prever según el estado de la ciencia o la técnica?
 + No
-- Sí, siempre
+- Sí
 - Sí, si son daños personales
 - Solo en el ámbito sanitario
 E: Art. 34.1: cláusula de los riesgos del desarrollo, sin perjuicio de las prestaciones que las leyes puedan establecer.
@@ -284,7 +284,7 @@ E: Art. 67.1: desde el hecho o acto que motive la indemnización o desde que se 
 
 P: De acuerdo con el artículo 67.1 de la Ley 39/2015, en los daños físicos o psíquicos, ¿desde cuándo empieza el plazo para reclamar?
 + Desde la curación o fijación de secuelas
-- Desde el accidente, en todo caso
+- Desde el accidente
 - Desde la primera asistencia médica
 - Desde la sentencia penal firme
 E: Art. 67.1: desde la curación o la determinación del alcance de las secuelas.
@@ -292,7 +292,7 @@ E: Art. 67.1: desde la curación o la determinación del alcance de las secuelas
 P: De acuerdo con el artículo 81.2 de la Ley 39/2015, ¿cuándo es preceptivo el dictamen del Consejo de Estado en la responsabilidad patrimonial de la AGE?
 + Si se reclaman 50.000 euros o más
 - En todos los casos, sin excepción
-- Nunca; es siempre facultativo
+- Nunca; es facultativo
 - Solo si el daño es personal
 E: Art. 81.2: cuantía igual o superior a 50.000 euros o la que establezca la normativa autonómica.
 
@@ -312,7 +312,7 @@ E: Art. 91.3 de la Ley 39/2015.
 
 P: De acuerdo con el artículo 114.1.e) de la Ley 39/2015, ¿pone fin a la vía administrativa la resolución de responsabilidad patrimonial?
 + Sí, cualquiera que sea la relación de la que derive
-- No, contra ella cabe siempre recurso de alzada
+- No, contra ella cabe recurso de alzada
 - Solo si la dicta el Consejo de Ministros
 - Solo si la resolución es estimatoria
 E: Art. 114.1.e): cualquiera que sea el tipo de relación, pública o privada.
@@ -385,7 +385,7 @@ E: Art. 34.3: sin perjuicio de su actualización a la fecha de la resolución, c
 P: De acuerdo con el artículo 34.4 de la Ley 40/2015, ¿puede sustituirse la indemnización por una compensación en especie o abonarse mediante pagos periódicos?
 + Sí, si es más adecuado, conviene al interés público y hay acuerdo con el interesado
 - Sí, por decisión unilateral de la Administración, sin acuerdo del interesado
-- No, la indemnización debe abonarse siempre en dinero y en un solo pago
+- No, la indemnización debe abonarse en dinero y en un solo pago
 - Solo cuando la cuantía supere el límite fijado por la Ley de Presupuestos
 E: Art. 34.4 de la Ley 40/2015.
 

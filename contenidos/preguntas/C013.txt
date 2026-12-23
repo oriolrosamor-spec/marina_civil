@@ -160,7 +160,7 @@ P: De acuerdo con el artículo 46 de la Ley 47/2003, General Presupuestaria, ¿q
 + Limitativo y vinculante
 - Estimativo y orientativo
 - Orientativo y flexible
-- Ampliable en todo caso
+- Ampliable
 E: Art. 46 LGP: no pueden adquirirse compromisos por cuantía superior a su importe.
 
 P: De acuerdo con el artículo 46 de la Ley 47/2003, General Presupuestaria, ¿qué consecuencia tiene comprometer gasto por encima del crédito?
@@ -202,7 +202,7 @@ P: De acuerdo con el artículo 34 de la Ley 47/2003, General Presupuestaria, ¿a
 + Al ejercicio en que se liquidan o reconocen
 - Al ejercicio en que nacieron los derechos
 - Al ejercicio siguiente al de su liquidación
-- A ninguno; son siempre extrapresupuestarios
+- A ninguno; son extrapresupuestarios
 E: Art. 34 LGP.
 
 P: De acuerdo con el artículo 49.1 de la Ley 47/2003, General Presupuestaria, ¿qué obligaciones pueden contraerse con cargo a los créditos de cada ejercicio?
@@ -277,7 +277,7 @@ E: Art. 55.1 LGP.
 
 P: De acuerdo con el artículo 55.1.a) de la Ley 47/2003, General Presupuestaria, ¿cómo se financian los créditos extraordinarios y suplementos en operaciones no financieras?
 + Con baja en el Fondo de Contingencia
-- Con emisión de deuda en todo caso
+- Con emisión de deuda
 - Con cargo al ejercicio siguiente
 - Con la creación de nuevos impuestos
 E: Art. 55.1.a) LGP: o en otros créditos no financieros.

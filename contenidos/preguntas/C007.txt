@@ -25,7 +25,7 @@ E: Art. 4.2 de la Ley 39/2015.
 
 P: De acuerdo con el artículo 3.b) de la Ley 39/2015, ¿pueden actuar los menores de edad ante las Administraciones?
 + Sí, para derechos que puedan ejercer sin asistencia
-- No, nunca; siempre deben actuar a través de sus representantes legales
+- No, nunca; deben actuar a través de sus representantes legales
 - Solo a partir de los dieciséis años y en cualquier tipo de materia
 - Solo mediante un representante voluntario designado ante notario
 E: Art. 3.b): para el ejercicio y defensa de los derechos cuya actuación les permita el ordenamiento sin asistencia de quien ejerza la patria potestad, tutela o curatela.
@@ -34,7 +34,7 @@ P: De acuerdo con el artículo 5.3 de la Ley 39/2015, ¿para qué actuaciones de
 + Para solicitar, recurrir, desistir y renunciar a derechos
 - Para cualquier actuación, incluidos los actos de mero trámite
 - Solo para interponer recursos contencioso-administrativos
-- Para ninguna; la representación se presume en todo caso
+- Para ninguna; la representación se presume
 E: Art. 5.3: también para presentar declaraciones responsables o comunicaciones. Para los actos de mero trámite se presume.
 
 P: De acuerdo con el artículo 14.2 de la Ley 39/2015, ¿cuál de estos sujetos está obligado a relacionarse electrónicamente con las Administraciones?
@@ -46,7 +46,7 @@ E: Art. 14.2: también las entidades sin personalidad jurídica, los profesional
 
 P: De acuerdo con el artículo 14.1 de la Ley 39/2015, ¿pueden las personas físicas elegir si se relacionan electrónicamente con la Administración?
 + Sí, salvo que estén obligadas, y pueden cambiar de medio
-- No, todas deben relacionarse siempre por medios electrónicos
+- No, todas deben relacionarse por medios electrónicos
 - Solo al iniciar el procedimiento, sin poder cambiar después
 - Solo si lo autoriza expresamente el órgano competente
 E: Art. 14.1 de la Ley 39/2015: el medio elegido puede modificarse en cualquier momento.
@@ -215,7 +215,7 @@ E: Art. 55 de la Ley 39/2015: para conocer las circunstancias del caso y la conv
 P: De acuerdo con el artículo 56 de la Ley 39/2015, ¿qué requisito exige la adopción de medidas provisionales?
 + Que sean necesarias para asegurar la eficacia de la resolución
 - Que las solicite expresamente el interesado en su escrito
-- Que las autorice un juez en todo caso y circunstancia
+- Que las autorice previamente un juez de lo contencioso
 - Que se trate de un procedimiento de carácter sancionador
 E: Art. 56: con elementos de juicio suficientes y respetando el principio de proporcionalidad.
 
@@ -244,7 +244,7 @@ P: De acuerdo con el artículo 16.4 de la Ley 39/2015, ¿cuál de estos lugares 
 + Las oficinas de correos
 - Cualquier comercio autorizado
 - El domicilio del instructor
-- Las notarías, exclusivamente
+- Las notarías
 E: Art. 16.4: también el registro electrónico, las representaciones diplomáticas y consulares y las oficinas de asistencia en materia de registros.
 
 P: De acuerdo con el artículo 57 de la Ley 39/2015, ¿cabe recurso contra el acuerdo de acumulación de procedimientos?
@@ -285,7 +285,7 @@ E: Art. 77.2 de la Ley 39/2015. Puede acordarse un período extraordinario de ha
 P: De acuerdo con el artículo 77.3 de la Ley 39/2015, ¿puede el instructor rechazar las pruebas propuestas por los interesados?
 + Sí, si son manifiestamente improcedentes o innecesarias
 - Sí, libremente y sin necesidad de ninguna motivación
-- No, debe practicar en todo caso las pruebas propuestas
+- No, debe practicar las pruebas propuestas
 - Solo si lo autoriza previamente el superior jerárquico
 E: Art. 77.3: mediante resolución motivada.
 
@@ -340,7 +340,7 @@ E: Art. 83.2 de la Ley 39/2015.
 
 P: De acuerdo con el artículo 83.3 de la Ley 39/2015, ¿confiere la comparecencia en información pública la condición de interesado?
 + No, por sí misma no la confiere
-- Sí, en todo caso y desde el primer momento
+- Sí, desde el primer momento
 - Sí, siempre que se presenten alegaciones
 - Solo a las personas jurídicas que comparezcan
 E: Art. 83.3 de la Ley 39/2015.
@@ -356,7 +356,7 @@ P: De acuerdo con el artículo 94 de la Ley 39/2015, ¿qué diferencia hay entre
 + El desistimiento abandona la solicitud; la renuncia, el derecho
 - Ninguna; ambos términos significan exactamente lo mismo
 - La renuncia solo cabe en los procedimientos iniciados de oficio
-- El desistimiento exige siempre una autorización judicial previa
+- El desistimiento exige una autorización judicial previa
 E: Art. 94: tras desistir puede volver a presentarse la solicitud. La renuncia solo procede cuando no esté prohibida por el ordenamiento.
 
 P: De acuerdo con el artículo 94.2 de la Ley 39/2015, si la solicitud la formularon varios interesados, ¿a quién afecta el desistimiento?
@@ -375,14 +375,14 @@ E: Art. 95.1 de la Ley 39/2015.
 
 P: De acuerdo con el artículo 95.3 de la Ley 39/2015, ¿produce la caducidad, por sí sola, la prescripción de las acciones?
 + No
-- Sí, siempre
+- Sí
 - Solo en los sancionadores
 - Solo si lo declara la resolución
 E: Art. 95.3: aunque los procedimientos caducados no interrumpen el plazo de prescripción.
 
 P: De acuerdo con el artículo 95.2 de la Ley 39/2015, ¿puede acordarse la caducidad por la inactividad del interesado en un trámite no indispensable?
 + No; solo pierde el derecho a ese trámite
-- Sí, en todo caso y de forma inmediata
+- Sí, de forma inmediata
 - Sí, si han pasado diez días sin actuar
 - Solo en concurrencia competitiva
 E: Art. 95.2 de la Ley 39/2015.
@@ -397,7 +397,7 @@ E: Art. 88.1 de la Ley 39/2015: principio de congruencia.
 P: De acuerdo con el artículo 88.2 de la Ley 39/2015, en los procedimientos a solicitud del interesado, ¿qué límite tiene la resolución?
 + No puede agravar la situación inicial del interesado
 - Puede agravar libremente la situación del interesado
-- Debe estimar en todo caso la solicitud presentada
+- Debe estimar la solicitud presentada
 - No puede pronunciarse sobre ninguna cuestión conexa
 E: Art. 88.2: debe ser congruente con las peticiones, sin perjuicio de iniciar de oficio un nuevo procedimiento.
 
@@ -410,7 +410,7 @@ E: Art. 88.5: aunque podrá resolver la inadmisión de solicitudes de reconocimi
 
 P: De acuerdo con el artículo 86.1 de la Ley 39/2015, ¿pueden terminarse los procedimientos mediante acuerdos o convenios con los interesados?
 + Sí, si no son contrarios al ordenamiento ni a materia intransigible
-- No, en ningún caso; el procedimiento termina siempre por resolución
+- No, en ningún caso; el procedimiento termina por resolución
 - Solo en materia sancionadora, para reducir el importe de la multa
 - Solo con autorización previa del Consejo de Estado en cada caso
 E: Art. 86.1: siempre que no versen sobre materias no susceptibles de transacción y tengan por objeto satisfacer el interés público.
@@ -424,11 +424,11 @@ E: Art. 96.6: salvo que reste menos para su tramitación ordinaria.
 
 # Ampliación por cobertura de contenidos preguntados por el Tribunal.
 
-P: De acuerdo con el artículo 70.1 de la Ley 39/2015, ¿cómo se denomina el conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución administrativa?
-+ Expediente administrativo
-- Registro administrativo
-- Archivo administrativo
-- Procedimiento administrativo
+P: Según el artículo 70.1 de la Ley 39/2015, ¿qué es el expediente administrativo?
++ El conjunto ordenado de documentos y actuaciones que fundamentan la resolución
+- El registro electrónico donde se anotan las solicitudes de los interesados
+- La sucesión de trámites que fija la ley para dictar un acto administrativo
+- El archivo único de documentos electrónicos de cada Administración
 E: Art. 70.1 de la Ley 39/2015: incluye también las diligencias encaminadas a ejecutarla.
 
 P: De acuerdo con el artículo 13 de la Ley 39/2015, ¿cuál de los siguientes NO es un derecho de las personas en sus relaciones con las Administraciones Públicas?

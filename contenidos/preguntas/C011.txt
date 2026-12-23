@@ -46,16 +46,16 @@ E: Art. 1.1 LCSP. La preferencia nacional sería discriminatoria.
 
 P: De acuerdo con el artículo 1.1 de la Ley 9/2017, ¿qué oferta debe seleccionarse?
 + La económicamente más ventajosa
-- La de menor precio en todo caso
+- La de menor precio
 - La de la empresa de mayor tamaño
 - La primera que se haya presentado
 E: Art. 1.1 LCSP: con definición previa de necesidades y salvaguarda de la libre competencia.
 
 P: De acuerdo con el artículo 1.3 de la Ley 9/2017, ¿qué criterios deben incorporarse de manera transversal en la contratación?
 + Sociales y medioambientales
-- Exclusivamente de precio
+- Económicos, de plazo y de solvencia técnica
 - De nacionalidad del licitador
-- De antigüedad de la empresa
+- De antigüedad y tamaño de la empresa
 E: Art. 1.3 LCSP: de manera transversal y preceptiva, y se facilitará el acceso de las pymes.
 
 P: De acuerdo con el artículo 2.1 de la Ley 9/2017, ¿cuándo es oneroso un contrato?
@@ -75,14 +75,14 @@ E: Art. 3 LCSP: enumera las entidades que forman parte del sector público a efe
 P: De acuerdo con el artículo 3.3 de la Ley 9/2017, ¿cuál de estas entidades es poder adjudicador?
 + Las fundaciones públicas
 - Las empresas concesionarias privadas
-- Los partidos políticos, en todo caso
+- Los partidos políticos
 - Las comunidades de propietarios
 E: Art. 3.3 LCSP: Administraciones Públicas, fundaciones públicas, Mutuas colaboradoras con la Seguridad Social y otros entes controlados.
 
 P: De acuerdo con el artículo 3.3.d) de la Ley 9/2017, ¿qué necesidades debe satisfacer una entidad no Administración para ser poder adjudicador?
 + De interés general sin carácter industrial o mercantil
 - De interés general con carácter industrial o mercantil
-- Exclusivamente necesidades del ámbito local
+- Necesidades del ámbito local
 - Cualesquiera, con independencia de su control
 E: Art. 3.3.d) LCSP: además, debe estar financiada, controlada o con órganos designados mayoritariamente por poderes adjudicadores.
 
@@ -180,28 +180,28 @@ E: Art. 135 LCSP: además del perfil de contratante.
 P: De acuerdo con el artículo 61.1 de la Ley 9/2017, ¿quién representa a las entidades del sector público en materia contractual?
 + Los órganos de contratación
 - Los responsables del contrato
-- Las mesas de contratación
-- Los interventores delegados
+- Las mesas de contratación del sector público
+- Los interventores delegados de Hacienda
 E: Art. 61.1 LCSP: unipersonales o colegiados.
 
 P: De acuerdo con el artículo 323.1 de la Ley 9/2017, ¿quiénes son los órganos de contratación de la Administración General del Estado?
 + Los Ministros y los Secretarios de Estado
 - Los Delegados y Subdelegados del Gobierno
 - Los Subsecretarios, de forma exclusiva
-- El Consejo de Ministros, en todo caso
+- El Consejo de Ministros
 E: Art. 323.1 LCSP.
 
 P: De acuerdo con el artículo 61.2 de la Ley 9/2017, ¿pueden los órganos de contratación delegar sus competencias?
 + Sí, pueden delegarlas o desconcentrarlas
-- No, son siempre indelegables
+- No, son indelegables
 - Solo en los contratos menores
 - Solo si lo autoriza el Consejo de Ministros
 E: Art. 61.2 LCSP: con las formalidades aplicables.
 
 P: De acuerdo con el artículo 62.1 de la Ley 9/2017, ¿qué figura designa el órgano de contratación para supervisar la ejecución?
 + El responsable del contrato
-- El interventor del contrato
-- El letrado del contrato
+- El interventor delegado del contrato
+- El letrado asesor del contrato
 - El delegado del contratista
 E: Art. 62.1 LCSP.
 
@@ -291,7 +291,7 @@ E: Art. 14.1 LCSP.
 
 P: De acuerdo con los artículos 14.4 y 15.2 de la Ley 9/2017, ¿qué caracteriza a las concesiones frente a los contratos de obras o servicios?
 + La transferencia del riesgo operacional
-- Una duración siempre inferior a un año
+- Una duración inferior a un año
 - La ausencia total de precio a pagar
 - La adjudicación directa sin licitación
 E: Riesgo de demanda, de suministro o ambos.
@@ -340,7 +340,7 @@ E: Art. 34.2 LCSP: directamente vinculadas y con relaciones de complementariedad
 
 P: De acuerdo con el artículo 25.1.a) de la Ley 9/2017, ¿qué carácter tienen los contratos típicos celebrados por una Administración Pública?
 + Administrativo, con excepciones
-- Privado, en todo caso y sin excepción
+- Privado, como el de las entidades privadas
 - Laboral, por su objeto
 - Mixto, según la fase
 E: Art. 25.1.a) LCSP: salvo excepciones como los servicios financieros, la creación artística o la suscripción a revistas y bases de datos.
@@ -413,7 +413,7 @@ E: Art. 45.1 LCSP: órgano especializado con plena independencia funcional, adsc
 P: De acuerdo con el artículo 99.2 de la Ley 9/2017, ¿puede fraccionarse un contrato del sector público?
 + No, si la finalidad es disminuir su cuantía y eludir la publicidad o el procedimiento
 - Sí, libremente, siempre que cada lote no supere el umbral del contrato menor
-- Sí, con autorización previa del Consejo de Ministros en todo caso
+- Sí, con autorización previa del Consejo de Ministros
 - No, en ningún caso, ni siquiera mediante la división en lotes
 E: Art. 99.2 LCSP. La división en lotes (art. 99.3) es la regla general y no supone fraccionamiento indebido.
 
@@ -433,7 +433,7 @@ E: Arts. 12 a 18 LCSP. La Ley 9/2017 suprimió el contrato de gestión de servic
 
 P: De acuerdo con el artículo 25.1 de la Ley 9/2017, ¿a qué régimen jurídico pueden estar sometidos los contratos del sector público?
 + Al de derecho administrativo o al de derecho privado
-- Exclusivamente al régimen de derecho administrativo
-- Exclusivamente al régimen de derecho privado
+- Al de derecho laboral o al de derecho mercantil
+- Al de derecho fiscal o al de derecho penal
 - Al de derecho laboral o al de derecho mercantil
 E: Art. 25.1 LCSP: los contratos del sector público pueden ser administrativos o privados.
