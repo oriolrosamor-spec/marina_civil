@@ -76,7 +76,7 @@ E: Introducción, 2.1. La categoría B corresponde al hielo delgado del primer a
 P: De acuerdo con la Introducción del Código Polar, un buque de la categoría C es el proyectado para operar en:
 + Aguas libres o en condiciones del hielo menos rigurosas que las de las categorías A y B.
 - Hielo delgado del primer año, que puede incluir trozos de hielo viejo, sin rompehielos.
-- Hielo medio del primer año, siempre con la escolta de un rompehielos de clase polar.
+- Hielo medio del primer año con la escolta de un rompehielos de clase polar.
 - Aguas con tempanitos, solo durante la temporada estival y con luz diurna permanente.
 E: Introducción, 2.3.
 
@@ -91,7 +91,7 @@ P: Conforme a la Introducción del Código Polar, el «hielo viejo» es el hielo
 + Ha sobrevivido al menos a un deshielo de verano.
 - Tiene más de cinco años de antigüedad.
 - Se ha formado sobre tierra y flota en el agua.
-- Supera siempre los 5 m de espesor total.
+- Supera los 5 m de espesor total.
 E: Introducción, 2.9. Su espesor típico es de hasta 3 m o más.
 
 P: De acuerdo con la Introducción del Código Polar, se entiende por «aguas libres» el área grande de agua navegable en la cual el hielo marino está presente en concentraciones:
@@ -131,7 +131,7 @@ E: Párrafo 1.2.7.
 
 P: Conforme a la Parte I-A del Código Polar, el «entorno habitable» es:
 + Un entorno ventilado que protege contra la hipotermia.
-- Un espacio cerrado calefactado a 20 °C como mínimo en todo momento.
+- Un espacio cerrado calefactado a 20 °C en todo momento.
 - Un compartimiento estanco con aire respirable autónomo.
 - Una zona exterior cubierta, protegida de la nieve y el hielo.
 E: Párrafo 1.2.4.
@@ -196,14 +196,14 @@ P: Según el capítulo 2 de la Parte I-A del Código Polar, cuando un buque pued
 + Podrán aplicarse limitaciones operacionales distintas y el PWOM especificará ambas opciones.
 - El PWOM solo podrá recoger las limitaciones de la operación con escolta del rompehielos.
 - La Administración expedirá dos Certificados para buque polar, uno para cada modalidad.
-- Las limitaciones serán siempre las mismas y no es necesario distinguirlas en el PWOM.
+- Las limitaciones serán las mismas y no es necesario distinguirlas en el PWOM.
 E: Párrafo 2.3.6.
 
 P: Conforme al capítulo 3 de la Parte I-A del Código Polar, un buque de la categoría C:
 + No necesita reforzarse para el hielo si la Administración considera su estructura adecuada.
-- Debe reforzarse siempre para el hielo con los mismos escantillones que la categoría B.
+- Debe reforzarse para el hielo con los mismos escantillones que la categoría B.
 - Solo puede operar en aguas polares durante el periodo de luz diurna de 24 horas.
-- Debe tener siempre una clase polar PC 7 asignada por una organización reconocida.
+- Debe tener una clase polar PC 7 asignada por una organización reconocida.
 E: Párrafo 3.3.2.4.
 
 P: De acuerdo con el capítulo 4 de la Parte I-A del Código Polar, en los cálculos de estabilidad de los buques que operen donde sea probable la acumulación de hielo se aplicará en las cubiertas y pasarelas expuestas un margen por engelamiento de:

@@ -19,7 +19,7 @@ E: BOE-A-2007-2657.
 
 P: Según la regla XII/1 del Convenio SOLAS, se entiende por granelero:
 + El buque destinado principalmente a transportar carga seca a granel, incluidos los mineraleros y los de carga combinada.
-- El buque destinado a transportar cargas sólidas o líquidas a granel, excluidos siempre los mineraleros y los de carga combinada.
+- El buque destinado a transportar cargas sólidas o líquidas a granel, excluidos los mineraleros y los de carga combinada.
 - Todo buque de carga de eslora ≥ 150 m que transporte mineral de densidad igual o superior a 1.780 kg/m³.
 - El buque que transporta carga sólida a granel en más del 50 % de sus viajes, con independencia de su tipo de construcción.
 E: Regla XII/1.1.
@@ -152,7 +152,7 @@ E: Regla XII/6.2.2.4. Con estructura transversal, el mínimo es 600 mm (6.2.2.3)
 
 P: De acuerdo con la regla XII/6 del Convenio SOLAS, en los graneleros construidos el 1 de julio de 2006 o posteriormente, las estructuras primarias de refuerzo del doble forro en el costado:
 + No deberán estar dentro de la bodega de carga.
-- Deberán estar siempre dentro de la bodega de carga.
+- Deberán estar dentro de la bodega de carga.
 - Se dispondrán solo en la bodega más cercana a proa.
 - Serán de acero inoxidable en las zonas de lastre.
 E: Regla XII/6.2.1.
@@ -208,8 +208,8 @@ E: Regla XII/8.3, pintado de un color que contraste con el del casco.
 
 P: De acuerdo con la regla XII/9 del Convenio SOLAS, a los graneleros construidos antes del 1 de julio de 1999 que no puedan cumplir la regla 4.3 por tener un número insuficiente de mamparos, la Administración podrá permitir que se suspenda la aplicación de las reglas 4.3 y 6 si, entre otras condiciones:
 + Cuentan con alarmas en el puente de nivel alto de agua en los pozos de sentina de todas las bodegas.
-- Navegan siempre con la bodega más cercana a proa vacía y lastrada con agua de mar limpia.
-- Transportan exclusivamente cargas de densidad inferior a 1.000 kg/m³ en todas sus bodegas.
+- Navegan con la bodega más cercana a proa vacía y lastrada con agua de mar limpia.
+- Transportan cargas de densidad inferior a 1.000 kg/m³ en todas sus bodegas.
 - Limitan su velocidad a 10 nudos cuando la altura significativa de las olas supera los 4 metros.
 E: Regla XII/9.2. También inspecciones de reconocimiento intermedio en la bodega de proa e información sobre hipótesis de inundación.
 
@@ -222,7 +222,7 @@ E: Regla XII/10.1, además de la información prescrita en la regla VI/2.
 
 P: Se desea transportar una carga sólida a granel de densidad superior a 1.000 kg/m³ en un granelero de eslora superior a 150 m construido después del 1 de julio de 2006. Conforme a la regla XII/10 del Convenio SOLAS, antes del embarque:
 + Si el buque cumple las prescripciones para cargas de densidad igual o superior a 1.780 kg/m³, no es necesario verificar la densidad.
-- Una organización acreditada verificará siempre la densidad de la carga, cualquiera que sea su valor declarado.
+- Una organización acreditada verificará la densidad de la carga, cualquiera que sea su valor declarado.
 - Una organización acreditada verificará la densidad solo cuando se declare que es superior a 1.780 kg/m³.
 - El expedidor no está obligado a declarar la densidad al cargarse en un granelero de esa eslora.
 E: Regla XII/10. Cuestión preguntada en 2017 (respuesta: no es necesario verificarla).
@@ -293,7 +293,7 @@ E: Regla XII/12.2.
 P: Conforme a la regla XII/13 del Convenio SOLAS, los medios de drenaje y bombeo de los tanques de lastre a proa del mamparo de colisión y de las sentinas de los espacios secos de proa se podrán poner en funcionamiento desde:
 + Un espacio cerrado de fácil acceso desde el puente o desde el control de máquinas, sin atravesar la cubierta expuesta.
 - La cubierta de francobordo expuesta, junto al castillo, mediante válvulas de accionamiento manual protegidas.
-- El pañol del contramaestre situado a proa, al que se accede únicamente por la cubierta principal.
+- El pañol del contramaestre situado a proa, al que se accede por la cubierta principal.
 - La propia bodega de carga más cercana a proa, mediante un volante de mando situado sobre el doble fondo.
 E: Regla XII/13.1.
 
@@ -363,7 +363,7 @@ E: Anexo 1, compensación por corrosión y renovación del acero.
 P: De acuerdo con el anexo 2 de la Resolución 4 de la Conferencia de 1997, la carga admisible de la bodega más cercana a proa, con inundación:
 + No se supondrá en ningún caso superior a la carga de proyecto de la bodega sin avería.
 - Podrá superar en un 10 % la carga de proyecto si el doble fondo ha sido reforzado.
-- Será siempre igual al doble de la carga de proyecto de la bodega sin avería.
+- Será igual al doble de la carga de proyecto de la bodega sin avería.
 - La fija el capitán en cada viaje según la densidad declarada por el expedidor.
 E: Anexo 2, sección 1.
 
@@ -381,12 +381,12 @@ P: La Resolución MSC.169(79), sobre normas para la inspección y el mantenimien
 - El artículo 14 del Convenio de líneas de carga.
 E: Párrafo dispositivo 1 de la MSC.169(79).
 
-P: De acuerdo con la Resolución MSC.169(79), las comprobaciones durante el viaje comprenderán un examen externo de la tapa de escotilla cerrada y de los medios de sujeción, antes y después de condiciones meteorológicas extremas, pero en cualquier caso, si el tiempo lo permite:
-+ Al menos una vez por semana.
-- Al menos una vez al día.
-- Al menos dos veces por semana.
-- Al menos una vez al mes.
-E: MSC.169(79), 3.3. Cuestión preguntada en 2018.
+P: Un granelero sale de puerto el lunes día 1 y navega con buen tiempo. Conforme a la Resolución MSC.169(79), ¿cuándo debe haber hecho, a más tardar, el primer examen externo de las tapas de escotilla cerradas y de sus medios de sujeción?
++ El lunes día 8, al cumplirse una semana.
+- El martes día 2, al día siguiente de salir.
+- El jueves día 4, a mitad de la semana.
+- El día 1 del mes siguiente.
+E: MSC.169(79), 3.3: examen externo antes y después de condiciones meteorológicas extremas y, si el tiempo lo permite, al menos una vez por semana (preguntado en 2018).
 
 P: Según la Resolución MSC.169(79), en las comprobaciones durante el viaje se prestará especial atención al estado de las tapas de escotilla situadas:
 + En el cuarto proel de la eslora del buque.
@@ -460,7 +460,7 @@ E: Anexo 2, sección 1.
 
 P: De acuerdo con el anexo 2 de la Resolución MSC.168(79), los análisis por el método de elementos finitos u otros análisis numéricos:
 + No sustituyen el cumplimiento del anexo, salvo en estructuras atípicas.
-- Sustituyen siempre a los criterios de renovación del anexo.
+- Sustituyen a los criterios de renovación del anexo.
 - Solo pueden emplearse en los buques reforzados para hielo.
 - Son obligatorios en todos los buques de más de 10 años.
 E: Anexo 2, sección 1.

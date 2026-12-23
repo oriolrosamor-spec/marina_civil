@@ -84,7 +84,7 @@ P: Conforme al párrafo 2 del Código III, los Estados quedarán obligados respe
 + Solo de los instrumentos en que sean Gobiernos Contratantes o Partes.
 - De todos los instrumentos de la OMI, aunque no los hayan ratificado.
 - De los instrumentos que determine la Asamblea en cada periodo de sesiones.
-- Únicamente del SOLAS y del MARPOL, como convenios fundamentales.
+- Del SOLAS y del MARPOL, como convenios fundamentales.
 E: Código III, párrafo 2.
 
 P: Según el párrafo 3 del Código III, para cumplir el objetivo del Código se recomienda al Estado:
@@ -97,7 +97,7 @@ E: Código III, párrafo 3: como Estado de abanderamiento, rector del puerto y r
 P: De acuerdo con el párrafo 5 del Código III, al adoptar medidas para prevenir, reducir y controlar la contaminación del medio marino, los Estados actuarán de modo que:
 + No transfieran daños o riesgos de una zona a otra ni transformen un tipo de contaminación en otro.
 - Los costes de las medidas sean asumidos íntegramente por los armadores de los buques que contaminen.
-- Las medidas nacionales sean siempre más estrictas que las de los instrumentos internacionales.
+- Las medidas nacionales sean más estrictas que las de los instrumentos internacionales.
 - Se dé prioridad a la protección de las zonas especiales del MARPOL frente a otras zonas marinas.
 E: Código III, párrafo 5.
 
@@ -145,7 +145,7 @@ E: Código III, párrafo 16.2.
 
 P: Según el párrafo 17 del Código III, el Estado de abanderamiento debe asegurarse de que los buques que tienen derecho a enarbolar su pabellón:
 + Tienen una dotación suficiente y eficiente.
-- Cuentan con al menos un inspector oficial a bordo.
+- Cuentan con un inspector oficial a bordo.
 - Están clasificados por una sociedad miembro de IACS.
 - Navegan con un práctico en aguas restringidas.
 E: Código III, párrafo 17, teniendo en cuenta los Principios relativos a la dotación de seguridad.
@@ -180,7 +180,7 @@ E: Código III, párrafo 20.
 
 P: Durante una auditoría de la OMI a un Estado Miembro se comprueba que la Administración no dispone de procedimientos documentados para supervisar a sus organizaciones reconocidas. Conforme al Código III, esta situación constituye:
 + Un incumplimiento del sistema de implantación de los instrumentos obligatorios.
-- Una cuestión que corresponde exclusivamente a la sociedad de clasificación.
+- Una cuestión que corresponde a la sociedad de clasificación.
 - Una infracción penal del Estado que se comunica a la Corte Internacional.
 - Una deficiencia operativa del capitán del buque elegido como muestra.
 E: Código III, párrafos 18 y 20 (supervisión de las OR) y párrafo 7.7. Cuestión preguntada en 2026.
@@ -362,7 +362,7 @@ E: Procedimientos, 4.3.2. Si no, se realiza una auditoría completa in situ (FOA
 
 P: De acuerdo con la Resolución A.1211(34), en una auditoría limitada in situ (LOA), la Parte 1 (Ámbitos comunes) del Código III:
 + Se incluirá siempre.
-- Se excluirá en todo caso.
+- Se excluirá.
 - Se incluirá a petición del Estado.
 - Solo se incluirá si hay hallazgos.
 E: Procedimientos, 4.4.1: es esencial para auditar las demás partes del Código III.
@@ -405,7 +405,7 @@ E: Marco, 9.2.6.
 P: De acuerdo con la Resolución A.1211(34), el seguimiento de la auditoría se realizará, si procede, una vez completadas las medidas correctivas, pero:
 + No más tarde de tres a cuatro años después de la auditoría.
 - No más tarde de seis meses después de la auditoría.
-- Coincidiendo siempre con la auditoría del ciclo de auditoría siguiente.
+- Coincidiendo con la auditoría del ciclo de auditoría siguiente.
 - No más tarde de un año después del informe final.
 E: Procedimientos, 9.1. Normalmente es documental (9.2).
 
@@ -418,7 +418,7 @@ E: Marco, 6.3.2.
 
 P: Conforme a la Resolución A.1211(34), el informe final de la auditoría y el plan de medidas correctivas se difundirán al público:
 + Solo si el Estado lo ha autorizado antes de la auditoría.
-- Siempre, junto con el nombre y el cargo del jefe del equipo auditor.
+- Junto con el nombre y el cargo del jefe del equipo auditor.
 - Nunca, porque solo se difunden a los Estados Miembros.
 - Tras cinco años desde la conclusión de la auditoría.
 E: Marco, 6.3.4 y 6.3.5. A todos los Estados Miembros se difunden siempre.
