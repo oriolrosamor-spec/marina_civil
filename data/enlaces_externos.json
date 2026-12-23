@@ -623,5 +623,12 @@
  ],
  "E099": [
   {"titulo": "Real Decreto 550/2020, condiciones de seguridad de las actividades de buceo", "boe": "BOE-A-2020-6745", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-6745"}
+ ],
+ "E100": [
+  {"titulo": "Protocolo de 2002 al Convenio de Atenas relativo al transporte de pasajeros y sus equipajes por mar (instrumento de ratificación de España)", "boe": "BOE-A-2015-9772", "alcance": "Texto del Protocolo, reserva de España y entrada en vigor (11-9-2015)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-9772"},
+  {"titulo": "Convenio de Atenas de 1974 relativo al transporte de pasajeros y sus equipajes por mar", "boe": "BOE-A-1987-10821", "alcance": "Texto original (denunciado por España con efectos de 11-9-2015)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-10821"},
+  {"titulo": "Denuncia por España del Convenio de Atenas de 1974", "boe": "BOE-A-2015-9771", "alcance": "Nota de la denuncia", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-9771"},
+  {"titulo": "Reglamento (CE) 392/2009, responsabilidad de los transportistas de pasajeros por mar en caso de accidente (DOUE)", "boe": "DOUE-L-2009-80921", "alcance": "Texto publicado en 2009, con los anexos I (Convenio de Atenas de 2002) y II (directrices de la OMI)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-80921"},
+  {"titulo": "Real Decreto 270/2013, certificado del seguro o garantía financiera de la responsabilidad civil en el transporte de pasajeros por mar", "boe": "BOE-A-2013-4826", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-4826"}
  ]
 }
