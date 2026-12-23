@@ -1,6 +1,7 @@
 # C008 · Invalidez, revisión de oficio, recursos y jurisdicción contencioso-administrativa
 # Fuentes: Ley 39/2015 consolidada (arts. 47-52 y 106-126), Ley 29/1998 (LJCA) y resumen C008.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2017, 2018, 2020, 2021 (3), 2022 (2), 2024, 2025 (2) y 2026 (2); descartadas: ninguna.
 
 P: De acuerdo con el artículo 47.1 de la Ley 39/2015, ¿cuál de estos actos es nulo de pleno derecho?
 + El dictado por órgano manifiestamente incompetente por la materia
@@ -49,14 +50,14 @@ P: De acuerdo con el artículo 48.1 de la Ley 39/2015, ¿cuál es la regla gener
 - La nulidad radical
 - La inexistencia
 - La irregularidad
-E: Art. 48.1: son anulables los actos que incurran en cualquier infracción del ordenamiento, incluso la desviación de poder.
+E: Art. 48.1: son anulables los actos que incurran en cualquier infracción del ordenamiento, incluso la desviación de poder (preguntado en 2021).
 
 P: De acuerdo con el artículo 48.2 de la Ley 39/2015, ¿cuándo determina el defecto de forma la anulabilidad?
 + Si falta un requisito indispensable o causa indefensión
 - Cualquiera que sea el defecto cometido
 - Nunca, porque es una irregularidad no invalidante
 - Solo si el acto tiene carácter sancionador
-E: Art. 48.2: cuando el acto carezca de los requisitos formales indispensables para alcanzar su fin o dé lugar a indefensión.
+E: Art. 48.2: cuando el acto carezca de los requisitos formales indispensables para alcanzar su fin o dé lugar a indefensión (preguntado en 2018).
 
 P: De acuerdo con el artículo 48.3 de la Ley 39/2015, ¿qué efecto tiene realizar una actuación fuera del tiempo establecido?
 + Anulabilidad, si lo impone la naturaleza del plazo
@@ -98,7 +99,7 @@ P: De acuerdo con el artículo 106.1 de la Ley 39/2015, ¿cuándo puede la Admin
 - En el plazo de cuatro años, con informe de la Abogacía del Estado
 - Solo cuando lo declare antes una sentencia judicial firme
 - En el plazo de un mes desde la notificación del acto
-E: Art. 106.1: si el acto puso fin a la vía administrativa o no fue recurrido en plazo; dictamen favorable del Consejo de Estado u órgano consultivo autonómico.
+E: Art. 106.1: si el acto puso fin a la vía administrativa o no fue recurrido en plazo; dictamen favorable del Consejo de Estado u órgano consultivo autonómico (preguntado en 2022).
 
 P: De acuerdo con el artículo 106.1 de la Ley 39/2015, ¿qué carácter debe tener el dictamen del Consejo de Estado en la revisión de oficio de actos nulos?
 + Favorable
@@ -119,7 +120,7 @@ P: De acuerdo con el artículo 106.5 de la Ley 39/2015, ¿qué ocurre si una rev
 - Se entiende declarada la nulidad
 - Se entiende ratificado el acto
 - Se remite el asunto al juez
-E: Art. 106.5 de la Ley 39/2015. Si se inició a solicitud de interesado, puede entenderse desestimada.
+E: Art. 106.5 de la Ley 39/2015. Si se inició a solicitud de interesado, puede entenderse desestimada (preguntado en 2017).
 
 P: De acuerdo con el artículo 107.1 de la Ley 39/2015, ¿cómo obtiene la Administración la anulación de un acto favorable anulable?
 + Declarándolo lesivo e impugnándolo ante la jurisdicción
@@ -161,7 +162,7 @@ P: De acuerdo con el artículo 109.2 de la Ley 39/2015, ¿cuándo pueden rectifi
 - Solo en el plazo de un mes desde la notificación
 - Solo mediante la interposición de un recurso de reposición
 - Solo con dictamen previo del Consejo de Estado
-E: Art. 109.2 de la Ley 39/2015.
+E: Art. 109.2 de la Ley 39/2015. La rectificación de estos errores no afecta a la validez del acto: no son causa de nulidad ni de anulabilidad (preguntado en 2020 y 2021).
 
 P: De acuerdo con el artículo 110 de la Ley 39/2015, ¿qué límites tienen las facultades de revisión?
 + No caben si resultan contrarias a la equidad o buena fe
@@ -189,7 +190,7 @@ P: De acuerdo con el artículo 114.1 de la Ley 39/2015, ¿cuál de estas resoluc
 - La de un Director general con superior jerárquico
 - Un acto de trámite que no sea cualificado
 - La propuesta de resolución del instructor
-E: Art. 114.1, junto con, entre otras, las de órganos sin superior jerárquico y las de responsabilidad patrimonial.
+E: Art. 114.1, junto con, entre otras, las de órganos sin superior jerárquico y las de responsabilidad patrimonial (preguntado en 2026).
 
 P: De acuerdo con el artículo 115.2 de la Ley 39/2015, ¿impide la tramitación de un recurso el error en su calificación?
 + No, si se deduce su verdadero carácter
@@ -231,7 +232,7 @@ P: De acuerdo con el artículo 121.1 de la Ley 39/2015, ¿qué órgano resuelve 
 - El mismo órgano que dictó el acto recurrido
 - El Juzgado de lo Contencioso-administrativo
 - El Consejo de Estado en Comisión Permanente
-E: Art. 121.1. Puede interponerse ante el órgano que dictó el acto o ante el competente para resolverlo (art. 121.2).
+E: Art. 121.1. Puede interponerse ante el órgano que dictó el acto o ante el competente para resolverlo (art. 121.2) (preguntado en 2024 y 2025).
 
 P: De acuerdo con el artículo 122.1 de la Ley 39/2015, ¿cuál es el plazo para interponer recurso de alzada contra un acto expreso?
 + Un mes
@@ -259,7 +260,7 @@ P: De acuerdo con el artículo 123.1 de la Ley 39/2015, ¿qué carácter tiene e
 - Obligatorio
 - Extraordinario
 - Jerárquico
-E: Art. 123.1: contra actos que ponen fin a la vía administrativa; se interpone ante el mismo órgano que los dictó o se acude directamente a la vía contencioso-administrativa.
+E: Art. 123.1: contra actos que ponen fin a la vía administrativa; se interpone ante el mismo órgano que los dictó o se acude directamente a la vía contencioso-administrativa (preguntado en 2026).
 
 P: De acuerdo con el artículo 123.2 de la Ley 39/2015, ¿puede acudirse a la vía contenciosa mientras no se resuelva un recurso de reposición interpuesto?
 + No, hasta su resolución expresa o presunta
@@ -315,7 +316,7 @@ P: De acuerdo con el artículo 6 de la Ley 29/1998, ¿cuál de estos NO es un ó
 - Los Juzgados Centrales de lo Contencioso
 - La Sala de la Audiencia Nacional
 - La Sala Tercera del Tribunal Supremo
-E: Art. 6 LJCA: Juzgados de lo Contencioso-administrativo, Juzgados Centrales, Salas de los Tribunales Superiores de Justicia, Sala de la Audiencia Nacional y Sala Tercera del Tribunal Supremo.
+E: Art. 6 LJCA: Juzgados de lo Contencioso-administrativo, Juzgados Centrales, Salas de los Tribunales Superiores de Justicia, Sala de la Audiencia Nacional y Sala Tercera del Tribunal Supremo (preguntado en 2021).
 
 P: De acuerdo con la Ley Orgánica 6/1985, del Poder Judicial, ¿qué Sala del Tribunal Supremo conoce del orden contencioso-administrativo?
 + La Sala Tercera
@@ -394,4 +395,11 @@ P: De acuerdo con el artículo 112.1 de la Ley 39/2015, ¿en qué pueden fundars
 - Solo en los motivos de nulidad de pleno derecho
 - Solo en la aparición de documentos de valor esencial
 - En motivos de oportunidad o conveniencia del acto
-E: Art. 112.1 de la Ley 39/2015, que remite a los arts. 47 y 48.
+E: Art. 112.1 de la Ley 39/2015, que remite a los arts. 47 y 48 (preguntado en 2025).
+
+P: Según el artículo 10.1.i) de la Ley 29/1998, ¿qué órgano conoce en única instancia de los recursos contra actos de órganos de la AGE con competencia en todo el territorio nacional y nivel inferior al de Ministro o Secretario de Estado en materia de personal?
++ Los Tribunales Superiores de Justicia.
+- La Audiencia Nacional.
+- Los Juzgados Centrales de lo Contencioso-administrativo.
+- El Tribunal Supremo.
+E: Art. 10.1.i) de la Ley 29/1998: los TSJ conocen de los actos de órganos de la AGE de competencia nacional y nivel inferior a Ministro o Secretario de Estado en materias de personal, propiedades especiales y expropiación forzosa. Es el caso de una convocatoria de proceso selectivo dictada por una Subsecretaría (preguntado en 2022).

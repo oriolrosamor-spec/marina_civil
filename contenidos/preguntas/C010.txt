@@ -1,13 +1,14 @@
 # C010 · La expropiación forzosa
 # Fuentes: Ley de Expropiación Forzosa de 16-12-1954 (BOE-A-1954-15431) consolidada, art. 33 CE y resumen C010.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2017, 2018, 2020, 2021 (2), 2022, 2024, 2025 y 2026 (2); descartadas: ninguna.
 
 P: ¿Qué artículo de la Constitución Española establece que nadie podrá ser privado de sus bienes sino por causa justificada de utilidad pública o interés social?
 + El artículo 33.3
 - El artículo 149.1
 - El artículo 106.2
 - El artículo 128.2
-E: Art. 33.3 CE: privación solo por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con las leyes.
+E: Art. 33.3 CE: privación solo por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con las leyes (preguntado en 2022).
 
 P: De acuerdo con el artículo 33.2 de la Constitución Española, ¿qué delimita el contenido del derecho de propiedad?
 + Su función social, conforme a las leyes
@@ -35,7 +36,7 @@ P: De acuerdo con el artículo 2.1 de la Ley de Expropiación Forzosa, ¿quién 
 - Cualquier persona física o jurídica
 - Las empresas concesionarias de servicios públicos
 - Solo los Juzgados y Tribunales
-E: Art. 2.1 LEF (hoy también las Comunidades Autónomas, en su ámbito).
+E: Art. 2.1 LEF (hoy también las Comunidades Autónomas, en su ámbito) (preguntado en 2026).
 
 P: De acuerdo con el artículo 2.2 de la Ley de Expropiación Forzosa, ¿quién es el beneficiario de la expropiación?
 + Quien representa el interés público y adquiere el bien
@@ -56,14 +57,14 @@ P: De acuerdo con el artículo 9 de la Ley de Expropiación Forzosa, ¿cuál es 
 - El pago íntegro del justiprecio al propietario
 - La inscripción registral a favor del beneficiario
 - La conformidad expresa del propietario del bien
-E: Art. 9 LEF: del fin a que haya de afectarse el objeto expropiado.
+E: Art. 9 LEF: del fin a que haya de afectarse el objeto expropiado (preguntado en 2018).
 
 P: De acuerdo con el artículo 10 de la Ley de Expropiación Forzosa, ¿dónde se entiende implícita la utilidad pública para expropiar inmuebles?
 + En los planes de obras y servicios públicos
 - En cualquier contrato administrativo
 - En las ordenanzas fiscales municipales
 - En los Presupuestos Generales del Estado
-E: Art. 10 LEF: en todos los planes de obras y servicios del Estado, Provincia y Municipio.
+E: Art. 10 LEF: en todos los planes de obras y servicios del Estado, Provincia y Municipio (preguntado en 2024).
 
 P: De acuerdo con el artículo 11 de la Ley de Expropiación Forzosa, en los demás casos relativos a inmuebles, ¿cómo se declara la utilidad pública?
 + Mediante ley aprobada en Cortes
@@ -112,7 +113,7 @@ P: De acuerdo con el artículo 21.1 de la Ley de Expropiación Forzosa, ¿qué a
 - La declaración de utilidad pública
 - La hoja de aprecio del propietario
 - El acta previa a la ocupación
-E: Art. 21.1 LEF.
+E: Art. 21.1 LEF (preguntado en 2017, 2021 y 2025).
 
 P: De acuerdo con el artículo 22.1 de la Ley de Expropiación Forzosa, ¿qué recurso cabe contra el acuerdo de necesidad de ocupación?
 + Alzada ante el Ministerio correspondiente
@@ -168,7 +169,7 @@ P: De acuerdo con el artículo 29.2 de la Ley de Expropiación Forzosa, ¿qué r
 - Ir firmada ante notario
 - Coincidir con el catastro
 - No necesita requisitos
-E: Art. 29.2 LEF: podrá estar avalada por la firma de un perito.
+E: Art. 29.2 LEF: podrá estar avalada por la firma de un perito (preguntado en 2021).
 
 P: De acuerdo con el artículo 30.1 de la Ley de Expropiación Forzosa, si la Administración acepta la hoja de aprecio del propietario, ¿qué sucede?
 + El justiprecio queda fijado y se procede al pago
@@ -189,7 +190,7 @@ P: De acuerdo con el artículo 31 de la Ley de Expropiación Forzosa, rechazada 
 - El Juzgado de Primera Instancia
 - El Consejo de Ministros
 - La Dirección General del Catastro
-E: Art. 31 LEF.
+E: Art. 31 LEF (preguntado en 2020).
 
 P: De acuerdo con el artículo 32.1 de la Ley de Expropiación Forzosa, ¿quién preside el Jurado Provincial de Expropiación?
 + Un Magistrado que designe el Presidente de la Audiencia
@@ -429,4 +430,4 @@ P: De acuerdo con el artículo 35 de la Ley de Expropiación Forzosa, ¿qué req
 - No necesita motivación y solo se notifica a la Administración
 - Ha de ser motivada y solo se publica en el boletín oficial
 - Se adopta por unanimidad y se comunica al Ministerio Fiscal
-E: Art. 35 LEF: la resolución, necesariamente motivada, pone fin a la vía administrativa y contra ella cabe recurso contencioso-administrativo.
+E: Art. 35 LEF: la resolución, necesariamente motivada, pone fin a la vía administrativa y contra ella cabe recurso contencioso-administrativo (preguntado en 2026).

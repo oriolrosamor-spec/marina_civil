@@ -1,6 +1,7 @@
 # C009 · La potestad sancionadora y la responsabilidad patrimonial
 # Fuentes: Ley 40/2015 (arts. 25-37) y Ley 39/2015 (arts. 63-65, 67, 81, 85, 89-92, 96) consolidadas, y resumen C009.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2017, 2022, 2024, 2025 y 2026 (2); descartadas: ninguna.
 
 P: ¿Qué artículo de la Constitución Española consagra el principio de legalidad en materia sancionadora?
 + El artículo 25.1
@@ -21,7 +22,7 @@ P: De acuerdo con el artículo 29.1 de la Ley 40/2015, ¿puede la Administració
 - Sí, por un máximo de seis días
 - Sí, previa autorización judicial
 - Solo en el ámbito disciplinario
-E: Art. 29.1 de la Ley 40/2015 y art. 25.3 CE para la Administración civil.
+E: Art. 29.1 de la Ley 40/2015 y art. 25.3 CE para la Administración civil (preguntado en 2025).
 
 P: De acuerdo con el artículo 26.2 de la Ley 40/2015, ¿cuándo tienen efecto retroactivo las disposiciones sancionadoras?
 + Cuando favorecen al infractor
@@ -105,7 +106,7 @@ P: De acuerdo con el artículo 30.1 de la Ley 40/2015, si la ley no fija otro pl
 - A los dos años
 - A los cinco años
 - Al año
-E: Art. 30.1 de la Ley 40/2015: muy graves a los tres años, graves a los dos y leves a los seis meses.
+E: Art. 30.1 de la Ley 40/2015: muy graves a los tres años, graves a los dos y leves a los seis meses (preguntado en 2024).
 
 P: De acuerdo con el artículo 30.1 de la Ley 40/2015, si la ley no fija otro plazo, ¿cuándo prescriben las infracciones leves?
 + A los seis meses
@@ -224,7 +225,7 @@ P: De acuerdo con el artículo 32.1 de la Ley 40/2015, ¿qué funcionamiento de 
 - Solo el funcionamiento anormal
 - Solo el funcionamiento normal
 - Solo el declarado ilegal
-E: Art. 32.1 de la Ley 40/2015: es una responsabilidad objetiva.
+E: Art. 32.1 de la Ley 40/2015: es una responsabilidad objetiva (preguntado en 2026).
 
 P: De acuerdo con el artículo 32.1 de la Ley 40/2015, ¿en qué casos se excluye la responsabilidad patrimonial aunque haya daño?
 + Fuerza mayor o daños que hay deber jurídico de soportar
@@ -308,7 +309,7 @@ P: De acuerdo con el artículo 91.3 de la Ley 39/2015, transcurridos seis meses 
 - Estimada
 - Caducada
 - Archivada sin efectos
-E: Art. 91.3 de la Ley 39/2015.
+E: Art. 91.3 de la Ley 39/2015 (preguntado en 2017).
 
 P: De acuerdo con el artículo 114.1.e) de la Ley 39/2015, ¿pone fin a la vía administrativa la resolución de responsabilidad patrimonial?
 + Sí, cualquiera que sea la relación de la que derive
@@ -373,14 +374,14 @@ P: De acuerdo con los artículos 25 a 31 de la Ley 40/2015, ¿cuáles son los pr
 - Legalidad, jerarquía, tipicidad, culpabilidad, oportunidad, caducidad y acumulación de sanciones
 - Legalidad, retroactividad, tipicidad, solidaridad, proporcionalidad, prescripción y non bis in idem
 - Legalidad, irretroactividad, publicidad, responsabilidad, eficacia, caducidad y concurrencia de sanciones
-E: Capítulo III del Título preliminar de la Ley 40/2015 (arts. 25 a 31).
+E: Capítulo III del Título preliminar de la Ley 40/2015 (arts. 25 a 31) (preguntado en 2026).
 
 P: De acuerdo con el artículo 34.3 de la Ley 40/2015, ¿con referencia a qué día se calcula la cuantía de la indemnización por responsabilidad patrimonial?
 + Al día en que la lesión efectivamente se produjo
 - Al día en que se presentó la reclamación
 - Al día en que se dicta la resolución
 - Al día en que se notifica la resolución
-E: Art. 34.3: sin perjuicio de su actualización a la fecha de la resolución, conforme al Índice de Garantía de la Competitividad, y de los intereses de demora.
+E: Art. 34.3: sin perjuicio de su actualización a la fecha de la resolución, conforme al Índice de Garantía de la Competitividad, y de los intereses de demora (preguntado en 2022).
 
 P: De acuerdo con el artículo 34.4 de la Ley 40/2015, ¿puede sustituirse la indemnización por una compensación en especie o abonarse mediante pagos periódicos?
 + Sí, si es más adecuado, conviene al interés público y hay acuerdo con el interesado

@@ -1,6 +1,7 @@
 # C012 · Los contratos del sector público (II)
 # Fuentes: Ley 9/2017, de Contratos del Sector Público (BOE-A-2017-12902) consolidada, y resumen C012.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2020, 2022, 2024 y 2026 (2); descartadas: ninguna.
 
 P: De acuerdo con el artículo 28.1 de la Ley 9/2017, ¿qué contratos pueden celebrar las entidades del sector público?
 + Solo los necesarios para sus fines institucionales
@@ -56,14 +57,14 @@ P: De acuerdo con el artículo 119.1 de la Ley 9/2017, ¿qué justifica la trami
 - La conveniencia del contratista para empezar antes
 - El cierre del ejercicio presupuestario
 - La existencia de un único licitador en el mercado
-E: Art. 119.1 LCSP: contratos cuya adjudicación sea preciso acelerar por razones de interés público.
+E: Art. 119.1 LCSP: contratos cuya adjudicación sea preciso acelerar por razones de interés público (preguntado en 2026).
 
 P: De acuerdo con el artículo 120.1 de la Ley 9/2017, ¿qué supuestos permiten la tramitación de emergencia?
 + Catástrofes, grave peligro o necesidades de la defensa
 - Retrasos acumulados en la tramitación ordinaria del expediente
 - Contratos de importe inferior a quince mil euros sin IVA
 - La terminación del plazo de un contrato anterior en vigor
-E: Art. 120.1 LCSP: cuando la Administración tenga que actuar de manera inmediata.
+E: Art. 120.1 LCSP: cuando la Administración tenga que actuar de manera inmediata. En ese régimen excepcional, el órgano de contratación puede ordenar la ejecución de lo necesario sin obligación de tramitar expediente de contratación (art. 120.1.a) (preguntado en 2026).
 
 P: De acuerdo con el artículo 120.1.a) de la Ley 9/2017, en la tramitación de emergencia, ¿es necesario tramitar expediente de contratación?
 + No, puede ordenarse directamente la ejecución
@@ -393,3 +394,24 @@ P: De acuerdo con el artículo 213.3 de la Ley 9/2017, si el contrato se resuelv
 - Se le adjudica otro contrato en compensación
 - No hay consecuencias económicas para él
 E: Art. 213.3 LCSP: indemniza los daños y perjuicios en lo que excedan del importe de la garantía.
+
+P: Según el artículo 118.1 de la Ley 9/2017, un contrato de obras con un valor estimado de 39.000 euros:
++ Es un contrato menor.
+- Exige procedimiento abierto simplificado abreviado.
+- Exige procedimiento abierto ordinario.
+- Exige procedimiento negociado con publicidad.
+E: Art. 118.1 de la Ley 9/2017: son contratos menores los de valor estimado inferior a 40.000 euros en obras e inferior a 15.000 euros en suministros o servicios (preguntado en 2020).
+
+P: Según el artículo 135.1 de la Ley 9/2017, en los contratos de las Administraciones Públicas, salvo los procedimientos negociados sin publicidad, el anuncio de licitación se publica:
++ En el perfil de contratante.
+- Solo en el Diario Oficial de la Unión Europea.
+- En el boletín oficial de la provincia.
+- En el tablón de edictos del órgano de contratación.
+E: Art. 135.1 de la Ley 9/2017: el anuncio se publica en el perfil de contratante; en la AGE, además, en el BOE, y si el contrato está sujeto a regulación armonizada, también en el DOUE (preguntado en 2022).
+
+P: Según el artículo 323.1 de la Ley 9/2017, ¿quiénes son los órganos de contratación de la Administración General del Estado?
++ Los Ministros y los Secretarios de Estado.
+- Los Subsecretarios y los Directores generales.
+- El Consejo de Ministros y los Ministros.
+- Las Juntas de Contratación de cada Ministerio.
+E: Art. 323.1 de la Ley 9/2017: los Ministros y los Secretarios de Estado son los órganos de contratación de la AGE y están facultados para celebrar en su nombre los contratos en el ámbito de su competencia (preguntado en 2024).

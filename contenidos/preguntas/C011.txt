@@ -1,6 +1,7 @@
 # C011 · Los contratos del sector público (I)
 # Fuentes: Ley 9/2017, de Contratos del Sector Público (BOE-A-2017-12902) consolidada, umbrales vigentes en 2026, y resumen C011.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2017, 2018 (2), 2021, 2025 y 2026 (2); descartada 2024 n16 (umbral de 143.000 € del procedimiento abierto simplificado en suministros, cifra que se actualiza con los umbrales europeos; se pregunta en su lugar el umbral fijo de obras del art. 159.1.a).
 
 P: ¿Qué norma regula con carácter general los contratos del sector público?
 + La Ley 9/2017, de 8 de noviembre
@@ -56,7 +57,7 @@ P: De acuerdo con el artículo 1.3 de la Ley 9/2017, ¿qué criterios deben inco
 - Económicos, de plazo y de solvencia técnica
 - De nacionalidad del licitador
 - De antigüedad y tamaño de la empresa
-E: Art. 1.3 LCSP: de manera transversal y preceptiva, y se facilitará el acceso de las pymes.
+E: Art. 1.3 LCSP: de manera transversal y preceptiva, y se facilitará el acceso de las pymes (preguntado en 2026).
 
 P: De acuerdo con el artículo 2.1 de la Ley 9/2017, ¿cuándo es oneroso un contrato?
 + Cuando el contratista obtiene algún beneficio económico
@@ -287,7 +288,7 @@ P: De acuerdo con el artículo 14.1 de la Ley 9/2017, ¿en qué consiste la cont
 - En un precio cierto pagado al terminar la obra
 - En la propiedad definitiva de la obra construida
 - En una subvención de capital no reintegrable
-E: Art. 14.1 LCSP.
+E: Art. 14.1 LCSP (preguntado en 2017).
 
 P: De acuerdo con los artículos 14.4 y 15.2 de la Ley 9/2017, ¿qué caracteriza a las concesiones frente a los contratos de obras o servicios?
 + La transferencia del riesgo operacional
@@ -415,25 +416,39 @@ P: De acuerdo con el artículo 99.2 de la Ley 9/2017, ¿puede fraccionarse un co
 - Sí, libremente, siempre que cada lote no supere el umbral del contrato menor
 - Sí, con autorización previa del Consejo de Ministros
 - No, en ningún caso, ni siquiera mediante la división en lotes
-E: Art. 99.2 LCSP. La división en lotes (art. 99.3) es la regla general y no supone fraccionamiento indebido.
+E: Art. 99.2 LCSP. La división en lotes (art. 99.3) es la regla general y no supone fraccionamiento indebido (preguntado en 2018).
 
 P: De acuerdo con el artículo 37.1 de la Ley 9/2017, ¿pueden las entidades del sector público contratar verbalmente?
 + No, salvo que el contrato tenga carácter de emergencia
 - Sí, en los contratos menores de importe inferior a 3.000 euros
 - Sí, cuando así lo autorice el órgano de contratación
 - No, en ningún caso, ni siquiera en la tramitación de emergencia
-E: Art. 37.1 LCSP, en relación con el art. 120.1.
+E: Art. 37.1 LCSP, en relación con el art. 120.1 (preguntado en 2025).
 
 P: De acuerdo con los artículos 12 a 18 de la Ley 9/2017, ¿qué tipos de contratos regula la ley?
 + Obras, concesión de obras, concesión de servicios, suministro, servicios y mixtos
 - Obras, gestión de servicios públicos, suministro, consultoría y asistencia
 - Obras, concesión de obras, colaboración público-privada, suministro y servicios
 - Obras, suministro, servicios, arrendamiento, compraventa y mixtos
-E: Arts. 12 a 18 LCSP. La Ley 9/2017 suprimió el contrato de gestión de servicios públicos y el de colaboración público-privada.
+E: Arts. 12 a 18 LCSP. La Ley 9/2017 suprimió el contrato de gestión de servicios públicos y el de colaboración público-privada (preguntado en 2026).
 
 P: De acuerdo con el artículo 25.1 de la Ley 9/2017, ¿a qué régimen jurídico pueden estar sometidos los contratos del sector público?
 + Al de derecho administrativo o al de derecho privado
 - Al de derecho laboral o al de derecho mercantil
 - Al de derecho fiscal o al de derecho penal
 - Al de derecho laboral o al de derecho mercantil
-E: Art. 25.1 LCSP: los contratos del sector público pueden ser administrativos o privados.
+E: Art. 25.1 LCSP: los contratos del sector público pueden ser administrativos o privados (preguntado en 2018).
+
+P: Según el artículo 328.1 de la Ley 9/2017, ¿qué órgano es el específico de regulación y consulta en materia de contratación pública del sector público estatal?
++ La Junta Consultiva de Contratación Pública del Estado.
+- El Tribunal Administrativo Central de Recursos Contractuales.
+- La Oficina Independiente de Regulación y Supervisión de la Contratación.
+- La Dirección General del Patrimonio del Estado.
+E: Art. 328.1 de la Ley 9/2017: la Junta Consultiva de Contratación Pública del Estado es el órgano específico de regulación y consulta en materia de contratación pública del sector público estatal; es un órgano colegiado adscrito al Ministerio de Hacienda (art. 328.2) (preguntado en 2021).
+
+P: Según el artículo 159.1.a) de la Ley 9/2017, en los contratos de obras puede utilizarse el procedimiento abierto simplificado cuando su valor estimado sea:
++ Igual o inferior a 2.000.000 de euros.
+- Inferior a 40.000 euros.
+- Igual o inferior a 5.538.000 euros.
+- Inferior a 1.000.000 de euros.
+E: Art. 159.1.a) de la Ley 9/2017: obras de valor estimado igual o inferior a 2.000.000 de euros; en suministros y servicios, inferior a los umbrales de regulación armonizada de los arts. 21.1.a) y 22.1.a) o sus actualizaciones. Además, los criterios evaluables mediante juicio de valor no pueden superar el 25 % (45 % en prestaciones intelectuales) (art. 159.1.b) (preguntado en 2024).

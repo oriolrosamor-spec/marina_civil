@@ -1,6 +1,7 @@
 # C013 · Los Presupuestos Generales del Estado
 # Fuentes: arts. 134 y 135 CE, Ley 47/2003, General Presupuestaria (BOE-A-2003-21614) consolidada, LO 2/2012, y resumen C013.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubierta 2026; descartadas: ninguna.
 
 P: De acuerdo con el artículo 134.1 de la Constitución Española, ¿a quién corresponde la elaboración de los Presupuestos Generales del Estado?
 + Al Gobierno
@@ -429,4 +430,4 @@ P: De acuerdo con el artículo 15 de la Ley 47/2003, General Presupuestaria, ¿e
 - A los cinco años
 - A los tres años
 - A los diez años
-E: Art. 15.1 LGP: prescribe a los cuatro años el derecho a reconocer o liquidar créditos y el derecho al cobro de los créditos reconocidos o liquidados, salvo lo que dispongan las leyes reguladoras de cada recurso.
+E: Art. 15.1 LGP: prescribe a los cuatro años el derecho a reconocer o liquidar créditos y el derecho al cobro de los créditos reconocidos o liquidados, salvo lo que dispongan las leyes reguladoras de cada recurso (preguntado en 2026).

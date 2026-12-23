@@ -1,6 +1,7 @@
 # C014 · El régimen jurídico de las subvenciones públicas
 # Fuentes: Ley 38/2003, General de Subvenciones (BOE-A-2003-20977) consolidada, RD 887/2006, y resumen C014.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2026 (2); descartadas: ninguna.
 
 P: ¿Qué ley regula con carácter general las subvenciones públicas?
 + La Ley 38/2003, General de Subvenciones
@@ -105,7 +106,7 @@ P: De acuerdo con el artículo 10.1 de la Ley 38/2003, General de Subvenciones, 
 - Los Subdirectores Generales del área
 - Los Delegados del Gobierno en la CA
 - El Interventor General del Estado
-E: Art. 10.1 LGS: y los presidentes o directores de organismos dependientes, previa consignación presupuestaria.
+E: Art. 10.1 LGS: y los presidentes o directores de organismos dependientes, previa consignación presupuestaria (preguntado en 2026).
 
 P: De acuerdo con el artículo 10.2 de la Ley 38/2003, General de Subvenciones, ¿qué autorización requiere conceder una subvención de más de 12 millones de euros?
 + La del Consejo de Ministros
@@ -147,7 +148,7 @@ P: De acuerdo con el artículo 22.1 de la Ley 38/2003, General de Subvenciones, 
 - La concesión directa
 - El procedimiento negociado
 - La adjudicación por sorteo
-E: Art. 22.1 LGS.
+E: Art. 22.1 LGS. El art. 22.2 regula la otra vía, la concesión directa, para los supuestos tasados (preguntado en 2026).
 
 P: De acuerdo con el artículo 22.1 de la Ley 38/2003, General de Subvenciones, ¿en qué consiste la concurrencia competitiva?
 + En comparar solicitudes y ordenarlas por criterios
