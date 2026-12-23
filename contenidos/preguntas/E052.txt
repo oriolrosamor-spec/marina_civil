@@ -83,7 +83,7 @@ E: RD 701/2016, artículo 2.8.
 P: Según el artículo 3 del Real Decreto 701/2016, este se aplica a los equipos instalados o que se vayan a instalar a bordo de:
 + Buques españoles y de otros Estados miembros en aguas españolas, si se exige aprobación del Ministerio.
 - Cualquier buque que haga escala en un puerto español, sea cual sea su pabellón y aunque no se exija aprobación.
-- Buques españoles de pasaje exclusivamente, sea cual sea su zona de navegación y su arqueo bruto.
+- Buques de terceros países que hagan escala en puertos españoles, sea cual sea su arqueo.
 - Buques españoles de arqueo bruto igual o superior a 500 que realicen viajes internacionales.
 E: RD 701/2016, artículo 3.1.
 
@@ -154,7 +154,7 @@ P: Según el artículo 9 del Real Decreto 701/2016, la marca de la rueda de tim�
 + Del número del organismo notificado (si controló la producción) y del año de colocación.
 - Del número OMI del buque en el que se instale y del distintivo de llamada asignado al mismo.
 - Del número de serie del equipo y de la fecha de caducidad de su certificado de examen de tipo.
-- Del nombre del fabricante y del país de fabricación, en al menos un idioma de uso marítimo.
+- Del nombre del fabricante y del país de fabricación, en un idioma de uso marítimo.
 E: RD 701/2016, artículo 9.2.
 
 P: Conforme al anexo I del Real Decreto 701/2016, los diferentes elementos de la marca de la rueda de timón tendrán una dimensión vertical apreciablemente igual que no será inferior a:
@@ -189,7 +189,7 @@ P: Conforme al artículo 11 del Real Decreto 701/2016, el fabricante que tenga m
 + Adoptará medidas correctoras e informará inmediatamente a la DGMM.
 - Esperará a que el organismo notificado le retire el certificado de conformidad.
 - Lo comunicará al armador para que lo sustituya en la siguiente varada.
-- Informará únicamente a la Comisión Europea a través de su sistema de información.
+- Ordenará la destrucción del producto sin informar a ninguna autoridad.
 E: RD 701/2016, artículo 11.9: medidas correctoras, retirada o recuperación, e información inmediata a la DGMM sobre la no conformidad y las medidas.
 
 P: Según el artículo 11 del Real Decreto 701/2016, previa solicitud motivada de la DGMM, el fabricante le facilitará la información y documentación necesarias para demostrar la conformidad del producto:
@@ -208,7 +208,7 @@ E: RD 701/2016, artículo 12.1.
 
 P: Según el artículo 12 del Real Decreto 701/2016, NO formará parte del mandato del representante autorizado:
 + La redacción de la documentación técnica del equipo marino.
-- Conservar la declaración UE de conformidad durante al menos diez años.
+- Conservar la declaración UE de conformidad durante diez años.
 - Facilitar a la DGMM la información que demuestre la conformidad del producto.
 - Cooperar con la DGMM en las acciones para eliminar riesgos de los productos.
 E: RD 701/2016, artículo 12.2 y 12.3: tampoco forman parte del mandato las obligaciones del artículo 11.1.
@@ -230,7 +230,7 @@ E: RD 701/2016, artículo 13.4, y en ningún caso menos que la vida útil previs
 P: Conforme al artículo 14 del Real Decreto 701/2016, si se utiliza el examen CE de tipo (módulo B), antes de su introducción en el mercado los equipos se evaluarán además mediante:
 + El módulo D, el módulo E o el módulo F.
 - El módulo A, el módulo C o el módulo H.
-- El módulo G, exclusivamente.
+- El módulo G.
 - Una inspección a bordo de la DGMM.
 E: RD 701/2016, artículo 14.2.a): aseguramiento de calidad de la producción (D), aseguramiento de calidad del producto (E) o verificación de los productos (F).
 
@@ -355,9 +355,9 @@ E: RD 701/2016, anexo IV, puntos 3.1 y 3.2.
 
 P: Conforme al artículo 20 del Real Decreto 701/2016, si un organismo notificado deja de cumplir los requisitos del anexo III, el Ministerio, previa audiencia del organismo:
 + Restringirá, suspenderá o retirará la notificación, según la gravedad del incumplimiento.
-- Le impondrá en todo caso una multa conforme a la Ley 21/1992, de Industria.
+- Le impondrá una multa conforme a la Ley 21/1992, de Industria.
 - Pedirá a la Comisión que sea ella quien retire la notificación del organismo.
-- Retirará en todo caso los certificados que hubiera expedido el organismo.
+- Retirará los certificados que hubiera expedido el organismo.
 E: RD 701/2016, artículo 20.1; informará inmediatamente a la Comisión y a los demás Estados miembros.
 
 P: Según el artículo 22 del Real Decreto 701/2016, si un organismo notificado comprueba que un fabricante no cumple las obligaciones del artículo 11:
@@ -392,7 +392,7 @@ P: Según el artículo 24 del Real Decreto 701/2016, contra la resolución que a
 + Recurso de alzada.
 - Recurso de reposición.
 - Recurso extraordinario de revisión.
-- Únicamente recurso contencioso-administrativo.
+- Recurso de reposición potestativo.
 E: RD 701/2016, artículo 24.5, último párrafo (Ley 39/2015).
 
 P: Conforme al artículo 24 del Real Decreto 701/2016, las muestras necesarias para una inspección por muestreo de la DGMM se facilitarán:
@@ -447,6 +447,6 @@ E: RD 701/2016, artículo 29.1; el Ministerio expide un certificado que acompañ
 P: Según la disposición adicional única del Real Decreto 701/2016, las infracciones de lo dispuesto en él se sancionarán conforme:
 + Al TRLPEMM, sin perjuicio de las competencias sancionadoras de la Ley 21/1992, de Industria.
 - Al Código Penal, por tratarse de delitos contra la seguridad del tráfico marítimo.
-- Exclusivamente al Reglamento (CE) 765/2008, que fija las sanciones aplicables en la UE.
+- A la Ley 21/1992, de Industria, sin aplicación del TRLPEMM.
 - Al Real Decreto 1837/2000, que tipifica las infracciones en materia de equipos marinos.
 E: RD 701/2016, disposición adicional única: título IV del libro tercero del texto refundido de la Ley de Puertos del Estado y de la Marina Mercante (RDL 2/2011).

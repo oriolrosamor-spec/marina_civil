@@ -12,7 +12,7 @@ E: Reglamento, artículo 1.1.
 
 P: Conforme al artículo 1 del Reglamento de inspección y certificación de buques civiles, las actividades inspectoras tienen por objeto comprobar que cumplen la normativa de seguridad marítima y de prevención de la contaminación:
 + El buque, sus equipos, su tripulación, su carga y sus procedimientos operativos.
-- Únicamente el casco, las máquinas y los equipos de salvamento y de lucha contra incendios del buque.
+- El casco y las máquinas del buque, sin incluir la tripulación ni la carga.
 - El buque y su carga, quedando excluidas la tripulación y la operación.
 - Los astilleros, talleres y fabricantes de equipos marinos del Estado.
 E: Reglamento, artículo 1.3.
@@ -26,7 +26,7 @@ E: Disposición final segunda. Publicado el 28-11-2000, en vigor desde el 28-2-2
 
 P: De acuerdo con el artículo 3 del Reglamento de inspección y certificación de buques civiles, el Reglamento es directamente aplicable a:
 + Los buques en proceso de construcción en el extranjero que soliciten su abanderamiento bajo pabellón español.
-- Las embarcaciones de regatas con sus propias normas de construcción y destinadas exclusivamente a competición.
+- Las embarcaciones de regatas con sus propias normas de construcción y destinadas a competición.
 - Las embarcaciones destinadas a fines recreativos o deportivos, independientemente de su eslora.
 - Los artefactos o instalaciones de explotación de recursos naturales marítimos apoyados en el lecho del mar.
 E: Reglamento, artículo 3.1.a). Las demás opciones son exclusiones del artículo 3.2. Cuestión preguntada en 2024.
@@ -68,7 +68,7 @@ E: Reglamento, artículo 2.13, en la redacción del RD 804/2014. La embarcación
 
 P: De acuerdo con el artículo 2 del Reglamento de inspección y certificación de buques civiles, en los buques menores de 15 m de eslora total, se podrá tomar como eslora (L):
 + El 80 % de dicha eslora total.
-- El 96 % de dicha eslora total, en todo caso.
+- El 96 % de dicha eslora total.
 - El 85 % de la eslora total en la flotación.
 - La eslora entre perpendiculares.
 E: Reglamento, artículo 2.22. Con carácter general, L es el 96 % de la eslora total en la flotación al 85 % del puntal mínimo.
@@ -161,7 +161,7 @@ P: Según el artículo 13 del Reglamento de inspección y certificación de buqu
 + El inspector o subinspector encargado o, si está cualificado, el jefe de distrito marítimo.
 - La Dirección General de la Marina Mercante, previo informe favorable del Área de Inspección de la Capitanía.
 - La organización autorizada que haya realizado el reconocimiento del buque.
-- El Capitán Marítimo, en todo caso, sin intervención del inspector.
+- El Capitán Marítimo, sin intervención del inspector.
 E: Reglamento, artículo 13.4, tercer párrafo.
 
 P: De acuerdo con el artículo 13 del Reglamento de inspección y certificación de buques civiles, cuando existan indicios claros de que el estado del buque no corresponde en lo esencial a los pormenores de sus certificados, se realizará:
@@ -327,14 +327,14 @@ E: Reglamento, artículo 31.4.
 
 P: Conforme al artículo 32 del Reglamento de inspección y certificación de buques civiles, en la construcción en el extranjero de un buque destinado a enarbolar pabellón español, el seguimiento de la construcción podrá efectuarse:
 + Por inspectores de la DGMM, por organizaciones autorizadas o por la Administración del país constructor.
-- Exclusivamente por inspectores de la DGMM desplazados al país donde se construya el buque.
-- Únicamente por la sociedad de clasificación elegida por el armador, sin ninguna intervención de la DGMM.
+- Por inspectores del Estado rector del puerto de destino del buque.
+- Por la sociedad de clasificación elegida por el armador, sin ninguna intervención de la DGMM.
 - Por el cónsul español del país donde se construya el buque, con el apoyo del astillero.
 E: Reglamento, artículo 32.3.b). Los gastos de desplazamiento de inspectores corren a cargo de la naviera (32.6).
 
 P: De acuerdo con el artículo 34 del Reglamento de inspección y certificación de buques civiles, los buques procedentes de registros de Estados no pertenecientes al Espacio Económico Europeo que soliciten su abanderamiento en España serán sometidos a:
 + Reconocimientos del tipo renovación, que pueden sustituirse por la validación de los certificados anteriores.
-- Un reconocimiento anual, conservando en todo caso los certificados expedidos por su anterior Administración.
+- Un reconocimiento anual, conservando los certificados expedidos por su anterior Administración.
 - Lo dispuesto en el Reglamento (CE) 613/91, relativo al cambio de registro de buques dentro de la Comunidad.
 - Una auditoría del Código IGS, sin necesidad de reconocimiento del buque ni de sus equipos.
 E: Reglamento, artículo 34.1 y 34.4. El Reglamento (CE) 613/91 se aplica a los procedentes del EEE (art. 33).
@@ -355,7 +355,7 @@ E: Reglamento, artículo 36.2.c). El anual es una inspección general (36.2.d) y
 
 P: De acuerdo con el artículo 36 del Reglamento de inspección y certificación de buques civiles, la inspección del exterior de la obra viva del buque:
 + Se realiza en seco, aunque puede autorizarse una inspección submarina a flote.
-- Se realiza siempre con el buque a flote mediante buceadores homologados.
+- Se realiza con el buque a flote mediante buceadores homologados.
 - Solo se exige a los buques de pasaje de más de 15 años de edad.
 - Se sustituye por el reconocimiento anual en los buques de menos de 24 m.
 E: Reglamento, artículo 36.2.e), con condiciones satisfactorias, equipo y personal adecuados y límite de edad del buque.
@@ -376,7 +376,7 @@ E: Reglamento, artículo 37.2.b).
 
 P: Conforme al artículo 38 del Reglamento de inspección y certificación de buques civiles, las transformaciones, reformas o reparaciones de buques o embarcaciones menores de 24 metros de eslora (L):
 + Pueden eximirse del procedimiento de autorización si no inciden significativamente en la seguridad.
-- Requieren en todo caso la autorización previa del Director General de la Marina Mercante, sin excepción.
+- Requieren la autorización previa del Director General de la Marina Mercante, sin excepción.
 - Quedan fuera del Reglamento y se rigen solo por la normativa de la Comunidad Autónoma.
 - Solo requieren una comunicación a la organización autorizada que certificó el buque.
 E: Reglamento, artículo 38.10. La exención se solicita al Capitán Marítimo de la Capitanía de primera.

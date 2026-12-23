@@ -33,7 +33,7 @@ E: Regla XV/1.3: construcción, mantenimiento, retirada de servicio, operación 
 
 P: De acuerdo con la regla XV/2 del Convenio SOLAS, a los efectos del capítulo XV, los miembros del personal industrial:
 + No se tratarán ni considerarán como pasajeros.
-- Se considerarán siempre pasajeros a todos los efectos.
+- Se considerarán pasajeros a todos los efectos.
 - Se considerarán miembros de la tripulación del buque.
 - Se considerarán personal especial del Código SPS.
 E: Regla XV/2.2.
@@ -48,7 +48,7 @@ E: Regla XV/2.3.
 P: Conforme a la regla XV/2 del Convenio SOLAS, siempre que en el Código IP se haga referencia a las prescripciones sobre buques de pasaje:
 + Se considerará que se cumplen las prescripciones correspondientes sobre buques de carga.
 - Se aplicarán en su totalidad las prescripciones de buques de pasaje del Convenio SOLAS.
-- Se aplicarán siempre las del Código de seguridad para buques para fines especiales, 2008.
+- Se aplicarán las del Código de seguridad para buques para fines especiales, 2008.
 - Se aplicarán las prescripciones que determine el Estado ribereño de la instalación.
 E: Regla XV/2.1.
 
@@ -96,7 +96,7 @@ E: Regla XV/2.4.
 
 P: Según el preámbulo del Código IP, el Código se ha elaborado para:
 + Buques en viajes internacionales, aunque se alienta a aplicarlo también a viajes dentro de un Estado ribereño.
-- Buques que naveguen exclusivamente dentro de las aguas territoriales del Estado ribereño de la instalación.
+- Buques que naveguen en aguas interiores, sin aplicación a los viajes internacionales.
 - Buques de pesca y de apoyo a la acuicultura de cualquier tamaño, en viajes nacionales e internacionales.
 - Plataformas y unidades móviles de perforación mar adentro, sin incluir los buques que transportan a su personal.
 E: Preámbulo, párrafo 6.
@@ -124,7 +124,7 @@ E: Parte I, párrafo 2.1.
 
 P: Conforme a la Parte I del Código IP, la «zona IP» es:
 + Toda zona o espacio que el personal industrial vaya a ocupar o al que esté autorizado a acceder.
-- La zona de cubierta designada exclusivamente para el transbordo de personal en el mar.
+- La zona de cubierta reservada a la tripulación del buque.
 - El área de seguridad de 500 metros alrededor de la instalación mar adentro de destino.
 - El conjunto de camarotes del personal industrial, excluidos los espacios comunes del buque.
 E: Parte I, párrafo 2.5.
@@ -187,7 +187,7 @@ E: Regla III/1.6: disposición del buque, dispositivos de salvamento, puestos de
 
 P: Conforme a la regla III/1 del Código IP, en materia de idioma, todos los miembros del personal industrial demostrarán que poseen:
 + Conocimientos adecuados del idioma de trabajo a bordo para comunicarse con la tripulación.
-- Un certificado oficial de inglés de nivel B2 como mínimo, expedido por un organismo reconocido por la Administración.
+- Un certificado oficial de inglés de nivel B2 expedido por un organismo reconocido por la Administración.
 - Conocimientos del idioma oficial del Estado de abanderamiento del buque en el que embarcan.
 - Conocimientos del Vocabulario normalizado de la OMI para las comunicaciones marítimas.
 E: Regla III/1.2.
@@ -244,7 +244,7 @@ E: Regla III/2.5, en relación con la prescripción funcional II/2.2.4.
 P: Según la Parte II del Código IP, los medios de transbordo de personal se proyectarán y construirán de manera que:
 + Sean a prueba de fallos y permitan el retorno seguro de las personas si se pierde la energía.
 - Puedan ser accionados a distancia desde la instalación mar adentro de destino.
-- Funcionen sin energía eléctrica, mediante accionamiento manual exclusivamente.
+- Funcionen sin energía eléctrica, mediante accionamiento manual.
 - Puedan utilizarse con cualquier estado de la mar sin limitaciones operacionales.
 E: Parte II, 2.2.2.
 
@@ -321,14 +321,14 @@ E: Regla IV/5.
 P: De acuerdo con la regla IV/4 del Código IP, a las instalaciones de los buques que transportan más de 60 personas a bordo se aplicará:
 + La regla II-1/42 del SOLAS (fuente de energía eléctrica de emergencia en buques de pasaje).
 - La regla II-1/43 del SOLAS, sin otras prescripciones adicionales sobre la energía de emergencia.
-- Únicamente el capítulo 12 del Código NGV, relativo a las instalaciones eléctricas.
+- El capítulo 12 del Código NGV, relativo a las instalaciones eléctricas.
 - La regla II-2/21 del SOLAS sobre el regreso a puerto en condiciones de seguridad.
 E: Regla IV/4.1.2. En buques de eslora > 50 m con 60 personas o menos: II-1/42.2.6.1 además de la II-1/43 (IV/4.1.1).
 
 P: Según la regla IV/1 del Código IP, los buques que transportan personal industrial cumplirán, salvo disposición en otro sentido:
 + Las prescripciones relativas a los buques de carga del Convenio SOLAS y las reglas aplicables de la parte IV.
 - Todas las prescripciones de buques de pasaje del SOLAS, sin las modificaciones de la parte IV.
-- Únicamente las prescripciones del Código IP, que sustituyen a las del Convenio SOLAS.
+- Las prescripciones del Código IP, que sustituyen a las del Convenio SOLAS.
 - Las prescripciones del Código de seguridad para buques para fines especiales, 2008.
 E: Regla IV/1.1. Se considera que así cumplen los objetivos y prescripciones funcionales de los párrafos II/3 a II/9 (IV/1.2).
 
@@ -405,6 +405,6 @@ E: Regla IV/6.2.
 P: De acuerdo con la regla IV/7 del Código IP, en los buques que transportan personal industrial, con independencia del número de personas a bordo:
 + No se aplicarán las reglas III/2 y III/19.2.3 del SOLAS.
 - Se aplicarán las reglas III/21 y III/31 del SOLAS como buque de pasaje.
-- Se aplicarán siempre todas las reglas del capítulo III para buques de pasaje.
+- Se aplicarán todas las reglas del capítulo III para buques de pasaje.
 - No se aplicará ninguna regla del capítulo III del SOLAS sobre salvamento.
 E: Regla IV/7.2.
