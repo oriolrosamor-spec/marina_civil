@@ -19,8 +19,8 @@ E: Art. II.1.f).
 
 P: Conforme al artículo II del Convenio sobre el Trabajo Marítimo, 2006, ¿qué abarca la expresión «acuerdo de empleo de la gente de mar»?
 + Tanto el contrato de trabajo como el contrato de enrolamiento
-- El convenio colectivo aplicable al buque
-- El contrato de enrolamiento firmado ante la autoridad
+- El convenio colectivo y el reglamento de régimen interior del buque
+- El certificado de trabajo marítimo y su declaración de conformidad
 - El contrato de fletamento y el conocimiento de embarque
 E: Art. II.1.g).
 
@@ -47,7 +47,7 @@ E: Art. V.7: cláusula de «trato no más favorable».
 
 P: Conforme al artículo VI del Convenio sobre el Trabajo Marítimo, 2006, ¿qué partes del Convenio son obligatorias?
 + El Reglamento y la parte A del Código
-- Los artículos del Convenio, sin el Código
+- Las resoluciones y recomendaciones de la Conferencia
 - El Reglamento y la parte B del Código, de orientación
 - Todo el Código, partes A y B incluidas
 E: Art. VI.1: la parte B del Código no es obligatoria.
@@ -243,7 +243,7 @@ E: Regla 2.7 y norma A2.7. Pregunta del Tribunal (2025).
 
 P: Conforme a la norma A2.6 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué debe pagar el armador en caso de pérdida o naufragio del buque?
 + Una indemnización a cada marino por el desempleo resultante
-- Los gastos de repatriación de la tripulación
+- Una prima por los efectos personales, sin indemnización por desempleo
 - El salario de un año a cada miembro de la tripulación
 - Nada, porque la indemnización corresponde al Estado del pabellón
 E: Norma A2.6.1.
@@ -348,7 +348,7 @@ E: Norma A5.1.4.4.
 
 P: Según el artículo 3 del Real Decreto 357/2015, ¿quiénes garantizan los mecanismos de control del CTM 2006 en los buques españoles?
 + La Inspección de Trabajo y Seguridad Social, el Instituto Social de la Marina y la DGMM
-- El Ministerio de Transportes, a través de la Dirección General de la Marina Mercante
+- La Armada y las Capitanías Marítimas de los puertos de matrícula
 - El Instituto Nacional de Seguridad y Salud en el Trabajo y las Capitanías Marítimas
 - Las organizaciones reconocidas y las sociedades de clasificación autorizadas
 E: Art. 3.1. Pregunta del Tribunal (2018).
