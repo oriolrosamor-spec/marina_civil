@@ -40,7 +40,7 @@ E: Regla XI-1/3.5.2. El marcado interior tendrá al menos 100 mm.
 
 P: Conforme a la regla XI-1/3.4 del Convenio SOLAS, en el caso de los buques de pasaje el número de identificación exterior puede marcarse:
 + En una superficie horizontal visible desde el aire.
-- Únicamente en la parte frontal de la chimenea.
+- En la parte frontal de la chimenea.
 - En el espejo de popa, bajo el nombre del buque.
 - En la cara interior de la amurada de proa.
 E: Regla XI-1/3.4.1.
@@ -48,7 +48,7 @@ E: Regla XI-1/3.4.1.
 P: Según la regla XI-1/3-1 del Convenio SOLAS, introducida por la Resolución MSC.194(80), ¿cuál de las siguientes afirmaciones es correcta?
 + A cada compañía se le adjudicará un número de identificación con arreglo al sistema de la OMI.
 - El número de identificación de la compañía no se inserta en ningún certificado del buque.
-- La regla se aplica exclusivamente a buques con pabellón de un Estado miembro de la UE.
+- La regla se aplica a los buques de pesca y a las embarcaciones de recreo.
 - Cada compañía recibe un número de identificación según el sistema nacional del Estado.
 E: Regla XI-1/3-1.3. Preguntado en 2017.
 
@@ -76,7 +76,7 @@ E: Regla XI-1/6, en vigor el 1-1-2010. La parte III se tendrá en cuenta en la m
 P: Según la regla XI-1/7 del Convenio SOLAS, introducida por la Resolución MSC.380(94), los instrumentos portátiles de ensayo de la atmósfera en espacios cerrados medirán, como mínimo, las concentraciones de:
 + Oxígeno, gases o vapores inflamables, sulfuro de hidrógeno y monóxido de carbono.
 - Oxígeno, dióxido de carbono, amoníaco y vapores de hidrocarburos aromáticos.
-- Oxígeno y gases inflamables, únicamente, con un único instrumento calibrado.
+- Dióxido de carbono y nitrógeno, con un único instrumento calibrado.
 - Monóxido de carbono, óxidos de nitrógeno, dióxido de azufre y metano.
 E: Regla XI-1/7, en vigor el 1-7-2016.
 
@@ -87,12 +87,12 @@ P: De acuerdo con la regla XI-1/5 del Convenio SOLAS, deberán disponer de un re
 - Solo los buques que hayan cambiado de pabellón.
 E: Regla XI-1/5.1.
 
-P: Según el capítulo XI-1 del Convenio SOLAS, ¿cuál de los siguientes buques dispondrá de registro sinóptico continuo?
-+ Un buque de pasaje de 6500 GT que realiza viajes internacionales.
-- Un buque de pasaje de 30000 GT que realiza solo viajes nacionales.
-- Un buque tanque de 450 GT que realiza viajes internacionales.
-- Un buque pesquero de 1500 GT que realiza viajes internacionales.
-E: Regla XI-1/5.1, en relación con el ámbito del capítulo I. Preguntado en 2021.
+P: Según la regla XI-1/5 del Convenio SOLAS, ¿qué buques deben llevar a bordo un registro sinóptico continuo?
++ Todos los buques a los que se aplica el capítulo I del Convenio.
+- Solo los buques de pasaje de arqueo bruto superior a 30 000.
+- Los buques de pesca y los buques tanque, sea cual sea su viaje.
+- Los buques que realicen viajes nacionales de más de 24 horas.
+E: Regla XI-1/5.1: el RSC lo llevan todos los buques a los que se aplica el capítulo I del SOLAS; por eso un buque de pasaje de 6500 GT en viajes internacionales lo lleva, y no un pesquero ni un buque en viajes nacionales (pregunta de 2021).
 
 P: Conforme a la regla XI-1/5.3 del Convenio SOLAS, el registro sinóptico continuo lo expide a cada buque:
 + La Administración del Estado cuyo pabellón tiene derecho a enarbolar.
@@ -117,7 +117,7 @@ E: Párrafo 5 del anexo de la A.959(23). Preguntado en 2020.
 
 P: Según la regla XI-1/5.5 del Convenio SOLAS, el idioma del registro sinóptico continuo será:
 + El español, el francés o el inglés.
-- El inglés, en todo caso y sin excepción.
+- El ruso, el chino o el árabe.
 - El idioma oficial del Estado de pabellón.
 - El idioma de trabajo de la tripulación.
 E: Regla XI-1/5.5.1. Se podrá añadir una traducción al idioma oficial de la Administración.
@@ -178,12 +178,12 @@ P: Según la regla XI-2/2 del Convenio SOLAS y la sección 3 de la parte A del C
 - Solo si realizan viajes de más de 200 millas desde la costa más próxima.
 E: Sección A/3.1.1.1.
 
-P: ¿En qué fecha entró en vigor el Código internacional para la protección de los buques y de las instalaciones portuarias (Código PBIP)?
-+ El 1 de julio de 2004.
-- El 1 de enero de 2004.
-- El 12 de diciembre de 2002.
-- El 1 de julio de 2002.
-E: Párrafo 2 de la Resolución 2 de la Conferencia de 2002: entra en vigor con el nuevo capítulo XI-2. Preguntado en 2020.
+P: El Código PBIP fue adoptado por la Conferencia SOLAS de 12 de diciembre de 2002. ¿Cuándo entró en vigor?
++ Año y medio después, el 1 de julio de 2004.
+- Al año siguiente, a finales de 2003.
+- Seis meses después, a mediados de 2003.
+- Dos años y medio después, en 2005.
+E: La Conferencia de 12 de diciembre de 2002 adoptó el capítulo XI-2 y el Código PBIP, que entraron en vigor el 1 de julio de 2004 (pregunta de 2020).
 
 P: Conforme a la regla XI-2/1 del Convenio SOLAS, el Código PBIP consta de:
 + Una parte A obligatoria y una parte B de recomendación.
@@ -202,7 +202,7 @@ E: Regla XI-2/1.1.15.
 P: Conforme a la regla XI-2/4 del Convenio SOLAS, antes de entrar en un puerto de otro Gobierno contratante o durante su permanencia en él, el buque cumplirá las prescripciones del nivel de protección establecido por ese Gobierno:
 + Si dicho nivel es superior al establecido por la Administración para ese buque.
 - Solo si así lo ordena expresamente la Administración de bandera del buque.
-- Únicamente cuando el buque esté atracado en una instalación portuaria certificada.
+- Cuando el buque esté atracado en una instalación portuaria certificada.
 - Si dicho nivel es inferior al establecido por la Administración para ese buque.
 E: Regla XI-2/4.3. El buque responderá sin demora indebida a todo cambio que incremente el nivel (4.4).
 
@@ -215,7 +215,7 @@ E: Regla XI-2/6.2: no enviará la alerta a otros buques ni activará otras alarm
 
 P: De acuerdo con la regla XI-2/6.3 del Convenio SOLAS, el sistema de alerta de protección del buque podrá activarse:
 + Desde el puente de navegación y, como mínimo, desde otra posición.
-- Únicamente desde el puente de navegación, mediante doble pulsador.
+- Desde el puente de navegación, mediante doble pulsador.
 - Desde la cámara de máquinas y desde el puesto de control de carga.
 - Solo desde el camarote del capitán, para evitar su activación accidental.
 E: Regla XI-2/6.3.1. Los puntos de activación se proyectan para evitar activaciones accidentales (6.4).
@@ -229,7 +229,7 @@ E: Regla XI-2/6.1.4.
 
 P: Según la regla XI-2/8 del Convenio SOLAS, si durante las operaciones del buque se produce un conflicto entre las prescripciones sobre seguridad y las prescripciones sobre protección, el capitán:
 + Cumplirá las necesarias para garantizar la seguridad del buque.
-- Cumplirá siempre, en todo caso, las prescripciones de protección.
+- Cumplirá las prescripciones de protección.
 - Consultará a la compañía y aplicará las que esta le indique.
 - Suspenderá las operaciones hasta que decida la Administración.
 E: Regla XI-2/8.2. Podrá implantar temporalmente medidas de protección e informará a la Administración.
@@ -252,7 +252,7 @@ P: Conforme a la regla XI-2/9.3.5 del Convenio SOLAS, si un buque es objeto de u
 + Tendrá derecho a indemnización por las pérdidas o daños que pueda sufrir.
 - No tendrá derecho a reclamación, por tratarse de una medida de protección.
 - Solo podrá reclamar a la organización de protección reconocida que lo certificó.
-- Podrá reclamar únicamente si el buque enarbola el pabellón del mismo Estado.
+- Podrá reclamar si el buque enarbola el pabellón del mismo Estado.
 E: Regla XI-2/9.3.5.1.
 
 P: Según la regla XI-2/11 del Convenio SOLAS, los acuerdos de protección alternativos entre Gobiernos contratantes cubren:
@@ -269,12 +269,12 @@ P: De acuerdo con la sección 2.1 de la parte A del Código PBIP, el «oficial d
 - La persona designada por la instalación portuaria para coordinar la protección con los buques que atracan.
 E: Sección A/2.1.6. Preguntado en 2024. La tercera opción describe al oficial de la compañía para la protección marítima (A/2.1.7).
 
-P: Conforme a la sección 2.1 de la parte A del Código PBIP, los niveles de protección marítima son:
-+ Tres niveles, denominados 1, 2 y 3.
-- Dos niveles, denominados básico y avanzado.
-- Tres niveles: ordinario, reforzado y máximo.
-- Cuatro niveles definidos por la Administración.
-E: Secciones A/2.1.9 a 2.1.11. Preguntado en 2026.
+P: Conforme a la sección 2.1 de la parte A del Código PBIP, ¿qué supone el nivel de protección 2?
++ Medidas adicionales durante un periodo de tiempo, por aumento del riesgo.
+- Las medidas mínimas adecuadas de protección que se aplican en todo momento.
+- Medidas concretas por un periodo limitado ante un suceso probable o inminente.
+- La suspensión de las operaciones del buque hasta que lo autorice la OMI.
+E: Sección 2.1 de la parte A del Código PBIP: tres niveles, 1, 2 y 3. Nivel 1: medidas mínimas en todo momento; nivel 2: medidas adicionales por aumento del riesgo; nivel 3: medidas concretas por un periodo limitado ante un suceso probable o inminente (pregunta de 2026).
 
 P: Según la sección 2.1 de la parte A del Código PBIP, el «nivel de protección 1» es aquel en el cual deberán mantenerse:
 + Medidas mínimas adecuadas de protección en todo momento.
@@ -290,12 +290,12 @@ P: De acuerdo con la sección 2.1 de la parte A del Código PBIP, el «nivel de 
 - Se haya producido un suceso que afecte a la protección y se conozca con certeza el blanco del ataque.
 E: Sección A/2.1.11. La segunda opción corresponde al nivel 2.
 
-P: Según la sección 4.3 de la parte A del Código PBIP, ¿cuál de las siguientes tareas puede ser realizada por una organización de protección reconocida que actúe en nombre de la Administración?
-+ La aprobación de los planes de protección de los buques.
-- La determinación del nivel de protección aplicable.
-- La aprobación de un plan de protección de la instalación portuaria.
-- La definición de los casos en que hace falta una declaración de protección.
-E: Secciones A/4.3 y A/9.2. Preguntado en 2021.
+P: Según la sección 4.3 de la parte A del Código PBIP, ¿cuál de las siguientes tareas NO puede delegar un Gobierno en una organización de protección reconocida?
++ La determinación del nivel de protección aplicable.
+- El examen y la aprobación de los planes de protección de los buques.
+- La preparación del plan de protección de un buque.
+- La evaluación de la protección del buque.
+E: Sección 4.3: no pueden delegarse, entre otras, la determinación del nivel de protección, la aprobación de la evaluación y del plan de la instalación portuaria y la definición de cuándo hace falta una declaración de protección. Sí puede delegarse en una OPR la aprobación de los planes de protección de los buques (9.2), y una OPR puede hacer la evaluación (8) y preparar el plan (9.1.1) (pregunta de 2021).
 
 P: Conforme a la sección 4.3 de la parte A del Código PBIP, NO puede delegarse en una organización de protección reconocida:
 + La ejecución de las medidas de control y cumplimiento de la regla XI-2/9.
@@ -336,7 +336,7 @@ P: Según la sección 9.1 de la parte A del Código PBIP, el plan de protección
 + Los tres niveles de protección definidos en el Código.
 - Solo el nivel de protección 1, el de las operaciones normales.
 - Los niveles 2 y 3, porque el nivel 1 no requiere medidas.
-- Únicamente el nivel que fije la Administración para el buque.
+- El nivel que fije la Administración para el buque.
 E: Sección A/9.1.
 
 P: De acuerdo con la sección 9.2.1 de la parte A del Código PBIP, la organización de protección reconocida encargada de examinar y aprobar el plan de protección de un buque:
@@ -486,12 +486,12 @@ P: De acuerdo con el artículo 3.5 del Reglamento (CE) 725/2004, los Estados mie
 - Las resoluciones de la Asamblea de la OMI sobre registros sinópticos.
 E: Artículo 3.5: entre otros, 1.12, 1.16, 4.1, 8.3 a 8.10, 9.2, 13.6, 13.7, 18.5 y 18.6.
 
-P: Según el Real Decreto 1617/2007, por el que se establecen medidas para la mejora de la protección de los puertos y del transporte marítimo, ¿quién establece los niveles de protección marítima para una determinada zona de navegación en aguas españolas?
-+ El Ministerio del Interior.
-- La Dirección General de la Marina Mercante.
-- La Secretaría General de Transportes.
-- La Autoridad Portuaria correspondiente.
-E: Artículo 5.1.º del RD 1617/2007. Preguntado en 2018.
+P: Según el artículo 5 del Real Decreto 1617/2007, ¿qué competencia corresponde al Ministerio del Interior en la protección marítima?
++ Establecer los niveles de protección de las zonas de navegación en aguas españolas.
+- Aprobar los planes de protección de los buques españoles y su implantación a bordo.
+- Emitir el certificado internacional de protección de los buques españoles.
+- Otorgar la declaración de cumplimiento del puerto y acreditar a sus oficiales.
+E: Art. 5 RD 1617/2007: el Ministerio del Interior establece los niveles de protección de los buques españoles y de las zonas de navegación en aguas españolas. La DGMM aprueba los planes del buque y emite su certificado (art. 6) y Puertos del Estado otorga la declaración de cumplimiento del puerto (pregunta de 2018).
 
 P: Conforme al artículo 4 del Real Decreto 1617/2007, la autoridad nacional competente para la protección marítima es:
 + La Secretaría General de Transportes.
@@ -574,7 +574,7 @@ P: De acuerdo con la disposición adicional primera del Real Decreto 1617/2007, 
 + Cinco años.
 - Tres años.
 - Dos años.
-- Diez años en total.
+- Diez años.
 E: Disposición adicional primera, apartado 2.c).
 
 P: Según el artículo 20 bis del Real Decreto 1617/2007, el Ministerio del Interior podrá acordar la presencia a bordo de los buques dedicados al transporte de pasajeros de:
