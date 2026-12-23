@@ -40,8 +40,8 @@ E: Regla VII/1.1 del SOLAS.
 
 P: Según el apartado 1.1.1.1 del Código IMDG, las disposiciones del Código son aplicables:
 + A todos los buques regidos por el SOLAS que transporten mercancías peligrosas definidas en la regla VII/1.
-- Únicamente a los buques de carga de arqueo bruto igual o superior a 500 que realicen viajes internacionales.
-- Únicamente a los buques portacontenedores y de transbordo rodado que transporten mercancías en bultos.
+- A los buques de carga de arqueo bruto igual o superior a 500, con exclusión de los de pasaje.
+- A los portacontenedores y buques de transbordo rodado, con exclusión de los demás buques.
 - A todos los buques que transporten mercancías peligrosas a granel, sólidas, líquidas o gaseosas.
 E: Apartado 1.1.1.1 del Código IMDG.
 
@@ -115,12 +115,12 @@ P: Según el apartado 2.0.0.1 del Código IMDG, la clasificación de las mercanc
 - La sociedad de clasificación del buque, en el reconocimiento previo a cada viaje del buque.
 E: Apartado 2.0.0.1 del Código IMDG.
 
-P: De acuerdo con lo dispuesto en el Código marítimo internacional de mercancías peligrosas (Código IMDG), las sustancias sujetas al mismo se clasifican en:
-+ 9 clases.
-- 4 clases principales.
-- 8 clases y 6 divisiones.
-- 6 clases y 9 divisiones.
-E: Apartado 2.0.1.1: clases 1 a 9, algunas subdivididas en divisiones (pregunta del examen de 2021).
+P: De acuerdo con el Código marítimo internacional de mercancías peligrosas (Código IMDG), ¿a qué clase pertenecen las sustancias y objetos peligrosos varios?
++ A la clase 9, la última de las nueve clases.
+- A la clase 8, junto con las sustancias corrosivas.
+- A la división 6.2, con las sustancias infecciosas.
+- A la división 4.1, con los sólidos inflamables.
+E: El Código IMDG ordena las mercancías peligrosas en 9 clases, sin relación con su peligrosidad; la clase 9 agrupa las sustancias y objetos peligrosos varios (pregunta de 2021: «9 clases»).
 
 P: Según el apartado 2.0.1.1 del Código IMDG, el orden numérico de las clases y de las divisiones:
 + No corresponde al grado de peligrosidad.
@@ -136,11 +136,11 @@ P: De acuerdo con el Código IMDG (Resolución MSC.122(75)), ¿a qué clase se a
 - 5.2 (peróxidos orgánicos).
 E: Apartado 2.0.1.1 (pregunta del examen de 2025). La 2.1 son gases inflamables, la 6.1 sustancias tóxicas y la 5.2 peróxidos orgánicos.
 
-P: De acuerdo con el Código IMDG (Resolución MSC.122(75)), ¿a qué clase se adscriben las sustancias que pueden experimentar combustión espontánea?
-+ 4.2.
-- 5.2.
-- 1.
-- 7.
+P: De acuerdo con el Código IMDG (Resolución MSC.122(75)), ¿qué sustancias se adscriben a la división 4.2?
++ Las que pueden experimentar combustión espontánea.
+- Los peróxidos orgánicos.
+- Las que desprenden gases inflamables en contacto con el agua.
+- Los sólidos inflamables.
 E: Apartado 2.0.1.1 (pregunta del examen de 2026).
 
 P: Según el apartado 2.0.1.1 del Código IMDG, la clase 4.1 comprende:
@@ -194,9 +194,9 @@ E: Apartado 2.1.2.1 del Código IMDG.
 
 P: Según el apartado 2.3.1.2 del Código IMDG, los líquidos inflamables de la clase 3 son los que desprenden vapores inflamables, en ensayos en vaso cerrado, a una temperatura:
 + Igual o inferior a 60 °C.
-- Igual o inferior a 23 °C en todo caso.
-- Igual o inferior a 93 °C en todo caso.
-- Igual o inferior a 35 °C en todo caso.
+- Igual o inferior a 23 °C.
+- Igual o inferior a 93 °C.
+- Igual o inferior a 35 °C.
 E: Apartado 2.3.1.2: 60 °C en vaso cerrado (65,6 °C en vaso abierto).
 
 P: Según el apartado 2.0.1.3 del Código IMDG, a efectos de embalaje/envasado, las sustancias que presentan peligrosidad media se asignan al:
@@ -223,7 +223,7 @@ E: Apartado 2.0.2.2. Ejemplo de entrada individual: UN 1090 ACETONA; de entrada 
 P: Según el capítulo 2.10 del Código IMDG, los contaminantes del mar son:
 + Las sustancias sujetas a las disposiciones del Anexo III del Convenio MARPOL, enmendado.
 - Las sustancias sujetas a las disposiciones del Anexo II del Convenio MARPOL, enmendado.
-- Únicamente las sustancias de la clase 9 transportadas en cisternas portátiles.
+- Las sustancias de la clase 7 transportadas en bultos exceptuados.
 - Los hidrocarburos transportados en bultos, sujetos al Anexo I del Convenio MARPOL.
 E: Apartado 2.10.1 del Código IMDG.
 
@@ -294,7 +294,7 @@ P: Según el apartado 3.2.1 del Código IMDG, si en la columna 13 de la Lista de
 + Las mercancías no están autorizadas para el transporte en cisternas, salvo aprobación específica de la autoridad competente.
 - Las mercancías pueden transportarse en cualquier cisterna portátil sin necesidad de ninguna aprobación adicional.
 - Las mercancías solo pueden transportarse en contenedores para graneles con el código «BK» de la misma columna.
-- Las mercancías deben transportarse exclusivamente en cantidades limitadas conforme a la columna 7a de la Lista.
+- Las mercancías deben transportarse en cantidades limitadas conforme a la columna 7a de la Lista.
 E: Apartado 3.2.1, columna 13. El código «BK» se refiere a los contenedores para graneles.
 
 P: Según el apartado 3.2.1 del Código IMDG, la columna 15 de la Lista de mercancías peligrosas (FEm):
@@ -362,7 +362,7 @@ E: Apartado 5.4.6.1. Si se conserva en formato electrónico, deben poder reprodu
 
 P: Según el apartado 5.4.3.1 del Código IMDG, todo buque que transporte mercancías peligrosas y contaminantes del mar llevará:
 + Una lista especial, un manifiesto o un plano detallado de estiba con las mercancías y su emplazamiento a bordo.
-- Únicamente el certificado de arrumazón de cada contenedor, sin necesidad de ninguna lista o plano adicional.
+- El certificado de arrumazón de cada contenedor, sin necesidad de ninguna lista o plano adicional.
 - Un ejemplar del Código IMDG en el idioma del Estado rector del puerto de cada una de las escalas previstas del viaje.
 - Un certificado de seguridad específico expedido por la autoridad del puerto de carga para cada viaje.
 E: Apartado 5.4.3.1, conforme a la regla VII/4.2 del SOLAS y a la regla 5.2 del Anexo III del MARPOL.
@@ -377,22 +377,22 @@ E: Apartado 5.2.2.2.1.1.2. Los rótulos de las unidades de transporte son de 250
 P: Según el capítulo 5.3 del Código IMDG, los rótulos de las unidades de transporte (salvo los de la clase 7) tendrán forma de rombo con unas dimensiones mínimas de:
 + 250 mm × 250 mm.
 - 100 mm × 100 mm, como las etiquetas.
-- 400 mm × 400 mm en todo caso.
-- 150 mm × 150 mm en todo caso.
+- 400 mm × 400 mm.
+- 150 mm × 150 mm.
 E: Capítulo 5.3: línea interna a 12,5 mm del borde y paralela a él.
 
 P: Según el capítulo 5.3 del Código IMDG, la marca de contaminante del mar en las unidades de transporte y contenedores para graneles tendrá unas dimensiones mínimas de:
 + 250 mm × 250 mm.
 - 100 mm × 100 mm, como en los bultos.
-- 300 mm × 300 mm en todo caso.
-- 150 mm × 150 mm en todo caso.
+- 300 mm × 300 mm.
+- 150 mm × 150 mm.
 E: Apartado 5.3.2.3.2. En los bultos, la marca es de 100 mm × 100 mm como mínimo (5.2.1.6.3).
 
 P: Según el apartado 5.2.1.6.3 del Código IMDG, la marca de contaminante del mar:
 + Es un rombo con el símbolo de un pez y un árbol en negro sobre fondo blanco o de contraste adecuado.
 - Es un rombo rojo con una llama negra en su mitad superior y el número 9 en el vértice inferior.
 - Es un cuadrado azul con la palabra «MARPOL» en letras blancas y el número ONU de la mercancía.
-- Es un círculo verde con una gota de agua negra, de 50 mm de diámetro como mínimo.
+- Es un círculo verde con una gota de agua negra, de 50 mm de diámetro.
 E: Apartado 5.2.1.6.3 del Código IMDG.
 
 P: Según el apartado 7.1.3.2 del Código IMDG, para un buque de pasaje que exceda el número límite de pasajeros, una mercancía con categoría de estiba D:
@@ -447,7 +447,7 @@ E: Apartado 7.6.3.5.3 del Código IMDG.
 P: Según el apartado 7.2.3.2 del Código IMDG, siempre que se aplique una expresión relativa a segregación, las mercancías afectadas:
 + No podrán embalarse en el mismo embalaje exterior ni ir en la misma unidad de transporte, salvo las excepciones previstas.
 - Podrán embalarse en el mismo embalaje exterior si van en embalajes interiores distintos y bien acolchados.
-- Podrán ir en la misma unidad de transporte si la distancia entre los bultos dentro de ella es de al menos 3 m.
+- Podrán ir en la misma unidad de transporte si la distancia entre los bultos dentro de ella es de 3 m.
 - Solo deberán separarse si una de ellas es de la clase 1 o de la clase 7, y en los demás casos no se aplica.
 E: Apartado 7.2.3.2: salvo lo dispuesto en 7.2.6 y 7.3.4.
 
@@ -460,7 +460,7 @@ E: Apartado 7.2.2.2 del Código IMDG.
 
 P: Según el apartado 7.2.3.3 del Código IMDG, las disposiciones de segregación correspondientes a un peligro secundario de la clase 1 son las aplicables a:
 + La división 1.3 de la clase 1.
-- La división 1.1 de la clase 1, en todo caso.
-- La división 1.4 de la clase 1, en todo caso.
-- La división 1.6 de la clase 1, en todo caso.
+- La división 1.1 de la clase 1.
+- La división 1.4 de la clase 1.
+- La división 1.6 de la clase 1.
 E: Apartado 7.2.3.3. Además, prevalece la segregación del peligro secundario si es más rigurosa que la del principal.

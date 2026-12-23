@@ -21,7 +21,7 @@ P: La Resolución MSC.176(79), de 10 de diciembre de 2004, relativa al Código C
 + Sustituyó el texto completo del Código, con entrada en vigor el 1 de enero de 2007.
 - Añadió al Código un capítulo sobre el transporte de gases licuados, en vigor en 2006.
 - Derogó el Código y trasladó sus prescripciones al Anexo II del Convenio MARPOL.
-- Modificó únicamente el capítulo 17, sustituyendo la lista completa de productos.
+- Modificó el capítulo 17 y mantuvo en vigor el resto del texto anterior.
 E: Anexo de la MSC.176(79): «El texto completo del código CIQ se sustituye por el siguiente». Aceptada el 1-7-2006 y en vigor el 1-1-2007.
 
 P: El Código internacional de Quimiqueros (Código CIQ) adoptado por Resolución MSC.4(48) de la OMI se aplicará a buques:
@@ -55,7 +55,7 @@ E: Párrafo 1.1.2.
 P: Conforme al párrafo 1.1.4 del Código CIQ, a los efectos del Convenio SOLAS el Código es aplicable a los buques que transporten productos del capítulo 17 identificados en la columna d con:
 + La letra o letras «S» o «S/P».
 - Las letras «X», «Y», «Z» u «OS».
-- La letra «P» únicamente.
+- La letra «P».
 - Los números «1», «2» o «3».
 E: Párrafo 1.1.4.
 
@@ -66,12 +66,12 @@ P: De acuerdo con el párrafo 1.1.5 del Código CIQ, a los efectos del MARPOL el
 - Los números 1, 2 o 3.
 E: Párrafo 1.1.5. Son las categorías de contaminación del Anexo II del MARPOL.
 
-P: ¿A cuál de los siguientes buques que transportan productos químicos peligrosos a granel NO se le aplica el Código Internacional de Quimiqueros?
-+ A uno con arqueo bruto igual a 5000 y puesta de quilla el 1 de enero de 1983.
-- A uno con arqueo bruto igual a 300 y puesta de quilla el 1 de enero de 1989.
-- A uno con arqueo bruto igual a 4000 y puesta de quilla el 1 de julio de 1989.
-- A uno con arqueo bruto igual a 5000 y puesta de quilla el 1 de enero de 1989.
-E: Párrafo 1.1.7: buques con quilla colocada el 1-7-1986 o posteriormente, de cualquier tamaño (1.1.1). Preguntado en 2020.
+P: Según el párrafo 1.1.7 del Código CIQ, un quimiquero de arqueo bruto igual a 300 cuya quilla se colocó el 1 de marzo de 1986, ¿está sujeto al Código?
++ No, porque su quilla es anterior al 1 de julio de 1986.
+- Sí, porque el Código se aplica a buques de cualquier tamaño.
+- No, porque su arqueo bruto es inferior a 500.
+- Sí, porque se construyó después de las enmiendas de 1983.
+E: Párrafo 1.1.7: el Código se aplica a buques de cualquier tamaño cuya quilla se colocara el 1 de julio de 1986 o después (pregunta de 2020).
 
 P: Según el párrafo 1.1.7 del Código CIQ, salvo disposición expresa en otro sentido, el Código es aplicable a todo buque cuya quilla haya sido colocada, o se encuentre en fase equivalente:
 + El 1 de julio de 1986 o posteriormente.
@@ -152,7 +152,7 @@ E: Definición de purga. La introducción de aire fresco es la desgasificación.
 
 P: Según el párrafo 1.4.1 del Código CIQ, la Administración que acepte un equivalente de lo prescrito en el Código:
 + No podrá permitir métodos operacionales en sustitución de equipo prescrito, salvo que el Código lo permita.
-- Podrá permitir siempre métodos operacionales en sustitución de cualquier equipo prescrito en el Código.
+- Podrá permitir métodos operacionales en sustitución de cualquier equipo prescrito en el Código.
 - Deberá obtener previamente la autorización expresa del Comité de Seguridad Marítima de la OMI.
 - Solo podrá aceptarlo en buques de tipo 3 que transporten productos sin riesgo para la seguridad.
 E: Párrafo 1.4.1. La Administración comunica los pormenores a la OMI (1.4.2).
@@ -178,11 +178,11 @@ P: Conforme al párrafo 1.5.3.3 del Código CIQ, siempre que un buque sufra un a
 - El propietario lo notificará a la OMI en el plazo de un mes a través del Estado de abanderamiento.
 E: Párrafo 1.5.3.3.
 
-P: De acuerdo con el Código internacional para la construcción y el equipo de buques que transporten productos químicos peligrosos a granel (Código CIQ), a todo buque tanque quimiquero que realice viajes internacionales y que cumpla las disposiciones pertinentes del mismo, se le expedirá, tras un reconocimiento inicial:
-+ Un Certificado internacional de aptitud para el transporte de productos químicos peligrosos a granel.
-- Un Certificado internacional de seguridad para buques de carga con anexo de productos químicos.
-- Un Certificado de aptitud para el transporte de productos sólidos a granel y de sustancias nocivas.
-- Un Certificado de equipo para el transporte de productos químicos a granel en buques tanque.
+P: De acuerdo con el Código CIQ, ¿cuándo se expide el Certificado internacional de aptitud para el transporte de productos químicos peligrosos a granel a un quimiquero que realiza viajes internacionales?
++ Tras el reconocimiento inicial.
+- Tras el primer reconocimiento anual.
+- Tras el reconocimiento intermedio.
+- A los cinco años, tras el de renovación.
 E: Párrafo 1.5.4.1. Preguntado en 2025.
 
 P: Según el párrafo 1.5.6.1 del Código CIQ, el Certificado internacional de aptitud para el transporte de productos químicos peligrosos a granel se expedirá para un periodo que no excederá de:
@@ -206,18 +206,18 @@ P: Según el párrafo 1.5.6.9 del Código CIQ, el Certificado internacional de a
 - Cuando el buque pase seis meses amarrado sin actividad.
 E: Párrafo 1.5.6.9.3. También si no se efectúan los reconocimientos en plazo o no se refrenda el certificado.
 
-P: ¿Cuál de estas clasificaciones es aplicable a un buque quimiquero?
-+ Tipo 2.
-- Clase Y.
-- Tipo 2PG.
-- Categoría A.
+P: En el Código CIQ, ¿qué designa la expresión «tipo 2»?
++ Un tipo de buque quimiquero, según el riesgo de los productos que transporta.
+- Una categoría de contaminación de las sustancias nocivas líquidas.
+- Una clase de mercancía peligrosa del Código IMDG.
+- Un tipo de tanque de presión de los buques gaseros.
 E: Párrafo 2.1.2 del Código CIQ: tipos 1, 2 y 3. «Y» es categoría de contaminación y 2PG, tipo de buque gasero. Preguntado en 2017.
 
 P: Según el párrafo 2.1.2 del Código CIQ, el buque de tipo 1 es el quimiquero destinado a transportar productos que entrañan:
 + Riesgos muy graves para el medio ambiente y la seguridad, con medidas preventivas de un rigor máximo.
 - Riesgos considerablemente graves para el medio ambiente, con importantes medidas preventivas.
 - Riesgos lo suficientemente graves como para exigir medidas de contención moderadas.
-- Riesgos exclusivamente para la seguridad, sin efectos para el medio ambiente marino.
+- Riesgos para la seguridad, sin efectos para el medio ambiente marino.
 E: Párrafo 2.1.2.1.
 
 P: De acuerdo con el párrafo 2.1.2 del Código CIQ, el buque de tipo 3 está destinado a transportar productos que exigen:
@@ -243,7 +243,7 @@ E: Párrafo 2.1.4. La ubicación de cada tanque sigue el tipo de buque de su pro
 
 P: Según el párrafo 2.2.6 del Código CIQ, introducido por la Resolución MSC.369(93), todos los buques regidos por el Código llevarán un instrumento de estabilidad capaz de verificar:
 + Las prescripciones de estabilidad sin avería y de estabilidad con avería.
-- Únicamente las prescripciones de estabilidad con avería del buque.
+- Las prescripciones de arqueo y de francobordo del buque.
 - La estabilidad sin avería y la resistencia longitudinal del casco.
 - El calado máximo y el francobordo asignado por la Administración.
 E: Párrafo 2.2.6, en vigor el 1-1-2016.
@@ -258,13 +258,13 @@ E: Párrafo 2.2.6.1.
 P: Según el párrafo 2.2.7 del Código CIQ, la Administración podrá dispensar del instrumento de estabilidad, entre otros, a:
 + Los buques en los que la verificación de la estabilidad se realice a distancia con medios aprobados.
 - Los buques de tipo 1, porque sus tanques ya están a la máxima distancia del forro exterior.
-- Los buques de arqueo bruto inferior a 500 que realicen exclusivamente viajes nacionales.
+- Los buques de arqueo bruto inferior a 500 que realicen viajes nacionales.
 - Los buques que lleven un cuadernillo de estabilidad, sin necesidad de ninguna otra condición.
 E: Párrafo 2.2.7.2. La dispensa se hace constar en el Certificado internacional de aptitud.
 
 P: Conforme al párrafo 2.2.4 del Código CIQ, en los espacios del doble fondo de la zona de la carga:
 + En general no se utilizará lastre sólido.
-- Se utilizará siempre lastre sólido.
+- Se utilizará lastre sólido.
 - Solo se permite lastre de agua dulce limpia.
 - Se instalarán tanques de lavazas.
 E: Párrafo 2.2.4. Si es inevitable, se evitará que los esfuerzos de la avería de fondo se transmitan a los tanques.
@@ -306,7 +306,7 @@ E: Párrafo 2.5.1.2.1.
 
 P: De acuerdo con el párrafo 2.5.2 del Código CIQ, si una avería de dimensiones inferiores a las máximas originase una condición de mayor gravedad:
 + Habrá que considerarla también.
-- Se descartará en todo caso.
+- Se descartará.
 - Solo se considera en el tipo 1.
 - Decidirá el capitán del buque.
 E: Párrafo 2.5.2.
@@ -341,9 +341,9 @@ E: Párrafo 2.6.2.
 
 P: Según el párrafo 2.7.2 del Código CIQ, la permeabilidad que se supone en los espacios ocupados como alojamientos es:
 + 0,95.
-- 0,85 en todo caso.
-- 0,60 en todo caso.
-- 0,90 en todo caso.
+- 0,85.
+- 0,60.
+- 0,90.
 E: Párrafo 2.7.2. Maquinaria, 0,85; pertrechos, 0,60; espacios perdidos, 0,95.
 
 P: Conforme al párrafo 2.7.3 del Código CIQ, cuando la avería suponga la perforación de un tanque que contenga líquido:
@@ -391,14 +391,14 @@ E: Párrafo 2.9.2.1, en vigor el 1-7-2024. Los tubos de aireación y las abertur
 P: Conforme al párrafo 3.1.5 del Código CIQ, las cargas regidas por el Código:
 + No se transportarán en los piques de proa ni de popa.
 - Solo se transportarán en tanques independientes.
-- Se transportarán siempre en tanques de presión.
+- Se transportarán en tanques de presión.
 - Podrán ir en los piques si se inertizan antes de cargar.
 E: Párrafo 3.1.5.
 
 P: Según el párrafo 3.1.1 del Código CIQ, los tanques de carga estarán segregados de los espacios de alojamiento, de servicio y de máquinas mediante, entre otros:
 + Un coferdán, un espacio perdido, una cámara de bombas, un tanque vacío o un tanque de combustible líquido.
 - Un mamparo de acero sencillo de clase A-60 con aislamiento térmico en ambas caras, aprobado por la Administración.
-- Una cubierta de francobordo estanca y un doble fondo de al menos 760 mm de altura.
+- Una cubierta de francobordo estanca y un doble fondo de 760 mm de altura.
 - Una cortina de agua permanente activada durante las operaciones de carga y descarga.
 E: Párrafo 3.1.1.
 
@@ -406,7 +406,7 @@ P: De acuerdo con el párrafo 3.1.3 del Código CIQ, las cargas que reaccionen d
 + Dispondrán de sistemas separados de bombeo, tuberías y respiración de los tanques.
 - Podrán compartir el sistema de respiración si se instalan válvulas de presión y vacío.
 - Solo podrán transportarse en buques de tipo 1 con tanques independientes de presión.
-- Se separarán de las demás cargas únicamente mediante un mamparo de acero sencillo y estanco.
+- Se separarán de las demás cargas mediante un mamparo de acero sencillo y estanco.
 E: Párrafo 3.1.3. Se segregan por coferdán, espacio perdido, cámara de bombas, tanque vacío o tanque con carga compatible.
 
 P: Según el párrafo 3.2.3 del Código CIQ, las entradas y aberturas de los espacios de alojamiento se situarán a una distancia del extremo de la superestructura encarado con la zona de la carga de al menos:
@@ -433,14 +433,14 @@ E: Párrafos 3.7.1 y 3.7.2. No se permiten medios portátiles.
 P: Según el Código internacional de quimiqueros (Código CIQ), en relación a la definición de un tanque de presión de un buque quimiquero, ¿cuál de las siguientes afirmaciones es CORRECTA?
 + Será un tanque independiente y su configuración permitirá aplicar criterios de recipientes de presión.
 - Puede ser independiente o estructural y se probará teniendo en cuenta la temperatura y la densidad.
-- Será siempre un tanque estructural sometido a los mismos esfuerzos que la estructura del casco.
+- Será un tanque estructural sometido a los mismos esfuerzos que la estructura del casco.
 - Su presión manométrica de proyecto no será superior a 0,07 MPa en la tapa del mismo.
 E: Párrafo 4.1.4. Preguntado en 2018.
 
 P: De acuerdo con el párrafo 4.1.3 del Código CIQ, el tanque de gravedad es aquel cuya presión manométrica de proyecto:
 + No es superior a 0,07 MPa en la tapa; puede ser independiente o estructural.
-- Es superior a 0,07 MPa en la tapa; será siempre un tanque independiente.
-- No es superior a 0,28 MPa a 37,8 °C; será siempre un tanque estructural.
+- Es superior a 0,07 MPa en la tapa; será un tanque independiente.
+- No es superior a 0,28 MPa a 37,8 °C; será un tanque estructural.
 - Es superior a 0,025 MPa; se proyecta como un recipiente de presión.
 E: Párrafo 4.1.3.
 
@@ -490,7 +490,7 @@ P: Según el párrafo 8.3.1 del Código CIQ, en el sistema de respiración libre
 + En ningún caso se instalarán válvulas de cierre en los respiraderos ni en el colector.
 - Cada tanque llevará válvulas aliviadoras de presión y vacío para limitar la presión del tanque.
 - Se instalará una válvula de cierre aguas arriba de cada válvula de presión y vacío.
-- Los vapores se conducirán siempre a tierra durante las operaciones de carga.
+- Los vapores se conducirán a tierra durante las operaciones de carga.
 E: Párrafo 8.3.1. El sistema con válvulas de presión/vacío es el de respiración controlada (8.3.2).
 
 P: De acuerdo con el párrafo 8.2.4 del Código CIQ, para dimensionar el sistema de respiración, el desprendimiento de gas durante la carga se tendrá en cuenta multiplicando el régimen máximo de carga por un factor de al menos:
