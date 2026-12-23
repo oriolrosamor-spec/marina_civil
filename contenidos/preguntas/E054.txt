@@ -372,7 +372,7 @@ P: Según el artículo 21 del Reglamento aprobado por el Real Decreto 1737/2010,
 - Recurso de reposición ante el propio capitán marítimo, que suspende la inmovilización.
 - Recurso contencioso-administrativo ante la Audiencia Nacional.
 - Reclamación ante el Memorando de París, que resuelve en un plazo de diez días.
-E: RD 1737/2010, Reglamento, artículo 21.1.
+E: RD 1737/2010, Reglamento, artículo 21.1. La resolución del capitán marítimo no pone fin a la vía administrativa, así que procede primero la alzada (arts. 112 y 121 de la Ley 39/2015). La reposición solo cabe contra actos que sí ponen fin a esa vía (art. 123), y el contencioso-administrativo llega después de resolverse la alzada.
 
 P: Conforme al artículo 23 del Reglamento aprobado por el Real Decreto 1737/2010, los inspectores del Estado rector del puerto:
 + No podrán estar empleados en organizaciones que expidan certificados estatutarios o de clase.

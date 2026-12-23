@@ -155,7 +155,7 @@ P: Según el art. 8 del Real Decreto 733/2019, contra la prohibición de salida 
 - Recurso de reposición ante la Capitanía Marítima, que la suspende.
 - Recurso de alzada ante el Ministro, que suspende la inmovilización.
 - Recurso contencioso-administrativo ante la Audiencia Nacional.
-E: Alzada ante la Dirección General de la Marina Mercante a través de la Capitanía Marítima. El recurso no suspende la inmovilización, salvo lo dispuesto en el art. 117.2 de la Ley 39/2015.
+E: Alzada ante la Dirección General de la Marina Mercante a través de la Capitanía Marítima. El recurso no suspende la inmovilización, salvo lo dispuesto en el art. 117.2 de la Ley 39/2015. La resolución del capitán marítimo no pone fin a la vía administrativa, así que procede primero la alzada (arts. 112 y 121 de la Ley 39/2015). La reposición solo cabe contra actos que sí ponen fin a esa vía (art. 123), y el contencioso-administrativo llega después de resolverse la alzada.
 
 P: Según el art. 9 del Real Decreto 733/2019, cuando las inspecciones justifican una prohibición de salida:
 + Todos los gastos de las inspecciones corren a cargo de la compañía.
