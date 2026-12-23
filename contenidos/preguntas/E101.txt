@@ -1,0 +1,452 @@
+# E101 · Responsabilidad e indemnización por contaminación por hidrocarburos: CLC 1992, FUND 1992 y Protocolo de 2003, BUNKERS 2001, RD 1892/2004, RD 1795/2008 y RD 1616/2011
+# Fuentes: CLC 1969 (BOE-A-1976-5133) y Protocolo de 1992 (BOE-A-1995-21070), enmiendas de límites (BOE-A-2002-19044); FUND 1971 (BOE-A-1982-5772), Protocolo de 1992 (BOE-A-1997-21604) y enmiendas (BOE-A-2002-18970); Protocolo de 2003 (BOE-A-2005-1664); BUNKERS 2001 (BOE-A-2008-2982); RD 1892/2004, RD 1795/2008 y RD 1616/2011 consolidados.
+# Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: seguro del RD 1892/2004 (2017, 2021), finalidad del FUND y del Protocolo de 2003 (2017, 2024), ámbito del BUNKERS (2017, 2025), certificado del RD 1616/2011 (2017, 2024), certificado a buques de Estados no parte (2018, 2024), duración de la cobertura y arqueo del RD 1795/2008 (2018, 2021), inmovilización (2020), idioma del certificado BUNKERS (2020) y ámbito del Protocolo de 2003 (2022). Se descartan las de SALVAGE 1989 y LLMC 1976, que no forman parte de este epígrafe.
+
+P: Según el artículo I del CLC 1992 (Convenio de 1969 enmendado por el Protocolo de 1992), a efectos del Convenio son «hidrocarburos»:
++ Los persistentes de origen mineral, como carga o como combustible.
+- Los persistentes de origen mineral, cuando se llevan como carga.
+- Todos los de origen mineral o vegetal, como carga o como combustible.
+- Los no persistentes, como la gasolina, cuando se llevan como carga.
+E: Art. I.5: todos los hidrocarburos persistentes de origen mineral (crudo, fuelóil, aceite diésel pesado, aceite lubricante), ya se transporten como carga o en los depósitos de combustible del buque.
+
+P: Según el artículo I del CLC 1992, un buque que puede transportar hidrocarburos y otras cargas se considera «buque» a efectos del Convenio:
++ Cuando transporta hidrocarburos a granel y en el viaje siguiente.
+- En todo momento, desde su entrega por el astillero constructor.
+- Cuando lleva más de 2.000 toneladas de cualquier tipo de carga.
+- Cuando navega en lastre tras descargar carga seca a granel.
+E: Art. I.1: solo cuando esté efectivamente transportando hidrocarburos a granel como carga y durante el viaje siguiente, salvo que se demuestre que no quedan residuos a bordo.
+
+P: Según el artículo I del CLC 1992, la indemnización por deterioro del medio ambiente, aparte de la pérdida de beneficios, se limita:
++ Al coste de las medidas razonables de restauración.
+- Al valor de mercado de los recursos marinos perdidos.
+- A la cuantía que fije la Asamblea del Fondo de 1992.
+- Al importe que estime la autoridad ambiental del Estado.
+E: Art. I.6.a): limitada al costo de las medidas razonables de restauración efectivamente tomadas o que vayan a tomarse.
+
+P: Según el artículo II del CLC 1992, el Convenio se aplica exclusivamente a los daños por contaminación ocasionados en el territorio y mar territorial de un Estado Contratante, en su zona económica exclusiva y:
++ A las medidas preventivas, dondequiera que se tomen.
+- En la alta mar adyacente a su zona económica exclusiva.
+- En la plataforma continental más allá de las 200 millas.
+- A las medidas preventivas tomadas en sus aguas interiores.
+E: Art. II (redacción del Protocolo de 1992): daños en el territorio, incluido el mar territorial, en la ZEE (o hasta 200 millas si no la hay) y las medidas preventivas, dondequiera que se tomen.
+
+P: Según el artículo II del CLC 1992, si un Estado Contratante no ha establecido una zona económica exclusiva, el Convenio se aplica en un área adyacente al mar territorial que no se extienda más allá de, desde las líneas de base:
++ 200 millas marinas desde esas líneas.
+- 24 millas marinas desde esas líneas.
+- 350 millas marinas desde esas líneas.
+- 100 millas marinas desde esas líneas.
+E: Art. II.a).ii): un área más allá del mar territorial, determinada por el Estado conforme al derecho internacional, que no exceda de 200 millas marinas desde las líneas de base.
+
+P: Según el artículo III del CLC 1992, es responsable de los daños ocasionados por contaminación:
++ El propietario del buque al producirse el suceso.
+- El fletador que contrató el transporte del crudo.
+- El capitán del buque al producirse el suceso.
+- El propietario de la carga de hidrocarburos.
+E: Art. III.1: el propietario del buque al tiempo de producirse el suceso o, si es una serie de acaecimientos, al tiempo del primero.
+
+P: Según el artículo III del CLC 1969 (no modificado en este punto por el Protocolo de 1992), el propietario NO responde si prueba que los daños fueron causados totalmente por:
++ La negligencia de la autoridad responsable de las luces y ayudas a la navegación.
+- Un error en la navegación del capitán o de un oficial de guardia del buque.
+- Un fallo de la maquinaria propulsora debido a un defecto oculto del buque.
+- Un temporal propio de la estación del año en la zona en que se navegaba.
+E: Art. III.2: guerra o fenómeno natural excepcional, inevitable e irresistible; acto u omisión intencionado de un tercero; o negligencia de la autoridad responsable de luces u otras ayudas a la navegación.
+
+P: Según el artículo III del CLC 1992, NO puede promoverse reclamación de indemnización por daños de contaminación, salvo dolo o temeridad, contra:
++ El práctico del buque.
+- El propietario del buque.
+- El asegurador del propietario.
+- El garante del propietario.
+E: Art. III.4: no cabe reclamar a empleados, tripulantes, práctico, fletador, gestor, armador, salvadores autorizados ni a quienes tomen medidas preventivas. Contra el asegurador hay acción directa (art. VII.8).
+
+P: Según el artículo IV del CLC 1992, cuando en un suceso participan dos o más buques, sus propietarios no exonerados responden de los daños que no quepa asignar a nadie por separado de forma:
++ Solidaria.
+- Mancomunada.
+- Proporcional al arqueo.
+- Subsidiaria.
+E: Art. IV: los propietarios de todos los buques, salvo que estén exonerados en virtud del art. III, son solidariamente responsables de los daños que no quepa asignar razonablemente a nadie por separado.
+
+P: Según el artículo V del CLC 1992, con las enmiendas de límites en vigor desde el 1 de noviembre de 2003, el límite para un buque de hasta 5.000 unidades de arqueo es de:
++ 4.510.000 unidades de cuenta.
+- 3.000.000 de unidades de cuenta.
+- 5.000.000 de unidades de cuenta.
+- 2.250.000 unidades de cuenta.
+E: Art. V.1.a), enmendado por la Resolución LEG.1(82): 4.510.000 UC hasta 5.000 unidades de arqueo (antes, 3 millones). Por cada unidad adicional, 631 UC, con un máximo de 89.770.000 UC.
+
+P: Según el artículo V del CLC 1992, con las enmiendas en vigor desde 2003, la cuantía total de limitación del propietario no excederá en ningún caso de:
++ 89.770.000 unidades de cuenta.
+- 59.700.000 unidades de cuenta.
+- 203.000.000 unidades de cuenta.
+- 135.000.000 unidades de cuenta.
+E: Art. V.1, enmendado: donde decía 59,7 millones dice 89.770.000 UC. Los 203 millones son el límite del FUND 1992.
+
+P: Según el artículo V del CLC 1992, para beneficiarse de la limitación de responsabilidad el propietario debe:
++ Constituir un fondo ante el tribunal competente.
+- Acreditar que no hubo culpa ni negligencia suya.
+- Depositar el certificado de seguro en la capitanía.
+- Obtener la autorización del Estado de matrícula.
+E: Art. V.3: constituir un fondo por el límite de su responsabilidad ante el tribunal u otra autoridad competente de un Estado Contratante donde se interponga o pueda interponerse la acción, mediante depósito o garantía bancaria.
+
+P: Según el artículo V del CLC 1992, a efectos de la limitación el arqueo del buque es:
++ El arqueo bruto del Convenio de Arqueo de 1969.
+- El arqueo neto más el espacio de máquinas.
+- El peso muerto del buque en toneladas métricas.
+- El cuarenta por ciento del peso de la carga.
+E: Art. V.10 (redacción del Protocolo de 1992): el arqueo bruto calculado según el anexo I del Convenio internacional sobre arqueo de buques, 1969. La regla del arqueo neto era la del texto de 1969.
+
+P: Según el artículo VII del CLC 1969, en la redacción vigente, debe suscribir un seguro o garantía financiera el propietario del buque matriculado en un Estado Contratante que transporte a granel como cargamento más de:
++ 2.000 toneladas de hidrocarburos.
+- 1.000 toneladas de hidrocarburos.
+- 5.000 toneladas de hidrocarburos.
+- 150.000 toneladas de hidrocarburos.
+E: Art. VII.1: más de 2.000 toneladas de hidrocarburos a granel como cargamento, por el importe de los límites del art. V.1.
+
+P: Según el artículo VII del CLC 1992, el certificado de seguro de un buque que no está matriculado en un Estado Contratante:
++ Lo puede expedir o refrendar cualquier Estado Contratante.
+- No se puede expedir, y el buque no puede operar con crudo.
+- Lo expide el Estado de pabellón aunque no sea Contratante.
+- Lo expide el asegurador, con visado del Fondo de 1992.
+E: Art. VII.2 (redacción del Protocolo de 1992): para buques matriculados en un Estado Contratante, la autoridad del Estado de matrícula; para los no matriculados en un Estado Contratante, la de cualquier Estado Contratante.
+
+P: Según el artículo VII del CLC 1992, en la acción directa contra el asegurador, este puede ampararse en los límites de responsabilidad del artículo V.1:
++ Aunque el propietario no tenga derecho a limitar.
+- Si el propietario tiene derecho a limitar.
+- Si el Fondo de 1992 lo autoriza expresamente.
+- Si el propietario es declarado en quiebra.
+E: Art. VII.8 (segunda frase, redacción del Protocolo): el demandado puede valerse de los límites aun cuando el propietario no tenga derecho a limitar conforme al art. V.2.
+
+P: Según el artículo VIII del CLC 1969, los derechos a indemnización prescriben si la acción no se interpone dentro de los tres años desde el daño y, en ningún caso, transcurridos desde el suceso:
++ Seis años.
+- Cinco años.
+- Diez años.
+- Cuatro años.
+E: Art. VIII: tres años desde la fecha del daño; nunca después de seis años desde el suceso (o desde el primer acaecimiento).
+
+P: Según el artículo IX del CLC 1992, cuando un suceso ha causado daños en el territorio, mar territorial o zona del artículo II de un Estado Contratante, las reclamaciones de indemnización solo pueden promoverse ante:
++ Los tribunales de ese Estado.
+- Los tribunales del Estado de matrícula.
+- Los tribunales del Estado del propietario.
+- El tribunal arbitral del Fondo de 1992.
+E: Art. IX.1: solo ante los tribunales del Estado o Estados Contratantes donde se produjeron los daños o se tomaron las medidas preventivas.
+
+P: Según el instrumento de adhesión publicado en el BOE (BOE-A-1995-21070), el Protocolo de 1992 que enmienda el CLC entró en vigor para España el:
++ 6 de julio de 1996.
+- 30 de mayo de 1996.
+- 16 de mayo de 1998.
+- 1 de noviembre de 2003.
+E: El Protocolo entró en vigor de forma general el 30-5-1996 y para España el 6-7-1996. El del FUND 1992, el 16-5-1998; las enmiendas de límites, el 1-11-2003.
+
+P: Según el artículo 2 del Convenio del Fondo de 1992, el Fondo se constituye para indemnizar a las víctimas de los daños por contaminación:
++ En la medida en que el CLC 1992 sea insuficiente.
+- En todos los casos, con independencia del CLC 1992.
+- Por hidrocarburos no incluidos en el CLC 1992.
+- En la medida en que el BUNKERS 2001 sea insuficiente.
+E: Art. 2.1.a) (redacción del Protocolo de 1992): indemnizar a las víctimas en la medida en que la protección establecida por el CLC 1992 resulte insuficiente.
+
+P: Según el artículo 4 del Convenio del Fondo, el Fondo indemniza a la víctima que no ha obtenido una compensación plena con arreglo al CLC, entre otros casos, cuando:
++ El daño excede el límite del propietario.
+- El buque no tenía certificado de seguro.
+- El daño procede de un buque de guerra.
+- El daño se debe a un acto de guerra.
+E: Art. 4.1: si el CLC no prevé responsabilidad, si el propietario y su garante no pueden pagar, o si el daño excede el límite del art. V.1. No paga por guerra ni por buques de guerra (art. 4.2.a).
+
+P: Según el artículo 4 del Convenio del Fondo, el Fondo queda exento de indemnizar si:
++ El demandante no prueba que el daño procede de un buque.
+- El propietario del buque ha quedado exonerado por el CLC.
+- El daño excede el límite de responsabilidad del propietario.
+- El propietario del buque no tiene seguro ni garantía en vigor.
+E: Art. 4.2: exento si el daño resulta de guerra, hostilidades o insurrección, o de un buque de guerra o de Estado en servicio no comercial, o si el demandante no puede demostrar que el daño procede de uno o más buques.
+
+P: Según el artículo 4 del Convenio del Fondo de 1992, con las enmiendas en vigor desde el 1 de noviembre de 2003, la indemnización máxima por suceso, sumando lo pagado en virtud del CLC 1992, es con carácter general de:
++ 203.000.000 unidades de cuenta.
+- 135.000.000 unidades de cuenta.
+- 750.000.000 unidades de cuenta.
+- 89.770.000 unidades de cuenta.
+E: Art. 4.4.a), enmendado: 203.000.000 UC (antes 135 millones), sumando la indemnización del CLC 1992; 300.740.000 UC si se da la circunstancia del art. 4.4.c).
+
+P: Según el artículo 4 del Convenio del Fondo de 1992, la indemnización máxima aumenta a 300.740.000 unidades de cuenta cuando hay tres Partes cuyos receptores, en el año civil anterior, recibieron en conjunto hidrocarburos sujetos a contribución iguales o superiores a:
++ 600 millones de toneladas.
+- 150 millones de toneladas.
+- 300 millones de toneladas.
+- 1.000 millones de toneladas.
+E: Art. 4.4.c): tres Partes con una cantidad combinada de hidrocarburos sujetos a contribución igual o superior a 600 millones de toneladas.
+
+P: Según el artículo 10 del Convenio del Fondo de 1992, pagan contribuciones anuales al Fondo las personas que en el año civil han recibido hidrocarburos sujetos a contribución en cantidades que excedan de:
++ 150.000 toneladas.
+- 100.000 toneladas.
+- 1.000.000 de toneladas.
+- 50.000 toneladas.
+E: Art. 10.1 (redacción del Protocolo de 1992): quien haya recibido en total más de 150.000 toneladas de hidrocarburos sujetos a contribución.
+
+P: Según el artículo 2 del Protocolo de 2003 relativo al Convenio del Fondo de 1992, el Protocolo constituye:
++ Un Fondo Complementario internacional de indemnización.
+- Un seguro obligatorio para los receptores de crudo.
+- Una reserva del Fondo de 1992 para riesgos de guerra.
+- Un régimen de responsabilidad del propietario de la carga.
+E: Art. 2: se constituye el «Fondo complementario internacional de indemnización de daños debidos a contaminación por hidrocarburos, 2003», con personalidad jurídica en cada Estado Contratante.
+
+P: Según el artículo 3 del Protocolo de 2003 relativo al Convenio del Fondo de 1992, el Protocolo se aplica exclusivamente a los daños por contaminación ocasionados en el territorio, mar territorial y zona económica exclusiva:
++ De un Estado Contratante del Protocolo.
+- De cualquier Estado del Fondo de 1992.
+- De cualquier Estado ribereño afectado.
+- Del Estado de matrícula del buque.
+E: Art. 3: daños en el territorio, mar territorial y ZEE (o 200 millas) de un Estado Contratante del Protocolo, y medidas preventivas dondequiera que se tomen. Por «Estado Contratante» se entiende el del Protocolo (art. 1.4).
+
+P: Según el artículo 4 del Protocolo de 2003, el Fondo Complementario indemniza a quien no puede obtener una indemnización completa de una reclamación reconocida porque el daño excede, o puede exceder, el límite:
++ Del Convenio del Fondo de 1992.
+- Del CLC 1992 del propietario.
+- Del seguro del receptor de crudo.
+- Del Convenio BUNKERS 2001.
+E: Art. 4.1: cuando el daño total excede, o existe el riesgo de que exceda, el límite de indemnización del art. 4.4 del Convenio del Fondo de 1992.
+
+P: Según el artículo 4 del Protocolo de 2003, la suma de las indemnizaciones del Fondo Complementario, del CLC 1992 y del Fondo de 1992 por un suceso no excederá de:
++ 750 millones de unidades de cuenta.
+- 500 millones de unidades de cuenta.
+- 1.000 millones de unidades de cuenta.
+- 300 millones de unidades de cuenta.
+E: Art. 4.2.a): la cuantía total, sumada a la pagada en virtud del CLC 1992 y del Fondo de 1992, no excede de 750 millones de unidades de cuenta.
+
+P: Según el artículo 14 del Protocolo de 2003, a efectos de las contribuciones al Fondo Complementario, se considera que todo Estado Contratante recibe como mínimo:
++ Un millón de toneladas de hidrocarburos sujetos a contribución.
+- Ciento cincuenta mil toneladas de hidrocarburos sujetos a contribución.
+- Seiscientos millones de toneladas de hidrocarburos sujetos a contribución.
+- Medio millón de toneladas de hidrocarburos sujetos a contribución.
+E: Art. 14.1: se considera que cada Estado recibe como mínimo un millón de toneladas; si recibe menos, el Estado asume la diferencia (art. 14.2).
+
+P: Según el artículo 6 del Protocolo de 2003, los derechos de indemnización contra el Fondo Complementario prescriben:
++ Cuando prescriben frente al Fondo de 1992.
+- A los dos años desde el suceso causante.
+- Cuando prescriben frente al propietario.
+- A los diez años desde la fecha del daño.
+E: Art. 6.1: prescriben solamente si prescriben con respecto al Fondo de 1992; una reclamación contra el Fondo de 1992 se considera también promovida contra el Complementario (art. 6.2).
+
+P: Según el instrumento de ratificación publicado en el BOE (BOE-A-2005-1664), el Protocolo de 2003 relativo al Convenio del Fondo de 1992 entró en vigor de forma general y para España el:
++ 3 de marzo de 2005.
+- 16 de mayo de 2003.
+- 1 de diciembre de 2004.
+- 21 de noviembre de 2008.
+E: Entró en vigor de forma general y para España el 3-3-2005, conforme a su art. 21. Se adoptó en Londres el 16-5-2003 y España lo ratificó el 1-12-2004.
+
+P: Según el artículo 1 del Convenio BUNKERS 2001, son «hidrocarburos para combustible»:
++ Los de origen mineral para la explotación o propulsión, incluidos los lubricantes.
+- Los persistentes de origen mineral transportados como carga o como combustible.
+- Los de origen mineral para la propulsión del buque, excluidos los lubricantes.
+- Los de origen mineral o vegetal que se transporten a granel como cargamento.
+E: Art. 1.5: todos los hidrocarburos de origen mineral, incluidos los lubricantes, utilizados o que se vayan a utilizar para la explotación o propulsión del buque, y sus residuos.
+
+P: Según el artículo 1 del Convenio BUNKERS 2001, el concepto de «propietario del buque» incluye:
++ Al fletador a casco desnudo, al gestor naval y al armador.
+- Al propietario de la carga y al fletador por viaje.
+- Al asegurador y al garante financiero del buque.
+- Al capitán y a los oficiales de la tripulación.
+E: Art. 1.3: el propietario, incluido el propietario inscrito, el fletador a casco desnudo, el gestor naval y el armador. A diferencia del CLC, la responsabilidad se extiende a todos ellos, de forma solidaria (art. 3.2).
+
+P: Según el artículo 2 del Convenio BUNKERS 2001, el Convenio se aplica a los daños por contaminación ocasionados en el territorio, incluido el mar territorial, y en la zona económica exclusiva de un Estado Parte, y:
++ A las medidas preventivas, dondequiera que se tomen.
+- En el alta mar colindante con la zona económica exclusiva.
+- En la zona contigua, pero no en la zona económica exclusiva.
+- A las medidas preventivas tomadas en su mar territorial.
+E: Art. 2: daños en el territorio, mar territorial y ZEE (o hasta 200 millas) de un Estado Parte y medidas preventivas, dondequiera que se tomen, para evitar o reducir al mínimo tales daños.
+
+P: Según el artículo 3 del Convenio BUNKERS 2001, si más de una persona es responsable como propietario del buque, su responsabilidad es:
++ Solidaria.
+- Mancomunada.
+- Subsidiaria.
+- Proporcional.
+E: Art. 3.2: en caso de que más de una persona sea responsable conforme al apartado 1, su responsabilidad será solidaria.
+
+P: Según el artículo 4 del Convenio BUNKERS 2001, el Convenio NO se aplica a los daños por contaminación:
++ Definidos en el CLC 1992, se pague o no indemnización.
+- Causados por buques de arqueo bruto inferior a 1.000.
+- Producidos en la zona económica exclusiva del Estado.
+- Causados por lubricantes y no por fuelóil o gasóleo.
+E: Art. 4.1: no es aplicable a los daños de contaminación definidos en el CLC 1992, sea o no pagadera una indemnización en virtud de ese Convenio; tampoco a buques de guerra o de Estado no comerciales (art. 4.2).
+
+P: Según el artículo 6 del Convenio BUNKERS 2001, el propietario del buque y su asegurador pueden limitar su responsabilidad:
++ Según el régimen aplicable, como el LLMC 1976 enmendado.
+- Según los límites del CLC 1992 en función del arqueo.
+- Hasta 250.000 unidades de cuenta por cada suceso.
+- Según los límites que fije el Fondo de 1992 cada año.
+E: Art. 6: nada afecta al derecho de limitar en virtud de cualquier régimen nacional o internacional aplicable, como el Convenio sobre limitación de la responsabilidad de 1976, enmendado.
+
+P: Según el artículo 7 del Convenio BUNKERS 2001, la obligación de mantener un seguro o garantía financiera corresponde al propietario inscrito de un buque matriculado en un Estado Parte de arqueo bruto superior a:
++ 1.000.
+- 500.
+- 300.
+- 3.000.
+E: Art. 7.1: propietario inscrito de un buque de arqueo bruto superior a 1.000, por una cuantía igual a los límites del régimen aplicable y no superior a la calculada según el LLMC 1976 enmendado.
+
+P: Según el artículo 7 del Convenio BUNKERS 2001, si el certificado de seguro no está redactado en español, francés ni inglés:
++ Irá acompañado de una traducción a uno de estos idiomas.
+- Deberá redactarse de nuevo en inglés por el Estado emisor.
+- Será válido en los puertos del Estado que lo expidió.
+- Deberá ir acompañado de una traducción al idioma del puerto.
+E: Art. 7.4: se extiende en el idioma oficial del Estado que lo expide; si no es español, francés ni inglés, con traducción a uno de ellos y, si el Estado lo decide, se puede omitir su idioma oficial.
+
+P: Según el artículo 7 del Convenio BUNKERS 2001, la autorización de un Estado Parte a una organización reconocida para expedir certificados no surte efecto antes de que transcurran desde su notificación al Secretario General:
++ Tres meses desde esa notificación.
+- Seis meses desde esa notificación.
+- Un mes desde esa notificación.
+- Un año desde esa notificación.
+E: Art. 7.3.b): la autorización no surtirá efecto antes de que transcurran tres meses desde su notificación al Secretario General.
+
+P: Según el artículo 7 del Convenio BUNKERS 2001, un Estado puede declarar que el artículo sobre el seguro obligatorio no se aplicará a los buques que operen exclusivamente:
++ En su territorio, incluido su mar territorial.
+- En su zona económica exclusiva y alta mar.
+- En aguas de otros Estados Partes vecinos.
+- En aguas interiores de otro Estado Parte.
+E: Art. 7.15: todo Estado puede declarar que el art. 7 no se aplicará a los buques que operen exclusivamente en la zona del art. 2.a).i), es decir, su territorio, incluido el mar territorial.
+
+P: Según el artículo 8 del Convenio BUNKERS 2001, los derechos de indemnización prescriben si no se interpone la acción dentro de:
++ Tres años desde los daños.
+- Dos años desde los daños.
+- Seis años desde los daños.
+- Un año desde los daños.
+E: Art. 8: tres años desde la fecha en que se produjeron los daños; en ningún caso después de seis años desde el suceso.
+
+P: Según el instrumento de ratificación publicado en el BOE (BOE-A-2008-2982), el Convenio BUNKERS 2001 entró en vigor de forma general y para España el:
++ 21 de noviembre de 2008.
+- 23 de marzo de 2001.
+- 19 de febrero de 2008.
+- 3 de marzo de 2005.
+E: Entró en vigor de forma general y para España el 21-11-2008, conforme a su art. 14; ese mismo día entró en vigor el RD 1795/2008.
+
+P: Según el artículo 1 del Real Decreto 1892/2004, si un buque extranjero que transporta como carga a granel más de 2.000 toneladas de hidrocarburos no lleva el certificado de seguro en vigor:
++ Se le prohíbe entrar o salir de puerto español.
+- Se le permite salir, avisando al puerto siguiente.
+- Se le expide un certificado provisional de 30 días.
+- Puede operar si el propietario deposita una fianza.
+E: Art. 1.3: queda prohibida la entrada o salida de puerto español, o la arribada o salida de una instalación mar adentro en el mar territorial. Al buque español se le prohíbe navegar (art. 1.2).
+
+P: Según el artículo 1 del Real Decreto 1892/2004, cuando un buque incumple la obligación de llevar el certificado de seguro, la capitanía marítima, además de incoar el expediente sancionador:
++ Puede ordenar su inmovilización.
+- Debe permitir su salida inmediata.
+- Debe pedir informe a la Autoridad Portuaria.
+- Debe consultar al Fondo de 1992.
+E: Art. 1.4: las capitanías pueden exigir el certificado en el despacho de entrada o salida y ordenar la inmovilización y cuantas medidas sean precisas para prevenir cualquier derrame.
+
+P: Según el artículo 4 del Real Decreto 1892/2004, si el seguro se ha suscrito con una entidad distinta de las enumeradas en el real decreto:
++ No se expide certificado alguno.
+- Se expide un certificado provisional.
+- Lo autoriza el capitán marítimo.
+- Se expide con un recargo de tasas.
+E: Art. 4.2: en caso de que el seguro o la garantía esté suscrito con entidades distintas de las enumeradas en el apartado 1, no se expedirá certificado alguno.
+
+P: Según el artículo 7 del Real Decreto 1892/2004, la duración del seguro o de la garantía financiera de la responsabilidad civil por contaminación por hidrocarburos será por un período de tiempo concreto:
++ No superior a un año.
+- No inferior a dos años.
+- No superior a cinco años.
+- Igual al del despacho.
+E: Art. 7.1: por un período de tiempo concreto no superior a un año, referido siempre al horario de España.
+
+P: Según el artículo 8 del Real Decreto 1892/2004, la solicitud del certificado acreditativo del seguro se presenta ante la DGMM con una antelación no inferior a:
++ Treinta días a la fecha de efectos.
+- Quince días a la fecha de efectos.
+- Dos meses a la fecha de efectos.
+- Diez días a la fecha de efectos.
+E: Art. 8.1: no inferior a treinta días desde la fecha en que se pretenda que tenga efectos, salvo casos excepcionales justificados.
+
+P: Según el artículo 9 del Real Decreto 1892/2004, si durante la vigencia del certificado el seguro reduce o pierde su eficacia, la autoridad expedidora:
++ Anula y retira el certificado.
+- Concede un plazo de tres meses.
+- Pide un nuevo seguro al Fondo.
+- Rebaja el límite del certificado.
+E: Art. 9.1: procede a la anulación y retirada del certificado tan pronto lo conozca, lo comunica a la DGMM y, en su caso, publica avisos. El propietario debe devolverlo (art. 9.3).
+
+P: Según la disposición derogatoria del Real Decreto 1892/2004, quedó derogada, entre otras, la norma de ejecución del CLC aprobada por:
++ La Orden de 4 de marzo de 1976.
+- El Real Decreto 1795/2008.
+- La Orden de 18 de enero de 2000.
+- El Real Decreto 1616/2011.
+E: Disposición derogatoria única: deroga la Orden de 4-3-1976 y las Órdenes de 24-2-1977 y 31-12-1977 sobre despacho y navegación de buques que transportan hidrocarburos a granel.
+
+P: Según el artículo 1 del Real Decreto 1795/2008, deben suscribir un seguro o garantía financiera por los daños de contaminación por hidrocarburos para combustible:
++ Los propietarios inscritos de buques de más de 1.000 GT.
+- Los fletadores de buques de más de 500 toneladas de arqueo.
+- Los propietarios de buques tanque que viajen al extranjero.
+- Los armadores de buques construidos a partir de 2010.
+E: Art. 1.1: los propietarios inscritos de los buques superiores a 1.000 toneladas de arqueo bruto, conforme al art. 7.1 del Convenio de Combustible de 2001.
+
+P: Según el artículo 2 del Real Decreto 1795/2008, las disposiciones de este real decreto NO se aplican a:
++ Los buques auxiliares de la Armada.
+- Los buques de pasaje de bandera española.
+- Los buques pesqueros de más de 1.000 GT.
+- Los buques de suministro de combustible.
+E: Art. 2: no se aplica a buques de guerra, buques auxiliares de la Armada u otros buques de Estado destinados a servicios no comerciales, salvo que su Estado decida aplicar el Convenio, ni a los daños del CLC 1992.
+
+P: Según el artículo 7 del Real Decreto 1795/2008, la duración del seguro o de la garantía financiera se entiende siempre referida:
++ Al horario de España peninsular.
+- Al tiempo universal coordinado.
+- Al horario del puerto de matrícula.
+- Al horario del puerto de escala.
+E: Art. 7.1: periodo de tiempo concreto no superior a un año, referido siempre al horario de España peninsular.
+
+P: Según el artículo 8 del Real Decreto 1795/2008, el certificado acreditativo del seguro por contaminación por combustible puede extenderse:
++ A buques matriculados en España o en un Estado no parte.
+- A buques matriculados en España, sin otra posibilidad.
+- A buques extranjeros que tengan su gestor en España.
+- A buques de Estados Partes que lo pidan por vía diplomática.
+E: Art. 8.5: podrá extenderse tanto para buques matriculados en España como para buques matriculados en un Estado no parte.
+
+P: Según el artículo 10 del Real Decreto 1795/2008, no puede promoverse reclamación por contaminación por combustible, salvo dolo o temeridad, contra:
++ Quien tome medidas preventivas.
+- El propietario inscrito del buque.
+- El fletador a casco desnudo del buque.
+- El asegurador del propietario inscrito.
+E: Art. 10.1: contra quien realice salvamento con consentimiento del propietario o por orden de la autoridad, quien tome medidas preventivas, o sus empleados o agentes, salvo dolo o temeridad.
+
+P: Según la disposición final primera del Real Decreto 1795/2008, este real decreto modificó:
++ El Real Decreto 1892/2004.
+- El Real Decreto 1616/2011.
+- La Orden de 4 de marzo de 1976.
+- El Real Decreto 270/2013.
+E: DF 1.ª: modifica el RD 1892/2004 (art. 1.3, art. 4, art. 8 y disposiciones finales). El RD 1795/2008 entró en vigor el 21-11-2008.
+
+P: Según el artículo 2 del Real Decreto 1616/2011, sobre el seguro de los propietarios de buques civiles para reclamaciones de derecho marítimo, se aplica a buques extranjeros de 300 o más toneladas de registro bruto cuando:
++ Entran en puerto español o navegan por el mar territorial.
+- Hacen escala en un puerto español durante más de 24 horas.
+- Navegan por la zona económica exclusiva española.
+- Transportan mercancías peligrosas con destino a España.
+E: Art. 2.2: cuando entren en un puerto español o, conforme al derecho internacional, naveguen por el mar territorial español. El art. 2.1 lo aplica a los buques españoles de ese arqueo.
+
+P: Según el artículo 5 del Real Decreto 1616/2011, el importe del seguro o garantía financiera será, para cada buque y por cada incidente, igual al importe máximo de la limitación de responsabilidad establecida en:
++ El LLMC en su versión de 1996.
+- El CLC 1992 y el Fondo de 1992.
+- El Convenio BUNKERS 2001.
+- El Convenio de Atenas de 2002.
+E: Art. 5.2: cubren las reclamaciones de derecho marítimo sujetas a limitación según el Convenio de 1996 (LLMC 1976 modificado por el Protocolo de 1996), por el importe máximo de la limitación.
+
+P: Según el artículo 6 del Real Decreto 1616/2011, los certificados de cobertura deben redactarse en:
++ Castellano, inglés o francés.
+- Castellano, con traducción al inglés.
+- El idioma del Estado de pabellón.
+- Inglés, con traducción al castellano.
+E: Art. 6.3: en lengua castellana, inglesa o francesa; si se usa otra, con traducción auténtica a una de ellas.
+
+P: Según el artículo 8 del Real Decreto 1616/2011, las capitanías marítimas exigen la exhibición de los certificados de cobertura a los capitanes y patrones de los buques:
++ Cuando entran en puerto español.
+- Durante las inspecciones del MOU de París.
+- Si el buque es de pabellón español.
+- Cuando solicitan el despacho de salida.
+E: Art. 8: a los buques civiles nacionales, de la UE y de otros países sujetos a inspección como Estado rector del puerto, cuando entren en puerto español, mediante el certificado o copia auténtica.
+
+P: Según el artículo 9 del Real Decreto 1616/2011, la no exhibición de los certificados o la ausencia de los seguros regulados en él se sanciona como infracción:
++ Grave.
+- Leve.
+- Muy grave.
+- Penal.
+E: Art. 9: infracción grave de las previstas en el art. 307.2.k) y 307.3.c) del TRLPEMM.
+
+P: Según el artículo 10 del Real Decreto 1616/2011, si otro Estado de la Unión Europea ha dictado orden de expulsión contra un buque por no llevar el certificado de cobertura, el Director General de la Marina Mercante:
++ Le deniega la entrada en puerto español por resolución motivada.
+- Le permite la entrada y comunica el hecho al Estado que lo expulsó.
+- Le impone una multa y le concede un plazo de quince días para cubrirse.
+- Le exige el certificado en el despacho de salida del siguiente puerto.
+E: Art. 10: mediante resolución motivada, denegará la entrada en los puertos españoles hasta que el propietario presente los certificados ante la autoridad marítima.
+
+P: Según la disposición final tercera del Real Decreto 1616/2011, este real decreto incorpora al ordenamiento español:
++ La Directiva 2009/20/CE.
+- La Directiva 2009/16/CE.
+- El Reglamento 392/2009.
+- La Directiva 2005/35/CE.
+E: DF 3.ª: incorpora la Directiva 2009/20/CE, de 23 de abril de 2009, relativa al seguro de los propietarios de los buques para las reclamaciones de derecho marítimo. Entró en vigor el 31-12-2011.

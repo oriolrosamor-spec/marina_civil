@@ -630,5 +630,18 @@
   {"titulo": "Denuncia por España del Convenio de Atenas de 1974", "boe": "BOE-A-2015-9771", "alcance": "Nota de la denuncia", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-9771"},
   {"titulo": "Reglamento (CE) 392/2009, responsabilidad de los transportistas de pasajeros por mar en caso de accidente (DOUE)", "boe": "DOUE-L-2009-80921", "alcance": "Texto publicado en 2009, con los anexos I (Convenio de Atenas de 2002) y II (directrices de la OMI)", "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-80921"},
   {"titulo": "Real Decreto 270/2013, certificado del seguro o garantía financiera de la responsabilidad civil en el transporte de pasajeros por mar", "boe": "BOE-A-2013-4826", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-4826"}
+ ],
+ "E101": [
+  {"titulo": "Protocolo de 1992 que enmienda el Convenio de responsabilidad civil (CLC) de 1969 (adhesión de España)", "boe": "BOE-A-1995-21070", "alcance": "Texto del Protocolo; en vigor para España el 6-7-1996", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1995-21070"},
+  {"titulo": "Convenio internacional sobre responsabilidad civil por daños de contaminación por hidrocarburos, 1969", "boe": "BOE-A-1976-5133", "alcance": "Texto base del CLC (arts. VII, VIII y IX vigentes con las enmiendas de 1992)", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1976-5133"},
+  {"titulo": "Enmiendas de 2000 a los límites del Protocolo de 1992 del CLC", "boe": "BOE-A-2002-19044", "alcance": "Nuevos límites (4.510.000 / 631 / 89.770.000 UC); en vigor el 1-11-2003", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-19044"},
+  {"titulo": "Convenio del Fondo internacional de indemnización de 1971", "boe": "BOE-A-1982-5772", "alcance": "Texto base del Convenio del Fondo", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1982-5772"},
+  {"titulo": "Protocolo de 1992 que enmienda el Convenio del Fondo de 1971", "boe": "BOE-A-1997-21604", "alcance": "FUND 1992; en vigor para España el 16-5-1998", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1997-21604"},
+  {"titulo": "Enmiendas de 2000 a los límites del Protocolo de 1992 del Convenio del Fondo", "boe": "BOE-A-2002-18970", "alcance": "203.000.000 y 300.740.000 UC; en vigor el 1-11-2003", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-18970"},
+  {"titulo": "Protocolo de 2003 relativo al Convenio del Fondo de 1992 (Fondo Complementario)", "boe": "BOE-A-2005-1664", "alcance": "Texto; en vigor general y para España el 3-3-2005", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2005-1664"},
+  {"titulo": "Convenio BUNKERS 2001 (contaminación por hidrocarburos para combustible)", "boe": "BOE-A-2008-2982", "alcance": "Texto; en vigor general y para España el 21-11-2008", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-2982"},
+  {"titulo": "Real Decreto 1892/2004 (certificado CLC)", "boe": "BOE-A-2004-16317", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-16317"},
+  {"titulo": "Real Decreto 1795/2008 (certificado BUNKERS)", "boe": "BOE-A-2008-18546", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18546"},
+  {"titulo": "Real Decreto 1616/2011 (seguro para reclamaciones de derecho marítimo)", "boe": "BOE-A-2011-17837", "alcance": "Texto consolidado", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-17837"}
  ]
 }
