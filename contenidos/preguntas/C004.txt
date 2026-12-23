@@ -1,6 +1,7 @@
 # C004 · La Administración General del Estado
 # Fuentes: CE (arts. 97, 98, 103 y 154), Ley 40/2015 (Título I) y Ley 50/1997 consolidadas, TRLPEMM y resumen C004.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2017 (3), 2018 (5), 2020 (2), 2021 (3), 2022 (2), 2024 (2), 2025 (4) y 2026 (2); descartadas: ninguna.
 
 P: De acuerdo con el artículo 103.1 de la Constitución Española, ¿con qué principios actúa la Administración Pública?
 + Eficacia, jerarquía, descentralización, desconcentración y coordinación
@@ -35,14 +36,14 @@ P: De acuerdo con el artículo 55.3 de la Ley 40/2015, ¿qué órganos son órga
 - Los Subsecretarios y los Secretarios generales
 - Los Directores generales y los Subdirectores generales
 - El Presidente del Gobierno y los Delegados del Gobierno
-E: Art. 55.3.a) de la Ley 40/2015.
+E: Art. 55.3.a) de la Ley 40/2015 (preguntado en 2017, 2018 y 2022).
 
 P: De acuerdo con el artículo 55.3.b) de la Ley 40/2015, ¿cuál de estos es un órgano directivo de la organización central?
 + El Subsecretario
 - El Ministro
 - El Secretario de Estado
 - El Vicepresidente del Gobierno
-E: Art. 55.3.b): son órganos directivos los Subsecretarios y Secretarios generales, los Secretarios generales técnicos y Directores generales, y los Subdirectores generales. (Pregunta muy similar en el examen de 2025.)
+E: Art. 55.3.b): son órganos directivos los Subsecretarios y Secretarios generales, los Secretarios generales técnicos y Directores generales, y los Subdirectores generales. (Pregunta muy similar en el examen de 2025.) (preguntado en 2020, 2021 y 2024).
 
 P: De acuerdo con el artículo 55.4 de la Ley 40/2015, ¿qué órganos directivos existen en la organización territorial de la AGE?
 + Los Delegados del Gobierno en las Comunidades Autónomas y los Subdelegados en las provincias
@@ -56,14 +57,14 @@ P: De acuerdo con el artículo 57.3 de la Ley 40/2015, ¿cómo se crean, modific
 - Por real decreto del Consejo de Ministros
 - Por ley ordinaria de las Cortes Generales
 - Por orden del Ministro de Hacienda
-E: Art. 57.3 de la Ley 40/2015 y art. 2.2.j) de la Ley 50/1997.
+E: Art. 57.3 de la Ley 40/2015 y art. 2.2.j) de la Ley 50/1997 (preguntado en 2018).
 
 P: De acuerdo con el artículo 59.1 de la Ley 40/2015, ¿cómo se crean las Direcciones generales y las Subdirecciones generales?
 + Por real decreto del Consejo de Ministros
 - Por real decreto del Presidente del Gobierno
 - Por orden del Ministro del Departamento
 - Por resolución del Subsecretario del Departamento
-E: Art. 59.1: real decreto del Consejo de Ministros, a iniciativa del Ministro interesado y a propuesta del Ministro competente en organización administrativa. Los órganos inferiores a Subdirección general se crean por orden ministerial, previa autorización (art. 59.2).
+E: Art. 59.1: real decreto del Consejo de Ministros, a iniciativa del Ministro interesado y a propuesta del Ministro competente en organización administrativa. Los órganos inferiores a Subdirección general se crean por orden ministerial, previa autorización (art. 59.2) (preguntado en 2017).
 
 P: De acuerdo con el artículo 61 de la Ley 40/2015, ¿quién es el superior jerárquico directo de los Secretarios de Estado?
 + El Ministro del Departamento
@@ -91,7 +92,7 @@ P: De acuerdo con el artículo 63 de la Ley 40/2015, ¿quién ostenta la represe
 - El Secretario de Estado
 - El Ministro
 - El Secretario general técnico
-E: Art. 63.1 de la Ley 40/2015.
+E: Art. 63.1 de la Ley 40/2015 (preguntado en 2026).
 
 P: De acuerdo con el artículo 63.2 de la Ley 40/2015, ¿cómo se nombra a los Subsecretarios?
 + Por real decreto del Consejo de Ministros, entre funcionarios del Subgrupo A1
@@ -140,7 +141,7 @@ P: De acuerdo con el artículo 67.1 de la Ley 40/2015, ¿qué órganos son respo
 - Los Directores generales
 - Los Secretarios generales técnicos
 - Los jefes de servicio
-E: Art. 67.1 de la Ley 40/2015.
+E: Art. 67.1 de la Ley 40/2015 (preguntado en 2020).
 
 P: De acuerdo con el artículo 55.6 de la Ley 40/2015, ¿con qué criterio se nombra a los titulares de los órganos directivos?
 + Competencia profesional y experiencia
@@ -280,7 +281,7 @@ P: De acuerdo con el artículo 72.1 de la Ley 40/2015, ¿qué órganos represent
 - Los Subdelegados del Gobierno
 - Los Directores insulares
 - Los Presidentes autonómicos
-E: Art. 72.1 de la Ley 40/2015.
+E: Art. 72.1 de la Ley 40/2015. En el mismo sentido, el art. 154 CE: un Delegado nombrado por el Gobierno dirige la Administración del Estado en el territorio de la Comunidad Autónoma (preguntado en 2026).
 
 P: ¿Qué artículo de la Constitución Española atribuye al Gobierno la dirección de la Administración civil y militar y la potestad reglamentaria?
 + El artículo 97
@@ -308,7 +309,7 @@ P: ¿En qué órgano superior del Ministerio de Transportes se integra la Direcc
 - En la Subsecretaría de Transportes y Movilidad Sostenible
 - En la Secretaría General Técnica del Ministerio
 - En la Secretaría General de Infraestructuras
-E: La DGMM depende de la Secretaría de Estado de Transportes y Movilidad Sostenible.
+E: La DGMM depende de la Secretaría de Estado de Transportes y Movilidad Sostenible (preguntado en 2024).
 
 P: De acuerdo con el Real Decreto 638/2007, ¿cuáles son los órganos periféricos de la Dirección General de la Marina Mercante?
 + Las Capitanías Marítimas
@@ -373,25 +374,60 @@ P: De acuerdo con el artículo 6.1 de la Ley 40/2015, ¿mediante qué instrument
 - Mediante circulares y resoluciones de avocación
 - Mediante encomiendas de gestión y convenios
 - Mediante delegaciones de firma y de competencia
-E: Art. 6.1 de la Ley 40/2015. Si así lo establece una disposición específica o se estima conveniente, se publican en el boletín oficial correspondiente.
+E: Art. 6.1 de la Ley 40/2015. Si así lo establece una disposición específica o se estima conveniente, se publican en el boletín oficial correspondiente (preguntado en 2017).
 
 P: De acuerdo con el artículo 3.2 de la Ley 40/2015, ¿cómo se relacionan entre sí las Administraciones Públicas y sus órganos y entidades?
 + A través de medios electrónicos
 - Preferentemente por correo certificado
 - Por el medio que elija el órgano emisor
 - Por escrito en soporte papel, como regla
-E: Art. 3.2 de la Ley 40/2015: medios electrónicos que aseguren la interoperabilidad y seguridad de los sistemas y la protección de los datos personales.
+E: Art. 3.2 de la Ley 40/2015: medios electrónicos que aseguren la interoperabilidad y seguridad de los sistemas y la protección de los datos personales (preguntado en 2018).
 
 P: De acuerdo con el artículo 4.1 de la Ley 40/2015, ¿qué principio deben aplicar las Administraciones que establezcan medidas que limiten el ejercicio de derechos o exijan requisitos para una actividad?
 + El principio de proporcionalidad
 - El principio de jerarquía normativa
 - El principio de confianza legítima
 - El principio de descentralización
-E: Art. 4.1 de la Ley 40/2015: aplicarán el principio de proporcionalidad, eligiendo la medida menos restrictiva y motivando su necesidad.
+E: Art. 4.1 de la Ley 40/2015: aplicarán el principio de proporcionalidad, eligiendo la medida menos restrictiva y motivando su necesidad (preguntado en 2020).
 
 P: En la estructura del Ministerio de Transportes y Movilidad Sostenible, ¿qué rango tiene la Secretaría General de Transporte Aéreo y Marítimo?
 + Rango de Subsecretaría
 - Rango de Secretaría de Estado
 - Rango de Dirección General
 - Rango de Subdirección General
-E: Las Secretarías Generales tienen rango de Subsecretaría. La Secretaría General de Transporte Aéreo y Marítimo depende de la Secretaría de Estado de Transportes y Movilidad Sostenible, y de ella depende la Dirección General de la Marina Mercante.
+E: Las Secretarías Generales tienen rango de Subsecretaría. La Secretaría General de Transporte Aéreo y Marítimo depende de la Secretaría de Estado de Transportes y Movilidad Sostenible, y de ella depende la Dirección General de la Marina Mercante (preguntado en 2021 y 2025).
+
+P: Según el artículo 26.1 de la Ley 40/2015, a una infracción administrativa se le aplican las disposiciones sancionadoras vigentes en el momento:
++ En que se producen los hechos constitutivos de infracción.
+- En que se acuerda la incoación del procedimiento sancionador.
+- En que se dicta y notifica la resolución sancionadora.
+- En que la resolución sancionadora pone fin a la vía administrativa.
+E: Art. 26.1 de la Ley 40/2015: serán de aplicación las disposiciones sancionadoras vigentes en el momento de producirse los hechos que constituyan infracción administrativa (preguntado en 2018).
+
+P: Una norma posterior reduce la sanción y el plazo de prescripción de una infracción ya cometida cuya sanción está pendiente de cumplimiento. Según el artículo 26.2 de la Ley 40/2015:
++ Se aplica con efecto retroactivo, porque favorece al infractor.
+- No se aplica, porque rige la norma vigente al cometerse los hechos.
+- Se aplica a la sanción, pero no al plazo de prescripción.
+- Se aplica solo si la sanción no se ha impuesto todavía.
+E: Art. 26.2 de la Ley 40/2015: las disposiciones sancionadoras producen efecto retroactivo en cuanto favorezcan al presunto infractor o al infractor, tanto en la tipificación como en la sanción y sus plazos de prescripción, incluso respecto de las sanciones pendientes de cumplimiento (preguntado en 2025).
+
+P: Según el capítulo III del título preliminar de la Ley 40/2015 (arts. 25 a 31), ¿cuál de los siguientes NO es un principio de la potestad sancionadora?
++ Oportunidad.
+- Tipicidad.
+- Prescripción.
+- Concurrencia de sanciones.
+E: Arts. 25 a 31 de la Ley 40/2015: legalidad, irretroactividad, tipicidad, responsabilidad, proporcionalidad, prescripción y concurrencia de sanciones (preguntado en 2025).
+
+P: Según el artículo 34.4 de la Ley 40/2015, la indemnización por responsabilidad patrimonial puede sustituirse por una compensación en especie o abonarse mediante pagos periódicos cuando:
++ Sea más adecuado para la reparación, convenga al interés público y lo acepte el interesado.
+- Lo acuerde la Administración, aunque el interesado se oponga, por razones presupuestarias.
+- La cuantía supere el límite fijado por la Ley de Presupuestos Generales del Estado.
+- El daño derive de una norma con rango de ley declarada inconstitucional.
+E: Art. 34.4 de la Ley 40/2015: la indemnización podrá sustituirse por una compensación en especie o ser abonada mediante pagos periódicos, cuando resulte más adecuado para lograr la reparación debida y convenga al interés público, siempre que exista acuerdo con el interesado (preguntado en 2021).
+
+P: Según la Ley 40/2015, en un departamento ministerial el Subsecretario ejerce la potestad disciplinaria por faltas graves o muy graves, salvo la sanción de separación del servicio, que impone:
++ El Ministro.
+- El Consejo de Ministros.
+- El Secretario de Estado.
+- El Secretario General Técnico.
+E: Art. 63.1.ñ) de la Ley 40/2015 (Subsecretarios: potestad disciplinaria por faltas graves o muy graves, salvo la separación del servicio) y art. 61.s) (Ministros: imponer la sanción de separación del servicio por faltas muy graves) (preguntado en 2022).

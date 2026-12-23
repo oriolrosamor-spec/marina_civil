@@ -1,6 +1,7 @@
 # C001 · Constitución Española de 1978 (test general)
 # Estilo examen: el enunciado cita el artículo; opciones de longitud parecida y distractores tomados de la propia CE.
 # Fuente: Constitución Española (texto consolidado, BOE-A-1978-31229), con las reformas de 1992, 2011, 2024 y 2026.
+# Oficiales: cubiertas 2017 (2), 2018 (2), 2020 (6), 2021 (4), 2022 (2), 2024, 2025 (5) y 2026 (3); descartadas: ninguna.
 
 P: Según la Constitución Española de 1978, ¿en qué fecha la aprobaron las Cortes Generales?
 + El 31 de octubre de 1978
@@ -35,14 +36,14 @@ P: Según el artículo 1.1 de la Constitución, ¿cuáles son los valores superi
 - La libertad, la justicia, la igualdad y la solidaridad territorial
 - La libertad, la seguridad jurídica, la igualdad y el pluralismo político
 - La dignidad, la justicia, la igualdad y el pluralismo político
-E: Art. 1.1 CE.
+E: Art. 1.1 CE (preguntado en 2022).
 
 P: Según el artículo 1, apartados 2 y 3, de la Constitución, ¿dónde reside la soberanía nacional y cuál es la forma política del Estado?
 + En el pueblo español; Monarquía parlamentaria
 - En las Cortes Generales; Monarquía parlamentaria
 - En el pueblo español; Monarquía constitucional
 - En la Nación española; Monarquía constitucional
-E: Art. 1.2 CE: la soberanía nacional reside en el pueblo español; art. 1.3: la forma política es la Monarquía parlamentaria.
+E: Art. 1.2 CE: la soberanía nacional reside en el pueblo español; art. 1.3: la forma política es la Monarquía parlamentaria (preguntado en 2025).
 
 P: Según el artículo 2 de la Constitución, ¿en qué se fundamenta esta?
 + En la indisoluble unidad de la Nación española, patria común e indivisible
@@ -112,7 +113,7 @@ P: Según el artículo 168 de la Constitución, ¿qué partes exigen el procedim
 - Título Preliminar, Sección 2.ª del Capítulo II del Título I y Título VIII
 - Título Preliminar, Capítulo III del Título I y Título X
 - Sección 1.ª del Capítulo II del Título I, Título III y Título IX
-E: Art. 168.1 CE: revisión total o parcial que afecte al Título Preliminar, a la Sección 1.ª del Capítulo II del Título I o al Título II.
+E: Art. 168.1 CE: revisión total o parcial que afecte al Título Preliminar, a la Sección 1.ª del Capítulo II del Título I o al Título II. Aprobada la reforma por las Cortes, se somete a referéndum para su ratificación (art. 168.3), así que la revisión del Título II (la Corona) exige referéndum (preguntado en 2021).
 
 P: Según el artículo 169 de la Constitución, ¿cuándo no puede iniciarse una reforma constitucional?
 + En tiempo de guerra o de vigencia de los estados de alarma, excepción o sitio
@@ -168,7 +169,7 @@ P: Según el artículo 16 de la Constitución, señale la afirmación correcta:
 - La religión católica tendrá carácter oficial y se mantendrá cooperación con las demás confesiones
 - Ninguna confesión tendrá carácter estatal y los poderes públicos no cooperarán con ninguna de ellas
 - Solo podrá obligarse a declarar sobre las creencias en el acceso a la función pública docente
-E: Art. 16.2 y 16.3 CE; los poderes públicos mantendrán relaciones de cooperación con la Iglesia Católica y las demás confesiones.
+E: Art. 16.2 y 16.3 CE; los poderes públicos mantendrán relaciones de cooperación con la Iglesia Católica y las demás confesiones (preguntado en 2021).
 
 P: Según el artículo 17.2 de la Constitución, ¿cuál es el plazo máximo de la detención preventiva?
 + 72 horas
@@ -336,7 +337,7 @@ P: Según el artículo 54 de la Constitución, el Defensor del Pueblo es:
 - Alto comisionado del Gobierno, nombrado por el Rey
 - Órgano del Consejo General del Poder Judicial
 - Comisionado del Congreso, elegido por sufragio universal
-E: Art. 54 CE: defiende los derechos del Título I, puede supervisar la Administración y se regula por ley orgánica.
+E: Art. 54 CE: defiende los derechos del Título I, puede supervisar la Administración y se regula por ley orgánica (preguntado en 2026).
 
 P: Según el artículo 55.1 de la Constitución, ¿en qué estados pueden suspenderse con carácter general determinados derechos?
 + En los estados de excepción y de sitio
@@ -385,7 +386,7 @@ P: Según el artículo 64 de la Constitución, ¿quién refrenda la propuesta y 
 - El Presidente del Senado
 - El Ministro de Justicia
 - El Presidente saliente
-E: Art. 64.1 CE. De los actos del Rey responden las personas que los refrendan (art. 64.2), pues el Rey es inviolable (art. 56.3).
+E: Art. 64.1 CE. De los actos del Rey responden las personas que los refrendan (art. 64.2), pues el Rey es inviolable (art. 56.3) (preguntado en 2024).
 
 P: Según el artículo 66 de la Constitución, ¿qué funciones corresponden a las Cortes Generales?
 + Potestad legislativa, aprobación de los Presupuestos y control del Gobierno
@@ -427,7 +428,7 @@ P: Según el artículo 69 de la Constitución, ¿cuántos Senadores se eligen en
 - Cuatro por provincia y uno en Ceuta y uno en Melilla
 - Tres por provincia y dos en Ceuta y dos en Melilla
 - Cinco por provincia y dos en Ceuta y dos en Melilla
-E: Art. 69.2 y 69.4 CE. Las comunidades autónomas designan además uno más otro por cada millón de habitantes (69.5).
+E: Art. 69.2 y 69.4 CE. Las comunidades autónomas designan además uno más otro por cada millón de habitantes (69.5) (preguntado en 2025).
 
 P: Según el artículo 71.3 de la Constitución, ¿qué órgano es competente en las causas contra Diputados y Senadores?
 + La Sala de lo Penal del Tribunal Supremo
@@ -455,7 +456,7 @@ P: Según el artículo 82.2 de la Constitución, ¿qué ley se utiliza para dele
 - Una ley de bases
 - Una ley orgánica
 - Una ley marco
-E: Art. 82.2 CE: ley de bases para textos articulados y ley ordinaria para refundir textos (como el RDLeg 2/2011).
+E: Art. 82.2 CE: ley de bases para textos articulados y ley ordinaria para refundir textos (como el RDLeg 2/2011) (preguntado en 2025).
 
 P: Según el artículo 86.2 de la Constitución, ¿en qué plazo debe el Congreso convalidar o derogar un decreto-ley?
 + En los treinta días siguientes a su promulgación
@@ -476,7 +477,7 @@ P: Según los artículos 90 y 91 de la Constitución, ¿de qué plazos disponen 
 - Senado, un mes; Rey, quince días
 - Senado, dos meses; Rey, treinta días
 - Senado, tres meses; Rey, diez días
-E: Art. 90.2 CE (veinte días naturales en los proyectos urgentes) y art. 91 CE.
+E: Art. 90.2 CE (veinte días naturales en los proyectos urgentes) y art. 91 CE (preguntado en 2020).
 
 P: Según el artículo 92.2 de la Constitución, ¿quién convoca el referéndum consultivo?
 + El Rey, a propuesta del Presidente del Gobierno, previa autorización del Congreso
@@ -518,7 +519,7 @@ P: Según el artículo 99.5 de la Constitución, ¿qué ocurre si en dos meses d
 - El Rey disuelve solo el Congreso y convoca elecciones con el refrendo del Presidente del Gobierno
 - El Rey nombra Presidente al candidato que haya obtenido más votos en la última votación
 - El Gobierno en funciones continúa hasta el final de la legislatura sin necesidad de investidura
-E: Art. 99.5 CE.
+E: Art. 99.5 CE (preguntado en 2021).
 
 P: Según los artículos 100 y 101 de la Constitución, ¿quién nombra a los Ministros y cuándo cesa el Gobierno?
 + El Rey a propuesta del Presidente; cesa tras elecciones, pérdida de confianza, dimisión o muerte del Presidente
@@ -553,7 +554,7 @@ P: Según el artículo 112 de la Constitución, ¿qué mayoría se requiere para
 - Mayoría absoluta de los Diputados
 - Mayoría de tres quintos del Congreso
 - Mayoría simple de ambas Cámaras
-E: Art. 112 CE.
+E: Art. 112 CE (preguntado en 2026).
 
 P: Según el artículo 113 de la Constitución, la moción de censura:
 + La propone al menos la décima parte de los Diputados, incluye un candidato y exige mayoría absoluta
@@ -574,7 +575,7 @@ P: Según el artículo 116 de la Constitución, ¿cómo se declara el estado de 
 - Por decreto del Gobierno, por un máximo de treinta días, previa autorización del Congreso
 - Por el Congreso por mayoría absoluta, a propuesta exclusiva del Gobierno, sin plazo máximo
 - Por decreto del Gobierno, por un máximo de quince días, previa autorización del Senado
-E: Art. 116.2 CE; la prórroga requiere autorización del Congreso.
+E: Art. 116.2 CE; la prórroga requiere autorización del Congreso (preguntado en 2020).
 
 P: Según el artículo 116 de la Constitución, ¿cómo se declara el estado de excepción?
 + Por decreto del Gobierno, previa autorización del Congreso, por un máximo de 30 días prorrogables por otros 30
@@ -637,7 +638,7 @@ P: Según el artículo 123 de la Constitución, ¿quién propone el nombramiento
 - El Gobierno, oído el Consejo de Estado
 - El Pleno del Tribunal Supremo
 - El Congreso por mayoría de tres quintos
-E: Art. 123.2 CE: lo nombra el Rey a propuesta del CGPJ. El TS es el órgano superior en todos los órdenes, salvo en garantías constitucionales (123.1).
+E: Art. 123.2 CE: lo nombra el Rey a propuesta del CGPJ. El TS es el órgano superior en todos los órdenes, salvo en garantías constitucionales (123.1) (preguntado en 2020 y 2026).
 
 P: Según el artículo 124.2 de la Constitución, el Ministerio Fiscal actúa con arreglo a los principios de:
 + Unidad de actuación y dependencia jerárquica, con sujeción a la legalidad e imparcialidad
@@ -758,25 +759,67 @@ P: De acuerdo con el artículo 59.4 de la Constitución, si no hubiere ninguna p
 - El Gobierno, y se compondrá de una sola persona de nacionalidad española
 - El Congreso de los Diputados, y se compondrá de una o de tres personas
 - El Tribunal Constitucional, a propuesta del Presidente del Gobierno
-E: Art. 59.4 CE.
+E: Art. 59.4 CE (preguntado en 2017).
 
 P: De acuerdo con los artículos 166 y 87.1 y 2 de la Constitución, ¿cuál de los siguientes NO tiene iniciativa de reforma constitucional?
 + Los ciudadanos, mediante la iniciativa legislativa popular
 - Las Asambleas legislativas de las Comunidades Autónomas
 - El Senado, en los términos previstos en su Reglamento
 - El Gobierno, mediante acuerdo del Consejo de Ministros
-E: Art. 166 CE: la iniciativa de reforma se ejerce en los términos del art. 87.1 y 2 (Gobierno, Congreso, Senado y Asambleas de las CCAA). La iniciativa popular del art. 87.3 queda excluida.
+E: Art. 166 CE: la iniciativa de reforma se ejerce en los términos del art. 87.1 y 2 (Gobierno, Congreso, Senado y Asambleas de las CCAA). La iniciativa popular del art. 87.3 queda excluida (preguntado en 2017).
 
 P: De acuerdo con el artículo 62.d) de la Constitución, ¿a quién corresponde proponer el candidato a Presidente del Gobierno?
 + Al Rey, en los términos previstos en la Constitución
 - Al Presidente del Congreso, tras consultar a los grupos
 - Al Congreso de los Diputados, por mayoría absoluta
 - Al Consejo de Ministros saliente, en funciones
-E: Art. 62.d) CE: corresponde al Rey proponer el candidato a Presidente del Gobierno y, en su caso, nombrarlo, así como poner fin a sus funciones. La propuesta la refrenda el Presidente del Congreso (art. 64.1).
+E: Art. 62.d) CE: corresponde al Rey proponer el candidato a Presidente del Gobierno y, en su caso, nombrarlo, así como poner fin a sus funciones. La propuesta la refrenda el Presidente del Congreso (art. 64.1) (preguntado en 2020).
 
 P: De acuerdo con el artículo 62 de la Constitución, ¿cuál de estas funciones NO corresponde al Rey?
 + Disolver las Cortes Generales cuando lo estime necesario
 - Expedir los decretos acordados en el Consejo de Ministros
 - Ejercer el derecho de gracia con arreglo a la ley
 - Ostentar el mando supremo de las Fuerzas Armadas
-E: Art. 62.b) CE: el Rey convoca y disuelve las Cortes y convoca elecciones "en los términos previstos en la Constitución", no a su libre criterio.
+E: Art. 62.b) CE: el Rey convoca y disuelve las Cortes y convoca elecciones "en los términos previstos en la Constitución", no a su libre criterio (preguntado en 2022).
+
+P: Según el artículo 15 de la Constitución, la pena de muerte:
++ Queda abolida, salvo lo que dispongan las leyes penales militares para tiempos de guerra.
+- Queda abolida, salvo para los delitos de terrorismo declarados por ley orgánica.
+- Puede restablecerse durante el estado de sitio, por acuerdo del Congreso.
+- Queda abolida, salvo lo que dispongan los tratados internacionales ratificados.
+E: Art. 15 CE: todos tienen derecho a la vida y a la integridad física y moral; queda abolida la pena de muerte, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra. Es un derecho fundamental de la Sección 1.ª del Capítulo II (preguntado en 2018).
+
+P: Según el artículo 63.1 de la Constitución, los representantes diplomáticos extranjeros en España están acreditados:
++ Ante el Rey.
+- Ante el Presidente del Gobierno.
+- Ante el Ministro de Asuntos Exteriores.
+- Ante las Cortes Generales.
+E: Art. 63.1 CE: el Rey acredita a los embajadores y otros representantes diplomáticos, y los representantes extranjeros en España están acreditados ante él (preguntado en 2018).
+
+P: Según el artículo 6 de la Constitución, los partidos políticos son:
++ Instrumento fundamental para la participación política.
+- Órganos constitucionales integrados en las Cortes Generales.
+- Corporaciones de derecho público tuteladas por el Gobierno.
+- Instrumento de defensa de los intereses económicos y sociales.
+E: Art. 6 CE: los partidos expresan el pluralismo político, concurren a la formación y manifestación de la voluntad popular y son instrumento fundamental para la participación política. La defensa de intereses económicos y sociales corresponde a sindicatos y asociaciones empresariales (art. 7) (preguntado en 2020).
+
+P: Según el artículo 81.1 de la Constitución, ¿cuál de las siguientes materias se regula por ley orgánica?
++ La aprobación de los Estatutos de Autonomía.
+- La aprobación de los Presupuestos Generales del Estado.
+- La delegación legislativa en el Gobierno por ley de bases.
+- La convalidación de los decretos-leyes por el Congreso.
+E: Art. 81.1 CE: son leyes orgánicas las relativas al desarrollo de los derechos fundamentales y libertades públicas, las que aprueben los Estatutos de Autonomía, el régimen electoral general y las demás previstas en la Constitución (preguntado en 2020).
+
+P: Según el artículo 149.1.20.ª de la Constitución, ¿cuál de las siguientes materias es competencia exclusiva del Estado?
++ La iluminación de costas y las señales marítimas.
+- Los puertos de refugio y los puertos deportivos.
+- La pesca en aguas interiores y el marisqueo.
+- Los puertos y aeropuertos sin actividad comercial.
+E: Art. 149.1.20.ª CE: marina mercante y abanderamiento de buques; iluminación de costas y señales marítimas; puertos y aeropuertos de interés general. Los puertos de refugio, deportivos y sin actividad comercial, y la pesca en aguas interiores y el marisqueo, pueden asumirlos las Comunidades Autónomas (art. 148.1) (preguntado en 2021).
+
+P: Según el artículo 55 de la Ley Orgánica 6/1985, del Poder Judicial, la Sala Quinta del Tribunal Supremo es la:
++ De lo Militar.
+- De lo Social.
+- De lo Penal.
+- De lo Contencioso-Administrativo.
+E: Art. 55 LOPJ: el Tribunal Supremo se integra por cinco Salas: Primera, de lo Civil; Segunda, de lo Penal; Tercera, de lo Contencioso-Administrativo; Cuarta, de lo Social; y Quinta, de lo Militar (preguntado en 2025).

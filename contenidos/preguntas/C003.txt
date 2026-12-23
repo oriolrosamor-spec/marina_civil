@@ -1,6 +1,7 @@
 # C003 · Comunidades Autónomas y Administración Local
 # Estilo examen: el enunciado cita la norma; opciones de longitud parecida y distractores tomados de la propia norma.
 # Fuentes: CE (Títulos VIII y IX, BOE-A-1978-31229), Ley 7/1985 de Bases del Régimen Local (consolidada) y resumen C003.
+# Oficiales: cubiertas 2017, 2018, 2020, 2022, 2024, 2025 (2) y 2026; descartadas: ninguna.
 
 P: ¿Qué artículo de la Constitución Española reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones?
 + El artículo 2
@@ -14,7 +15,7 @@ P: De acuerdo con el artículo 137 de la Constitución Española, ¿cómo se org
 - En municipios, comarcas y las Comunidades Autónomas que se constituyan
 - En municipios, provincias, comarcas y Comunidades Autónomas
 - En nacionalidades, regiones, provincias y municipios
-E: Art. 137 CE. Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses.
+E: Art. 137 CE. Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses (preguntado en 2017).
 
 P: ¿Cuántas Comunidades Autónomas hay en España, además de las Ciudades Autónomas de Ceuta y Melilla?
 + Diecisiete
@@ -49,7 +50,7 @@ P: De acuerdo con el artículo 147.1 de la Constitución Española, los Estatuto
 - La norma constitucional propia de cada Comunidad Autónoma
 - El reglamento orgánico de las instituciones autonómicas
 - El convenio de traspasos entre el Estado y cada Comunidad
-E: Art. 147.1 CE: el Estado los reconoce y ampara como parte integrante de su ordenamiento jurídico.
+E: Art. 147.1 CE: el Estado los reconoce y ampara como parte integrante de su ordenamiento jurídico (preguntado en 2020).
 
 P: De acuerdo con el artículo 81.1 de la Constitución Española, ¿qué rango tiene la norma que aprueba un Estatuto de Autonomía?
 + Ley orgánica
@@ -119,7 +120,7 @@ P: De acuerdo con el artículo 148.1.6.ª de la Constitución Española, ¿qué 
 - Los de refugio y los pesqueros, y en general los que no sean de interés general
 - Los deportivos y comerciales, y en general todos los situados en su litoral
 - Los de refugio y los comerciales, y en general los que no sean de titularidad estatal
-E: Art. 148.1.6.ª CE. Los puertos de interés general son competencia exclusiva del Estado (art. 149.1.20.ª).
+E: Art. 148.1.6.ª CE. Los puertos de interés general son competencia exclusiva del Estado (art. 149.1.20.ª) (preguntado en 2018 y 2024).
 
 P: De acuerdo con el artículo 148.1.11.ª de la Constitución Española, ¿qué competencia pesquera podían asumir las Comunidades Autónomas?
 + La pesca en aguas interiores, el marisqueo y la acuicultura
@@ -147,7 +148,7 @@ P: De acuerdo con el artículo 149.3 de la Constitución Española, en caso de c
 - Las de las Comunidades, en lo no atribuido a la competencia exclusiva del Estado
 - Las del Estado, sobre cualquier materia y con independencia de su rango
 - La posterior en el tiempo, sea estatal o autonómica
-E: Es la cláusula de prevalencia del art. 149.3 CE.
+E: Es la cláusula de prevalencia del art. 149.3 CE. El mismo art. 149.3 dispone que las materias no atribuidas expresamente al Estado por la Constitución podrán corresponder a las Comunidades Autónomas en virtud de sus Estatutos (preguntado en 2022).
 
 P: De acuerdo con el artículo 149.3 de la Constitución Española, ¿qué carácter tiene el Derecho estatal respecto del autonómico?
 + Es en todo caso supletorio
@@ -415,4 +416,4 @@ P: De acuerdo con el artículo 11.2 de la Ley 7/1985, Reguladora de las Bases de
 - El territorio, el Ayuntamiento y el Alcalde
 - La población, el Pleno y la Junta de Gobierno
 - El término municipal, el padrón y la hacienda
-E: Art. 11.2 LBRL.
+E: Art. 11.2 LBRL (preguntado en 2026).

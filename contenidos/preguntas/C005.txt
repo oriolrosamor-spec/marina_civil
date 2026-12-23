@@ -1,13 +1,14 @@
 # C005 · Las fuentes del Derecho administrativo
 # Fuentes: CE, Código Civil (Título Preliminar), Ley 50/1997 (Título V), Ley 39/2015 (Título VI), TFUE y resumen C005.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2017, 2018 (2), 2022 (3), 2024 y 2026; descartadas: ninguna.
 
 P: De acuerdo con el artículo 1.1 del Código Civil, ¿cuáles son las fuentes del ordenamiento jurídico español?
 + La ley, la costumbre y los principios generales del Derecho
 - La ley, la costumbre y la jurisprudencia del Tribunal Supremo
 - La Constitución, la ley, el reglamento y los tratados
 - La ley, la jurisprudencia y la doctrina de los autores
-E: Art. 1.1 CC. La jurisprudencia complementa el ordenamiento (art. 1.6), pero no figura entre las fuentes.
+E: Art. 1.1 CC. La jurisprudencia complementa el ordenamiento (art. 1.6), pero no figura entre las fuentes (preguntado en 2022).
 
 P: De acuerdo con el artículo 1.2 del Código Civil, ¿qué ocurre con las disposiciones que contradicen otra de rango superior?
 + Carecen de validez
@@ -91,7 +92,7 @@ P: De acuerdo con el artículo 86.1 de la Constitución Española, ¿en qué pre
 - Cuando las Cortes Generales estén disueltas
 - Por delegación de las Cortes en una ley de bases
 - Previo dictamen favorable del Consejo de Estado
-E: Art. 86.1 CE.
+E: Art. 86.1 CE (preguntado en 2017).
 
 P: De acuerdo con el artículo 86.1 de la Constitución Española, ¿qué materia NO puede regular un decreto-ley?
 + Los derechos, deberes y libertades del Título I
@@ -112,7 +113,7 @@ P: De acuerdo con el artículo 85 de la Constitución Española, ¿cómo se deno
 - Decretos-leyes
 - Reales decretos ejecutivos
 - Órdenes ministeriales
-E: Art. 85 CE.
+E: Art. 85 CE (preguntado en 2024).
 
 P: De acuerdo con el artículo 82.2 de la Constitución Española, ¿mediante qué norma se delega la elaboración de textos articulados?
 + Mediante una ley de bases
@@ -175,7 +176,7 @@ P: De acuerdo con el artículo 24.2 de la Ley 50/1997, ¿qué orden jerárquico 
 - Órdenes ministeriales primero; reales decretos después
 - Todos tienen el mismo rango y rige la norma posterior
 - Resoluciones de Secretarios de Estado; luego reales decretos
-E: Art. 24.2 de la Ley 50/1997: primero los reales decretos del Presidente del Gobierno o del Consejo de Ministros; después, las órdenes ministeriales.
+E: Art. 24.2 de la Ley 50/1997: primero los reales decretos del Presidente del Gobierno o del Consejo de Ministros; después, las órdenes ministeriales (preguntado en 2022).
 
 P: De acuerdo con el artículo 24.1 de la Ley 50/1997, ¿qué forma revisten los acuerdos de las Comisiones Delegadas del Gobierno?
 + Orden del Ministro competente
@@ -210,7 +211,7 @@ P: De acuerdo con el artículo 129.1 de la Ley 39/2015, ¿cuál de estos NO es u
 - El principio de necesidad
 - El principio de proporcionalidad
 - El principio de eficiencia
-E: Art. 129.1: necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.
+E: Art. 129.1: necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia (preguntado en 2018).
 
 P: De acuerdo con el artículo 132 de la Ley 39/2015, ¿qué deben publicar anualmente las Administraciones Públicas?
 + Un Plan Anual Normativo para el año siguiente
@@ -266,7 +267,7 @@ P: ¿Qué artículo de la Constitución Española exige ley orgánica para autor
 - El artículo 94.1
 - El artículo 95
 - El artículo 96
-E: Art. 93 CE. Por esta vía se produjo la adhesión de España a las Comunidades Europeas.
+E: Art. 93 CE. Por esta vía se produjo la adhesión de España a las Comunidades Europeas (preguntado en 2026).
 
 P: De acuerdo con el artículo 94.1 de la Constitución Española, ¿qué tratados requieren autorización previa de las Cortes?
 + Los de carácter político o militar
@@ -287,7 +288,7 @@ P: De acuerdo con el artículo 96.1 de la Constitución Española, ¿cómo puede
 - Mediante una ley posterior aprobada por las Cortes Generales
 - Mediante real decreto del Gobierno, oído el Consejo de Estado
 - Mediante sentencia firme de la Sala Tercera del Tribunal Supremo
-E: Art. 96.1 CE.
+E: Art. 96.1 CE (preguntado en 2018).
 
 P: ¿Cuál de estas normas se integra en el Derecho español por la vía del artículo 96 de la Constitución Española?
 + El Convenio SOLAS
@@ -400,3 +401,10 @@ P: ¿Qué ley regula en su Título VI la iniciativa legislativa y la potestad pa
 - La Ley 50/1997, de 27 de noviembre
 - La Ley 29/1998, de 13 de julio
 E: Título VI de la Ley 39/2015 (arts. 127 a 133). La Ley 50/1997 regula en su Título V la iniciativa legislativa y la potestad reglamentaria del Gobierno.
+
+P: Según el artículo 288 del Tratado de Funcionamiento de la Unión Europea, ¿qué acto obliga al Estado miembro destinatario en cuanto al resultado que debe conseguirse, dejando a las autoridades nacionales la elección de la forma y de los medios?
++ La directiva.
+- El reglamento.
+- El dictamen.
+- La recomendación.
+E: Art. 288 TFUE: la directiva obliga en cuanto al resultado y deja a los Estados la elección de la forma y los medios; el reglamento es obligatorio en todos sus elementos y directamente aplicable (preguntado en 2022).

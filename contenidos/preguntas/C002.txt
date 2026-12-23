@@ -1,20 +1,21 @@
 # C002 · La Unión Europea: tratados, instituciones, competencias y transportes
 # Estilo examen: el enunciado cita la norma; opciones de longitud parecida y distractores tomados de los propios Tratados.
 # Fuentes: TUE y TFUE consolidados, Breve guía de la UE (Comisión Europea, 2026) y resumen C002.
+# Oficiales: cubiertas 2018, 2020, 2021 (2), 2024 (2), 2025 (2) y 2026; descartadas: ninguna.
 
 P: De acuerdo con el artículo 13 del Tratado de la Unión Europea, ¿cuántas instituciones tiene la Unión?
 + Siete
 - Cinco
 - Seis
 - Nueve
-E: Art. 13.1 TUE: Parlamento Europeo, Consejo Europeo, Consejo, Comisión Europea, Tribunal de Justicia de la UE, Banco Central Europeo y Tribunal de Cuentas.
+E: Art. 13.1 TUE: Parlamento Europeo, Consejo Europeo, Consejo, Comisión Europea, Tribunal de Justicia de la UE, Banco Central Europeo y Tribunal de Cuentas (preguntado en 2021).
 
 P: De acuerdo con el artículo 13 del Tratado de la Unión Europea, ¿cuál de los siguientes NO es una institución de la Unión?
 + El Comité de las Regiones
 - El Tribunal de Cuentas
 - El Banco Central Europeo
 - El Consejo Europeo
-E: El Comité Económico y Social y el Comité de las Regiones son órganos consultivos (art. 13.4 TUE), no instituciones.
+E: El Comité Económico y Social y el Comité de las Regiones son órganos consultivos (art. 13.4 TUE), no instituciones (preguntado en 2020).
 
 P: ¿En qué fecha entró en vigor el Tratado de Lisboa?
 + El 1 de diciembre de 2009
@@ -154,7 +155,7 @@ P: De acuerdo con el artículo 4 del Tratado de Funcionamiento de la Unión Euro
 - Exclusiva de la Unión
 - De apoyo, coordinación o complemento
 - Exclusiva de los Estados miembros
-E: Art. 4.2.g) TFUE.
+E: Art. 4.2.g) TFUE (preguntado en 2024 y 2026).
 
 P: De acuerdo con el artículo 4 del Tratado de Funcionamiento de la Unión Europea, ¿qué tipo de competencia tiene la Unión sobre las redes transeuropeas?
 + Compartida
@@ -189,7 +190,7 @@ P: De acuerdo con el artículo 14.3 del Tratado de la Unión Europea, ¿cuál es
 - Cuatro años
 - Seis años, renovables
 - Dos años y medio
-E: Art. 14.3 TUE: sufragio universal directo, libre y secreto. Las próximas elecciones serán en 2029.
+E: Art. 14.3 TUE: sufragio universal directo, libre y secreto. Las próximas elecciones serán en 2029 (preguntado en 2021).
 
 P: ¿Cómo se agrupan los diputados en el Parlamento Europeo?
 + Por grupos políticos
@@ -470,3 +471,17 @@ P: Según la Breve guía de la UE, ¿qué recurso propio de la Unión se introdu
 - Una contribución basada en la base imponible del impuesto de sociedades
 - Una contribución basada en los impuestos sobre servicios digitales
 E: Se suma a los derechos de aduana, al recurso IVA y a las contribuciones basadas en la renta nacional bruta.
+
+P: Según el artículo 288 del Tratado de Funcionamiento de la Unión Europea, ¿qué acto jurídico tiene alcance general, es obligatorio en todos sus elementos y es directamente aplicable en cada Estado miembro?
++ El reglamento.
+- La directiva.
+- La decisión.
+- La recomendación.
+E: Art. 288 TFUE: el reglamento tiene alcance general, es obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro (preguntado en 2018).
+
+P: La versión consolidada del Tratado de la Unión Europea publicada en el DOUE C 202, de 7 de junio de 2016, incorpora las modificaciones del Acta de adhesión de:
++ La República de Croacia.
+- Rumanía.
+- La República de Bulgaria.
+- La República de Eslovenia.
+E: La nota de la versión consolidada de 2016 indica que también figuran las modificaciones añadidas por el Acta de adhesión de la República de Croacia, el Estado que se incorporó en último lugar a la Unión (preguntado en 2024).

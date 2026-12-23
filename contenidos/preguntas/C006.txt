@@ -1,6 +1,7 @@
 # C006 · El acto administrativo
 # Fuentes: Ley 39/2015 consolidada (arts. 34-46 y 97-105), Ley 40/2015 y resumen C006.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
+# Oficiales: cubiertas 2017, 2018, 2020, 2022, 2024, 2025 (2) y 2026 (2); descartadas: ninguna.
 
 P: ¿Qué artículo de la Ley 39/2015, del Procedimiento Administrativo Común, regula la producción y el contenido de los actos?
 + El artículo 34
@@ -42,7 +43,7 @@ P: De acuerdo con el artículo 35.1 de la Ley 39/2015, ¿qué deben contener los
 - Un informe jurídico completo de la Abogacía del Estado
 - La transcripción íntegra de todas las normas aplicables
 - El dictamen previo del Consejo de Estado o equivalente
-E: Art. 35.1 de la Ley 39/2015.
+E: Art. 35.1 de la Ley 39/2015 (preguntado en 2025).
 
 P: De acuerdo con el artículo 35.1.c) de la Ley 39/2015, ¿deben motivarse los actos que se separen del criterio seguido en actuaciones precedentes?
 + Sí, siempre
@@ -245,7 +246,7 @@ P: De acuerdo con el artículo 98.1.b) de la Ley 39/2015, ¿qué supuesto impide
 - Que el acto sea desfavorable para su destinatario
 - Que el interesado anuncie que va a recurrirlo
 - Que el acto no se haya publicado en el BOE
-E: Art. 98.1.b), incluido el potestativo de reposición. Tampoco hay ejecutividad si se suspende el acto, si una disposición lo establece o si se necesita aprobación superior.
+E: Art. 98.1.b), incluido el potestativo de reposición. Tampoco hay ejecutividad si se suspende el acto, si una disposición lo establece o si se necesita aprobación superior (preguntado en 2022).
 
 P: De acuerdo con el artículo 100.1 de la Ley 39/2015, ¿qué principio debe respetarse siempre en la ejecución forzosa?
 + El principio de proporcionalidad
@@ -322,7 +323,7 @@ P: De acuerdo con el artículo 104.1 de la Ley 39/2015, ¿qué obligaciones pued
 - Cualquier obligación de pago de una cantidad líquida y exigible
 - Las obligaciones de hacer que no tengan carácter personalísimo
 - Cualquier obligación, siempre que el obligado oponga resistencia
-E: Art. 104.1 de la Ley 39/2015, con respeto a la dignidad y a los derechos constitucionales.
+E: Art. 104.1 de la Ley 39/2015, con respeto a la dignidad y a los derechos constitucionales (preguntado en 2018).
 
 P: De acuerdo con el artículo 104.2 de la Ley 39/2015, ¿qué ocurre si no se cumple una prestación personalísima de hacer?
 + El obligado debe resarcir los daños y perjuicios
@@ -401,4 +402,32 @@ P: De acuerdo con el artículo 52.3 de la Ley 39/2015, ¿cómo se convalida un a
 - Mediante su revisión de oficio con dictamen del Consejo de Estado
 - Mediante la declaración de lesividad para el interés público
 - Mediante la conversión del acto en otro distinto que sea válido
-E: Art. 52.3 de la Ley 39/2015.
+E: Art. 52.3 de la Ley 39/2015 (preguntado en 2026).
+
+P: Según el artículo 47.1.b) de la Ley 39/2015, un acto dictado por un órgano manifiestamente incompetente por razón del territorio es:
++ Nulo de pleno derecho.
+- Anulable, salvo que se convalide por el órgano competente.
+- Válido, aunque ineficaz hasta su ratificación.
+- Una irregularidad no invalidante.
+E: Art. 47.1.b) de la Ley 39/2015: son nulos de pleno derecho los actos dictados por órgano manifiestamente incompetente por razón de la materia o del territorio. La incompetencia no manifiesta (por ejemplo, jerárquica) solo da lugar a anulabilidad y puede convalidarse (art. 52.3) (preguntado en 2026).
+
+P: Según los artículos 47 y 48 de la Ley 39/2015, ¿cuál de los siguientes vicios NO es causa de nulidad de pleno derecho, sino de anulabilidad?
++ La desviación de poder.
+- Tener un contenido imposible.
+- Ser constitutivo de infracción penal.
+- Lesionar derechos susceptibles de amparo constitucional.
+E: Art. 47.1 de la Ley 39/2015: son nulos los actos que lesionen derechos y libertades susceptibles de amparo, los que tengan un contenido imposible y los constitutivos de infracción penal, entre otros. La desviación de poder es causa de anulabilidad (art. 48.1) (preguntado en 2017 y 2025).
+
+P: Según el artículo 50 de la Ley 39/2015, un acto nulo o anulable que contenga los elementos constitutivos de otro acto distinto:
++ Producirá los efectos de este otro acto.
+- Carecerá de todo efecto desde que se dictó.
+- Producirá efectos solo si lo convalida el órgano superior.
+- Deberá revisarse de oficio para declarar su nulidad.
+E: Art. 50 de la Ley 39/2015, conversión de actos viciados: los actos nulos o anulables que, sin embargo, contengan los elementos constitutivos de otro distinto producirán los efectos de este (preguntado en 2024).
+
+P: Según el artículo 40.1 de la Ley 39/2015, el órgano que dicte las resoluciones y actos administrativos los notificará:
++ A los interesados cuyos derechos e intereses resulten afectados por ellos.
+- A quienes hayan comparecido en el trámite de información pública.
+- A los ciudadanos inscritos en el registro electrónico del órgano.
+- A los interesados que lo soliciten expresamente por escrito.
+E: Art. 40.1 de la Ley 39/2015: el órgano que dicte las resoluciones y actos los notificará a los interesados cuyos derechos e intereses sean afectados por aquellos (preguntado en 2020).
