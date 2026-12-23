@@ -26,14 +26,14 @@ E: Preámbulo de la Resolución MSC.23(59).
 
 P: Según la sección A 1.1 del Código internacional para el transporte sin riesgos de grano a granel, el Código es aplicable a los buques dedicados al transporte de grano a granel a los que se aplique la parte C del capítulo VI del SOLAS:
 + Independientemente de su tamaño, incluidos los de arqueo bruto inferior a 500.
-- Únicamente si su arqueo bruto es igual o superior a 500 y realizan viajes internacionales.
-- Únicamente si su arqueo bruto es igual o superior a 1 600 y son graneleros de una cubierta.
-- Únicamente si fueron construidos el 1 de enero de 1994 o posteriormente, sea cual sea su tamaño.
+- Si su arqueo bruto es igual o superior a 500, quedando excluidos los buques menores.
+- Si su arqueo bruto es igual o superior a 1 600, quedando excluidos todos los demás.
+- Si se construyeron el 1 de enero de 1994 o después; los anteriores quedan excluidos.
 E: Sección A 1.1 del Código de grano.
 
 P: Según la sección A 2.1 del Código internacional para el transporte sin riesgos de grano a granel, el término «grano» abarca:
 + El trigo, el maíz, la avena, el centeno, la cebada, el arroz, las legumbres secas, las semillas y el grano elaborado de comportamiento análogo.
-- Únicamente los cereales en estado natural, excluidos las legumbres secas, las semillas y cualquier producto elaborado a partir de ellos.
+- Los cereales en estado natural, excluidos las legumbres secas, las semillas y cualquier producto elaborado a partir de ellos.
 - Toda carga sólida a granel no cohesiva con un ángulo de reposo inferior o igual a 30°, sea o no de origen vegetal o mineral.
 - El trigo, el maíz y la cebada, siempre que se transporten en buques graneleros con un documento de autorización a bordo.
 E: Sección A 2.1. El Código IMSBC remite a las disposiciones del grano para las cargas no cohesivas de ángulo de reposo ≤ 30°, pero estas no son grano.
@@ -42,7 +42,7 @@ P: Según la sección A 2.2 del Código de grano (MSC.23(59)), un «compartimien
 + El espacio de carga en el que el grano, después de cargado y enrasado conforme a A 10.2, alcanza el nivel más alto posible.
 - El espacio de carga que se ha llenado a la altura de la escotilla todo lo posible, sin enrasar el grano más allá de su periferia.
 - El espacio de carga en el que la superficie libre del grano se ha sujetado mediante sobreestiba de grano ensacado.
-- El espacio de carga dotado de al menos dos divisiones longitudinales estancas al grano bajo las esloras de escotilla.
+- El espacio de carga dotado de dos divisiones longitudinales estancas al grano bajo las esloras de escotilla.
 E: Sección A 2.2. La segunda opción define el «compartimiento lleno sin enrasar» (A 2.3) y la cuarta el «particularmente adecuado» (A 2.7).
 
 P: Según la sección A 2.6 del Código de grano (MSC.23(59)), a efectos de calcular el momento escorante por corrimiento del grano, el factor de estiba es:
@@ -153,8 +153,8 @@ E: Sección A 7.1. Los momentos escorantes se calculan según la parte B.
 P: Según el Código internacional para el transporte sin riesgos de grano a granel (MSC.23(59)), si al comprobar los cálculos de estabilidad con carga de grano no se satisfacen los criterios mínimos de estabilidad en un buque que va a salir de puerto:
 + No se debe permitir la salida hasta que se modifique la estiba de forma que se satisfagan los criterios.
 - Se puede permitir la salida del buque, informando al capitán de dicho incumplimiento por escrito antes de zarpar.
-- Se le obligará en todo caso a emplear medios de sobreestiba en todos los compartimientos de carga.
-- Se le obligará en todo caso a inmovilizar la carga con flejes, trincas o tela metálica en cubierta.
+- Se le obligará a emplear medios de sobreestiba en todos los compartimientos de carga.
+- Se le obligará a inmovilizar la carga con flejes, trincas o tela metálica en cubierta.
 E: Secciones A 7.1 y A 7.2: el buque debe cumplir los criterios en todas las etapas del viaje (pregunta del examen de 2018).
 
 P: Según la sección A 7.3 del Código de grano (MSC.23(59)), después de embarcar la carga y antes de hacerse a la mar, el capitán se cerciorará de que:
@@ -173,7 +173,7 @@ E: Sección A 8.1 del Código de grano.
 
 P: Según la sección A 9.1 del Código de grano (MSC.23(59)), un buque sin documento de autorización podrá cargar grano a granel a condición, entre otras, de que el peso total del grano no exceda de:
 + Un tercio del peso muerto del buque.
-- La mitad del peso muerto del buque.
+- La mitad del peso muerto total del buque.
 - Un cuarto del desplazamiento en rosca.
 - Dos tercios de la capacidad en balas.
 E: Sección A 9.1.1. Los buques existentes pueden aplicar A 9 sin esta limitación de peso muerto (A 8.3).
@@ -181,7 +181,7 @@ E: Sección A 9.1.1. Los buques existentes pueden aplicar A 9 sin esta limitaci�
 P: Según la sección A 9.1 del Código de grano (MSC.23(59)), en un buque sin documento de autorización, durante todo el viaje la altura metacéntrica corregida por superficies libres será de:
 + 0,3 m o la que resulte de la fórmula del Código, si este segundo valor es mayor.
 - 0,15 m o la que resulte de la fórmula del Código, si este segundo valor es menor.
-- 0,5 m en todo caso, sin que sea de aplicación ninguna otra fórmula del Código.
+- 0,5 m, sin que sea de aplicación ninguna otra fórmula del Código.
 - 1,0 m o el 5 % de la manga del buque, si este segundo valor es mayor.
 E: Sección A 9.1.5 del Código de grano.
 
@@ -189,26 +189,26 @@ P: Según la sección A 9.1.2 del Código de grano (MSC.23(59)), en un buque sin
 + Un octavo de la anchura máxima del compartimiento o 2,4 m, si esta distancia es mayor.
 - Un dieciseisavo de la anchura máxima del compartimiento o 1,20 m, si esta distancia es mayor.
 - Un cuarto de la anchura máxima del compartimiento o 1,80 m, si esta distancia es menor.
-- La mitad del puntal del buque en todo caso, cualquiera que sea la anchura del compartimiento.
+- La mitad del puntal del buque, cualquiera que sea la anchura máxima del compartimiento.
 E: Sección A 9.1.2. Además, sus escotillas estarán cerradas y las tapas trabadas en posición (A 9.1.3).
 
 P: Según la sección A 10.6 del Código de grano (MSC.23(59)), una vez terminada la operación de carga, las superficies libres de los «compartimientos parcialmente llenos»:
 + Se deberán nivelar.
 - Se dejarán en su ángulo natural de reposo.
-- Se cubrirán únicamente con lona encerada.
+- Se cubrirán con lona encerada.
 - Se mojarán para compactar el grano.
 E: Sección A 10.6. Además, salvo que se compute su escora, se sujetan por sobreestiba, flejes o trincas, o tela metálica (A 10.7).
 
 P: Según la sección A 10.5 del Código de grano (MSC.23(59)), cuando el grano a granel se estibe encima de tapas de escotilla de entrepuente cerradas que no sean estancas al grano:
 + Se harán estancas tapando las juntas con cinta y cubriendo toda la escotilla con lona encerada, arpillera u otro material apropiado.
-- Se retirarán las tapas y el entrepuente y la bodega inferior se cargarán siempre como un solo compartimiento lleno enrasado.
+- Se retirarán las tapas y el entrepuente y la bodega inferior se cargarán como un solo compartimiento lleno enrasado.
 - No podrá estibarse grano encima de ellas en ningún caso, y el entrepuente deberá destinarse a otra carga de tipo general.
 - Bastará con que el capitán anote esta circunstancia en el documento de autorización antes de iniciar la carga del grano.
 E: Sección A 10.5 del Código de grano.
 
 P: Según la sección A 10.9 del Código de grano (MSC.23(59)), podrán instalarse divisiones longitudinales para reducir los efectos de escora debidos al corrimiento del grano siempre que, entre otras condiciones:
 + Sean estancas al grano y, en los entrepuentes, se extiendan de cubierta a cubierta.
-- Sean de madera en todo caso, para facilitar su desmontaje en el puerto de descarga.
+- Sean de madera, para facilitar su desmontaje en el puerto de descarga.
 - Las apruebe el expedidor del grano antes de iniciar la carga en el puerto de origen.
 - Se instalen solo en los compartimientos parcialmente llenos, nunca en los llenos.
 E: Sección A 10.9; su construcción se ajustará a A 11, A 12 y A 13.
@@ -230,8 +230,8 @@ E: Sección A 12.1: 50 mm / 2,5 m; 60 mm / 3,0 m; 70 mm / 3,5 m; 80 mm / 4,0 m. 
 P: Según la sección A 12.4 del Código de grano (MSC.23(59)), los puntales de madera que se utilicen en las divisiones:
 + Serán de una sola pieza y se apoyarán en la estructura permanente del buque, pero no directamente en las planchas del costado.
 - Podrán ser de varias piezas empalmadas y se apoyarán preferentemente en las planchas del costado para repartir esfuerzos.
-- Formarán siempre con la horizontal un ángulo superior a 45 grados, para que trabajen a compresión y no a flexión.
-- Tendrán en todo caso una sección de 100 × 100 mm, cualquiera que sea su longitud y la distancia entre pies derechos.
+- Formarán con la horizontal un ángulo superior a 45 grados, para que trabajen a compresión y no a flexión.
+- Tendrán una sección de 100 × 100 mm, cualquiera que sea su longitud y la distancia entre pies derechos.
 E: Sección A 12.4. Los de 7 m o más se arriostran cerca de su punto medio y el ángulo con la horizontal nunca excede de 45 grados.
 
 P: Según la sección A 14.1 del Código de grano (MSC.23(59)), para reducir el momento escorante podrá emplearse a la altura de la escotilla una cubeta en lugar de una división longitudinal:
@@ -252,7 +252,7 @@ P: Según la sección A 16.2 del Código de grano (MSC.23(59)), en la sobreestib
 + Un dieciseisavo de la anchura máxima de la superficie libre del grano o 1,20 m, si este valor fuese mayor.
 - Un octavo de la anchura máxima de la superficie libre del grano o 2,4 m, si este último valor fuese mayor.
 - La mitad del puntal de la bodega o 1,80 m, si este último valor fuese menor que la mitad del puntal.
-- 0,5 m en todo caso, cualquiera que sea la anchura de la superficie libre del grano en el compartimiento.
+- 0,5 m, cualquiera que sea la anchura de la superficie libre del grano en el compartimiento.
 E: Sección A 16.2. En lugar de grano ensacado puede usarse otra carga que ejerza al menos la misma presión (A 16.4).
 
 P: Según la sección A 17 del Código de grano (MSC.23(59)), en la sujeción con flejes o trincas, las trincas podrán ser de cable de acero de 19 mm, de cadena de resistencia equivalente o de doble fleje de acero de 50 × 1,30 mm con una carga de rotura mínima de:
@@ -264,7 +264,7 @@ E: Sección A 17.4. Se tensan con un acollador de 32 mm.
 
 P: Según la parte B del Código de grano (MSC.23(59)), en los compartimientos llenos enrasados, bajo las superficies límite cuya inclinación con la horizontal sea inferior a 30 grados, se supone un espacio vacío cuya profundidad:
 + Se calcula con la fórmula Vd = Vd1 + 0,75 (d − 600) mm y nunca se supone inferior a 100 mm.
-- Es siempre de 150 mm, medida desde la parte más baja de la tapa de escotilla hasta el grano.
+- Es de 150 mm, medida desde la parte más baja de la tapa de escotilla hasta el grano.
 - Es igual a un octavo de la anchura máxima del compartimiento, con un mínimo absoluto de 2,4 m.
 - Se calcula suponiendo que la superficie del grano forma un ángulo de 25 grados con la horizontal.
 E: Sección B 1.1.1. En las escotillas llenas se supone un espacio vacío medio de 150 mm (B 1.1.2).
@@ -286,14 +286,14 @@ E: Sección B 3.3 del Código de grano.
 P: Según la sección B 5.2 del Código de grano (MSC.23(59)), en un compartimiento parcialmente lleno, toda división instalada:
 + Rebasará el nivel del grano en un octavo de la anchura máxima del compartimiento y penetrará otro tanto por debajo.
 - Rebasará el nivel del grano en 1,20 m y penetrará por debajo de la superficie hasta la mitad de la altura del grano.
-- Se extenderá en todo caso desde la cubierta hasta el fondo del compartimiento, sin admitirse divisiones parciales.
+- Se extenderá desde la cubierta hasta el fondo del compartimiento, sin admitirse divisiones parciales.
 - Rebasará el nivel del grano en un dieciseisavo de la anchura y no será necesario que penetre por debajo del grano.
 E: Sección B 5.2 del Código de grano.
 
 P: Según la sección B 6 del Código de grano (MSC.23(59)), una Administración o un Gobierno Contratante en su nombre podrá autorizar a apartarse de los supuestos del Código:
 + Cuando lo considere justificado y se satisfagan los criterios de estabilidad de A 7, haciendo constar los pormenores.
 - Cuando lo solicite el expedidor del grano, sin necesidad de que se cumplan los criterios de estabilidad de A 7.
-- Únicamente en los buques existentes construidos antes del 25 de mayo de 1980 que transporten cargas parciales.
+- Cuando lo solicite el expedidor del grano, sin necesidad de comprobar la estabilidad del buque.
 - En ningún caso, ya que los supuestos de la parte B del Código son obligatorios y no admiten ninguna excepción.
 E: Sección B 6. Los pormenores figuran en el documento de autorización o entre los datos de carga de grano.
 
@@ -350,21 +350,21 @@ P: Según el párrafo 1.1.2 del Código CNI (MSC.88(71)), los buques de clase CN
 + Combustible nuclear irradiado, desechos de alta actividad o plutonio sin límite en cuanto a la actividad total.
 - Carga de CNI con una actividad total inferior a 4 000 TBq, en espacios de carga refrigerados y ventilados.
 - Plutonio con una actividad total inferior a 2 × 10⁵ TBq, en buques construidos según las normas de pasaje.
-- Únicamente desechos de alta actividad vitrificados, con una actividad total inferior a 2 × 10⁶ TBq.
+- Desechos de alta actividad vitrificados, con una actividad total inferior a 2 × 10⁶ TBq.
 E: Párrafo 1.1.2 del Código CNI.
 
 P: Según el párrafo 1.2.3 del Código CNI (MSC.88(71)), la carga de CNI que deba llevarse en buques de la clase CNI 3:
 + No podrá transportarse en buques de pasaje.
 - Solo podrá transportarse en buques de pasaje.
 - Podrá ir en cubierta en buques de clase CNI 1.
-- Requiere escolta de un buque de guerra en todo caso.
+- Requiere escolta de un buque de guerra.
 E: Párrafo 1.2.3 del Código CNI.
 
 P: Según el párrafo 1.2.2 del Código CNI, enmendado por la Resolución MSC.135(76), además de las prescripciones del Código CNI, al transporte de carga de CNI:
 + Se aplicarán las disposiciones del Código IMDG.
 - Se aplicarán las disposiciones del Código IMSBC.
 - Deberían aplicarse con carácter recomendatorio las del IMDG.
-- Se aplicarán únicamente las del capítulo VIII del SOLAS.
+- Se aplicarán las del capítulo VIII del SOLAS.
 E: La MSC.135(76) sustituyó «deberían aplicarse» por «se aplicarán» (en vigor el 1-7-2004).
 
 P: Según el párrafo 1.3.2 del Código CNI (MSC.88(71)), tras el reconocimiento inicial, al buque se le expedirá:
@@ -404,21 +404,21 @@ E: Párrafo 7.2. En los buques de clase CNI 3 estará situada fuera de los lími
 
 P: Según el capítulo 3 del Código CNI (MSC.88(71)), en los buques de clase CNI 3, los espacios de alojamiento, los espacios de servicio, los puestos de control y los espacios de máquinas de categoría A:
 + Se instalarán a proa o a popa de los espacios de carga, teniendo en cuenta la seguridad general del buque.
-- Se instalarán siempre entre dos espacios de carga, para que estos actúen como protección frente a abordajes.
+- Se instalarán entre dos espacios de carga, para que estos actúen como protección frente a abordajes.
 - Se separarán de los espacios de carga solo mediante divisiones de clase A-60 situadas en la cubierta superior.
 - Se ubicarán donde decida el armador, ya que el Código CNI no contiene prescripciones sobre su disposición.
 E: Párrafo 3.3 del Código CNI.
 
 P: Según el capítulo 2 del Código CNI (MSC.88(71)), la estabilidad con avería de los buques de clase CNI 1:
 + Habrá de ser satisfactoria a juicio de la Administración.
-- Cumplirá el capítulo 2 del Código CIQ en todo caso.
+- Cumplirá el capítulo 2 del Código CIQ.
 - Cumplirá la parte B-1 con el índice RINF = R + 0,2 (1 − R).
 - No se exige, por la baja actividad de la carga.
 E: Párrafo 2.1. Para la clase CNI 3, el capítulo 2 del Código CIQ o la parte B-1 con el índice RINF (2.3).
 
 P: Según el capítulo 10 del Código CNI (MSC.88(71)), todo buque que transporte carga de CNI llevará a bordo un plan de emergencia de a bordo que:
 + Deberá ser aprobado por la Administración, sobre la base de las directrices elaboradas por la OMI, y redactado en idiomas que entiendan el capitán y los oficiales.
-- Deberá ser aprobado por el Organismo Internacional de Energía Atómica y redactado en todo caso en inglés y en el idioma del Estado de abanderamiento.
+- Deberá ser aprobado por el Organismo Internacional de Energía Atómica y redactado en inglés y en el idioma del Estado de abanderamiento.
 - Elabora el expedidor de la carga para cada viaje y entrega al capitán junto con la documentación de transporte del Código IMDG.
 - No puede combinarse con ningún otro plan de emergencia exigido al buque por otros instrumentos internacionales en vigor.
 E: Párrafos 10.1 y 10.2. Puede combinarse con otros en un «Plan de emergencia marina de a bordo» (10.3).
@@ -433,6 +433,6 @@ E: Párrafo 11.1. También se notifican las averías o fallos que afecten a la s
 P: Según la Resolución MSC.241(83), que enmienda el capítulo 2 del Código CNI, para los buques de eslora inferior a 80 m:
 + Se utilizará el índice de compartimentado R de 80 m.
 - No se exigirá estabilidad con avería de ningún tipo.
-- Se aplicará siempre el capítulo 2 del Código CIQ.
+- Se aplicará el capítulo 2 del Código CIQ.
 - Se utilizará el índice R reducido a la mitad.
 E: Resolución MSC.241(83), en vigor el 1-7-2009 (BOE-A-2009-15259).
