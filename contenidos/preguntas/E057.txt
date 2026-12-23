@@ -174,7 +174,7 @@ E: Art. 6.2. La Directiva 2017/2108 cita como modificaciones de importancia alar
 P: Según la Directiva 2009/45/CE, modificada por la Directiva (UE) 2017/2108, es una modificación de importancia:
 + Convertir la cubierta de vehículos en alojamiento de pasaje.
 - Sustituir un aro salvavidas por otro homologado.
-- Mejorar exclusivamente la flotabilidad del buque.
+- Pintar el casco y renovar la señalización interior.
 - Renovar la pintura del casco en dique seco.
 E: Art. 2.z nonies): prolongar con un cuerpo intermedio, alterar considerablemente la capacidad de pasaje (por ejemplo, convertir la cubierta de vehículos en alojamiento), renovar el alojamiento de toda una cubierta o convertir un buque en buque de pasaje.
 
@@ -238,7 +238,7 @@ P: Según el art. 8 del Real Decreto 1247/1999, los buques de pasaje existentes 
 + El capítulo III de su anexo I y las normas del Estado de abanderamiento.
 - Íntegramente el SOLAS para buques de pasaje existentes, sin aplicar el anexo I.
 - El anexo I completo, incluidos los capítulos II-1 y II-2, sin excepción.
-- Únicamente las normas de clasificación de la organización reconocida.
+- Las normas de clasificación de la organización reconocida.
 E: Art. 8.3: capítulo III del anexo I y normas del Estado de abanderamiento con nivel de seguridad equivalente a los capítulos II-1 y II-2 del anexo I.
 
 P: Según el Real Decreto 1247/1999, las normas nacionales aplicables a los buques existentes de clases C y D deben garantizar un nivel de seguridad equivalente al de los capítulos del anexo I:
@@ -369,7 +369,7 @@ E: Art. 12.3: certificado de seguridad y permiso de explotación de NGV; las del
 
 P: Según el art. 12 del Real Decreto 1247/1999, los certificados de buques de pasaje expedidos por Estados no miembros de la Unión Europea:
 + Pueden reconocerse previa aprobación de la DGMM.
-- Se reconocen automáticamente en todo caso.
+- Se reconocen automáticamente.
 - No pueden reconocerse en ningún caso.
 - Los reconoce la Comisión Europea.
 E: Art. 12.5: España reconoce los certificados de otros Estados miembros; los de Estados no miembros pueden reconocerse previa aprobación de su conformidad por la DGMM.
@@ -496,7 +496,7 @@ E: Anexo III: los Estados miembros se rigen por la MSC/Circ.735, recomendación 
 P: Según el anexo III de la Directiva 2009/45/CE, el sistema de alarma y los pulsadores de alarma deberán:
 + Ser accesibles y alertar a todos los pasajeros con movilidad reducida.
 - Instalarse solo en los camarotes de las personas con discapacidad.
-- Activarse exclusivamente desde el puente de navegación.
+- Activarse desde el puente de navegación.
 - Sustituirse por avisos escritos en los salones del pasaje.
 E: Anexo III.4: accesibles y que alerten a los pasajeros con movilidad reducida, incluidas las personas con minusvalías sensoriales o problemas de aprendizaje.
 

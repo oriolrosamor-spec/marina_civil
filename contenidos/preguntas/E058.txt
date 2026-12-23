@@ -48,7 +48,7 @@ E: Párrafo 1.1.1: todos los graneleros con propulsión propia de arqueo bruto i
 P: Según el Código ESP 2011, el anexo B, parte A, se aplica a los petroleros de doble casco:
 + Con propulsión propia y arqueo bruto igual o superior a 500.
 - Con propulsión propia y peso muerto igual o superior a 5 000 t.
-- Con arqueo bruto igual o superior a 150, en todo caso.
+- Con arqueo bruto igual o superior a 150.
 - Construidos después del 1 de enero de 2014.
 E: Anexo B, parte A, párrafo 1.1.1.
 
@@ -229,14 +229,14 @@ E: El reconocimiento de renovación incluye siempre un reconocimiento en dique s
 
 P: Según el Código ESP 2011, en los preparativos del reconocimiento de renovación, la medición de espesores:
 + No se efectuará antes del cuarto reconocimiento anual.
-- Se efectuará siempre en el tercer reconocimiento anual.
+- Se efectuará en el tercer reconocimiento anual.
 - Se efectuará en el reconocimiento intermedio anterior.
 - Podrá efectuarse en cualquier momento del quinquenio.
 E: Párrafo 2.1.2.
 
 P: Según el Código ESP 2011, en relación con los reconocimientos y mediciones de espacios, acreditar a la vez el reconocimiento intermedio y el de renovación:
 + No se aceptará.
-- Se aceptará siempre.
+- Se aceptará.
 - Lo decide el inspector.
 - Solo en buques nuevos.
 E: Párrafo 2.1.7: no se aceptará que el intermedio y la renovación se acrediten al mismo tiempo.
@@ -264,7 +264,7 @@ E: Párrafo 2.2.2: en los buques de 15 o más años, en dique seco; en los de me
 
 P: Según el Código ESP 2011, en los buques de menos de 15 años, las inspecciones alternas de la obra viva que no coincidan con la renovación:
 + Podrán efectuarse con el buque a flote.
-- Deberán efectuarse siempre en dique seco.
+- Deberán efectuarse en dique seco.
 - No serán necesarias en ningún caso.
 - Las hará la tripulación con buceadores.
 E: Párrafo 2.2.2: a flote, cuando las condiciones sean satisfactorias y se disponga del equipo y personal cualificado.
@@ -350,7 +350,7 @@ P: Según el Código ESP 2011, en cada reconocimiento anual de un granelero se i
 + En el primer 25 % de la eslora y al menos un juego adicional.
 - En la mitad de proa de la eslora y todas las situadas a popa del buque.
 - En las bodegas de lastre y en la bodega situada más a popa del buque.
-- Únicamente en la bodega de carga situada más a proa, todos los años.
+- En la bodega de carga situada más a popa, cada dos años.
 E: Párrafo 3.3.2: de modo que todos los juegos se inspeccionen al menos una vez cada cinco años.
 
 P: Según el Código ESP 2011, en el reconocimiento anual de los graneleros de forro sencillo de 10 a 15 años, el reconocimiento minucioso de la bodega de proa abarcará como mínimo:
@@ -404,7 +404,7 @@ E: Párrafo 5.2.9: al menos una persona responsable designada por el propietario
 
 P: Según el Código ESP 2011, en los reconocimientos minuciosos de las cuadernas de las bodegas de graneleros de forro sencillo de 100 000 tpm o más, con carácter general:
 + No se aceptará el uso de escalas portátiles.
-- Se usarán siempre escalas portátiles.
+- Se usarán escalas portátiles.
 - Solo se aceptarán botes y balsas.
 - No se exige ningún medio de acceso.
 E: Párrafo 5.3.4: se usan andamios, vehículos con brazo hidráulico, plataformas, botes o balsas u otros medios equivalentes. El 5.3.5 admite escalas con dispositivo mecánico de sujeción en casos concretos del reconocimiento anual.

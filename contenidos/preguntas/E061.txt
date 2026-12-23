@@ -119,7 +119,7 @@ P: Según el art. 7 del Reglamento del RD 784/2021, los buques y embarcaciones q
 + De manera automática, una vez acreditado y aportada la información.
 - Tras un informe favorable del Ministerio de Cultura en seis meses.
 - Previa inspección del casco en seco por una organización reconocida.
-- Solo si conservan al menos el 70 % de la estructura original del casco.
+- Solo si conservan el 70 % de la estructura original del casco.
 E: Art. 7.3: inscripción automática, acreditada esa circunstancia y aportada la información del apartado 2.
 
 P: Según el art. 7 del Reglamento del RD 784/2021, para inscribir una reproducción singular habrá que acreditar:
@@ -255,11 +255,11 @@ P: Según el art. 15 del Reglamento del RD 784/2021, cuando el buque histórico 
 - El titular registral, sin ninguna intervención de la Administración.
 E: Art. 15.3: el Ministerio de Cultura y Deporte o, en su caso, el órgano de cada comunidad autónoma a cargo de la protección del patrimonio histórico.
 
-P: Conforme al Reglamento de buques y embarcaciones históricos (RD 784/2021), un buque de madera registrado como histórico debe pasar inspecciones en seco de la obra viva en un plazo máximo de:
-+ Tres años.
-- Cinco años.
-- Dos años y medio.
-- Un año.
+P: Un buque de madera registrado como histórico pasó su última inspección en seco de la obra viva en junio de 2024. Conforme al Reglamento aprobado por el Real Decreto 784/2021, ¿cuándo debe pasar la siguiente, a más tardar?
++ En junio de 2027.
+- En junio de 2029.
+- En diciembre de 2026.
+- En junio de 2025.
 E: Art. 16.3: plazo general de cinco años para la puesta en seco; si el casco es de madera, tres años (pregunta de 2024).
 
 P: Según el art. 16 del Reglamento del RD 784/2021, el plazo para poner en seco un buque histórico de casco metálico e inspeccionar su obra viva es de:
@@ -369,7 +369,7 @@ E: Art. 6.4, en los términos de la Ley 14/2014, de Navegación Marítima.
 
 P: Según el art. 16.2 del Reglamento del RD 784/2021, los requisitos de seguridad de los buques y embarcaciones históricos se establecerán teniendo en cuenta:
 + Sus características, la finalidad de los servicios y las navegaciones previstas.
-- Únicamente su eslora y la fecha de su construcción o botadura.
+- La potencia de su motor y su arqueo, sin atender a su finalidad.
 - Las prescripciones del SOLAS vigentes en su fecha de construcción.
 - Las mismas exigencias que a un buque nuevo de su tipo y servicio.
 E: Art. 16.2. Cuando sea preciso, se fijarán medidas operacionales complementarias y restricciones de navegación, de acuerdo con su sistema de gestión.
@@ -378,7 +378,7 @@ P: Según el art. 17 del Reglamento del RD 784/2021, al inspeccionar los buques 
 + No se les pueden exigir requisitos adicionales.
 - Se les exigen además los requisitos del SOLAS vigentes.
 - Se les aplica el régimen general del RD 1837/2000 completo.
-- Se exige siempre la intervención de una organización reconocida.
+- Se exige la intervención de una organización reconocida.
 E: Art. 17. El control se hace mediante planes y programas individualizados de inspección y control de la Dirección General de la Marina Mercante.
 
 P: Según el art. 18.3 del Reglamento del RD 784/2021, en la inspección de buques históricos o reproducciones singulares extranjeros se podrá comprobar también:

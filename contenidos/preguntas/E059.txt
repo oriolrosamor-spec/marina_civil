@@ -13,7 +13,7 @@ E: Embarcaciones pesqueras con cubierta, cubierta parcial y sin cubierta, abande
 P: Según el Real Decreto 543/2007, se considera buque o embarcación pesquera el utilizado:
 + Comercialmente para la captura de peces u otros recursos vivos del mar.
 - Para la pesca deportiva o de recreo en aguas interiores o costeras.
-- Exclusivamente para el transporte de pescado entre puertos españoles.
+- Para el transporte de pescado entre puertos españoles.
 - Para el auxilio de explotaciones de acuicultura y almadrabas.
 E: Art. 2.1: buque utilizado comercialmente para la captura de peces, focas, morsas u otros recursos vivos del mar.
 
@@ -125,7 +125,7 @@ E: Art. 5.2: eslora igual o superior a 12 m pero inferior a 17 m.
 P: Según el Real Decreto 543/2007, los colores de la matrícula serán:
 + Blanco sobre fondo oscuro o negro sobre fondo claro.
 - Rojo sobre fondo blanco o blanco sobre fondo rojo.
-- Negro sobre fondo amarillo, en todo caso.
+- Negro sobre fondo amarillo.
 - Los que elija el armador, si son legibles.
 E: Art. 5.3. Se fijan en ambos costados de la proa, visibles desde el mar y desde el aire.
 
@@ -413,7 +413,7 @@ P: Según el Real Decreto 239/2019, la información escrita que se proporciona a
 + Inglés y español.
 - Español y francés.
 - La lengua cooficial.
-- Inglés únicamente.
+- Francés y alemán.
 E: Art. 6.1.f): el patrón se asegurará de que los turistas comprenden su contenido.
 
 P: Según el Real Decreto 239/2019, el número máximo de turistas en un buque pesquero de eslora (L) de más de 8 m y hasta 12 m será de:

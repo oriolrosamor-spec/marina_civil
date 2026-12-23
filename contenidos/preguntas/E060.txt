@@ -231,7 +231,7 @@ P: Según el anexo I del RD 1032/1999, en los pesqueros de eslora inferior a 45 
 + Habrá de ser permanente, sólido y fijado al buque.
 - Podrá ser líquido y conectado al sistema de lastre.
 - Podrá retirarse libremente en cada marea de pesca.
-- Deberá ser siempre agua de mar en tanques llenos.
+- Deberá ser agua de mar en tanques llenos.
 E: Regla III/2.3: en buques de L < 45 m el lastre será permanente, sólido y fijado de manera segura; se puede aceptar lastre líquido en tanques llenos no conectados al bombeo.
 
 P: Según el anexo I del RD 1032/1999, en los cálculos de estabilidad de los buques que faenan con tangones se supondrá que estos forman con la horizontal un ángulo de hasta:
@@ -370,7 +370,7 @@ E: Anexo I, punto 11.2: si la protección se realiza mediante una baranda, tendr
 P: Según el anexo I del RD 1216/1997, cuando el control de los motores se efectúe en la sala de máquinas, deberá hacerse desde:
 + Un local separado y aislado, accesible sin atravesar la sala.
 - Un pupitre situado en el centro de la propia sala de máquinas.
-- La caseta de gobierno exclusivamente, sin puesto en la sala.
+- La caseta de gobierno, sin puesto en la sala.
 - Un local contiguo al que solo se accede desde la sala de máquinas.
 E: Anexo I, punto 12.2: local separado, aislado acústica y térmicamente y accesible sin atravesar la sala; el puente de gobierno se considera un local que cumple esos requisitos.
 
