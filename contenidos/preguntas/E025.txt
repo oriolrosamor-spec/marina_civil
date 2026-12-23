@@ -6,8 +6,8 @@
 P: Teniendo en cuenta lo indicado por la regla 11 c) del capítulo I del Convenio SOLAS, cuando un buque sufra un accidente que afecte a su seguridad, el capitán o el propietario informará inmediatamente a la autoridad del Estado rector del puerto:
 + Siempre que el buque se encuentre en un puerto regido por otro Gobierno Contratante.
 - Solo cuando el accidente haya causado víctimas mortales o contaminación del mar.
-- En todo caso, aunque el buque se encuentre en un puerto de su propio Estado.
-- Únicamente si lo solicita la organización reconocida que expidió el certificado.
+- Cuando el buque se encuentre en un puerto de su propio Estado.
+- Si lo solicita la organización reconocida que expidió el certificado.
 E: Regla I/11 c) (preguntado en 2017). En todo caso, se informa lo antes posible a la Administración o a la organización reconocida.
 
 P: En relación con el capítulo I del Convenio SOLAS, ¿cuál de las siguientes afirmaciones es VERDADERA?
@@ -160,7 +160,7 @@ E: Regla I/7 a) ii), salvo lo dispuesto en la regla 14.
 P: Conforme a la regla 7 del capítulo I del Convenio SOLAS 74/88, el reconocimiento inicial de un buque de pasaje comprenderá:
 + Una inspección completa de la estructura, la maquinaria y el equipo, incluida la obra viva y las calderas.
 - Una inspección de la documentación del buque, sin necesidad de examinar la obra viva ni las calderas.
-- Una inspección de los dispositivos de salvamento y de las instalaciones radioeléctricas únicamente.
+- Una inspección documental de los certificados, sin examinar la obra viva ni las calderas.
 - Una prueba de estabilidad y una prueba de mar, sin inspección de la estructura ni de la maquinaria.
 E: Regla I/7 b) i).
 
@@ -203,7 +203,7 @@ P: Según la regla 7 b) iii) del capítulo I del Convenio SOLAS 74/88, se efectu
 + Tras las reparaciones derivadas de las investigaciones de la regla 11, o si se hacen reparaciones o renovaciones importantes.
 - Cada vez que el buque cambie de propietario o de capitán, aunque no se hayan efectuado reparaciones a bordo.
 - Cada vez que el buque entre en un puerto de un Estado distinto del de su bandera por primera vez en el año.
-- Únicamente cuando lo ordene el Estado rector del puerto tras una inspección en la que detecte deficiencias.
+- Cuando lo ordene el Estado rector del puerto tras una inspección en la que detecte deficiencias.
 E: Regla I/7 b) iii).
 
 P: Conforme a la regla 11 del capítulo I del Convenio SOLAS 74/88, realizado cualquiera de los reconocimientos del buque:
@@ -216,7 +216,7 @@ E: Regla I/11 b).
 P: De acuerdo con la regla 11 del capítulo I del Convenio SOLAS 74/88, cuando un buque sufra un accidente que afecte a su seguridad, el capitán o el propietario informarán lo antes posible a:
 + La Administración, al inspector nombrado o a la organización reconocida encargada de expedir el certificado.
 - La Organización Marítima Internacional y a la sociedad de clasificación del buque, en el plazo de 24 horas.
-- El Estado rector del puerto en todo caso, que decidirá si procede un nuevo reconocimiento del buque.
+- El Estado rector del puerto, que decidirá si procede un nuevo reconocimiento del buque.
 - La compañía aseguradora del buque, que decidirá si procede realizar un reconocimiento adicional.
 E: Regla I/11 c). Estos inician las investigaciones para determinar si es necesario un reconocimiento.
 
@@ -229,8 +229,8 @@ E: Regla I/12 a) ii).
 
 P: Conforme a la regla 12 del capítulo I del Convenio SOLAS 74/88, el Certificado de seguridad del equipo para buque de carga acredita el cumplimiento de las prescripciones de los capítulos:
 + II-1, II-2, III y V.
-- II-1 y II-2 únicamente.
-- III y IV únicamente.
+- II-1, II-2, IV y VI.
+- IV, VI y VII.
 - IV, V y IX.
 E: Regla I/12 a) iii).
 
@@ -244,7 +244,7 @@ E: Regla I/12 a) iv).
 P: Según la regla 12 del capítulo I del Convenio SOLAS 74/88, el Certificado de seguridad para buque de carga:
 + Puede expedirse en lugar de los certificados de construcción, de equipo y radioeléctrico para buque de carga.
 - Es un certificado adicional que debe llevarse junto con los certificados de construcción, de equipo y de radio.
-- Sustituye únicamente al Certificado de seguridad de construcción, manteniéndose los de equipo y radio.
+- Sustituye al Certificado de seguridad de construcción, manteniéndose los de equipo y radio.
 - Solo puede expedirse a los buques de carga de arqueo bruto inferior a 500 que no requieren los demás.
 E: Regla I/12 a) v). España expide este certificado único, según la disposición adicional del Instrumento de Adhesión.
 
@@ -356,14 +356,14 @@ E: Regla I/18.
 P: Según la regla 19 del capítulo I del Convenio SOLAS 74/88, cuando un buque se encuentre en un puerto regido por otro Gobierno Contratante, la supervisión de sus funcionarios tendrá por objeto:
 + Comprobar que los certificados son válidos, aceptándolos salvo claros indicios de que el buque no corresponde a ellos.
 - Realizar un reconocimiento completo de renovación del buque, con independencia de la validez de los certificados.
-- Comprobar únicamente la titulación de la tripulación y la dotación mínima de seguridad del buque.
+- Repetir el reconocimiento completo del buque, sin atender a los certificados que lleve.
 - Expedir nuevos certificados al buque si los suyos han sido expedidos por una organización reconocida.
 E: Regla I/19 a) y b).
 
 P: Conforme a la regla 19 del capítulo I del Convenio SOLAS 74/88, cuando la supervisión por el Estado rector del puerto origine una intervención, el funcionario informará inmediatamente por escrito:
 + Al cónsul o, en su ausencia, al representante diplomático más próximo del Estado de pabellón.
 - Al capitán del buque, que deberá comunicarlo a la Administración en el plazo de un mes.
-- A la Comisión Europea y a la Agencia Europea de Seguridad Marítima, en todo caso.
+- A la Comisión Europea y a la Agencia Europea de Seguridad Marítima.
 - Al armador del buque y a su compañía aseguradora, en el plazo de veinticuatro horas.
 E: Regla I/19 d). Se notifica también a las organizaciones reconocidas y a la Organización.
 
@@ -371,7 +371,7 @@ P: De acuerdo con la regla 19 del capítulo I del Convenio SOLAS 74/88, si como 
 + Tendrá derecho a ser indemnizado por toda pérdida o daño sufridos.
 - No tendrá derecho a indemnización, porque se trata de una potestad pública.
 - Tendrá derecho a una prórroga automática de sus certificados por tres meses.
-- Podrá reclamar únicamente el reembolso de los derechos portuarios abonados.
+- No tendrá derecho a indemnización alguna por la demora sufrida.
 E: Regla I/19 f).
 
 P: Según la regla 20 del capítulo I del Convenio SOLAS 1974, no se podrán recabar los privilegios del Convenio en favor de:
@@ -383,7 +383,7 @@ E: Regla I/20.
 
 P: Conforme a la regla 21 del capítulo I del Convenio SOLAS 1974, cada Administración se obliga a investigar todo siniestro sufrido por cualquier buque suyo sujeto al Convenio:
 + Cuando considere que la investigación puede contribuir a determinar cambios convenientes en las reglas.
-- En todo caso y en el plazo máximo de tres meses desde que se produjo el siniestro de que se trate.
+- En el plazo máximo de tres meses desde el siniestro, a petición de la OMI.
 - Solo cuando el siniestro se haya producido en aguas sometidas a su jurisdicción o soberanía.
 - Solo cuando lo solicite la Organización Marítima Internacional o el Estado ribereño afectado.
 E: Regla I/21 a).
@@ -420,19 +420,19 @@ P: De acuerdo con el artículo I del Protocolo de 1988 relativo al Convenio SOLA
 + Aplicarán lo prescrito en la medida necesaria para que no se dé un trato más favorable a tales buques.
 - No aplicarán ninguna de las disposiciones, porque esos buques no están obligados por el Protocolo.
 - Aplicarán solo las disposiciones del Convenio original de 1974, sin las modificaciones del Protocolo de 1988.
-- Denegarán en todo caso la entrada en sus puertos a esos buques hasta que su Estado se adhiera.
+- Denegarán la entrada en sus puertos a esos buques hasta que su Estado se adhiera.
 E: Art. I.3.
 
 P: Según el artículo VI del Protocolo de 1988 relativo al Convenio SOLAS, las enmiendas al apéndice del anexo del Protocolo, que contiene los modelos de certificados:
 + Se aprueban y entran en vigor con el procedimiento aplicable a las enmiendas al anexo no referidas al capítulo I.
 - Se aprueban y entran en vigor con el procedimiento aplicable a las enmiendas a los artículos del Convenio.
-- Requieren en todo caso la aceptación expresa de todas las Partes en el Protocolo para entrar en vigor.
+- Requieren la aceptación expresa de todas las Partes en el Protocolo para entrar en vigor.
 - Las aprueba directamente el Secretario General de la Organización sin intervención de las Partes.
 E: Art. VI c): procedimiento de aceptación tácita.
 
 P: Conforme al artículo IX del Protocolo de 1988 relativo al Convenio SOLAS, el Protocolo está redactado en un solo original en los idiomas:
 + Árabe, chino, español, francés, inglés y ruso, todos igualmente auténticos.
 - Francés e inglés, con traducciones oficiales al español y al ruso.
-- Inglés únicamente, con traducciones oficiales a los demás idiomas.
+- Inglés y francés, con traducciones oficiales a los demás idiomas.
 - Español, francés, inglés y ruso, todos igualmente auténticos.
 E: Art. IX. Se hizo además una traducción oficial al italiano.

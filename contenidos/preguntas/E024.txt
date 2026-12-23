@@ -14,7 +14,7 @@ P: De acuerdo con lo establecido en los artículos 3 y 4 del Convenio internacio
 + Buques no matriculados que enarbolen la bandera de un Estado contratante.
 - Buques de guerra de un Estado contratante en viajes internacionales.
 - Buques de eslora inferior a 24 metros matriculados en un Estado contratante.
-- Buques que naveguen exclusivamente por el mar Caspio con bandera contratante.
+- Buques de guerra que enarbolen la bandera de un Estado contratante.
 E: Art. 3.1.c) (preguntado en 2025). Los buques de guerra, los de menos de 24 m y los del Caspio están exceptuados por el art. 4.
 
 P: De acuerdo con los artículos 3 y 4 del Convenio internacional sobre arqueo de buques, 1969, ¿sería de aplicación este Convenio a un buque pesquero español que efectúe viajes internacionales?
@@ -77,7 +77,7 @@ P: Según el artículo 3.2 del Convenio internacional sobre arqueo de buques, 19
 + Cuando sufra transformaciones que, a juicio de la Administración, varíen de forma importante su arqueo bruto.
 - Cuando cambie de propietario dentro del mismo Estado, aunque no se modifique su arqueo bruto ni su arqueo neto.
 - Cuando entre en un puerto de un Estado contratante distinto del de su bandera por primera vez tras la entrada en vigor.
-- Únicamente cuando lo solicite el Estado rector del puerto en el que se encuentre el buque en ese momento.
+- Cuando lo solicite el Estado rector del puerto en el que se encuentre el buque en ese momento.
 E: Art. 3.2.b). También a petición del propietario (art. 3.2.c).
 
 P: De acuerdo con el artículo 5 del Convenio internacional sobre arqueo de buques, 1969, un buque que no esté sujeto al Convenio al salir para un viaje y que se vea obligado a cambiar de ruta por mal tiempo:
@@ -89,7 +89,7 @@ E: Art. 5.1 (fuerza mayor).
 
 P: Conforme al artículo 6 del Convenio internacional sobre arqueo de buques, 1969, la determinación de los arqueos bruto y neto:
 + La efectúa la Administración, que puede confiarla a personas u organismos autorizados, pero asume la plena responsabilidad.
-- La efectúa siempre una sociedad de clasificación reconocida, que asume la plena responsabilidad frente a terceros.
+- La efectúa una sociedad de clasificación reconocida, que asume la plena responsabilidad frente a terceros.
 - La efectúa el astillero constructor, y la Administración se limita a refrendar los cálculos sin asumir responsabilidad.
 - La efectúa la Organización Marítima Internacional, que comunica el resultado a la Administración del Estado de bandera.
 E: Art. 6.
@@ -139,7 +139,7 @@ E: Art. 12.1.
 P: Conforme al artículo 12 del Convenio internacional sobre arqueo de buques, 1969, la inspección de los buques en puertos de otros Gobiernos contratantes:
 + En ningún caso debe causar el menor retraso al buque.
 - Puede retrasar al buque un máximo de veinticuatro horas.
-- Debe realizarse siempre con el buque en dique seco.
+- Debe realizarse con el buque en dique seco.
 - Debe anunciarse con diez días de antelación al capitán.
 E: Art. 12.2. Si las características difieren e implican un aumento del arqueo, se informa sin demora al Estado de bandera (art. 12.3).
 
@@ -167,7 +167,7 @@ E: Art. 19.
 P: Según el artículo 22 del Convenio internacional sobre arqueo de buques, 1969, el Convenio queda redactado en un solo ejemplar en los idiomas:
 + Francés e inglés, con traducciones oficiales en español y ruso.
 - Inglés, francés y español, con traducción oficial en ruso.
-- Inglés únicamente, con traducciones oficiales en francés y español.
+- Inglés y español, con traducciones oficiales en francés y ruso.
 - Inglés, francés, español y ruso, todos con igual fuerza legal.
 E: Art. 22.
 
@@ -293,7 +293,7 @@ E: Regla 2.8.
 P: Según la regla 6 del anexo I del Convenio internacional sobre arqueo de buques, 1969, en el cálculo de los volúmenes:
 + Los volúmenes de los apéndices deben incluirse y los espacios abiertos a la mar pueden excluirse.
 - Los volúmenes de los apéndices deben excluirse y los espacios abiertos a la mar deben incluirse.
-- Los volúmenes de los apéndices y de los espacios abiertos a la mar deben incluirse siempre.
+- Los volúmenes de los apéndices y de los espacios abiertos a la mar deben incluirse.
 - Los volúmenes de los apéndices solo se incluyen si superan el 1 % del volumen total del buque.
 E: Regla 6.2 y 6.3. En buques metálicos se mide hasta la cara inferior del forro (regla 6.1).
 
@@ -397,7 +397,7 @@ E: Párrafo 10 del anexo. El mismo plazo rige para compañías y propietarios re
 
 P: Según el párrafo 16 del anexo de la Resolución A.1215(34) de la OMI, se considera que un buque con número OMI está «en servicio» cuando:
 + Tiene los certificados exigidos para realizar viajes.
-- Ha realizado al menos un viaje en los últimos doce meses.
+- Ha realizado un viaje en los últimos doce meses.
 - Está inscrito en un registro y tiene tripulación a bordo.
 - No está amarrado ni en reparación en un astillero.
 E: Párrafo 16 del anexo. Cada buque tiene la situación «en servicio» o «fuera de servicio».
@@ -460,7 +460,7 @@ E: Regla XI-1/3.5.2. El marcado interior (párrafo 4.2) tendrá una altura no in
 
 P: Según la regla XI-1/3.4.1 del Convenio SOLAS, el número de identificación del buque estará marcado permanentemente en un lugar visible:
 + En la popa, en los costados en la sección central por encima de la línea de máxima carga, o en la superestructura.
-- En la proa, en ambas amuras y siempre por debajo de la línea de máxima carga asignada, en relieve.
+- En la proa, en ambas amuras y por debajo de la línea de máxima carga asignada, en relieve.
 - En el puente de navegación, en la cara de proa del alerón de estribor, con pintura reflectante.
 - En la chimenea, en ambas caras, con caracteres luminosos visibles de noche desde ambas bandas.
 E: Regla XI-1/3.4.1: en la popa, en ambos costados del casco en la sección central, por encima de la línea de máxima carga asignada, a ambos lados de la superestructura o en su parte frontal.

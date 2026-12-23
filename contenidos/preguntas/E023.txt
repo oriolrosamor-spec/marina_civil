@@ -34,7 +34,7 @@ E: DA 16.ª.1.b).
 P: Según la disposición adicional decimosexta del TRLPEMM, el Registro Especial de Buques y Empresas Navieras es un registro:
 + Público y de carácter administrativo.
 - Reservado y de carácter administrativo.
-- Público y de carácter mercantil.
+- Público y de carácter jurídico-mercantil.
 - Privado y gestionado por las navieras.
 E: DA 16.ª.1.c).
 
@@ -68,7 +68,7 @@ E: DA 16.ª.3.c).
 
 P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, para el abanderamiento provisional en España de buques de pabellón extranjero de empresas navieras inscritas en el Registro Especial:
 + No se les exigirá la presentación del certificado de baja en el registro de bandera de procedencia.
-- Se les exigirá siempre el certificado de baja en el registro de procedencia, visado por el Cónsul español.
+- Se les exigirá el certificado de baja en el registro de procedencia, visado por el Cónsul español.
 - Se les exigirá la baja en el registro de procedencia, salvo que se trate de un Estado de la Unión Europea.
 - No se permite el abanderamiento provisional de buques extranjeros en el Registro Especial de Canarias.
 E: DA 16.ª.3.d).
@@ -77,7 +77,7 @@ P: Según la disposición adicional decimosexta del TRLPEMM, podrán solicitar s
 + Tengan en Canarias su centro efectivo de control o un establecimiento o representación permanente allí.
 - Tengan su domicilio social en Canarias y la mayoría de su capital en manos de residentes en Canarias.
 - Tengan su domicilio social en cualquier Estado miembro de la Unión, sin necesidad de presencia en Canarias.
-- Tengan en Canarias al menos la mitad de su plantilla y su centro de mantenimiento de buques.
+- Tengan en Canarias la mitad de su plantilla y su centro de mantenimiento de buques.
 E: DA 16.ª.4.a).
 
 P: Conforme a la disposición adicional decimosexta del TRLPEMM, para la inscripción de las empresas navieras en el Registro Especial será necesaria únicamente:
@@ -91,27 +91,27 @@ P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, ¿pueden so
 + Sí, si son titulares o poseedores de buques civiles y lo acreditan con certificación del órgano competente.
 - No, porque el Registro Especial está reservado a las empresas navieras privadas con ánimo de lucro.
 - Sí, pero solo los organismos dependientes de la Comunidad Autónoma de Canarias o de sus Cabildos.
-- No, porque los buques de titularidad pública deben inscribirse siempre en la lista octava del registro ordinario.
+- No, porque los buques de titularidad pública deben inscribirse en la lista octava del registro ordinario.
 E: DA 16.ª.4.a), tercer párrafo.
 
 P: Según la disposición adicional decimosexta del TRLPEMM, el tamaño mínimo de los buques que pueden inscribirse en el Registro Especial es:
 + 100 GT.
 - 500 GT.
-- 20 GT.
+- 1.000 GT.
 - 300 GT.
 E: DA 16.ª.4.b).2.º.
 
 P: Conforme a la disposición adicional decimosexta del TRLPEMM, en cuanto al tipo de buque, pueden inscribirse en el Registro Especial:
 + Todo buque civil apto para la navegación con propósito mercantil, construido o en construcción, excepto los pesqueros.
-- Únicamente los buques de pasaje y de carga ya construidos que realicen viajes internacionales de forma habitual y regular.
+- Los buques de pasaje y de carga ya construidos que realicen viajes internacionales de forma habitual y regular.
 - Todo buque civil apto para la navegación, incluidos los pesqueros, siempre que realicen viajes internacionales.
-- Únicamente los buques de carga de construcción nacional y que presten servicios regulares con Canarias.
+- Los buques de carga de construcción nacional y que presten servicios regulares con Canarias.
 E: DA 16.ª.4.b).1.º.
 
 P: Según la disposición adicional decimosexta del TRLPEMM, ¿pueden inscribirse en el Registro Especial los buques civiles de titularidad o posesión pública?
 + Sí, si desempeñan funciones que podrían tener propósito mercantil si pertenecieran al sector privado.
 - No, en ningún caso, porque el Registro Especial solo admite buques de titularidad privada.
-- Sí, pero únicamente si están destinados a la lucha contra la contaminación marina.
+- Sí, cuando la Armada los adscriba a funciones de salvamento marítimo.
 - No, salvo que hayan sido construidos en astilleros situados en Canarias.
 E: DA 16.ª.4.b).1.º.
 
@@ -119,13 +119,13 @@ P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, en cuanto a
 + Ser propietarias o arrendatarias financieras de los buques, o poseerlos a casco desnudo u otro título con control de la gestión náutica y comercial.
 - Ser propietarias de los buques en pleno dominio y libres de cargas, sin que se admita ninguna forma de arrendamiento.
 - Tener los buques fletados por tiempo o por viaje, con independencia de quien ostente la gestión náutica del buque.
-- Ser propietarias de al menos la mitad de los buques que inscriban, pudiendo fletar por tiempo los restantes.
+- Ser propietarias de la mitad de los buques que inscriban, pudiendo fletar por tiempo los restantes.
 E: DA 16.ª.4.b).3.º.
 
 P: Conforme a la disposición adicional decimosexta del TRLPEMM, los buques procedentes de otros registros que se pretendan inscribir en el Registro Especial:
 + Deben justificar el cumplimiento de las normas de seguridad y pueden ser inspeccionados antes de su inscripción.
 - Quedan exentos de toda inspección si sus certificados han sido expedidos por una sociedad de clasificación reconocida.
-- Deben someterse siempre a una prueba de estabilidad y a una varada antes de inscribirse en el Registro.
+- Deben someterse a una prueba de estabilidad y a una varada antes de inscribirse en el Registro.
 - Solo pueden inscribirse si tienen una antigüedad inferior a quince años desde la puesta de la quilla.
 E: DA 16.ª.4.b).4.º.
 
@@ -145,7 +145,7 @@ E: DA 16.ª.5.
 
 P: Conforme a la disposición adicional decimosexta del TRLPEMM, el capitán y el primer oficial de los buques inscritos en el Registro Especial deberán tener:
 + La nacionalidad de un Estado de la UE o del EEE, salvo que la Administración exija la española.
-- En todo caso la nacionalidad española, por ejercer a bordo prerrogativas de poder público.
+- La nacionalidad española o la de un Estado iberoamericano con convenio.
 - La nacionalidad de cualquier Estado que sea parte en el Convenio STCW, sin ninguna otra limitación.
 - La residencia legal en Canarias, cualquiera que sea su nacionalidad de origen.
 E: DA 16.ª.6.a).
@@ -167,8 +167,8 @@ E: DA 16.ª.6.a), segundo párrafo.
 P: Conforme a la disposición adicional decimosexta del TRLPEMM, el Ministerio puede autorizar el empleo de tripulantes no nacionales de la UE o del EEE en proporción superior a la general cuando:
 + No haya disponibilidad de tripulantes de la UE o del EEE, o medien razones de viabilidad económica del servicio.
 - Lo solicite la empresa naviera, sin necesidad de justificación, por tratarse de un registro especial.
-- El buque navegue exclusivamente fuera de las aguas de la Unión Europea durante todo el año natural.
-- Los tripulantes acrediten residencia en Canarias durante al menos los dos años anteriores al embarque.
+- El buque navegue fuera de las aguas de la Unión Europea durante todo el año natural.
+- Los tripulantes acrediten residencia en Canarias durante los dos años anteriores al embarque.
 E: DA 16.ª.6.a), tercer párrafo, siempre que quede garantizada la seguridad del buque y de la navegación.
 
 P: Según la disposición adicional decimosexta del TRLPEMM, la tripulación mínima de los buques inscritos en el Registro Especial la fija el Ministerio:
@@ -187,7 +187,7 @@ E: DA 16.ª.6.b), segundo párrafo, junto con las homologaciones profesionales n
 
 P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, las condiciones laborales y de Seguridad Social de los trabajadores no nacionales españoles a bordo de buques del Registro Especial se regularán por:
 + La legislación a la que libremente se sometan las partes, siempre que respete la normativa de la OIT.
-- La legislación española en todo caso, por tratarse de buques de pabellón español.
+- La legislación española, por tratarse de buques de pabellón español.
 - La legislación del Estado de residencia del trabajador, sin que quepa pacto en contrario.
 - La legislación del Estado en el que la empresa naviera tenga su centro efectivo de control.
 E: DA 16.ª.7. En defecto de sometimiento expreso, se aplica la normativa laboral y de Seguridad Social española.
@@ -377,13 +377,13 @@ E: DA 16.ª.4.b).1.º.
 P: De acuerdo con la disposición adicional decimosexta del TRLPEMM, una naviera con centro efectivo de control en Bilbao puede inscribirse en el Registro Especial si:
 + Cuenta con un establecimiento o representación permanente en Canarias para ejercer sus derechos y obligaciones.
 - Traslada su domicilio social a Canarias y nombra un consejero residente en alguna de las islas Canarias.
-- Inscribe al menos la mitad de su flota en el Registro Especial y mantiene el resto en el registro ordinario español.
+- Inscribe la mitad de su flota en el Registro Especial y mantiene el resto en el registro ordinario español.
 - Obtiene la autorización del Gobierno de Canarias y del Gobierno Vasco para operar desde ambos territorios.
 E: DA 16.ª.4.a).
 
 P: Según el artículo 73 bis de la Ley 19/1994, para aplicar los incentivos del Registro Especial la entidad deberá:
 + Disponer de los registros contables necesarios para determinar los ingresos y gastos de las actividades acogidas.
 - Tener su domicilio fiscal en Canarias y presentar las declaraciones tributarias ante la Agencia Tributaria Canaria.
-- Mantener una plantilla de tierra en Canarias de al menos cinco trabajadores durante todo el ejercicio.
+- Mantener una plantilla de tierra en Canarias de cinco trabajadores durante todo el ejercicio.
 - Destinar un porcentaje de los beneficios obtenidos a la Reserva para Inversiones en Canarias.
 E: Art. 73 bis.1.a), junto con los activos afectos.

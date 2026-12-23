@@ -10,18 +10,18 @@ P: Según el artículo 18 bis del Real Decreto 1561/1995, de 21 de septiembre, s
 - No son obligatorios; el real decreto solo exige que el capitán vele por que no se sobrepasen las horas de trabajo establecidas.
 E: Art. 18 bis.2 (preguntado en 2017). El trabajador recibe mensualmente una copia de su registro.
 
-P: Conforme al artículo 15.2 del Real Decreto 1561/1995, ¿está sometido el capitán a las disposiciones sobre tiempo de trabajo y descanso en el trabajo en la mar?
-+ Sí, siempre que se vea obligado a montar guardia.
-- No, nunca, ya que se considera representante de la naviera.
-- Sí, en cualquier caso, como el resto de la tripulación.
-- No, independientemente de que esté obligado a montar guardia o no.
+P: Conforme al artículo 15.2 del Real Decreto 1561/1995, el capitán de un buque mercante que no está obligado a montar guardia:
++ No queda sometido a las disposiciones sobre tiempo de trabajo y descanso en la mar.
+- Queda sometido a esas disposiciones igual que el resto de la tripulación.
+- Queda sometido a ellas solo durante las estancias del buque en puerto.
+- Queda sometido a ellas si lo acuerda el convenio colectivo de la naviera.
 E: Art. 15.2 (preguntado en 2020): si no monta guardia, se rige por las cláusulas de su contrato.
 
-P: Conforme al artículo 17.2.b) del Real Decreto 1561/1995, en la marina mercante, al organizarse los turnos de guardia en la mar, estos no podrán tener una duración superior a:
-+ Cuatro horas, y a cada guardia sucederá un descanso de ocho horas ininterrumpidas.
-- Ocho horas, y a cada guardia sucederá un descanso de cuatro horas ininterrumpidas.
-- Seis horas, y a cada guardia sucederá un descanso de seis horas ininterrumpidas.
-- Doce horas, y a cada guardia sucederá un descanso de doce horas ininterrumpidas.
+P: Conforme al artículo 17.2.b) del Real Decreto 1561/1995, en la marina mercante, ¿qué descanso sucede a cada turno de guardia en la mar?
++ Ocho horas ininterrumpidas, tras guardias de cuatro horas como máximo.
+- El que fije el capitán en cada travesía, según el estado de la mar y del buque.
+- Dos periodos de tres horas, separados por la comida principal del tripulante.
+- El que resulte de la rotación que acuerde la tripulación al inicio de cada semana.
 E: Art. 17.2.b) (preguntado en 2021).
 
 P: Según el artículo 16.1 del Real Decreto 1561/1995, los trabajadores en el mar no podrán realizar, con carácter general, una jornada total diaria superior a:
@@ -76,7 +76,7 @@ E: Art. 17.3.a). Por convenio puede distribuirse en dos períodos con un interva
 P: Según el artículo 17.4 del Real Decreto 1561/1995, las diferencias entre los descansos entre jornadas previstos para el trabajo en el mar y las doce horas generales se compensan, y por convenio colectivo el período de referencia puede ampliarse hasta un máximo de:
 + Ciento ochenta días.
 - Trescientos sesenta y cinco días.
-- Un año natural.
+- Un año natural completo.
 - Cuatro semanas.
 E: Art. 17.4, en relación con el art. 9 (cuatro semanas con carácter general).
 
@@ -89,8 +89,8 @@ E: Art. 17.1.
 
 P: De acuerdo con el artículo 17.5 del Real Decreto 1561/1995, los ejercicios periódicos de lucha contra incendios y abandono deberán realizarse:
 + De forma que perturben lo menos posible los tiempos de descanso y no provoquen fatiga.
-- Siempre fuera de la jornada ordinaria, y se retribuyen como horas extraordinarias.
-- Siempre en puerto, con el buque atracado y la tripulación libre de toda guardia.
+- Fuera de la jornada ordinaria, y se retribuyen como horas extraordinarias.
+- En puerto, con el buque atracado y la tripulación libre de toda guardia.
 - Una vez al mes como máximo, para no reducir los períodos mínimos de descanso de la tripulación.
 E: Art. 17.5.
 
@@ -104,7 +104,7 @@ E: Art. 18.a).
 P: Conforme al artículo 18 del Real Decreto 1561/1995, si al finalizar el período de embarque no se hubieran disfrutado todos los días de descanso semanal:
 + Se acumularán para disfrutarlos en una permanencia prolongada en puerto o unidos al período de vacaciones.
 - Se perderán, salvo que el trabajador los haya reclamado por escrito al capitán antes de desembarcar.
-- Se abonarán siempre en metálico al precio de la hora ordinaria, en la liquidación del período de embarque.
+- Se abonarán en metálico al precio de la hora ordinaria, en la liquidación del período de embarque.
 - Se descontarán del período de vacaciones anuales del trabajador en la forma que determine el armador.
 E: Art. 18.b).
 
@@ -112,12 +112,12 @@ P: Según el artículo 18.c) del Real Decreto 1561/1995, garantizado en todo cas
 + Hasta un máximo de la mitad de los restantes días de descanso no disfrutados.
 - La totalidad de los días de descanso no disfrutados durante el período de embarque.
 - Hasta un máximo de la tercera parte de los días de descanso no disfrutados.
-- Únicamente los días de descanso no disfrutados por causa de fuerza mayor.
+- La totalidad de los días de descanso no disfrutados.
 E: Art. 18.c).
 
 P: De acuerdo con el artículo 18 bis.1 del Real Decreto 1561/1995, el cuadro con la organización del trabajo a bordo de los buques mercantes deberá estar redactado:
 + En el idioma común de trabajo a bordo y en inglés.
-- Exclusivamente en castellano y en el idioma del armador.
+- En castellano y en el idioma del armador.
 - En castellano y en las lenguas cooficiales de la matrícula.
 - En el idioma del Estado del puerto en que haga escala el buque.
 E: Art. 18 bis.1, conforme al modelo del anexo I.
@@ -173,9 +173,9 @@ E: Art. 2.4.
 
 P: De acuerdo con el artículo 4.2 del Real Decreto 525/2002, el inspector llevará a cabo una inspección más detallada en materia de horas de trabajo y descanso:
 + Cuando se haya recibido una denuncia o haya indicios de que la tripulación está excesivamente fatigada.
-- En todo caso cuando el buque enarbole el pabellón de un Estado que no sea miembro de la Unión Europea ni del EEE.
+- Cuando el buque enarbole el pabellón de un Estado que no sea miembro de la Unión Europea ni del EEE.
 - Siempre que el buque haga escala por primera vez en un puerto español en los últimos doce meses.
-- Únicamente a petición del Estado del pabellón o del cónsul del Estado de abanderamiento del buque.
+- A petición del Estado del pabellón o del cónsul del Estado de abanderamiento del buque.
 E: Art. 4.2.
 
 P: Conforme al artículo 5.2 del Real Decreto 525/2002, cuando resulte probado que la tripulación de guardia está excesivamente fatigada, la Capitanía Marítima:

@@ -89,7 +89,7 @@ E: Art. 3.
 
 P: Según el artículo 6 del Real Decreto 1027/1989, el titular de un buque, embarcación o artefacto naval:
 + Está obligado a solicitar tanto la matriculación como la baja en la lista correspondiente.
-- Solo está obligado a solicitar la matriculación, porque la baja siempre se tramita de oficio.
+- Solo está obligado a solicitar la matriculación, porque la baja se tramita de oficio.
 - Solo está obligado a solicitar la baja, porque la matrícula la abre el astillero constructor.
 - No tiene obligación alguna, porque ambos actos corresponden a la Capitanía Marítima.
 E: Art. 6.
@@ -147,7 +147,7 @@ P: Conforme al artículo 13 del Real Decreto 1027/1989, el puerto de matrícula 
 + Lo elige el titular, y la matrícula definitiva es permanente e invariable mientras arbole el pabellón nacional.
 - Lo asigna la Dirección General según el astillero, y puede cambiarse cada vez que cambia el armador.
 - Lo elige el titular, pero debe cambiarse cada vez que el buque cambia de lista dentro del registro.
-- Es siempre el del lugar de construcción, y solo puede cambiarse por autorización del Ministro.
+- Es el del lugar de construcción, y solo puede cambiarse por autorización del Ministro.
 E: Art. 13.
 
 P: Según el artículo 14 del Real Decreto 1027/1989, se entiende por abanderamiento de un buque:
@@ -348,7 +348,7 @@ E: Art. 58. Los cambios de lista o nombre, el desguace y la enajenación al extr
 
 P: Según el artículo 60 del Real Decreto 1027/1989, la autorización para que un buque nacional utilice provisionalmente un pabellón extranjero se condiciona a que el contrato de arrendamiento haga constar que:
 + El buque recobrará el pabellón español si España entrase en guerra o el Gobierno exige el cese.
-- El arrendatario mantendrá una tripulación española de al menos el cincuenta por ciento.
+- El arrendatario mantendrá a bordo una tripulación mayoritariamente española.
 - El buque no podrá realizar tráficos de cabotaje entre puertos españoles durante el arriendo.
 - El arrendamiento no podrá superar los dos años ni prorrogarse sin nueva autorización.
 E: Art. 60, último párrafo.
@@ -398,7 +398,7 @@ E: Art. 1 del Reglamento ("supresión de las barreras técnicas que entorpecen l
 P: De acuerdo con el artículo 4 del Reglamento (CE) n.º 789/2004, el Estado miembro receptor, ante un buque de su ámbito con certificados válidos:
 + No podrá denegar su inscripción por motivos técnicos derivados de los convenios.
 - Podrá denegar su inscripción si el buque tiene más de quince años de antigüedad.
-- Deberá exigir siempre un reconocimiento de renovación antes de la inscripción.
+- Deberá exigir un reconocimiento de renovación antes de la inscripción.
 - Podrá denegar su inscripción si el buque no fue construido en un Estado miembro.
 E: Art. 4.1: siempre que cumplan las prescripciones pertinentes y lleven certificados válidos y equipos aprobados conforme a la Directiva 96/98/CE de equipos marinos. Según el art. 2.a, los convenios son el SOLAS 74, el de Líneas de Carga 66, el de Arqueo 69 y el MARPOL 73/78, con sus códigos obligatorios.
 
@@ -461,6 +461,6 @@ E: Art. 3, con el tamaño del art. 2.
 P: Conforme al artículo 4 del Real Decreto 2335/1980, los buques están obligados a izar el Pabellón nacional:
 + A la vista de buque de guerra o fortaleza, y a las entradas y salidas de puerto.
 - Solo durante la navegación nocturna y con visibilidad reducida en alta mar.
-- Únicamente cuando lo ordene el Capitán Marítimo del puerto en que se encuentren.
+- Cuando lo ordene el Capitán Marítimo del puerto en que se encuentren.
 - Solo en alta mar, nunca en puertos nacionales ni en las aguas interiores.
 E: Art. 4. En puerto, además, de sol a sol los días festivos y cuando lo disponga la autoridad.
