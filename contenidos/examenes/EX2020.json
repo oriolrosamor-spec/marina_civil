@@ -304,7 +304,7 @@
   {
    "n": 26,
    "bloque": "especifica",
-   "tema": "E004",
+   "tema": "E005",
    "enunciado": "Conforme al Texto Refundido de la Ley de Puertos del Estado y de la Marina Mercante aprobado por Real Decreto Legislativo 2/2011, de 5 de septiembre, en los puertos donde no existan Consejos de Navegación y Puerto podrán existir:",
    "a": "Consejos de Navegación presididos por el Presidente del Puerto, cuya composición y funcionamiento se determinará por Puertos del Estado.",
    "b": "Consejos de Seguridad Marítima presididos por el Capitán Marítimo, cuya composición y funcionamiento se determinarán reglamentariamente.",
@@ -544,7 +544,7 @@
   {
    "n": 46,
    "bloque": "especifica",
-   "tema": "E026",
+   "tema": "E028",
    "enunciado": "En relación con el capítulo II-1 del Convenio SOLAS 74/88, cuando la fuente de energía eléctrica de emergencia sea un generador, éste:",
    "a": "Tendrá obligatoriamente una fuente transitoria de energía eléctrica de emergencia, tanto si se trata de un buque de pasaje como de carga.",
    "b": "Tendrá una fuente transitoria de energía eléctrica de emergencia cuando se trate de un buque de carga, a menos que dicho generador arranque y suministre la carga necesaria tan rápidamente como sea posible, sin riesgo y a lo sumo en 45 segundos.",
@@ -580,7 +580,7 @@
   {
    "n": 49,
    "bloque": "especifica",
-   "tema": "E030",
+   "tema": "E032",
    "enunciado": "Según el capítulo II-2 del Convenio SOLAS 74/88, el Manual de Seguridad Contraincendios:",
    "a": "Será independiente de los Manuales de formación.",
    "b": "Si no está escrito en inglés o francés, se acompañará de una traducción a estos idiomas.",
