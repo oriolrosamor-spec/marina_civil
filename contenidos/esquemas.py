@@ -67,7 +67,7 @@ def leer(codigo):
 
 
 def a_html(md):
-    out = subprocess.run(["pandoc", "-f", "markdown", "-t", "html5"], input=md,
+    out = subprocess.run(["pandoc", "-f", "markdown-fancy_lists", "-t", "html5"], input=md,
                          capture_output=True, text=True, check=True).stdout
     return re.sub(r"⭐\s?(\d{4})", r'<span class="estrella">★\1</span>', out)
 
@@ -78,7 +78,7 @@ def pagina(codigo, meta, cuerpo):
         cabecera, _, resto = bloque.partition("\n")
         m = re.match(r"(.*?)\s*\{(\w+)\}\s*$", cabecera)
         titulo, color = (m.group(1), m.group(2)) if m else (cabecera, "gris")
-        resto = re.sub(r"^(>.*)$", r"\1\n", resto, flags=re.M)  # la cita no absorbe la lista siguiente
+        resto = re.sub(r"^(>.*)$", r"\n\1\n", resto, flags=re.M)  # la cita, aislada de las listas de antes y después
         cajas.append(f'<section class="caja">'
                      f'<h2>{html.escape(titulo)}</h2>{a_html(resto)}</section>')
     e = html.escape
