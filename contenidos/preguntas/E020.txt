@@ -3,16 +3,16 @@
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # Incluye las cuestiones preguntadas por el Tribunal: suministro de alimentos a bordo a cargo del armador (2024 y 2026).
 
-P: Conforme al artículo 5 del Real Decreto 618/2020, de 30 de junio, por el que se establecen mejoras en las condiciones de trabajo en el sector pesquero, ¿quién deberá garantizar el suministro de alimentos a bordo?
-+ El armador.
-- El patrón.
-- El consignatario.
-- La tripulación en su conjunto.
-E: Art. 5.1: el armador garantiza alimentos de valor nutritivo, calidad y cantidad suficientes, y agua potable suficiente (preguntado en 2024 y 2026).
+P: Según el artículo 5.1 del Real Decreto 618/2020, ¿qué debe garantizar el armador de un buque de pesca en materia de alimentación?
++ Alimentos de valor nutritivo, calidad y cantidad suficientes, y agua potable suficiente.
+- Solo el agua potable, pues los alimentos los aporta cada pescador al embarcar.
+- Un menú semanal aprobado por la Capitanía Marítima antes de cada marea.
+- Una cantina a bordo en la que los pescadores adquieran sus alimentos.
+E: Art. 5.1: el armador garantiza alimentos de valor nutritivo, calidad y cantidad suficientes, y agua potable suficiente (preguntado en 2024 y 2026: quién garantiza el suministro, el armador).
 
 P: Según el artículo 5.2 del Real Decreto 618/2020, los alimentos y el agua potable proporcionados a bordo:
 + No suponen coste para el pescador, aunque el armador puede recuperarlo como coste de explotación si lo prevé el convenio de remuneración a la parte o el contrato.
-- Se descuentan siempre del salario del pescador en la liquidación de cada marea, salvo que el convenio colectivo establezca otra cosa distinta.
+- Se descuentan del salario del pescador en la liquidación de cada marea, salvo que el convenio colectivo establezca otra cosa distinta.
 - Se pagan a partes iguales entre armador y pescadores, salvo en los buques que permanezcan en la mar menos de veinticuatro horas.
 - Corren a cargo del pescador cuando la remuneración sea a la parte, y a cargo del armador cuando se trate de un salario fijo mensual o semanal.
 E: Art. 5.2: sin coste para el pescador; recuperable como costes de explotación si lo estipula un convenio con remuneración a la parte o el contrato.
@@ -138,8 +138,8 @@ E: Art. 7.1.c).iii; también cuando se haya instalado la quilla o se haya inicia
 
 P: Según el artículo 7.2 del Real Decreto 618/2020, pueden acogerse a las excepciones del anexo II los buques de pesca que:
 + Permanezcan habitualmente en el mar menos de 24 horas, siempre que los pescadores no vivan a bordo con el buque amarrado.
-- Tengan una eslora inferior a doce metros, siempre que realicen la pesca exclusivamente en aguas interiores marítimas.
-- Faenen exclusivamente en zonas tropicales, siempre que dispongan de un sistema de aire acondicionado en el alojamiento.
+- Tengan una eslora inferior a doce metros, siempre que realicen la pesca en aguas interiores marítimas.
+- Faenen en zonas tropicales, siempre que dispongan de un sistema de aire acondicionado en el alojamiento.
 - Lleven a bordo menos de cinco pescadores, siempre que la Capitanía Marítima lo autorice expresamente para cada marea.
 E: Art. 7.2 y anexo II.
 
@@ -215,7 +215,7 @@ E: DF 4.ª. El resto se dicta al amparo del 149.1.7.ª y la DF 3.ª del 149.1.19
 
 P: De acuerdo con la disposición final séptima del Real Decreto 618/2020, los incumplimientos de sus disposiciones quedan sometidos al régimen de responsabilidades previsto en:
 + La LISOS, el título IV del libro tercero del TRLPEMM y el título V de la Ley 3/2001, de Pesca Marítima del Estado.
-- Exclusivamente la Ley sobre Infracciones y Sanciones en el Orden Social, aprobada por Real Decreto Legislativo 5/2000.
+- La Ley sobre Infracciones y Sanciones en el Orden Social, sin aplicación del TRLPEMM ni de la Ley de Pesca.
 - El Código Penal y la Ley 14/2014, de Navegación Marítima, en lo relativo a la responsabilidad del armador.
 - La Ley 31/1995, de Prevención de Riesgos Laborales, y el reglamento de los servicios de prevención.
 E: DF 7.ª.
@@ -292,7 +292,7 @@ E: Anexo I, apartado 7.
 
 P: Según los apartados 25 y 39 del anexo I del Real Decreto 618/2020, los dormitorios y los comedores:
 + No podrán estar situados en ningún caso delante del mamparo de colisión.
-- Deberán estar situados siempre a proa del mamparo de colisión, lejos de las máquinas.
+- Deberán estar situados a proa del mamparo de colisión, lejos de las máquinas.
 - Podrán estar delante del mamparo de colisión solo en los buques de menos de 24 metros.
 - Deberán situarse por encima de la cubierta de francobordo en todos los buques pesqueros.
 E: Anexo I, apartados 25 y 39.
@@ -320,7 +320,7 @@ E: Anexo I, apartados 29 y 30; en buques de 24 m o más caben excepciones autori
 
 P: Conforme al apartado 32 del anexo I del Real Decreto 618/2020, en los buques de eslora igual o superior a 24 metros, los dormitorios de los oficiales:
 + Se destinarán, cuando sea posible, a una sola persona, y en ningún caso tendrán más de dos literas.
-- Se destinarán siempre a una sola persona y deberán disponer de aseo privado con ducha y retrete.
+- Se destinarán a una sola persona y deberán disponer de aseo privado con ducha y retrete.
 - Podrán alojar hasta cuatro oficiales, siempre que dispongan de un escritorio para cada uno de ellos.
 - Se destinarán a dos personas como máximo, salvo el del capitán o patrón, que será individual.
 E: Anexo I, apartado 32.
@@ -355,7 +355,7 @@ E: Anexo I, apartado 54.
 
 P: De acuerdo con el apartado 56 del anexo I del Real Decreto 618/2020, el coste de la ropa blanca proporcionada a los pescadores:
 + Podrá recuperarse como gastos de explotación si así lo estipula un convenio colectivo o el contrato de trabajo.
-- Corre siempre a cargo del pescador, que deberá aportar su propia ropa de cama y su ropa blanca al embarcar.
+- Corre a cargo del pescador, que deberá aportar su propia ropa de cama y su ropa blanca al embarcar.
 - No podrá recuperarse en ningún caso, al ser una obligación del armador sin posibilidad de repercusión.
 - Se repartirá a partes iguales entre el armador y los pescadores, salvo pacto en contrario del convenio.
 E: Anexo I, apartado 56.
@@ -369,7 +369,7 @@ E: Anexo I, apartado 58.
 
 P: Conforme al apartado 62 del anexo I del Real Decreto 618/2020, los recipientes de gas butano o propano utilizados para cocinar deberán mantenerse:
 + En la cubierta exterior, dentro de un refugio que los resguarde de las fuentes de calor y los choques.
-- En la propia cocina, sujetos con trincas y alejados al menos un metro de los fogones y de la despensa.
+- En la propia cocina, sujetos con trincas y alejados un metro de los fogones y de la despensa.
 - En la sala de máquinas, en un pañol estanco dotado de detección de gases y de ventilación forzada.
 - En la bodega de pescado, por ser el espacio con temperatura más baja y estable de todo el buque.
 E: Anexo I, apartado 62.
@@ -406,7 +406,7 @@ P: De acuerdo con el artículo 10.3 del Real Decreto 723/2026, en relación con 
 + El pescador puede pedir asesoramiento legal, y el contrato hace constar si lo ha usado o no.
 - El contrato debe visarlo la Capitanía Marítima antes del enrolamiento del pescador a bordo.
 - El contrato debe firmarse ante notario cuando el pescador sea extranjero de un tercer Estado.
-- El asesoramiento legal es obligatorio y su coste corre siempre a cargo del armador del buque.
+- El asesoramiento legal es obligatorio y su coste corre a cargo del armador del buque.
 E: Art. 10.3 del RD 723/2026.
 
 P: Según la disposición adicional segunda del Real Decreto 723/2026, el Servicio Público de Empleo Estatal pondrá a disposición de armadores y pescadores un modelo de contrato de trabajo redactado en:

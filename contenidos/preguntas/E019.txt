@@ -19,8 +19,8 @@ E: Art. II.1.f).
 
 P: Conforme al artículo II del Convenio sobre el Trabajo Marítimo, 2006, ¿qué abarca la expresión «acuerdo de empleo de la gente de mar»?
 + Tanto el contrato de trabajo como el contrato de enrolamiento
-- Únicamente el convenio colectivo aplicable al buque
-- Únicamente el contrato de enrolamiento firmado ante la autoridad
+- El convenio colectivo aplicable al buque
+- El contrato de enrolamiento firmado ante la autoridad
 - El contrato de fletamento y el conocimiento de embarque
 E: Art. II.1.g).
 
@@ -47,7 +47,7 @@ E: Art. V.7: cláusula de «trato no más favorable».
 
 P: Conforme al artículo VI del Convenio sobre el Trabajo Marítimo, 2006, ¿qué partes del Convenio son obligatorias?
 + El Reglamento y la parte A del Código
-- Únicamente los artículos del Convenio, sin el Código
+- Los artículos del Convenio, sin el Código
 - El Reglamento y la parte B del Código, de orientación
 - Todo el Código, partes A y B incluidas
 E: Art. VI.1: la parte B del Código no es obligatoria.
@@ -66,26 +66,26 @@ P: Conforme al artículo XVI del Convenio sobre el Trabajo Marítimo, 2006, ¿qu
 - Solo la versión inglesa
 E: Art. XVI.
 
-P: ¿Cuál es el órgano ejecutivo de la Organización Internacional del Trabajo?
-+ El Consejo de Administración
-- La Oficina Internacional del Trabajo
-- La Conferencia Internacional del Trabajo
-- La Asamblea Internacional del Trabajo
-E: El Consejo de Administración fija el orden del día de la Conferencia y dirige la Oficina. Pregunta del Tribunal (2020).
+P: En la Organización Internacional del Trabajo, ¿qué función corresponde al Consejo de Administración?
++ Es el órgano ejecutivo
+- Ejerce la secretaría permanente
+- Adopta los convenios y recomendaciones
+- Es el depositario del CTM 2006
+E: El Consejo de Administración es el órgano ejecutivo de la OIT: fija el orden del día de la Conferencia y dirige la Oficina (pregunta de 2020).
 
-P: ¿Quién ejerce la secretaría permanente de la Organización Internacional del Trabajo?
-+ La Oficina Internacional del Trabajo
-- La Asamblea de la OMI
-- El Comité de cooperación técnica
-- La Secretaría de la OMI
-E: La Oficina, dirigida por el Director General, que es depositario del CTM. Pregunta del Tribunal (2022).
+P: En la Organización Internacional del Trabajo, ¿qué es la Oficina Internacional del Trabajo?
++ La secretaría permanente, dirigida por el Director General
+- El órgano ejecutivo que fija el orden del día de la Conferencia
+- La asamblea general que adopta las normas del trabajo
+- Un comité mixto de la OIT y la OMI para la gente de mar
+E: La Oficina Internacional del Trabajo es la secretaría permanente de la OIT; la dirige el Director General, depositario del CTM 2006 (pregunta de 2022).
 
-P: ¿Qué órgano de la Organización Internacional del Trabajo establece las normas internacionales del trabajo y define sus políticas generales?
-+ La Conferencia Internacional del Trabajo
-- La Oficina del Trabajo
-- El Comité Mundial de Administración
-- La Secretaría General de los Trabajadores
-E: La Conferencia adoptó el CTM el 23 de febrero de 2006. Pregunta del Tribunal (2024).
+P: En la Organización Internacional del Trabajo, ¿qué funciones tiene la Conferencia Internacional del Trabajo?
++ Adopta las normas internacionales del trabajo y define la política general
+- Actúa como órgano ejecutivo y dirige la Oficina Internacional del Trabajo
+- Ejerce la secretaría permanente y registra las ratificaciones del CTM
+- Inspecciona los buques de los Estados miembros en sus puertos
+E: La Conferencia Internacional del Trabajo es la asamblea general de la OIT: adopta convenios y recomendaciones y define la política general (pregunta de 2024).
 
 P: Conforme a la norma A1.1 del Convenio sobre el Trabajo Marítimo, 2006, ¿cuál es la edad mínima para trabajar a bordo?
 + 16 años
@@ -180,7 +180,7 @@ E: Norma A2.3.11.
 
 P: Conforme a la norma A2.3 del Convenio sobre el Trabajo Marítimo, 2006, ¿puede el capitán exigir trabajo por encima de los límites de horas?
 + Sí, por la seguridad inmediata del buque, las personas o la carga, o para socorrer a otros
-- No, en ningún caso, porque los límites de horas de trabajo son siempre absolutos
+- No, porque los límites de horas de trabajo no admiten excepción alguna
 - Sí, cuando lo autorice previamente por escrito el armador para una travesía
 - Solo en puerto, para completar las operaciones de carga y descarga del buque
 E: Norma A2.3.14: después debe conceder un periodo de descanso adecuado.
@@ -210,7 +210,7 @@ P: Conforme a la norma A2.5.1 del Convenio sobre el Trabajo Marítimo, 2006, si 
 + Recuperar del armador los gastos ocasionados por la repatriación de la gente de mar
 - Exigir a la gente de mar que asuma el 50 % de los gastos de su repatriación
 - Exigir al Estado del que sea nacional el marino que organice la repatriación
-- Desentenderse, porque la repatriación corresponde siempre al Estado del puerto
+- Desentenderse, porque la repatriación corresponde al Estado del puerto
 E: Norma A2.5.1.5: el pabellón organiza la repatriación y puede recuperar los gastos del armador. Pregunta del Tribunal (2022).
 
 P: Conforme a la norma A2.5.1 del Convenio sobre el Trabajo Marítimo, 2006, ¿puede el armador exigir al marino un anticipo para su repatriación?
@@ -243,7 +243,7 @@ E: Regla 2.7 y norma A2.7. Pregunta del Tribunal (2025).
 
 P: Conforme a la norma A2.6 del Convenio sobre el Trabajo Marítimo, 2006, ¿qué debe pagar el armador en caso de pérdida o naufragio del buque?
 + Una indemnización a cada marino por el desempleo resultante
-- Únicamente los gastos de repatriación de la tripulación
+- Los gastos de repatriación de la tripulación
 - El salario de un año a cada miembro de la tripulación
 - Nada, porque la indemnización corresponde al Estado del pabellón
 E: Norma A2.6.1.
@@ -348,7 +348,7 @@ E: Norma A5.1.4.4.
 
 P: Según el artículo 3 del Real Decreto 357/2015, ¿quiénes garantizan los mecanismos de control del CTM 2006 en los buques españoles?
 + La Inspección de Trabajo y Seguridad Social, el Instituto Social de la Marina y la DGMM
-- Exclusivamente el Ministerio de Transportes, a través de la Dirección General de la Marina Mercante
+- El Ministerio de Transportes, a través de la Dirección General de la Marina Mercante
 - El Instituto Nacional de Seguridad y Salud en el Trabajo y las Capitanías Marítimas
 - Las organizaciones reconocidas y las sociedades de clasificación autorizadas
 E: Art. 3.1. Pregunta del Tribunal (2018).

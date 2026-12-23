@@ -38,12 +38,12 @@ P: De acuerdo con el artículo 3 del Real Decreto 36/2014, ¿a partir de qué es
 - Más de 50 metros
 E: Art. 3.2. En los buques menores, solo cuando lo establezca la normativa vigente.
 
-P: De acuerdo con el artículo 4 del Real Decreto 36/2014, ¿cuál de los siguientes títulos NO está regulado por esta norma?
-+ Marinero de máquinas de primera
-- Mecánico mayor naval de pesca
-- Patrón de litoral de pesca
-- Patrón local de pesca marítima
-E: Art. 4.1. Pregunta del Tribunal (2018).
+P: De acuerdo con el Real Decreto 36/2014, ¿a qué ámbito pertenece el título de marinero de máquinas de primera?
++ A la Marina Mercante, porque no es un título del sector pesquero
+- A la sección de máquinas de los títulos profesionales de pesca
+- A la sección de puente de los títulos profesionales de pesca
+- A los títulos de pesca que expiden las comunidades autónomas
+E: Art. 4 RD 36/2014: ocho títulos de pesca en tres secciones. «Marinero de máquinas de primera» y «patrón portuario» son títulos de la Marina Mercante (pregunta de 2018).
 
 P: De acuerdo con el artículo 4 del Real Decreto 36/2014, ¿cuántos títulos profesionales de pesca establece?
 + Ocho
@@ -313,9 +313,9 @@ E: Art. 16.2: tampoco los de pabellón de países no cooperantes contra la pesca
 
 P: De acuerdo con el artículo 17 del Real Decreto 36/2014, ¿qué pueden usar los centros que forman patrones costeros polivalentes y locales si no tienen simuladores?
 + Rosas de maniobra acompañadas, si es posible, de un buque de prácticas
-- Únicamente prácticas en buques de pesca comerciales durante seis meses
+- Prácticas en buques de pesca comerciales durante seis meses
 - Programas informáticos de navegación aprobados por cada comunidad autónoma
-- Nada, porque el uso de simuladores es siempre obligatorio para todos
+- Nada, porque el uso de simuladores es obligatorio para todos
 E: Art. 17.3.
 
 P: De acuerdo con el artículo 18 del Real Decreto 36/2014, ¿en qué idiomas se expiden como mínimo los títulos?

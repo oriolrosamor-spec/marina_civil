@@ -24,12 +24,12 @@ P: De acuerdo con la disposición final de la Orden FOM/2296/2002, ¿cuándo ent
 - A los seis meses de su publicación en el BOE
 E: Disposición final.
 
-P: De acuerdo con el artículo 4 de la Orden FOM/2296/2002, ¿cuál de los siguientes NO es un certificado de especialidad?
-+ Marinero de puente
-- Formación básica
-- Avanzado en lucha contra incendios
-- Buques petroleros
-E: El art. 4 enumera 13 certificados. Marinero de puente es un título (hoy certificado de suficiencia) cuyo programa regula el art. 2. Pregunta del Tribunal (2025).
+P: Conforme a la Orden FOM/2296/2002, ¿qué regula la Orden respecto de Marinero de Puente?
++ Su programa de formación, pues no es un certificado de especialidad
+- Su expedición como uno de los certificados de especialidad del artículo 4
+- Su reconocimiento como certificado de suficiencia del Convenio STCW
+- Su sustitución por una autorización de la Administración marítima
+E: Arts. 2 a 4 de la Orden: Marinero de Puente, Marinero de Máquinas y Patrón Portuario no son certificados de especialidad; la Orden regula sus programas de formación. El art. 4 enumera 13 certificados (formación básica, avanzado en lucha contra incendios, buques petroleros…). Pregunta de 2025.
 
 P: De acuerdo con el artículo 4 de la Orden FOM/2296/2002, ¿cuál de los siguientes es un certificado de especialidad?
 + Radar de punteo automático (ARPA)
@@ -279,13 +279,13 @@ E: Art. 19.4: si no subsana, se archivan las actuaciones previa resolución.
 P: De acuerdo con el artículo 20.1 de la Orden FOM/2296/2002, ¿puede embarcar en un buque español un tripulante con un certificado de especialidad extranjero?
 + Sí, si el Estado cumple el STCW y así lo ha reconocido el Comité de Seguridad Marítima de la OMI
 - Sí, en cualquier caso, siempre que el certificado esté redactado en castellano o en inglés
-- No, los certificados de especialidad deben ser expedidos siempre por la DGMM
+- No, los certificados de especialidad deben ser expedidos por la DGMM
 - Sí, solo si el Estado tiene un convenio bilateral con España y lo autoriza la DGMM
 E: Art. 20.1: el certificado debe citar la regla aplicable y conferir facultades iguales o superiores. Pregunta del Tribunal (2024 y 2026).
 
 P: De acuerdo con el artículo 20.1 de la Orden FOM/2296/2002, ¿qué facultades debe conferir un certificado extranjero para ser aceptado?
 + Las mismas facultades o superiores a las definidas en la Orden
-- Únicamente las facultades mínimas del Código de Formación
+- Las facultades mínimas del Código de Formación, aunque sean inferiores
 - Las que determine en cada caso el capitán del buque español
 - Cualesquiera, si lo expide un Estado miembro de la OMI
 E: Art. 20.1.

@@ -122,12 +122,12 @@ P: Conforme a la normativa vigente, ¿qué norma fija hoy las condiciones para d
 - El Convenio n.º 185 de la OIT sobre documentos de identidad de la gente de mar
 E: La Orden solo sigue vigente en lo que no se oponga al RD 269/2022 (DT 4.ª).
 
-P: Conforme a la Orden de 21 de junio de 2001 sobre tarjetas profesionales de la Marina Mercante, ¿qué documentación NO tiene validez a efectos de acreditar periodos de embarco?
-+ Hoja de servicios
-- Libreta marítima original
-- Contrato de trabajo
-- Certificado de la empresa naviera
-E: Artículo 6, regla 5.ª (pregunta de 2017).
+P: Conforme al artículo 6 de la Orden de 21 de junio de 2001, en un buque extranjero, ¿con qué se acreditan los periodos de embarco, junto con la declaración y el certificado de la naviera?
++ Con los contratos de trabajo y el «discharge book» o «seamen book»
+- Con la hoja de servicios visada por la Capitanía Marítima
+- Con el rol de despacho y dotación del buque extranjero
+- Con una certificación del cónsul del Estado del pabellón
+E: Artículo 6, regla 5.ª: en buques extranjeros, contratos de trabajo y «discharge book» o «seamen book»; en españoles, la libreta marítima. La hoja de servicios dejó de ser válida (pregunta de 2017).
 
 P: De acuerdo con el artículo 6 de la Orden de 21 de junio de 2001, para computar un periodo de embarco el buque deberá haber estado navegando, al menos:
 + El 50 % del respectivo periodo
@@ -139,7 +139,7 @@ E: Artículo 6, regla 2.ª.
 P: De acuerdo con el artículo 6 de la Orden de 21 de junio de 2001, los periodos de embarco en buques de recreo o deporte:
 + Deben hacerse ejerciendo funciones profesionales acreditadas con documentación oficial
 - No son válidos en ningún caso para obtener títulos profesionales de la Marina Mercante española
-- Son válidos siempre, aunque se hagan como propietario o como simple acompañante
+- Son válidos aunque se hagan como propietario o como simple acompañante
 - Solo son válidos si el buque está abanderado en otro Estado de la Unión Europea
 E: Artículo 6, regla 3.ª: por ejemplo, contrato de trabajo y certificados de la Seguridad Social.
 
@@ -159,7 +159,7 @@ E: Artículo 6, regla 4.ª, letra c).
 
 P: De acuerdo con el artículo 6 de la Orden de 21 de junio de 2001, en caso de buques extranjeros, el certificado de la empresa naviera:
 + Podrá emitirse en idioma inglés según el modelo del anexo IV
-- Deberá emitirse siempre en español, con traducción jurada
+- Deberá emitirse en español, con traducción jurada
 - Deberá estar legalizado por el consulado español del país
 - No es necesario si se aporta la libreta marítima española
 E: Artículo 6, regla 4.ª, letra b): firmado por el capitán o la naviera.
@@ -238,7 +238,7 @@ P: De acuerdo con la disposición adicional segunda de la Orden de 21 de junio d
 + La certificación de haber superado la prueba de legislación marítima española
 - Un certificado de penales del país de origen legalizado por el consulado
 - Un certificado de nivel de español expedido por el Instituto Cervantes
-- Un contrato de trabajo con una naviera española de al menos un año
+- Un contrato de trabajo con una naviera española de un año
 E: DA 2.ª.2.b); también el título con su refrendo STCW, con traducción jurada si es preciso.
 
 P: De acuerdo con la disposición transitoria tercera de la Orden de 21 de junio de 2001, añadida por el RD 269/2022, ¿qué se aporta, junto con 12 meses de embarco, para revalidar una tarjeta obtenida con estudios que no incluían todas las competencias del Código STCW?
@@ -285,7 +285,7 @@ E: Artículo 1.1.
 
 P: De acuerdo con el Convenio n.º 185 de la OIT, ¿puede aplicarse a la pesca marítima comercial?
 + Sí, previa consulta con las organizaciones de armadores y trabajadores pesqueros
-- No, la pesca queda excluida del Convenio en todo caso y sin excepción alguna
+- No, la pesca queda excluida del Convenio sin excepción alguna
 - Sí, de forma obligatoria a todos los buques pesqueros de más de 24 metros
 - Solo si la Organización Marítima Internacional lo autoriza para cada Estado
 E: Artículo 1.3.
@@ -318,11 +318,11 @@ P: De acuerdo con el artículo 3 del Convenio n.º 185 de la OIT, ¿qué tamaño
 - El que fije cada Estado, sin límite en el Convenio
 E: Artículo 3.4.
 
-P: Conforme al Convenio n.º 185 de la OIT sobre los documentos de identidad de la gente de mar (revisado), 2003, el periodo máximo de validez del documento de identidad no podrá ser, en ningún caso, superior a:
-+ 10 años
-- 5 años, renovables
-- 4 años
-- 2 años
+P: Conforme al artículo 3.6 del Convenio n.º 185 de la OIT (revisado), 2003, un documento de identidad de la gente de mar expedido el 1 de marzo de 2020 podrá tener validez, como máximo, hasta:
++ El 1 de marzo de 2030
+- El 1 de marzo de 2025
+- El 1 de marzo de 2024
+- El 1 de marzo de 2022
 E: Artículo 3.6 (pregunta de 2021): sin perjuicio de su renovación al término de los cinco primeros años.
 
 P: De acuerdo con el artículo 3 del Convenio n.º 185 de la OIT, ¿cuál de estos datos del titular puede constar en el documento de identidad?
@@ -335,7 +335,7 @@ E: Artículo 3.7: nombre, sexo, fecha y lugar de nacimiento, nacionalidad, parti
 P: De acuerdo con el artículo 3 del Convenio n.º 185 de la OIT, los datos biométricos incorporados al documento deben cumplir, entre otros requisitos, que:
 + Sean visibles y no puedan reconstituirse a partir de la plantilla
 - Se guarden en secreto y no se muestren nunca al propio marino
-- Se obtengan siempre mediante un análisis de sangre del marino
+- Se obtengan mediante un análisis de sangre del marino
 - Se compartan libremente con cualquier autoridad sin restricción
 E: Artículo 3.8.b).
 
@@ -378,7 +378,7 @@ P: De acuerdo con el artículo 6 del Convenio n.º 185 de la OIT, ¿puede exigir
 + No, el permiso no se subordina a que el marino sea titular de un visado
 - Sí, siempre que el buque permanezca en el puerto más de 24 horas seguidas
 - Sí, si el marino no es nacional de un Estado de la Unión Europea
-- Sí, en todo caso, porque el documento no sustituye al visado
+- Sí, porque el documento no sustituye al visado
 E: Artículo 6.6.
 
 P: De acuerdo con el artículo 6 del Convenio n.º 185 de la OIT, las comprobaciones necesarias para autorizar la entrada del marino:
@@ -397,9 +397,9 @@ E: Artículo 6.7.
 
 P: De acuerdo con el Convenio n.º 185 de la OIT sobre los documentos de identidad de la gente de mar (revisado), 2003, el documento de identidad de la gente de mar:
 + Podrá ser custodiado por el capitán, con el consentimiento escrito del marino
-- Estará siempre en posesión del armador mientras dure el contrato
+- Estará en posesión del armador mientras dure el contrato
 - Podrá ser custodiado por la persona designada en tierra (DPA)
-- Estará siempre anexado al rol del buque mientras el marino esté embarcado a bordo
+- Estará anexado al rol del buque mientras el marino esté embarcado a bordo
 E: Artículo 7.1 (pregunta de 2022): en los demás casos estará siempre en posesión del marino.
 
 P: De acuerdo con el artículo 8 del Convenio n.º 185 de la OIT, ¿qué mayoría se necesita en la Conferencia Internacional del Trabajo para modificar los anexos del Convenio?

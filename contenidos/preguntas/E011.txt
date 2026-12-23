@@ -12,9 +12,9 @@ E: Art. 1.a) Convenio OMI: también atender las cuestiones administrativas y jur
 
 P: De acuerdo con el artículo 1 del Convenio Constitutivo de la OMI, ¿constituye discriminación la ayuda de un Gobierno a su marina mercante nacional?
 + No, si no se funda en medidas que restrinjan la libertad de los buques de cualquier pabellón
-- Sí, en todo caso, porque falsea la competencia en la navegación comercial internacional
+- Sí, porque falsea la competencia en la navegación comercial internacional
 - No, siempre que la autorice previamente el Consejo de la Organización por mayoría simple
-- Sí, salvo que se destine exclusivamente a fines de seguridad nacional del Estado que la otorga
+- Sí, salvo que se destine a fines de seguridad nacional del Estado que la otorga
 E: Art. 1.b) Convenio OMI: la ayuda para su desarrollo y a fines de seguridad nacional no es en sí discriminación con esa condición.
 
 P: De acuerdo con el artículo 1 del Convenio Constitutivo de la OMI, ¿qué cuestiones puede examinar la Organización a petición de cualquier órgano u organismo especializado de las Naciones Unidas?
@@ -250,7 +250,7 @@ E: Art. 30 Convenio OMI: elige anualmente su Mesa y establece su reglamento inte
 
 P: De acuerdo con el artículo 31 del Convenio Constitutivo de la OMI, ¿a qué se ajusta el Comité de Seguridad Marítima cuando ejerce funciones conferidas por otro convenio internacional?
 + A las disposiciones de ese convenio, especialmente a sus reglas de procedimiento
-- Exclusivamente al reglamento interior aprobado por la Asamblea de la Organización
+- Al reglamento interior que la Asamblea de la Organización aprueba para sus comités
 - A las instrucciones que le dicte en cada caso el Consejo de la Organización
 - A las normas de la Convención de Viena sobre el Derecho de los Tratados
 E: Art. 31 Convenio OMI, a reserva del art. 27.
@@ -378,7 +378,7 @@ P: De acuerdo con el artículo 67 del Convenio Constitutivo de la OMI, ¿con qu�
 + Con organizaciones internacionales no gubernamentales
 - Solo con organismos especializados de la ONU
 - Solo con organizaciones regionales de la UE
-- Con empresas navieras de los Estados miembros
+- Con las empresas navieras de los Estados miembros de la OMI
 E: Art. 67 Convenio OMI, en las cuestiones de su competencia.
 
 P: De acuerdo con el artículo 71 del Convenio Constitutivo de la OMI, ¿cuándo entra en vigor una enmienda al Convenio?
@@ -418,7 +418,7 @@ E: Art. 79 Convenio OMI.
 
 P: De acuerdo con el artículo 81 del Convenio Constitutivo de la OMI, ¿qué textos del Convenio son igualmente auténticos?
 + El español, el francés y el inglés
-- El inglés y el francés, únicamente
+- El inglés, el francés y el ruso
 - Los seis idiomas oficiales de la ONU
 - El inglés, el francés y el ruso
 E: Art. 81 Convenio OMI: el Convenio se depositó ante el Secretario General de las Naciones Unidas.

@@ -82,7 +82,7 @@ E: Art. 4.3: base de datos de inspecciones, herramienta de validación y program
 
 P: De acuerdo con el artículo 4 del Reglamento (UE) 2025/2434, ¿cuándo presta la Agencia apoyo operativo a las investigaciones de seguridad marítima de los Estados miembros?
 + A petición de sus autoridades de investigación y sin conflicto de intereses
-- Siempre, porque dirige todas las investigaciones de siniestros de la Unión
+- De oficio, porque dirige las investigaciones de siniestros de la Unión
 - Solo cuando el siniestro afecte a buques de pabellón de un tercer país
 - Nunca, porque las investigaciones son competencia exclusiva nacional
 E: Art. 4.4 Reglamento 2025/2434.

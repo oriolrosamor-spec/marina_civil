@@ -210,7 +210,7 @@ P: De acuerdo con el artículo 39 del Real Decreto 269/2022, ¿cuántos meses co
 + No más de 2 meses continuados
 - No más de 6 meses continuados
 - No más de 1 mes continuado
-- Ninguno, debe ser siempre navegando
+- Ninguno, debe ser en navegación
 E: Artículo 39.1; con turnos en tierra sin desenrolar se admite como máximo el 50 % (art. 39.2).
 
 P: De acuerdo con el artículo 41 del Real Decreto 269/2022, los periodos de embarco dejan de ser válidos para expedir o revalidar un título cuando han transcurrido:
@@ -308,7 +308,7 @@ P: De acuerdo con el artículo 64 del Real Decreto 269/2022, si el certificado m
 + Se expedirá o revalidará con expresión de esas restricciones
 - Se denegará hasta que se obtenga un certificado sin restricciones
 - Se expedirá sin restricciones, porque el certificado es favorable
-- Se expedirá solo para buques de navegación interior en todo caso
+- Se expedirá solo para buques de navegación interior
 E: Artículo 64.2; con «no apto» se deniega (art. 64.1).
 
 P: De acuerdo con el artículo 67 del Real Decreto 269/2022, el reconocimiento de títulos extranjeros que faculten para cargos con nivel de gestión exige, además:

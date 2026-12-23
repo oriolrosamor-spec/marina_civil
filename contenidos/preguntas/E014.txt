@@ -69,7 +69,7 @@ E: Sección A-I/1.1.6; la sección A-I/8 la exige a intervalos no superiores a c
 P: De acuerdo con la sección A-I/2 del Código de Formación STCW, enmendada en 2023, en los títulos y refrendos en formato electrónico:
 + No son necesarios el sello oficial, la fotografía ni la firma del marino
 - Es obligatoria la firma manuscrita del capitán en cada página
-- Debe adjuntarse siempre una copia en papel sellada por la Administración emisora
+- Debe adjuntarse una copia en papel sellada por la Administración emisora
 - Solo pueden emitirse para marineros y nunca para oficiales
 E: Sección A-I/2.4.4 (enmiendas de 2023, en vigor el 1 de enero de 2025).
 
@@ -89,7 +89,7 @@ E: Sección A-I/4.3; después se puede exigir la demostración de la competencia
 
 P: De acuerdo con la sección A-I/4 del Código de Formación STCW, ¿cuándo se evalúa en una inspección la competencia relacionada con la protección?
 + Solo para el personal con tareas de protección y con motivos fundados
-- Siempre, a toda la tripulación y en todas las inspecciones en puerto
+- A toda la tripulación y en todas las inspecciones en puerto
 - Nunca, porque la protección no forma parte del Convenio STCW
 - Solo a petición del oficial de protección de la instalación portuaria afectada
 E: Sección A-I/4.6; en los demás casos se limita a verificar títulos y refrendos.
@@ -157,11 +157,11 @@ P: De acuerdo con la sección A-II/1 del Código de Formación STCW, ¿cómo deb
 - En un certificado del armador, sin necesidad de supervisión a bordo
 E: Sección A-II/1.6.
 
-P: Conforme al Código de Formación STCW, ¿cuál de las siguientes competencias NO es de aplicación al marinero de la sección A-II/4?
-+ Contribuir al atraque, fondeo y otras operaciones de amarre
-- Gobernar el buque y cumplir las órdenes dadas en inglés al timonel
-- Utilizar el equipo de emergencia y aplicar procedimientos de emergencia
-- Contribuir a la vigilancia y el control de una guardia segura
+P: Conforme al Código de Formación STCW, ¿a qué marinero corresponde la competencia «contribuir al atraque, fondeo y otras operaciones de amarre»?
++ Al marinero de primera de puente (A-II/5)
+- Al marinero de guardia de navegación (A-II/4)
+- Al marinero de primera de máquinas (A-III/5)
+- Al marinero electrotécnico (A-III/7)
 E: Cuadro A-II/4 (pregunta de 2021). El amarre es del marinero de primera de puente (cuadro A-II/5).
 
 P: De acuerdo con el cuadro A-II/4 del Código de Formación STCW, ¿en qué idioma deben cumplirse las órdenes dadas al timonel?
@@ -371,7 +371,7 @@ P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, ¿cuándo
 + Durante el día, tras evaluar la situación y con asistencia inmediata disponible
 - Durante la noche, siempre que el radar esté funcionando correctamente
 - En cualquier momento, si el buque navega con el piloto automático
-- Nunca, porque el vigía debe ser siempre un marinero distinto del oficial
+- Nunca, porque el vigía debe ser un marinero distinto del oficial
 E: Parte 4-1, párrafo 16: teniendo en cuenta el tiempo, la visibilidad, el tráfico y los peligros para la navegación.
 
 P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, ¿puede considerarse que el timonel cumple funciones de vigía mientras gobierna el buque?
@@ -385,7 +385,7 @@ P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, si en el 
 + El relevo se demorará hasta que se haya dado fin a la operación
 - El oficial saliente entregará la guardia y abandonará el puente de inmediato
 - El oficial entrante asumirá la maniobra sin más explicaciones
-- El capitán deberá asumir siempre la guardia de navegación
+- El capitán deberá asumir la guardia de navegación
 E: Parte 4-1, párrafo 23.
 
 P: De acuerdo con la sección A-VIII/2 del Código de Formación STCW, si el capitán está presente en el puente, el oficial de guardia sigue siendo responsable de la navegación segura:

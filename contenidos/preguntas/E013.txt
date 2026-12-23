@@ -103,7 +103,7 @@ E: Art. XII.1.a) vii): o en el plazo que se fije, que no será inferior a un añ
 
 P: De acuerdo con el artículo XII del Convenio STCW 1978, una enmienda al anexo no se considera aceptada si, dentro del plazo, la rechazan:
 + Más de un tercio de las Partes o Partes con el 50 % del tonelaje mundial
-- Al menos dos Partes con flotas superiores al 10 % del tonelaje bruto mundial
+- Dos Partes con flotas superiores al 10 % del tonelaje bruto mundial
 - La mitad más una de las Partes, sea cual sea su tonelaje
 - Cualquier Parte que pertenezca al Comité de Seguridad Marítima
 E: Art. XII.1.a) vii) STCW.
@@ -118,7 +118,7 @@ E: Art. XII.1.a) ix), salvo para las Partes que la hayan rechazado.
 P: De acuerdo con el artículo XII del Convenio STCW 1978, ¿quién convoca una Conferencia de las Partes para examinar enmiendas?
 + La OMI, a solicitud de una Parte apoyada por un tercio de las Partes
 - El Secretario General de la ONU, a petición de cualquier Estado
-- La OIT, cuando lo pidan al menos cinco Estados con flota relevante
+- La OIT, cuando lo pidan cinco Estados con flota relevante
 - El país anfitrión, por acuerdo de su Gobierno con la Asamblea de la OMI
 E: Art. XII.1.b), en consulta con el Director General de la OIT. Así se adoptaron las enmiendas de Manila de 2010.
 
@@ -138,7 +138,7 @@ E: Art. XV: surte efecto doce meses después de la recepción de la notificació
 
 P: De acuerdo con el artículo XVII del Convenio STCW 1978, ¿en qué idiomas son igualmente auténticos los textos del Convenio?
 + Chino, español, francés, inglés y ruso
-- Inglés y francés exclusivamente
+- Inglés, francés y español
 - Inglés, francés, español y alemán
 - Todas las lenguas oficiales de la Unión Europea
 E: Art. XVII: se hacen traducciones oficiales al alemán y al árabe.
@@ -173,7 +173,7 @@ E: Regla I/2.1 (pregunta de 2024).
 
 P: De acuerdo con la regla I/2 del anexo del Convenio STCW, ¿en qué idioma estarán redactados los títulos?
 + En el idioma oficial del país que los expida, con traducción al inglés si no es este
-- En inglés exclusivamente y siguiendo el formato establecido por la OMI
+- En inglés y en el formato establecido por la OMI
 - En el idioma oficial del país, con traducción al francés si no es este
 - En el idioma oficial del país, con traducción al inglés, francés o español
 E: Regla I/2.3 (preguntas de 2017 y 2025).
@@ -287,7 +287,7 @@ P: De acuerdo con la regla II/2 del anexo del Convenio STCW, ¿qué periodo de e
 + 36 meses, reducibles a 24 si se han servido 12 como primer oficial
 - 12 meses en cualquier caso, sin posibilidad de reducción alguna
 - 24 meses, reducibles a 12 si se ha hecho un curso de simulador
-- 48 meses, de los cuales al menos 24 como primer oficial de puente titulado
+- 48 meses, de los cuales 24 como primer oficial de puente titulado
 E: Regla II/2.2.1.2; para primer oficial se exigen 12 meses (II/2.2.1.1).
 
 P: De acuerdo con la regla II/3 del anexo del Convenio STCW, ¿qué edad mínima debe tener el aspirante al título de capitán de buques de arqueo bruto inferior a 500 dedicados a viajes próximos a la costa?
@@ -332,12 +332,12 @@ P: De acuerdo con la regla III/3 del anexo del Convenio STCW, ¿puede quien est�
 - Solo si el buque realiza viajes próximos a la costa y con un práctico
 E: Regla III/3.3 STCW.
 
-P: Conforme al Convenio STCW 1978, ¿qué regla establece los requisitos mínimos de titulación del marinero de primera de máquinas en una cámara de máquinas con dotación permanente o sin ella?
-+ Regla III/5
-- Regla III/4
-- Regla II/5
-- Regla II/4
-E: Pregunta de 2021. III/4: marinero de guardia de máquinas; II/4 y II/5: marineros de puente.
+P: Conforme al Convenio STCW 1978, ¿qué establece la regla III/5 de su anexo?
++ Los requisitos mínimos de titulación del marinero de primera de máquinas
+- Los requisitos mínimos de titulación del marinero de guardia de máquinas
+- Los requisitos mínimos de titulación del marinero de primera de puente
+- Los requisitos mínimos de titulación del oficial electrotécnico
+E: Regla III/5 (pregunta de 2021). III/4: marinero de guardia de máquinas; II/5: marinero de primera de puente; III/6: oficial electrotécnico.
 
 P: De acuerdo con la regla III/6 del anexo del Convenio STCW, ¿a partir de qué potencia propulsora necesita título de competencia el oficial electrotécnico?
 + 750 kW
@@ -363,15 +363,15 @@ E: Regla V/1-1.4.2.2; el mismo esquema rige para quimiqueros (V/1-1.6) y gaseros
 P: Conforme al Convenio STCW 1978, la regla V/2 sobre formación y cualificación del personal de los buques de pasaje se aplicará a:
 + Capitanes, oficiales, marineros y demás personal de buques de pasaje en viajes internacionales
 - Capitanes y oficiales de puente, con exclusión de los marineros y del resto del personal
-- Únicamente a los marineros que asisten al pasaje, siendo potestativa para capitanes y oficiales
-- Exclusivamente a los auxiliares de pasaje de los buques que realizan viajes nacionales
+- A los marineros que asisten al pasaje, siendo potestativa para capitanes y oficiales
+- A los auxiliares de pasaje de los buques que realizan viajes nacionales
 E: Regla V/2.1 (preguntas de 2020 y 2026). La Administración decide su aplicación en viajes nacionales.
 
 P: De acuerdo con la regla V/2 del anexo del Convenio STCW, ¿quién debe superar la formación aprobada sobre gestión de emergencias y comportamiento humano en buques de pasaje?
 + Capitán, jefe de máquinas, primeros oficiales y responsables de la seguridad del pasaje
 - Todo el personal que preste servicio directo a los pasajeros en los espacios de pasaje
 - Solo los marineros asignados a las embarcaciones de supervivencia del buque
-- Únicamente el oficial de protección del buque designado por la compañía
+- El oficial de protección del buque designado por la compañía
 E: Regla V/2.8; se exige formación de repaso cada cinco años (V/2.4).
 
 P: De acuerdo con la regla V/3 del anexo del Convenio STCW, ¿a qué buques se refieren sus requisitos especiales de formación?
