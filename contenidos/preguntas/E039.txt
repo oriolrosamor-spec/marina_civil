@@ -42,12 +42,12 @@ P: Según la sección 1.4.2 del Código IMSBC, mantienen carácter de recomendac
 + La sección 11 (salvo 11.1.1), las secciones 12 y 13 y los apéndices distintos de los apéndices 1 y 5.
 - Las secciones 1 a 10, la sección 11.1.1 y la columna «Clasificación del peligro» de todas las fichas.
 - Las secciones 4 y 7, relativas a la aceptabilidad de las remesas y a las cargas que pueden licuarse.
-- Únicamente el apéndice 1 (fichas) y el apéndice 5 (nombres de expedición en tres idiomas).
+- El apéndice 1 (fichas) y el apéndice 5 (nombres de expedición en tres idiomas).
 E: Sección 1.4.2. También son informativos los textos «Descripción», «Características» (salvo «Clasificación del peligro»), «Peligro» y «Ficha de emergencia» de las fichas.
 
 P: Según la sección 1.2 del Código IMSBC, una carga que figure en el apéndice 1 se transporta de conformidad con:
 + Las disposiciones de su ficha y las establecidas en las secciones 1 a 10 y 11.1.1 del Código.
-- Las disposiciones de su ficha únicamente, sin aplicar las secciones generales del Código IMSBC.
+- Las disposiciones de su ficha sin aplicar las secciones generales del Código IMSBC.
 - Las secciones 1 a 13 y todos los apéndices, que tienen el mismo carácter obligatorio que las fichas.
 - Las instrucciones del fletador, que prevalecen sobre la ficha cuando lo acuerde con el capitán.
 E: Sección 1.2.2. Las fichas no son exhaustivas y el expedidor debe facilitar información actual y válida (sección 4.2).
@@ -68,7 +68,7 @@ E: Sección 1.3.1.1. Si no presenta peligros específicos, se autoriza y se info
 
 P: Según la sección 1.3.2 del Código IMSBC, la autoridad competente del puerto de embarque que autorice una carga no incluida en el Código presentará a la OMI la solicitud para incluirla en el apéndice 1:
 + En el plazo de un año desde la expedición del certificado entregado al capitán.
-- En el plazo de seis meses desde la llegada del buque al puerto de desembarque.
+- En el plazo de seis meses desde la llegada del buque al puerto de desembarque final.
 - En el plazo de cinco años, que es la validez máxima de las exenciones del Código.
 - En el plazo de tres meses desde que el expedidor informó de las características.
 E: Sección 1.3.2. Además entrega al capitán un certificado con las características de la carga y las condiciones de transporte.
@@ -82,8 +82,8 @@ E: Sección 1.5.3. Se remite copia a la OMI y los buques conservan a bordo un ej
 
 P: Según la sección 1.5.1 del Código IMSBC, pueden conceder exenciones las autoridades competentes:
 + Del Estado rector del puerto de salida, del Estado rector del puerto de llegada o del Estado de abanderamiento.
-- Únicamente del Estado de abanderamiento, previa consulta con la sociedad de clasificación que clasifica el buque.
-- Únicamente del Estado rector del puerto de salida, en su condición de autoridad del puerto de embarque.
+- De la sociedad de clasificación del buque, previa consulta con la Organización Marítima Internacional.
+- Del expedidor de la carga, en su condición de responsable de la remesa que se embarca.
 - De cualquier Estado ribereño por cuyas aguas haya de navegar el buque durante el viaje proyectado.
 E: Sección 1.5.1: la disposición alternativa debe ser al menos tan efectiva y segura como la del Código.
 
@@ -110,8 +110,8 @@ E: Sección 1.7. Una carga puede ser a la vez de los grupos A y B.
 
 P: Según la sección 1.7 del Código IMSBC, una carga sólida a granel de alta densidad es la que tiene:
 + Un factor de estiba igual o inferior a 0,56 m³/t.
-- Un factor de estiba igual o superior a 1,67 m³/t en todo caso.
-- Una densidad aparente superior a 1 000 kg/m³ en todo caso.
+- Un factor de estiba igual o superior a 1,67 m³/t.
+- Una densidad aparente superior a 1 000 kg/m³.
 - Un ángulo de reposo superior a 35° en la caja basculante.
 E: Sección 1.7. La densidad de 1 000 kg/m³ es un umbral del capítulo XII del SOLAS.
 
@@ -160,22 +160,22 @@ E: Sección 1.7. Si la carga es mercancía peligrosa, véase 4.1.1.
 P: Según la regla VII/7-2 del Convenio SOLAS, reproducida en la sección 1.6 del Código IMSBC, en los documentos relativos al transporte de mercancías peligrosas sólidas a granel:
 + Estas se designarán por el nombre de expedición de la carga a granel, sin admitirse solo nombres comerciales.
 - Bastará con indicar el nombre comercial, siempre que se acompañe de la ficha de datos de seguridad.
-- Se indicará únicamente la clase de peligro del Código IMDG, sin necesidad de nombre de expedición.
+- Se indicará la clase de peligro del Código IMDG, sin necesidad de nombre de expedición.
 - Se utilizará el nombre que figure en el certificado del LHT expedido por la entidad reconocida.
 E: Regla VII/7-2.1. El buque lleva además una lista o manifiesto especial, o un plano detallado de estiba (VII/7-2.2).
 
 P: Según la regla VII/7-4 del SOLAS, reproducida en el Código IMSBC, si se produce la pérdida efectiva o probable en el mar de mercancías peligrosas sólidas a granel, el capitán lo notificará sin demora:
 + Al Estado ribereño más próximo.
-- Al Estado de abanderamiento únicamente.
+- A la sociedad de clasificación del buque.
 - A la OMI, a través de la compañía.
 - Al puerto de destino de la carga.
 E: Regla VII/7-4.1. Si el buque es abandonado, asume la obligación la compañía (VII/7-4.2).
 
 P: Según la sección 2.1.3 del Código IMSBC, en relación con la regla II-1/5-1 del SOLAS, el capitán de un buque de carga deberá poder calcular la estabilidad:
 + En las peores condiciones previstas durante el viaje y a la salida, y demostrar que es satisfactoria.
-- Únicamente a la llegada a puerto, que es siempre la condición más desfavorable de consumos durante el viaje.
+- A la llegada a puerto, que es la condición más desfavorable de consumos durante el viaje.
 - Solo cuando transporte cargas del grupo A, para comprobar el efecto de una posible licuefacción.
-- Mediante los datos que le facilite el expedidor, sin necesidad de llevar cuadernillo de estabilidad.
+- Mediante los datos que le facilite el expedidor, sin necesidad de llevar a bordo cuadernillo de estabilidad.
 E: Sección 2.1.3.1: todo buque de carga regido por el SOLAS lleva cuadernillo de estabilidad.
 
 P: Según la sección 2.1.3.3 del Código IMSBC, las cargas de alta densidad deberán ir, en la medida de lo posible:
@@ -187,14 +187,14 @@ E: Sección 2.1.3.3. Si van en entrepuentes, se evitará sobrecargar la cubierta
 
 P: Según la sección 3.2.6 del Código IMSBC, en casos de emergencia podrá entrar en un espacio de carga:
 + Solo personal calificado, con aparatos respiratorios autónomos e indumentaria protectora y bajo la supervisión de un oficial responsable.
-- Cualquier tripulante, siempre que se haya ventilado el espacio durante al menos treinta minutos y se lleve un detector de gases.
+- Cualquier tripulante, siempre que se haya ventilado el espacio durante treinta minutos y se lleve un detector de gases.
 - Solo el capitán o el primer oficial, una vez comprobada la atmósfera con el instrumento de medición del oxígeno del buque.
-- Únicamente el personal de tierra de la terminal, ya que la tripulación no puede entrar en los espacios de carga en el mar.
+- El personal de tierra de la terminal, ya que la tripulación no puede entrar en los espacios de carga en el mar.
 E: Sección 3.2.6. Antes de entrar en espacios cerrados se siguen los procedimientos recomendados por la OMI (3.2.4).
 
 P: Según la sección 3.5.1 del Código IMSBC, salvo disposición expresa en contrario, cuando se transporten cargas que puedan desprender gases inflamables, los espacios de carga deberán contar con:
 + Ventilación mecánica.
-- Ventilación natural.
+- Ventilación natural continua.
 - Ventilación de superficie.
 - Inertización con nitrógeno.
 E: Sección 3.5.1: para gases tóxicos basta ventilación mecánica o natural; para gases inflamables, mecánica.
@@ -209,8 +209,8 @@ E: Sección 3.5.6 del Código IMSBC.
 P: Según la sección 3.5.2 del Código IMSBC, la ventilación de los espacios de carga podrá interrumpirse si pone en peligro el buque o la carga:
 + Salvo que dicha interrupción ocasione un riesgo de explosión.
 - Solo con autorización previa del Estado de abanderamiento.
-- En ningún caso, pues debe mantenerse durante todo el viaje.
-- Únicamente si la carga es del grupo C y no desprende ningún gas.
+- En ningún caso, pues la ventilación debe mantenerse durante todo el viaje.
+- Si la carga es del grupo C y no desprende ningún gas.
 E: Sección 3.5.2 del Código IMSBC.
 
 P: Según la sección 3.4.1 del Código IMSBC, el riesgo de explosión del polvo de algunas cargas sólidas a granel puede reducirse al mínimo:
@@ -223,7 +223,7 @@ E: Sección 3.4.1 del Código IMSBC.
 P: Según la sección 4.1.1 del Código IMSBC, cuando la carga sólida a granel se transporte por mar, se la identificará en su documentación de transporte:
 + Con el nombre de expedición de la carga a granel (NECG).
 - Con el nombre comercial que figure en el contrato de venta.
-- Con el número de la ONU únicamente, sin otra denominación.
+- Con el número de la ONU, sin otra denominación.
 - Con la denominación que fije el capitán al aceptar la carga.
 E: Sección 4.1.1.1. Si es mercancía peligrosa sin nombre genérico o N.E.P., el NECG es el nombre de expedición seguido del número ONU (4.1.1.2).
 
@@ -237,7 +237,7 @@ E: Sección 4.1.2 del Código IMSBC.
 P: Según la sección 4 del Código IMSBC, sobre la evaluación de la aceptabilidad de remesas para su embarque en condiciones de seguridad:
 + La documentación incluirá el NECG y, cuando se trate de mercancías peligrosas, el número de la ONU.
 - En la documentación de la mercancía bastará con indicar el nombre comercial de la mercancía peligrosa.
-- La documentación deberá incluir siempre el certificado del LHT, cualquiera que sea el grupo de la carga.
+- La documentación deberá incluir el certificado del LHT, cualquiera que sea el grupo de la carga.
 - Las cargas del grupo A se aceptarán solo con humedad superior a su LHT, cualquiera que sea el buque.
 E: Secciones 4.1.1 y 4.2.2: NECG, grupo, clase OMI y número ONU precedido de «UN», si procede (pregunta de los exámenes de 2024 y 2026).
 
@@ -257,17 +257,17 @@ E: Sección 4.2.2. También el NECG, la clase y el número ONU si procede, la ca
 
 P: Según la sección 4.2.3 del Código IMSBC, la información suministrada por el expedidor:
 + Irá acompañada de una declaración, para la que el Código incluye un modelo de formulario que no es el único admitido.
-- Se entregará exclusivamente en papel, sin que se admita el intercambio electrónico de datos como complemento.
+- Se entregará en papel, sin que se admita el intercambio electrónico de datos como complemento.
 - Solo se exige cuando la carga no figure en el apéndice 1, ya que en otro caso basta con la ficha del Código.
 - Debe validarla la autoridad competente del puerto de desembarque antes de que se inicie el embarque.
 E: Sección 4.2.3. Podrán utilizarse técnicas TED o IED como complemento de la documentación en papel.
 
-P: Según la sección 4.3.2 del Código IMSBC, ¿en qué casos el expedidor deberá facilitar al capitán un certificado firmado del límite de humedad admisible a efectos de transporte (LHT)?
-+ Cuando se transporten cargas pertenecientes al grupo A.
-- Cuando se transporten cargas pertenecientes al grupo C.
-- Cuando se transporten cargas pertenecientes al grupo B.
-- Cuando el factor de estiba sea superior a 0,56 m³/t.
-E: Sección 4.3.2 (concentrados u otras cargas que pueden licuarse, en la Enmienda 05-19). Pregunta del examen de 2021.
+P: Según la sección 4.3.2 del Código IMSBC, para embarcar a granel una carga del grupo A, ¿qué debe entregar el expedidor al capitán?
++ Un certificado firmado del LHT y una declaración o certificado del contenido de humedad.
+- Un certificado del ángulo de reposo de la carga, obtenido por el método de la caja basculante.
+- Una declaración de mercancías peligrosas con su clase según el Código IMDG.
+- Un certificado de la sociedad de clasificación sobre el factor de estiba.
+E: Sección 4.3.2: para las cargas del grupo A, el expedidor entrega al capitán un certificado firmado del LHT y una declaración o certificado firmado del contenido de humedad, de una entidad reconocida por la autoridad del puerto de embarque (pregunta de 2021: el certificado del LHT se exige para el grupo A).
 
 P: Según la sección 4.3.2 del Código IMSBC, el certificado del LHT y la declaración o certificado del contenido de humedad de una carga del grupo A serán expedidos:
 + Por una entidad reconocida por la autoridad competente del puerto de embarque.
@@ -350,7 +350,7 @@ P: Según la sección 5.3.2 del Código IMSBC, en las cargas a granel cohesivas 
 + No es indicador de su estabilidad y no se incluye en sus fichas.
 - Es el único indicador de su estabilidad y figura en sus fichas.
 - Debe ser inferior a 30° para que puedan embarcarse a granel en bodega.
-- Se determina siempre mediante el método de la caja basculante.
+- Se determina mediante el método de la caja basculante.
 E: Sección 5.3.2. Todas las cargas húmedas y algunas secas son cohesivas (5.3.1).
 
 P: Según la sección 6.2.1 del Código IMSBC, el método de la caja basculante para determinar el ángulo de reposo es un ensayo de laboratorio adecuado para materias granulares no cohesivas con un tamaño de grano:
@@ -377,7 +377,7 @@ E: Sección 7.2.2 del Código IMSBC.
 P: Según la sección 7.2.3 del Código IMSBC, aunque el contenido de humedad de la carga sea inferior a su LHT:
 + La migración de la humedad puede generar una base húmeda peligrosa.
 - No existe ningún riesgo de licuefacción en ninguna parte de la carga.
-- El capitán debe rechazar siempre la carga por precaución en el puerto.
+- El capitán debe rechazar la carga por precaución en el puerto.
 - La carga pasa a clasificarse en el grupo C a efectos de su transporte.
 E: Sección 7.2.3. La superficie puede parecer seca mientras la carga se licúa de manera inadvertida.
 
@@ -460,7 +460,7 @@ E: Sección 9.3.1.5 del Código IMSBC.
 
 P: Según la sección 10.3.2 del Código IMSBC, las cargas sólidas que contengan materiales radiactivos o estén contaminadas por ellos:
 + Se rigen por las disposiciones sobre materiales radiactivos y no se consideran desechos a efectos de la sección 10.
-- Se consideran siempre desechos de la clase 9 y se transportan con el documento de movimiento de desechos.
+- Se consideran desechos de la clase 9 y se transportan con el documento de movimiento de desechos.
 - Solo pueden transportarse si la autoridad del puerto de desembarque declara que son desechos inocuos.
 - Se clasifican como PPG con la notación OH y se segregan como las cargas del grupo B ordinarias.
 E: Sección 10.3.2 del Código IMSBC.

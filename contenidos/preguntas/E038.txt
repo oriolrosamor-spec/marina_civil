@@ -19,7 +19,7 @@ E: Párrafo 3 de la resolución. Además insta a los Gobiernos a aplicarlo lo an
 
 P: Según el apartado 1.1 del Código ESC (Resolución A.714(17)), el Código se aplica:
 + A las cargas que se lleven a bordo de los buques que no sean cargas sólidas o líquidas a granel ni madera estibada en cubierta.
-- Únicamente a las cargas sólidas a granel y a la madera estibada en cubierta que se lleven a bordo de los buques de carga.
+- A las cargas sólidas a granel y a la madera estibada en cubierta que se lleven a bordo de los buques de carga.
 - A todos los tipos de cargas de sujeción normalizada que se lleven a bordo de los buques portacontenedores celulares.
 - A todas las cargas que se lleven a bordo de los buques, incluidas las sólidas o líquidas a granel y la madera en cubierta.
 E: Apartado 1.1 (preguntado en 2022). En particular, a las cargas cuya estiba y sujeción han resultado difíciles en la práctica.
@@ -55,7 +55,7 @@ E: Apartado 1.2. Está proyectado para la manipulación mecánica y probado fren
 P: Según el apartado 1.2 del Código ESC (Resolución A.714(17)), una cisterna portátil es una cisterna no fijada permanentemente a bordo, con una capacidad:
 + Superior a 450 litros.
 - Superior a 3.000 litros.
-- Inferior a 450 litros en total.
+- Inferior a 450 litros.
 - Superior a 1.000 litros.
 E: Apartado 1.2: con elementos estabilizadores exteriores y el equipo de servicio y estructural necesario para transportar gases, líquidos o sólidos.
 
@@ -132,7 +132,7 @@ E: Apartado 1.3.5. Una maniobra inadecuada (rumbo o velocidad) también puede cr
 P: Conforme al apartado 1.4 del Código ESC (Resolución A.714(17)), las cargas con bajos coeficientes de fricción estibadas sin dispositivos que aumenten la fricción:
 + Son difíciles de sujetar, salvo que se estiben ajustadas de costado a costado del buque.
 - Se sujetan con facilidad, porque transmiten menos esfuerzo a las trincas durante el balance.
-- Deben estibarse siempre en cubierta, donde pueden inspeccionarse durante el viaje.
+- Deben estibarse en cubierta, donde pueden inspeccionarse durante el viaje.
 - No pueden transportarse en ningún caso en buques de carga general sin contenedores.
 E: Apartado 1.4.2: dispositivos como madera de estiba, tableros blandos o alfombrillas de caucho.
 
@@ -173,9 +173,9 @@ E: Apartado 1.9.1: también que la carga es adecuada para el buque, el buque par
 
 P: De acuerdo con el apartado 1.8 del Código ESC (Resolución A.714(17)), cuando se considere el transporte de una carga de características inusuales que requiera especial atención, el propietario y el armador del buque deberán:
 + Recurrir, cuando sea necesario, a expertos en la materia.
-- Solicitar siempre una autorización especial al Estado de bandera.
+- Solicitar una autorización especial al Estado de bandera.
 - Rechazar su transporte en buques que no sean de carga pesada.
-- Estibarla siempre en cubierta, para poder inspeccionarla.
+- Estibarla en cubierta, para poder inspeccionarla.
 E: Apartado 1.8, en relación con su emplazamiento a bordo frente a la resistencia estructural, su estiba y sujeción y el tiempo previsto.
 
 P: Según el apartado 2.2 del Código ESC (Resolución A.714(17)), el capitán tendrá sumo cuidado al planificar y supervisar la estiba y sujeción de la carga para evitar que esta:
@@ -250,7 +250,7 @@ E: Capítulo 3: sistemas normalizados, por ejemplo contenedores, vagones de ferr
 
 P: Según el capítulo 3 del Código ESC (Resolución A.714(17)), los buques destinados a transportar cargas en un sistema normalizado de estiba y sujeción deberán, entre otras cosas:
 + Ser de un proyecto y un equipo aceptados por la Administración o aprobados por una sociedad de clasificación aceptable para ella.
-- Llevar siempre un oficial especialista en estiba, titulado por la Administración del Estado de bandera.
+- Llevar un oficial especialista en estiba, titulado por la Administración del Estado de bandera.
 - Estibar toda la carga bajo cubierta, sin que puedan transportarse unidades normalizadas en cubierta.
 - Disponer de un certificado de estiba y sujeción expedido para cada viaje por el Estado rector del puerto.
 E: Apartado 3.1. También: estar proyectados y equipados para estibar y sujetar con seguridad esas cargas y disponer de información adecuada para el capitán.
@@ -334,7 +334,7 @@ E: Apartado 7.1.5 (preguntado en 2025). También: cambiar de rumbo, reducir la v
 
 P: Según el capítulo 7 del Código ESC (Resolución A.714(17)), una vez corrida la carga, las operaciones de lastrado o deslastrado de tanques:
 + Solo deben considerarse si el buque tiene una estabilidad suficiente.
-- Deben hacerse siempre de inmediato, para compensar la escora producida.
+- Deben hacerse de inmediato, para compensar la escora producida.
 - Están prohibidas mientras la carga no se haya vuelto a sujetar.
 - Solo pueden hacerse con autorización del Estado ribereño más próximo.
 E: Apartado 7.2.
