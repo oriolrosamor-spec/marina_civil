@@ -721,9 +721,16 @@ select{border:1px solid var(--borde);border-radius:8px;padding:8px 10px;font:inh
     <option value="+0%">Natural</option>
     <option value="+10%">Algo más rápido (+10 %)</option>
     <option value="+25%">Rápido, para repasar (+25 %)</option></select></label>
-  <label style="display:flex;gap:8px;align-items:center;color:#0f172a"><input type="checkbox" id="rSobre" style="width:auto"> Rehacer también los que ya tienen audio</label>
+  <div style="margin-top:10px;font-weight:600;color:#0f172a">Temas a generar</div>
+  <div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0">
+    <button type="button" class="btn" id="rSin">Los que no tienen audio</button>
+    <button type="button" class="btn" id="rTodos">Todos</button>
+    <button type="button" class="btn" id="rNinguno">Ninguno</button>
+  </div>
+  <label>Marcar por código <input type="text" id="rCodigos" placeholder="Ej.: C010, E070, E073 (pulsa Intro)"></label>
+  <div id="rLista" style="max-height:240px;overflow:auto;border:1px solid #e2e8f0;border-radius:8px;padding:4px 8px;margin-top:6px"></div>
   <div class="prev" id="rInfo"></div>
-  <div class="pie"><button class="btn" value="no">Cerrar</button><button class="btn prim" value="todas">Generar audios de los temas maquetados</button></div>
+  <div class="pie"><button class="btn" value="no">Cerrar</button><button class="btn prim" value="todas">Generar los marcados</button></div>
 </form></dialog>
 <dialog id="dlgNombre"><form method="dialog">
   <h3 style="margin:0">Nombre del archivo</h3>
@@ -920,15 +927,37 @@ async function abrirRelator(){
   try{ const j = await api("GET","/api/relator");
     $("#rVoz").innerHTML = Object.entries(j.voces).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join(""); }catch(e){}
   const a = ajustes(); $("#rVoz").value = a.voz; $("#rVel").value = a.velocidad;
-  const expos = datos.archivos.map(a=>a.ruta).filter(r=>esPdfRelatable(r) && /_(Exposicion_Oral|Desarrollo)_/.test(r));
-  const info = ()=>{ const sin = expos.filter(r=>!existe(rutaAudio(r))).length;
-    $("#rInfo").textContent = `${expos.length} temas maquetados (orales y escritos) · ${sin} sin audio` + ($("#rSobre").checked? ` · se generarán las ${expos.length}`:` · se generarán ${sin}`); };
-  $("#rSobre").onchange = info; info();
+  const expos = datos.archivos.map(a=>a.ruta).filter(r=>esPdfRelatable(r) && /_(Exposicion_Oral|Desarrollo)_/.test(r)).sort();
+  const cod = r => r.split("/").pop().slice(0,4).toUpperCase();
+  $("#rLista").innerHTML = expos.map(r=>{ const tiene = existe(rutaAudio(r)), c = cod(r);
+    return `<label style="display:flex;gap:8px;align-items:center;margin:3px 0;color:#0f172a;font-weight:400">
+      <input type="checkbox" data-r="${esc(r)}" style="width:auto" ${tiene?"":"checked"}>
+      <b style="min-width:42px">${c}</b><span style="flex:1;color:#475569">${esc(cortar(tituloTema(c),60))}</span>
+      <span title="${tiene?"Ya tiene audio":"Sin audio"}">${tiene?"🔊":"—"}</span></label>`; }).join("");
+  const cajas = () => [...$("#rLista").querySelectorAll("input[data-r]")];
+  const info = ()=>{ const m = cajas().filter(x=>x.checked), rehacer = m.filter(x=>existe(rutaAudio(x.dataset.r))).length;
+    $("#rInfo").textContent = `${expos.length} temas maquetados · ${expos.filter(r=>!existe(rutaAudio(r))).length} sin audio · marcados ${m.length}` + (rehacer? ` (${rehacer} se regrabarán)`:""); };
+  $("#rLista").onchange = info;
+  $("#rSin").onclick = ()=>{ cajas().forEach(x=>x.checked = !existe(rutaAudio(x.dataset.r))); info(); };
+  $("#rTodos").onclick = ()=>{ cajas().forEach(x=>x.checked = true); info(); };
+  $("#rNinguno").onclick = ()=>{ cajas().forEach(x=>x.checked = false); info(); };
+  $("#rCodigos").value = "";
+  $("#rCodigos").onkeydown = e=>{ if(e.key!=="Enter") return; e.preventDefault();
+    const pedidos = ($("#rCodigos").value.toUpperCase().match(/[CE]\s*0*\d{1,3}/g)||[]).map(x=>{ const n=x.replace(/\s/g,""); return n[0]+String(parseInt(n.slice(1))).padStart(3,"0"); });
+    const hallados = new Set();
+    cajas().forEach(x=>{ if(pedidos.includes(cod(x.dataset.r))){ x.checked = true; hallados.add(cod(x.dataset.r)); } });
+    const faltan = pedidos.filter(p=>!hallados.has(p));
+    if(faltan.length) aviso("Sin resumen maquetado: "+faltan.join(", "), true);
+    $("#rCodigos").value = ""; info(); };
+  info();
   $("#rVoz").onchange = ()=>{ localStorage.relVoz = $("#rVoz").value; };
   $("#rVel").onchange = ()=>{ localStorage.relVel = $("#rVel").value; };
-  dlg.onclose = ()=>{ if(dlg.returnValue==="todas"){
-      const sobre = $("#rSobre").checked, rutas = sobre? expos : expos.filter(r=>!existe(rutaAudio(r)));
-      if(!rutas.length) aviso("Todos los temas maquetados ya tienen audio."); else encolar(rutas, sobre); } };
+  dlg.onclose = ()=>{ if(dlg.returnValue!=="todas") return;
+    const rutas = cajas().filter(x=>x.checked).map(x=>x.dataset.r);
+    if(!rutas.length){ aviso("No has marcado ningún tema."); return; }
+    const rehacer = rutas.filter(r=>existe(rutaAudio(r)));
+    if(rehacer.length && !confirm(`${rehacer.length} de los temas marcados ya tienen audio (${rehacer.slice(0,6).map(cod).join(", ")}${rehacer.length>6?"…":""}).\n¿Generarlos de nuevo y reemplazarlos?`)) return;
+    encolar(rutas, rehacer.length>0); };
   dlg.showModal();
 }
 function bajar(ruta){ const a=document.createElement("a"); a.href=`/api/descargar?clave=${CLAVE}&ruta=${encodeURIComponent(ruta)}`; a.click(); }
