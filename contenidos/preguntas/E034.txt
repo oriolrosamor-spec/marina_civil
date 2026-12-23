@@ -146,7 +146,7 @@ E: Párrafo 2.3.2.2. Si el material no es intrínsecamente aislante, la referenc
 P: Conforme a la sección 2.4 del Código IDS, los trajes de protección contra la intemperie:
 + Tendrán 70 N de flotabilidad intrínseca y un bolsillo para un teléfono portátil de ondas métricas.
 - Tendrán 150 N de flotabilidad intrínseca y una radiobaliza personal de 121,5 MHz incorporada.
-- Carecerán de flotabilidad propia y se llevarán siempre bajo un chaleco salvavidas inflable.
+- Carecerán de flotabilidad propia y se llevarán bajo un chaleco salvavidas inflable.
 - Tendrán 35 N de flotabilidad intrínseca y un respondedor de radar en el bolsillo del pecho.
 E: Párrafos 2.4.1.1.1 y 2.4.1.1.6.
 
@@ -384,7 +384,7 @@ E: Párrafo 4.5.2. El toldo abatible podrá ser armado por dos personas como má
 P: Según la sección 4.6 del Código IDS, en los botes salvavidas totalmente cerrados, con el motor funcionando y la envuelta cerrada, la presión en el interior:
 + No será más de 20 hPa superior o inferior a la presión atmosférica exterior.
 - No será más de 50 hPa superior o inferior a la presión atmosférica exterior.
-- Será siempre superior a la exterior para impedir la entrada de gases.
+- Será superior a la exterior para impedir la entrada de gases.
 - No será más de 5 hPa superior o inferior a la presión atmosférica exterior.
 E: Párrafo 4.6.2.11.
 
@@ -404,7 +404,7 @@ E: Párrafo 4 de la resolución. Las enmiendas entraron en vigor el 1 de enero d
 
 P: Conforme al párrafo 4.6.6.2 del Código IDS (Resolución MSC.535(107)), si el medio de ventilación de un bote salvavidas totalmente cerrado es motorizado, su fuente de energía:
 + No podrá ser las baterías del equipo radioeléctrico del bote.
-- Será siempre una batería independiente del motor del bote.
+- Será una batería independiente del motor del bote.
 - Será el propio motor del bote, sin combustible adicional.
 - Podrá ser cualquiera, incluidas las baterías de la radio.
 E: Párrafo 4.6.6.2. Si depende del motor del bote, debe llevarse combustible suficiente para cumplir el párrafo 4.4.6.8.
@@ -537,7 +537,7 @@ E: Párrafo 6.1.6.2.4. Sus dimensiones mínimas son 480 × 115 × 25 mm.
 
 P: Conforme al apartado 6.2 del Código IDS, un sistema de evacuación marino:
 + Podrá ser desplegado por una sola persona.
-- Necesitará al menos dos personas para su despliegue.
+- Necesitará dos personas para su despliegue.
 - Solo podrá desplegarse desde el puente de navegación.
 - Será desplegado por la cuadrilla completa de cuatro personas.
 E: Párrafo 6.2.2.1.1. Pregunta de los exámenes de 2018 y 2026.
@@ -607,9 +607,9 @@ E: Resolución MSC.402(96), punto 2, con la entrada en vigor de las enmiendas MS
 
 P: Según la Resolución MSC.402(96), las inspecciones semanales y mensuales y el mantenimiento de rutina especificados en los manuales serán realizados:
 + Por el personal de a bordo bajo la dirección de un oficial superior, o por proveedores autorizados.
-- Exclusivamente por personal titulado del fabricante del equipo, en presencia del capitán.
+- Por personal titulado del fabricante del equipo, en presencia del capitán.
 - Por la sociedad de clasificación del buque, con ocasión de los reconocimientos anuales.
-- Exclusivamente por proveedores de servicios autorizados por la Administración del puerto.
+- Por proveedores de servicios autorizados por la Administración del puerto.
 E: Párrafo 4.1.
 
 P: De acuerdo con la Resolución MSC.402(96), el examen minucioso quinquenal, las revisiones, las pruebas de sobrecarga y las reparaciones estarán a cargo:
@@ -720,7 +720,7 @@ E: Anexo, párrafo 1.1 y 1.3.
 P: Conforme a la Resolución A.761(18), en las zonas de almacenamiento de las estaciones de servicio, las balsas en envolturas o valijas:
 + No se apilarán en más de dos alturas, salvo que se apoyen en estanterías.
 - No se apilarán en más de cuatro alturas, salvo que estén desinfladas.
-- Se almacenarán siempre infladas y separadas un metro unas de otras.
+- Se almacenarán infladas y separadas un metro unas de otras.
 - Se apilarán en un máximo de tres alturas, con independencia del soporte.
 E: Anexo, párrafo 1.7. La pirotecnia caducada o de respeto se guarda en un pañol separado y seguro (párrafo 1.8).
 

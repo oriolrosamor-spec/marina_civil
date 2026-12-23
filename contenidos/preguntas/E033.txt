@@ -104,7 +104,7 @@ E: Regla 6.3.
 P: Según la regla III/6.4 del Convenio SOLAS, en su redacción de la MSC.216(82), el sistema de alarma general de emergencia:
 + Será audible en los alojamientos y espacios de trabajo de la tripulación y, en pasaje, en las cubiertas expuestas.
 - Solo es exigible en los buques de pasaje y debe ser audible en las cubiertas de embarco y en el puente.
-- Sustituye al sistema megafónico y se activa siempre desde el centro de control de seguridad del buque.
+- Sustituye al sistema megafónico y se activa desde el centro de control de seguridad del buque.
 - Será audible en la cámara de máquinas, pero no es necesario que lo sea en los alojamientos de pasaje.
 E: Regla 6.4.2. Al activarse, los sistemas de sonido recreativos se apagan automáticamente.
 
@@ -112,7 +112,7 @@ P: De acuerdo con la regla III/6.5 del Convenio SOLAS, en los buques de pasaje c
 + Tendrá al menos dos bucles separados y dos amplificadores independientes.
 - Tendrá un único bucle y un amplificador conectado a la fuente principal de energía.
 - Podrá ser sustituido por altavoces portátiles en cada uno de los puestos de reunión.
-- Tendrá al menos tres bucles y se alimentará exclusivamente desde baterías propias.
+- Tendrá tres bucles y se alimentará desde baterías propias.
 E: Regla 6.5. Estará conectado a la fuente de energía eléctrica de emergencia.
 
 P: Conforme a la regla III/7.1 del Convenio SOLAS, al menos un aro salvavidas a cada banda llevará una rabiza flotante de longitud igual, como mínimo:
@@ -159,7 +159,7 @@ E: Regla 7.3. Pueden eximirse los buques en zonas de clima cálido.
 
 P: Conforme a la regla III/8 del Convenio SOLAS, en los buques de pasaje las instrucciones para casos de emergencia estarán redactadas:
 + En el idioma o idiomas que exija el Estado de abanderamiento y en inglés.
-- Únicamente en el idioma de trabajo que figure en el diario de navegación.
+- En el idioma de trabajo que figure en el diario de navegación.
 - En inglés, francés y español, idiomas oficiales de la Organización.
 - En el idioma del puerto de salida y en el del puerto de destino.
 E: Regla 8.1.
@@ -215,7 +215,7 @@ E: Regla 13.2. En los buques de carga de 80 a 120 m la distancia es la eslora de
 
 P: De acuerdo con la regla III/13.1 del Convenio SOLAS, en los buques tanque las embarcaciones de supervivencia:
 + No se estibarán sobre tanques de carga, de lavazas ni otros con cargas explosivas o peligrosas.
-- Se estibarán siempre a proa, sobre los tanques de carga, para facilitar el abandono en caso de incendio.
+- Se estibarán a proa, sobre los tanques de carga, para facilitar el abandono en caso de incendio.
 - Podrán estibarse sobre tanques de lavazas si llevan sistema autónomo de abastecimiento de aire.
 - Se estibarán en la cubierta principal, al costado de la cámara de bombas, para su rápida puesta a flote.
 E: Regla 13.1.5. Se exceptúan las balsas de la regla 31.1.4.
@@ -223,7 +223,7 @@ E: Regla 13.1.5. Se exceptúan las balsas de la regla 31.1.4.
 P: Conforme a la regla III/14 del Convenio SOLAS, en su redacción de la MSC.216(82), los botes de rescate:
 + Estarán listos para su puesta a flote en un máximo de 5 minutos y, si son inflables, completamente inflados.
 - Estarán listos para su puesta a flote en un máximo de 10 minutos y podrán estibarse desinflados.
-- Se estibarán siempre en la cubierta de embarco de los botes salvavidas, con el motor en marcha.
+- Se estibarán en la cubierta de embarco de los botes salvavidas, con el motor en marcha.
 - Estarán listos para su puesta a flote en un máximo de 30 minutos, junto con las balsas salvavidas.
 E: Regla 14.1. Cuestión relacionada con el examen de 2018.
 
@@ -243,7 +243,7 @@ E: Regla 17.3.
 
 P: Conforme a la regla III/17 del Convenio SOLAS, el tiempo de recuperación del bote de rescate con mar moderada y su asignación completa no excederá de:
 + 5 minutos.
-- 3 minutos en total.
+- 3 minutos.
 - 10 minutos.
 - 15 minutos.
 E: Regla 17.4.
@@ -283,17 +283,17 @@ P: De acuerdo con la regla III/19.3 del Convenio SOLAS, los ejercicios de la tri
 - Más del 10 % de la tripulación no ha participado en ellos en ningún buque el mes anterior.
 E: Regla 19.3.2.
 
-P: Conforme a la regla III/19.3.3 del Convenio SOLAS (MSC.350(92)), los tripulantes con responsabilidades de entrada o salvamento en espacios cerrados participarán en un ejercicio a bordo:
-+ Como mínimo una vez cada dos meses.
-- Como mínimo una vez al mes.
-- Como mínimo una vez cada tres meses.
-- Como mínimo una vez cada seis meses.
+P: Conforme a la regla III/19.3.3 del Convenio SOLAS (MSC.350(92)), un tripulante con responsabilidades de entrada o salvamento en espacios cerrados hizo un ejercicio a bordo el 10 de enero. ¿Cuándo debe hacer el siguiente, a más tardar?
++ Hacia el 10 de marzo, a los dos meses.
+- Hacia el 10 de febrero, al mes.
+- Hacia el 10 de abril, a los tres meses.
+- Hacia el 10 de julio, a los seis meses.
 E: Regla 19.3.3.1. Pregunta del examen de 2017.
 
 P: Según la regla III/19.3.6 del Convenio SOLAS, cada ejercicio de entrada y salvamento en espacios cerrados incluirá, entre otros:
 + El uso de instrumentos de medición de la atmósfera y los primeros auxilios y reanimación.
 - La puesta a flote de un bote salvavidas y el arranque de su motor durante tres minutos.
-- La puesta en marcha de una bomba contraincendios con al menos dos chorros de agua.
+- La puesta en marcha de una bomba contraincendios con dos chorros de agua.
 - El despliegue del sistema de evacuación marino por la cuadrilla asignada a esa banda.
 E: Regla 19.3.6. También el equipo de protección personal, las comunicaciones y los procedimientos de salvamento.
 
@@ -432,7 +432,7 @@ E: Regla 21.1.4, modificada por la MSC.216(82).
 
 P: Conforme a la regla III/21 del Convenio SOLAS, los buques de pasaje de arqueo bruto igual o superior a 500 llevarán:
 + Al menos un bote de rescate a cada banda.
-- Al menos un bote de rescate en total.
+- Al menos un bote de rescate a popa.
 - Al menos dos botes de rescate a cada banda.
 - Un bote de rescate rápido en la popa.
 E: Regla 21.2.1. Los de menos de 500 GT llevarán al menos uno.
@@ -500,11 +500,11 @@ P: Conforme a la regla III/29 del Convenio SOLAS, en el puente de los buques de 
 - Un mando a distancia de puesta a flote de todos los botes salvavidas y de rescate.
 E: Regla 29. Incluye planes impresos para incendio, avería, contaminación, actos ilícitos, accidentes y ayuda a otros buques.
 
-P: Según la regla III/30 del Convenio SOLAS, en los buques de pasaje se realizarán un ejercicio de abandono del buque y otro de lucha contra incendios:
-+ Todas las semanas.
-- Todos los meses.
-- Cada quince días.
-- Cada tres meses.
+P: Según la regla III/30.1 del Convenio SOLAS, en un buque de pasaje, ¿con qué frecuencia se realiza un ejercicio de abandono del buque y otro de lucha contra incendios?
++ Una vez a la semana.
+- Una vez al mes.
+- Una vez cada quincena.
+- Una vez al trimestre.
 E: Regla 30.1. Cada tripulante participa en ambos al menos una vez al mes (regla 19.3.2).
 
 P: De acuerdo con la regla III/31 del Convenio SOLAS, los buques de carga que no lleven botes de caída libre llevarán:

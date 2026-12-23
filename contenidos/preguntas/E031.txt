@@ -61,7 +61,7 @@ E: Capítulo 3, párrafo 2.1.1: indumentaria protectora, botas no electroconduct
 
 P: De acuerdo con el capítulo 3 del Código SSCI, el aparato respiratorio autónomo de aire comprimido del equipo de bombero tendrá botellas con una capacidad de aire de al menos:
 + 1 200 l, u otro aparato autónomo que funcione 30 minutos como mínimo.
-- 1 000 l, u otro aparato autónomo que funcione 20 minutos al menos.
+- 1 000 l, u otro aparato autónomo que funcione 20 minutos.
 - 1 200 l, u otro aparato autónomo que funcione 10 minutos como mínimo.
 - 1 500 l, u otro aparato autónomo que funcione 45 minutos como mínimo.
 E: Capítulo 3, párrafo 2.1.2.1 (MSC.339(91)): todas las botellas serán intercambiables. Cuestión preguntada por el Tribunal en 2018.
@@ -87,12 +87,12 @@ P: Según el capítulo 3 del Código SSCI, el cable de seguridad del aparato res
 - 5 kN durante cinco minutos.
 E: Capítulo 3, párrafo 2.1.3.
 
-P: De acuerdo con el capítulo 3 del Código SSCI, los aparatos respiratorios para evacuaciones de emergencia (AREE) se podrán utilizar durante, como mínimo:
-+ 10 minutos.
-- 15 minutos.
-- 30 minutos.
-- 5 minutos.
-E: Capítulo 3, párrafo 2.2.3.1. Cuestión preguntada por el Tribunal en 2022 y 2024.
+P: Según el capítulo 3 del Código SSCI, ¿para qué puede utilizarse un aparato respiratorio para evacuaciones de emergencia (AREE)?
++ Para evacuar un compartimiento con atmósfera peligrosa, durante 10 minutos como mínimo.
+- Para atacar un incendio como bombero, durante 30 minutos como mínimo.
+- Para entrar en tanques sin oxígeno, durante 15 minutos como mínimo.
+- Para entrar en espacios perdidos, durante 20 minutos como mínimo.
+E: Capítulo 3, párrafo 2.2.3.1: el AREE solo sirve para evacuar; no se usa para extinguir incendios, entrar en espacios perdidos o tanques sin oxígeno, ni por los bomberos, y funciona 10 minutos como mínimo (preguntado en 2022 y 2024).
 
 P: Según el capítulo 3 del Código SSCI, los aparatos respiratorios para evacuaciones de emergencia (AREE):
 + No se usarán para extinguir incendios ni por los bomberos.
@@ -221,10 +221,10 @@ P: De acuerdo con el capítulo 5 del Código SSCI, en los espacios de máquinas 
 E: Capítulo 5, párrafo 2.2.1.6, tras la renumeración de MSC.339(91).
 
 P: Según el capítulo 5 del Código SSCI, en la redacción de MSC.339(91), en los espacios para cargas sólidas a granel el sistema fijo de CO₂ podrá descargar al menos dos tercios del gas en un plazo de:
-+ 20 minutos.
-- 10 minutos.
-- 30 minutos.
-- 2 minutos.
++ Veinte minutos.
+- Diez minutos.
+- Media hora.
+- Dos minutos.
 E: Capítulo 5, párrafo 2.2.1.7: en contenedores y carga general, dos tercios en 10 minutos.
 
 P: De acuerdo con el capítulo 5 del Código SSCI, los mandos de un sistema de anhídrido carbónico consistirán en:
@@ -328,7 +328,7 @@ E: Capítulo 8, párrafo 2.5.2.3.
 P: De acuerdo con el capítulo 9 del Código SSCI, en la redacción de MSC.311(88), una sección de detectores que dé servicio a un puesto de control, un espacio de servicio o un espacio de alojamiento:
 + No comprenderá un espacio de categoría A para máquinas ni uno de carga rodada.
 - Podrá comprender un espacio de categoría A si los detectores son de calor.
-- Comprenderá siempre los espacios de máquinas contiguos de la misma cubierta.
+- Comprenderá los espacios de máquinas contiguos de la misma cubierta.
 - Podrá comprender un espacio de carga rodada si no hay espacios de máquinas.
 E: Capítulo 9, párrafo 2.4.1.2. Cuestión preguntada por el Tribunal en 2017.
 
@@ -336,7 +336,7 @@ P: Según el capítulo 9 del Código SSCI, en los buques de pasaje las secciones
 + No estarán en más de una zona vertical principal, salvo en los balcones.
 - Podrán abarcar dos zonas verticales principales contiguas de una cubierta.
 - No estarán en más de dos cubiertas, aunque crucen zonas verticales.
-- Abarcarán siempre una zona vertical principal completa en todas sus cubiertas.
+- Abarcarán una zona vertical principal completa en todas sus cubiertas.
 E: Capítulo 9, párrafo 2.4.1.4 (MSC.311(88)).
 
 P: De acuerdo con el capítulo 9 del Código SSCI, en los buques de pasaje el sistema fijo de detección de incendios:
@@ -425,9 +425,9 @@ E: Capítulo 10, párrafo 2.3.1.2: habrá al menos un acumulador en cada espacio
 
 P: De acuerdo con el capítulo 12 del Código SSCI, la capacidad de la bomba contraincendios de emergencia de un buque de carga de arqueo bruto inferior a 2 000 no será inferior al 40 % de la capacidad total de las bombas prescritas ni, en ningún caso, inferior a:
 + 15 m³/h.
-- 25 m³/h en todo caso.
-- 10 m³/h en todo caso.
-- 20 m³/h en todo caso.
+- 25 m³/h.
+- 10 m³/h.
+- 20 m³/h.
 E: Capítulo 12, párrafo 2.2.1.1.2. Cuestión preguntada por el Tribunal en 2020.
 
 P: Según el capítulo 12 del Código SSCI, la capacidad mínima de la bomba contraincendios de emergencia de 25 m³/h se exige en:
@@ -550,10 +550,10 @@ P: Según el capítulo 15 del Código SSCI, en la redacción de MSC.457(101), la
 E: Capítulo 15, párrafo 2.2.3.2.6: aislada por una válvula e instalada corriente abajo de la válvula de retención.
 
 P: De acuerdo con el capítulo 16 del Código SSCI, el equipo fijo de detección de gases de hidrocarburos de los petroleros tomará muestras de cada espacio protegido, en secuencia, a intervalos que no superen:
-+ 30 minutos.
-- 10 minutos.
-- 60 minutos.
-- 15 minutos.
++ Media hora.
+- Diez minutos.
+- Una hora.
+- Un cuarto de hora.
 E: Capítulo 16, párrafo 2.2.3.1 (MSC.292(87)). La alarma se fija a no más del 30 % del límite inferior de inflamación.
 
 P: Según el capítulo 17 del Código SSCI, añadido por MSC.403(96), el régimen mínimo de descarga del sistema de espuma de una helicubierta con cañones se determina multiplicando el área del valor D por:

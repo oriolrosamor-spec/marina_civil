@@ -35,7 +35,7 @@ P: De acuerdo con la regla VI/1-2 del Convenio SOLAS, el transporte de cargas s�
 + Código IMSBC.
 - Código IMDG, en lo aplicable.
 - Código de grano.
-- Código ESC, en todo caso.
+- Código ESC.
 E: Regla VI/1-2. El Código IMSBC fue adoptado por la Resolución MSC.268(85).
 
 P: Conforme a la regla VI/2 del Convenio SOLAS, la información apropiada sobre la carga, con tiempo suficiente antes del embarque, debe facilitarla:
@@ -96,7 +96,7 @@ E: Regla VI/2.6.
 
 P: Según la regla VI/2.5 del Convenio SOLAS, el documento de expedición con la masa bruta verificada del contenedor:
 + Irá firmado por una persona autorizada por el expedidor y se presentará al capitán o su representante y al representante de la terminal con antelación suficiente.
-- Irá firmado por el capitán y se presentará a la Capitanía Marítima del puerto de carga al menos 24 horas antes de la llegada del buque.
+- Irá firmado por el capitán y se presentará a la Capitanía Marítima del puerto de carga 24 horas antes de la llegada del buque.
 - Irá firmado por el representante de la terminal y se enviará al expedidor una vez embarcado el contenedor, para su archivo durante un año.
 - Irá firmado por la sociedad de clasificación y se adjuntará al Manual de sujeción de la carga aprobado por la Administración.
 E: Regla VI/2.5: debe llegar a tiempo para que pueda utilizarse al elaborar el plano de estiba del buque.
@@ -139,7 +139,7 @@ E: Regla VI/5.6. Las normas del Manual serán como mínimo equivalentes a las di
 P: De acuerdo con la regla VI/5 del Convenio SOLAS, durante el embarque y el transporte de cargas pesadas y de cargas de dimensiones anormales se tomarán precauciones apropiadas para:
 + Garantizar que el buque no sufra daños estructurales y mantener una estabilidad adecuada durante todo el viaje.
 - Obtener la autorización previa del Estado rector del puerto y comunicar la carga a la Administración de bandera.
-- Estibarlas siempre bajo cubierta y lo más cerca posible del plano de crujía y de la cuaderna maestra.
+- Estibarlas bajo cubierta y lo más cerca posible del plano de crujía y de la cuaderna maestra.
 - Asegurar que su masa no exceda del 10 % del peso muerto del buque ni del 5 % de su desplazamiento.
 E: Regla VI/5.3.
 
@@ -215,7 +215,7 @@ E: Regla VI/7.6. El personal del buque supervisará sin interrupción las operac
 
 P: Según la regla VI/8 del Convenio SOLAS, a efectos de la Parte C del capítulo VI, el término «grano» comprende:
 + Trigo, maíz, avena, centeno, cebada, arroz, legumbres secas, semillas y sus derivados de características análogas.
-- Únicamente los cereales destinados al consumo humano, excluidas las semillas y los piensos para el ganado.
+- Los cereales destinados al consumo humano, excluidas las semillas y los piensos para el ganado.
 - Cualquier carga sólida a granel de origen vegetal, incluidas la madera en astillas, la paja y el carbón vegetal.
 - Trigo, maíz y cebada, y cualquier otro cereal cuyo ángulo de reposo sea inferior a 30 grados.
 E: Regla VI/8.2.
@@ -229,9 +229,9 @@ E: Regla VI/9.2 (preguntado en 2017). A efectos de la regla, las prescripciones 
 
 P: El capítulo VII del Convenio SOLAS trata del transporte de:
 + Mercancías peligrosas en bultos, sólidas a granel, químicos líquidos y gases licuados a granel, y carga de CNI.
-- Mercancías peligrosas en bultos únicamente, pues las transportadas a granel se rigen por el capítulo VI.
-- Combustible nuclear irradiado, plutonio y desechos de alta actividad, exclusivamente cuando van en buques nucleares.
-- Mercancías peligrosas a granel únicamente, pues las transportadas en bultos se rigen por el Código ESC.
+- Mercancías peligrosas en bultos, pues las transportadas a granel se rigen por el capítulo VI.
+- Combustible nuclear irradiado, plutonio y desechos de alta actividad cuando van en buques nucleares.
+- Mercancías peligrosas a granel, pues las transportadas en bultos se rigen por el Código ESC.
 E: Capítulo VII, Partes A, A-1, B, C y D (preguntado en 2018).
 
 P: De acuerdo con la regla VII/1 del Convenio SOLAS, a efectos del capítulo VII, el Código IMDG es el Código marítimo internacional de mercancías peligrosas adoptado mediante la resolución:
@@ -243,7 +243,7 @@ E: Regla VII/1.1, en la redacción de la MSC.123(75). La MSC.268(85) es el IMSBC
 
 P: Según la regla VII/2 del Convenio SOLAS, la Parte A del capítulo VII es aplicable al transporte de mercancías peligrosas en bultos en todos los buques regidos por las reglas y en los buques de carga de arqueo bruto:
 + Inferior a 500.
-- Inferior a 300 en todo caso.
+- Inferior a 300.
 - Igual o superior a 500.
 - Igual o superior a 1 600.
 E: Regla VII/2.1.
@@ -369,9 +369,9 @@ E: Regla VII/15.1. No se aplica a los buques de guerra, unidades navales auxilia
 
 P: De acuerdo con la regla VII/16 del Convenio SOLAS, el certificado expedido a un buque que transporte carga de CNI estará sujeto a la supervisión establecida en:
 + Las reglas I/19 y XI/4.
-- La regla I/19 únicamente.
+- Las reglas IX/6 y XI/6.
 - Las reglas IX/6 y XI-2/9.
-- La regla VII/6 únicamente.
+- La regla VII/6.
 E: Regla VII/16.2.
 
 P: Según la regla VIII/1 del Convenio SOLAS, el capítulo VIII es aplicable a:
@@ -430,11 +430,11 @@ P: De acuerdo con la regla VIII/12 del Convenio SOLAS, si se produce un siniestr
 - Solo al Estado ribereño más próximo, que informará después a la Administración del Estado de bandera.
 E: Regla VIII/12.
 
-P: De acuerdo con la Resolución de 15 de junio de 2016, de la Dirección General de la Marina Mercante, relativa a la verificación de la masa bruta de los contenedores, ¿a quién corresponde la responsabilidad de obtener, documentar y transmitir la masa bruta verificada de un contenedor lleno?
-+ Al expedidor.
-- Al transportista.
-- Al consignatario.
-- Al operador de la terminal.
+P: De acuerdo con la Resolución de 15 de junio de 2016, de la Dirección General de la Marina Mercante, ¿qué obligación tiene el expedidor respecto de un contenedor lleno?
++ Obtener, documentar y transmitir su masa bruta verificada.
+- Pesarlo en la terminal una vez embarcado en el buque.
+- Comunicar su masa al consignatario tras la descarga.
+- Estibarlo a bordo conforme al plan de carga del buque.
 E: Apartado quinto.1 (preguntado en 2018).
 
 P: Según la Resolución de 15 de junio de 2016, de la Dirección General de la Marina Mercante, relativa a la verificación de la masa bruta de los contenedores, se considerará que existe discrepancia cuando la diferencia de la masa bruta obtenida en dos procesos de pesaje distintos sea:

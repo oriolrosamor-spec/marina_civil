@@ -82,7 +82,7 @@ E: Regla 13.3.2.5.1. Si se usa iluminación eléctrica, procederá de una fuente
 
 P: Conforme a la regla II-2/13.3.2.5 del Convenio SOLAS, la señalización de las vías de evacuación mediante alumbrado a baja altura se aplicará también a los espacios de alojamiento de la tripulación en los buques de pasaje que transporten:
 + Más de 36 pasajeros.
-- Más de 12 pasajeros, en todo caso.
+- Más de 12 pasajeros.
 - Más de 120 pasajeros.
 - Más de 400 pasajeros.
 E: Regla 13.3.2.5.2. Según el párrafo 3.2.5.3, añadido por MSC.216(82), pueden aceptarse sistemas alternativos de orientación para la evacuación aprobados por la Administración.
@@ -194,7 +194,7 @@ E: Regla 13.5.1. La configuración del estacionamiento de los vehículos permiti
 
 P: Según la regla II-2/13.7 del Convenio SOLAS, en los buques de pasaje de transbordo rodado, para llegar a un puesto de reunión o a una cubierta expuesta desde un espacio de pasajeros, no será necesario subir o bajar más de:
 + Dos cubiertas.
-- Una cubierta en total.
+- Una cubierta.
 - Tres cubiertas.
 - Cuatro cubiertas.
 E: Regla 13.7.1.2. Tampoco será preciso cruzar de una a otra banda para llegar a una vía de evacuación.
@@ -271,7 +271,7 @@ E: Regla 15.2.4.2.
 
 P: Conforme a la regla II-2/15.2.2 del Convenio SOLAS, en la redacción dada por la Resolución MSC.338(91), respecto de las botellas de los aparatos respiratorios utilizadas durante los ejercicios:
 + Se proveerán medios a bordo para recargarlas o se llevará un número adecuado de botellas de respeto.
-- Se recargarán siempre en tierra, en una estación de servicio autorizada por la Administración.
+- Se recargarán en tierra, en una estación de servicio autorizada por la Administración.
 - Se sustituirán en el siguiente puerto de escala y se anotará el cambio en el diario de navegación.
 - No podrán usarse botellas reales en los ejercicios, que se harán con aparatos de formación.
 E: Regla 15.2.2.6.
@@ -335,7 +335,7 @@ E: Regla 16.3.3.3. Además se cerrará la válvula reguladora del gas, de haberl
 P: Conforme a la regla II-2/17 del Convenio SOLAS, los proyectos y disposiciones de seguridad contra incendios podrán diferir de las prescripciones normativas de las reglas de las partes:
 + B, C, D, E y G, siempre que se ajusten a los objetivos y a las prescripciones funcionales.
 - A, B y C, siempre que lo autorice expresamente el Comité de Seguridad Marítima de la OMI.
-- D y E únicamente, siempre que lo apruebe la sociedad de clasificación del buque afectado.
+- D y E, siempre que lo apruebe la sociedad de clasificación del buque afectado.
 - A a G, siempre que el buque no transporte más de 36 pasajeros ni mercancías peligrosas.
 E: Regla 17.2.1.
 
@@ -349,7 +349,7 @@ E: Regla 17.3.4. El análisis lo evalúa y aprueba la Administración, y a bordo
 P: De acuerdo con la regla II-2/17.5 del Convenio SOLAS, respecto de los proyectos y disposiciones alternativos que haya aprobado, la Administración:
 + Facilitará a la Organización la información pertinente para su distribución a los Gobiernos Contratantes.
 - Los publicará en su boletín oficial antes de expedir los certificados de seguridad del buque afectado.
-- Los comunicará únicamente a la sociedad de clasificación del buque, que conservará el expediente técnico.
+- Los comunicará a la sociedad de clasificación del buque, que conservará el expediente técnico.
 - Solicitará a la Organización una autorización previa, que se concederá por resolución del Comité.
 E: Regla 17.5. Si se modifican las hipótesis o restricciones, el análisis se volverá a realizar y aprobar (regla 17.6).
 
@@ -404,7 +404,7 @@ E: Regla 18.2.3. La «zona de aterrizaje» se define en la regla 3.57 como la pr
 
 P: Según la regla II-2/19.2 del Convenio SOLAS, los buques de carga de arqueo bruto inferior a 500 destinados al transporte de mercancías peligrosas:
 + Cumplirán la regla, pero la Administración podrá estipular prescripciones menos rigurosas.
-- Quedan excluidos de la regla y se rigen únicamente por el Código IMDG en vigor.
+- Quedan excluidos de la regla y se rigen por el Código IMDG en vigor.
 - Cumplirán la regla solo si realizan viajes internacionales de más de 200 millas de la costa.
 - Cumplirán la regla con la única excepción del documento de cumplimiento.
 E: Regla 19.2.1. Las prescripciones menos rigurosas se harán constar en el documento de cumplimiento del párrafo 4.
@@ -453,14 +453,14 @@ E: Regla 20.3.1.1. En los espacios de carga rodada cerrados y para vehículos, 1
 
 P: De acuerdo con la regla II-2/20.3.1 del Convenio SOLAS, en los buques de carga, el sistema de ventilación de los espacios de carga rodada cerrados y espacios cerrados para vehículos dará al menos:
 + 6 renovaciones de aire por hora.
-- 3 renovaciones de aire por hora como mínimo.
+- 3 renovaciones de aire por hora.
 - 10 renovaciones de aire por hora.
 - 12 renovaciones de aire por hora.
 E: Regla 20.3.1.1. La Administración podrá exigir más renovaciones durante el embarque y desembarque de vehículos.
 
 P: Conforme a la regla II-2/20.3.1.2 del Convenio SOLAS, en la redacción dada por la Resolución MSC.392(95), si se proporciona un sistema de control de la calidad del aire basado en las directrices de la Organización:
 + La ventilación podrá funcionar con menos renovaciones, salvo en ciertos espacios.
-- La ventilación mecánica podrá sustituirse por ventilación natural en todo caso.
+- La ventilación mecánica podrá sustituirse por ventilación natural.
 - Se podrá prescindir de los detectores portátiles de gas combustible a bordo.
 - La ventilación solo funcionará durante las operaciones de carga y descarga.
 E: Regla 20.3.1.2.4: no se aplica a los espacios que requieren diez renovaciones por hora en virtud del párrafo 3.2.2, ni a los regidos por las reglas 19.3.4.1 y 20-1.
@@ -490,7 +490,7 @@ P: Según la regla II-2/20.6.1 del Convenio SOLAS, en la redacción dada por la 
 + Un sistema fijo de extinción a base de agua que proteja todas las partes de las cubiertas y plataformas.
 - Un sistema fijo de extinción por anhídrido carbónico que cubra el 45 % del volumen del mayor espacio.
 - Un sistema fijo de espuma de baja expansión con lanzas portátiles en cada acceso al espacio de carga.
-- Únicamente extintores portátiles y nebulizadores de agua, distribuidos a no más de 20 m entre sí.
+- Extintores portátiles y nebulizadores de agua, distribuidos a no más de 20 m entre sí.
 E: Regla 20.6.1.2: con manómetro en el cabezal de válvulas, indicación en cada válvula de los espacios que abarca, instrucciones en la sala de válvulas y válvulas de desagüe suficientes. Los espacios que pueden sellarse llevan un sistema por gas, de espuma de alta expansión o a base de agua (regla 20.6.1.1).
 
 P: De acuerdo con la regla II-2/20.6.1.4 del Convenio SOLAS, en los buques de pasaje de transbordo rodado con sistemas fijos de aspersión de agua a presión, las válvulas de descarga de los imbornales provistas de medios directos de cierre accionables desde encima de la cubierta de cierre:

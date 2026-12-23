@@ -84,7 +84,7 @@ P: Conforme a la regla IV/3 del Convenio SOLAS, la Administración podrá conced
 + Las reglas 7 a 11, si el buque cumple las prescripciones funcionales de la regla 4.
 - Las reglas 1 a 6, si el buque no efectúa viajes internacionales de más de 20 millas.
 - Las reglas 12 a 18, si el buque dispone de equipo duplicado aprobado por la OMI.
-- Todo el capítulo, si el buque navega exclusivamente dentro de la zona marítima A1.
+- Todo el capítulo, si el buque navega dentro de la zona marítima A1.
 E: Regla 3.1. Cada Administración informará a la OMI de las exenciones concedidas y de sus razones.
 
 P: De acuerdo con la regla IV/3 del Convenio SOLAS, en circunstancias excepcionales podrá concederse una exención si se trata:
@@ -131,7 +131,7 @@ E: Regla 5.1.2. Las asignaciones se notifican a registros internacionales como e
 
 P: De acuerdo con la regla IV/6 del Convenio SOLAS, toda instalación radioeléctrica estará provista de alumbrado eléctrico fiable, permanentemente dispuesto e:
 + Independiente de las fuentes de energía eléctrica principal y de emergencia.
-- Alimentado exclusivamente por la fuente de energía eléctrica de emergencia.
+- Alimentado por la fuente de energía eléctrica de emergencia.
 - Conectado al cuadro principal a través de un transformador de aislamiento.
 - Alimentado por el generador de puerto, con conmutación automática.
 E: Regla 6.2.4.
@@ -152,7 +152,7 @@ E: Regla 6.6. Podrá combinarse con el panel de socorro.
 
 P: De acuerdo con la regla IV/6 del Convenio SOLAS, el control de los canales radiotelefónicos de ondas métricas necesarios para la seguridad de la navegación:
 + Se podrá ejercer de modo inmediato desde el puente y al alcance del puesto de órdenes de maniobra.
-- Se ejercerá exclusivamente desde el local radioeléctrico, situado en la cubierta superior.
+- Se ejercerá desde el local radioeléctrico, situado en la cubierta superior.
 - Corresponderá al operador radioeléctrico de guardia desde el centro de control de seguridad.
 - Se ejercerá desde la cámara de control de máquinas, con repetidor en el puente de navegación.
 E: Regla 6.3. Si es necesario, también desde los alerones, para lo que puede usarse un equipo portátil.
@@ -180,7 +180,7 @@ E: Regla 7.1.5. Estará en un lugar fácilmente accesible y podrá llevarla una 
 
 P: Según la regla IV/7 del Convenio SOLAS (MSC.496(105)), todo buque de pasaje y todo buque de carga de arqueo bruto igual o superior a 500 estará provisto, como mínimo, de:
 + Un SART de radar o AIS-SART en cada costado y tres aparatos bidireccionales de ondas métricas.
-- Un SART de radar o AIS-SART en total y dos aparatos bidireccionales de ondas métricas.
+- Un SART de radar o AIS-SART y dos aparatos bidireccionales de ondas métricas.
 - Dos SART de radar en cada costado y cuatro aparatos bidireccionales de ondas métricas.
 - Un AIS-SART en cada embarcación y un aparato bidireccional de ondas métricas en cada una.
 E: Regla 7.3. Procede de la antigua regla III/6.2.
@@ -194,7 +194,7 @@ E: Regla 7.2. Cuestión relacionada con el examen de 2021 (antigua regla III/6).
 
 P: De acuerdo con la regla IV/7 del Convenio SOLAS, los aparatos radiotelefónicos bidireccionales de ondas métricas para las embarcaciones de supervivencia:
 + Podrán ser portátiles o estar instalados en una embarcación de supervivencia.
-- Serán siempre fijos y se instalarán en el puente con antenas en los alerones.
+- Serán fijos y se instalarán en el puente con antenas en los alerones.
 - Se estibarán dentro de las balsas salvavidas, uno por cada balsa del buque.
 - Serán sustituidos por teléfonos por satélite a partir del 1 de enero de 2024.
 E: Regla 7.4. El aparato portátil podrá estibarse en el puente.
@@ -244,7 +244,7 @@ E: Regla 9.1.3.
 P: Según la regla IV/10 del Convenio SOLAS (MSC.496(105)), todo buque que efectúe viajes en la zona marítima A3 llevará, entre otros equipos:
 + Una estación terrena de buque de un servicio móvil por satélite reconocido.
 - Una instalación de ondas decamétricas con escucha en cinco frecuencias de LSD.
-- Un receptor de llamada intensificada a grupos de la red Inmarsat-B exclusivamente.
+- Un receptor de llamada intensificada a grupos de la red Inmarsat-B.
 - Una segunda RLS de 406 MHz en sustitución de la instalación de ondas hectométricas.
 E: Regla 10.1.1. También ondas hectométricas en 2 187,5 kHz con LSD y 2 182 kHz, y un medio secundario de alerta.
 
@@ -278,7 +278,7 @@ E: Reglas 11.1.2 y 12.1.3.
 
 P: De acuerdo con la regla IV/12 del Convenio SOLAS, todo buque, mientras esté en el mar, mantendrá una escucha radioeléctrica continua para socorro, urgencia y seguridad:
 + En el canal 70 de LSD de ondas métricas.
-- En el canal 16 de radiotelefonía, exclusivamente.
+- En el canal 6 de radiotelefonía, de seguridad entre buques.
 - En la frecuencia de 2 182 kHz de radiotelefonía.
 - En la frecuencia aeronáutica de 121,5 MHz.
 E: Regla 12.1.1. Además, en 2 187,5 kHz o en las frecuencias de decamétricas según el equipo.
@@ -327,8 +327,8 @@ E: Regla 14.
 
 P: Según la regla IV/15 del Convenio SOLAS, en los buques dedicados a viajes en las zonas marítimas A1 o A2, la disponibilidad del equipo se asegurará mediante métodos como:
 + La duplicación de equipo, el mantenimiento en tierra o en el mar, o una combinación de ellos.
-- Una combinación de al menos tres métodos de mantenimiento aprobados por la Administración.
-- El mantenimiento en tierra exclusivamente, por una empresa autorizada por la Administración.
+- Una combinación de tres métodos de mantenimiento aprobados por la Administración.
+- El mantenimiento a cargo del fabricante, con revisión anual en fábrica.
 - La presencia a bordo de un oficial radioelectrónico de primera clase durante todo el viaje.
 E: Regla 15.6.
 
@@ -404,9 +404,9 @@ E: Resolución MSC.496(105), anexo, punto 3.
 
 P: De acuerdo con las reglas II-1/42 y 43 del Convenio SOLAS, en la redacción de la MSC.496(105), la fuente de energía eléctrica de emergencia alimentará:
 + La instalación de ondas hectométricas/decamétricas de las reglas IV/11.1.1 y 11.1.2.
-- Exclusivamente la RLS y el SART de radar de las embarcaciones de supervivencia.
+- La RLS y el SART de radar de las embarcaciones de supervivencia.
 - La estación terrena de buque y el receptor NAVTEX, pero no el equipo de ondas métricas.
-- Únicamente el panel de socorro y el panel de alarma de socorro del puente.
+- Los receptores NAVTEX de las embarcaciones de supervivencia.
 E: Resolución MSC.496(105), anexo, puntos 1 y 2.
 
 P: Según la regla V/19-1 del Convenio SOLAS, en la redacción de la MSC.496(105), no tendrán que cumplir la regla sobre identificación y seguimiento de largo alcance (LRIT):
