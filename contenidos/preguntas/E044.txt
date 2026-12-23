@@ -47,7 +47,7 @@ E: Regla IX/2.2. Preguntado en 2024 con el Código IGS.
 
 P: De acuerdo con la regla IX/1 del Convenio SOLAS, se entiende por «compañía»:
 + El propietario del buque o quien, al asumir su explotación, haya aceptado las obligaciones del Código IGS.
-- Únicamente la persona física o jurídica que figure inscrita como propietaria del buque en el registro de matrícula.
+- La sociedad de clasificación que expide el certificado de clase del buque.
 - La sociedad de clasificación que haya auditado y certificado el sistema de gestión de la seguridad.
 - El fletador por viaje o por tiempo del buque, siempre que así lo indique la póliza de fletamento.
 E: Regla IX/1.2 y párrafo 1.1.2 del Código IGS: incluye, por ejemplo, al gestor naval o al fletador a casco desnudo.
@@ -187,7 +187,7 @@ E: Párrafo 6.2, sustituido por la MSC.353(92) (en vigor el 1-1-2015).
 
 P: Según el párrafo 6.6 del Código IGS, la información sobre el sistema de gestión de la seguridad se facilitará al personal del buque:
 + En un idioma o idiomas de trabajo que entienda.
-- Siempre en inglés, como idioma marítimo común.
+- En inglés, como idioma marítimo común.
 - En el idioma oficial del Estado de abanderamiento.
 - En el idioma de la sede principal de la compañía.
 E: Párrafo 6.6.
@@ -209,7 +209,7 @@ E: Párrafo 8.2. El párrafo 8.3 exige que la compañía pueda actuar eficazment
 P: Conforme al párrafo 9.2 del Código IGS, en la redacción de la Resolución MSC.273(85), la compañía adoptará procedimientos para aplicar las correspondientes medidas correctivas:
 + Incluidas las destinadas a evitar que se repitan los problemas.
 - Solo cuando lo ordene expresamente la Administración del buque o la OR.
-- Exclusivamente tras accidentes con daños personales o materiales.
+- Cuando lo ordene la Administración, y no por iniciativa de la propia compañía.
 - Una vez al año, coincidiendo con la verificación anual del documento.
 E: Párrafo 9.2.
 
@@ -243,7 +243,7 @@ E: Párrafo 12.2 (nuevo), en vigor el 1-1-2015. Los antiguos 12.2 a 12.6 pasaron
 
 P: Según el Código IGS, el personal que lleve a cabo las auditorías internas será:
 + Ajeno a la esfera de actividad objeto de examen, salvo que el tamaño de la compañía lo haga inviable.
-- Siempre personal de la Administración o de una organización reconocida, nunca de la propia compañía.
+- Personal de la Administración o de una organización reconocida, nunca de la propia compañía.
 - El capitán del buque, como máxima autoridad a bordo en materia de seguridad y prevención.
 - La persona designada en tierra, que firmará además el informe dirigido a la Administración.
 E: Sección 12 del Código (párrafo 12.4 en el texto anterior a la MSC.353(92)).
@@ -390,8 +390,8 @@ E: Artículo 3.1.b) del Reglamento (CE) 336/2006.
 
 P: De acuerdo con el artículo 3.2 del Reglamento (CE) 336/2006, relativo a la aplicación del Código IGS, ¿cuál de los siguientes buques está exento de su cumplimiento?
 + Un buque de pasaje de la clase C, que no es transbordador de carga rodada, en viajes nacionales.
-- Un transbordador de pasaje de carga rodada de la clase D en tráfico exclusivamente nacional.
-- Un buque de carga rodada de 501 GT que realiza viajes exclusivamente nacionales en el Estado.
+- Un transbordador de pasaje de carga rodada de la clase D en tráfico nacional.
+- Un buque de carga rodada de 501 GT que realiza viajes nacionales en el Estado.
 - Un buque de pasaje de 100 GT que realiza viajes internacionales con pabellón de un Estado miembro.
 E: Artículo 3.2.e): no se aplica a los buques de pasaje de las clases C y D, excepto a los transbordadores de pasaje de carga rodada. Como el artículo 2 incluye las naves de pasaje de gran velocidad en la definición de «buque de pasaje», una nave de pasaje de gran velocidad de la clase C o D también está exenta (respuesta oficial de 2017).
 
@@ -405,7 +405,7 @@ E: Artículo 3.2.d). Tampoco se aplica a los buques de pesca (art. 3.2.c).
 P: Conforme al artículo 2 del Reglamento (CE) 336/2006, a los efectos del Reglamento se considera «buque de pasaje» el que transporta:
 + Más de doce pasajeros, incluidas las naves de gran velocidad.
 - Más de cincuenta pasajeros en viajes internacionales.
-- Cualquier número de pasajeros con fines exclusivamente comerciales.
+- Cualquier número de pasajeros con fines comerciales.
 - Más de cien pasajeros o más de cincuenta camarotes.
 E: Artículo 2.4). También se incluyen los sumergibles de pasaje.
 
