@@ -190,6 +190,20 @@ class GitHub:
         except Exception:
             return {"comunes": {}, "especificas": {}}
 
+    def enlaces(self):
+        """Normativa enlazada (BOE, EUR-Lex, OMI) por tema, como en la web: data/normativa_enlaces.json y data/enlaces_externos.json."""
+        todos = {}
+        for nombre in ("normativa_enlaces.json", "enlaces_externos.json"):
+            try:
+                crudo = self.peticion("GET", f"/repos/{REPO}/contents/data/{nombre}?ref={RAMA}",
+                                      aceptar="application/vnd.github.raw")
+                for k, v in json.loads(crudo).items():
+                    if re.fullmatch(r"[CE]\d{3}", k) and isinstance(v, list):
+                        todos.setdefault(k, []).extend(x for x in v if isinstance(x, dict) and x.get("url"))
+            except Exception:
+                pass
+        return todos
+
     def descargar(self, ruta):
         return self.peticion("GET", f"/repos/{REPO}/contents/{_q(ruta)}?ref={RAMA}",
                              aceptar="application/vnd.github.raw")
@@ -482,6 +496,7 @@ class Gestor(BaseHTTPRequestHandler):
     relator: Relator = None
     secreto: str = ""
     temario_cache = None
+    enlaces_cache = None
 
     def log_message(self, *args):
         pass
@@ -529,12 +544,14 @@ class Gestor(BaseHTTPRequestHandler):
         try:
             if ruta == "/api/arbol":
                 arbol = self.gh.arbol(refrescar=self._params().get("refrescar") == "1")
-                if Gestor.temario_cache is None:
+                if Gestor.temario_cache is None or self._params().get("refrescar") == "1":
                     Gestor.temario_cache = self.gh.temario()
+                    Gestor.enlaces_cache = self.gh.enlaces()
                 return self._responder(200, {
                     "archivos": [{"ruta": r, "tam": v["size"]} for r, v in sorted(arbol.items())],
                     "carpetas": CARPETAS_FIJAS,
                     "temario": Gestor.temario_cache,
+                    "enlaces": Gestor.enlaces_cache or {},
                     "repo": REPO,
                 })
             if ruta == "/api/relator":
@@ -672,6 +689,7 @@ td.acc{white-space:nowrap;text-align:right}
 .tit{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .chip{font-size:12px;border-radius:20px;padding:2px 8px;background:#e2e8f0;color:#334155;white-space:nowrap}
 .chip.si{background:#dcfce7;color:#166534}
+.chip.enl{background:#dbeafe;color:#1e40af}
 .filtros{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
 input[type=search],input[type=text]{border:1px solid var(--borde);border-radius:8px;padding:8px 10px;font:inherit}
 .panel{border:1px solid var(--borde);border-radius:12px;padding:14px;margin-bottom:12px}
@@ -809,7 +827,9 @@ function pintarTemas(){
     if(filtro && !(cod+" "+n+" "+tit).toLowerCase().includes(filtro.toLowerCase())) continue;
     const chips = Object.entries(CATS).map(([c,[nom]])=>{
       const k = datos.archivos.filter(a=>a.ruta.startsWith(`materiales/${bloque}/${c}/${cod}_`)).length;
-      return `<span class="chip ${k?"si":""}">${nom}${k?" "+k:""}</span>`;}).join(" ");
+      const nl = c==="pdfs" ? ((datos.enlaces||{})[cod]||[]).length : 0;
+      if(!k && nl) return `<span class="chip enl" title="Normativa enlazada a la fuente oficial (BOE, EUR-Lex u OMI)">🔗 ${nom} ${nl}</span>`;
+      return `<span class="chip ${k?"si":""}">${nom}${k?" "+k:""}${k&&nl?` <span title="Además, ${nl} enlace(s) a la fuente oficial">+🔗${nl}</span>`:""}</span>`;}).join(" ");
     html += `<div class="tema" data-tema="${cod}"><span class="cod">${cod}</span><span class="tit">${esc(cortar(tit,90))}</span>${chips}</div>`;
   }
   $("#main").innerHTML = html + "</div>";
@@ -824,7 +844,9 @@ function pintarTema(cod){
     html += `<div class="panel"><h3>${ic} ${nom} <button class="btn" data-subir-cat="materiales/${b}/${c}">+ Subir ${nom.toLowerCase()}</button></h3>`;
     html += arch.length ? `<table><tbody>${arch.map(a=>{const n=a.ruta.split("/").pop(); return `<tr class="fila"><td class="nombre" data-bajar="${esc(a.ruta)}"><span class="ico">${icono(n)}</span>${esc(n)}</td><td style="width:90px">${tam(a.tam)}</td>
       <td class="acc" style="width:170px">${botonRelator(a.ruta)}<button title="Descargar" data-bajar="${esc(a.ruta)}">⬇️</button><button title="Renombrar" data-ren="${esc(a.ruta)}">✏️</button><button title="Borrar" data-borrar="${esc(a.ruta)}">🗑️</button></td></tr>`;}).join("")}</tbody></table>`
-      : `<div class="nota" style="margin:0">Sin archivos.</div>`;
+      : (c==="pdfs" && ((datos.enlaces||{})[cod]||[]).length ? "" : `<div class="nota" style="margin:0">Sin archivos.</div>`);
+    const enl = c==="pdfs" ? ((datos.enlaces||{})[cod]||[]) : [];
+    if(enl.length) html += `<div class="nota" style="margin:8px 0 4px;font-weight:600;color:#1e40af">🔗 Enlazada a la fuente oficial</div><table><tbody>${enl.map(e=>`<tr class="fila"><td class="nombre"><a href="${esc(e.url)}" target="_blank" rel="noopener" style="color:#1e40af">🔗 ${esc(e.titulo||e.url)}</a>${e.alcance?`<div class="nota" style="margin:0">${esc(e.alcance)}</div>`:""}</td><td style="width:190px;color:#64748b;white-space:nowrap;font-size:12px">${esc(e.boe||"")}</td></tr>`).join("")}</tbody></table>`;
     html += `</div>`;
   }
   $("#main").innerHTML = html;
