@@ -12,7 +12,7 @@ E: Resolución MSC.391(95) y regla II-1/57 del SOLAS (parte G, añadida por MSC.
 
 P: Según la regla II-1/57 del Convenio SOLAS, los buques a los que se aplica la parte G del capítulo II-1 cumplirán las prescripciones del:
 + Código IGF.
-- Código CIG, en todo caso.
+- Código CIG.
 - Código IBC, en lo aplicable.
 - Código SSCI.
 E: Regla 57, introducida por la Resolución MSC.392(95), salvo lo dispuesto en las reglas 56.4 y 56.5.
@@ -66,12 +66,12 @@ P: De acuerdo con el párrafo 2.1 del Código IGF, salvo disposición expresa en
 - Los buques regidos por la parte C del capítulo II-2 del SOLAS.
 E: Párrafo 2.1. Las definiciones no recogidas en el Código son las del capítulo II-2 del SOLAS (2.2).
 
-P: Según el Código IGF, ¿qué se conoce como MARVS?
-+ El tarado máximo admisible de la válvula aliviadora de presión.
-- La presión de servicio máxima autorizada de un componente o tanque.
-- La presión manométrica máxima utilizada para proyectar el tanque.
-- El volumen máximo admisible de líquido que se puede cargar en el tanque.
-E: Definición 2.2.29. La PSMA es la presión de servicio máxima autorizada (2.2.30) y P0 la presión de vapor de proyecto (2.2.8).
+P: Según el Código IGF, ¿qué sigla designa el tarado máximo admisible de la válvula aliviadora de presión?
++ MARVS.
+- PSMA.
+- ESD.
+- P0.
+E: Definición 2.2.29 del Código IGF: MARVS es el tarado máximo admisible de la válvula aliviadora de presión. La PSMA es la presión de servicio máxima autorizada (2.2.30), P0 la presión de vapor de proyecto (2.2.8) y ESD la desactivación en caso de emergencia (pregunta de 2025).
 
 P: De acuerdo con el Código IGF, el tarado máximo admisible de las válvulas aliviadoras de presión (MARVS) de los tanques de almacenamiento de gas natural en estado líquido es de hasta:
 + 1,0 MPa.
@@ -159,9 +159,9 @@ E: Párrafo 2.3.3. La Administración no permitirá métodos o procedimientos op
 
 P: Según las prescripciones funcionales del capítulo 3 del Código IGF, el sistema de combustible se proyectará de manera que se evite la respiración a la atmósfera:
 + En todas las condiciones normales de funcionamiento, incluidos los periodos de inactividad.
-- Únicamente durante las operaciones de toma de combustible en puertos y terminales.
+- Durante los periodos de inactividad, pero no en la toma de combustible.
 - Solo cuando el buque navegue dentro de zonas de control de emisiones designadas.
-- Únicamente mientras los motores de gas estén funcionando a plena carga en la mar.
+- En la mar, admitiéndose la respiración durante la estancia en puerto.
 E: Prescripción funcional 3.2.9, salvo cuando sea necesario por motivos de seguridad.
 
 P: Conforme al párrafo 4.2.3 del Código IGF, la evaluación de riesgos considerará como mínimo:
@@ -189,7 +189,7 @@ P: Según el Código IGF, en un buque de carga con un tanque de combustible de v
 + 2 m.
 - 0,8 m.
 - 1,5 m.
-- 3 m como mínimo.
+- 3 m.
 E: Regla 5.3.3.4.2. Para Vc ≤ 1 000 m³ es 0,8 m y entre ambos valores se aplica una fórmula.
 
 P: Conforme a la regla 5.3.3 del Código IGF, el límite más bajo de los tanques de combustible estará por encima de la línea de trazado del forro del fondo a una distancia mínima de:
@@ -290,11 +290,11 @@ P: Conforme a la regla 8.5.3 del Código IGF, en todas las tuberías de toma de 
 - Una brida ciega y una válvula de mariposa.
 E: Regla 8.5.3. La telemandada se accionará desde el puesto de control de la toma de combustible y/o desde otro punto seguro.
 
-P: De acuerdo con el Código IGF, en las reglas aplicables a las funciones de seguridad del sistema de suministro de gas, las salidas y entradas de los tanques de almacenamiento de combustible estarán provistas de válvulas situadas:
+P: De acuerdo con el Código IGF, en las funciones de seguridad del sistema de suministro de gas, ¿dónde se sitúan las válvulas de las salidas y entradas de los tanques de almacenamiento de combustible?
 + Tan cerca del tanque como sea posible.
-- Tan lejos del tanque como sea posible.
-- A 0,75 m del tanque.
-- A 0,15 m del tanque.
+- En la estación de toma de combustible de cubierta.
+- En el cuarto de máquinas, junto a los motores de gas.
+- En el puente, junto al mando de parada de emergencia.
 E: Regla 9.4.1.
 
 P: Según la regla 9.4.2 del Código IGF, la «válvula maestra de combustible de gas» de accionamiento automático se instalará:
@@ -362,7 +362,7 @@ E: Regla 11.6.1. Además habrá un extintor portátil de polvo seco de al menos 
 
 P: Conforme a la regla 11.8 del Código IGF, añadida por la Resolución MSC.475(102), en los buques construidos desde el 1 de enero de 2024, los cuartos de preparación del combustible con bombas o compresores:
 + Tendrán un sistema fijo de extinción de incendios según la regla II-2/10.4.1.1.
-- Tendrán solo extintores portátiles de polvo seco de al menos 5 kg de capacidad.
+- Tendrán solo extintores portátiles de polvo seco de 5 kg de capacidad.
 - Estarán protegidos por un sistema de aspersión de agua de 4 l/min/m² de régimen.
 - Quedarán exentos de extinción fija si tienen 30 renovaciones de aire por hora.
 E: Regla 11.8, teniendo en cuenta las concentraciones y el régimen necesarios para incendios de gas.
@@ -376,7 +376,7 @@ E: Regla 12.4.1. Las zonas se dividen en emplazamientos 0, 1 y 2 (12.4.2).
 
 P: Según el Código IGF, el interior de los tanques de combustible y de las tuberías de alivio de presión y respiración de los tanques es:
 + Emplazamiento 0 de una zona potencialmente peligrosa.
-- Emplazamiento 1 de una zona potencialmente peligrosa, en todo caso.
+- Emplazamiento 1 de una zona potencialmente peligrosa.
 - Emplazamiento 2 de una zona potencialmente peligrosa, con ventilación.
 - Una zona no potencialmente peligrosa si está inertizada.
 E: Regla 12.5.1.

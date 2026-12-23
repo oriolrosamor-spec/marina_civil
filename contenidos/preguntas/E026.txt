@@ -27,7 +27,7 @@ E: Regla II-1/1.4. También pueden eximirse los buques de pasaje en tráficos es
 P: Según la regla 1 del capítulo II-1 del SOLAS, las reparaciones, reformas y modificaciones de carácter importante de un buque existente:
 + Se ajustarán a las prescripciones para buques nuevos en la medida que la Administración juzgue razonable y posible.
 - Quedarán exentas de toda prescripción nueva si el buque ya tenía un certificado de seguridad en vigor.
-- Obligarán siempre a cumplir íntegramente el capítulo como si se tratase de un buque de nueva construcción.
+- Obligarán a cumplir íntegramente el capítulo como si se tratase de un buque de nueva construcción.
 - Solo deberán cumplir las prescripciones nuevas cuando así lo solicite la organización reconocida del buque.
 E: Regla II-1/1.3. Como mínimo deben mantener el cumplimiento previo.
 
@@ -54,8 +54,8 @@ E: Regla II-1/2.12.
 
 P: En relación con la definición de cubierta de cierre de la regla 2 del capítulo II-1 del SOLAS, indique la afirmación correcta:
 + Puede ser escalonada, y en los buques de carga puede tomarse como tal la cubierta de francobordo.
-- Debe ser siempre una cubierta corrida, sin escalonamientos, en toda la eslora de compartimentado.
-- En los buques de carga es siempre la cubierta más alta, aunque los mamparos no lleguen a ella.
+- Debe ser una cubierta corrida, sin escalonamientos, en toda la eslora de compartimentado.
+- En los buques de carga es la cubierta más alta, aunque los mamparos no lleguen a ella.
 - Coincide en todos los buques con la cubierta de la superestructura más baja de proa.
 E: Regla II-1/2.17.
 
@@ -90,7 +90,7 @@ E: Regla II-1/3-2.1 y 2. También se revisten los espacios del doble forro en el
 P: Conforme a la regla 3-2 del capítulo II-1 del SOLAS, el mantenimiento del sistema de revestimiento protector de los tanques de lastre:
 + Se incluirá en el plan general de mantenimiento del buque.
 - Corresponde a la sociedad de clasificación cada cinco años.
-- Se anotará exclusivamente en el diario de máquinas del buque.
+- Se anotará en el diario de máquinas del buque.
 - Solo es obligatorio en los graneleros de eslora ≥ 150 m.
 E: Regla II-1/3-2.4. La Administración o una organización reconocida verifica su eficacia durante la vida del buque.
 
@@ -152,7 +152,7 @@ E: Regla II-1/3-10.1 (MSC.290(87)). En los graneleros, se aplica a los de una so
 
 P: Según la regla 4 del capítulo II-1 del SOLAS, las prescripciones de estabilidad con avería de las reglas 6 a 7-3 se aplican a los buques de carga de eslora igual o superior a:
 + 80 m.
-- 24 m o más, en todo caso.
+- 24 m o más.
 - 100 m.
 - 150 m.
 E: Regla II-1/4.2. Se excluyen los buques que cumplen otros instrumentos de compartimentado, como MARPOL Anexo I, CIQ, CIG o el Convenio de líneas de carga.
@@ -210,7 +210,7 @@ P: Según la regla 6 del capítulo II-1 del SOLAS, el índice de compartimentado
 + No inferior al índice prescrito R.
 - Inferior al índice prescrito R.
 - Igual a 0,5 en todos los buques.
-- Al menos igual a 0,9 en todos los buques.
+- Igual a 0,9 en todos los buques.
 E: Regla II-1/6.1.
 
 P: Conforme a la regla 6 del capítulo II-1 del SOLAS, los índices parciales As, Ap y Al de los buques de pasaje no serán inferiores a:
@@ -258,7 +258,7 @@ E: Regla II-1/8-1.2.
 P: Según la regla 9 del capítulo II-1 del SOLAS, en los buques de pasaje y en los buques de carga que no sean buques tanque se instalará un doble fondo que, en la medida compatible con el proyecto, se extienda:
 + Desde el mamparo de colisión hasta el mamparo del pique de popa.
 - Desde el mamparo de colisión hasta el mamparo de proa de la cámara de máquinas.
-- Únicamente en la zona de los espacios de máquinas principales y auxiliares.
+- Desde la cuaderna maestra hasta el mamparo de colisión, sin llegar a popa.
 - Desde la perpendicular de proa hasta el mamparo de proa de la cámara de máquinas.
 E: Regla II-1/9.1.
 
@@ -300,7 +300,7 @@ E: Regla II-1/12.1.
 P: Conforme a la regla 12 del capítulo II-1 del SOLAS, si el mamparo de colisión está atravesado por debajo de la cubierta de cierre por una tubería para el líquido del pique de proa, dicha tubería:
 + Estará provista de una válvula de cierre accionable desde encima de la cubierta de cierre, que no será de hierro fundido.
 - Podrá carecer de válvula si su diámetro interior no supera los 100 mm y es de acero galvanizado.
-- Llevará una válvula de hierro fundido accionable únicamente desde el espacio de máquinas del buque.
+- Llevará una válvula de hierro fundido accionable desde el espacio de máquinas del buque.
 - Solo se permite en buques de carga, nunca en buques de pasaje ni de pasaje de transbordo rodado.
 E: Regla II-1/12.6. Se permite una sola tubería; la válvula estará normalmente en el pique de proa.
 
@@ -376,9 +376,9 @@ E: Regla II-1/13.7.1.2. La Administración puede autorizar puertas mayores en ca
 
 P: Según la regla 13-1 de la Parte B-2 del capítulo II-1 del SOLAS, relativa a las aberturas en los mamparos estancos de los buques de carga, todas las puertas correderas de accionamiento a motor:
 + Estarán provistas de un mecanismo individual de accionamiento manual.
-- Deberán poder abrirse y cerrarse a mano al menos por uno de sus lados.
+- Deberán poder abrirse y cerrarse a mano por uno de sus lados.
 - Solo podrán accionarse por telemando desde un lado del mamparo.
-- Se alimentarán únicamente de la fuente principal de energía del buque.
+- Se alimentarán de una batería propia, sin conexión al cuadro principal.
 E: Regla II-1/13-1.2 (preguntado en 2024). Se cierran por telemando desde el puente y localmente desde ambos lados.
 
 P: Según la regla 14 del capítulo II-1 del SOLAS, en los buques de pasaje que transportan vehículos de mercancías y a su personal, las puertas estancas pueden instalarse a cualquier nivel de los mamparos de los espacios de carga si el total de pasajeros no excede de:
@@ -411,7 +411,7 @@ E: Regla II-1/18. Las demás condiciones se designan P.2, P.3, etc.
 
 P: Según la regla 19 de la Parte B-4 del capítulo II-1 del SOLAS, los planos con los límites de los compartimientos estancos, sus aberturas y medios de cierre y los medios para corregir la escora:
 + Se exhibirán permanentemente o estarán a disposición en el puente de navegación.
-- Se conservarán únicamente en la oficina de la compañía en tierra.
+- Se conservarán en la oficina de la compañía en tierra.
 - Se guardarán en la cámara de máquinas, junto al cuadro de sentinas.
 - Se entregarán al práctico al embarcar, para su uso en la maniobra.
 E: Regla II-1/19. Los oficiales disponen además de un cuaderno con esa información.
@@ -467,9 +467,9 @@ E: Regla II-1/24. Las horas se anotan en el diario de navegación.
 
 P: Según la regla 25 del capítulo II-1 del SOLAS, los detectores del nivel de agua de los buques de carga de una sola bodega de eslora inferior a 80 m emitirán una alarma visual y sonora en el puente cuando el agua sobre el forro interior alcance no menos de 0,3 m, y otra cuando alcance:
 + Como máximo el 15 % de la profundidad media de la bodega.
-- Como mínimo el 50 % de la profundidad media de la bodega.
+- El 50 % de la profundidad media de la bodega.
 - Como máximo el 25 % de la profundidad media de la bodega.
-- Como mínimo 1 m sobre el forro interior de la bodega.
+- 1 m sobre el forro interior de la bodega.
 E: Regla II-1/25.3.1. No se exigen en los buques que cumplen la regla XII/12 ni en los que tienen compartimientos laterales estancos.
 
 P: Según la regla 25 del capítulo II-1 del SOLAS, los detectores del nivel de agua en la bodega se exigen en:

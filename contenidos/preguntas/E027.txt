@@ -154,7 +154,7 @@ P: Según la regla 3 del anexo I del Protocolo de líneas de carga de 1988, la t
 + Se extiende hacia proa desde la perpendicular de popa hasta un punto a popa de la perpendicular de proa.
 - Se extiende hacia popa desde la perpendicular de proa hasta un punto a proa de la perpendicular de popa.
 - No se extiende ni hasta la perpendicular de proa ni tampoco hasta la perpendicular de popa.
-- Se extiende como mínimo desde la perpendicular de proa hasta la perpendicular de popa.
+- Se extiende desde la perpendicular de proa hasta la perpendicular de popa.
 E: Regla 3.10.f. El castillo parte de la perpendicular de proa y el puente no llega a ninguna perpendicular.
 
 P: De acuerdo con la regla 3 del anexo I del Protocolo de líneas de carga de 1988, a petición del armador y con la aprobación de la Administración, podrá adoptarse como cubierta de francobordo:
@@ -203,7 +203,7 @@ P: Según la regla 8 del anexo I del Protocolo de líneas de carga de 1988, el a
 + En blanco o amarillo sobre fondo oscuro, o en negro sobre fondo claro.
 - En rojo sobre fondo oscuro, o en blanco sobre fondo claro.
 - En amarillo sobre fondo claro, o en rojo sobre fondo oscuro.
-- Siempre en blanco, sea cual sea el color del costado.
+- En blanco, sea cual sea el color del costado.
 E: Regla 8. Además, se marcan de forma permanente en los costados.
 
 P: Según la regla 10 del anexo I del Protocolo de líneas de carga de 1988, el buque que deba someterse a una prueba de estabilidad al terminar su construcción quedará exento de ella, si la Administración lo aprueba:
@@ -230,13 +230,13 @@ E: Regla 13. Clase 1: cubiertas expuestas de francobordo y de saltillo, y de sup
 P: De acuerdo con la regla 14-1 del anexo I del Protocolo de líneas de carga de 1988, la altura mínima de las brazolas de escotilla en un emplazamiento de clase 1 será de:
 + 600 mm.
 - 450 mm sobre la cubierta.
-- 760 mm en todo caso.
+- 760 mm.
 - 900 mm sobre la cubierta.
 E: Regla 14-1.1. En emplazamientos de clase 2, 450 mm.
 
 P: Según la regla 19 del anexo I del Protocolo de líneas de carga de 1988, los ventiladores situados en un emplazamiento de clase 1 tendrán brazolas de una altura mínima sobre la cubierta de:
 + 900 mm.
-- 760 mm en todo caso.
+- 760 mm.
 - 600 mm sobre la cubierta.
 - 450 mm sobre la cubierta.
 E: Regla 19.1. En clase 2, 760 mm. No necesitan dispositivos de cierre si la brazola supera 4,5 m (clase 1) o 2,3 m (clase 2).
@@ -273,7 +273,7 @@ P: Según la regla 23 del anexo I del Protocolo de líneas de carga de 1988, se 
 + 0,16 m².
 - 0,25 m² de luz.
 - 0,10 m² de luz.
-- 0,50 m² en total.
+- 0,50 m².
 E: Regla 23.2. Si el área es mayor, se consideran ventanas. No se admiten marcos no metálicos (regla 23.1).
 
 P: De acuerdo con la regla 23 del anexo I del Protocolo de líneas de carga de 1988, el borde inferior de los portillos no estará por debajo de una línea situada sobre la línea de carga de verano a:
@@ -320,7 +320,7 @@ E: Regla 40.7. Si no puede determinarse el desplazamiento, la deducción es 1/48
 
 P: De acuerdo con la regla 43 del anexo I del Protocolo de líneas de carga de 1988, los buques a los que se asigne francobordo para el transporte de madera en cubierta tendrán un castillo de altura normal como mínimo y de una longitud de al menos:
 + 0,07L.
-- 0,10L como mínimo.
+- 0,10L.
 - 0,25L en cada extremo.
 - 0,05L a proa.
 E: Regla 43.1. Si la eslora es inferior a 100 m, también una toldilla o una cubierta de saltillo con caseta de altura normal.
@@ -339,11 +339,11 @@ P: De acuerdo con la Introducción del Código IS 2008, adoptado por la Resoluci
 - 50 m.
 E: Introducción 1.2. Las Resoluciones MSC.443(99) y MSC.444(99) añadieron los buques dedicados a operaciones de anclaje, remolque y escolta, e izada.
 
-P: En relación con el Código internacional de estabilidad sin avería, 2008, ¿cuál de las siguientes afirmaciones es VERDADERA?
-+ Los buques de pasaje de eslora igual o superior a 24 metros deben cumplir la parte A.
-- Todos los buques de pasaje deben cumplir las partes A y B del Código.
-- Todos los buques de carga de más de 500 GT deben cumplir la parte A.
-- Todos los buques de carga, sea cual sea su eslora, cumplen la parte A.
+P: Según el Código internacional de estabilidad sin avería, 2008, ¿qué buques de pasaje deben cumplir la parte A del Código?
++ Los de eslora igual o superior a 24 metros.
+- Todos, sea cual sea su eslora.
+- Los de arqueo bruto superior a 500.
+- Los de eslora igual o superior a 100 metros.
 E: Parte A, 1.1.1 (preguntado en 2020). Los criterios del capítulo 2 se aplican a los buques de carga y de pasaje de eslora igual o superior a 24 m.
 
 P: Según el Código internacional de estabilidad sin avería (Código IS 2008), adoptado por la Resolución MSC.267(85), la prueba de estabilidad es la operación que consiste en:

@@ -27,7 +27,7 @@ E: Regla 2.3: los objetivos se cumplen con las prescripciones preceptivas o con 
 P: De acuerdo con la regla II-2/1.4 del Convenio SOLAS, la Administración puede eximir de prescripciones concretas del capítulo II-2 a los buques con derecho a enarbolar su pabellón que:
 + No se alejen más de 20 millas de la tierra más próxima en sus viajes.
 - No se alejen más de 50 millas de la tierra más próxima en sus viajes.
-- Realicen exclusivamente viajes internacionales cortos entre puertos.
+- Realicen viajes internacionales cortos entre puertos.
 - Tengan un arqueo bruto inferior a 500 y naveguen solo de día.
 E: Regla 1.4: exención para buques de su pabellón que no se alejan más de 20 millas de la tierra más próxima, si las condiciones del viaje hacen irrazonables o innecesarias esas prescripciones.
 
@@ -195,7 +195,7 @@ E: Regla 4.2.2.3.4: tanques de almacenamiento, sedimentación o servicio diario 
 P: De acuerdo con la regla II-2/4.2.2.3.5 del Convenio SOLAS, los tubos de sonda de los tanques de combustible:
 + No terminarán en ningún caso en espacios destinados a pasajeros o tripulación.
 - Podrán terminar en los espacios de la tripulación si llevan cierre automático.
-- Terminarán siempre en el espacio de máquinas, junto al indicador de nivel.
+- Terminarán en el espacio de máquinas, junto al indicador de nivel.
 - Podrán terminar en espacios de pasajeros con un tapón roscado y precintado.
 E: Regla 4.2.2.3.5.1: como regla general tampoco terminarán en espacios de máquinas, salvo autorización con condiciones.
 
@@ -258,7 +258,7 @@ E: Regla 4.5.10.1: el fallo del sistema de ventilación no hará que las luces s
 P: Según la regla II-2/5.2.2 del Convenio SOLAS, los mandos de la ventilación mecánica de los espacios de máquinas estarán agrupados de manera que se puedan utilizar:
 + Desde dos lugares, uno de los cuales estará fuera de dichos espacios.
 - Desde un único lugar situado dentro de la cámara de control de máquinas.
-- Desde el puente de navegación exclusivamente, con un mando de reserva.
+- Desde el puente de navegación con un mando de reserva.
 - Desde dos lugares, ambos dentro del espacio de máquinas.
 E: Regla 5.2.2.2: además, estarán separados de los medios para detener la ventilación de otros espacios.
 
@@ -427,7 +427,7 @@ P: Según la regla II-2/10.2.2.4 del Convenio SOLAS, en un buque de carga el cau
 + 180 m³/h.
 - 140 m³/h por bomba.
 - 250 m³/h entre todas.
-- 120 m³/h en total.
+- 120 m³/h.
 E: Regla 10.2.2.4.1.2: al menos 4/3 del caudal de cada bomba de sentina independiente de un buque de pasaje de las mismas dimensiones, sin que haga falta superar 180 m³/h.
 
 P: De acuerdo con la regla II-2/10.2.2.4 del Convenio SOLAS, cada una de las bombas contraincendios principales tendrá una capacidad no inferior a:
