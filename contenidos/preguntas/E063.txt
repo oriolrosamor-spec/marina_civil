@@ -140,7 +140,7 @@ P: Según el artículo 6.2 del Real Decreto 210/2004, los buques equipados con u
 + Lo mantendrán siempre activo, salvo para proteger la información náutica.
 - Podrán apagarlo libremente cuando naveguen fuera del mar territorial español.
 - Solo lo mantendrán conectado dentro de las zonas de servicio de tráfico marítimo.
-- Lo conectarán únicamente en la entrada y salida de los puertos españoles.
+- Lo conectarán en la entrada y salida de los puertos españoles.
 E: Art. 6.2: en funcionamiento en todo momento, salvo cuando acuerdos, reglas o normas internacionales estipulen la protección de la información náutica.
 
 P: De acuerdo con el Real Decreto 210/2004, ¿cuál de los siguientes buques debe llevar de manera obligatoria un SIA?

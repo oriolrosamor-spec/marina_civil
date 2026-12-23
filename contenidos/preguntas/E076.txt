@@ -146,7 +146,7 @@ E: Regla 13.7.1.4.2 (MEPC.315(74)): la mezcla del prelavado va a la instalación
 P: Según la regla 2 del Anexo II del MARPOL, salvo disposición expresa en contrario, el Anexo se aplica a:
 + Todos los buques autorizados a transportar sustancias nocivas líquidas a granel.
 - Todos los buques de arqueo bruto igual o superior a 150 que hagan viajes internacionales.
-- Los quimiqueros construidos a partir del 1 de enero de 2007 únicamente.
+- Los buques de pasaje que transporten mercancías en bultos.
 - Todos los buques que transporten mercancías peligrosas en bultos o a granel.
 E: Regla 2.1. Si un buque NLS lleva carga del Anexo I, se aplican también las prescripciones de ese Anexo (regla 2.2).
 
@@ -215,7 +215,7 @@ E: Regla 9.3.4 del Anexo II revisado.
 
 P: Según la regla 9.4 del Anexo II del MARPOL, el Certificado NLS se extenderá, como mínimo, en:
 + Español, francés o inglés.
-- Inglés únicamente.
+- Ruso o chino.
 - La lengua del Estado de abanderamiento.
 - Inglés y francés.
 E: Regla 9.4: si se usa también el idioma oficial del Estado de abanderamiento, este prevalece en caso de controversia.

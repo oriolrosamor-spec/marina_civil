@@ -525,7 +525,7 @@ P: Según la regla 34 c) ii) del COLREG 1972, el buque que va a ser alcanzado en
 + Larga, corta, larga y corta.
 - Dos pitadas largas seguidas de una corta.
 - Una pitada larga seguida de tres cortas.
-- Al menos cinco pitadas cortas y rápidas.
+- Cinco pitadas cortas y rápidas.
 E: Regla 34 c) ii): una pitada larga, una corta, una larga y una corta, en este orden.
 
 P: Según la regla 34 d) del COLREG 1972, el buque que tenga dudas sobre las intenciones o la maniobra de otro buque a la vista emitirá:
@@ -588,7 +588,7 @@ P: Según la regla 35 g) del COLREG 1972, un buque fondeado podrá, además del 
 + Una corta, una larga y una corta.
 - Una larga seguida de dos cortas.
 - Dos pitadas largas seguidas de una corta.
-- Al menos cinco pitadas cortas y rápidas.
+- Cinco pitadas cortas y rápidas.
 E: Regla 35 g): tres pitadas consecutivas, una corta, una larga y una corta.
 
 P: Según la regla 35 k) del COLREG 1972, una embarcación de práctico en servicio podrá emitir, además de las señales de visibilidad reducida, una señal de identificación consistente en:

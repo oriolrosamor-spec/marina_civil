@@ -623,5 +623,5 @@ P: Según el artículo 68 del Reglamento de radiocomunicaciones marítimas (RD 1
 + Solo si navegan a más de 20 millas de la costa.
 - Si transportan más de 50 personas a bordo.
 - Si navegan entre ambas orillas del Estrecho.
-- En todo caso, con independencia de su zona.
+- Con independencia de su zona.
 E: Art. 68.2 d): solo si el buque realiza navegaciones superiores a las 20 millas desde la costa; además, VHF con LSD, radiobaliza y uno o dos VHF portátiles según transporte menos o más de 50 personas.
