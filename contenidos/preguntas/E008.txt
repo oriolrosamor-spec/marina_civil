@@ -319,11 +319,11 @@ P: De acuerdo con el artículo 23 de la Ley 22/1988, de Costas, ¿hasta qué mí
 E: Art. 23.3 Ley 22/1988.
 
 P: De acuerdo con la disposición transitoria tercera de la Ley 22/1988, de Costas, ¿qué anchura tiene la servidumbre de protección en terrenos clasificados como suelo urbano a la entrada en vigor de la ley?
-+ 20 metros
-- 6 metros
-- 50 metros
-- 35 metros
-E: DT 3ª.3 Ley 22/1988.
++ Veinte metros, en lugar de los cien de la regla general
+- Seis metros, como la servidumbre de tránsito
+- Cincuenta metros, la mitad de la regla general
+- Cien metros, como en el resto del litoral
+E: DT 3.ª 3 Ley 22/1988: 20 metros en los terrenos clasificados como suelo urbano. Con carácter general, la servidumbre de protección es de 100 metros (art. 23; pregunta de 2017).
 
 P: De acuerdo con el artículo 24 de la Ley 22/1988, de Costas, ¿qué puede hacerse en los primeros 20 metros de la servidumbre de protección?
 + Depositar temporalmente objetos arrojados por el mar y realizar operaciones de salvamento marítimo
@@ -347,10 +347,10 @@ P: De acuerdo con el artículo 25 de la Ley 22/1988, de Costas, ¿quién puede a
 E: Art. 25.3 Ley 22/1988: las de las letras b) y d) y, con requisitos, las de la letra a).
 
 P: Según el artículo 27 de la Ley 22/1988, de Costas, ¿qué anchura tiene, con carácter general, la franja de la servidumbre de tránsito medida tierra adentro desde el límite interior de la ribera del mar?
-+ 6 metros
-- 3 metros
-- 50 metros
-- 100 metros
++ Seis metros
+- Tres metros
+- Veinte metros
+- Cien metros
 E: Art. 27.1 Ley 22/1988.
 
 P: De acuerdo con el artículo 27 de la Ley 22/1988, de Costas, ¿hasta cuánto puede ampliarse la servidumbre de tránsito en lugares de tránsito difícil o peligroso?
