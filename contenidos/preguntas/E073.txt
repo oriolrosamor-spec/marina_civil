@@ -449,7 +449,7 @@ P: Según el artículo 2 del Real Decreto 800/2011, NO se aplica a los accidente
 - Buques civiles de pabellón español en alta mar.
 - Buques civiles extranjeros en aguas interiores españolas.
 - Plataformas de hidrocarburos en la zona económica exclusiva española.
-E: Art. 2.2.c) del RD 800/2011. Los otros supuestos están dentro de su ámbito (art. 2.1).
+E: Art. 2.2.c) del RD 800/2011. Los otros supuestos están dentro de su ámbito (art. 2.1). Ojo: la plantilla oficial de 2025 (n81) dio como excluidas las plataformas fijas, según el texto anterior al RD 1339/2018, que las incluyó en el art. 2.1.d).
 
 P: Según el artículo 2 del Real Decreto 800/2011, el real decreto se aplica a los accidentes que afecten a estructuras utilizadas para la explotación de hidrocarburos en el medio marino desde la modificación introducida por:
 + El Real Decreto 1339/2018.
