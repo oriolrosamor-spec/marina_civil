@@ -5,7 +5,7 @@
 
 P: De acuerdo con el artículo primero de la Ley 10/1977, sobre mar territorial, ¿dónde se extiende la soberanía del Estado español fuera de su territorio y de sus aguas interiores?
 + Al mar territorial adyacente a sus costas
-- A la zona contigua adyacente a sus costas
+- A la zona contigua adyacente a sus costas e islas
 - Hasta el límite exterior de la zona económica
 - A la plataforma continental hasta su borde exterior
 E: Art. 1 Ley 10/1977: la soberanía se extiende al mar territorial adyacente a sus costas, delimitado conforme a los artículos siguientes.
@@ -14,7 +14,7 @@ P: De acuerdo con el artículo primero de la Ley 10/1977, sobre mar territorial,
 + Sobre la columna de agua, el lecho, el subsuelo, los recursos y el espacio aéreo suprayacente
 - Sobre la columna de agua y sus recursos vivos, pero no sobre el lecho ni sobre el subsuelo
 - Sobre el lecho y el subsuelo, quedando el espacio aéreo sometido al régimen de alta mar
-- Únicamente sobre los recursos naturales, a efectos pesqueros, fiscales y sanitarios
+- Sobre los recursos naturales, a efectos pesqueros, fiscales y sanitarios
 E: Art. 1, párrafo segundo, Ley 10/1977: se ejerce de conformidad con el Derecho internacional.
 
 P: De acuerdo con el artículo segundo de la Ley 10/1977, sobre mar territorial, ¿qué determina el límite interior del mar territorial?
@@ -33,7 +33,7 @@ E: Art. 3 Ley 10/1977.
 
 P: De acuerdo con el artículo cuarto de la Ley 10/1977, sobre mar territorial, frente a países vecinos o con costas situadas frente a las españolas, ¿hasta dónde se extiende el mar territorial salvo mutuo acuerdo en contrario?
 + No más allá de la línea media equidistante de las líneas de base de cada país
-- Hasta las doce millas en todo caso, aunque se superponga al mar territorial vecino
+- Hasta las doce millas, aunque se superponga al mar territorial vecino
 - Hasta la línea que fije unilateralmente el Gobierno español en cada caso concreto
 - Hasta la mitad de la distancia entre las líneas de pleamar de ambas costas opuestas
 E: Art. 4 Ley 10/1977: la línea media cuyos puntos son equidistantes de las líneas de base trazadas conforme al Derecho internacional.
@@ -76,7 +76,7 @@ E: Art. 1.Uno Ley 15/1978: se extiende desde el límite exterior del mar territo
 P: De acuerdo con el artículo primero de la Ley 15/1978, sobre zona económica, ¿qué derechos tiene el Estado español en esa zona?
 + Derechos soberanos para la exploración y explotación de los recursos naturales
 - Plena soberanía sobre las aguas, el lecho, el subsuelo y el espacio aéreo suprayacente
-- Derechos de policía aduanera, fiscal, de inmigración y sanitaria únicamente
+- Derechos de policía aduanera, fiscal, de inmigración y sanitaria
 - Derechos preferentes de pesca, compartidos con los demás Estados de la Unión Europea
 E: Art. 1.Uno Ley 15/1978: recursos naturales del lecho y del subsuelo marinos y de las aguas suprayacentes.
 
@@ -90,7 +90,7 @@ E: Art. 1.Dos Ley 15/1978: letras a) a d). No se atribuye una facultad general d
 P: De acuerdo con el artículo primero de la Ley 15/1978, sobre zona económica, señale la afirmación correcta:
 + Corresponde al Estado español el derecho exclusivo sobre los recursos naturales de la zona
 - Corresponde al Estado español un derecho preferente, no exclusivo, sobre los recursos vivos
-- Los recursos naturales de la zona se comparten con los Estados que la hayan pescado siempre
+- Los recursos naturales de la zona se comparten con los Estados que la hayan pescado
 - Los recursos naturales de la zona son patrimonio común de la humanidad y los gestiona la Autoridad
 E: Art. 1.Dos.a) Ley 15/1978.
 
@@ -153,7 +153,7 @@ E: Art. 5.Dos Ley 15/1978.
 P: De acuerdo con la disposición final primera de la Ley 15/1978, sobre zona económica, ¿a qué costas se limita su aplicación?
 + A las del Océano Atlántico, incluido el Cantábrico, peninsulares e insulares, con facultad de extensión
 - A todas las costas españolas, peninsulares e insulares, incluidas las del mar Mediterráneo
-- Únicamente a las costas peninsulares españolas, con exclusión de los archipiélagos
+- A las costas peninsulares españolas, con exclusión de los archipiélagos
 - A las costas del Mediterráneo y del Cantábrico, quedando excluidas las Islas Canarias
 E: DF 1ª Ley 15/1978: se faculta al Gobierno para acordar su extensión a otras costas españolas.
 
@@ -188,13 +188,13 @@ E: Art. 1 RD 236/2013: punto de coordenadas 35º 57,46' N, 2º 5,31' W (WGS 84).
 P: De acuerdo con el artículo 1 del Real Decreto 236/2013, ¿hasta dónde continúa hacia el este la línea equidistante de la ZEE del Mediterráneo noroccidental?
 + Hasta la frontera marítima con Francia
 - Hasta la frontera marítima con Italia
-- Hasta el meridiano de Cabo de Creus
+- Hasta el meridiano que pasa por el Cabo de Creus
 - Hasta el límite del mar territorial de Argelia
 E: Art. 1 RD 236/2013: la línea equidistante con los países ribereños, trazada conforme al Derecho internacional.
 
 P: De acuerdo con el artículo 1 del Real Decreto 236/2013, ¿en qué sistema de referencia se expresan las coordenadas de la ZEE del Mediterráneo noroccidental?
 + En el datum WGS 84
-- En el datum ED 50
+- En el datum europeo ED 50
 - En el datum ETRS 89
 - En el datum NAD 27
 E: Art. 1 RD 236/2013: cuadro con los puntos en datum WGS 84.
@@ -322,7 +322,7 @@ P: De acuerdo con la disposición transitoria tercera de la Ley 22/1988, de Cost
 + 20 metros
 - 6 metros
 - 50 metros
-- 100 metros
+- 35 metros
 E: DT 3ª.3 Ley 22/1988.
 
 P: De acuerdo con el artículo 24 de la Ley 22/1988, de Costas, ¿qué puede hacerse en los primeros 20 metros de la servidumbre de protección?
@@ -346,11 +346,11 @@ P: De acuerdo con el artículo 25 de la Ley 22/1988, de Costas, ¿quién puede a
 - El Ayuntamiento correspondiente
 E: Art. 25.3 Ley 22/1988: las de las letras b) y d) y, con requisitos, las de la letra a).
 
-P: De acuerdo con el artículo 27 de la Ley 22/1988, de Costas, ¿cómo se denomina la servidumbre que recae sobre una franja de 6 metros medidos tierra adentro desde el límite interior de la ribera del mar?
-+ Servidumbre de tránsito
-- Servidumbre de protección
-- Servidumbre de acceso al mar
-- Servidumbre de salvamento
+P: Según el artículo 27 de la Ley 22/1988, de Costas, ¿qué anchura tiene, con carácter general, la franja de la servidumbre de tránsito medida tierra adentro desde el límite interior de la ribera del mar?
++ 6 metros
+- 3 metros
+- 50 metros
+- 100 metros
 E: Art. 27.1 Ley 22/1988.
 
 P: De acuerdo con el artículo 27 de la Ley 22/1988, de Costas, ¿hasta cuánto puede ampliarse la servidumbre de tránsito en lugares de tránsito difícil o peligroso?

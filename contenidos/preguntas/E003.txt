@@ -90,13 +90,13 @@ P: De acuerdo con el artículo 232.2 de la Ley 14/2014, de Navegación Marítima
 + Pueden desembarcarse, destruirse o hacerse inofensivas
 - Deben transportarse a destino sin ninguna otra medida
 - Se confiscan por la Capitanía Marítima del puerto de carga
-- Se devuelven al cargador a costa del porteador en todo caso
+- Se devuelven al cargador a costa del porteador
 E: Art. 232.2 LNM.
 
 P: Según el artículo 239.1 de la Ley 14/2014, de Navegación Marítima, salvo pacto, ¿qué días se excluyen del cómputo de la plancha?
 + Los festivos oficiales o según los usos del puerto
 - Ninguno, la plancha corre de forma continuada
-- Únicamente los sábados y domingos de cada semana
+- Los sábados y domingos de cada semana
 - Los días en que el buque permanece fondeado en rada
 E: Art. 239.1 LNM; tampoco cuentan los periodos en que resulte imposible trabajar por causas fortuitas (239.2).
 
@@ -151,7 +151,7 @@ E: Art. 256.2 LNM.
 
 P: Según los artículos 262 y 264 de la Ley 14/2014, de Navegación Marítima, ¿puede emitirse el conocimiento de embarque en soporte electrónico?
 + Sí, con el mismo régimen y efectos que el de papel
-- No, debe emitirse siempre en papel y firmado
+- No, debe emitirse en papel y firmado
 - Solo en el transporte multimodal con tramo marítimo
 - Solo si lo autoriza expresamente la Capitanía Marítima
 E: Arts. 262 y 264 LNM.
@@ -249,7 +249,7 @@ E: Art. 303 LNM.
 
 P: Según el artículo 304.2 de la Ley 14/2014, de Navegación Marítima, ¿cómo responden los armadores ante terceros por los daños causados por el tren de remolque?
 + Solidariamente, salvo que uno pruebe que el daño no es de su elemento
-- Solo el armador del remolcador, que dirige siempre la maniobra
+- Solo el armador del remolcador, que dirige la maniobra
 - Solo el armador del remolcado, como titular del buque principal
 - Mancomunadamente y por mitades, con independencia de la culpa
 E: Art. 304.2 LNM.
@@ -257,7 +257,7 @@ E: Art. 304.2 LNM.
 P: De acuerdo con el artículo 305 de la Ley 14/2014, de Navegación Marítima, ¿qué caracteriza la remuneración del remolque de fortuna?
 + Es adecuada y no depende del éxito de la operación
 - Solo se debe si la operación tiene un resultado útil
-- Equivale en todo caso al premio de salvamento
+- Equivale al premio de salvamento
 - Es gratuita, por el deber de auxilio en la mar
 E: Art. 305 LNM.
 
@@ -321,7 +321,7 @@ P: Según el artículo 334.1.a) de la Ley 14/2014, de Navegación Marítima, ¿a
 + A dos DEG por kilogramo de peso bruto
 - A 666,67 DEG por bulto o unidad de carga
 - A dos veces y media la tarifa del servicio
-- Al valor declarado de la mercancía, en todo caso
+- Al valor declarado de la mercancía
 E: Art. 334.1.a) LNM.
 
 P: De acuerdo con el artículo 337 de la Ley 14/2014, de Navegación Marítima, ¿en qué plazo prescriben las reclamaciones contra el operador de manipulación portuaria?
@@ -492,9 +492,9 @@ P: De acuerdo con el artículo 246.1 de la Ley 14/2014, de Navegación Marítima
 - A la Capitanía Marítima del puerto de carga, antes del despacho del buque
 E: Art. 246.1 LNM: una vez a bordo las mercancías, el porteador, el capitán o el agente del porteador deberán entregar al cargador un conocimiento de embarque que documente el derecho a la restitución de las mercancías en el puerto de destino (examen 2020).
 
-P: Según el artículo 30 del Convenio Internacional sobre Salvamento Marítimo, 1989, al que remite el artículo 357 de la Ley 14/2014, ¿en qué caso puede un Estado reservarse el derecho a no aplicar el Convenio?
-+ Cuando todas las partes interesadas sean nacionales de ese Estado
-- Siempre que la operación de salvamento se desarrolle en aguas interiores
-- Siempre que se trate de un bien marítimo de carácter cultural, en cualquier caso
-- Cuando el salvamento se produzca en aguas territoriales sin buque afectado
+P: Según el artículo 30 del Convenio Internacional sobre Salvamento Marítimo, 1989, al que remite el artículo 357 de la Ley 14/2014, un Estado puede reservarse el derecho a no aplicar el Convenio cuando todas las partes interesadas sean:
++ Nacionales de ese Estado
+- Nacionales de Estados de la Unión Europea
+- Nacionales de Estados no parte en el Convenio
+- Personas jurídicas con sede en un tercer Estado
 E: Art. 30.1 del Convenio de Londres de 1989: un Estado puede reservarse no aplicarlo, entre otros casos, cuando todas las partes interesadas sean nacionales de ese Estado (letra c). La reserva por aguas interiores exige además que los buques sean de navegación interior o que no haya ningún buque implicado, y la de bienes culturales se limita a los de interés prehistórico, arqueológico o histórico situados en el fondo del mar (examen 2020).

@@ -12,7 +12,7 @@ E: Art. 56 LNM: buque es el vehículo con estructura y capacidad para navegar y 
 P: Según el artículo 56 de la Ley 14/2014, de Navegación Marítima, además de la eslora, ¿qué rasgo estructural se exige para que un vehículo sea buque?
 + Contar con cubierta corrida
 - Disponer de propulsión mecánica
-- Tener al menos dos cubiertas
+- Tener dos cubiertas
 - Estar clasificado por una sociedad
 E: Art. 56 LNM: el buque debe contar con cubierta corrida y eslora igual o superior a 24 metros.
 
@@ -128,11 +128,11 @@ P: Según el artículo 78.1 de la Ley 14/2014, de Navegación Marítima, ¿cuál
 - El Cuaderno de Máquinas
 E: Art. 78.1 LNM: Certificado de Matrícula, Patente de Navegación, Rol de Despacho y Dotación, Diario de Navegación, Cuaderno de Máquinas y, en su caso, Cuaderno de Bitácora y Certificados de Seguros.
 
-P: De acuerdo con el artículo 80 de la Ley 14/2014, de Navegación Marítima, ¿qué documento acredita la nacionalidad española del buque?
-+ La Patente de Navegación
-- El Certificado de Matrícula
-- El Rol de Despacho y Dotación
-- El Diario de Navegación del buque
+P: De acuerdo con el artículo 80 de la Ley 14/2014, de Navegación Marítima, ¿qué acredita la Patente de Navegación?
++ La nacionalidad española y la autorización para navegar con pabellón español
+- La inscripción del buque en el Registro de Bienes Muebles y su titularidad
+- El viaje que realiza el buque y el despacho previo de salida del puerto
+- La composición de la dotación y el cumplimiento de la dotación mínima
 E: Art. 80 LNM: la Patente de Navegación acredita la nacionalidad española y la autorización para navegar con el pabellón nacional.
 
 P: Según el artículo 80 de la Ley 14/2014, de Navegación Marítima, además de la nacionalidad, ¿qué legitima la Patente de Navegación?
@@ -341,7 +341,7 @@ E: Art. 150 LNM: copropiedad de un buque o embarcación cuando tenga como finali
 P: De acuerdo con el artículo 151 de la Ley 14/2014, de Navegación Marítima, ¿qué mayoría basta para administrar, disponer o gravar el buque en condominio naval?
 + La mayoría de las cuotas, que puede ostentar un solo condueño
 - La mayoría de los condueños por cabezas, sea cual sea su cuota
-- Dos tercios de las cuotas, con al menos dos de los condueños a favor
+- Dos tercios de las cuotas, con dos de los condueños a favor
 - La unanimidad para disponer y la mayoría de cuotas para administrar
 E: Art. 151 LNM: basta el acuerdo de los condueños que representen la mayoría de las cuotas; un solo condueño puede ostentarla.
 
@@ -382,7 +382,7 @@ E: Art. 161.2 LNM: la Administración Marítima establecerá para cada buque nac
 
 P: De acuerdo con el artículo 162 de la Ley 14/2014, de Navegación Marítima, ¿qué nacionalidad deben tener, con carácter general, el capitán y el primer oficial de cubierta de los buques nacionales?
 + La de un Estado del Espacio Económico Europeo
-- La española, en todo caso y sin excepciones
+- La española, por tratarse de buques nacionales
 - La de cualquier Estado parte del Convenio STCW
 - La del Estado de residencia del armador
 E: Art. 162 LNM: nacionalidad de un Estado del EEE, salvo que el puesto implique ejercicio habitual de prerrogativas de poder público, en cuyo caso debe ser español.

@@ -19,7 +19,7 @@ E: Art. 2.2.a): superficie de agua no inferior a media hectárea, con condicione
 
 P: De acuerdo con el artículo 2.3 del TRLPEMM, ¿qué se entiende por tráfico portuario?
 + Las operaciones de entrada, salida, atraque, estancia y reparación de buques y la transferencia de mercancías, pesca y pasajeros
-- Únicamente las operaciones de carga y descarga de mercancías realizadas con medios mecánicos en los muelles comerciales
+- Las operaciones de carga y descarga de mercancías realizadas con medios mecánicos en los muelles comerciales
 - El conjunto de servicios técnico-náuticos prestados a los buques desde su llegada a la zona de fondeo hasta su salida
 - La circulación de vehículos y mercancías por los accesos terrestres que conectan el puerto con las redes de transporte
 E: Art. 2.3 TRLPEMM: incluye también el almacenamiento temporal de las mercancías en el espacio portuario.
@@ -173,9 +173,9 @@ E: Art. 10 TRLPEMM: bajo cualquier modalidad admitida por los usos internacional
 
 P: De acuerdo con el artículo 16 del TRLPEMM, ¿a qué ordenamiento ajusta Puertos del Estado sus actividades, como regla general?
 + Al ordenamiento privado, salvo en el ejercicio de funciones de poder público
-- Exclusivamente al Derecho administrativo, incluida toda su contratación
+- Al Derecho administrativo, incluida toda su contratación
 - Al Derecho mercantil, como sociedad anónima de capital íntegramente estatal
-- Al Derecho privado en todo caso, sin excepción para las potestades públicas
+- Al Derecho privado sin excepción para las potestades públicas
 E: Art. 16.2 TRLPEMM: incluso en las adquisiciones patrimoniales y contratación.
 
 P: De acuerdo con el artículo 17.d) del TRLPEMM, ¿a través de qué órgano se coordina el sistema de señalización marítima español?
@@ -222,7 +222,7 @@ E: Art. 24.1 TRLPEMM: son organismos públicos con personalidad jurídica y patr
 
 P: De acuerdo con el artículo 24.2 del TRLPEMM, ¿a qué ordenamiento ajustan sus actividades las Autoridades Portuarias, como regla general?
 + Al ordenamiento privado, salvo en el ejercicio de funciones de poder público
-- Exclusivamente al Derecho administrativo, incluida su contratación
+- Al Derecho administrativo, incluida su contratación
 - Al Derecho autonómico de la comunidad que designa a su Presidente
 - Al Derecho laboral, por tratarse de entidades públicas de gestión de personal portuario
 E: Art. 24.2 TRLPEMM.
@@ -266,7 +266,7 @@ P: De acuerdo con el artículo 30.2.a) del TRLPEMM, ¿cuántos vocales represent
 + Tres, de los que uno es Abogado del Estado y otro de Puertos del Estado
 - Dos, de los que uno es Abogado del Estado y otro de la Marina Mercante
 - Cuatro, todos ellos propuestos por el Presidente de Puertos del Estado
-- Uno, que será en todo caso un Abogado del Estado de la provincia
+- Uno, que será un Abogado del Estado de la provincia
 E: Art. 30.2.a) TRLPEMM. La comunidad autónoma está representada, además de por el Presidente, por cuatro vocales (art. 30.2.b).
 
 P: De acuerdo con el artículo 30.2.d) del TRLPEMM, ¿qué representación corresponde en el Consejo de Administración a los municipios donde se localiza la zona de servicio?
@@ -453,7 +453,7 @@ E: Art. 82.2.a) TRLPEMM, sin que el plazo total pueda superar 50 años.
 
 P: De acuerdo con el artículo 97.1 del TRLPEMM, ¿pueden revocarse unilateralmente las autorizaciones demaniales portuarias?
 + Sí, en cualquier momento y sin derecho a indemnización, en los supuestos legales
-- Sí, pero siempre con indemnización por las inversiones no amortizadas
+- Sí, pero con indemnización por las inversiones no amortizadas
 - No, salvo que lo acuerde el Consejo Rector de Puertos del Estado
 - Solo cuando hayan transcurrido más de doce meses desde su otorgamiento y previa audiencia
 E: Art. 97.1 TRLPEMM: cuando resulten incompatibles con obras o planes aprobados con posterioridad; resolución motivada de la Autoridad Portuaria, previa audiencia.

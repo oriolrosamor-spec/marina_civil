@@ -153,7 +153,7 @@ E: Art. 270.2.e) TRLPEMM: junto con el programa de actuación, inversiones y fin
 
 P: De acuerdo con el artículo 270.2 del TRLPEMM, ¿qué corresponde al Consejo de Administración respecto de la participación de SASEMAR en sociedades mercantiles?
 + Acordar o proponer al Consejo de Ministros su constitución o participación
-- Autorizarla siempre, sin necesidad de intervención del Consejo de Ministros
+- Autorizarla sin necesidad de intervención del Consejo de Ministros
 - Informarla, correspondiendo la decisión al Director General de la Marina Mercante
 - Nada, porque la ley prohíbe a la Sociedad participar en sociedades mercantiles
 E: Art. 270.2.k) TRLPEMM: sociedades cuyo objeto social esté vinculado con los fines de SASEMAR.
@@ -272,7 +272,7 @@ E: Art. 274.5 TRLPEMM. Los presenta el Director.
 
 P: De acuerdo con el artículo 275.1 del TRLPEMM, ¿qué bienes forman el patrimonio propio de SASEMAR?
 + Los que el Estado le atribuya como propios y los que adquiera o le sean cedidos o donados
-- Exclusivamente los buques y aeronaves que la Sociedad haya adquirido con fondos propios
+- Los buques y aeronaves que la Sociedad haya adquirido con fondos propios
 - Los bienes de dominio público portuario que le adscriban las Autoridades Portuarias
 - Los bienes de las Capitanías Marítimas y de los Distritos Marítimos de todo el litoral
 E: Art. 275.1 TRLPEMM.
@@ -314,7 +314,7 @@ E: Art. 277.2 TRLPEMM, conforme al art. 140 de la Ley General Presupuestaria.
 
 P: De acuerdo con el artículo 277 del TRLPEMM, ¿a qué régimen de contabilidad está sujeta SASEMAR?
 + Al régimen de contabilidad pública, en los términos del título V de la Ley General Presupuestaria
-- Al régimen de contabilidad privada exclusivamente, sin sujeción a la Ley General Presupuestaria
+- Al régimen de contabilidad privada sin sujeción a la Ley General Presupuestaria
 - Al régimen de contabilidad de las sociedades cotizadas, bajo supervisión de la CNMV
 - Al régimen de contabilidad de las entidades locales, bajo supervisión autonómica
 E: Art. 277.1 TRLPEMM.

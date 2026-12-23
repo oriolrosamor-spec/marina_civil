@@ -47,7 +47,7 @@ E: Art. 2.2 LNM: se atenderá a la regulación de los tratados internacionales v
 
 P: De acuerdo con el artículo 3.1 de la Ley 14/2014, de Navegación Marítima, ¿se aplica la ley a los buques de Estado?
 + No, salvo que la propia ley establezca otra cosa
-- Sí, en todo caso y sin excepción ninguna, también los de guerra
+- Sí, sin excepción ninguna, también los de guerra
 - Solo a los buques de Estado no militares
 - Solo cuando realicen servicios comerciales
 E: Art. 3.1 LNM: sus disposiciones no se aplican a los buques y embarcaciones de Estado, incluidos los de guerra, salvo que en ella se establezca otra cosa.
@@ -103,8 +103,8 @@ E: Art. 7.3 LNM: la autorización para entrar en puerto la concede la Administra
 
 P: De acuerdo con el artículo 7.3 de la Ley 14/2014, de Navegación Marítima, ¿quién puede solicitar la autorización para entrar en puerto?
 + Armadores, navieros, capitanes o consignatarios
-- Únicamente el capitán del buque o su sustituto
-- Únicamente el consignatario del buque
+- El práctico del puerto o su sustituto
+- La Autoridad Portuaria del puerto de destino
 - El propietario inscrito o su representante
 E: Art. 7.3 LNM: la autorización se concede a solicitud de los armadores, navieros, capitanes o consignatarios.
 
@@ -258,7 +258,7 @@ E: Art. 18.2 LNM: el despacho se concede siempre que se presente la Declaración
 P: De acuerdo con el artículo 18.2 de la Ley 14/2014, de Navegación Marítima, ¿cuándo puede negarse el despacho?
 + Por causa legal o reglamentaria, orden judicial o petición de autoridad competente
 - Cuando la Capitanía lo considere oportuno por razones de interés general
-- Únicamente cuando el buque tenga deudas pendientes con la Autoridad Portuaria
+- Cuando el buque tenga deudas pendientes con la Autoridad Portuaria
 - Solo por orden judicial firme dictada en un procedimiento de embargo
 E: Art. 18.2 LNM: el despacho solo podrá negarse en virtud de causa legal o reglamentaria, por orden judicial o a solicitud de autoridad competente.
 
@@ -299,7 +299,7 @@ E: Art. 22.1 LNM: deberán estar abanderados en un solo Estado y llevar marcado 
 
 P: De acuerdo con el artículo 22.2 de la Ley 14/2014, de Navegación Marítima, ¿qué pabellón enarbolan los buques extranjeros en espacios marítimos españoles?
 + Salvo los de guerra, el español junto al suyo
-- En todo caso, el español junto al suyo
+- El español, en sustitución del suyo
 - El español, en sustitución del suyo
 - Solo el suyo, también en aguas interiores
 E: Art. 22.2 LNM: los buques extranjeros, salvo los de guerra, enarbolarán, junto al suyo, el pabellón español, conforme a los usos marítimos internacionales. Pregunta del examen de 2022.

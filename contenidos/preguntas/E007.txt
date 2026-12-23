@@ -47,7 +47,7 @@ E: Art. 7.1 CNUDM. El trazado no debe apartarse de manera apreciable de la direc
 
 P: De acuerdo con el artículo 7.4 de la CNUDM, ¿pueden trazarse líneas de base rectas hacia elevaciones que emerjan en bajamar?
 + No, salvo que tengan faros o instalaciones permanentes sobre el nivel del agua
-- Sí, en todo caso, siempre que estén dentro de las 12 millas de la costa
+- Sí, siempre que estén dentro de las 12 millas de la costa
 - No, en ningún caso, aunque exista un reconocimiento internacional general
 - Sí, siempre que la elevación tenga una superficie mínima de media hectárea
 E: Art. 7.4 CNUDM: o que ese trazado haya sido objeto de un reconocimiento internacional general.
@@ -209,7 +209,7 @@ E: Arts. 38.1 y 45 CNUDM.
 P: De acuerdo con el artículo 39 de la CNUDM, ¿cuál de estas es una obligación de los buques durante el paso en tránsito?
 + Avanzar sin demora por el estrecho
 - Solicitar autorización al ribereño
-- Llevar práctico a bordo en todo caso
+- Llevar práctico a bordo
 - Navegar solo con luz diurna
 E: Art. 39.1.a) CNUDM.
 

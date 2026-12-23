@@ -19,7 +19,7 @@ E: Art. 251.1 TRLPEMM.
 
 P: De acuerdo con el artículo 251.3 del TRLPEMM, ¿qué se hace constar en la inscripción de las empresas navieras?
 + El acto constitutivo, sus administradores y los buques que posean o exploten
-- Únicamente la denominación social y el domicilio de la empresa en España
+- La denominación social y el domicilio de la empresa en España
 - Las tripulaciones enroladas y los contratos de trabajo de sus marinos
 - Los fletes cobrados y los contratos de transporte celebrados en el año
 E: Art. 251.3 TRLPEMM, y sus modificaciones.
@@ -89,7 +89,7 @@ E: Art. 252.4 TRLPEMM.
 
 P: De acuerdo con el artículo 252.3 del TRLPEMM, ¿pueden los buques civiles españoles abanderarse provisionalmente en el extranjero?
 + Sí, en los casos que se determinen reglamentariamente
-- No, el abanderamiento español es siempre exclusivo
+- No, el abanderamiento español es exclusivo
 - Sí, libremente y sin necesidad de autorización alguna
 - Solo los buques de recreo de eslora inferior a 24 metros
 E: Art. 252.3 TRLPEMM; y los extranjeros en España.
@@ -117,7 +117,7 @@ E: Art. 254 TRLPEMM, según las coberturas usuales en el mercado internacional.
 
 P: De acuerdo con el artículo 255.2 del TRLPEMM, ¿pueden las empresas navieras españolas exportar libremente sus buques mercantes?
 + Sí, aunque los acreedores con cargas inscritas pueden exigir garantía previa
-- No, necesitan en todo caso autorización previa y expresa del Consejo de Ministros
+- No, necesitan autorización previa y expresa del Consejo de Ministros
 - Solo a otros Estados de la Unión Europea, previa comunicación
 - No, salvo que el buque tenga más de 25 años de antigüedad
 E: Art. 255.2 TRLPEMM: la Dirección General de la Marina Mercante notifica a los acreedores con derechos inscritos el expediente de baja.
@@ -136,11 +136,11 @@ P: De acuerdo con el artículo 255.4 del TRLPEMM, ¿cuándo puede el Gobierno re
 - Cuando el buque haya recibido ayudas públicas en los diez años anteriores
 E: Art. 255.4 TRLPEMM: mientras persistan esas circunstancias excepcionales.
 
-P: De acuerdo con el artículo 8.2 del TRLPEMM, ¿cómo se considera la navegación de un buque entre el puerto de Sevilla y el puerto de Barcelona?
-+ Navegación de cabotaje
-- Navegación interior
-- Navegación exterior
-- Navegación extranacional
+P: De acuerdo con el artículo 8 del TRLPEMM, ¿cómo se califica la navegación entre el puerto de Sevilla y el de Barcelona?
++ De cabotaje, por realizarse entre zonas de soberanía española
+- Exterior, por salir de las aguas del mar territorial español
+- Interior, por no salir de la zona económica exclusiva
+- Extranacional, por hacer escala en aguas internacionales
 E: Art. 8.2 TRLPEMM: no es interior y se efectúa entre puntos situados en zonas de soberanía o jurisdicción española (preguntado en 2017).
 
 P: De acuerdo con el artículo 8.3 del TRLPEMM, ¿cómo se clasifica la navegación en función de sus condiciones de prestación?
@@ -153,7 +153,7 @@ E: Art. 8.3 TRLPEMM: la regular está sujeta a itinerarios, frecuencias, tarifas
 P: De acuerdo con el artículo 8.4 del TRLPEMM, ¿para qué territorios puede el Gobierno imponer obligaciones de servicio público que garanticen la suficiencia del transporte regular?
 + Islas Baleares, Islas Canarias, Ceuta y Melilla
 - Galicia, Asturias, Cantabria y el País Vasco
-- Únicamente las Islas Canarias y las Baleares
+- Las Islas Canarias y las comunidades autónomas costeras
 - Ceuta, Melilla y las islas Chafarinas
 E: Art. 8.4 TRLPEMM: la imposición debe ser objetiva, transparente, no discriminatoria y conocida de antemano.
 
@@ -174,7 +174,7 @@ E: Art. 257.1 TRLPEMM: por el tiempo que perdure esa circunstancia; autoriza el 
 P: De acuerdo con el artículo 257.3 del TRLPEMM, ¿qué servicios de cabotaje se consideran de línea regular aunque no se denominen así?
 + Los ofertados al público con regularidad, publicidad y contratación asimilables a los regulares
 - Todos los que realicen más de tres viajes al año entre los mismos puertos de origen y destino
-- Únicamente los de pasaje que unen la Península con los territorios insulares y extrapeninsulares
+- Los de pasaje que unen la Península con los territorios insulares y extrapeninsulares
 - Los que reciben una subvención pública para mantener la conexión con los territorios insulares
 E: Art. 257.3 TRLPEMM.
 
@@ -217,7 +217,7 @@ P: De acuerdo con el artículo 260.1 del TRLPEMM, ¿en qué navegaciones puede e
 + En los servicios regulares de navegación interior y de cabotaje
 - En los servicios regulares de navegación exterior y extranacional
 - En toda clase de navegación, regular o no, incluida la de recreo
-- Únicamente en las líneas regulares de pasaje con las Islas Canarias
+- En los servicios de remolque y practicaje de los puertos
 E: Art. 260.1 TRLPEMM: a propuesta del Ministro y previo informe de la Comisión Delegada del Gobierno para Asuntos Económicos.
 
 P: De acuerdo con el artículo 260.1 del TRLPEMM, ¿cómo se define la compensación por obligaciones de servicio público?
@@ -250,9 +250,9 @@ E: Art. 263 TRLPEMM: corresponden al Ministerio competente en pesca.
 
 P: De acuerdo con el artículo 263.e) del TRLPEMM, ¿cómo pueden realizarse las inspecciones y controles técnicos de buques civiles?
 + Directamente por el Ministerio o a través de entidades colaboradoras
-- Únicamente por las sociedades de clasificación reconocidas por la UE
-- Únicamente por los inspectores de las Autoridades Portuarias
-- Únicamente por la Armada, en los buques de más de 500 GT
+- Por los inspectores de la Agencia Europea de Seguridad Marítima
+- Por los inspectores de las Autoridades Portuarias
+- Por la Armada, en los buques de más de 500 GT
 E: Art. 263.e) TRLPEMM: las entidades colaboradoras actúan bajo los criterios de la Administración y pueden percibir compensaciones.
 
 P: De acuerdo con el artículo 263.d) del TRLPEMM, ¿qué competencia corresponde al Ministerio de Transportes, salvo en el transporte marítimo intracomunitario?
@@ -313,9 +313,9 @@ E: Ley 2/2024, disposición derogatoria única.b).
 
 P: De acuerdo con la Ley 2/2024, de 1 de agosto, ¿qué accidentes investiga la Autoridad Administrativa Independiente que crea?
 + Ferroviarios, marítimos y de aviación civil
-- Únicamente los accidentes marítimos
+- Los marítimos y los de carretera
 - Marítimos y de transporte por carretera
-- Únicamente los de aviación civil
+- Los de aviación civil y los de carretera
 E: Ley 2/2024, de creación de la Autoridad Administrativa Independiente para la Investigación de Accidentes Ferroviarios, Marítimos y de la Aviación Civil.
 
 P: De acuerdo con el artículo 266.1 del TRLPEMM, ¿dónde existirá una Capitanía Marítima?

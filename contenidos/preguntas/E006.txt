@@ -47,9 +47,9 @@ E: Art. 296.2 TRLPEMM, con obligación de colaborar con las Fuerzas y Cuerpos de
 
 P: De acuerdo con el artículo 297.1 del TRLPEMM, ¿qué medidas pueden adoptarse frente a los buques que vulneren la seguridad de la navegación o el medio marino?
 + Visitarlos, inspeccionarlos, condicionar su fondeo, apresarlos e iniciar procedimientos judiciales
-- Únicamente imponerles multas por infracción leve y comunicarlo al Estado del pabellón del buque
-- Únicamente denegarles el despacho de salida hasta que paguen las tasas portuarias pendientes
-- Únicamente expulsarlos de las aguas interiores, sin posibilidad de inspección ni de apresamiento
+- Imponerles multas por infracción leve y comunicarlo al Estado del pabellón del buque
+- Denegarles el despacho de salida hasta que paguen las tasas portuarias pendientes
+- Expulsarlos de las aguas interiores, sin posibilidad de inspección ni de apresamiento
 E: Art. 297.1 TRLPEMM: a través de las Autoridades Portuarias y las Capitanías Marítimas.
 
 P: De acuerdo con el artículo 298 del TRLPEMM, si un buque estorba el libre acceso a un puerto o el libre tránsito por un canal, ¿quién puede adoptar de inmediato las medidas precisas?
@@ -89,7 +89,7 @@ E: Art. 299.1 TRLPEMM.
 
 P: De acuerdo con el artículo 299.2 del TRLPEMM, ¿puede condicionarse la acogida de un buque en un lugar de refugio a la existencia de un seguro o garantía?
 + No, la acogida no puede condicionarse a ello
-- Sí, en todo caso y con independencia del buque
+- Sí, con independencia del buque
 - Solo si el buque es de pabellón no comunitario
 - Solo si el buque transporta hidrocarburos
 E: Art. 299.2 TRLPEMM.
@@ -110,9 +110,9 @@ E: Art. 299.3 TRLPEMM.
 
 P: De acuerdo con el artículo 300 del TRLPEMM, en caso de peligro a bordo, ¿quién puede adoptar con carácter extraordinario medidas de policía?
 + El capitán del buque o quien haga sus veces
-- Únicamente el Capitán Marítimo del puerto
+- El consignatario del buque en el puerto
 - El armador, desde tierra y por radio
-- Únicamente el oficial de guardia en el puente
+- El jefe de máquinas del buque
 E: Art. 300 TRLPEMM.
 
 P: De acuerdo con el artículo 301 del TRLPEMM, para prevenir actividades ilícitas, ¿quién puede restringir la navegación de determinadas categorías de buques civiles en aguas interiores, mar territorial o zona contigua?
@@ -152,7 +152,7 @@ E: Art. 302.3 TRLPEMM: el producto de la venta se ingresa en el Tesoro, previa d
 
 P: De acuerdo con el artículo 303 del TRLPEMM, ¿qué requieren las operaciones de desguace de buques en aguas portuarias?
 + Informe vinculante del Capitán Marítimo
-- Únicamente licencia del ayuntamiento
+- Licencia del ayuntamiento
 - Informe facultativo de Puertos del Estado
 - Autorización del Consejo de Ministros
 E: Art. 303 TRLPEMM.
@@ -168,12 +168,12 @@ P: De acuerdo con el artículo 304.1 del TRLPEMM, ¿cuándo se entiende positivo
 + Si no se emite en quince días o en el plazo fijado por urgencia
 - Si no se emite en el plazo de un mes desde la solicitud
 - Si no se emite en tres días hábiles desde la solicitud
-- Nunca, el informe es siempre expreso y preceptivo
+- Nunca, el informe es expreso y preceptivo
 E: Art. 304.1 TRLPEMM.
 
 P: De acuerdo con el artículo 305.2 del TRLPEMM, ¿cómo se clasifican las infracciones administrativas?
 + En leves, graves y muy graves
-- En leves y graves únicamente
+- En leves y graves
 - En simples y cualificadas
 - En administrativas y penales
 E: Art. 305.2 TRLPEMM.
@@ -182,7 +182,7 @@ P: De acuerdo con el artículo 307 del TRLPEMM, ¿qué daños o perjuicios convi
 + Los superiores a 1.200 euros e inferiores a 6.000 euros
 - Los superiores a 6.000 euros e inferiores a 60.000 euros
 - Los superiores a 600 euros e inferiores a 1.200 euros
-- Los superiores a 60.000 euros, en todo caso
+- Los superiores a 60.000 euros
 E: Art. 307 TRLPEMM. Los daños superiores a 6.000 euros son infracción muy grave (art. 308).
 
 P: De acuerdo con el artículo 308 del TRLPEMM, ¿qué baja por incapacidad laboral convierte una conducta en infracción muy grave?
@@ -384,14 +384,14 @@ E: Art. 315.1.f) TRLPEMM; por debajo de esa cuantía, el Secretario de Estado (3
 P: De acuerdo con el artículo 316.3 del TRLPEMM, cuando los daños sean de difícil evaluación, ¿qué criterio se aplica para fijar la indemnización?
 + El que dé el mayor valor entre reposición, valor de los bienes y beneficio obtenido
 - El que dé el menor valor entre reposición, valor de los bienes y beneficio obtenido
-- Siempre el valor de mercado de los bienes dañados en la fecha de la infracción
+- El valor de mercado de los bienes dañados en la fecha de la infracción
 - Un baremo fijo por tonelada de registro bruto del buque causante del daño
 E: Art. 316.3 TRLPEMM.
 
 P: De acuerdo con el artículo 318.1 del TRLPEMM, ¿por qué vía puede exigirse el importe de las multas e indemnizaciones?
 + Por la vía administrativa de apremio
-- Únicamente por la vía judicial civil
-- Únicamente mediante la retención del buque
+- Por la vía judicial civil
+- Mediante la retención del buque
 - Por compensación con las subvenciones
 E: Art. 318.1 TRLPEMM.
 

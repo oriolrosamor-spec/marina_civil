@@ -13,8 +13,8 @@ E: Art. 1.2 RD 253/2024: dependen directamente del titular la Secretaría de Est
 P: De acuerdo con el artículo 1 del Real Decreto 253/2024, ¿qué secretarías generales dependen de la Secretaría de Estado de Transportes y Movilidad Sostenible?
 + Las de Transporte Terrestre, Transportes Aéreo y Marítimo y Movilidad Sostenible
 - Las de Infraestructuras, Transportes y Agenda Urbana, sin otras secretarías
-- Las de Transportes Aéreo y Marítimo y Movilidad Sostenible, únicamente
-- Las de Transporte Terrestre, Puertos del Estado y Aviación Civil, únicamente
+- Las de Transportes Aéreo y Marítimo, Carreteras y Ferrocarriles
+- Las de Transporte Terrestre, Puertos del Estado y Aviación Civil
 E: Art. 1.2.a) y 2.6 RD 253/2024.
 
 P: De acuerdo con el artículo 1 del Real Decreto 253/2024, ¿qué rango tiene el Defensor/a de Víctimas de Accidentes de Transporte Colectivo?
@@ -188,7 +188,7 @@ E: Art. 1.2 RD 638/2007.
 P: De acuerdo con el artículo 2 del Real Decreto 638/2007, ¿qué se exige para crear una Capitanía Marítima?
 + Que concurra alguno o algunos de los requisitos que enumera el artículo
 - Que concurran a la vez todos los requisitos que enumera el artículo
-- Que exista al menos un puerto de interés general y otro autonómico
+- Que exista un puerto de interés general y otro autonómico
 - Que lo solicite la Comunidad Autónoma con informe de la Autoridad Portuaria
 E: Art. 2 RD 638/2007: puertos de interés general, intensidad del tráfico o condiciones técnicas o geográficas.
 
@@ -199,12 +199,12 @@ P: De acuerdo con el artículo 3 del Real Decreto 638/2007, ¿mediante qué norm
 - Mediante acuerdo del Consejo de Ministros
 E: Art. 3.2 RD 638/2007. El procedimiento se inicia por la Secretaría General con informe de la Delegación del Gobierno.
 
-P: De acuerdo con el artículo 4 del Real Decreto 638/2007, ¿cuál de estos espacios NO comprende el ámbito geográfico de competencias de las Capitanías Marítimas?
-+ Las aguas continentales sin comunicación con el mar no utilizadas por buques de navegación marítima
-- Las desembocaduras de los ríos y sus aguas hasta donde se haga sensible el efecto de las mareas
-- Los tramos navegables de los ríos hasta donde existan puertos de interés general
-- Los espacios terrestres con instalaciones cuya inspección corresponda a la Capitanía
-E: Art. 4 RD 638/2007, letras a) a c).
+P: Según el artículo 4 del Real Decreto 638/2007, ¿hasta dónde llega en los ríos el ámbito geográfico de competencias de las Capitanías Marítimas?
++ Hasta donde existan puertos de interés general
+- Todo el curso fluvial, hasta su nacimiento
+- Hasta el primer puente fijo sobre el cauce
+- Hasta donde fije la Confederación Hidrográfica
+E: Art. 4 RD 638/2007: comprende los tramos navegables de los ríos hasta donde existan puertos de interés general, además de las desembocaduras hasta donde se haga sensible el efecto de las mareas; quedan fuera las aguas continentales sin comunicación con el mar.
 
 P: De acuerdo con el artículo 4 del Real Decreto 638/2007, ¿qué aguas marítimas comprende el ámbito de cada Capitanía Marítima?
 + Las comprendidas entre las líneas de rumbo que parten hacia el mar desde los puntos fijados en la costa
@@ -278,9 +278,9 @@ E: Art. 8.3 RD 638/2007.
 
 P: De acuerdo con el artículo 9 del Real Decreto 638/2007, ¿con dependencia orgánica y funcional de quién organiza el Capitán Marítimo las tareas de la Capitanía del modo que considere más eficaz?
 + De la Dirección General de la Marina Mercante
-- De la Subdirección General de Tráfico Marítimo
-- De la Delegación del Gobierno correspondiente
-- De la Subdelegación del Gobierno en la provincia
+- De la Presidencia de Puertos del Estado
+- De la Presidencia de la Autoridad Portuaria del puerto
+- De la Dirección de SASEMAR
 E: Art. 9.2 RD 638/2007, bajo la superior dirección de la Secretaría General.
 
 P: De acuerdo con el artículo 9 del Real Decreto 638/2007, ¿quién sustituye al Capitán Marítimo en caso de vacante, ausencia o enfermedad?
@@ -294,7 +294,7 @@ P: De acuerdo con el artículo 9 del Real Decreto 638/2007, ¿qué ejerce el Cap
 + Su dirección y coordinación
 - Su creación y supresión
 - Su inspección y sanción
-- Su financiación y gestión
+- Su financiación y su gestión económica
 E: Art. 9.1 RD 638/2007: además, la jefatura de las unidades administrativas de la Capitanía.
 
 P: De acuerdo con el artículo 10 del Real Decreto 638/2007, ¿qué corresponde al Capitán Marítimo en relación con la exención de la obligatoriedad del practicaje?
@@ -369,7 +369,7 @@ E: Art. 11.2.e) RD 638/2007.
 
 P: De acuerdo con el artículo 11 del Real Decreto 638/2007, ¿puede el Capitán Marítimo encomendar otras funciones a los Jefes de Distrito?
 + Sí, puede delegar en ellos las que estime conveniente para un funcionamiento más eficaz
-- No, sus funciones son exclusivamente las enumeradas en el artículo 11.2 del real decreto
+- No, sus funciones quedan tasadas en el artículo 11.2 del real decreto y no se amplían
 - Sí, pero solo con autorización previa de la Delegación del Gobierno en la Comunidad
 - Solo las de inspección de buques, previa conformidad de la Dirección General
 E: Art. 11.3 RD 638/2007.
@@ -383,7 +383,7 @@ E: Art. 12.1 RD 638/2007: también seguridad marítima.
 
 P: De acuerdo con el artículo 13 del Real Decreto 638/2007, ¿en qué condiciones pueden los Jefes de Distrito inspeccionar buques civiles españoles?
 + Si tienen la titulación correspondiente a la actividad inspectora y siguen las instrucciones del Capitán
-- En todo caso, por ser el Jefe de Distrito la autoridad marítima de su ámbito territorial propio
+- Por ser el Jefe de Distrito la autoridad marítima de su ámbito territorial propio
 - Solo si se trata de embarcaciones de recreo de menos de 24 metros de eslora (L)
 - Solo con autorización expresa de la Dirección General de la Marina Mercante en cada caso concreto
 E: Art. 13.2.a) RD 638/2007, conforme al Reglamento de inspección y certificación de buques civiles.
