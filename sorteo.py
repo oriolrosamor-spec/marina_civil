@@ -6,6 +6,11 @@ Según las bases de la convocatoria:
 - Parte B (oral): se extraen 2 bolas de los 17 temas de Materias Comunes; el aspirante
   elige 1, dispone de 5 minutos de preparación sin notas y lo expone en 10 minutos
   como máximo, tras lo cual el Tribunal puede preguntar durante 15 minutos.
+
+Después del sorteo: cronómetro con reparto del tiempo (1 hora por tema escrito), grabación de la
+exposición oral, preguntas del Tribunal sacadas del banco del tema y autoevaluación con los
+criterios de la base 6.6 (70 % conocimiento, 20 % exposición, 10 % argumentación; 3 temas con el
+mismo valor, nota sobre 40, mínimo 20 y un 0 en un tema elimina).
 """
 
 import json
@@ -15,7 +20,8 @@ import secrets
 import streamlit as st
 import streamlit.components.v1 as components
 
-from comun import cabecera, codigo_tema, epigrafe, materiales_tema, titulo_corto
+from comun import cabecera, codigo_tema, epigrafe, materiales_tema, mostrar_documento, titulo_corto
+from motor_test import cargar_preguntas
 
 COLORES = {"C": "#2563eb", "A": "#ea580c", "B": "#16a34a"}
 
@@ -192,6 +198,81 @@ pintar();
     components.html(html, height=165)
 
 
+# ====================================================================== después del sorteo
+CRITERIOS = (("conocimiento", "Conocimiento del programa: normativa, teorías y conceptos", 0.7),
+             ("exposicion", "Exposición con orden y claridad", 0.2),
+             ("argumentacion", "Destreza argumentativa", 0.1))
+
+
+def _repaso_tema(tipo, n, key):
+    """Resumen y esquema del tema, para corregirse después de escribir o exponer."""
+    mats = materiales_tema(tipo, n)
+    docs = [("Resumen", mats.get("resumenes", [])), ("Esquema", mats.get("diagramas", []))]
+    docs = [(nombre, rutas) for nombre, rutas in docs if rutas]
+    if not docs:
+        st.caption("Este tema aún no tiene resumen ni esquema.")
+        return
+    nombre = st.segmented_control("Comparar con", [d[0] for d in docs], default=docs[0][0], key=f"rep_{key}")
+    for d, rutas in docs:
+        if d == nombre:
+            mostrar_documento(rutas[0], alto=560)
+
+
+def _puntuar_tema(cod, key):
+    """Autoevaluación de un tema con los pesos de la base 6.6 (70 / 20 / 10). Devuelve la nota sobre 10."""
+    st.markdown(f"**{cod}**")
+    nota = 0.0
+    for clave, texto, peso in CRITERIOS:
+        v = st.slider(f"{texto} ({peso:.0%})", 0, 10, 5, key=f"ev_{key}_{cod}_{clave}")
+        nota += v * peso
+    st.caption(f"Nota del tema: **{nota:.1f} / 10**")
+    return nota
+
+
+def _resultado_ejercicio():
+    """Nota del 3.er ejercicio (turno libre): 3 temas con el mismo valor, sobre 40 y mínimo 20."""
+    notas = {**st.session_state.get("ev_notas_a", {}), **st.session_state.get("ev_notas_b", {})}
+    if not notas:
+        return
+    total = sum(notas.values()) / len(notas) * 4
+    faltan = 3 - len(notas)
+    if faltan:
+        st.caption(f"Con {len(notas)} de 3 temas puntuados, irías a **{total:.1f} / 40**. "
+                   f"Puntúa también {'la parte B (oral)' if 'ev_notas_b' not in st.session_state else 'la parte A (escrito)'} "
+                   "para tener la nota completa del ejercicio.")
+        return
+    ceros = [c for c, v in notas.items() if v == 0]
+    if ceros:
+        st.error(f"Nota estimada: {total:.1f} / 40, pero con un 0 en {', '.join(ceros)} no se supera el ejercicio "
+                 "(base 6.6: un 0 en cualquier tema elimina).")
+    elif total >= 20:
+        st.success(f"Nota estimada del ejercicio: **{total:.1f} / 40**. Superas el mínimo de 20.")
+    else:
+        st.warning(f"Nota estimada del ejercicio: **{total:.1f} / 40**. El mínimo para pasar es 20.")
+
+
+def _preguntas_tribunal(tipo, n, key):
+    """Hasta 3 preguntas del banco del tema, sin opciones, como las que puede hacer el Tribunal."""
+    rutas = materiales_tema(tipo, n).get("tests", [])
+    banco = cargar_preguntas(tuple(str(r) for r in rutas)) if rutas else []
+    if not banco:
+        st.caption("Este tema aún no tiene banco de preguntas.")
+        return
+    clave = f"trib_{key}"
+    if clave not in st.session_state or st.button("Otras preguntas", key=f"{clave}_otra", icon=":material/refresh:"):
+        st.session_state[clave] = [p["id"] for p in random.sample(banco, min(3, len(banco)))]
+    por_id = {p["id"]: p for p in banco}
+    for i, pid in enumerate(st.session_state[clave], 1):
+        p = por_id.get(pid)
+        if not p:
+            continue
+        st.markdown(f"**{i}. {p['pregunta']}**")
+        with st.expander("Contesta en voz alta y luego mira la respuesta"):
+            st.markdown(f"**{p['opciones'][p['correcta']]}**")
+            if p["explicacion"]:
+                st.caption(p["explicacion"])
+
+
 # ====================================================================== páginas
 def _opcion(tipo, n):
     return f"{codigo_tema(tipo, n)} · {titulo_corto(tipo, n, 90)}"
@@ -227,7 +308,25 @@ def _escrito():
         st.success("Vas a desarrollar **" + "** y **".join(codigo_tema("especificas", n) for n in elegidos) + "**.")
     else:
         st.info("Elige un tema de cada grupo.")
-    _cronometro([(2 * 3600, "Desarrollo por escrito de los 2 temas")], "Parte A · 2 horas", "esc")
+    st.caption("Los dos temas valen lo mismo y el Tribunal tiene en cuenta cómo repartes el tiempo: "
+               "el cronómetro te avisa a la hora para pasar al segundo.")
+    _cronometro([(3600, "Primer tema (1 hora)"), (3600, "Segundo tema (1 hora)")], "Parte A · 2 horas", "esc")
+    if len(elegidos) < 2:
+        return
+
+    st.markdown("#### Al terminar: corrígete")
+    st.caption("Compara lo que has escrito con el resumen y el esquema, y puntúa cada tema con los criterios de "
+               "la base 6.6. Después, el escrito se lee en sesión pública y el Tribunal puede preguntar (lo tienes "
+               "en la parte oral).")
+    notas = {}
+    for n in elegidos:
+        cod = codigo_tema("especificas", n)
+        with st.expander(f"📄 {cod} · {titulo_corto('especificas', n, 70)}"):
+            _repaso_tema("especificas", n, f"a{n}")
+            notas[cod] = _puntuar_tema(cod, "a")
+    if st.button("Guardar mi autoevaluación del escrito", key="ev_guardar_a", icon=":material/save:"):
+        st.session_state["ev_notas_a"] = notas
+    _resultado_ejercicio()
 
 
 def _oral():
@@ -249,16 +348,37 @@ def _oral():
     _cronometro([(5 * 60, "Preparación, sin notas"), (10 * 60, "Exposición ante el Tribunal")],
                 "Parte B · 5 + 10 minutos", "oral")
 
-    if n:
-        mats = materiales_tema("comunes", n)
-        audios = [a for a in mats.get("audios", []) if "Exposicion_Oral" in a] or mats.get("audios", [])
-        with st.expander("🎧 Después de exponer: escucha la exposición modelo"):
-            if audios:
-                st.caption("Escúchala al terminar, no antes: compara estructura, datos y ritmo con los tuyos.")
-                for a in audios:
-                    st.audio(a)
-            else:
-                st.caption("Este tema aún no tiene audio. Genéralo con el Relator del gestor de material.")
+    if not n:
+        return
+    cod = codigo_tema("comunes", n)
+    grabacion = st.audio_input("🎙️ Grábate mientras expones (se queda en tu navegador; no se guarda en ningún sitio)",
+                               key=f"grab_{s['id']}")
+    if grabacion:
+        st.caption("Escúchate: ¿se entiende la estructura?, ¿das las cifras y artículos clave?, ¿llegas a los 10 minutos?")
+
+    mats = materiales_tema("comunes", n)
+    audios = [a for a in mats.get("audios", []) if "Exposicion_Oral" in a] or mats.get("audios", [])
+    with st.expander("🎧 Después de exponer: escucha la exposición modelo"):
+        if audios:
+            st.caption("Escúchala al terminar, no antes: compara estructura, datos y ritmo con los tuyos.")
+            for a in audios:
+                st.audio(a)
+        else:
+            st.caption("Este tema aún no tiene audio.")
+
+    st.markdown("#### Turno de preguntas del Tribunal")
+    st.caption("Tras la exposición oral y la lectura de los temas escritos, el Tribunal dispone de hasta 15 minutos "
+               "para preguntar. Practica con preguntas del banco del tema, sin opciones.")
+    _cronometro([(15 * 60, "Preguntas del Tribunal")], "Preguntas · 15 minutos", "trib")
+    _preguntas_tribunal("comunes", n, f"c{s['id']}")
+
+    st.markdown("#### Corrígete")
+    with st.expander(f"📄 {cod} · compara con el resumen y puntúa"):
+        _repaso_tema("comunes", n, f"c{n}")
+        nota = _puntuar_tema(cod, "b")
+    if st.button("Guardar mi autoevaluación del oral", key="ev_guardar_b", icon=":material/save:"):
+        st.session_state["ev_notas_b"] = {cod: nota}
+    _resultado_ejercicio()
 
 
 def renderizar_sorteo_bolas():
