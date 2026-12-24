@@ -29,15 +29,15 @@ ETIQUETA_OFICIALES = "Preguntas del día"
 
 # ====================================================================== capitanito
 CAPITAN_SVG = """
-<svg class="capi" viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg" aria-label="Capitanito con prismáticos">
+<svg class="capi" viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg" aria-label="Capitanito con gafas y prismáticos">
   <path d="M28 130 Q28 94 60 91 Q92 94 92 130 Z" fill="#0b2e59"/>
   <path d="M51 92 L60 104 L69 92 Z" fill="#ffffff"/>
   <circle cx="60" cy="111" r="2.6" fill="#f2b705"/><circle cx="60" cy="121" r="2.6" fill="#f2b705"/>
   <path d="M34 100 Q30 84 42 76" stroke="#0b2e59" stroke-width="9" fill="none" stroke-linecap="round"/>
   <path d="M86 100 Q90 84 78 76" stroke="#0b2e59" stroke-width="9" fill="none" stroke-linecap="round"/>
   <circle cx="60" cy="62" r="25" fill="#f6c9a0"/>
-  <path d="M37 64 Q38 93 60 93 Q82 93 83 64 Q73 79 60 79 Q47 79 37 64 Z" fill="#eef1f4"/>
-  <path d="M53 82 Q60 88 67 82" stroke="#8a5a3a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M52 77 Q60 84 68 77" stroke="#8a5a3a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M41 61 l-5 -2 M79 61 l5 -2" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
   <circle cx="40" cy="70" r="3.5" fill="#f4a3a3" opacity=".7"/><circle cx="80" cy="70" r="3.5" fill="#f4a3a3" opacity=".7"/>
   <path d="M33 47 Q33 25 60 23 Q87 25 87 47 Z" fill="#ffffff" stroke="#cfd6de" stroke-width="1.5"/>
   <rect x="34" y="41" width="52" height="7" rx="2" fill="#0b2e59"/>
