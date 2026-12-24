@@ -27,30 +27,127 @@ ETIQUETA_SIMULACRO = "Simulacro"
 ETIQUETA_OFICIALES = "Preguntas del día"
 
 
-# ====================================================================== capitanito
+# ====================================================================== capitanito (pixel art, a juego con el avatar del autor)
 CAPITAN_SVG = """
-<svg class="capi" viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg" aria-label="Capitanito con gafas y prismáticos">
-  <path d="M28 130 Q28 94 60 91 Q92 94 92 130 Z" fill="#0b2e59"/>
-  <path d="M51 92 L60 104 L69 92 Z" fill="#ffffff"/>
-  <circle cx="60" cy="111" r="2.6" fill="#f2b705"/><circle cx="60" cy="121" r="2.6" fill="#f2b705"/>
-  <path d="M34 100 Q30 84 42 76" stroke="#0b2e59" stroke-width="9" fill="none" stroke-linecap="round"/>
-  <path d="M86 100 Q90 84 78 76" stroke="#0b2e59" stroke-width="9" fill="none" stroke-linecap="round"/>
-  <circle cx="60" cy="62" r="25" fill="#f6c9a0"/>
-  <path d="M52 77 Q60 84 68 77" stroke="#8a5a3a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-  <path d="M41 61 l-5 -2 M79 61 l5 -2" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="40" cy="70" r="3.5" fill="#f4a3a3" opacity=".7"/><circle cx="80" cy="70" r="3.5" fill="#f4a3a3" opacity=".7"/>
-  <path d="M33 47 Q33 25 60 23 Q87 25 87 47 Z" fill="#ffffff" stroke="#cfd6de" stroke-width="1.5"/>
-  <rect x="34" y="41" width="52" height="7" rx="2" fill="#0b2e59"/>
-  <ellipse cx="60" cy="36" rx="6" ry="4.5" fill="#f2b705"/>
-  <path d="M60 33 v6 M57.5 37 q2.5 3 5 0" stroke="#0b2e59" stroke-width="1.2" fill="none"/>
-  <path d="M29 48 Q60 59 91 48 L91 52 Q60 63 29 52 Z" fill="#14213d"/>
-  <g class="binos">
-    <rect x="55" y="57" width="10" height="6" rx="2" fill="#374151"/>
-    <circle cx="49" cy="62" r="9" fill="#1f2937"/><circle cx="71" cy="62" r="9" fill="#1f2937"/>
-    <circle cx="49" cy="62" r="5.5" fill="#60a5fa"/><circle cx="71" cy="62" r="5.5" fill="#60a5fa"/>
-    <circle class="brillo" cx="47" cy="60" r="1.8" fill="#ffffff"/><circle class="brillo" cx="69" cy="60" r="1.8" fill="#ffffff"/>
+<svg class="capi" viewBox="0 0 32 32" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" aria-label="Capitanito con gafas y prismáticos">
+  <rect x="10" y="1" width="12" height="1" fill="#f4f5f0"/>
+  <rect x="8" y="2" width="16" height="1" fill="#f4f5f0"/>
+  <rect x="7" y="3" width="8" height="1" fill="#f4f5f0"/>
+  <rect x="15" y="3" width="2" height="1" fill="#c8962e"/>
+  <rect x="17" y="3" width="8" height="1" fill="#f4f5f0"/>
+  <rect x="7" y="4" width="7" height="1" fill="#f4f5f0"/>
+  <rect x="14" y="4" width="1" height="1" fill="#c8962e"/>
+  <rect x="15" y="4" width="2" height="1" fill="#f4f5f0"/>
+  <rect x="17" y="4" width="1" height="1" fill="#c8962e"/>
+  <rect x="18" y="4" width="7" height="1" fill="#f4f5f0"/>
+  <rect x="7" y="5" width="8" height="1" fill="#f4f5f0"/>
+  <rect x="15" y="5" width="2" height="1" fill="#c8962e"/>
+  <rect x="17" y="5" width="8" height="1" fill="#f4f5f0"/>
+  <rect x="7" y="6" width="7" height="1" fill="#f4f5f0"/>
+  <rect x="14" y="6" width="4" height="1" fill="#c8962e"/>
+  <rect x="18" y="6" width="7" height="1" fill="#f4f5f0"/>
+  <rect x="7" y="7" width="8" height="1" fill="#d6dbe0"/>
+  <rect x="15" y="7" width="2" height="1" fill="#c8962e"/>
+  <rect x="17" y="7" width="8" height="1" fill="#d6dbe0"/>
+  <rect x="7" y="8" width="18" height="1" fill="#0b2e59"/>
+  <rect x="7" y="9" width="18" height="1" fill="#0b2e59"/>
+  <rect x="6" y="10" width="20" height="1" fill="#1a1a1a"/>
+  <rect x="8" y="11" width="2" height="1" fill="#6b3e26"/>
+  <rect x="10" y="11" width="12" height="1" fill="#f6c9a0"/>
+  <rect x="22" y="11" width="2" height="1" fill="#6b3e26"/>
+  <rect x="8" y="12" width="1" height="1" fill="#6b3e26"/>
+  <rect x="9" y="12" width="14" height="1" fill="#f6c9a0"/>
+  <rect x="23" y="12" width="1" height="1" fill="#6b3e26"/>
+  <rect x="8" y="13" width="1" height="1" fill="#6b3e26"/>
+  <rect x="9" y="13" width="14" height="1" fill="#1a1a1a"/>
+  <rect x="23" y="13" width="1" height="1" fill="#6b3e26"/>
+  <rect x="8" y="14" width="1" height="1" fill="#f6c9a0"/>
+  <rect x="9" y="14" width="1" height="1" fill="#1a1a1a"/>
+  <rect x="10" y="14" width="4" height="1" fill="#cfe6f5"/>
+  <rect x="14" y="14" width="1" height="1" fill="#1a1a1a"/>
+  <rect x="15" y="14" width="2" height="1" fill="#f6c9a0"/>
+  <rect x="17" y="14" width="1" height="1" fill="#1a1a1a"/>
+  <rect x="18" y="14" width="4" height="1" fill="#cfe6f5"/>
+  <rect x="22" y="14" width="1" height="1" fill="#1a1a1a"/>
+  <rect x="23" y="14" width="1" height="1" fill="#f6c9a0"/>
+  <rect x="8" y="15" width="1" height="1" fill="#f6c9a0"/>
+  <rect x="9" y="15" width="1" height="1" fill="#1a1a1a"/>
+  <rect x="10" y="15" width="4" height="1" fill="#cfe6f5"/>
+  <rect x="14" y="15" width="1" height="1" fill="#1a1a1a"/>
+  <rect x="15" y="15" width="2" height="1" fill="#f6c9a0"/>
+  <rect x="17" y="15" width="1" height="1" fill="#1a1a1a"/>
+  <rect x="18" y="15" width="4" height="1" fill="#cfe6f5"/>
+  <rect x="22" y="15" width="1" height="1" fill="#1a1a1a"/>
+  <rect x="23" y="15" width="1" height="1" fill="#f6c9a0"/>
+  <rect x="8" y="16" width="1" height="1" fill="#f6c9a0"/>
+  <rect x="9" y="16" width="6" height="1" fill="#1a1a1a"/>
+  <rect x="15" y="16" width="2" height="1" fill="#f6c9a0"/>
+  <rect x="17" y="16" width="6" height="1" fill="#1a1a1a"/>
+  <rect x="23" y="16" width="1" height="1" fill="#f6c9a0"/>
+  <rect x="8" y="17" width="1" height="1" fill="#f6c9a0"/>
+  <rect x="9" y="17" width="1" height="1" fill="#f4a3a3"/>
+  <rect x="10" y="17" width="12" height="1" fill="#f6c9a0"/>
+  <rect x="22" y="17" width="1" height="1" fill="#f4a3a3"/>
+  <rect x="23" y="17" width="1" height="1" fill="#f6c9a0"/>
+  <rect x="8" y="18" width="5" height="1" fill="#f6c9a0"/>
+  <rect x="13" y="18" width="6" height="1" fill="#c0605a"/>
+  <rect x="19" y="18" width="5" height="1" fill="#f6c9a0"/>
+  <rect x="9" y="19" width="6" height="1" fill="#f6c9a0"/>
+  <rect x="15" y="19" width="2" height="1" fill="#c0605a"/>
+  <rect x="17" y="19" width="6" height="1" fill="#f6c9a0"/>
+  <rect x="10" y="20" width="2" height="1" fill="#e3ad84"/>
+  <rect x="12" y="20" width="8" height="1" fill="#f6c9a0"/>
+  <rect x="20" y="20" width="2" height="1" fill="#e3ad84"/>
+  <rect x="9" y="21" width="5" height="1" fill="#0b2e59"/>
+  <rect x="14" y="21" width="4" height="1" fill="#ffffff"/>
+  <rect x="18" y="21" width="5" height="1" fill="#0b2e59"/>
+  <rect x="7" y="22" width="8" height="1" fill="#0b2e59"/>
+  <rect x="15" y="22" width="2" height="1" fill="#ffffff"/>
+  <rect x="17" y="22" width="8" height="1" fill="#0b2e59"/>
+  <rect x="6" y="23" width="20" height="1" fill="#0b2e59"/>
+  <rect x="6" y="24" width="9" height="1" fill="#0b2e59"/>
+  <rect x="15" y="24" width="2" height="1" fill="#f2b705"/>
+  <rect x="17" y="24" width="9" height="1" fill="#0b2e59"/>
+  <rect x="6" y="25" width="20" height="1" fill="#0b2e59"/>
+  <rect x="6" y="26" width="9" height="1" fill="#0b2e59"/>
+  <rect x="15" y="26" width="2" height="1" fill="#f2b705"/>
+  <rect x="17" y="26" width="9" height="1" fill="#0b2e59"/>
+  <rect x="6" y="27" width="20" height="1" fill="#0b2e59"/>
+  <rect x="6" y="28" width="20" height="1" fill="#0b2e59"/>
+  <rect x="6" y="29" width="20" height="1" fill="#0b2e59"/>
+  <rect x="6" y="30" width="20" height="1" fill="#0b2e59"/>
+  <rect x="6" y="31" width="20" height="1" fill="#0b2e59"/>
+  <rect x="9" y="12" width="6" height="1" fill="#26303b"/>
+  <rect x="17" y="12" width="6" height="1" fill="#26303b"/>
+  <rect x="8" y="13" width="2" height="1" fill="#26303b"/>
+  <rect x="10" y="13" width="4" height="1" fill="#60a5fa"/>
+  <rect x="14" y="13" width="4" height="1" fill="#26303b"/>
+  <rect x="18" y="13" width="4" height="1" fill="#60a5fa"/>
+  <rect x="22" y="13" width="2" height="1" fill="#26303b"/>
+  <rect x="8" y="14" width="2" height="1" fill="#26303b"/>
+  <rect x="10" y="14" width="1" height="1" fill="#60a5fa"/>
+  <rect x="11" y="14" width="1" height="1" fill="#ffffff"/>
+  <rect x="12" y="14" width="2" height="1" fill="#60a5fa"/>
+  <rect x="14" y="14" width="4" height="1" fill="#26303b"/>
+  <rect x="18" y="14" width="1" height="1" fill="#60a5fa"/>
+  <rect x="19" y="14" width="1" height="1" fill="#ffffff"/>
+  <rect x="20" y="14" width="2" height="1" fill="#60a5fa"/>
+  <rect x="22" y="14" width="2" height="1" fill="#26303b"/>
+  <rect x="8" y="15" width="2" height="1" fill="#26303b"/>
+  <rect x="10" y="15" width="4" height="1" fill="#60a5fa"/>
+  <rect x="14" y="15" width="4" height="1" fill="#26303b"/>
+  <rect x="18" y="15" width="4" height="1" fill="#60a5fa"/>
+  <rect x="22" y="15" width="2" height="1" fill="#26303b"/>
+  <rect x="9" y="16" width="6" height="1" fill="#26303b"/>
+  <rect x="17" y="16" width="6" height="1" fill="#26303b"/>
+  <rect x="4" y="18" width="3" height="11" fill="#0b2e59"/>
+  <rect x="25" y="18" width="3" height="11" fill="#0b2e59"/>
+  <rect x="6" y="15" width="3" height="3" fill="#f6c9a0"/>
+  <rect x="23" y="15" width="3" height="3" fill="#f6c9a0"/>
+  <g class="brillo">
+  <rect x="11" y="14" width="1" height="1" fill="#ffffff"/>
+  <rect x="21" y="14" width="1" height="1" fill="#ffffff"/>
   </g>
-  <circle cx="41" cy="73" r="5.5" fill="#f6c9a0"/><circle cx="79" cy="73" r="5.5" fill="#f6c9a0"/>
 </svg>
 """
 
