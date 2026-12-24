@@ -354,10 +354,14 @@ def pagina_tests():
         st.info("Todavía no hay tests cargados.")
         return
 
-    alcances = ["Por temas", "Repasar mis fallos"] if usuario_id() else ["Por temas"]
+    alcances = ["Por temas", "Simulacro de examen", "Repasar mis fallos"] if usuario_id() else ["Por temas", "Simulacro de examen"]
     if st.session_state.get("practicar_alcance") not in alcances:
         st.session_state.pop("practicar_alcance", None)
     alcance = st.segmented_control("¿Qué quieres practicar?", alcances, default="Por temas", key="practicar_alcance")
+    if alcance == "Simulacro de examen":
+        from simulacro_examen import renderizar_simulacro
+        renderizar_simulacro()
+        return
     if alcance == "Repasar mis fallos":
         fallos = cargar_fallos()
         if not fallos:
