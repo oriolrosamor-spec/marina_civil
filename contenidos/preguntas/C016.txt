@@ -1,7 +1,7 @@
 # C016 · Protección de datos, transparencia y gobierno abierto
-# Fuentes: art. 18.4 y 105.b) CE, Reglamento (UE) 2016/679 (RGPD), LO 3/2018 (BOE-A-2018-16673) y Ley 19/2013 (BOE-A-2013-12887) consolidadas, y resumen C016.
+# Fuentes: art. 18.4 y 105.b) CE, Reglamento (UE) 2016/679 (RGPD), LO 3/2018 (BOE-A-2018-16673) y Ley 19/2013 (BOE-A-2013-12887) consolidadas, Real Decreto 210/2024, art. 11 (BOE-A-2024-3796, texto consolidado), y resumen C016.
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
-# Oficiales: cubiertas 2018, 2020, 2022 y 2025; descartadas 2024 n13 (estructura del IV Plan de Gobierno Abierto 2020-2024, plan ya concluido) y 2024 n14 (funciones del art. 11 del RD 210/2024 sobre inspección de servicios, no verificables con el resumen ni con la fuente consolidada usada).
+# Oficiales: cubiertas 2018, 2020, 2022, 2024 n14 (funciones del art. 11 del RD 210/2024, verificadas en el texto consolidado: la inspección de servicios se limita a la AGE y sus organismos) y 2025; descartada 2024 n13 (estructura del IV Plan de Gobierno Abierto 2020-2024, plan ya concluido).
 
 P: ¿Qué artículo de la Constitución Española limita el uso de la informática para garantizar el honor y la intimidad?
 + El artículo 18.4
@@ -403,3 +403,33 @@ P: De acuerdo con el artículo 14.1 de la Ley 19/2013, ¿cuál de los siguientes
 - Las relaciones exteriores
 - La protección del medio ambiente
 E: Art. 14.1 de la Ley 19/2013. La información en curso de elaboración es una causa de inadmisión (art. 18.1.a), no un límite (preguntado en 2020).
+
+# --- Dirección General de Gobernanza Pública: RD 210/2024, art. 11 ---
+
+P: Según el artículo 11 del Real Decreto 210/2024, la Dirección General de Gobernanza Pública ejerce las atribuciones de inspección y mejora de los servicios:
++ De la Administración General del Estado y de sus organismos públicos vinculados o dependientes.
+- De todas las Administraciones públicas españolas, incluidas las comunidades autónomas.
+- De las entidades locales que lo soliciten mediante convenio con el Ministerio.
+- Solo de los servicios periféricos de la Administración General del Estado.
+E: RD 210/2024, art. 11.1.f: la inspección y mejora de los servicios alcanza a la AGE y a sus organismos públicos vinculados o dependientes, no a otras Administraciones.
+
+P: Conforme al artículo 11 del Real Decreto 210/2024, corresponde a la Dirección General de Gobernanza Pública la gestión del Portal de Transparencia:
++ De la Administración General del Estado y sus organismos públicos.
+- De todas las Administraciones públicas que se adhieran a él.
+- Del Consejo de Transparencia y Buen Gobierno.
+- De las Cortes Generales y del Tribunal Constitucional.
+E: RD 210/2024, art. 11.1.m: impulso de los planes de transparencia y gestión del Portal de Transparencia de la AGE y sus organismos públicos; además, actúa como Unidad de Información de Transparencia Central.
+
+P: Según el artículo 11 del Real Decreto 210/2024, ¿qué Subdirección General de la Dirección General de Gobernanza Pública se ocupa de los planes de Gobierno Abierto?
++ La Subdirección General de Gobierno Abierto.
+- La Subdirección General de Inspección y Consultoría.
+- La Subdirección General de Organización y Procedimientos.
+- La Subdirección General de Datos para la Gobernanza Pública.
+E: RD 210/2024, art. 11.1.l y 11.2.e: impulso, coordinación y seguimiento de los planes de Gobierno Abierto de los ministerios, y punto de contacto de la AGE con los organismos internacionales en esta materia.
+
+P: Conforme al artículo 11 del Real Decreto 210/2024, la gobernanza del teléfono 060 y la gestión del Centro de Información Administrativa corresponden:
++ A la Dirección General de Gobernanza Pública.
+- A la Agencia Estatal de Administración Digital.
+- A la Dirección General de la Función Pública.
+- A la Secretaría General de Administración Digital.
+E: RD 210/2024, art. 11.1.h; dentro de la Dirección General, la ejerce la Subdirección General de Transparencia y Atención al Ciudadano (art. 11.2.c).
