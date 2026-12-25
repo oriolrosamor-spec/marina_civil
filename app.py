@@ -14,6 +14,7 @@ from comun import (
     mostrar_documento, nombre_legible, selector_documento, tarjeta, tema_desde_codigo, titulo_corto,
 )
 from estadisticas import renderizar_estadisticas, resumen_tema
+from indice_temas import anterior_siguiente, elegir_tema
 from motor_test import renderizar_test
 from preparador import boton_leido, renderizar_preparador
 from progreso import cargar_fallos, cargar_historial, renderizar_panel_progreso, usuario_id
@@ -276,24 +277,7 @@ def pagina_bloque(tipo):
     cfg = BLOQUES[tipo]
     cabecera(cfg["nombre"], "Estudiar")
 
-    destino = st.session_state.pop("ir_a_tema", None)
-    if destino and destino[0] == tipo:
-        st.session_state[f"tema_{tipo}"] = destino[1]
-
-    inv = inventario()
-
-    def etiqueta(n):
-        cod = codigo_tema(tipo, n)
-        mats = inv.get((tipo, cod), {})
-        marca = "" if mats else "  · sin material"
-        return f"{cod} · {titulo_corto(tipo, n)}{marca}"
-
-    c1, c2 = st.columns([4, 1])
-    solo_material = c2.toggle("Solo con material", value=False, key=f"solo_{tipo}")
-    numeros = [n for n in range(1, cfg["total"] + 1) if not solo_material or inv.get((tipo, codigo_tema(tipo, n)))]
-    if st.session_state.get(f"tema_{tipo}") not in numeros:
-        st.session_state.pop(f"tema_{tipo}", None)
-    num = c1.selectbox("Tema", numeros, format_func=etiqueta, key=f"tema_{tipo}")
+    num = elegir_tema(tipo)
     cod = codigo_tema(tipo, num)
     st.markdown(f'<div class="epigrafe">{epigrafe(tipo, num)}</div>', unsafe_allow_html=True)
     n_of, n_conv, n_tot, anios_of = resumen_tema(cod)
@@ -315,6 +299,7 @@ def pagina_bloque(tipo):
     disponibles = [c for c in ORDEN_PESTANAS if mats.get(c)]
     if not disponibles:
         st.info(f"El tema {cod} todavía no tiene material. Mientras tanto puedes practicar con otros temas.")
+        anterior_siguiente(tipo)
         return
 
     pestanas = st.tabs([f"{NOMBRE_PESTANA[c]} ({len(mats[c])})" if len(mats[c]) > 1 else NOMBRE_PESTANA[c] for c in disponibles])
@@ -335,6 +320,7 @@ def pagina_bloque(tipo):
                 if cat == "resumenes":
                     st.divider()
                     boton_leido(cod, "He leído el resumen")
+    anterior_siguiente(tipo)
 
 
 def pagina_comunes():
