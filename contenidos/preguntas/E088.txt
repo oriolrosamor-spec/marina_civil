@@ -1,7 +1,7 @@
 # E088 · RD 128/2022, de instalaciones portuarias receptoras de desechos de buques, y TRLPEMM (arts. 63 y 132)
 # Fuentes: Real Decreto 128/2022 (BOE-A-2022-2465, texto consolidado); Real Decreto Legislativo 2/2011, arts. 63 y 132 (BOE-A-2011-16467, texto consolidado).
 # Estilo examen: se cita la norma y el artículo en el enunciado y las opciones tienen longitud parecida.
-# Cubre con otro enfoque las oficiales vigentes de 2018 (quién garantiza el servicio), 2020 (plan del art. 63 TRLPEMM), 2021 (validez de la exención), 2022 y 2024 (notificación previa) y 2026 (ámbito). Se descartan la de 2020 sobre tipos A, B y C del anexo I (RD 1381/2002, derogado).
+# Cubre con otro enfoque las oficiales vigentes de 2018 (quién garantiza el servicio), 2020 (plan del art. 63 TRLPEMM), 2022 y 2024 (notificación previa) y 2026 (ámbito). Se descartan, por desfasadas: la de 2020 sobre tipos A, B y C del anexo I (RD 1381/2002, derogado) y la de 2021 sobre la validez de la exención (Orden FOM/1392/2004, derogada: hoy la concede la DGMM, por un máximo de dos años, art. 21.3 del RD 128/2022; el banco lo cubre en «Exenciones»).
 
 # --- RD 128/2022: objeto, definiciones y ámbito ---
 
