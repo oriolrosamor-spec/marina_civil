@@ -1,9 +1,9 @@
 # E070 · Armonización de las prescripciones del SMSSM para los buques SOLAS. Sistemas móviles por satélite (A.1001(25)) e IMSO
-# Fuentes: COMSAR.1/Circ.32/Rev.3 (Directrices de armonización, 13-12-2024); SOLAS cap. IV en la redacción de la MSC.496(105) (BOE-A-2024-5063); Resolución A.1001(25) (índice de resoluciones de la OMI); Convenio IMSO enmendado en 2008 (BOE-A-2010-9992) y 1998 (BOE-A-2001-10939); RD 1185/2006, arts. 8 y 22 (BOE-A-2006-18968).
+# Fuentes: COMSAR.1/Circ.32/Rev.3 (Directrices de armonización, 13-12-2024); SOLAS cap. IV en la redacción de la MSC.496(105) (BOE-A-2024-5063); Resolución A.1001(25) (índice de resoluciones de la OMI); Convenio IMSO enmendado en 2008 (BOE-A-2010-9992) y 1998 (BOE-A-2001-10939); RD 1185/2006, arts. 8 y 22 (BOE-A-2006-18968); Resolución A.801(19), anexo 4, en la redacción de la MSC.199(80) (documentos de la OMI).
 # Estilo examen: se cita la norma en el enunciado y las opciones tienen longitud parecida.
 # Cubre las cuestiones preguntadas por el Tribunal con otro enfoque: zona A1 (2017), orden de prioridad de la A.1001(25) (2018, 2022 y 2025), ubicación de la RLS (2020), órganos de la IMSO (2022), código de las RLS en la base de la DGMM (2022), SART con botes de caída libre (2022) y terminal móvil marítimo (2024).
 # Cambio de pabellón (2018): cubierto con la COMSAR.1/Circ.32/Rev.3 (13-12-2024), facilitada por el usuario como fuente.
-# Oficiales: cubiertas las indicadas en la línea anterior (2017, 2018 (2), 2020, 2022 (4), 2024 y 2025); 2021 n79 (definición de LIG del Manual SafetyNET) se cubre en E071; sin cubrir 2021 n77 (parámetros de cobertura NAVTEX de los anexos de la Resolución A.801(19): el índice de resoluciones de la OMI solo publica su parte dispositiva y no hay fuente permitida para verificarlos); descartadas: ninguna.
+# Oficiales: cubiertas las indicadas en la línea anterior (2017, 2018 (2), 2020, 2022 (4), 2024 y 2025); 2021 n79 (definición de LIG del Manual SafetyNET) se cubre en E071; 2021 n77 (parámetros de cobertura NAVTEX) cubierta con el anexo 4 de la A.801(19) revisado por la MSC.199(80): 518 kHz, 300 Hz, onda de superficie, como la plantilla del Tribunal; descartadas: ninguna.
 
 P: Según la regla IV/2 del Convenio SOLAS, en la redacción de la Resolución MSC.496(105), la extensión de las zonas marítimas A1 y A2 la delimita:
 + El Gobierno Contratante interesado.
@@ -515,3 +515,40 @@ P: Según el apartado 1.1 de las Directrices de la Circular COMSAR.1/Circ.32/Rev
 - No le son de aplicación en ningún caso.
 - Solo se aplican a su radiobaliza de 406 MHz.
 E: COMSAR.1/Circ.32/Rev.3, 1.1.5: estos buques no están, por regla general, cubiertos por el SOLAS, pero si llevan equipo SMSSM de forma voluntaria u obligatoria por norma nacional, se siguen las Directrices en la medida de lo posible.
+
+# --- Cobertura NAVTEX: Resolución A.801(19), anexo 4 (MSC.199(80)) ---
+
+P: Según el anexo 4 de la Resolución A.801(19), revisado por la MSC.199(80), la cobertura por onda de superficie de una estación NAVTEX se calcula con:
++ 518 kHz, anchura de banda de 300 Hz.
+- 490 kHz, anchura de banda de 500 Hz.
+- 518 kHz, anchura de banda de 3 kHz.
+- 4209,5 kHz, anchura de banda de 300 Hz.
+E: A.801(19), anexo 4, párrafo 3 (MSC.199(80)): frecuencia 518 kHz, anchura de banda 300 Hz y propagación por onda de superficie. El texto original de 1995 decía 500 Hz.
+
+P: Conforme al anexo 4 de la Resolución A.801(19), la zona de cobertura de un transmisor NAVTEX es:
++ La limitada por un arco de circunferencia con centro en el transmisor.
+- La zona marítima en la que la estación emite la información de seguridad.
+- La zona de búsqueda y salvamento del centro que gestiona la estación.
+- La comprendida entre la costa y las 100 millas del transmisor.
+E: A.801(19), anexo 4, párrafo 1: la zona de cobertura la define un arco de circunferencia de radio calculado con los criterios del anexo; la zona de servicio es otra cosa.
+
+P: Según el anexo 4 de la Resolución A.801(19), la zona de servicio de un transmisor NAVTEX:
++ Está contenida por completo en la zona de cobertura del transmisor.
+- Es siempre mayor que la zona de cobertura del transmisor.
+- Coincide con la zona marítima A2 del Estado ribereño.
+- La fija cada buque según la calidad de su recepción.
+E: A.801(19), anexo 4, párrafo 1: zona marítima única y bien definida, totalmente dentro de la de cobertura, para la que el transmisor da la información de seguridad marítima.
+
+P: De acuerdo con el anexo 4 de la Resolución A.801(19), el alcance necesario de un transmisor NAVTEX, de 250 a 400 millas, se consigue en general:
++ Con 100 a 1 000 W de día y una reducción del 60 % de noche.
+- Con 1 a 10 kW de día y la misma potencia de noche.
+- Con 50 W de día y el doble de potencia de noche.
+- Con 400 W fijos, sin cambios entre el día y la noche.
+E: A.801(19), anexo 4, nota 2: el alcance depende de la potencia y de la propagación local, y se ajusta al mínimo necesario para la zona.
+
+P: Según el anexo 4 de la Resolución A.801(19), la cobertura completa de la zona de servicio NAVTEX debe comprobarse:
++ Con mediciones de intensidad de campo.
+- Con las notificaciones de los buques que reciben los avisos.
+- Con una prueba anual de la Organización Marítima Internacional.
+- Solo con los cálculos de propagación de la Recomendación UIT-R.
+E: A.801(19), anexo 4, párrafo 4.
