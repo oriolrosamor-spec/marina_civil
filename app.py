@@ -97,6 +97,58 @@ def _tarjeta_acceso(icono, titulo, texto, pagina, enlace):
         st.page_link(PAGINAS[pagina], label=enlace, icon=":material/arrow_forward:")
 
 
+# ====================================================================== LIBROS
+@st.cache_data(show_spinner=False, max_entries=3)
+def _libro_pdf(bloques, correo, _firma):
+    import libros
+    from comun import titulo_corto
+    epigrafes = {t: {n: titulo_corto(t, n) for n in range(1, BLOQUES[t]["total"] + 1)} for t in bloques}
+    return libros.libro(list(bloques), epigrafes, correo=correo)
+
+
+def _boton_libro(bloques, etiqueta, fichero, key, primario=False):
+    """Botón que genera el libro al pulsarlo (con el correo de los secretos, que nunca va al repositorio)."""
+    from comun import _firma_materiales
+    try:
+        correo = str(st.secrets.get("CONTACTO_EMAIL", "")).strip()
+    except Exception:
+        correo = ""
+    firma = _firma_materiales()
+    st.download_button(etiqueta, data=lambda: _libro_pdf(tuple(bloques), correo, firma), file_name=fichero,
+                       mime="application/pdf", icon=":material/menu_book:", key=key, use_container_width=True,
+                       type="primary" if primario else "secondary")
+
+
+LIBROS = {
+    "comunes": ("Libro de Materias Comunes", "Marina_Civil_2027_Materias_Comunes_Uri_Ros.pdf"),
+    "especificas": ("Libro de Materias Específicas", "Marina_Civil_2027_Materias_Especificas_Uri_Ros.pdf"),
+}
+
+
+def _biblioteca():
+    st.markdown('<div class="ante">Biblioteca</div><div class="seccion">Los resúmenes, en libro</div>'
+                '<p class="hero-lead" style="margin-top:-.2rem">Todos los resúmenes de cada bloque en un solo PDF, '
+                'con portada, índice enlazado y marcadores, para estudiar en papel o sin conexión. Libre para '
+                'estudiar y compartir (CC BY-NC-SA 4.0).</p>', unsafe_allow_html=True)
+    c1, c2, c3 = st.columns(3)
+    with c1, st.container(key="libro_tarjeta_c", border=True):
+        st.markdown("**Materias Comunes**  \n<small>17 temas · resúmenes para la exposición oral</small>",
+                    unsafe_allow_html=True)
+        _boton_libro(["comunes"], "Descargar", LIBROS["comunes"][1], "libro_ini_c")
+    with c2, st.container(key="libro_tarjeta_e", border=True):
+        st.markdown("**Materias Específicas**  \n<small>101 temas · resúmenes para el desarrollo escrito</small>",
+                    unsafe_allow_html=True)
+        _boton_libro(["especificas"], "Descargar", LIBROS["especificas"][1], "libro_ini_e")
+    with c3, st.container(key="libro_tarjeta_g", border=True):
+        st.markdown("**El gran libro**  \n<small>Comunes y Específicas · el temario completo</small>",
+                    unsafe_allow_html=True)
+        _boton_libro(["comunes", "especificas"], "Descargar", "Marina_Civil_2027_Temario_completo_Uri_Ros.pdf",
+                     "libro_ini_g", primario=True)
+    st.markdown('<style>[data-testid="stColumn"]:has([class*="st-key-libro_tarjeta_"]) [data-testid="stLayoutWrapper"]'
+                '{flex:1 1 auto}[class*="st-key-libro_tarjeta_"]{flex:1 1 auto;height:100%;border-left:4px solid #0b2e59 '
+                '!important}[class*="st-key-libro_ini_"]{margin-top:auto}</style>', unsafe_allow_html=True)
+
+
 def pagina_inicio():
     st.markdown('<div class="aviso-portada"><b>¿Quieres ser inspector en una Capitanía Marítima?</b>'
                 '<span>Prepárate aquí <u>gratis</u>, sin registro obligatorio y con el material al día.</span></div>', unsafe_allow_html=True)
@@ -180,6 +232,8 @@ def pagina_inicio():
         '<div><i>03</i><b>Fija el esquema</b><p>Una página con lo que más pregunta el Tribunal (★).</p></div>'
         '<div><i>04</i><b>Haz el test</b><p>Y vuelve a tus fallos hasta que no quede ninguno.</p></div></div>',
         unsafe_allow_html=True)
+
+    _biblioteca()
 
     # --- Novedades oficiales
     novedades = []
@@ -277,6 +331,7 @@ def pagina_bloque(tipo):
     cfg = BLOQUES[tipo]
     cabecera(cfg["nombre"], "Estudiar")
 
+    _boton_libro([tipo], f"Descargar el libro completo de {BLOQUES[tipo]['nombre']}", LIBROS[tipo][1], f"libro_{tipo}")
     num = elegir_tema(tipo)
     cod = codigo_tema(tipo, num)
     st.markdown(f'<div class="epigrafe">{epigrafe(tipo, num)}</div>', unsafe_allow_html=True)
