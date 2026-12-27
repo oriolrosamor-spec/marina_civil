@@ -385,9 +385,58 @@ def tarjeta(cifra, etiqueta):
 
 
 # ---------------------------------------------------------------- documentos
+LICENCIA = "CC BY-NC-SA 4.0"
+LICENCIA_URL = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
+
+
+def _sello(ruta):
+    """Texto del sello de autoría según el tipo de documento; None si el documento no es nuestro (BOE, exámenes)."""
+    partes = Path(ruta).parts
+    if "resumenes" in partes or "diagramas" in partes:
+        return f"© 2026 Uri Ros{{correo}} · {LICENCIA} · para estudiar y compartir, sin fines comerciales · creativecommons.org/licenses/by-nc-sa/4.0"
+    if "pdfs" in partes:
+        return "Texto legal del BOE, sin derechos de autor (art. 13 LPI) · maquetación © 2026 Uri Ros{correo}"
+    return None
+
+
 @st.cache_data(max_entries=20, show_spinner=False)
-def _leer_bytes(ruta, _mtime):
-    return Path(ruta).read_bytes()
+def _pdf_sellado(ruta, _mtime, correo):
+    """El PDF con una línea discreta al pie de cada página: autor, correo (de los secretos) y licencia.
+
+    El correo no puede ir en el repositorio (es público), así que se añade al descargar."""
+    datos = Path(ruta).read_bytes()
+    plantilla = _sello(ruta)
+    if not plantilla:
+        return datos
+    try:
+        import io
+        from fpdf import FPDF
+        from pypdf import PdfReader, PdfWriter
+        texto = plantilla.format(correo=f" · {correo}" if correo else "")
+        lector = PdfReader(io.BytesIO(datos))
+        sellos = {}
+        escritor = PdfWriter()
+        for pagina in lector.pages:
+            ancho, alto = float(pagina.mediabox.width), float(pagina.mediabox.height)
+            clave = (round(ancho), round(alto))
+            if clave not in sellos:
+                capa = FPDF(unit="pt", format=(ancho, alto))
+                capa.set_auto_page_break(False)
+                capa.add_page()
+                capa.set_font("Helvetica", "", 5.6)
+                capa.set_text_color(130, 138, 150)
+                capa.set_xy(0, alto - 11)
+                capa.cell(ancho, 7, texto, align="C", link=LICENCIA_URL if "creativecommons" in texto else "")
+                sellos[clave] = PdfReader(io.BytesIO(bytes(capa.output()))).pages[0]
+            pagina.merge_page(sellos[clave])
+            escritor.add_page(pagina)
+        escritor.add_metadata({**(lector.metadata or {}), "/Author": "Uri Ros",
+                               "/Keywords": f"{LICENCIA} {LICENCIA_URL}" if "creativecommons" in texto else "BOE"})
+        salida = io.BytesIO()
+        escritor.write(salida)
+        return salida.getvalue()
+    except Exception:
+        return datos
 
 
 def mostrar_documento(ruta, alto=700):
@@ -406,7 +455,11 @@ def mostrar_documento(ruta, alto=700):
         st.markdown(ruta.read_text(encoding="utf-8"))
         return
 
-    datos = _leer_bytes(str(ruta), ruta.stat().st_mtime)
+    try:
+        correo = str(st.secrets.get("CONTACTO_EMAIL", "")).strip()
+    except Exception:
+        correo = ""
+    datos = _pdf_sellado(str(ruta), ruta.stat().st_mtime, correo)
     st.download_button(
         "Descargar PDF",
         data=datos,

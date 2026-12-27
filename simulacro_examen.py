@@ -76,6 +76,14 @@ class _Pdf(FPDF):
                                 ("I", "Inter-400-italic.ttf")):
             self.add_font("Inter", estilo, str(FUENTES / fichero))
         self.seccion = ""
+        self.set_author("Uri Ros")
+        self.set_keywords("CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es")
+        try:  # el correo vive en los secretos, nunca en el repositorio
+            import streamlit as st
+            correo = str(st.secrets.get("CONTACTO_EMAIL", "")).strip()
+        except Exception:
+            correo = ""
+        self.correo = f" · {correo}" if correo else ""
 
     def header(self):
         if self.page_no() == 1:
@@ -93,7 +101,10 @@ class _Pdf(FPDF):
         self.set_y(-12)
         self.set_font("Inter", "", 7)
         self.set_text_color(*GRIS)
-        self.cell(0, 5, "Simulacro de práctica · no es un examen oficial", new_x="LMARGIN", new_y="TOP")
+        self.set_font("Inter", "", 6.5)
+        self.cell(0, 5, f"Simulacro de práctica, no oficial · © 2026 Uri Ros{self.correo} · CC BY-NC-SA 4.0 "
+                        "(preguntas propias; las de exámenes oficiales son del tribunal)", new_x="LMARGIN", new_y="TOP")
+        self.set_font("Inter", "", 7)
         self.cell(0, 5, f"{self.page_no()}", align="R")
 
     def titulo(self, texto, sub=""):
