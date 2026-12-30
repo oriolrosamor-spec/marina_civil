@@ -101,7 +101,7 @@ function pinta(){{
   }}).join("");
 }}
 pinta(); setInterval(pinta,1000);
-</script>""", height=altura or 12 + filas * 168)
+</script>""", height=altura or 8 + filas * 148)
 
 
 def dias_para_cerrar_inscripcion():
