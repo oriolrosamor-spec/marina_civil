@@ -18,6 +18,7 @@ from estadisticas import _firma as firma_examenes
 from estadisticas import _tabla_temas
 from motor_test import id_pregunta, renderizar_test
 from progreso import cargar_fallos, cargar_historial, usuario_id
+from sinceridad import NIVELES, POR_DEFECTO, frase, img as img_personaje, nivel_valido
 
 FECHA_EXAMEN_ESTIMADA = date(2027, 3, 27)  # convocatoria publicada el 11/12/2026; en años anteriores, ~3-4 meses después
 DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
@@ -169,16 +170,40 @@ ESTILO_CAPITAN = """
 """
 
 
-def capitan(frases, saludo=None):
-    """Capitanito con prismáticos y un bocadillo con sus mensajes."""
+def capitan(frases, saludo=None, nivel=None):
+    """El personaje del preparador con su bocadillo. Sin nivel (sin plan aún), el capitanito de siempre."""
     cuerpo = f"<p style='margin:0'>{saludo}</p>" if saludo else ""
     if frases:
         cuerpo += "<ul>" + "".join(f"<li>{f}</li>" for f in frases) + "</ul>"
+    if nivel:
+        nivel = nivel_valido(nivel)
+        figura = f'<div class="capi">{img_personaje(nivel, 96)}</div>'
+        nombre = f'{NIVELES[nivel]["nombre"]} <span style="color:#8a93a0;font-weight:600">· {NIVELES[nivel]["nivel"].lower()}</span>'
+    else:
+        figura, nombre = CAPITAN_SVG, "El capitán"
     st.markdown(
-        ESTILO_CAPITAN + f'<div class="capi-wrap">{CAPITAN_SVG}<div class="capi-bocadillo">'
-        f'<b class="capi-nombre">El capitán</b>{cuerpo}</div></div>',
+        ESTILO_CAPITAN + f'<div class="capi-wrap">{figura}<div class="capi-bocadillo">'
+        f'<b class="capi-nombre">{nombre}</b>{cuerpo}</div></div>',
         unsafe_allow_html=True,
     )
+
+
+def _nivel(plan):
+    return nivel_valido((plan or {}).get("sinceridad"))
+
+
+def selector_sinceridad(actual, key):
+    """Las tres fichas de personaje y el selector. Devuelve el nivel elegido."""
+    cols = st.columns(3)
+    for col, (nv, p) in zip(cols, (("baja", NIVELES["baja"]), ("media", NIVELES["media"]), ("alta", NIVELES["alta"]))):
+        marco = "2px solid #b8892d" if nv == actual else "1px solid #e1e4e8"
+        col.markdown(f'<div style="text-align:center;border:{marco};border-radius:14px;padding:.7rem .5rem;'
+                     f'background:#fbfcfe;min-height:15rem">{img_personaje(nv, 92)}<br><b style="color:#0b2e59">'
+                     f'{p["nombre"]}</b><br><small style="color:#b8892d;font-weight:700;letter-spacing:.06em;'
+                     f'text-transform:uppercase">{p["nivel"]}</small><br><small>{p["lema"]}</small></div>',
+                     unsafe_allow_html=True)
+    return st.segmented_control("¿Quién te prepara?", ["baja", "media", "alta"], default=actual, key=key,
+                                format_func=lambda n: NIVELES[n]["nombre"], label_visibility="collapsed") or actual
 
 
 # ====================================================================== datos
@@ -471,13 +496,17 @@ def _formulario_plan(plan=None):
         nivel = st.radio("¿Desde dónde partes?", ["cero", "repaso"], horizontal=True,
                          index=0 if plan.get("nivel", "cero") == "cero" else 1,
                          format_func=lambda n: "Empiezo de cero" if n == "cero" else "Ya he estudiado el temario: toca repasar")
+        st.markdown("**¿Cuánta sinceridad quieres?** Elige quién te prepara: te dirá lo mismo, pero con más o "
+                    "menos rodeos. Lo puedes cambiar cuando quieras.")
+        sinc = selector_sinceridad(_nivel(plan), "plan_sinceridad")
         enviar = st.form_submit_button("Trazar mi rumbo", type="primary", icon=":material/explore:")
     if enviar:
         if not dias:
             st.error("Elige al menos un día de estudio.")
             return False
         nuevo = {"fecha_examen": fecha.isoformat(), "horas": horas, "dias": sorted(dias), "nivel": nivel,
-                 "inicio": plan.get("inicio") or _hoy().isoformat(), "estudiados": plan.get("estudiados", {})}
+                 "inicio": plan.get("inicio") or _hoy().isoformat(), "estudiados": plan.get("estudiados", {}),
+                 "lecturas": plan.get("lecturas", []), "sinceridad": sinc}
         if _guardar_plan(lambda _: nuevo):
             st.toast("Rumbo trazado. ¡Avante toda!", icon="⚓")
             st.rerun()
@@ -572,8 +601,10 @@ def renderizar_preparador(ir_a_tema=None):
     cortes = _cortes()
 
     # --- el capitán
-    frases = _sugerencias(hoy, quedan, estado, pesos, fallos, desfase, racha, ultimo_dia, nota_est, cortes, historial, fase_hoy)
-    capitan(frases, saludo=_saludo(hoy, quedan, fase_hoy))
+    nivel = _nivel(plan)
+    frases = _sugerencias(hoy, quedan, estado, pesos, fallos, desfase, racha, ultimo_dia, nota_est, cortes, historial,
+                          fase_hoy, nivel)
+    capitan(frases, saludo=_saludo(hoy, quedan, fase_hoy, nivel), nivel=nivel)
 
     c1, c2, c3, c4 = st.columns(4)
     c1.metric("Días para el examen", max(0, quedan), help=f"Examen previsto el {examen.strftime('%d/%m/%Y')}.")
@@ -604,6 +635,13 @@ def renderizar_preparador(ir_a_tema=None):
                             f"{date.fromisoformat(ds[-1]).strftime('%d/%m/%Y')} ({len(ds)} días de estudio)")
         st.caption("La 1.ª vuelta recorre todo el temario dando más tiempo a los temas que más pregunta el Tribunal; "
                    "la 2.ª vuelta es de repaso; la última fase es de simulacros y temas flojos.")
+        st.markdown("**Quién te prepara**")
+        actual = _nivel(plan)
+        nuevo = selector_sinceridad(actual, "sinc_rapida")
+        if nuevo != actual:
+            _guardar_plan(lambda p: {**p, "sinceridad": nuevo})
+            st.toast(f"Ahora te prepara {NIVELES[nuevo]['nombre'].lower()}.", icon="⚓")
+            st.rerun()
         with st.expander("Cambiar mi plan"):
             _formulario_plan(plan)
         if st.button("Borrar el plan y empezar de nuevo", icon=":material/restart_alt:"):
@@ -611,25 +649,29 @@ def renderizar_preparador(ir_a_tema=None):
             st.rerun()
 
 
-def _saludo(hoy, quedan, fase):
+def _saludo(hoy, quedan, fase, nivel=POR_DEFECTO):
     hora = datetime.now(ZONA).hour
-    franja = "¡Buenos días" if hora < 14 else ("¡Buenas tardes" if hora < 21 else "¡Buenas noches")
+    franja = "Buenos días" if hora < 14 else ("Buenas tardes" if hora < 21 else "Buenas noches")
     if quedan <= 0:
-        return f"{franja}, marinero! Ha llegado el día: mucha calma y a por ello. ⚓"
-    return f"{franja}! Quedan <b>{quedan} días</b> para el examen. Estamos en la <b>{fase.lower()}</b>."
+        return frase("dia_examen", nivel)
+    return frase("saludo", nivel, franja=franja, quedan=quedan, fase=fase.lower())
 
 
-def _sugerencias(hoy, quedan, estado, pesos, fallos, desfase, racha, ultimo_dia, nota_est, cortes, historial, fase):
+def _sugerencias(hoy, quedan, estado, pesos, fallos, desfase, racha, ultimo_dia, nota_est, cortes, historial, fase,
+                 nivel=POR_DEFECTO):
     frases = []
+
+    def di(clave, **datos):
+        frases.append(frase(clave, nivel, **datos))
+
     if ultimo_dia and (hoy - ultimo_dia).days >= 3:
-        frases.append(f"Llevas <b>{(hoy - ultimo_dia).days} días</b> sin abrir un tema. Hoy, aunque sea uno corto: la constancia gana oposiciones.")
+        di("sin_abrir", dias=(hoy - ultimo_dia).days)
     elif racha >= 3:
-        frases.append(f"¡{racha} días seguidos! Buen viento: mantén el rumbo.")
+        di("racha", racha=racha)
     if desfase < -2:
-        frases.append(f"Vamos <b>{-desfase} temas por detrás</b> del plan. Añade un tema extra un par de días esta semana "
-                      "o ajusta la fecha en «Mi plan».")
+        di("retraso", n=-desfase)
     elif desfase > 3:
-        frases.append(f"Vas <b>{desfase} temas por delante</b>. Aprovecha para repasar los flojos.")
+        di("adelanto", n=desfase)
     # temas flojos que caen mucho
     flojos = sorted(
         [c for c, e in estado.items() if e["notas"] and _dominio(e)[1] < 10],
@@ -637,32 +679,30 @@ def _sugerencias(hoy, quedan, estado, pesos, fallos, desfase, racha, ultimo_dia,
     if flojos:
         c = flojos[0]
         p = pesos.get(c, (0, 0, 1))
-        frases.append(f"<b>{c}</b> ha salido en {p[1]} de {p[2]} convocatorias y tu media es "
-                      f"{_dominio(estado[c])[1]:.1f}/20: merece otra pasada.")
+        di("flojo", cod=c, sale=p[1], conv=p[2], media=f"{_dominio(estado[c])[1]:.1f}".replace(".", ","))
     # repaso espaciado
     olvidados = [c for c, e in estado.items() if e["ultima"] and (hoy - e["ultima"]).days >= 21 and _dominio(e)[0] != "Dominado"]
     if olvidados:
-        frases.append(f"Hace más de 3 semanas que no tocas <b>{', '.join(sorted(olvidados)[:3])}</b>: un test rápido para que no se olvide.")
+        di("olvidados", temas=", ".join(sorted(olvidados)[:3]))
     estudiados_sin_test = [c for c, e in estado.items() if e["estudiado"] and not e["notas"]]
     if estudiados_sin_test:
-        frases.append(f"Has estudiado <b>{', '.join(sorted(estudiados_sin_test)[:3])}</b> pero aún no has hecho su test.")
+        di("sin_test", temas=", ".join(sorted(estudiados_sin_test)[:3]))
     if len(fallos) >= 30:
-        frases.append(f"Tienes <b>{len(fallos)} preguntas falladas</b> pendientes: dedica 15 minutos a «Repasar mis fallos».")
+        di("fallos", n=len(fallos))
     ult_sim = max((_fecha_registro(r) for r in historial if r.get("tema") == ETIQUETA_SIMULACRO), default=None)
     if fase != "1.ª vuelta" and (not ult_sim or (hoy - ult_sim).days > 10):
-        frases.append("Toca <b>simulacro completo</b> esta semana (pestaña «Simulacros»).")
-    if cortes and estado:
+        di("simulacro")
+    if cortes and any(e["notas"] for e in estado.values()):
         corte = list(cortes.values())[0]
-        if nota_est >= corte:
-            frases.append(f"Con lo que llevas, tu nota estimada ({nota_est:.0f}/100) ya supera el último corte ({corte:g}). ¡A consolidar!")
+        di("supera_corte" if nota_est >= corte else "bajo_corte", nota=nota_est, corte=corte)
     if not frases:
-        frases.append("Hoy, a por las metas del día. Paso a paso se llega a puerto.")
+        di("nada")
     return frases[:4]
 
 
 def _pestana_hoy(hoy, tareas, estado, tests_hoy, fallos, plan, ir_a_tema):
     if not tareas:
-        st.success("Hoy no es día de estudio en tu plan. Descansa, que también cuenta. (Si te apetece, un test de fallos nunca sobra.)")
+        st.success(frase("descanso", _nivel(plan)))
         return
     st.markdown(f"#### Metas de hoy · {DIAS[hoy.weekday()].lower()} {hoy.strftime('%d/%m')}")
     temas_hoy_test = {r.get("tema") for r in tests_hoy if float(r.get("nota", 0)) >= NOTA_TEMA_OK}
@@ -729,7 +769,7 @@ def _pestana_semana(hoy, agenda, estado, historial, plan):
         hechos_dia = sum(1 for r in historial if _fecha_registro(r) == d)
         filas.append({"Día": f"{DIAS[d.weekday()]} {d.strftime('%d/%m')}", "Toca": texto,
                       "Tests hechos": hechos_dia, "Hoy": "👉" if d == hoy else ""})
-    st.dataframe(pd.DataFrame(filas), hide_index=True, use_container_width=True)
+    st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch")
 
 
 def _pestana_como_vamos(estado, pesos, nota_est, cortes, historial, fallos):
@@ -761,7 +801,7 @@ def _pestana_como_vamos(estado, pesos, nota_est, cortes, historial, fallos):
     filtro = st.segmented_control("Ver", ["Todos", "A reforzar", "Sin empezar", "Dominado"], default="Todos",
                                   key="prep_filtro") or "Todos"
     vista = df if filtro == "Todos" else df[df["Estado"] == filtro]
-    st.dataframe(vista, hide_index=True, use_container_width=True, height=380,
+    st.dataframe(vista, hide_index=True, width="stretch", height=380,
                  column_config={"Media (últimos 3)": st.column_config.ProgressColumn(
                      "Media (últimos 3)", min_value=0, max_value=20, format="%.1f")})
     st.caption(f"Preguntas falladas pendientes de repaso: {len(fallos)}.")

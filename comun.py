@@ -446,7 +446,7 @@ def mostrar_documento(ruta, alto=700):
         return
     ext = ruta.suffix.lower()
     if ext in (".png", ".jpg", ".jpeg", ".webp"):
-        st.image(str(ruta), use_container_width=True)
+        st.image(str(ruta), width="stretch")
         return
     if ext in (".mp3", ".m4a", ".wav", ".ogg"):
         st.audio(str(ruta))

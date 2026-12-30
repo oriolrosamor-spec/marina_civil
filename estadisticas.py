@@ -141,7 +141,7 @@ def _mapa(df_temas, q, anios, bloque):
         )
         .properties(height=max(200, 18 * len(orden)))
     )
-    st.altair_chart(grafico, use_container_width=True)
+    st.altair_chart(grafico, width="stretch")
 
 
 # ====================================================================== página
@@ -188,7 +188,7 @@ def renderizar_estadisticas(ir_a_tema=None):
         bloque = _filtro_bloque("est_b1")
         vista = df if bloque == "Todos" else df[df["Bloque"] == bloque]
         vista = vista[vista["Preguntas"] > 0].sort_values(["Convocatorias", "Preguntas"], ascending=False)
-        st.dataframe(vista.drop(columns=["Bloque"]), hide_index=True, use_container_width=True,
+        st.dataframe(vista.drop(columns=["Bloque"]), hide_index=True, width="stretch",
                      column_config=columnas, height=420)
         st.divider()
         opciones = list(vista["Código"])
@@ -211,13 +211,13 @@ def renderizar_estadisticas(ir_a_tema=None):
         vista = df if bloque == "Todos" else df[df["Bloque"] == bloque]
         raros = vista[vista["Convocatorias"] <= 2].sort_values(["Convocatorias", "Preguntas", "Código"])
         st.metric("Temas con 2 convocatorias o menos", len(raros))
-        st.dataframe(raros.drop(columns=["Bloque", "Repetidas"]), hide_index=True, use_container_width=True,
+        st.dataframe(raros.drop(columns=["Bloque", "Repetidas"]), hide_index=True, width="stretch",
                      column_config=columnas)
         dormidos = vista[(vista["Convocatorias"] >= 2) & (vista["Última vez"] <= anios[-4] if n_anios >= 4 else False)]
         if len(dormidos):
             st.markdown(f"**Temas que no salen desde {anios[-4]} o antes** (pueden «tocar»):")
             st.dataframe(dormidos.drop(columns=["Bloque", "Repetidas"]).sort_values("Última vez"),
-                         hide_index=True, use_container_width=True, column_config=columnas)
+                         hide_index=True, width="stretch", column_config=columnas)
 
     # --- Mapa
     with t3:
@@ -277,15 +277,15 @@ def renderizar_estadisticas(ir_a_tema=None):
                 .encode(x=alt.X("Año:O", axis=alt.Axis(labelAngle=0), title=None),
                         y=alt.Y("Repetidas de años anteriores:Q", title=None),
                         tooltip=["Año", "Repetidas de años anteriores"])
-                .properties(height=240), use_container_width=True)
+                .properties(height=240), width="stretch")
         with g2:
             st.markdown("**% de preguntas que citan artículo o regla**")
             base = alt.Chart(tabla).encode(x=alt.X("Año:O", axis=alt.Axis(labelAngle=0), title=None),
                                            y=alt.Y("% cita artículo o regla:Q", title=None, scale=alt.Scale(domain=[0, 100])),
                                            tooltip=["Año", "% cita artículo o regla"])
             st.altair_chart((base.mark_line(color="#2370cd", strokeWidth=2) + base.mark_point(color="#2370cd", size=70, filled=True))
-                            .properties(height=240), use_container_width=True)
-        st.dataframe(tabla, hide_index=True, use_container_width=True)
+                            .properties(height=240), width="stretch")
+        st.dataframe(tabla, hide_index=True, width="stretch")
         tot = {L: int(tabla[f"Correcta {L}"].sum()) for L in "ABCD"}
         total = sum(tot.values())
         mas = max(tot, key=tot.get)

@@ -115,7 +115,7 @@ def _boton_libro(bloques, etiqueta, fichero, key, primario=False):
         correo = ""
     firma = _firma_materiales()
     st.download_button(etiqueta, data=lambda: _libro_pdf(tuple(bloques), correo, firma), file_name=fichero,
-                       mime="application/pdf", icon=":material/menu_book:", key=key, use_container_width=True,
+                       mime="application/pdf", icon=":material/menu_book:", key=key, width="stretch",
                        type="primary" if primario else "secondary")
 
 
@@ -162,15 +162,15 @@ def pagina_inicio():
                 '<p class="hero-lead">Resúmenes, audios, esquemas y tests construidos sobre la normativa vigente '
                 'del BOE y la OMI, y orientados a lo que pregunta el Tribunal.</p>', unsafe_allow_html=True)
             b1, b2, _ = st.columns([1.25, 1, 0.6])
-            if b1.button("Empezar con mi preparador", type="primary", icon=":material/arrow_forward:", use_container_width=True):
+            if b1.button("Empezar con mi preparador", type="primary", icon=":material/arrow_forward:", width="stretch"):
                 st.switch_page(PAGINAS["preparador"])
-            if b2.button("Ver el temario", use_container_width=True):
+            if b2.button("Ver el temario", width="stretch"):
                 st.switch_page(PAGINAS["especificas"])
             st.caption("Plataforma **no oficial** de preparación · Convocatoria 2026 (OEP 2025)")
         with c_img:
             imagen = BASE_DIR / "assets" / "portada_puerto.png"
             if imagen.exists():
-                st.image(str(imagen), use_container_width=True)
+                st.image(str(imagen), width="stretch")
 
     temas, preguntas, oficiales, convocatorias = _cifras_portada()
     st.markdown(
@@ -197,9 +197,9 @@ def pagina_inicio():
         b1, b2, _ = st.columns([1, 1, 1])
         if historial:
             ultimo = historial[-1]["tema"]
-            if tema_desde_codigo(ultimo)[0] and b1.button(f"Seguir con {ultimo}", type="primary", use_container_width=True, icon=":material/play_arrow:"):
+            if tema_desde_codigo(ultimo)[0] and b1.button(f"Seguir con {ultimo}", type="primary", width="stretch", icon=":material/play_arrow:"):
                 ir_a_tema(ultimo)
-        if fallos and b2.button(f"Repasar mis {len(fallos)} fallos", use_container_width=True, icon=":material/replay:"):
+        if fallos and b2.button(f"Repasar mis {len(fallos)} fallos", width="stretch", icon=":material/replay:"):
             st.session_state["practicar_alcance"] = "Repasar mis fallos"
             st.switch_page(PAGINAS["tests"])
         if not historial:
@@ -270,7 +270,7 @@ def pagina_inicio():
             vista = vista[vista["Bloque"] == bloque]
         if solo:
             vista = vista[vista["_tiene"]]
-        st.dataframe(vista.drop(columns=["_tiene"]), hide_index=True, use_container_width=True)
+        st.dataframe(vista.drop(columns=["_tiene"]), hide_index=True, width="stretch")
 
     # --- Próximamente
     pendientes = [n for n, vacia in (
@@ -285,7 +285,7 @@ def pagina_inicio():
         c1.markdown('<div class="ante">Mi preparador</div><div class="seccion">Tu camino hasta el examen, día a día</div>'
                     '<p class="hero-lead" style="margin:0">Metas diarias y semanales, tu ritmo y tu nota estimada.</p>',
                     unsafe_allow_html=True)
-        if c2.button("Abrir mi preparador", type="primary", icon=":material/arrow_forward:", use_container_width=True, key="cierre_prep"):
+        if c2.button("Abrir mi preparador", type="primary", icon=":material/arrow_forward:", width="stretch", key="cierre_prep"):
             st.switch_page(PAGINAS["preparador"])
 
 
@@ -299,8 +299,8 @@ def pagina_convocatoria():
     with c2:
         tarjeta(5, "plazas promoción interna")
     with c3:
-        st.link_button("Resolución en el BOE", URL_BOE, icon=":material/open_in_new:", use_container_width=True)
-        st.link_button("Ficha oficial del Ministerio", URL_MINISTERIO, icon=":material/open_in_new:", use_container_width=True)
+        st.link_button("Resolución en el BOE", URL_BOE, icon=":material/open_in_new:", width="stretch")
+        st.link_button("Ficha oficial del Ministerio", URL_MINISTERIO, icon=":material/open_in_new:", width="stretch")
 
     st.subheader("Fases del proceso")
     for carpeta, titulo, desc in FASES:
@@ -451,7 +451,7 @@ def pagina_ingles():
         q = st.text_input("Buscar término", placeholder="inglés o español")
         if q:
             df = df[df.apply(lambda r: q.lower() in " ".join(map(str, r)).lower(), axis=1)]
-        st.dataframe(df, hide_index=True, use_container_width=True)
+        st.dataframe(df, hide_index=True, width="stretch")
 
 
 def pagina_supuestos():
@@ -511,7 +511,7 @@ def _comparar_con_cortes(nota20, total):
         })
     st.markdown(f"**Tu nota directa: {directa:.2f} sobre 100** (aciertos − 1/3 de los fallos).")
     if filas:
-        st.dataframe(pd.DataFrame(filas), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch")
 
 
 def pagina_preparador():
@@ -632,7 +632,7 @@ with st.sidebar:
     renderizar_autor()
     if _donativo:
         with st.container(key="cafe"):
-            st.link_button("☕ Invítame a un café", _donativo, use_container_width=True)
+            st.link_button("☕ Invítame a un café", _donativo, width="stretch")
     st.caption(f"Actualizado: {formatear_fecha(fecha_ultimo_commit())}  \nPlataforma no oficial de preparación.")
 
 navegacion.run()

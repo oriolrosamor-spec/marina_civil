@@ -6,31 +6,37 @@ tema marcado como estudiado en el plan y último test del tema con 16 sobre 20 o
 import streamlit as st
 import streamlit.components.v1 as components
 
-from comun import BLOQUES, codigo_tema, inventario, titulo_corto
+from comun import BLOQUES, _inventario as _inv, codigo_tema, inventario, titulo_corto
 
 CORTE = 16.0  # nota mínima (sobre 20) del último test para dar el tema por superado
 DECENA = 10   # en bloques largos, las tarjetas se agrupan de diez en diez
 
 AZUL, OCRE = "#0b2e59", "#b8892d"
 
+MELOCOTON, MELO_BORDE = "#fde7d4", "#ecccb2"
+
 _CSS = f"""<style>
-[class*="st-key-tarj"] {{ background:#f3f4f6; border:1px solid #e1e4e8; border-radius:14px; padding:.7rem .85rem .5rem;
-    min-height:8.6rem; transition: box-shadow .15s, border-color .15s; }}
-[class*="st-key-tarj"]:hover {{ border-color:#c7ccd3; box-shadow:0 3px 12px rgba(11,46,89,.08); }}
-[class*="st-key-tarjsup_"] {{ background:#ecfdf3; border:1.5px solid #86d9a6; border-left:5px solid #16a34a; }}
-[class*="st-key-tarjsup_"] .tj-n {{ background:#16a34a; }}
-[class*="st-key-tarjon_"] {{ background:#fdf3ea; border:1.5px solid {OCRE}; border-left:5px solid {AZUL}; }}
-[class*="st-key-tarjonsup_"] {{ background:#ecfdf3; border:1.5px solid #16a34a; border-left:5px solid {AZUL}; }}
-[class*="st-key-tarjoff_"] {{ opacity:.6; }}
-.tj-n {{ display:inline-block; border-radius:999px; padding:0 .5rem; height:1.6rem; line-height:1.6rem; background:#6b7685;
-    color:#fff; font-size:.76rem; font-weight:700; margin-right:.45rem; }}
-[class*="st-key-tarjon_"] .tj-n, [class*="st-key-tarjonsup_"] .tj-n {{ background:{AZUL}; }}
-.tj-t {{ font-weight:700; color:{AZUL}; font-size:.9rem; line-height:1.25; }}
-.tj-chips {{ margin:.4rem 0 .1rem; min-height:1.3rem; }}
-.tj-chip {{ display:inline-block; border-radius:999px; padding:.02rem .5rem; margin:0 .3rem .2rem 0; font-size:.7rem; font-weight:600; }}
-.tj-ok {{ background:#dcfce7; color:#166534; }} .tj-nota {{ background:#e0ecf8; color:{AZUL}; }}
-.tj-super {{ background:#16a34a; color:#fff; letter-spacing:.04em; }}
-.tj-pend {{ background:#e5e7eb; color:#6b7685; }} .tj-aqui {{ background:{OCRE}; color:#fff; }}
+[class*="st-key-tarj"] {{ background:#fdf6f0; border:1px solid {MELO_BORDE}; border-left:5px solid {AZUL}; border-radius:16px;
+    padding:.95rem 1.1rem .45rem 1.2rem; min-height:9.4rem; transition: box-shadow .15s, border-color .15s, transform .15s; }}
+[class*="st-key-tarj"]:hover {{ border-color:{OCRE}; box-shadow:0 6px 18px rgba(11,46,89,.10); transform:translateY(-1px); }}
+[class*="st-key-tarjon_"] {{ background:{MELOCOTON}; border:1.5px solid {OCRE}; border-left:6px solid {AZUL};
+    box-shadow:0 4px 14px rgba(184,137,45,.18); }}
+[class*="st-key-tarjsup_"] {{ background:#effaf3; border:1px solid #9fdcb5; border-left:5px solid #16a34a; }}
+[class*="st-key-tarjsup_"] .tj-n {{ color:#16a34a; }}
+[class*="st-key-tarjonsup_"] {{ background:#e3f6ea; border:1.5px solid #16a34a; border-left:6px solid {AZUL}; }}
+[class*="st-key-tarjoff_"] {{ background:#f6f7f8; border-color:#e3e6ea; border-left-color:#c3c9d1; opacity:.7; }}
+[class*="st-key-tarjoff_"] .tj-n, [class*="st-key-tarjoff_"] .tj-t {{ color:#8a93a0; }}
+[class*="st-key-tarj"] button {{ padding-left:0 !important; color:{AZUL} !important; font-size:.98rem; }}
+[class*="st-key-tarj"] button:hover {{ color:{OCRE} !important; }}
+.tj-n {{ font-weight:800; color:{OCRE}; font-size:1.02rem; margin-right:.5rem; letter-spacing:.01em; }}
+.tj-t {{ font-weight:800; color:{AZUL}; font-size:1.02rem; line-height:1.3; letter-spacing:-.01em; }}
+.tj-chips {{ margin:.55rem 0 .15rem; min-height:1.6rem; }}
+.tj-chip {{ display:inline-block; border-radius:999px; padding:.12rem .62rem; margin:0 .32rem .3rem 0; font-size:.76rem;
+    font-weight:600; background:{MELOCOTON}; color:{AZUL}; border:1px solid {MELO_BORDE}; }}
+.tj-no {{ background:#f3f4f6; color:#a0a7b1; border:1px dashed #d5d9df; }}
+.tj-ok {{ background:#dcfce7; color:#166534; border-color:#a7e3bd; }} .tj-nota {{ background:#e0ecf8; color:{AZUL}; border-color:#c4d7ee; }}
+.tj-super {{ background:#16a34a; color:#fff; border-color:#16a34a; letter-spacing:.04em; }}
+.tj-aqui {{ background:{OCRE}; color:#fff; border-color:{OCRE}; }}
 .tj-leyenda {{ font-size:.8rem; color:#6b7685; margin:.1rem 0 .5rem; }}
 [class*="st-key-navtema_"] button:hover {{ background:#e5e7eb !important; border-color:#9ca3af !important; color:{AZUL} !important; }}
 .situacion {{ font-size:.9rem; color:#5b6474; margin:.2rem 0 .4rem; }}
@@ -80,7 +86,7 @@ def _con_material(tipo):
     return {n for n in range(1, BLOQUES[tipo]["total"] + 1) if inv.get((tipo, codigo_tema(tipo, n)))}
 
 
-def elegir_tema(tipo, columnas=3):
+def elegir_tema(tipo, columnas=2):
     """Línea de situación e índice en tarjetas. Devuelve el número del tema elegido."""
     st.markdown(_CSS, unsafe_allow_html=True)
     total = BLOQUES[tipo]["total"]
@@ -103,7 +109,7 @@ def elegir_tema(tipo, columnas=3):
                 f'{titulo_corto(tipo, num)}</div>', unsafe_allow_html=True)
     _bajar(tipo)
     if c2.button("Ocultar el índice" if abierto else "Ver todos los temas", key=f"btn_idx_{tipo}",
-                 icon=":material/expand_less:" if abierto else ":material/grid_view:", use_container_width=True):
+                 icon=":material/expand_less:" if abierto else ":material/grid_view:", width="stretch"):
         st.session_state[f"indice_{tipo}"] = not abierto
         st.rerun()
 
@@ -138,6 +144,31 @@ def elegir_tema(tipo, columnas=3):
     return num
 
 
+@st.cache_data(ttl=3600, show_spinner=False)
+def _cuenta_preguntas(firma):
+    """{(tipo, código): número de preguntas de sus tests}."""
+    import csv
+    cuenta = {}
+    for (tipo, cod), mat in _inv(firma).items():
+        total = 0
+        for ruta in mat.get("tests", []):
+            try:
+                with open(ruta, encoding="utf-8-sig", newline="") as f:
+                    texto = f.read()
+                sep = ";" if texto.split("\n", 1)[0].count(";") > texto.split("\n", 1)[0].count(",") else ","
+                total += sum(1 for fila in csv.DictReader(texto.splitlines(), delimiter=sep)
+                             if (fila.get("pregunta") or "").strip())
+            except Exception:
+                pass
+        cuenta[(tipo, cod)] = total
+    return cuenta
+
+
+def _num_preguntas(tipo, cod):
+    from comun import _firma_materiales
+    return _cuenta_preguntas(_firma_materiales()).get((tipo, cod), 0)
+
+
 def _tarjeta(col, tipo, n, actual, listo, estudiados, notas, superados):
     cod = codigo_tema(tipo, n)
     sup = cod in superados
@@ -149,8 +180,11 @@ def _tarjeta(col, tipo, n, actual, listo, estudiados, notas, superados):
         chips = []
         if n == actual:
             chips.append('<span class="tj-chip tj-aqui">estás aquí</span>')
-        if not listo:
-            chips.append('<span class="tj-chip tj-pend">sin material</span>')
+        mat = inventario().get((tipo, cod), {})
+        npreg = _num_preguntas(tipo, cod)
+        for etiqueta, hay in (("Normativa", "pdfs" in mat), ("Resumen", "resumenes" in mat), ("Audio", "audios" in mat),
+                              ("Esquema", "diagramas" in mat), (f"{npreg} preg." if npreg else "Test", bool(npreg))):
+            chips.append(f'<span class="tj-chip{"" if hay else " tj-no"}">{etiqueta}</span>')
         if sup:
             chips.append('<span class="tj-chip tj-super">✓ TEMA SUPERADO</span>')
         elif cod in estudiados:
@@ -160,9 +194,9 @@ def _tarjeta(col, tipo, n, actual, listo, estudiados, notas, superados):
         st.markdown(f'<span class="tj-n">{cod}</span><span class="tj-t">{titulo_corto(tipo, n)}</span>'
                     f'<div class="tj-chips">{"".join(chips)}</div>', unsafe_allow_html=True)
         if n == actual:
-            if st.button("Empezar", key=f"empezar_{tipo}_{n}", icon=":material/arrow_downward:", type="tertiary"):
+            if st.button("Empezar aquí", key=f"empezar_{tipo}_{n}", icon=":material/arrow_downward:", type="tertiary"):
                 _ir(tipo)
-        elif st.button("Abrir", key=f"abrir_{tipo}_{n}", icon=":material/arrow_forward:", type="tertiary"):
+        elif st.button("Abrir el tema", key=f"abrir_{tipo}_{n}", icon=":material/arrow_forward:", type="tertiary"):
             _ir(tipo, n)
 
 
@@ -175,8 +209,8 @@ def anterior_siguiente(tipo):
     st.divider()
     c1, c2 = st.columns(2)
     if num > 1 and c1.button(f"{codigo_tema(tipo, num - 1)} · {titulo_corto(tipo, num - 1, 50)}",
-                             key=f"navtema_{tipo}_ant", icon=":material/arrow_back:", use_container_width=True):
+                             key=f"navtema_{tipo}_ant", icon=":material/arrow_back:", width="stretch"):
         _ir(tipo, num - 1)
     if num < total and c2.button(f"{codigo_tema(tipo, num + 1)} · {titulo_corto(tipo, num + 1, 50)}",
-                                 key=f"navtema_{tipo}_sig", icon=":material/arrow_forward:", use_container_width=True):
+                                 key=f"navtema_{tipo}_sig", icon=":material/arrow_forward:", width="stretch"):
         _ir(tipo, num + 1)

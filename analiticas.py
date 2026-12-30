@@ -116,7 +116,7 @@ def pagina_analiticas():
     with t_users:
         st.dataframe(
             df.sort_values("Última actividad", ascending=False, na_position="last"),
-            hide_index=True, use_container_width=True,
+            hide_index=True, width="stretch",
             column_config={
                 "Alta": st.column_config.DateColumn(format="DD/MM/YYYY"),
                 "Último acceso": st.column_config.DatetimeColumn(format="DD/MM/YYYY HH:mm"),
@@ -132,7 +132,7 @@ def pagina_analiticas():
                 .encode(x=alt.X("fecha:T", title=None), y=alt.Y("nota:Q", title="Nota"),
                         tooltip=[alt.Tooltip("fecha:T", title="Fecha", format="%d/%m/%Y %H:%M"),
                                  alt.Tooltip("tema:N", title="Tema"), alt.Tooltip("nota:Q", title="Nota")])
-                .properties(height=260), use_container_width=True)
+                .properties(height=260), width="stretch")
         else:
             st.caption("Este opositor todavía no ha hecho ningún test.")
 
@@ -144,7 +144,7 @@ def pagina_analiticas():
                 alt.Chart(altas.groupby("Mes").size().reset_index(name="Altas"))
                 .mark_bar(color=AZUL, cornerRadiusEnd=4)
                 .encode(x=alt.X("Mes:N", title=None), y=alt.Y("Altas:Q", title="Altas"),
-                        tooltip=["Mes", "Altas"]).properties(height=220), use_container_width=True)
+                        tooltip=["Mes", "Altas"]).properties(height=220), width="stretch")
         if len(dt):
             st.markdown("**Tests realizados por semana**")
             semanal = (dt.assign(Semana=dt["fecha"].dt.to_period("W").dt.start_time)
@@ -153,7 +153,7 @@ def pagina_analiticas():
                 alt.Chart(semanal).mark_bar(color=AZUL, cornerRadiusEnd=4)
                 .encode(x=alt.X("Semana:T", title=None, timeUnit="yearmonthdate"), y=alt.Y("Tests:Q", title="Tests"),
                         tooltip=[alt.Tooltip("Semana:T", title="Semana del", format="%d/%m/%Y"), "Tests", "Opositores"])
-                .properties(height=220), use_container_width=True)
+                .properties(height=220), width="stretch")
         else:
             st.caption("Sin tests registrados todavía.")
 
@@ -168,12 +168,12 @@ def pagina_analiticas():
         with c1:
             st.markdown("**Temas más practicados**")
             st.altair_chart(_barras(por_tema.nlargest(15, "Tests"), "Tests", "Tema", "Tests", None),
-                            use_container_width=True)
+                            width="stretch")
         with c2:
             st.markdown("**Temas con peor nota media** (mín. 3 tests)")
             dificiles = por_tema[por_tema["Tests"] >= 3].nsmallest(15, "Media").round({"Media": 2})
             if len(dificiles):
                 st.altair_chart(_barras(dificiles, "Media", "Tema", "Nota media", None, orden="x"),
-                                use_container_width=True)
+                                width="stretch")
             else:
                 st.caption("Hace falta más actividad para comparar temas.")

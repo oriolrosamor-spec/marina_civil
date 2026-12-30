@@ -120,18 +120,18 @@ def renderizar_acceso_lateral():
             n = len(solicitudes_pendientes())
             if n:
                 st.warning(f"{n} solicitud(es) de alta pendiente(s). Ve a **Mi progreso**.")
-        if st.button("Cerrar sesión", use_container_width=True):
+        if st.button("Cerrar sesión", width="stretch"):
             st.session_state.pop("usuario_activo", None)
             st.rerun()
         return
 
-    with st.popover("Acceder / pedir clave", use_container_width=True):
+    with st.popover("Acceder / pedir clave", width="stretch"):
         tab_in, tab_alta = st.tabs(["Entrar", "Pedir clave gratuita"])
         with tab_in:
             with st.form("form_login"):
                 u_in = st.text_input("Usuario o email")
                 p_in = st.text_input("Clave", type="password")
-                if st.form_submit_button("Entrar", type="primary", use_container_width=True):
+                if st.form_submit_button("Entrar", type="primary", width="stretch"):
                     datos_u = autenticar_usuario(u_in, p_in)
                     if datos_u:
                         st.session_state["usuario_activo"] = datos_u
@@ -145,7 +145,7 @@ def renderizar_acceso_lateral():
                 s_email = st.text_input("Correo electrónico")
                 s_nota = st.text_input("Turno / comentario (opcional)")
                 acepto = st.checkbox("Acepto que se guarden estos datos solo para gestionar mi acceso.")
-                if st.form_submit_button("Enviar solicitud", use_container_width=True):
+                if st.form_submit_button("Enviar solicitud", width="stretch"):
                     if not s_nombre.strip() or "@" not in s_email:
                         st.warning("Indica tu nombre y un correo válido.")
                     elif not acepto:
@@ -194,10 +194,10 @@ def renderizar_admin_usuarios():
         for i, s in enumerate(pendientes):
             c1, c2, c3 = st.columns([4, 1, 1])
             c1.markdown(f"**{s['nombre']}** · `{s['email']}` · {s['fecha']}  \n<small>{s.get('comentario', '')}</small>", unsafe_allow_html=True)
-            if c2.button("Dar de alta", key=f"alta_{i}", use_container_width=True):
+            if c2.button("Dar de alta", key=f"alta_{i}", width="stretch"):
                 st.session_state["admin_prefill"] = s
                 st.rerun()
-            if c3.button("Descartar", key=f"desc_{i}", use_container_width=True):
+            if c3.button("Descartar", key=f"desc_{i}", width="stretch"):
                 _marcar_solicitud(s["email"], s["fecha"], "descartada")
                 st.rerun()
 

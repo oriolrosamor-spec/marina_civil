@@ -137,7 +137,7 @@ def renderizar_panel_progreso():
         )
         linea = base.mark_line(color="#0b2e59", point=True)
         aprobado = alt.Chart().mark_rule(color="#dc2626", strokeDash=[4, 4]).encode(y=alt.datum(10))
-        st.altair_chart(linea + aprobado, use_container_width=True)
+        st.altair_chart(linea + aprobado, width="stretch")
         st.caption("La línea discontinua marca el aprobado (10 sobre 20).")
 
         st.subheader("Estado por tema")
@@ -153,7 +153,7 @@ def renderizar_panel_progreso():
         st.dataframe(
             resumen[["Tema", "Estado", "Intentos", "Media", "Mejor", "Última"]],
             hide_index=True,
-            use_container_width=True,
+            width="stretch",
             column_config={
                 "Media": st.column_config.ProgressColumn("Media", min_value=0, max_value=20, format="%.2f"),
                 "Mejor": st.column_config.NumberColumn("Mejor", format="%.2f"),
@@ -162,7 +162,7 @@ def renderizar_panel_progreso():
 
         with st.expander("Historial completo"):
             tabla = df[["fecha", "bloque", "tema", "aciertos", "fallos", "blancos", "nota"]].iloc[::-1]
-            st.dataframe(tabla, hide_index=True, use_container_width=True)
+            st.dataframe(tabla, hide_index=True, width="stretch")
             col_dl, col_del = st.columns(2)
             col_dl.download_button(
                 "Descargar CSV", tabla.to_csv(index=False).encode("utf-8"),
