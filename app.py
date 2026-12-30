@@ -20,6 +20,7 @@ from preparador import boton_leido, renderizar_preparador
 from progreso import cargar_fallos, cargar_historial, renderizar_panel_progreso, usuario_id
 from sorteo import renderizar_sorteo_bolas
 from analiticas import pagina_analiticas
+from documentos import pagina_documentos
 from usuarios import es_admin, renderizar_acceso_lateral
 from comun import renderizar_autor
 
@@ -301,6 +302,11 @@ def pagina_convocatoria():
     with c3:
         st.link_button("Resolución en el BOE", URL_BOE, icon=":material/open_in_new:", width="stretch")
         st.link_button("Ficha oficial del Ministerio", URL_MINISTERIO, icon=":material/open_in_new:", width="stretch")
+
+    import cronograma
+    cronograma.como_apuntarse()
+    cronograma.estado_inscripcion()
+    cronograma.pagina_cronograma_bloque(es_admin=es_admin())
 
     st.subheader("Fases del proceso")
     for carpeta, titulo, desc in FASES:
@@ -601,6 +607,7 @@ PAGINAS = {
     "ingles": st.Page(pagina_ingles, title="Inglés", icon=":material/translate:", url_path="ingles"),
     "supuestos": st.Page(pagina_supuestos, title="Supuesto práctico", icon=":material/engineering:", url_path="supuestos"),
     "progreso": st.Page(renderizar_panel_progreso, title="Mi progreso", icon=":material/monitoring:", url_path="progreso"),
+    "documentos": st.Page(pagina_documentos, title="Mis documentos", icon=":material/folder_shared:", url_path="documentos"),
     "analiticas": st.Page(pagina_analiticas, title="Analíticas", icon=":material/query_stats:", url_path="analiticas"),
 }
 
@@ -615,7 +622,7 @@ menu = {
     "Practicar": [PAGINAS["tests"], PAGINAS["examenes"], PAGINAS["estadisticas"], PAGINAS["sorteo"]]
     + ([PAGINAS["ingles"]] if hay_ingles else [])
     + ([PAGINAS["supuestos"]] if hay_supuestos else []),
-    "Tu cuenta": [PAGINAS["progreso"]],
+    "Tu cuenta": [PAGINAS["progreso"], PAGINAS["documentos"]],
 }
 if es_admin():
     menu["Administración"] = [PAGINAS["analiticas"]]

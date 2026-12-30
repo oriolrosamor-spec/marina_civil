@@ -216,6 +216,11 @@ FRASES = {
         "media": "Tu nota estimada ({nota:.0f}/100) está por debajo del último corte ({corte:g}). Hay margen: céntrate en los temas que más caen.",
         "baja": "Aún te faltan unos puntitos para el corte ({nota:.0f} frente a {corte:g}), pero vas por buen camino.",
     },
+    "inscripcion": {
+        "alta": "Quedan <b>{dias} días</b> para que cierre la inscripción y no veo tu justificante. Estudiar sin estar apuntado es turismo.",
+        "media": "Quedan <b>{dias} días</b> para que cierre la inscripción y no tienes justificante en «Mis documentos». Revísalo hoy en IPS.",
+        "baja": "Quedan <b>{dias} días</b> para apuntarte. ¿Ya lo has hecho? Si es que sí, sube el justificante y te pongo el sello. 💜",
+    },
     "nada": {
         "alta": "Metas del día. Sin florituras, que te conozco.",
         "media": "Hoy, a por las metas del día. Paso a paso se llega a puerto.",

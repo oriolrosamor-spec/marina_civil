@@ -97,3 +97,77 @@ def actualizar_json(ruta, mutar, mensaje, defecto):
         if estado not in (409, 422):
             return False
     return False
+
+
+# ---------------------------------------------------------------- ficheros (documentos de cada usuario)
+def admite_ficheros():
+    """Solo se guardan ficheros personales en el repositorio privado (o en local, para desarrollo).
+
+    Nunca en el modo «heredado», que suele apuntar al repositorio público de la app."""
+    return configuracion()[0] in ("privado", "local")
+
+
+def _meta(ruta):
+    _, repo, token = configuracion()
+    try:
+        r = requests.get(f"{API_GITHUB}/repos/{repo}/contents/{ruta}", headers=_cabeceras(token), timeout=TIMEOUT)
+    except requests.RequestException:
+        return None
+    return r.json() if r.status_code == 200 else None
+
+
+def subir_fichero(ruta, datos: bytes, mensaje):
+    if not admite_ficheros():
+        return False
+    modo, repo, token = configuracion()
+    if modo == "local":
+        fichero = CARPETA_LOCAL / ruta
+        fichero.parent.mkdir(parents=True, exist_ok=True)
+        fichero.write_bytes(datos)
+        return True
+    payload = {"message": mensaje, "content": base64.b64encode(datos).decode("ascii")}
+    previo = _meta(ruta)
+    if previo and previo.get("sha"):
+        payload["sha"] = previo["sha"]
+    try:
+        r = requests.put(f"{API_GITHUB}/repos/{repo}/contents/{ruta}", headers=_cabeceras(token), json=payload,
+                         timeout=60)
+    except requests.RequestException:
+        return False
+    return r.status_code in (200, 201)
+
+
+def leer_fichero(ruta):
+    """Bytes del fichero o None. En GitHub se pide en crudo, que vale también para ficheros de más de 1 MB."""
+    if not admite_ficheros():
+        return None
+    modo, repo, token = configuracion()
+    if modo == "local":
+        fichero = CARPETA_LOCAL / ruta
+        return fichero.read_bytes() if fichero.exists() else None
+    try:
+        r = requests.get(f"{API_GITHUB}/repos/{repo}/contents/{ruta}",
+                         headers={**_cabeceras(token), "Accept": "application/vnd.github.raw"}, timeout=60)
+    except requests.RequestException:
+        return None
+    return r.content if r.status_code == 200 else None
+
+
+def borrar_fichero(ruta, mensaje):
+    if not admite_ficheros():
+        return False
+    modo, repo, token = configuracion()
+    if modo == "local":
+        fichero = CARPETA_LOCAL / ruta
+        if fichero.exists():
+            fichero.unlink()
+        return True
+    previo = _meta(ruta)
+    if not previo:
+        return True
+    try:
+        r = requests.delete(f"{API_GITHUB}/repos/{repo}/contents/{ruta}", headers=_cabeceras(token),
+                            json={"message": mensaje, "sha": previo["sha"]}, timeout=TIMEOUT)
+    except requests.RequestException:
+        return False
+    return r.status_code == 200

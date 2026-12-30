@@ -20,7 +20,11 @@ from motor_test import id_pregunta, renderizar_test
 from progreso import cargar_fallos, cargar_historial, usuario_id
 from sinceridad import NIVELES, POR_DEFECTO, frase, img as img_personaje, nivel_valido
 
-FECHA_EXAMEN_ESTIMADA = date(2027, 3, 27)  # convocatoria publicada el 11/12/2026; en años anteriores, ~3-4 meses después
+try:  # la del cronograma de la página Convocatoria, que el administrador fija cuando es oficial
+    from cronograma import fecha_primer_ejercicio
+    FECHA_EXAMEN_ESTIMADA = fecha_primer_ejercicio() or date(2027, 3, 27)
+except Exception:
+    FECHA_EXAMEN_ESTIMADA = date(2027, 3, 27)  # convocatoria publicada el 11/12/2026; máximo legal, 11/04/2027
 DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
 REPARTO_FASES = {"cero": (0.60, 0.25), "repaso": (0.40, 0.40)}  # 1.ª vuelta, 2.ª vuelta; el resto, simulacros
 NOTA_TEMA_OK = 12  # sobre 20, para dar por bueno el test de un tema en el día
@@ -663,6 +667,15 @@ def _sugerencias(hoy, quedan, estado, pesos, fallos, desfase, racha, ultimo_dia,
 
     def di(clave, **datos):
         frases.append(frase(clave, nivel, **datos))
+
+    try:  # la inscripción, lo primero: sin ella no hay examen
+        from cronograma import dias_para_cerrar_inscripcion
+        from documentos import apuntado
+        quedan_insc = dias_para_cerrar_inscripcion()
+        if quedan_insc is not None and quedan_insc <= 20 and not apuntado(usuario_id()):
+            di("inscripcion", dias=quedan_insc)
+    except Exception:
+        pass
 
     if ultimo_dia and (hoy - ultimo_dia).days >= 3:
         di("sin_abrir", dias=(hoy - ultimo_dia).days)
