@@ -15,6 +15,7 @@ from zoneinfo import ZoneInfo
 import streamlit as st
 
 import almacen
+import borrado
 
 RUTA_USUARIOS = "datos/usuarios.json"
 RUTA_SOLICITUDES = "datos/solicitudes_alta.json"
@@ -252,14 +253,29 @@ def renderizar_admin_usuarios():
     with c_lista:
         st.markdown(f"**Usuarios ({len(usuarios)})**")
         for uid, info in usuarios.items():
-            c1, c2 = st.columns([4, 1])
+            c1, c4, c5 = st.columns([3, 1.3, 1.3], vertical_alignment="center")
             c1.markdown(f"**{info.get('nombre', uid)}** · `{uid}`  \n<small>{info.get('email', '')} · alta {info.get('alta', '')}</small>", unsafe_allow_html=True)
-            if c2.button("Borrar", key=f"del_u_{uid}"):
-                def quitar(us, u=uid):
-                    us.pop(u, None)
-                    return us
-                almacen.actualizar_json(RUTA_USUARIOS, quitar, "Baja de usuario", {})
-                st.rerun()
+            borrado.botones(uid, c4, c5)
+            if st.session_state.get("borrar_pend", (None, None))[1] == uid:
+                borrado.confirmacion(usuarios, _rutas_estadisticas, _quitar_cuenta)
+
+
+def _rutas_estadisticas(uid):
+    """Lo que se vacía al borrar las estadísticas: notas, fallos y lo marcado como estudiado (el plan se queda)."""
+    plan, _ = almacen.leer_json(f"datos/plan_{uid}.json", {})
+    plan = {**(plan or {}), "estudiados": {}, "lecturas": []} if plan else {}
+    return [(f"datos/notas_{uid}.json", []), (f"datos/fallos_{uid}.json", {}), (f"datos/plan_{uid}.json", plan)]
+
+
+def _quitar_cuenta(uid):
+    def quitar(us):
+        us.pop(uid, None)
+        return us
+    ok = almacen.actualizar_json(RUTA_USUARIOS, quitar, "Baja de usuario", {})
+    if almacen.admite_ficheros():
+        for ruta in (f"datos/notas_{uid}.json", f"datos/fallos_{uid}.json", f"datos/plan_{uid}.json"):
+            almacen.borrar_fichero(ruta, "Baja de usuario: datos")
+    return ok
 
 
 def _marcar_solicitud(email, fecha, estado):
