@@ -267,8 +267,7 @@ def libro(bloques, epigrafes, correo="", web=""):
             inicio = len(w.pages)
             for f in t["ficheros"]:
                 for p in PdfReader(f).pages:
-                    p.merge_page(sello)
-                    w.add_page(p)
+                    w.add_page(p).merge_page(sello)  # pypdf 7: se sella la página ya dentro del libro
             w.add_outline_item(f"{t['codigo']} · {t['titulo']}", inicio, parent=padre)
     hoja = _Hoja()
     _contraportada(hoja, correo, web)

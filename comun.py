@@ -428,8 +428,7 @@ def _pdf_sellado(ruta, _mtime, correo):
                 capa.set_xy(0, alto - 11)
                 capa.cell(ancho, 7, texto, align="C", link=LICENCIA_URL if "creativecommons" in texto else "")
                 sellos[clave] = PdfReader(io.BytesIO(bytes(capa.output()))).pages[0]
-            pagina.merge_page(sellos[clave])
-            escritor.add_page(pagina)
+            escritor.add_page(pagina).merge_page(sellos[clave])  # pypdf 7: se sella ya dentro del escritor
         escritor.add_metadata({**(lector.metadata or {}), "/Author": "Uri Ros",
                                "/Keywords": f"{LICENCIA} {LICENCIA_URL}" if "creativecommons" in texto else "BOE"})
         salida = io.BytesIO()
