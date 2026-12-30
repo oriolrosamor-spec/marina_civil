@@ -47,8 +47,17 @@ def hitos():
     for ident, nombre, fecha, tipo, texto in HITOS:
         a = aj.get(ident) or {}
         salida.append({"id": ident, "nombre": nombre, "fecha": a.get("fecha", fecha),
-                       "tipo": a.get("tipo", tipo), "texto": a.get("texto") or texto})
+                       "tipo": a.get("tipo", tipo), "texto": a.get("texto") or texto,
+                       "sede": a.get("sede", ""), "doc": a.get("doc", "")})
     return salida
+
+
+def guardar_hito(ident, cambios):
+    """Fija un hito (lo usa la subida de documentos oficiales)."""
+    ok = almacen.actualizar_json(RUTA, lambda d: {**(d or {}), ident: {**((d or {}).get(ident) or {}), **cambios}},
+                                 "Cronograma", {})
+    _ajustes.clear()
+    return ok
 
 
 def fecha_primer_ejercicio():
@@ -59,7 +68,12 @@ def fecha_primer_ejercicio():
 def cuenta_atras(altura=None):
     """Tarjetas con la cuenta atrás de cada hito, que se actualiza sola cada segundo."""
     hs = hitos()
-    datos = json.dumps([{"n": h["nombre"], "f": h["fecha"], "t": h["tipo"]} for h in hs], ensure_ascii=False)
+    from llamamientos import enlace_calendario, enlace_maps
+    datos = json.dumps([{"n": h["nombre"], "f": h["fecha"], "t": h["tipo"], "s": h.get("sede", ""),
+                         "m": enlace_maps(h.get("sede", "")),
+                         "c": enlace_calendario(h["nombre"], h["fecha"], h.get("sede", "")) if h["tipo"] == "oficial" else ""}
+                        for h in hs], ensure_ascii=False)
+    con_sede = any(h.get("sede") for h in hs)
     filas = (len(hs) + 2) // 3
     components.html(f"""
 <style>
@@ -78,11 +92,22 @@ body{{margin:0}}
 .d{{font-size:34px;font-weight:800;color:#0b2e59;line-height:1}} .d small{{font-size:14px;font-weight:700;color:#b8892d;margin-left:4px}}
 .r{{font-size:13px;color:#5b6474;margin-top:4px;font-variant-numeric:tabular-nums}}
 .f{{font-size:12px;color:#8a93a0;margin-top:6px}}
+.s{{font-size:12px;color:#5b6474;margin-top:6px;line-height:1.3}}
+.l{{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}}
+.l a{{font-size:12px;font-weight:700;color:#0b2e59;text-decoration:none;background:#fff;border:1px solid #ecccb2;
+     border-radius:999px;padding:2px 9px}} .l a:hover{{border-color:#b8892d;color:#b8892d}}
 </style>
 <div class="rej" id="rej"></div>
 <script>
 const H={datos};
 const dias=["dom","lun","mar","mié","jue","vie","sáb"];
+function extra(h){{
+  let x = h.s ? `<div class="s">📍 ${{h.s}}</div>` : "";
+  const ls = [];
+  if (h.m) ls.push(`<a href="${{h.m}}" target="_blank" rel="noopener">Google Maps</a>`);
+  if (h.c) ls.push(`<a href="${{h.c}}" target="_blank" rel="noopener">Añadir al calendario</a>`);
+  return x + (ls.length ? `<div class="l">${{ls.join("")}}</div>` : "");
+}}
 function pinta(){{
   const ahora=new Date(); let prox=-1;
   H.forEach((h,i)=>{{ if(h.f && new Date(h.f)>ahora && prox<0) prox=i; }});
@@ -97,11 +122,11 @@ function pinta(){{
     return `<div class="h ${{i==prox?"prox":""}}"><div class="n">${{h.n}}</div><span class="t ${{h.t}}">${{h.t}}</span>
       <div class="d">${{d}}<small>día${{d==1?"":"s"}}</small></div>
       <div class="r">${{String(hh).padStart(2,"0")}} h ${{String(mm).padStart(2,"0")}} min ${{String(ss).padStart(2,"0")}} s</div>
-      <div class="f">${{fecha}}</div></div>`;
+      <div class="f">${{fecha}}${{h.t=="oficial"&&h.f.slice(11)!="00:00"?" · "+h.f.slice(11,16)+" h":""}}</div>${{extra(h)}}</div>`;
   }}).join("");
 }}
 pinta(); setInterval(pinta,1000);
-</script>""", height=altura or 8 + filas * 148)
+</script>""", height=altura or 8 + filas * (210 if con_sede else 148))
 
 
 def dias_para_cerrar_inscripcion():
@@ -181,10 +206,14 @@ def editor_admin():
                                     index=["oficial", "calculada", "estimada"].index(h["tipo"])
                                     if h["tipo"] in ("oficial", "calculada", "estimada") else 2,
                                     label_visibility="collapsed")
-                nuevos[ident] = ({"fecha": None, "tipo": "pendiente"} if sin else
-                                 {"fecha": datetime.combine(dia, hora).strftime("%Y-%m-%dT%H:%M"), "tipo": tipo})
+                sede = st.text_input("Sede", value=h.get("sede", ""), key=f"cr_s_{ident}", placeholder="Sede (dirección)",
+                                     label_visibility="collapsed")
+                nuevos[ident] = ({"fecha": None, "tipo": "pendiente", "sede": ""} if sin else
+                                 {"fecha": datetime.combine(dia, hora).strftime("%Y-%m-%dT%H:%M"), "tipo": tipo,
+                                  "sede": sede.strip()})
             if st.form_submit_button("Guardar fechas", type="primary"):
-                if almacen.actualizar_json(RUTA, lambda d: {**(d or {}), **nuevos}, "Cronograma", {}):
+                if almacen.actualizar_json(RUTA, lambda d: {**(d or {}), **{k: {**((d or {}).get(k) or {}), **v}
+                                                                              for k, v in nuevos.items()}}, "Cronograma", {}):
                     _ajustes.clear()
                     st.toast("Fechas guardadas.", icon="✅")
                     st.rerun()
@@ -197,6 +226,7 @@ def pagina_cronograma_bloque(es_admin=False):
     cuenta_atras()
     with st.expander("De dónde salen estas fechas"):
         for h in hitos():
-            st.markdown(f"- **{h['nombre']}** ({ETIQUETAS.get(h['tipo'], h['tipo'])}): {h['texto']}")
+            extra = f" Según «{h['doc']}»." if h.get("doc") else ""
+            st.markdown(f"- **{h['nombre']}** ({ETIQUETAS.get(h['tipo'], h['tipo'])}): {h['texto']}{extra}")
     if es_admin:
         editor_admin()

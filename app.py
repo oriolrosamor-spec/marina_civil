@@ -43,6 +43,19 @@ FASES = [
 ]
 
 
+# Palabras que delatan a qué fase pertenece un documento oficial, y qué hito de la cuenta atrás fija
+CLAVES_FASE = {
+    "00_convocatoria": ["convoca proceso selectivo", "bases comunes", "anexo i"],
+    "01_admitidos": ["admitidos", "excluidos", "subsanar", "subsanación"],
+    "02_primer_ejercicio": ["primer ejercicio", "1.er ejercicio", "cuestionario", "plantilla"],
+    "03_segundo_ejercicio": ["segundo ejercicio", "2.º ejercicio", "inglés", "ingles"],
+    "04_tercer_ejercicio": ["tercer ejercicio", "3.er ejercicio", "desarrollo", "lectura"],
+    "05_cuarto_y_final": ["cuarto ejercicio", "4.º ejercicio", "supuesto práctico", "aprobados", "nombramiento"],
+}
+HITO_FASE = {"01_admitidos": "admitidos", "02_primer_ejercicio": "ej1", "03_segundo_ejercicio": "ej2",
+             "04_tercer_ejercicio": "ej3", "05_cuarto_y_final": "ej4"}
+
+
 def _rel(ruta):
     return str(ruta.relative_to(BASE_DIR))
 
@@ -308,21 +321,39 @@ def pagina_convocatoria():
     cronograma.estado_inscripcion()
     cronograma.pagina_cronograma_bloque(es_admin=es_admin())
 
+    import llamamientos
+    if es_admin():
+        fases_admin = {c: (t, CLAVES_FASE.get(c, []), HITO_FASE.get(c)) for c, t, _ in FASES}
+        llamamientos.panel_admin(fases_admin, {h["id"]: h["nombre"] for h in cronograma.hitos()},
+                                 cronograma.guardar_hito)
+        llamamientos.gestion_subidos(fases_admin)
+
     st.subheader("Fases del proceso")
     for carpeta, titulo, desc in FASES:
         docs = archivos_carpeta("seguimiento", carpeta, extensiones={".pdf"})
+        subidos = llamamientos.subidos(carpeta)
         nuevos = [d for d in docs if es_nuevo(_rel(d))]
-        estado = f"{len(docs)} doc." if docs else "pendiente de publicación"
-        marca = " · 🆕 nuevo" if nuevos else ""
-        with st.expander(f"{titulo} — {estado}{marca}", icon=":material/check_circle:" if docs else ":material/schedule:"):
+        recientes = [d for d in subidos if llamamientos.es_reciente(d)]
+        total = len(docs) + len(subidos)
+        estado = f"{total} doc." if total else "pendiente de publicación"
+        marca = " · 🆕 nuevo" if nuevos or recientes else ""
+        with st.expander(f"{titulo} — {estado}{marca}", icon=":material/check_circle:" if total else ":material/schedule:"):
             st.caption(desc)
-            if not docs:
+            if not total:
                 st.info("Todavía no se ha publicado nada en esta fase.")
                 continue
-            doc = selector_documento(docs, "Documento", key=f"fase_{carpeta}")
-            if doc in nuevos:
+            opciones = [("s", d) for d in subidos] + [("r", d) for d in docs]
+            if len(opciones) == 1:
+                tipo_doc, doc = opciones[0]
+            else:
+                tipo_doc, doc = st.selectbox("Documento", opciones, key=f"fase_{carpeta}",
+                                             format_func=lambda o: o[1]["nombre"] if o[0] == "s" else nombre_legible(o[1]))
+            if (tipo_doc == "r" and doc in nuevos) or (tipo_doc == "s" and doc in recientes):
                 st.markdown('<span class="nuevo">NUEVO</span>', unsafe_allow_html=True)
-            mostrar_documento(doc)
+            if tipo_doc == "s":
+                llamamientos.mostrar(doc)
+            else:
+                mostrar_documento(doc)
 
 
 # ====================================================================== TEMARIO
