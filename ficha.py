@@ -109,7 +109,7 @@ class _Pdf(FPDF):
         self.cell(0, 4, str(self.page_no()), align="R")
 
 
-def _curvas(pdf, x0, y0, w, h, color, semilla):
+def _curvas(pdf, x0, y0, w, h, color, semilla, franjas=True):
     """Curvas de nivel genéricas (islas inventadas) y círculos discontinuos: el fondo de la banda."""
     rnd = random.Random(semilla)
     claro = tuple(min(255, c + 70) for c in color)
@@ -139,18 +139,20 @@ def _curvas(pdf, x0, y0, w, h, color, semilla):
     pdf.set_dash_pattern()
     pdf.set_fill_color(*NARANJA)
     pdf.ellipse(cx - 1.2, cy - 1.2, 2.4, 2.4, style="F")
-    # franjas diagonales a la derecha
+    if not franjas:
+        return
+    # franjas diagonales a la derecha (estilo SASEMAR)
     pdf.set_fill_color(*NARANJA)
     for dx, ancho in ((0, 7), (10, 3)):
         xa = x0 + w - 26 + dx
         pdf.polygon([(xa, y0), (xa + ancho, y0), (xa + ancho + 14, y0 + h), (xa + 14, y0 + h)], style="F")
 
 
-def _cabecera(pdf, color, kicker, titulo, subtitulo, linea3, semilla):
+def _cabecera(pdf, color, kicker, titulo, subtitulo, linea3, semilla, franjas=True):
     fondo = COLORES[color][0]
     pdf.set_fill_color(*fondo)
     pdf.rect(0, 0, 210, 58, style="F")
-    _curvas(pdf, 0, 0, 210, 58, fondo, semilla)
+    _curvas(pdf, 0, 0, 210, 58, fondo, semilla, franjas)
     pdf.set_xy(14, 10)
     pdf.set_font("Inter", "B", 7.5)
     pdf.set_text_color(255, 255, 255)
@@ -294,7 +296,8 @@ def _ojo(pdf, lineas):
     pdf.set_y(y + alto + 4)
 
 
-def ficha_pdf(datos, codigo, bloque, color="navy", preguntas=None, pie_extra="", licencia="CC BY-NC-SA 4.0"):
+def ficha_pdf(datos, codigo, bloque, color="navy", preguntas=None, pie_extra="", licencia="CC BY-NC-SA 4.0", franjas=True):
+    """franjas: las dos líneas naranjas diagonales de la cabecera (SASEMAR sí, Marina Civil no)."""
     secciones = [s for s in datos["secciones"] if s["items"] or s["clave"]]
     anios = [a for s in secciones for t in s["items"] + [s["clave"]] for a in _estrellas(t)]
     pie = f"{AUTOR} · {bloque} · {codigo} · {licencia}" + (f" · {pie_extra}" if pie_extra else "")
@@ -304,7 +307,7 @@ def ficha_pdf(datos, codigo, bloque, color="navy", preguntas=None, pie_extra="",
     pdf.add_page()
     _cabecera(pdf, color, f"Ficha del tema · {codigo} · {bloque}", datos["titulo"], datos["subtitulo"],
               f"{len(secciones)} bloques · {sum(len(s['items']) for s in secciones)} ideas clave",
-              semilla=sum(map(ord, codigo)))
+              semilla=sum(map(ord, codigo)), franjas=franjas)
     _tejas(pdf, [
         (len(anios) or "—", "Veces que ha caído", "en exámenes oficiales" if anios else "sin datos de exámenes"),
         (max(anios) if anios else "—", "Última vez", "año del examen"),
