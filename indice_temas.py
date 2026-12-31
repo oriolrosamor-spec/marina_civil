@@ -182,7 +182,7 @@ def _tarjeta(col, tipo, n, actual, listo, estudiados, notas, superados):
             chips.append('<span class="tj-chip tj-aqui">estás aquí</span>')
         mat = inventario().get((tipo, cod), {})
         npreg = _num_preguntas(tipo, cod)
-        for etiqueta, hay in (("Normativa", "pdfs" in mat), ("Resumen", "resumenes" in mat), ("Audio", "audios" in mat),
+        for etiqueta, hay in (("Normativa", "pdfs" in mat), ("Resumen", "resumenes" in mat), ("Ficha", "fichas" in mat), ("Audio", "audios" in mat),
                               ("Esquema", "diagramas" in mat), (f"{npreg} preg." if npreg else "Test", bool(npreg))):
             chips.append(f'<span class="tj-chip{"" if hay else " tj-no"}">{etiqueta}</span>')
         if sup:

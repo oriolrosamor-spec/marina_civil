@@ -64,7 +64,7 @@ def _estrellas(t):
 def _limpio(t):
     """Markdown del esquema → el de fpdf: **negrita**, __cursiva__; fuera las ⭐ (van en el OJO)."""
     t = re.sub(r"\s*⭐\s*\d{4}", "", t)
-    t = t.replace("⭐", "")
+    t = t.replace("⭐", "").replace("\ufe0f", "")
     t = re.sub(r"\*\*\*([^*]+?)\*\*\*", r"**\1**", t)  # ***x*** → **x**
     t = re.sub(r"(?<![*\w])\*(?!\*)([^*]+?)\*(?!\*)", r"__\1__", t)  # *cursiva* → __cursiva__
     t = re.sub(r"\*\*(\s*)\*\*", r"\1", t)
@@ -98,6 +98,12 @@ class _Pdf(FPDF):
             self.add_font("Inter", estilo, str(FUENTES / f))
         self.add_font("InterX", "", str(FUENTES / "Inter-800-normal.ttf"))
         self.add_font("InterX", "B", str(FUENTES / "Inter-800-normal.ttf"))
+        dejavu = Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")  # símbolos que Inter no tiene (∇…)
+        if dejavu.exists():
+            self.add_font("Simbolos", "", str(dejavu))
+            self.add_font("Simbolos", "B", str(dejavu))
+            self.add_font("Simbolos", "I", str(dejavu))
+            self.set_fallback_fonts(["Simbolos"], exact_match=False)
 
     def footer(self):
         self.set_y(-13)

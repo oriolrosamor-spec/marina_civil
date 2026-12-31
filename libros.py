@@ -212,6 +212,8 @@ def libro(bloques, epigrafes, correo="", web=""):
             cod = f"{PARTES[tipo]['prefijo']}{num:03d}"
             ficheros = sorted((MAT / tipo / "resumenes").glob(f"{cod}_*.pdf"),
                               key=lambda f: (not f.name.startswith(f"{cod}_01"), f.name))
+            if ficheros:  # la ficha infográfica, delante del resumen (que no se toca)
+                ficheros = sorted((MAT / tipo / "fichas").glob(f"{cod}_*.pdf")) + ficheros
             if ficheros:
                 temas.append({"codigo": cod, "titulo": titulo, "ficheros": ficheros,
                               "paginas": sum(len(PdfReader(f).pages) for f in ficheros)})

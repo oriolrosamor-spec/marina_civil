@@ -357,9 +357,9 @@ def pagina_convocatoria():
 
 
 # ====================================================================== TEMARIO
-ORDEN_PESTANAS = ["resumenes", "diagramas", "audios", "tests", "pdfs"]
+ORDEN_PESTANAS = ["resumenes", "fichas", "diagramas", "audios", "tests", "pdfs"]
 NOMBRE_PESTANA = {
-    "resumenes": "Resumen", "diagramas": "Esquemas", "audios": "Audio",
+    "resumenes": "Resumen", "fichas": "Ficha", "diagramas": "Esquemas", "audios": "Audio",
     "tests": "Test", "pdfs": "Normativa",
 }
 

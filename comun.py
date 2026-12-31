@@ -27,8 +27,9 @@ CATEGORIAS = {
     "tests": "Test",
     "audios": "Audio",
     "diagramas": "Esquemas",
+    "fichas": "Ficha",
 }
-SUFIJOS_TIPO = {"Normativa", "Resumen", "Test", "Cantado", "Diagramas", "Esquema", "Audio"}
+SUFIJOS_TIPO = {"Normativa", "Resumen", "Test", "Cantado", "Diagramas", "Esquema", "Audio", "Ficha"}
 
 
 # ---------------------------------------------------------------- temario
@@ -392,7 +393,7 @@ LICENCIA_URL = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
 def _sello(ruta):
     """Texto del sello de autoría según el tipo de documento; None si el documento no es nuestro (BOE, exámenes)."""
     partes = Path(ruta).parts
-    if "resumenes" in partes or "diagramas" in partes:
+    if "resumenes" in partes or "diagramas" in partes or "fichas" in partes:
         return f"© 2026 Uri Ros{{correo}} · {LICENCIA} · para estudiar y compartir, sin fines comerciales · creativecommons.org/licenses/by-nc-sa/4.0"
     if "pdfs" in partes:
         return "Texto legal del BOE, sin derechos de autor (art. 13 LPI) · maquetación © 2026 Uri Ros{correo}"
