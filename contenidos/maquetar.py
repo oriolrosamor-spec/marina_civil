@@ -45,45 +45,59 @@ def _fuentes():
     return "\n".join(reglas)
 
 
-CSS = """
-@page { size: A4; margin: 16mm 17mm 18mm 17mm; }
-:root { --azul:#0b2e59; --azul2:#1d4f91; --oro:#b8892d; --gris:#5b6474; --claro:#eef2f7; }
-* { box-sizing: border-box; }
-body { font: 10.8pt/1.6 "Source Serif 4", Georgia, serif; font-variant-numeric: oldstyle-nums; color: #17202c; margin: 0;
-       -webkit-font-smoothing: antialiased; }
-.sans { font-family: "Inter", Helvetica, Arial, sans-serif; }
+COLOR = {"C": ("#1f2a5e", "#e8ebf6"), "E": ("#166068", "#e2f0f1")}  # como los esquemas
+TEJAS = ("#1f2a5e", "#166068", "#4a3a84", "#842a24")
 
-.portada { border-top: 5px solid var(--azul); padding-top: 9px; margin-bottom: 14px; }
-.franja { display: flex; justify-content: space-between; align-items: baseline;
-          font: 600 7.6pt/1 "Inter", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--gris); }
-.franja .marca { color: var(--azul); }
-.titular { display: flex; gap: 13px; align-items: flex-start; margin: 13px 0 10px; }
-.sello { flex: none; width: 58px; height: 58px; border-radius: 10px; background: var(--azul); color: #fff;
-         display: flex; flex-direction: column; align-items: center; justify-content: center;
-         font: 800 17pt/1 "Inter", sans-serif; letter-spacing: .02em; }
-.sello small { font: 600 6.4pt/1 "Inter", sans-serif; letter-spacing: .16em; opacity: .75; margin-bottom: 4px; }
-h1 { font: 700 18.5pt/1.18 "Inter", sans-serif; color: var(--azul); margin: 2px 0 0; letter-spacing: -.01em; }
-.ficha { border: 1px solid #d5dde8; border-radius: 8px; overflow: hidden; font: 8.6pt/1.5 "Inter", sans-serif; }
-.ficha div { display: flex; gap: 10px; padding: 6px 11px; }
-.ficha div + div { border-top: 1px solid #e3e8ef; }
-.ficha b { flex: none; width: 74px; color: var(--azul); font-weight: 650; text-transform: uppercase;
-           letter-spacing: .08em; font-size: 6.9pt; padding-top: 1.5px; }
-.ficha span { color: #334155; }
+CSS = """
+@page { size: A4; margin: 15mm 16mm 17mm 16mm; }
+:root { --naranja:#e27022; --oro:#f6a86e; --linea:#dfe3ea; --gris:#5f6878; }
+* { box-sizing: border-box; }
+body { font: 9.9pt/1.55 "Inter", Helvetica, Arial, sans-serif; color: #1e222c; margin: 0; -webkit-font-smoothing: antialiased; }
+
+.banda { position: relative; background: var(--c); color: #fff; padding: 7mm 7mm 6mm; overflow: hidden; }
+.banda svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.banda > div { position: relative; }
+.kick { font: 700 7.4pt/1 "Inter", sans-serif; color: var(--oro); letter-spacing: .06em; text-transform: uppercase; }
+h1 { font: 800 19pt/1.15 "Inter", sans-serif; color: #fff; margin: 2.5mm 0 1.5mm; letter-spacing: -.01em; max-width: 150mm; }
+.banda .marca { font: 600 7pt/1 "Inter", sans-serif; color: #dfe3f0; letter-spacing: .05em; text-transform: uppercase; }
+.tejas { display: flex; gap: 2.6mm; margin: 3.2mm 0 3.5mm; }
+.teja { flex: 1; padding: 2.2mm 3mm; color: #fff; }
+.teja b { display: block; font: 800 15pt/1.1 "Inter", sans-serif; color: var(--oro); }
+.teja span { display: block; font: 700 7.6pt/1.3 "Inter", sans-serif; }
+.teja i { display: block; font: 400 6.4pt/1.3 "Inter", sans-serif; color: #d7dcea; }
+.ficha { font: 8.4pt/1.45 "Inter", sans-serif; margin-bottom: 4mm; border-top: .3mm solid var(--linea); }
+.ficha div { display: flex; border-bottom: .3mm solid var(--linea); }
+.ficha b { flex: none; width: 30mm; background: var(--claro); color: var(--c); font-weight: 700; padding: 1.6mm 2.4mm; }
+.ficha span { padding: 1.6mm 2.4mm; color: #2d3340; }
 .ficha .epi span { font-style: italic; }
 
-h2 { font: 700 12pt/1.3 "Inter", sans-serif; color: var(--azul); margin: 17px 0 7px; padding-left: 10px;
-     border-left: 3.5px solid var(--oro); break-after: avoid; }
-h3 { font: 650 10.6pt/1.3 "Inter", sans-serif; color: var(--azul2); margin: 12px 0 5px; break-after: avoid; }
-p { margin: 0 0 8.5px; text-align: justify; hyphens: auto; orphans: 3; widows: 3; }
-strong { font-weight: 700; color: #0f1d33; }
-.cierre { margin-top: 16px; padding-top: 7px; border-top: 1px solid #d5dde8; text-align: center;
-          font: 600 7.4pt/1 "Inter", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #9aa4b2; }
+h2 { font: 700 11pt/1.3 "Inter", sans-serif; color: #fff; background: var(--c); margin: 6mm 0 3mm;
+     padding: 1.8mm 3mm 1.8mm 3.4mm; border-left: 1.6mm solid var(--naranja); break-after: avoid; }
+h2 .n { color: var(--oro); font-weight: 800; margin-right: 2.4mm; }
+h3 { font: 700 10.2pt/1.3 "Inter", sans-serif; color: var(--c); margin: 4.5mm 0 2mm; break-after: avoid;
+     padding-bottom: 1mm; border-bottom: .3mm solid var(--linea); }
+h3 .n { color: var(--naranja); margin-right: 1.8mm; }
+p { margin: 0 0 2.6mm; text-align: justify; hyphens: auto; orphans: 3; widows: 3; }
+strong { font-weight: 700; color: #11172a; }
+ul, ol { margin: 0 0 2.8mm; padding-left: 5mm; }
+li { margin: .8mm 0; }
+li::marker { color: var(--naranja); }
+blockquote { margin: 3mm 0; padding: 2.2mm 3.2mm; background: #f2f3f7; border-left: 1.4mm solid var(--naranja); break-inside: avoid; }
+blockquote p:last-child { margin: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 8.6pt; margin: 2.4mm 0 3.6mm; break-inside: auto; }
+th { background: var(--c); color: #fff; text-align: left; font-weight: 700; padding: 1.6mm 2.2mm; font-size: 7.8pt;
+     text-transform: uppercase; letter-spacing: .02em; }
+td { padding: 1.5mm 2.2mm; border-bottom: .3mm solid var(--linea); vertical-align: top; }
+td:first-child { background: var(--claro); color: var(--c); font-weight: 600; }
+tr { break-inside: avoid; }
+.cierre { margin-top: 6mm; padding-top: 2.4mm; border-top: .5mm solid var(--naranja); text-align: center;
+          font: 700 7.2pt/1 "Inter", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--gris); }
 """
 
-PIE = """<div style="width:100%;padding:0 17mm;display:flex;justify-content:space-between;
-font:600 6.6pt Inter,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#9aa4b2">
-<span>{autor} · {edicion}</span><span>{codigo} · {corto}</span>
-<span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>"""
+PIE = """<div style="width:100%;padding:0 16mm;display:flex;justify-content:space-between;
+font:600 6.6pt Inter,Helvetica,sans-serif;color:#8a93a3">
+<span>{autor} · {edicion} · CC BY-NC-SA 4.0</span><span style="color:#b4521a">{codigo} · {corto}</span>
+<span style="color:#1f2a5e;font-weight:800"><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>"""
 
 IMPRIMIR_JS = """
 const { chromium } = require('playwright');
@@ -93,7 +107,7 @@ const { chromium } = require('playwright');
   await p.goto('file://' + html); await p.evaluate(() => document.fonts.ready);
   await p.pdf({ path: pdf, format: 'A4', printBackground: true, displayHeaderFooter: true,
     headerTemplate: '<span></span>', footerTemplate: require('fs').readFileSync(pie, 'utf8'),
-    margin: { top: '16mm', bottom: '18mm', left: '17mm', right: '17mm' } });
+    margin: { top: '15mm', bottom: '17mm', left: '16mm', right: '16mm' } });
   await b.close();
 })();
 """
@@ -116,17 +130,67 @@ def corto(titulo, n=48):
     return t if len(t) <= n else t[: n - 1].rstrip() + "…"
 
 
-def documento(codigo, bloque, titulo, filas, cuerpo_html, css_extra=""):
-    """Página completa con la portada común. filas: [(etiqueta, texto, clase)]."""
+def _curvas_svg(semilla, w=178, h=70):
+    """Curvas de nivel inventadas y círculos discontinuos naranjas, como en los esquemas."""
+    import math
+    import random
+    rnd = random.Random(semilla)
+    trazos = []
+    for cx, cy, base in ((w * 0.86, h * 0.05, 12), (w * 0.04, h * 1.05, 16), (w * 0.6, h * 0.95, 8)):
+        f = [rnd.uniform(0, 6.28) for _ in range(3)]
+        for k in range(11):
+            r = base + k * 4.4
+            pts = []
+            for i in range(97):
+                a = i / 96 * 2 * math.pi
+                rr = r * (1 + .13 * math.sin(3 * a + f[0]) + .08 * math.sin(5 * a + f[1]) + .05 * math.sin(7 * a + f[2]))
+                pts.append(f"{cx + rr * math.cos(a):.1f},{cy + rr * .8 * math.sin(a):.1f}")
+            trazos.append(f'<polyline points="{" ".join(pts)}"/>')
+    cx, cy = w * 0.8, h * 0.42
+    circ = "".join(f'<circle cx="{cx}" cy="{cy}" r="{r}"/>' for r in (6, 13))
+    return (f'<svg viewBox="0 0 {w} {h}" preserveAspectRatio="xMidYMid slice">'
+            f'<g fill="none" stroke="rgba(255,255,255,.2)" stroke-width=".2">{"".join(trazos)}</g>'
+            f'<g fill="none" stroke="#e27022" stroke-width=".35" stroke-dasharray="1.2 1.2">{circ}</g>'
+            f'<circle cx="{cx}" cy="{cy}" r="1" fill="#e27022"/></svg>')
+
+
+def _numerar(cuerpo_html):
+    """«1. Introducción» → número en naranja y título en la barra."""
+    return re.sub(r"<(h[23])([^>]*)>(\d+(?:\.\d+)*)\.?\s+", r'<\1\2><span class="n">\3</span>', cuerpo_html)
+
+
+def _cifras_tema(codigo):
+    """(veces que ha caído según el esquema, número de preguntas del banco)."""
+    esq = RAIZ / "contenidos" / "esquemas" / f"{codigo[:4]}.md"
+    anios = re.findall(r"⭐\s?(\d{4})", esq.read_text(encoding="utf-8")) if esq.exists() else []
+    import csv
+    total = 0
+    carpeta = RAIZ / "materiales" / ("comunes" if codigo[0] == "C" else "especificas") / "tests"
+    for ruta in sorted(carpeta.glob(f"{codigo[:4]}_*.csv")):
+        texto = ruta.read_text(encoding="utf-8-sig")
+        cab = texto.split("\n", 1)[0]
+        sep = ";" if cab.count(";") > cab.count(",") else ","
+        total += sum(1 for f in csv.DictReader(texto.splitlines(), delimiter=sep) if (f.get("pregunta") or "").strip())
+    return anios, total
+
+
+def documento(codigo, bloque, titulo, filas, cuerpo_html, css_extra="", tejas=None):
+    """Página completa con la cabecera común (banda, cifras y ficha). filas: [(etiqueta, texto, clase)]."""
     e = html.escape
+    color, claro = COLOR[codigo[0]]
     ficha = "".join(f'<div class="{c}"><b>{e(k)}</b><span>{e(v)}</span></div>' for k, v, c in filas)
-    return f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>{_fuentes()}{CSS}{css_extra}</style></head><body>
-<div class="portada">
-  <div class="franja"><span class="marca">{e(EDICION)} · {e(bloque)}</span><span>{e(AUTOR)}</span></div>
-  <div class="titular"><div class="sello"><small>TEMA</small>{int(codigo[1:4])}</div><h1>{e(titulo)}</h1></div>
-  <div class="ficha">{ficha}</div>
-</div>
-{cuerpo_html}
+    tejas_html = "".join(f'<div class="teja" style="background:{TEJAS[k]}"><b>{e(str(v))}</b><span>{e(et)}</span>'
+                         f'<i>{e(nota)}</i></div>' for k, (v, et, nota) in enumerate(tejas or []))
+    return f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>{_fuentes()}{CSS}{css_extra}</style></head>
+<body style="--c:{color};--claro:{claro}">
+<div class="banda">{_curvas_svg(sum(map(ord, codigo)))}<div>
+  <div class="kick">Resumen · {e(codigo[:4])} · {e(bloque)}</div>
+  <h1>{e(titulo)}</h1>
+  <div class="marca">{e(AUTOR)} · {e(EDICION)}</div>
+</div></div>
+{f'<div class="tejas">{tejas_html}</div>' if tejas_html else '<div style="height:4mm"></div>'}
+<div class="ficha">{ficha}</div>
+{_numerar(cuerpo_html)}
 <div class="cierre">{e(AUTOR)} · {e(EDICION)}</div>
 </body></html>"""
 
@@ -157,7 +221,12 @@ def maquetar(codigo):
     cifra = f"{n:,}".replace(",", ".")
     filas.append(("Uso", f'{t["uso"]} · {cifra} palabras · ≈ {minutos} min {t["medida"]}', ""))
     destino = t["salida"] / f"{codigo}{t['sufijo']}"
-    imprimir(documento(codigo, t["bloque"], meta["titulo"], filas, cuerpo_html), destino, codigo, meta["titulo"])
+    anios, npreg = _cifras_tema(codigo)
+    tejas = [(cifra, "Palabras", t["uso"].split(" · ")[0].lower()), (f"≈ {minutos}", "Minutos", t["medida"]),
+             (len(anios) or "—", "Veces que ha caído", "en exámenes oficiales"),
+             (npreg or "—", "Preguntas", "en el banco de test")]
+    imprimir(documento(codigo, t["bloque"], meta["titulo"], filas, cuerpo_html, tejas=tejas), destino, codigo,
+             meta["titulo"])
     print(f"{codigo}: {n} palabras → {destino.relative_to(RAIZ)}")
     return n
 
@@ -179,7 +248,7 @@ def maquetar_apoyo(ruta):
     imprimir(documento(codigo, t["bloque"], meta["titulo"], filas, cuerpo_html,
                        "table{border-collapse:collapse;width:100%;font-size:9.5pt;margin:8pt 0}"
                        "th,td{border-bottom:.5pt solid #c9d3e0;padding:3pt 6pt;text-align:left;vertical-align:top}"
-                       "th{color:#0b2e59;border-bottom:1pt solid #b8892d}td:first-child{width:24%;white-space:nowrap}"),
+                       "td:first-child{width:24%;white-space:nowrap}"),
              destino, codigo, meta["titulo"])
     print(f"{codigo} apoyo: {palabras(cuerpo)} palabras → {destino.relative_to(RAIZ)}")
 

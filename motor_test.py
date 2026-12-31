@@ -4,6 +4,7 @@ Formato del CSV (separador «,» o «;», UTF-8):
     pregunta, opcion_a, opcion_b, opcion_c, opcion_d, correcta, explicacion (opcional)
 """
 
+import html
 import hashlib
 import random
 from pathlib import Path
@@ -142,6 +143,12 @@ def _configurar(banco, estado_key, solo_fallos, oficial=False):
     )
 
 
+def _cabecera_pregunta(n, total, texto):
+    """Pregunta con barra numerada, como las secciones de las infografías."""
+    return (f'<div class="preg-bar"><span class="n">{n}</span>Pregunta {n} de {total}</div>'
+            f'<div class="preg-txt">{html.escape(texto)}</div>')
+
+
 def _texto_opcion(p, letra):
     return f"{letra}) {p['opciones'][letra]}"
 
@@ -153,7 +160,7 @@ def _modo_estudio(preguntas, estado, estado_key):
     aciertos = sum(1 for q in preguntas[:i] if estado["resp"].get(q["id"]) == q["correcta"])
 
     st.progress((i) / total, text=f"Pregunta {i + 1} de {total} · {aciertos} aciertos hasta ahora")
-    st.markdown(f"#### {p['pregunta']}")
+    st.markdown(_cabecera_pregunta(i + 1, total, p["pregunta"]), unsafe_allow_html=True)
 
     bloqueada = estado["comprobada"]
     eleccion = st.radio(
@@ -202,7 +209,8 @@ def _modo_examen(preguntas, estado, estado_key):
     with st.form(f"{estado_key}_form"):
         respuestas = {}
         for n, p in enumerate(preguntas, 1):
-            st.markdown(f"**{n}. {p['pregunta']}**")
+            st.markdown(f'<div class="preg-lista"><span class="n">{n}</span>{html.escape(p["pregunta"])}</div>',
+                        unsafe_allow_html=True)
             respuestas[p["id"]] = st.radio(
                 f"Pregunta {n}", LETRAS, index=None, format_func=lambda l, p=p: _texto_opcion(p, l),
                 key=f"{estado_key}_ex_{p['id']}", label_visibility="collapsed",

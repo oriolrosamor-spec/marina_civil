@@ -27,9 +27,8 @@ CATEGORIAS = {
     "tests": "Test",
     "audios": "Audio",
     "diagramas": "Esquemas",
-    "fichas": "Ficha",
 }
-SUFIJOS_TIPO = {"Normativa", "Resumen", "Test", "Cantado", "Diagramas", "Esquema", "Audio", "Ficha"}
+SUFIJOS_TIPO = {"Normativa", "Resumen", "Test", "Cantado", "Diagramas", "Esquema", "Audio"}
 
 
 # ---------------------------------------------------------------- temario
@@ -253,6 +252,17 @@ def aplicar_estilos():
                           display: flex; gap: .9rem; flex-wrap: wrap; align-items: baseline; margin-bottom: 1.6rem; }}
         .aviso-portada b {{ color: #0b2e59; font-size: 1.05rem; letter-spacing: -.01em; }}
         .aviso-portada span {{ color: #8a6a26; font-weight: 600; font-size: .92rem; }}
+        .banda-pag {{ background-color: #1f2a5e; background-size: cover; background-position: center; color: #fff;
+                      padding: 1.25rem 1.5rem 1.2rem; margin: .2rem 0 1.1rem; border-left: 6px solid #e27022; }}
+        .banda-pag .kick {{ font-weight: 700; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: #f6a86e; }}
+        .banda-pag .tit {{ font-weight: 800; font-size: 2.1rem; line-height: 1.1; letter-spacing: -.025em; margin-top: .25rem; }}
+        .preg-bar {{ display: flex; align-items: baseline; gap: .7rem; background: #1f2a5e; color: #fff; border-left: 5px solid #e27022;
+                     padding: .45rem .9rem; font-weight: 700; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; }}
+        .preg-bar .n {{ color: #f6a86e; font-size: 1.15rem; font-weight: 800; letter-spacing: 0; }}
+        .preg-txt {{ background: #f2f3f7; padding: .8rem 1rem; font-weight: 650; font-size: 1.08rem; line-height: 1.45;
+                     color: #11172a; margin-bottom: .6rem; }}
+        .preg-lista {{ border-left: 4px solid #e27022; background: #f2f3f7; padding: .45rem .8rem; font-weight: 650; margin: .4rem 0 .3rem; }}
+        .preg-lista .n {{ color: #e27022; font-weight: 800; margin-right: .35rem; }}
         .ante {{ font-weight: 700; font-size: .76rem; letter-spacing: .16em; text-transform: uppercase; color: #b8892d; margin-top: .4rem; }}
         .hero-titulo {{ font-weight: 800; font-size: clamp(1.9rem, 3.3vw, 3.05rem); line-height: 1.05; letter-spacing: -.035em;
                         color: #0b2e59; margin: .55rem 0 .7rem; }}
@@ -371,12 +381,35 @@ def renderizar_autor():
     )
 
 
+def _banda_svg(semilla=7, w=600, h=90):
+    """Curvas de nivel inventadas y círculos discontinuos naranjas (el estilo de las infografías), en data URI."""
+    import base64
+    import math
+    import random
+    rnd = random.Random(semilla)
+    trazos = []
+    for cx, cy, base in ((w * .84, h * .05, 26), (w * .05, h * 1.1, 34), (w * .55, h * .95, 16)):
+        f = [rnd.uniform(0, 6.28) for _ in range(3)]
+        for k in range(10):
+            r = base + k * 9
+            pts = " ".join(f"{cx + r * (1 + .13 * math.sin(3 * a + f[0]) + .08 * math.sin(5 * a + f[1])) * math.cos(a):.0f},"
+                           f"{cy + r * .75 * (1 + .13 * math.sin(3 * a + f[0]) + .08 * math.sin(5 * a + f[1])) * math.sin(a):.0f}"
+                           for a in (i / 72 * 2 * math.pi for i in range(73)))
+            trazos.append(f'<polyline points="{pts}"/>')
+    cx, cy = w * .72, h * .5
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" preserveAspectRatio="xMidYMid slice">'
+           f'<g fill="none" stroke="rgba(255,255,255,.2)" stroke-width=".7">{"".join(trazos)}</g>'
+           f'<g fill="none" stroke="#e27022" stroke-width="1" stroke-dasharray="4 4"><circle cx="{cx}" cy="{cy}" r="16"/>'
+           f'<circle cx="{cx}" cy="{cy}" r="34"/></g><circle cx="{cx}" cy="{cy}" r="3" fill="#e27022"/></svg>')
+    return "data:image/svg+xml;base64," + base64.b64encode(svg.encode()).decode()
+
+
 def cabecera(titulo, ante="", texto=""):
-    """Cabecera de página de estilo editorial: antetítulo en ocre, título grande en azul y entradilla opcional."""
+    """Cabecera de página como las infografías: banda azul con curvas de nivel, antetítulo naranja y título blanco."""
     import html as _html
-    if ante:
-        st.markdown(f'<div class="ante">{_html.escape(ante)}</div>', unsafe_allow_html=True)
-    st.title(titulo, anchor=False)
+    st.markdown(f'<div class="banda-pag" style="background-image:url({_banda_svg(sum(map(ord, titulo)))})">'
+                + (f'<div class="kick">{_html.escape(ante)}</div>' if ante else "")
+                + f'<div class="tit">{_html.escape(titulo)}</div></div>', unsafe_allow_html=True)
     if texto:
         st.markdown(f'<p class="hero-lead" style="margin-top:-.4rem">{texto}</p>', unsafe_allow_html=True)
 
@@ -393,7 +426,7 @@ LICENCIA_URL = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
 def _sello(ruta):
     """Texto del sello de autoría según el tipo de documento; None si el documento no es nuestro (BOE, exámenes)."""
     partes = Path(ruta).parts
-    if "resumenes" in partes or "diagramas" in partes or "fichas" in partes:
+    if "resumenes" in partes or "diagramas" in partes:
         return f"© 2026 Uri Ros{{correo}} · {LICENCIA} · para estudiar y compartir, sin fines comerciales · creativecommons.org/licenses/by-nc-sa/4.0"
     if "pdfs" in partes:
         return "Texto legal del BOE, sin derechos de autor (art. 13 LPI) · maquetación © 2026 Uri Ros{correo}"
