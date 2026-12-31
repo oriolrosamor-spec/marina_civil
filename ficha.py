@@ -13,7 +13,10 @@ from pathlib import Path
 
 from fpdf import FPDF
 
-FUENTES = Path(__file__).resolve().parent / "contenidos" / "fuentes"
+_RAIZ = Path(__file__).resolve().parent
+FUENTES = next((d for d in (_RAIZ / "contenidos" / "fuentes", _RAIZ / "fuentes") if (d / "Inter-800-normal.ttf").exists()),
+               _RAIZ / "fuentes")
+DEJAVU = Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")  # símbolos que Inter no tiene (∇…), si está
 AUTOR = "Uri Ros"
 
 NAVY, NARANJA, ORO_CLARO = (31, 42, 94), (226, 112, 34), (246, 168, 110)
@@ -97,13 +100,6 @@ class _Pdf(FPDF):
                           ("BI", "Inter-700-normal.ttf")):
             self.add_font("Inter", estilo, str(FUENTES / f))
         self.add_font("InterX", "", str(FUENTES / "Inter-800-normal.ttf"))
-        self.add_font("InterX", "B", str(FUENTES / "Inter-800-normal.ttf"))
-        dejavu = Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")  # símbolos que Inter no tiene (∇…)
-        if dejavu.exists():
-            self.add_font("Simbolos", "", str(dejavu))
-            self.add_font("Simbolos", "B", str(dejavu))
-            self.add_font("Simbolos", "I", str(dejavu))
-            self.set_fallback_fonts(["Simbolos"], exact_match=False)
 
     def footer(self):
         self.set_y(-13)
@@ -170,7 +166,7 @@ def _cabecera(pdf, color, kicker, titulo, subtitulo, linea3, semilla, franjas=Tr
     pdf.set_xy(14, 25.5)
     pdf.set_text_color(255, 255, 255)
     tam = 21 if len(titulo) < 48 else (17 if len(titulo) < 75 else 14)
-    pdf.set_font("InterX", "B", tam)
+    pdf.set_font("InterX", "", tam)
     pdf.multi_cell(150, tam * 0.42, titulo, align="L", new_x="LMARGIN", new_y="NEXT")
     pdf.set_x(14)
     pdf.set_font("Inter", "I", 8.5)
@@ -190,7 +186,7 @@ def _tejas(pdf, cifras):
         pdf.set_fill_color(*COLORES[TEJAS[i]][0])
         pdf.rect(x, y, ancho, alto, style="F")
         pdf.set_xy(x + 3.5, y + 2.5)
-        pdf.set_font("InterX", "B", 17)
+        pdf.set_font("InterX", "", 17)
         pdf.set_text_color(*ORO_CLARO)
         pdf.cell(ancho - 6, 8, str(valor))
         pdf.set_xy(x + 3.5, y + 11)
@@ -215,7 +211,7 @@ def _barra(pdf, n, titulo, clave, color):
     pdf.set_fill_color(*NARANJA)
     pdf.rect(14, y, 1.6, 8, style="F")
     pdf.set_xy(18, y + 1.3)
-    pdf.set_font("InterX", "B", 10.5)
+    pdf.set_font("InterX", "", 10.5)
     pdf.set_text_color(*ORO_CLARO)
     pdf.cell(8, 5.4, str(n))
     pdf.set_text_color(255, 255, 255)
@@ -302,34 +298,58 @@ def _ojo(pdf, lineas):
     pdf.set_y(y + alto + 4)
 
 
-def ficha_pdf(datos, codigo, bloque, color="navy", preguntas=None, pie_extra="", licencia="CC BY-NC-SA 4.0", franjas=True):
-    """franjas: las dos líneas naranjas diagonales de la cabecera (SASEMAR sí, Marina Civil no)."""
+def _simbolos(pdf):
+    if DEJAVU.exists() and "simbolos" not in pdf.fonts:
+        for estilo in ("", "B", "I"):
+            pdf.add_font("Simbolos", estilo, str(DEJAVU))
+        pdf.set_fallback_fonts(["Simbolos"], exact_match=False)
+
+
+def dibujar(pdf, datos, codigo, bloque, color="navy", cifras=None, preguntas=None, franjas=True, nueva_pagina=True):
+    """Dibuja la ficha en un FPDF que ya tenga registradas Inter (normal, B, I) e InterX (800).
+
+    Sirve para el PDF suelto (ficha_pdf) y para meterla dentro de un libro hecho con fpdf.
+    cifras: [(valor, etiqueta, nota)] ×4; por defecto, las del Tribunal (⭐año) y el banco.
+    """
     secciones = [s for s in datos["secciones"] if s["items"] or s["clave"]]
     anios = [a for s in secciones for t in s["items"] + [s["clave"]] for a in _estrellas(t)]
+    _simbolos(pdf)
+    margenes = pdf.l_margin, pdf.t_margin, pdf.r_margin
+    pdf.set_margins(14, 14, 14)
+    try:
+        if nueva_pagina:
+            pdf.add_page()
+        ideas = sum(len(s["items"]) for s in secciones)
+        _cabecera(pdf, color, f"Ficha del tema · {codigo} · {bloque}", datos["titulo"], datos["subtitulo"],
+                  (f"{len(secciones)} bloques · " if len(secciones) > 1 else "") + f"{ideas} ideas clave",
+                  semilla=sum(map(ord, codigo)), franjas=franjas)
+        _tejas(pdf, cifras or [
+            (len(anios) or "—", "Veces que ha caído", "en exámenes oficiales" if anios else "sin datos de exámenes"),
+            (max(anios) if anios else "—", "Última vez", "año del examen"),
+            (preguntas if preguntas else "—", "Preguntas", "en el banco de test"),
+            (len(secciones), "Bloques", "en este esquema"),
+        ])
+        # OJO: las ideas con más ⭐ (las más preguntadas), con sus años
+        estrelladas = []
+        for s in secciones:
+            for t in s["items"] + ([s["clave"]] if s["clave"] else []):
+                ys = _estrellas(t)
+                if ys:
+                    estrelladas.append((len(ys), int(max(ys)), _limpio(t) + "  **(" + ", ".join(sorted(set(ys))) + ")**"))
+        _ojo(pdf, [e[2] for e in sorted(estrelladas, key=lambda e: (-e[0], -e[1]))[:5]])
+        for i, s in enumerate(secciones, 1):
+            _barra(pdf, i, s["titulo"] or "Lo esencial", s["clave"], color)
+            _tabla(pdf, s["items"], color)
+    finally:
+        pdf.set_margins(*margenes)
+
+
+def ficha_pdf(datos, codigo, bloque, color="navy", preguntas=None, pie_extra="", licencia="CC BY-NC-SA 4.0",
+              franjas=True, cifras=None):
+    """La ficha en un PDF suelto. franjas: las dos líneas naranjas de la cabecera (SASEMAR sí, Marina Civil no)."""
     pie = f"{AUTOR} · {bloque} · {codigo} · {licencia}" + (f" · {pie_extra}" if pie_extra else "")
     pdf = _Pdf(pie)
     pdf.set_title(f"{codigo} · {datos['titulo']} · ficha")
     pdf.set_author(AUTOR)
-    pdf.add_page()
-    _cabecera(pdf, color, f"Ficha del tema · {codigo} · {bloque}", datos["titulo"], datos["subtitulo"],
-              f"{len(secciones)} bloques · {sum(len(s['items']) for s in secciones)} ideas clave",
-              semilla=sum(map(ord, codigo)), franjas=franjas)
-    _tejas(pdf, [
-        (len(anios) or "—", "Veces que ha caído", "en exámenes oficiales" if anios else "sin datos de exámenes"),
-        (max(anios) if anios else "—", "Última vez", "año del examen"),
-        (preguntas if preguntas else "—", "Preguntas", "en el banco de test"),
-        (len(secciones), "Bloques", "en este esquema"),
-    ])
-    # OJO: las ideas con más ⭐ (las más preguntadas), con sus años
-    estrelladas = []
-    for s in secciones:
-        for t in s["items"] + ([s["clave"]] if s["clave"] else []):
-            ys = _estrellas(t)
-            if ys:
-                estrelladas.append((len(ys), max(ys), _limpio(t) + "  **(" + ", ".join(sorted(set(ys))) + ")**"))
-    estrelladas.sort(key=lambda e: (-e[0], e[1]), reverse=False)
-    _ojo(pdf, [e[2] for e in sorted(estrelladas, key=lambda e: (-e[0], -int(e[1])))[:5]])
-    for i, s in enumerate(secciones, 1):
-        _barra(pdf, i, s["titulo"] or datos["titulo"], s["clave"], color)
-        _tabla(pdf, s["items"], color)
+    dibujar(pdf, datos, codigo, bloque, color, cifras=cifras, preguntas=preguntas, franjas=franjas)
     return bytes(pdf.output())
